@@ -180,7 +180,7 @@ p {
   outline-offset: 6px;
 }
 
-.site-header h1 {
+.site-header .masthead-title {
   font-size: clamp(2.75rem, 7vw, 4.5rem);
   line-height: 1;
   letter-spacing: -0.03em;

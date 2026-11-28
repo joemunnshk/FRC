@@ -12,7 +12,11 @@ function RootLayout() {
       <header className="site-header">
         <div className="masthead-row">
           <Link to="/" className="masthead">
-            <h1>
+            {/* Not a heading: this masthead sits on every page, and on a
+                card's own page the card is the subject, so the card name is
+                the h1. Two h1s on one page tells a screen reader and a search
+                engine that the page is about two things. */}
+            <span className="masthead-title">
               {/* The full lockup on the front page; on a card's own page the
                   masthead shrinks, and the curved lettering stops being legible,
                   so the eye pairs with a plain wordmark instead. */}
@@ -22,7 +26,7 @@ function RootLayout() {
                 <span className="masthead-wordmark">Fictional Rookie Cards</span>
               </span>
               <span className="sr-only">Fictional Rookie Cards</span>
-            </h1>
+            </span>
           </Link>
           <p className="subtitle">
             The first-ever trading card for every character you grew up with — dated, sourced and shown as it was

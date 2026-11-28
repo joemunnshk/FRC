@@ -184,6 +184,10 @@ function HomePage() {
         </div>
       </div>
 
+      {/* The gallery's own heading. Hidden, because the masthead above already
+          says it in type — but a screen reader and a search engine both need
+          one h1 per page, and on this page the collection is the subject. */}
+      <h1 className="sr-only">Fictional Rookie Cards — {CATEGORY_LABELS[tab]}</h1>
       <p className="tab-caption">{CATEGORY_CAPTIONS[tab]}</p>
 
       {view === 'checklist' && filtered.length > 0 && (
