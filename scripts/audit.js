@@ -147,7 +147,11 @@ Object.entries(imgs).forEach(([f, who]) => {
 const used = new Set(cards.map((c) => c.image).filter(Boolean))
 // Kept on purpose: the photographs an entry used before it was re-pointed.
 // They are the evidence for what the entry used to claim, so they stay.
-const KEPT = new Set(['mickey.jpg', 'pluto.jpg'])
+// Kept on purpose: photographs an entry used before it was re-pointed or
+// re-graded. They are the evidence for what the entry used to claim.
+const KEPT = new Set(['mickey.jpg', 'pluto.jpg', 'superman.jpg', 'bart.jpg', 'daredevil.jpg',
+  'darthvader.jpg', 'black-widow-1975-topps.jpg', 'red-skull-1976-topps.jpg', 'donkeykong.jpg',
+  'avengers.jpg', 'cars.jpg', 'jamesbond.jpg', 'drdoom.jpg', 'wolverine.jpg', 'fred.jpg'])
 ;[...onDisk].filter((f) => /\.(jpg|jpeg|png|webp|avif)$/i.test(f) && !used.has(f) && !KEPT.has(f))
   .forEach((f) => add('B. orphan image on disk', f))
 
