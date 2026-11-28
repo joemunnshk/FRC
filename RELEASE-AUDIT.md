@@ -6,7 +6,7 @@ Run it yourself any time:
 node scripts/audit.js
 ```
 
-245 cards. **5 findings in 1 category** as of 29 Nov 2026, down from 192 in 7
+253 cards. **5 findings in 1 category** as of 29 Nov 2026, down from 192 in 7
 categories at the start of this pass. This file says what was fixed, what is
 left, and why what is left is the honest answer rather than an unfinished one.
 
@@ -100,7 +100,11 @@ was flagging.
 Not findings, and not fixable by more searching. They are written into the
 entries themselves and summarised on [the method page](https://joemunnshk.github.io/FRC/method).
 
-- **57 entries carry a "Still unresolved" note** — a card number that may not be
+- **A set's title character indexed at anything but card #1** is now an audit
+  check of its own, because that pattern is the tell for a number nobody
+  verified. It found thirteen: Anpanman, Shrek and Mega Man were wrong, and the
+  other ten were right but had never said why.
+- **Entries carry a "Still unresolved" note** — a card number that may not be
   the lowest, a date resting on one source, a claim no reachable checklist could
   settle.
 - **28 entries publish no price.** Either sellers never cite a card number for
