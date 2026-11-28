@@ -4,3 +4,7 @@ dist/
 *.log
 .card-originals/
 .image-originals/
+scripts/images/autocrop
+scripts/images/croprect
+scripts/images/inspect
+scripts/images/grid
