@@ -85,6 +85,36 @@ His first *drawn* card is the 1935 Gum, Inc. #1, which the entry names.
 
 Easy to reverse if you would rather Mickey sat on the drawn card.
 
+### Dino — we say #3, the market sells #13
+
+The 1963 Primrose set is 50 gag panels, not character portraits, so most
+characters have to be identified from the drawing. Sellers treat **#13 "Who
+Made This Kennel?"** as the Dino card — one lists it as "Incredibly High
+Grade! Dino #13" — and it carries the price: $5.98 raw, $49.99 in a PSA 8.
+
+**#3 "What Kind Of A Soup Is This?"** is ten cards earlier and Dino is plainly
+drawn on it, purple and long-necked, leaning in behind Fred and Wilma. I have
+the photograph. Our rule takes #3.
+
+Nothing to change unless you would rather Dino sat on the card the hobby
+actually trades.
+
+### Wilma — #3 rests on the drawing, not the caption
+
+Same card. The caption names nobody; Primrose coloured her **blonde** rather
+than red. She is identified by her design and by the setting — Fred's own
+kitchen, with Dino. Cards #4 and #8 *name* a woman in their captions ("too
+warm, Betty", "Where's my pipe, Wilma?") but #3 is the earliest she is drawn on.
+
+A stricter reading would move her to **#4**, the beauty salon card, where she
+is the figure under the drier. One line to change if you want it.
+
+### The Flintstones set's year — 1962, 1963 or 1970
+
+Primrose printed no date. PSA slabs these as **1963**, KSA and several dealers
+say **1962**, and one seller dates a #1 to **1970**. All five Flintstones
+entries use 1963, following PSA as the most-used label. Every one says so.
+
 ### Tony the Tiger — "whatever is earlier" runs out of cards
 
 Currently the **1987 Motto Game Cards #592**. Looking earlier, what exists is

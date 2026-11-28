@@ -6055,14 +6055,14 @@
     "character": "Fred Flintstone",
     "year": 1963,
     "setInfo": "Primrose Confectionery The Flintstones #1 'Today's Breakfast' (UK, 1963, 50 cards)",
-    "description": "Fred running off with a giant egg, a goose watching from the grass, captioned ‘Today’s Breakfast’. The description below is of the copy photographed. A Dutch Monty Gum card with Fred mid-sentence beside Barney, in the flat two-colour printing those gum cards used. Fred is the foreground figure and the card is his; Barney shares the frame.",
+    "description": "Fred sprinting out of frame with a giant egg under his arm while the bird it came from watches from the grass, captioned 'Today's Breakfast'. He is the only character on the card.",
     "funFacts": [
-      "Monty Gum printed licensed cards in Breda without numbering their sets by year, so Flintstones cards are dated by printing style and paper rather than anything on the card. Treat the 1970 date as a mid-point estimate, not a fact.",
+      "Primrose Confectionery sold these with bubble gum in British sweet shops, which is why a Hanna-Barbera set from the height of the show's US run is a UK issue rather than an American one.",
       "The Flintstones was the first animated series to air in US prime time, and held the record as the longest-running prime-time cartoon for thirty years until The Simpsons passed it.",
-      "Fred’s voice, Alan Reed, invented \"yabba dabba doo\" himself — the script said only \"yahoo\"."
+      "Fred's voice, Alan Reed, invented \"yabba dabba doo\" himself — the script said only \"yahoo\"."
     ],
-    "estimatedValue": "Fred's first card is #1 of the 1963 Primrose Confectionery set, about seven years before the undated Monty Gum card this entry used to name. The research that found the Primrose set put him at '#7 and higher'; a graded slab shows otherwise - VGS's own label reads '#1 TODAY'S BREAKFAST'. Measured on #1: just two sold singles, at $12.17 and $52.32, which is where the $20 – $40 band comes from — too thin to lean on, and quoted only because it is what exists.",
-    "rawPriceUsd": "$20 – $40",
+    "estimatedValue": "Measured on #1 itself: four sold singles at $12.17, $20.38, $26.13 and $52.32. The middle half sits at $20 – $26. Four sales is thin, and the spread across them is wide enough that the band should be read as a rough centre rather than a price.",
+    "rawPriceUsd": "$20 – $26",
     "priceBasis": "raw",
     "gradedPrices": [],
     "exampleCert": {
@@ -6087,7 +6087,148 @@
         "url": "https://en.wikipedia.org/wiki/The_Flintstones"
       }
     ],
-    "note": ""
+    "note": "Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
+  },
+  {
+    "id": "barney-rubble-1963-primrose",
+    "franchise": "The Flintstones",
+    "character": "Barney Rubble",
+    "year": 1963,
+    "setInfo": "Primrose Confectionery The Flintstones #2 'How Do You Open This Thing?' (UK, 1963, 50 cards)",
+    "description": "Barney sitting in the grass in a leather flying helmet and goggles, a stone-age aeroplane diving overhead, captioned 'How do you open this thing?'. He is the only character on the card.",
+    "funFacts": [
+      "Card #1 of the set is Fred alone, so #2 is the first card in the set that Barney appears on at all — the two neighbours are split across the opening pair rather than sharing a card.",
+      "Barney was voiced for the first two seasons by Mel Blanc, the Looney Tunes voice; when Blanc was badly hurt in a car crash in 1961 the show recorded around his hospital bed rather than recast him.",
+      "Primrose coloured the set by hand and loosely — Barney's helmet here is green, and Wilma is blonde three cards later."
+    ],
+    "estimatedValue": "Measured on #2 itself: three sold raw singles at $9.30, $13.10 and $19.99, giving $9 – $20. One PSA 8 sold at $59.99. Three sales is too few to call a market; it is quoted because it is what exists.",
+    "rawPriceUsd": "$9 – $20",
+    "priceBasis": "raw",
+    "gradedPrices": [
+      {
+        "grade": "PSA 8",
+        "price": "$60",
+        "sales": 1
+      }
+    ],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8"
+    },
+    "image": "barney-1963-primrose.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — The Flintstones",
+        "url": "https://en.wikipedia.org/wiki/The_Flintstones"
+      }
+    ],
+    "note": "The figure is not named in the caption. Dealers who run the full 50-card checklist title #2 as Barney, and he is the only male character besides Fred in the set — Fred has #1 to himself. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
+  },
+  {
+    "id": "wilma-flintstone-1963-primrose",
+    "franchise": "The Flintstones",
+    "character": "Wilma Flintstone",
+    "year": 1963,
+    "setInfo": "Primrose Confectionery The Flintstones #3 'What Kind Of A Soup Is This?' (UK, 1963, 50 cards)",
+    "description": "Fred glaring into a bowl with a boot in it, Wilma standing over him in a blue dress and pearl necklace, Dino craning in from behind. Captioned 'What kind of a soup is this?'.",
+    "funFacts": [
+      "Primrose drew Wilma blonde on this card rather than her usual red — the set's colourist worked loosely, and Barney's helmet on #2 is green for the same reason.",
+      "Cards #4 and #8 both name a woman in their captions — 'The drier's a little too warm, Betty' and 'Where's my pipe, Wilma?' — but #3 is the earliest card she is actually drawn on, which is the test this collection uses.",
+      "Wilma and Betty were written as the ones who actually solve things, a reversal the show kept up long after its own premise stopped needing it."
+    ],
+    "estimatedValue": "Measured on #3 itself: two sold singles at $13.10 and $17.16. Two sales is not a market. The figure is published because the card does trade, not because $13 – $17 is reliable.",
+    "rawPriceUsd": "$13 – $17",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "wilma-1963-primrose.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — The Flintstones",
+        "url": "https://en.wikipedia.org/wiki/The_Flintstones"
+      }
+    ],
+    "note": "The caption does not name her, and Primrose coloured her blonde, so the identification rests on the setting — Fred's own kitchen, with Dino — and on her design rather than on anything printed. A stricter reading would move her to #4, the beauty salon card, where she is the figure under the drier. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
+  },
+  {
+    "id": "dino-1963-primrose",
+    "franchise": "The Flintstones",
+    "character": "Dino",
+    "year": 1963,
+    "setInfo": "Primrose Confectionery The Flintstones #3 'What Kind Of A Soup Is This?' (UK, 1963, 50 cards)",
+    "description": "The same card as Wilma's: Fred staring into a bowl with a boot in it, Wilma over his shoulder, and Dino — purple, long-necked, spotted — leaning into the frame behind them.",
+    "funFacts": [
+      "Dino also appears on #8, draped over Fred's armchair, and on #13 'Who Made This Kennel?', which is the card the hobby usually calls his. #3 is earlier, and he is clearly drawn on it.",
+      "In his first episode Dino talked, in a Phil Silvers impression, and was a Snorkasaurus rather than a pet; the barking dog version arrived afterwards and stuck.",
+      "Primrose's 50 cards are gag panels rather than character portraits, so most characters have to be identified by what is drawn rather than by any caption."
+    ],
+    "estimatedValue": "Measured on #3 itself: two sold singles at $13.10 and $17.16. Two sales is not a market. For comparison, #13 — the card sellers advertise as the Dino card — runs $5.98 raw and $49.99 in a PSA 8.",
+    "rawPriceUsd": "$13 – $17",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "dino-1963-primrose.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — The Flintstones",
+        "url": "https://en.wikipedia.org/wiki/The_Flintstones"
+      }
+    ],
+    "note": "The market disagrees with this one. Sellers list #13 'Who Made This Kennel?' as the Dino card and price it accordingly; #3 is ten cards earlier and shows him plainly, so the rule takes #3. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
+  },
+  {
+    "id": "betty-rubble-1963-primrose",
+    "franchise": "The Flintstones",
+    "character": "Betty Rubble",
+    "year": 1963,
+    "setInfo": "Primrose Confectionery The Flintstones #4 'The Drier's A Little Too Warm, Betty' (UK, 1963, 50 cards)",
+    "description": "A stone-age beauty salon: one woman under a hair drier in a red headband, Betty standing beside her holding a mirror. Captioned 'The drier's a little too warm, Betty'.",
+    "funFacts": [
+      "The caption names her, which makes #4 one of the few cards in the set where the identification does not rest on reading the drawing.",
+      "Betty is on the same card as Wilma here — the seated figure under the drier is Wilma, who is the one speaking.",
+      "Betty was the last of the four leads to get a consistent voice: Bea Benaderet played her for four seasons, then Gerry Johnson took over for the last two."
+    ],
+    "estimatedValue": "Measured on #4 itself: two sold singles at $2.62 and $5.98. Two sales, and both at the low end of what this set does — the card is common and nobody chases it.",
+    "rawPriceUsd": "$2.60 – $6",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "7.5",
+      "cert": "158282790"
+    },
+    "image": "betty-1963-primrose.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — The Flintstones",
+        "url": "https://en.wikipedia.org/wiki/The_Flintstones"
+      }
+    ],
+    "note": "Card #5, 'What's The Bill Like, Barney?', also shows a dark-haired woman who is almost certainly Betty, but #4 is earlier and names her outright. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
   },
   {
     "id": "jasmine-1993-skybox",
