@@ -1,0 +1,120 @@
+// Writes a real HTML file for every card.
+//
+// Why: this is a single-page app on GitHub Pages, so /cards/<id> had no file
+// behind it. The 404.html fallback made it RENDER for a person, but the server
+// still answered 404 — so every one of the card pages was invisible to search
+// engines, and sharing a link anywhere produced a blank preview. For a site
+// whose whole value is its individual card pages, that is the difference
+// between being findable and not existing.
+//
+// Each file carries the app exactly as the built index.html does, plus a head
+// written for that card and a <noscript> copy of its facts so there is
+// something to read without JavaScript. The app takes over on load.
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { join, dirname } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const here = dirname(fileURLToPath(import.meta.url))
+const root = join(here, '..')
+const dist = join(root, 'dist')
+const SITE = 'https://joemunnshk.github.io/FRC'
+
+const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8'))
+const shell = readFileSync(join(dist, 'index.html'), 'utf8')
+
+const esc = (s) =>
+  String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;')
+
+/** One sentence a search result or a link preview can show. */
+function describe(c) {
+  const bits = [`${c.character}'s first trading card`]
+  if (c.setInfo) bits.push(c.setInfo.split(/\s+[—-]\s+/)[0].trim())
+  if (c.year) bits.push(String(c.year))
+  let s = bits.join(' · ')
+  if (c.rawPriceUsd && c.rawPriceUsd !== '—') s += ` · ${c.rawPriceUsd}`
+  return s.length > 180 ? s.slice(0, 177) + '…' : s
+}
+
+function head(c) {
+  const title = `${c.character} (${c.year}) — Fictional Rookie Cards`
+  const desc = describe(c)
+  const url = `${SITE}/cards/${c.id}`
+  const img = c.image ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/favicon.svg`
+  return [
+    `<title>${esc(title)}</title>`,
+    `<meta name="description" content="${esc(desc)}" />`,
+    `<link rel="canonical" href="${esc(url)}" />`,
+    `<meta property="og:type" content="article" />`,
+    `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
+    `<meta property="og:title" content="${esc(title)}" />`,
+    `<meta property="og:description" content="${esc(desc)}" />`,
+    `<meta property="og:url" content="${esc(url)}" />`,
+    `<meta property="og:image" content="${esc(img)}" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:title" content="${esc(title)}" />`,
+    `<meta name="twitter:description" content="${esc(desc)}" />`,
+    `<meta name="twitter:image" content="${esc(img)}" />`,
+  ].join('\n    ')
+}
+
+/** Readable without JavaScript, and something for a crawler to index. */
+function noscript(c) {
+  const facts = (c.funFacts || []).map((f) => `<li>${esc(f)}</li>`).join('')
+  return [
+    '<noscript>',
+    `<h1>${esc(c.character)}</h1>`,
+    `<p>${esc(c.franchise)} · ${esc(c.year)}</p>`,
+    `<p>${esc(c.setInfo)}</p>`,
+    c.image ? `<img src="${SITE}/cards/${encodeURIComponent(c.image)}" alt="${esc(c.character)}" width="400" />` : '',
+    `<p>${esc(c.description)}</p>`,
+    facts ? `<ul>${facts}</ul>` : '',
+    c.rawPriceUsd && c.rawPriceUsd !== '—' ? `<p>Estimated value: ${esc(c.rawPriceUsd)}</p>` : '',
+    `<p>${esc(c.estimatedValue)}</p>`,
+    '</noscript>',
+  ].filter(Boolean).join('\n')
+}
+
+let written = 0
+for (const c of cards) {
+  const html = shell
+    .replace(/<title>[^<]*<\/title>/, head(c))
+    .replace('<div id="root"></div>', `<div id="root"></div>\n    ${noscript(c)}`)
+  const dir = join(dist, 'cards', c.id)
+  mkdirSync(dir, { recursive: true })
+  writeFileSync(join(dir, 'index.html'), html)
+  written++
+}
+
+// The home page gets the same treatment, and a sitemap so the card pages are
+// discoverable rather than merely reachable.
+const homeDesc =
+  'The first trading card ever printed for 245 fictional characters — dated, sourced, priced from sold listings, and shown as it was printed.'
+const homeHead = [
+  `<title>Fictional Rookie Cards — the first card for every character</title>`,
+  `<meta name="description" content="${esc(homeDesc)}" />`,
+  `<link rel="canonical" href="${SITE}/" />`,
+  `<meta property="og:type" content="website" />`,
+  `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
+  `<meta property="og:title" content="Fictional Rookie Cards" />`,
+  `<meta property="og:description" content="${esc(homeDesc)}" />`,
+  `<meta property="og:url" content="${SITE}/" />`,
+  `<meta property="og:image" content="${SITE}/cards/superman-1940-no1.jpg" />`,
+  `<meta name="twitter:card" content="summary_large_image" />`,
+  `<meta name="twitter:title" content="Fictional Rookie Cards" />`,
+  `<meta name="twitter:description" content="${esc(homeDesc)}" />`,
+  `<meta name="twitter:image" content="${SITE}/cards/superman-1940-no1.jpg" />`,
+].join('\n    ')
+
+const home = shell.replace(/<title>[^<]*<\/title>/, homeHead)
+writeFileSync(join(dist, 'index.html'), home)
+writeFileSync(join(dist, '404.html'), home)
+
+const today = new Date().toISOString().slice(0, 10)
+const urls = [`  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`]
+  .concat(cards.map((c) => `  <url><loc>${SITE}/cards/${c.id}</loc><lastmod>${today}</lastmod></url>`))
+writeFileSync(join(dist, 'sitemap.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
+writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
+
+console.log(`prerendered ${written} card pages, home page, sitemap (${cards.length + 1} urls) and robots.txt`)
