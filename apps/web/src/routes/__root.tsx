@@ -50,10 +50,19 @@ function RootLayout() {
               <span className="sr-only">Fictional Rookie Cards</span>
             </span>
           </Link>
-          <p className="subtitle">
-            The first-ever trading card for every character you grew up with — dated, sourced and shown as it was
-            printed.
-          </p>
+          <div className="masthead-copy">
+            <p className="subtitle">
+              The first-ever trading card for every character you grew up with — dated, sourced and shown as it
+              was printed.
+            </p>
+            {/* What counts as a rookie card is genuinely disputed, and this
+                whole collection is one long answer to it. The rule belongs
+                where a first-time visitor will see it, not only in a footer
+                link they have to go looking for. */}
+            <Link to="/method" className="rule-link">
+              What counts as a rookie card →
+            </Link>
+          </div>
         </div>
       </header>
       <Outlet />

@@ -40,17 +40,46 @@ function MethodPage() {
         than it sounds, and it is the one this collection has got wrong most often.
       </p>
 
-      <h2>What counts as a first card</h2>
+      <h2 id="rookie">What counts as a rookie card</h2>
       <p>
-        The lowest-numbered card in the earliest set that shows the character. Both halves matter.
-        An earlier set beats a lower number — Wolverine’s 1984 Leaf sticker comes before his 1986
-        Comic Images one — and within a set, the character’s portrait card usually sits far below
-        the dramatic scene card that gets collected. Genie is #6 of the 1993 SkyBox Aladdin set,
-        not the #43 scene card this collection named for months.
+        There is no agreed definition, even in sports cards where the term comes from. PSA’s own
+        glossary is loose — a player’s first year of cards, and a player may have several rookie
+        cards. Other collectors insist on the first widely distributed card in a licensed
+        manufacturer’s base set, which is why Mickey Mantle’s 1952 Topps is called his rookie by
+        almost everyone although his 1951 Bowman came first.
       </p>
       <p>
-        Stickers and promos count. Tattoos, transfers and playing-card decks do not, and where that
-        line is arguable the entry says so.
+        Fictional characters have no rookie season to anchor any of that, so this collection uses
+        four tests. An entry has to pass all four.
+      </p>
+      <ol className="rule-list">
+        <li>
+          <strong>It has to be a card.</strong> Something PSA or CGC would put in a holder —
+          cardboard issued to be collected. Stickers, menko and promos count, and are graded every
+          day. Tattoos, transfers, pogs, game pieces and playing-card decks do not, and where the
+          line is arguable the entry says so out loud.
+        </li>
+        <li>
+          <strong>It has to be officially licensed.</strong> Printed under licence from whoever owns
+          the character. Custom cards, fantasy issues and unlicensed reprints are not firsts, however
+          old they look.
+        </li>
+        <li>
+          <strong>It has to be the earliest set.</strong> An earlier set beats a lower number every
+          time — Wolverine’s 1984 Leaf sticker comes before his 1986 Comic Images one.
+        </li>
+        <li>
+          <strong>Within that set, the lowest-numbered card that shows the character in the
+          artwork.</strong> Shows, not names. A character on the card is on the card whether or not
+          the caption mentions them, and the scene card collectors chase usually sits far above the
+          one that actually comes first. Genie is #6 of the 1993 SkyBox Aladdin set, not the #43
+          scene card this collection named for months.
+        </li>
+      </ol>
+      <p>
+        The fourth test is the one this collection keeps getting wrong, and it has a tell: when a
+        set’s title character is indexed at anything other than its first card, the number is
+        probably wrong. Every such entry is now flagged and re-checked.
       </p>
 
       <h2>Where the prices come from</h2>

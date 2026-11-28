@@ -251,6 +251,29 @@ p {
   color: var(--ink-faint);
 }
 
+.masthead-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: flex-start;
+}
+
+/* The one claim the whole collection rests on, one click from every page. */
+.rule-link {
+  font-family: var(--mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent, #e8b84b);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent, #e8b84b) 40%, transparent);
+  padding-bottom: 0.15rem;
+}
+
+.rule-link:hover {
+  border-bottom-color: var(--accent, #e8b84b);
+}
+
 /* Sticky toolbar: tabs + filters stay put while 157 cards scroll past. */
 
 .toolbar {
@@ -816,7 +839,8 @@ p {
   gap: 0.7rem;
 }
 
-#root:has(.detail-page) .site-header .subtitle {
+#root:has(.detail-page) .site-header .subtitle,
+#root:has(.detail-page) .rule-link {
   display: none;
 }
 
@@ -832,6 +856,10 @@ p {
     text-align: center;
     gap: 1.1rem;
     padding: 0 1.25rem;
+  }
+
+  .masthead-copy {
+    align-items: center;
   }
 
   .site-header .subtitle {
@@ -1498,4 +1526,23 @@ p {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--ink-faint);
+}
+
+/* The four tests, on the method page. Numbered because they are a sequence of
+   filters, not a list of considerations: an entry has to pass all four. */
+.rule-list {
+  margin: 1.2rem 0 1.6rem;
+  padding-left: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.rule-list li {
+  line-height: 1.6;
+  padding-left: 0.35rem;
+}
+
+.rule-list strong {
+  color: var(--ink);
 }

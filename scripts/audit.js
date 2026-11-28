@@ -143,6 +143,23 @@ for (const c of cards) {
     }
   }
 
+  // ---- a title character indexed at something other than card #1 ----
+  // The tell for a wrong card number. If a set is named after the character,
+  // the character is almost always on its first card — so Anpanman at No.7 of
+  // the Anpanman set, or Sonic at sticker #15 of the Sonic set, is a number
+  // that has not been checked rather than a number that is right. It is a
+  // suspicion, not a verdict: a few are genuinely correct, and those carry a
+  // note saying why.
+  {
+    const ch = c.character.toLowerCase().replace(/\s*\(.*\)\s*/g, '').trim()
+    const fr = c.franchise.toLowerCase()
+    const titleCharacter = ch.length > 2 && (fr.includes(ch) || ch.includes(fr))
+    const first = (c.setInfo.split(/shown:/i)[0].match(/#\s?([A-Za-z]{0,3})(\d+)/) || [])[2]
+    if (titleCharacter && first && Number(first) !== 1 && !c.note) {
+      add('G. set’s own character is not on card #1', `${id} — indexes #${first} of a set named for them`)
+    }
+  }
+
   // ---- cross-field ----
   // A second year in setInfo is usually legitimate context — a copyright line,
   // a reprint, a dating dispute, an earlier related card — so only flag years
