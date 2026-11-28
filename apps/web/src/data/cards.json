@@ -1095,7 +1095,11 @@
         "sales": 5
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8",
+      "cert": "173442065"
+    },
     "image": "mcqueen-2023-disney100-95.jpg",
     "noCardReason": "",
     "mediaRank": 17,
