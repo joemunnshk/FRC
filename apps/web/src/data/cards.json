@@ -5502,7 +5502,7 @@
         "url": "https://en.wikipedia.org/wiki/Shrek_(character)"
       }
     ],
-    "note": "The market disagrees with this entry. Sellers list #2 as Shrek's rookie and it sells for several times #1. #1 is the set's title card, but Shrek is the picture on it, so by this collection's fourth test it comes first."
+    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 — one of the six clear “animation cel” cards the box advertises — which is itself sold as a Shrek rookie at  to . Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first."
   },
   {
     "id": "donkey-2001-dart",
@@ -12407,5 +12407,295 @@
     ],
     "estimatedValue": "Measured on this card: one raw sale traced, at $450. One sale is an anecdote rather than a price. The graded market is where it trades: about $578 in PSA 5, $898 in PSA 6, $999 in PSA 7, $1,799 in PSA 8 and $4,427 in PSA 9.",
     "rawPriceUsd": "$450"
+  },
+  {
+    "franchise": "Yu-Gi-Oh!",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "tcg",
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 6",
+        "price": "$199",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 7",
+        "price": "$322",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 9",
+        "price": "$1,378",
+        "sales": 3
+      }
+    ],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8",
+      "cert": "71701675"
+    },
+    "note": "",
+    "priceBasis": "raw",
+    "id": "dark-magician-1998-bandai",
+    "character": "Dark Magician",
+    "year": 1998,
+    "image": "yg-darkmagician.jpg",
+    "setInfo": "Bandai Yu-Gi-Oh! 1st Generation #14 ブラック・マジシャン (Japan) — PSA 8",
+    "description": "Bandai had the Yu-Gi-Oh! licence before Konami did, and its 42-card 1st Generation set from September 1998 is where the Dark Magician first appears — #14, the purple-robed spellcaster with 2500 attack, on the parchment frame Bandai used throughout. Konami's own Vol.1 ultra rare, the card the game is actually played with, follows in 1999.",
+    "funFacts": [
+      "Bandai beat Konami to the licence by a year; this set is not playable in the game Yu-Gi-Oh! became",
+      "He is Yugi's signature monster and the card the manga is built around",
+      "Konami's 1999 Vol.1 Dark Magician is the one collectors chase, and sells for far more",
+      "Graders are split on the year: PSA slabs this set as both 1998 and 1999"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $18 and $30, median $21, from 6 sold singles, with the full range running $17.50 to $45. Certified, it runs about $199 in PSA 6 and $322 in PSA 7, and PSA 9s have sold between $888 and $1,500.",
+    "rawPriceUsd": "$18 – $30",
+    "sources": [
+      {
+        "label": "Yugipedia — Yu-Gi-Oh! Bandai's Official Card Game",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Bandai's_Official_Card_Game"
+      },
+      {
+        "label": "PSA — 1998 Yu-Gi-Oh! Japanese Bandai 1st Generation auction prices",
+        "url": "https://www.psacard.com/auctionprices/tcg-cards/1998-yu-gi-oh-japanese-bandai-1st-generation/134535"
+      }
+    ]
+  },
+  {
+    "franchise": "Yu-Gi-Oh!",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "tcg",
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 8",
+        "price": "$310",
+        "sales": 1
+      }
+    ],
+    "exampleCert": null,
+    "note": "",
+    "priceBasis": "raw",
+    "id": "exodia-1998-bandai",
+    "character": "Exodia the Forbidden One",
+    "year": 1998,
+    "image": "yg-exodia.jpg",
+    "setInfo": "Bandai Yu-Gi-Oh! 1st Generation #38 封印されしエクゾディア (Japan)",
+    "description": "Exodia is five cards — a head and four limbs — and you win on the spot by holding all of them. The head is #38 of Bandai's 1998 1st Generation set, with the limbs at #39 to #42, 1000 attack and 1000 defence and the special rule printed down the side of the card. Konami's 1999 Vol.1 ultra rare version follows a year later.",
+    "funFacts": [
+      "The head is #38 and the limbs run #39 to #42, so the set was built to be split across packs",
+      "Holding all five in your hand wins the duel immediately — the only card in the game that ignores the game",
+      "In the manga it is the card Yugi beats Kaiba with, which is why the five-card set rarely comes up complete",
+      "The complete five-card Bandai set trades at $24 to $85, less than twice what the head alone fetches"
+    ],
+    "estimatedValue": "Measured on the head alone, not the five-card set: two sold singles at $27 and $54, median $40.50. Two sales are an anecdote rather than a price. A PSA 8 of the head has sold at $310, and complete five-card sets run $24 to $85.",
+    "rawPriceUsd": "$27 – $54",
+    "sources": [
+      {
+        "label": "Yugipedia — Yu-Gi-Oh! Bandai's Official Card Game",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Bandai's_Official_Card_Game"
+      },
+      {
+        "label": "PSA — 1998 Yu-Gi-Oh! Japanese Bandai 1st Generation auction prices",
+        "url": "https://www.psacard.com/auctionprices/tcg-cards/1998-yu-gi-oh-japanese-bandai-1st-generation/134535"
+      }
+    ]
+  },
+  {
+    "franchise": "Yu-Gi-Oh!",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "tcg",
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "CGC 9",
+        "price": "$24",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 9",
+        "price": "$28",
+        "sales": 1
+      }
+    ],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "9",
+      "cert": "97633307"
+    },
+    "note": "",
+    "priceBasis": "raw",
+    "id": "dark-magician-girl-2001",
+    "character": "Dark Magician Girl",
+    "year": 2001,
+    "image": "yg-dmg.jpg",
+    "setInfo": "Konami Premium Pack 4 #P4-01 ブラック・マジシャン・ガール (Japan) — Ultra Rare, PSA 9",
+    "description": "She arrives late and from a promo pack rather than a booster: P4-01, the first card of Japan's Premium Pack 4 in 2001, an Ultra Rare with 2000 attack. Premium Pack cards were sold as replicas of the cards drawn in the manga, which is the word graders print on the label.",
+    "funFacts": [
+      "P4-01 — the first card of the pack, which is unusual for a character who was not in the game at launch",
+      "She gains 300 attack for every Dark Magician in either graveyard, which ties her card to his",
+      "Graders print 'Premium Pack 4-Replica' on the label, because the Premium Pack line reprinted manga cards as playable ones",
+      "By a distance the cheapest card in this Yu-Gi-Oh! group, and the most reprinted"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $5.50 and $11.50, median $7.50, from 11 sold singles, with the full range running $3.26 to $40. Certified, a CGC 9 runs about $24 and a PSA 9 about $28.",
+    "rawPriceUsd": "$5.50 – $11.50",
+    "sources": [
+      {
+        "label": "Yugipedia — Yu-Gi-Oh! Official Card Game",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Official_Card_Game"
+      }
+    ]
+  },
+  {
+    "franchise": "Yu-Gi-Oh!",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "tcg",
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 9",
+        "price": "$555",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 10",
+        "price": "$3,139",
+        "sales": 2
+      }
+    ],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8",
+      "cert": "183134530"
+    },
+    "note": "GBI-001 to GBI-003 are the 2003 English promos packed with Yu-Gi-Oh! The Sacred Cards and Duel Monsters International on Game Boy Advance, and they are what graders catalogue. Japanese promos tied to the Duel Monsters 4 games came earlier, around 2000, but none could be pinned to a set and number from a reachable source, so they may predate this.",
+    "priceBasis": "raw",
+    "id": "slifer-2003-gbi",
+    "character": "Slifer the Sky Dragon",
+    "year": 2003,
+    "image": "yg-slifer.jpg",
+    "setInfo": "Konami Yu-Gi-Oh! promo GBI-001 — Game Boy Advance, Ultra Rare — PSA 8",
+    "description": "The first of the three Egyptian Gods, GBI-001, packed with the Game Boy Advance releases: the red serpent with two mouths, a Divine-Beast whose attack is a thousand for every card in your hand. For years the God cards were promos only and were not legal to play, which is most of why people wanted them.",
+    "funFacts": [
+      "Named after Roger Slifer, a writer on the English dub, rather than anything Egyptian",
+      "Its attack equals 1000 times the cards in your hand, so the card has no printed number — the box reads ????",
+      "The God cards were promo-only and unplayable in tournaments for years, which did nothing to cool them",
+      "The Secret Rare version is a separate market: PSA 10s have sold above $3,000"
+    ],
+    "estimatedValue": "Measured on the Ultra Rare: the middle half of ungraded sales falls between $26 and $80, median $42, from 11 sold singles, with the full range running $10 to $91.67. The Secret Rare is a different card for pricing — $242 to $250 raw, $555 in PSA 9 and about $3,139 in PSA 10.",
+    "rawPriceUsd": "$26 – $80",
+    "sources": [
+      {
+        "label": "Yugipedia — Yu-Gi-Oh! Official Card Game",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Official_Card_Game"
+      }
+    ]
+  },
+  {
+    "franchise": "Yu-Gi-Oh!",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "tcg",
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 8",
+        "price": "$150",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 10",
+        "price": "$2,340",
+        "sales": 3
+      }
+    ],
+    "exampleCert": null,
+    "note": "GBI-001 to GBI-003 are the 2003 English promos packed with Yu-Gi-Oh! The Sacred Cards and Duel Monsters International on Game Boy Advance, and they are what graders catalogue. Japanese promos tied to the Duel Monsters 4 games came earlier, around 2000, but none could be pinned to a set and number from a reachable source, so they may predate this.",
+    "priceBasis": "raw",
+    "id": "obelisk-2003-gbi",
+    "character": "Obelisk the Tormentor",
+    "year": 2003,
+    "image": "yg-obelisk.jpg",
+    "setInfo": "Konami Yu-Gi-Oh! promo GBI-002 — Game Boy Advance, Ultra Rare",
+    "description": "The second Egyptian God, GBI-002: the blue titan with 4000 attack and 4000 defence, the only one of the three with numbers printed in the box. Kaiba's god, as Slifer is Yugi's.",
+    "funFacts": [
+      "The only one of the three Gods with a printed attack and defence — 4000 and 4000",
+      "A BGS 10 Black Label of the Secret Rare sold for $21,100, the highest price traced for any card in this collection",
+      "Called Obelisk the Giant God Soldier in Japanese; the Tormentor name is a dub invention",
+      "Kaiba spends most of the Battle City arc trying to hold all three, and this is the one he keeps"
+    ],
+    "estimatedValue": "Measured on the Ultra Rare: the middle half of ungraded sales falls between $26 and $50, median $35, from 9 sold singles, with the full range running $10 to $110. The Secret Rare runs $132 to $157 raw and about $2,340 in PSA 10, with one BGS 10 Black Label at $21,100.",
+    "rawPriceUsd": "$26 – $50",
+    "sources": [
+      {
+        "label": "Yugipedia — Yu-Gi-Oh! Official Card Game",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Official_Card_Game"
+      }
+    ]
+  },
+  {
+    "franchise": "Yu-Gi-Oh!",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "tcg",
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 9",
+        "price": "$316",
+        "sales": 3
+      },
+      {
+        "grade": "PSA 10",
+        "price": "$1,589",
+        "sales": 4
+      }
+    ],
+    "exampleCert": null,
+    "note": "GBI-001 to GBI-003 are the 2003 English promos packed with Yu-Gi-Oh! The Sacred Cards and Duel Monsters International on Game Boy Advance, and they are what graders catalogue. Japanese promos tied to the Duel Monsters 4 games came earlier, around 2000, but none could be pinned to a set and number from a reachable source, so they may predate this.",
+    "priceBasis": "raw",
+    "id": "ra-2003-gbi",
+    "character": "The Winged Dragon of Ra",
+    "year": 2003,
+    "image": "yg-ra.jpg",
+    "setInfo": "Konami Yu-Gi-Oh! promo GBI-003 — Game Boy Advance, Ultra Rare",
+    "description": "The third Egyptian God, GBI-003: the gold dragon, attack and defence both printed as ???? because they are whatever the three monsters you sacrificed added up to. The card's effect text was famously mistranslated and half-printed for years, so what it actually did depended on which version you owned.",
+    "funFacts": [
+      "Attack and defence are both printed ????, taken from the monsters sacrificed to summon it",
+      "Its summoning text is written in Ancient Egyptian in the manga, which the card never reproduces",
+      "The English versions carried an effect so garbled that Konami had to issue rulings to explain it",
+      "PSA 10s of the Secret Rare have sold between $1,436 and $1,775"
+    ],
+    "estimatedValue": "Measured on the Ultra Rare: the middle half of ungraded sales falls between $15 and $45, median $22, from 6 sold singles, with the full range running $10.50 to $55. The Secret Rare runs $70 to $186 raw, about $316 in PSA 9 and about $1,589 in PSA 10.",
+    "rawPriceUsd": "$15 – $45",
+    "sources": [
+      {
+        "label": "Yugipedia — Yu-Gi-Oh! Official Card Game",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Official_Card_Game"
+      }
+    ]
   }
 ]
