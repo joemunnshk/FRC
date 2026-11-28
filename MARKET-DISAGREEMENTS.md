@@ -150,6 +150,50 @@ created in 1966, so a 1964 series cannot hold her.
 listing with a sticker number attached, and I would rather leave them out than
 guess a number.
 
+## Marvel — a 1967 set nobody here knew about
+
+Fourteen Marvel entries sat on the **1975 Topps Comic Book Heroes** stickers.
+The **1967 Philadelphia Gum Marvel Super Hero Stickers** (55 stickers) are eight
+years earlier, and four entries have moved onto them, each read off a graded
+label:
+
+| Character | Now | Cert |
+|---|---|---|
+| **Human Torch** | #1 "I Must Get That Roof Fixed!" | PSA 158018435 |
+| **The Thing** | #7 "It's Clobberin' Time" | PSA 158018441 |
+| **Sub-Mariner** | #14 "I'm The Only Wash-And-Wear Hero In Town!" | PSA 158018447 |
+| **Doctor Strange** | #24 "All I Get Is Nag, Nag, Nag!" | PSA 156018451 |
+
+Topps reused some of these gags in 1975 — the Thing's "It's Clobberin' Time"
+appears in both sets, eight years apart.
+
+Sellers list **#34** as the Dr. Strange sticker as often as #24. #34 is a
+different gag and ten cards later.
+
+### Still to check in this set
+
+The other ten 1975 Topps entries are characters who could not be in a 1967 set —
+Ghost Rider, Punisher, Luke Cage, Iron Fist, Shang-Chi and the Falcon all debuted
+after 1967, so 1975 stands for them. But **Doctor Doom, Mr. Fantastic, Hawkeye,
+Black Widow and Doctor Octopus all existed by 1967** and may well be in the
+Philadelphia 55. I have not checked them. If they are, those five move too.
+
+The set's checklist is not published anywhere I could find, which is why every
+number above came off a slab rather than a list.
+
+### Marvel characters still with no entry
+
+You asked for eight. **Loki** (1966 Donruss #61) and **the Punisher** (1976 Topps)
+are in. The other six are not, and each needs its own dig:
+
+- **Black Panther** — the earliest I found is a 1979 sticker #100 and a 1980
+  Reyauca (Venezuela) set. Neither is verified, and a 1967 or 1975 appearance may
+  exist.
+- **Silver Surfer** — nothing before the modern Topps sets turned up at all.
+- **Magneto**, **Professor X**, **Storm**, **Nick Fury** — searches returned
+  nothing usable. Storm and the others are probably 1980s (Leaf Secret Wars 1984
+  or Marvel Universe 1987), but I would be guessing.
+
 ## Open — needs a ruling
 
 ### Mickey Mouse — now on a 1931 cigarette card, with two caveats
