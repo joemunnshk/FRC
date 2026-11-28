@@ -110,8 +110,34 @@ const home = shell.replace(/<title>[^<]*<\/title>/, homeHead)
 writeFileSync(join(dist, 'index.html'), home)
 writeFileSync(join(dist, '404.html'), home)
 
+// The method page explains how the collection was built; it is the page that
+// makes the "Still unresolved" notes read as rigour rather than confusion, so
+// it gets a real head of its own too.
+const methodDesc =
+  'How Fictional Rookie Cards decides what counts as a first card, where the prices come from, and what it is still unsure about.'
+const methodHead = [
+  `<title>How this was built — Fictional Rookie Cards</title>`,
+  `<meta name="description" content="${esc(methodDesc)}" />`,
+  `<link rel="canonical" href="${SITE}/method" />`,
+  `<meta property="og:type" content="article" />`,
+  `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
+  `<meta property="og:title" content="How this was built" />`,
+  `<meta property="og:description" content="${esc(methodDesc)}" />`,
+  `<meta property="og:url" content="${SITE}/method" />`,
+  `<meta property="og:image" content="${SITE}/cards/superman-1940-no1.jpg" />`,
+  `<meta name="twitter:card" content="summary_large_image" />`,
+  `<meta name="twitter:title" content="How this was built" />`,
+  `<meta name="twitter:description" content="${esc(methodDesc)}" />`,
+  `<meta name="twitter:image" content="${SITE}/cards/superman-1940-no1.jpg" />`,
+].join('\n    ')
+mkdirSync(join(dist, 'method'), { recursive: true })
+writeFileSync(join(dist, 'method', 'index.html'), shell.replace(/<title>[^<]*<\/title>/, methodHead))
+
 const today = new Date().toISOString().slice(0, 10)
-const urls = [`  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`]
+const urls = [
+  `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
+  `  <url><loc>${SITE}/method</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
+]
   .concat(cards.map((c) => `  <url><loc>${SITE}/cards/${c.id}</loc><lastmod>${today}</lastmod></url>`))
 writeFileSync(join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)

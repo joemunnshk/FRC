@@ -59,7 +59,9 @@ function RootLayout() {
       <Outlet />
       <footer className="site-foot">
         <span>Fictional Rookie Cards {new Date().getFullYear()}</span>
-        <span>The first card, always</span>
+        <Link to="/method" className="foot-link">
+          How this was built
+        </Link>
         <span>{cards.length} indexed</span>
       </footer>
     </>
