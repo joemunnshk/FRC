@@ -3901,24 +3901,30 @@
     "franchise": "The Simpsons",
     "character": "Bart Simpson",
     "year": 1990,
-    "setInfo": "Topps The Simpsons — 88 cards and 22 stickers; shown: sticker #11 'I'm Bart Simpson. Who the Hell Are You?', MGC 9",
-    "description": "The Simpsons had been a half-hour show for barely a year when Topps put out 88 cards and 22 stickers in 1990, and Bart was the reason. Sticker #11 carries the line that got the character banned from T-shirts in American schools that year: 'I'm Bart Simpson. Who the hell are you?'. Matt Groening's signature is printed on the artwork itself, which is unusual for a licensed card of the period.",
+    "setInfo": "Topps The Simpsons sticker #1 'Bartman — Avenger of Evil'",
+    "description": "Bart as Bartman, arms folded in a purple cape and mask over a grey scribble background, captioned ‘Avenger of Evil’ and ‘Watch it, dude.’, with Matt Groening’s signature across the foot. The Simpsons had been a half-hour show for barely a year when Topps put out 88 cards and 22 stickers in 1990, and Bart was the reason. Sticker #11 carries the line that got the character banned from T-shirts in American schools that year: 'I'm Bart Simpson. Who the hell are you?'. Matt Groening's signature is printed on the artwork itself, which is unusual for a licensed card of the period.",
     "funFacts": [
       "The sticker prints the line that got Bart T-shirts banned from schools in 1990",
       "Matt Groening's signature is printed on the art itself",
       "Stickers came one per pack, alongside 88 base cards",
       "The show had only been a half-hour series for about a year when the set appeared"
     ],
-    "estimatedValue": "Flagged: sticker #11 is not Bart's first item in the set - base card #4 precedes it, and even sticker #1 'Bartman' is lower. Raw copies sell at $1 – $5 on recent sold listings. The Bartman sticker #1 is the set's trophy — a PSA 9 has sold at $2,800.",
-    "rawPriceUsd": "$1 – $5",
+    "estimatedValue": "Sticker #1 'Bartman' is what the hobby treats as Bart's rookie: of 168 eBay listings using the word rookie for a Bart card, #1 is the most-cited number, and PSA slabs it as '1990 TOPPS SIMPSONS BARTMAN STICKER #1'. This entry previously named sticker #11. Measured on #1: the middle half of ungraded sales falls between $115 and $200, median $142, from 52 sold singles, with the full range running $53 to $384. A PSA 9 has sold at $2,075.",
+    "rawPriceUsd": "$115 – $200",
     "priceBasis": "raw",
-    "gradedPrices": [],
+    "gradedPrices": [
+      {
+        "grade": "PSA 9",
+        "price": "$2,075",
+        "sales": 1
+      }
+    ],
     "exampleCert": {
-      "grader": "MGC",
-      "grade": "9",
-      "cert": "146996"
+      "grader": "PSA",
+      "grade": "5",
+      "cert": "169798768"
     },
-    "image": "bart.jpg",
+    "image": "bartman-1990-topps-sticker-1.jpg",
     "sources": [
       {
         "label": "Cardboard Connection — 1990 Topps The Simpsons",
