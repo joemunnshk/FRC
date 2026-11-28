@@ -113,6 +113,43 @@ Tweety, #2 is Speedy.
   rotates landscape cards upright to fill the frame; I overrode it for these two
   so they read the right way round. That rule may want revisiting.
 
+## Gonzo — we say #12, the market sells #29
+
+The 1978 Samlarsaker Muppet Show cards print the character's name on the front.
+**#12 reads "12. Gonzo"** and I have two photographs of it. Sellers overwhelmingly
+list **#29** as the Gonzo card, and a PSA 8 of #29 sold at $85. #12 is seventeen
+cards earlier, and a PSA 7 of it is recorded as population 2 with none higher.
+
+Nothing to change unless you want Gonzo on the card the hobby trades.
+
+## Papa Smurf — a 1960s lead I could not stand up
+
+Papa Smurf goes in on **Panini #4 (1982)**, but there is probably something much
+earlier. **Kwatta**, a Belgian chocolate firm, was **the first brand Peyo ever
+licensed the Smurfs to**, and issued a chromo series called *Les 100
+Schtroumpfs*. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign
+to **1964**; Kwatta's Bois-d'Haine factory closed in **1974**. So the series sits
+somewhere in that decade — eighteen-odd years before Panini.
+
+Why it is not in yet:
+
+- **The chromos carry no year.** No published checklist could be found in French,
+  Dutch or English.
+- **They are poster tiles, not character portraits.** The series was collected
+  onto one large picture, so a given chromo may show no identifiable character.
+- **The one seller listing them is unreliable.** Their "#2 Papa Smurf" is a
+  village scene with ordinary Smurfs carrying a ladder — no red-clad Papa Smurf
+  on it. I have the photograph and the card back, which reads *S.A. KWATTA N.V.,
+  Bois d'Haine* and *"Un Schtroumpf pas comme les autres"*, numbered 2.
+
+The set is real, officially licensed and early. If a checklist turns up, Papa
+Smurf, Brainy and Gargamel all move. **Smurfette could not move** — she was
+created in 1966, so a 1964 series cannot hold her.
+
+**Brainy Smurf and Gargamel have no entry yet.** Neither appears in any Panini
+listing with a sticker number attached, and I would rather leave them out than
+guess a number.
+
 ## Open — needs a ruling
 
 ### Mickey Mouse — now on a 1931 cigarette card, with two caveats
