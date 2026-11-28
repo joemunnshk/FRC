@@ -52,7 +52,12 @@ export type Grader = 'PSA' | 'CGC' | 'SGC' | 'BGS' | 'MGC' | 'MVP' | 'GMA' | 'VG
 export interface ExampleCert {
   grader: Grader
   grade: string
-  cert: string
+  /**
+   * The number printed on the label. Optional: a photograph can show the grade
+   * plainly while the cert line is too small to read, and inventing one would
+   * publish a lookup that leads nowhere.
+   */
+  cert?: string
 }
 
 /**

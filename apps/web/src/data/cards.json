@@ -1333,14 +1333,15 @@
     "franchise": "Pac-Man",
     "character": "Pac-Man",
     "year": 1980,
-    "setInfo": "Fleer Pac-Man sticker #1 ‘Waka! Waka! Waka!’ — shown: #37 ‘Here Comes Jaws!/Waka!’, PSA 8",
-    "description": "Pictured is #37 ‘Here Comes Jaws!/Waka!’, another card of this character from the same set; the first is #1. The description below is of the copy photographed. Fleer put Pac-Man on cardboard in 1980, the same year the arcade cabinet arrived, making it one of the earliest video game trading card sets ever produced. The 54-card run pairs stickers with scratch-off rub-off game cards, and packs shipped with three stickers, three rub-offs and a stick of gum. Fleer followed it with Ms. Pac-Man in 1981 and Super Pac-Man in 1982.",
+    "setInfo": "Fleer Pac-Man sticker #1 ‘Waka! Waka! Waka!’ — the no-eyes first printing",
+    "description": "Fleer put Pac-Man on cardboard in 1980, the same year the arcade cabinet arrived, making it one of the earliest video game trading card sets ever produced. Card #1 is the set's own introduction of him: the yellow wedge mid-chomp against black, three pellets ahead of him, ‘WAKA! WAKA! WAKA!’ in the balloon above. The first printing draws him with no eyes at all, the way the arcade screen did — a later run added them, and the no-eyes version is the one collectors chase. The 54-sticker run came with a separate rub-off game series, and packs shipped with three stickers, three rub-offs and a stick of gum.",
     "funFacts": [
       "One of the first trading card sets built around a video game rather than a film or TV show",
+      "The first printing gives him no eyes, exactly as the arcade screen drew him",
       "Packs contained an actual playable element — scratch-off rub-off game cards",
       "Fleer moved fast: cards were on shelves the same year the arcade machine launched"
     ],
-    "estimatedValue": "Pac-Man’s first sticker in the set is #1. The set is also structured differently than this entry said: 54 stickers plus a separate 28-card rub-off series. Measured on this card: the middle half of ungraded sales falls between $130 and $425, median $220, from 32 sold singles, with the full range running $3.25 to $995. A PSA 6 has sold at $150.",
+    "estimatedValue": "Pac-Man’s first sticker in the set is #1. The set is structured as 54 stickers plus a separate 28-card rub-off series. Measured on this card: the middle half of ungraded sales falls between $130 and $425, median $220, from 32 sold singles, with the full range running $3.25 to $995. A PSA 6 has sold at $150.",
     "rawPriceUsd": "$130 – $425",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -1350,11 +1351,7 @@
         "sales": 1
       }
     ],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "8",
-      "cert": "91862917"
-    },
+    "exampleCert": null,
     "image": "pacman.jpg",
     "noCardReason": "",
     "mediaRank": 25,
@@ -3093,15 +3090,15 @@
     "franchise": "The Legend of Zelda",
     "character": "Link",
     "year": 1989,
-    "setInfo": "Topps Nintendo Game Pack #12 ‘Win with Link’ — shown: The Legend of Zelda game tip sticker #32, PSA 8",
-    "description": "Pictured is The Legend of Zelda game tip sticker #32, another card of this character from the same set; the first is #12. The description below is of the copy photographed. Link reached cardboard in the same 1989 Topps Nintendo Game Pack that gave Mario his first Nintendo-branded card. The set covers six NES games across 60 scratch-off cards and 33 tip cards, with ten scratch-offs each for The Legend of Zelda and Zelda II: The Adventure of Link. Topps printed only three characters on the pack wrappers — Mario, Princess Toadstool and Link — so he was a headline name from the start rather than a supporting entry.",
+    "setInfo": "Topps Nintendo Game Pack #12 ‘Win with Link’",
+    "description": "Link reached cardboard in the same 1989 Topps Nintendo Game Pack that gave Mario his first Nintendo-branded card. Card #12, ‘Win with Link’, is his introduction in it: the sprite mid-leap with sword and shield against the set's flat yellow ground, the title stacked beside him in red. The set covers six NES games across 60 scratch-off cards and 33 tip cards, with ten scratch-offs each for The Legend of Zelda and Zelda II: The Adventure of Link. Topps printed only three characters on the pack wrappers — Mario, Princess Toadstool and Link — so he was a headline name from the start rather than a supporting entry.",
     "funFacts": [
       "Shares a debut set with Mario: the 1989 Game Pack covers six NES games at once",
       "One of only three characters Topps put on the wrappers, alongside Mario and Princess Toadstool",
       "The Zelda cards are scratch-offs — you played a small game of Zelda on the card itself",
       "A launch fighter in Super Smash Bros. in 1999, ten years after this sticker"
     ],
-    "estimatedValue": "Link’s lowest-numbered card in the set is #12 ‘Win with Link’; he is also on #17. The sticker photographed here is titled only ‘The Legend of Zelda’, the same title as #5 and #10. Measured on this card: the middle half of ungraded sales falls between $7 and $18, median $9, from 38 sold singles, with the full range running $2.02 to $28. Certified, it runs about $13 in PSA 6 up to about $1,600 in PSA 10.",
+    "estimatedValue": "Link’s lowest-numbered card in the set is #12 ‘Win with Link’; he is also on #17. Measured on this card: the middle half of ungraded sales falls between $7 and $18, median $9, from 38 sold singles, with the full range running $2.02 to $28. Certified, it runs about $13 in PSA 6 up to about $1,600 in PSA 10.",
     "rawPriceUsd": "$7 – $18",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -3128,8 +3125,8 @@
     ],
     "exampleCert": {
       "grader": "PSA",
-      "grade": "8",
-      "cert": "65487135"
+      "grade": "9",
+      "cert": "181800790"
     },
     "image": "link.jpg",
     "sources": [
@@ -3206,23 +3203,19 @@
     "franchise": "Sonic the Hedgehog",
     "character": "Sonic the Hedgehog",
     "year": 1993,
-    "setInfo": "Topps Sonic the Hedgehog sticker #1 — shown: sticker #15 'Dude With A ‘Tude'",
-    "description": "Pictured is sticker #15 'Dude With A ‘Tude', another card of this character from the same set; the first is #1. The description below is of the copy photographed. Sonic launched in 1991 as Sega’s answer to Mario and became the face of the console war almost immediately, but his first trading cards did not arrive until Topps produced a Sonic the Hedgehog set in 1993. It is a small release: 33 base cards built from game screens, 33 stickers, and a six-card foil Prism chase set falling roughly one in every eighteen packs. The sticker titles are pure early-nineties Sega marketing, which is most of their charm now.",
+    "setInfo": "Topps Sonic the Hedgehog sticker #1",
+    "description": "Sonic launched in 1991 as Sega’s answer to Mario and became the face of the console war almost immediately, but his first trading cards did not arrive until Topps produced a Sonic the Hedgehog set in 1993. Sticker #1 opens the sticker run and is the earliest item in the set to show him: Sonic beside a giant red ‘2’ with Tails at his heels, on the orange-and-yellow check the set uses throughout. It is a small release — 33 base cards built from game screens, 33 stickers, and a six-card foil Prism chase set falling roughly one in every eighteen packs.",
     "funFacts": [
       "Two years passed between the game and the cards, by which point Sonic was already Sega’s mascot",
       "Only 33 base cards, small for a franchise of that size",
       "The six-card foil Prism chase set fell about one in every eighteen packs",
       "Not a Nintendo character, but he joined Super Smash Bros. in 2007 — the most famous guest fighter in the series"
     ],
-    "estimatedValue": "The 33 base cards are all badniks - Sonic is on no base card. His lowest item in the set is sticker #1. Measured on this card: the middle half of ungraded sales falls between $25 and $100, median $60, from 5 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $22.39 to $170.",
+    "estimatedValue": "The 33 base cards are all badniks — Sonic is on no base card. His lowest item in the set is sticker #1. Measured on this card: the middle half of ungraded sales falls between $25 and $100, median $60, from 5 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $22.39 to $170.",
     "rawPriceUsd": "$25 – $100",
     "priceBasis": "raw",
     "gradedPrices": [],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "9",
-      "cert": "154526950"
-    },
+    "exampleCert": null,
     "image": "sonic.jpg",
     "sources": [
       {
@@ -3743,11 +3736,11 @@
     "franchise": "Batman",
     "character": "Catwoman",
     "year": 1966,
-    "setInfo": "Topps Batman 'Black Bat' — Catwoman on cards #25–#35; shown: #27 'Sinister Smile'",
-    "description": "Catwoman gets more cards than any other villain in the 1966 Topps Black Bat set — six of the 55, running from #25 'The Cat Woman' to #35 'Cat Woman Defeated'. Card #27, 'Sinister Smile', is the one worth looking at: a full-face portrait in the cowl, painted rather than photographed, owing an obvious debt to Julie Newmar in the television series that had made the set commercially possible.",
+    "setInfo": "Topps Batman 'Black Bat' #25 'The Cat Woman'",
+    "description": "Catwoman gets more cards than any other villain in the 1966 Topps Black Bat set — six of the 55, running from #25 ‘The Cat Woman’ to #35 ‘Cat Woman Defeated’. Card #25 is where she enters it: Batman and Robin in the foreground watching her on a screen, her name on a black plate beneath, painted by Norman Saunders in the same register he had used for Mars Attacks.",
     "funFacts": [
       "Six cards across the set, more than the Joker, the Penguin or the Riddler",
-      "Her run opens at #25 'The Cat Woman' and closes at #35 'Cat Woman Defeated'",
+      "Her run opens at this card and closes at #35 'Cat Woman Defeated'",
       "Painted by Norman Saunders, the artist behind Mars Attacks",
       "Created in 1940 in the same issue of Batman as the Joker"
     ],
@@ -4034,15 +4027,15 @@
     "franchise": "The Simpsons",
     "character": "Homer Simpson",
     "year": 1990,
-    "setInfo": "Topps The Simpsons #5 'No More Television -- For All Eternity!' — shown: #74",
-    "description": "Pictured is #74, another card of this character from the same set; the first is #5. The description below is of the copy photographed. Homer's first cards are in the same 1990 Topps set as Bart's, and card #74 is the one that matters: the strangle, captioned 'Why you little…!!!'. The whole set is designed as though you are looking at an animated television set, frame and dials included, which is why the scene sits inside a screen. In 1990 Homer was still the supporting character in Bart's show; the balance would take a few more years to flip.",
+    "setInfo": "Topps The Simpsons #5 'No More Television -- For All Eternity!'",
+    "description": "Homer's first cards are in the same 1990 Topps set as Bart's. Card #5, ‘No More Television -- For All Eternity!’, is the lowest-numbered card he appears on: the family in front of their set, the whole card framed as an animated television with dials down the side, which is the design the entire run uses. In 1990 Homer was still the supporting character in Bart's show; the balance would take a few more years to flip.",
     "funFacts": [
-      "Card #74 captures the strangle, the running gag that became the character’s signature",
+      "Card #5 is his lowest-numbered appearance in the set that gave the whole family their first cards",
       "Every card in the set is framed as an animated television set, complete with dials",
-      "A second caption on the card reads \"Let's break for a commercial\"",
-      "In 1990 Homer was still the supporting character in what was very much Bart's show"
+      "In 1990 Homer was still the supporting character in what was very much Bart's show",
+      "The set ran to 88 cards and 22 stickers, and Bartman #1 is the card that carried it"
     ],
-    "estimatedValue": "Homer is on #5 and #8; #74 is roughly his seventieth card in the set. Measured on this card: the middle half of ungraded sales falls between $11 and $20, median $15, from 38 sold singles, with the full range running $1.25 to $41.97. A PSA 9 has sold at $400.",
+    "estimatedValue": "Homer is on #5 and #8. Measured on this card: the middle half of ungraded sales falls between $11 and $20, median $15, from 38 sold singles, with the full range running $1.25 to $41.97. A PSA 9 has sold at $400.",
     "rawPriceUsd": "$11 – $20",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -4052,7 +4045,10 @@
         "sales": 3
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8"
+    },
     "image": "homer.jpg",
     "sources": [
       {
@@ -4077,23 +4073,19 @@
     "franchise": "Star Trek",
     "character": "Spock",
     "year": 1967,
-    "setInfo": "Leaf Star Trek #1 'No Time For Escape' — shown: #4 'Come In, Captain Kirk', PSA 6",
-    "description": "Pictured is #4 'Come In, Captain Kirk', another card of this character from the same set; the first is #1. The description below is of the copy photographed. Spock's first card comes from the 1967 Leaf Star Trek set, the 72-card release that was pulled almost immediately over a licensing dispute and only ever properly distributed in Ohio and Illinois. Card #4 is a small joke on the collector: it is captioned 'Come In, Captain Kirk', but the photograph is Leonard Nimoy, communicator in hand, calling him. Leaf captioned the set from the dialogue rather than the subject.",
+    "setInfo": "Leaf Star Trek #1 'No Time For Escape'",
+    "description": "Spock's first card is #1 of the 1967 Leaf Star Trek set, the 72-card release pulled almost immediately over a licensing dispute and only ever properly distributed in Ohio and Illinois. The card opens the set with him: a black-and-white still captioned ‘NO TIME FOR ESCAPE’ along the foot, Nimoy at the left of the frame. Leaf captioned the whole set from the dialogue rather than the subject, which is why the man on the card and the name on the card so often disagree.",
     "funFacts": [
-      "The card is named after Kirk but the man in the photograph is Spock",
-      "Leaf captioned the set from the dialogue, not from who was pictured",
+      "The set's very first card is Spock, not Kirk",
+      "Leaf captioned the set from the dialogue, not from who was pictured — #4 is called 'Come In, Captain Kirk' and shows Spock",
       "The set was recalled over licensing and reached shops only in Ohio and Illinois",
       "That recall is why a 72-card set from a franchise this size is genuinely scarce"
     ],
-    "estimatedValue": "#1 shows Spock, so #4 is not his lowest card in the set. Measured on this card: the middle half of ungraded sales falls between $10 and $20, median $10, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $9.99 to $29.99.",
+    "estimatedValue": "Spock is on #1, the set's first card. Measured on this card: the middle half of ungraded sales falls between $10 and $20, median $10, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $9.99 to $29.99.",
     "rawPriceUsd": "$10 – $20",
     "priceBasis": "raw",
     "gradedPrices": [],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "6",
-      "cert": "54029716"
-    },
+    "exampleCert": null,
     "image": "spock.jpg",
     "sources": [
       {
@@ -4122,15 +4114,15 @@
     "franchise": "Sonic the Hedgehog",
     "character": "Doctor Robotnik",
     "year": 1993,
-    "setInfo": "Topps Sonic the Hedgehog sticker #2 — shown: sticker #18",
-    "description": "Pictured is sticker #18, another card of this character from the same set; the first is #2. The description below is of the copy photographed. Robotnik reaches cardboard in the same 1993 Topps set as Sonic, two years after the first game. Sticker #18 puts the pair together and names him outright: Sonic spinning in a ball on the left, Robotnik recoiling on the right, moustache first. He is called Doctor Robotnik throughout the Western releases of this era; Sega's Japanese material had always called him Doctor Eggman, and the two names were only formally reconciled years later.",
+    "setInfo": "Topps Sonic the Hedgehog ‘Flick It’ sticker #18 ‘Beat Robotnik’",
+    "description": "Robotnik reaches cardboard in the same 1993 Topps set as Sonic, two years after the first game. Sticker #18 puts the pair together and names him outright: Sonic spinning in a ball on the left, Robotnik recoiling on the right, moustache first. He is called Doctor Robotnik throughout the Western releases of this era; Sega's Japanese material had always called him Doctor Eggman, and the two names were only formally reconciled years later.",
     "funFacts": [
       "Called Robotnik in the West and Eggman in Japan — the same character under two names for years",
       "Shares his first set with Sonic, two years after the first game",
       "The 1993 Topps set is only 33 base cards and 33 stickers",
       "Sega gave him the moustache-first silhouette so he would read instantly at Mega Drive resolution"
     ],
-    "estimatedValue": "Robotnik appears on stickers #2 and #3, well before the #18 this entry used to name. The previous figure ($3 – $60+) was for sticker #18 and has been withdrawn; this card needs its own comps. The photograph still shows sticker #18. No card-level price is published here because none exists: the 1993 Topps Sonic market on eBay is almost entirely sealed product, complete sets and ‘you pick’ lots, and sellers rarely cite a card number. Measuring the set instead would reproduce exactly the error this database has spent its corrections undoing.",
+    "estimatedValue": "Sticker #18 ‘Beat Robotnik’ is the lowest sticker in the set that has been seen to show him; sticker #2 is ‘Sonic Sneakers!’, a picture of shoes, and #3 to #17 could not be checked. The earlier figure ($3 – $60+) rested on the set rather than the card and has been withdrawn. No card-level price is published here: the 1993 Topps Sonic market on eBay is almost entirely sealed product, complete sets and ‘you pick’ lots, and sellers rarely cite a sticker number. Measuring the set instead would reproduce exactly the error this database has spent its corrections undoing.",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "gradedPrices": [],
@@ -4146,7 +4138,7 @@
         "url": "https://en.wikipedia.org/wiki/Doctor_Eggman"
       }
     ],
-    "note": ""
+    "note": "The entry previously named sticker #2, which is 'Sonic Sneakers!' — a picture of shoes. #18 is the lowest sticker in the set that has been seen to show Robotnik; stickers between #3 and #17 could not be checked, so a lower one may exist."
   },
   {
     "noCardReason": "",
@@ -4362,15 +4354,15 @@
     "franchise": "E.T. the Extra-Terrestrial",
     "character": "E.T.",
     "year": 1982,
-    "setInfo": "Topps E.T. the Extra-Terrestrial #3 — shown: sticker #11, PSA 9",
-    "description": "Pictured is sticker #11, another card of this character from the same set; the first is #3. The description below is of the copy photographed. Topps put out 87 cards and 12 stickers for E.T. in 1982, the year the film became the highest-grossing ever made. Sticker #11 is a plain portrait of the creature against a flat yellow field, and it is one of the three short prints in the sticker run — #10, #11 and #12 turn up markedly less often than the other nine. The set also preserves something the film does not: two cards show a school sequence cut from the final edit, and the arm holding Elliott belongs to Harrison Ford.",
+    "setInfo": "Topps E.T. the Extra-Terrestrial #3 'Stranded!'",
+    "description": "Topps put out 87 cards and 12 stickers for E.T. in 1982, the year the film became the highest-grossing ever made. Card #3, ‘Stranded!’, is the earliest card in the base run confirmed to show him: the creature alone among the Californian scrub in the blue starfield border the set uses throughout. The set also preserves something the film does not — two cards show a school sequence cut from the final edit, and the arm holding Elliott belongs to Harrison Ford.",
     "funFacts": [
-      "Sticker #11 is one of three short prints in the twelve-sticker run",
+      "Card #3 is the earliest base card confirmed to show E.T. himself",
       "Two cards preserve a scene cut from the film — the arm belongs to Harrison Ford",
       "Packs held ten cards, one sticker and a stick of gum",
       "Printed the year E.T. became the highest-grossing film ever made"
     ],
-    "estimatedValue": "The sticker photographed here is a crop of card #68, from a separate twelve-sticker run. The 87-card base run starts at #1, and #3 is a source-confirmed E.T. image; whether #1 or #2 show him is unresolved. Measured on this card: the middle half of ungraded sales falls between $2 and $3, median $2.50, from 15 sold singles, with the full range running $1.09 to $15. Certified, it runs about $16 in PSA 6 up to about $180 in PSA 9.",
+    "estimatedValue": "The 87-card base run starts at #1, and #3 is a source-confirmed E.T. image; whether #1 or #2 show him is unresolved. Measured on this card: the middle half of ungraded sales falls between $2 and $3, median $2.50, from 15 sold singles, with the full range running $1.09 to $15. Certified, it runs about $16 in PSA 6 up to about $180 in PSA 9.",
     "rawPriceUsd": "$2 – $3",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -4385,11 +4377,7 @@
         "sales": 1
       }
     ],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "9",
-      "cert": "121783656"
-    },
+    "exampleCert": null,
     "image": "et.jpg",
     "sources": [
       {
@@ -4418,8 +4406,8 @@
     "franchise": "Alien",
     "character": "Ellen Ripley",
     "year": 1979,
-    "setInfo": "Topps Alien #9 'Warrant Officer Ripley' — shown: #81",
-    "description": "Pictured is #81, another card of this character from the same set; the first is #9. The description below is of the copy photographed. Topps issued 84 cards and 22 stickers for Alien in 1979, an unusually grim licence for a company whose business was children's gum. Card #81 is Ripley in the compression suit at the end of the film, and it is one of the earliest cards of a woman as an action lead rather than a love interest — Sigourney Weaver was largely unknown when it was printed, and the part had been written without a fixed gender.",
+    "setInfo": "Topps Alien #9 'Warrant Officer Ripley'",
+    "description": "Topps issued 84 cards and 22 stickers for Alien in 1979, an unusually grim licence for a company whose business was children's gum. Card #9, ‘Warrant Officer Ripley’, is her introduction in the set: a portrait of Sigourney Weaver in the Nostromo's jacket, the ALIEN logo above her and her rank lettered in yellow below. It is one of the earliest cards of a woman as an action lead rather than a love interest — Weaver was largely unknown when it was printed, and the part had been written without a fixed gender.",
     "funFacts": [
       "One of the earliest trading cards of a woman as the action lead of a film",
       "Topps sold a hard R-rated horror licence in packs of bubble gum",
@@ -4441,7 +4429,11 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "6",
+      "cert": "175727443"
+    },
     "image": "ripley.jpg",
     "sources": [
       {
@@ -4518,15 +4510,15 @@
     "franchise": "A Nightmare on Elm Street",
     "character": "Freddy Krueger",
     "year": 1988,
-    "setInfo": "Topps Fright Flicks #1 'Title Card - Freddy Kreuger' — shown: sticker #5 'Do The Freddy'",
-    "description": "Pictured is sticker #5 'Do The Freddy', another card of this character from the same set; the first is #1. The description below is of the copy photographed. Fright Flicks is one of the odder things Topps ever sold to children: 90 cards of gore drawn from fifteen horror films, gum included. Freddy dominates it — the checklist leans heavily on the first three Nightmare on Elm Street films, and card #1 of the set introduces him. Sticker #5 is die-cut to his outline and captioned 'Do The Freddy', which is roughly the moment the character stopped being frightening and became a merchandising line.",
+    "setInfo": "Topps Fright Flicks #1 'Title Card - Freddy Kreuger'",
+    "description": "Fright Flicks is one of the odder things Topps ever sold to children: 90 cards of gore drawn from fifteen horror films, gum included. Freddy dominates it, and card #1 — the set's own title card — is him: the burnt face under the brown fedora, the FRIGHT FLICKS logo across the bottom above the line ‘90 CARDS • 11 STICKERS’. The checklist leans heavily on the first three Nightmare on Elm Street films, so he is both the set's first card and its most frequent subject.",
     "funFacts": [
-      "Card #1 of the whole set introduces Freddy, ahead of every other monster in it",
+      "Card #1 of the whole set is Freddy, ahead of every other monster in it",
       "The set draws on fifteen films, including Alien, Predator, Poltergeist and Ghostbusters",
-      "The sticker is captioned 'Do The Freddy' — the point where the character turned into merchandise",
-      "Four years after the first film, and sold with bubble gum despite the source material"
+      "Four years after the first film, and sold with bubble gum despite the source material",
+      "The title card doubles as the set's advertisement: it prints the checklist count on its own front"
     ],
-    "estimatedValue": "Base card #1 is the title card and precedes the sticker, as the entry's own text conceded. Measured on this card: the middle half of ungraded sales falls between $9 and $15, median $10, from 14 sold singles, with the full range running $4.95 to $18. A PSA 8 has sold at $180.",
+    "estimatedValue": "Card #1 is the set's title card and precedes the stickers. Measured on this card: the middle half of ungraded sales falls between $9 and $15, median $10, from 14 sold singles, with the full range running $4.95 to $18. A PSA 8 has sold at $180.",
     "rawPriceUsd": "$9 – $15",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -4641,10 +4633,10 @@
     "franchise": "Rocky",
     "character": "Rocky Balboa",
     "year": 1979,
-    "setInfo": "Topps Rocky II #1 ‘Meet \"Rocky\"’ — shown: #35 'Feelin' Strong Now!'",
-    "description": "Pictured is #35 'Feelin' Strong Now!', another card of this character from the same set; the first is #1. The description below is of the copy photographed. Rocky's cards arrive with Topps' Rocky II set in 1979, three years after the first film had already won Best Picture. Card #35 is the training montage in a single frame: grey sweatsuit, red headband, fists up. The caption 'Feelin' Strong Now!' is lifted straight from the lyric of 'Gonna Fly Now', which is about as economical as movie-card writing gets.",
+    "setInfo": "Topps Rocky II #1 ‘Meet \"Rocky\"’",
+    "description": "Rocky's cards arrive with Topps' Rocky II set in 1979, three years after the first film had already won Best Picture. Card #1, ‘Meet \"Rocky\"’, opens the set and introduces him: Stallone in the brown fedora and leather jacket, the ROCKY II logo above him in red, his name on a badge at the foot of the card. The copyright line is United Artists, not Topps alone.",
     "funFacts": [
-      "The caption quotes 'Gonna Fly Now', the training montage theme",
+      "Card #1 opens the set, so the character's first card is also the set's first card",
       "Three years after the first film, which had already won Best Picture",
       "Sylvester Stallone wrote the original screenplay in a matter of days",
       "The copyright line on the card is United Artists, not Topps alone"
@@ -4669,7 +4661,10 @@
         "sales": 2
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8"
+    },
     "image": "rocky.jpg",
     "noCardReason": "",
     "mediaRank": null,
@@ -4982,13 +4977,13 @@
     "franchise": "Harry Potter",
     "character": "Hermione Granger",
     "year": 2001,
-    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #9 ‘Hermione Granger’ (Premium Holo) — shown: #10, the Premium Foil twin",
-    "description": "Pictured is #10, the Premium Foil twin, another card of this character from the same set; the first is #9. The description below is of the copy photographed. Card #10 of the base set, painted by Kevin McCann. The flavour text is Rowling’s first description of her — \"a bossy sort of voice, lots of bushy brown hair and rather large front teeth\" — and the card’s power lets you play two Lessons at once, which is about right.",
+    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #9 ‘Hermione Granger’ (Premium Holo)",
+    "description": "Card #9 of the Wizards of the Coast base set, the Premium Holo of the pair she has at #9 and #10. The flavour text is Rowling’s first description of her — \"a bossy sort of voice, lots of bushy brown hair and rather large front teeth\" — and the card’s power lets you play two Lessons at once, which is about right.",
     "funFacts": [
       "The TCG shipped in August 2001, three months before the first film, so the earliest Hermione card shows a painted illustration rather than Emma Watson.",
       "Rowling has said Hermione is heavily based on herself at eleven — insecure and driven, with a fear of failure out of proportion to any real risk of it."
     ],
-    "estimatedValue": "Hermione has two adjacent premium cards, #9 Holo and #10 Foil; the entry named the higher of the pair. Measured on this card: the middle half of ungraded sales falls between $80 and $110, median $90, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $57 to $150. Certified, it runs about $600 in PSA 8 up to about $1,750 in PSA 9.",
+    "estimatedValue": "Hermione has two adjacent premium cards, #9 Holo and #10 Foil; #9 is the lower of the pair. Measured on this card: the middle half of ungraded sales falls between $80 and $110, median $90, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $57 to $150. Certified, it runs about $600 in PSA 8 up to about $1,750 in PSA 9.",
     "rawPriceUsd": "$80 – $110",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -5110,13 +5105,13 @@
     "franchise": "Toy Story",
     "character": "Buzz Lightyear",
     "year": 1995,
-    "setInfo": "SkyBox Toy Story #5 'The Arrival of Buzz Lightyear.' — shown: #32, PSA 9",
-    "description": "Pictured is #32, another card of this character from the same set; the first is #5. The description below is of the copy photographed. Card #32 from the 90-card SkyBox base set, the same set that holds Woody’s first card. Buzz stands hands-on-hips in Andy’s room, still entirely convinced he is a real Space Ranger.",
+    "setInfo": "SkyBox Toy Story #5 'The Arrival of Buzz Lightyear.'",
+    "description": "Card #5 of the 90-card SkyBox base set — ‘The Arrival of Buzz Lightyear.’ — is the first card in the set to show him, and it shows him from the floor: the boots and the green-and-white legs filling the frame, Woody staring up past them. The same set holds Woody's first card.",
     "funFacts": [
       "Buzz was called Lunar Larry through most of development; the final name honours astronaut Buzz Aldrin, who has since been photographed holding the toy.",
       "Tim Allen got the part after Billy Crystal turned it down — a decision Crystal has called the biggest mistake of his career."
     ],
-    "estimatedValue": "Buzz's lowest-numbered card is #5; he is also on #6, #11, #19, #22 and #29 before #32. A 1995 promo (P1–P4/S1) may predate the base set and is unresolved. Measured on this card: the middle half of ungraded sales falls between $1 and $2, median $1.50, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running Under $1 to $2.50. Certified, it runs about $14 in PSA 7 up to about $30 in PSA 9.",
+    "estimatedValue": "Buzz's lowest-numbered card is #5; he is also on #6, #11, #19, #22 and #29. A 1995 promo (P1–P4/S1) may predate the base set and is unresolved. Measured on this card: the middle half of ungraded sales falls between $1 and $2, median $1.50, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running Under $1 to $2.50. Certified, it runs about $14 in PSA 7 up to about $30 in PSA 9.",
     "rawPriceUsd": "$1 – $2",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -5133,8 +5128,8 @@
     ],
     "exampleCert": {
       "grader": "PSA",
-      "grade": "9",
-      "cert": "130256010"
+      "grade": "8",
+      "cert": "171054678"
     },
     "image": "buzz.jpg",
     "noCardReason": "",
@@ -5417,13 +5412,13 @@
     "franchise": "Aladdin",
     "character": "Genie",
     "year": 1993,
-    "setInfo": "SkyBox Disney's Aladdin #6 'Genie' — shown: #43 'Genie of the Lamp'",
-    "description": "Pictured is #43 'Genie of the Lamp', another card of this character from the same set; the first is #6. The description below is of the copy photographed. The Genie unfurling out of the lamp in the Cave of Wonders, conjuring the ALADDIN marquee in lights while Aladdin, Abu and the carpet watch from the rocks below.",
+    "setInfo": "SkyBox Disney's Aladdin #6 'Genie'",
+    "description": "SkyBox's 1993 Aladdin set opens with a title card and then a run of character portraits at #2–#10, and Genie is #6: the character alone on a flat gold field, his lamp small at the foot of the frame and his name in red beneath it. It is the set's portrait design rather than a scene from the film, and it is the earliest card in the set to be about him.",
     "funFacts": [
       "Robin Williams recorded roughly sixteen hours of improvisation for the part; animator Eric Goldberg built the Genie’s shape-shifting around whatever Williams happened to become mid-take.",
       "Williams took scale — about $75,000 — on condition Disney not use the Genie to sell merchandise. The studio did anyway, and he refused to return for the direct-to-video sequel."
     ],
-    "estimatedValue": "The set opens with a Title Card at #1 and a character-portrait run at #2-#10; Genie is #6. #43 is a later scene card. Measured on this card: the middle half of ungraded sales falls between $2 and $3, median $2, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $1.23 to $4.98. Certified, it runs about $55 in PSA 9 up to about $1,900 in PSA 10.",
+    "estimatedValue": "The set opens with a Title Card at #1 and a character-portrait run at #2–#10; Genie is #6. Measured on this card: the middle half of ungraded sales falls between $2 and $3, median $2, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $1.23 to $4.98. Certified, it runs about $55 in PSA 9 up to about $1,900 in PSA 10.",
     "rawPriceUsd": "$2 – $3",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -5572,13 +5567,13 @@
     "franchise": "Shrek",
     "character": "Princess Fiona",
     "year": 2001,
-    "setInfo": "Dart FlipCards Shrek #4 'Princess Fiona' — shown: #15 'Bachelorette Number Three'",
-    "description": "Pictured is #15 'Bachelorette Number Three', another card of this character from the same set; the first is #4. The description below is of the copy photographed. Card #15, framing Fiona inside the Magic Mirror’s gilt oval as she waits at the tower window — the film’s parody of a princess portrait, used as the card design itself.",
+    "setInfo": "Dart FlipCards Shrek #4 'Princess Fiona'",
+    "description": "Card #4 of Dart FlipCards' 2001 Shrek set, in the short run of character cards that opens it: Fiona in her gold crown, lit warm against the dark of the keep, the SHREK logo across the lower right. The set runs to 72 base cards, most of them film stills; the first handful are the characters themselves.",
     "funFacts": [
       "Janeane Garofalo was originally cast as Fiona and recorded for about a year before being replaced by Cameron Diaz; she has said nobody ever explained why.",
       "The animators had to rebuild Fiona’s hair simulation from scratch after the first version made it behave like a solid helmet in every shot."
     ],
-    "estimatedValue": "Fiona is #4. #15 is the Magic Mirror card - which is what the entry's own description described. Measured on this card: the middle half of ungraded sales falls between $10 and $10, median $10, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $9 to $10.",
+    "estimatedValue": "Fiona is #4. Measured on this card: the middle half of ungraded sales falls between $10 and $10, median $10, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $9 to $10.",
     "rawPriceUsd": "$10",
     "priceBasis": "raw",
     "gradedPrices": [],
@@ -6044,17 +6039,20 @@
     "franchise": "Sailor Moon",
     "character": "Usagi Tsukino",
     "year": 1992,
-    "setInfo": "Bandai Sailor Moon Carddass set 1 #1 'Sailor Moon' (prism) — shown: #22 'Exchange Diary'",
-    "description": "Pictured is #22 'Exchange Diary', another card of this character from the same set; the first is #1. The description below is of the copy photographed. Card #22 from the first Sailor Moon Carddass series, released the same year the anime began. Usagi is in her Juban school uniform rather than the sailor fuku, being handed a diary by classmate Umino, with a glitter-foil shoe printed beside the logo.",
+    "setInfo": "Bandai Sailor Moon Carddass set 1 #1 'Sailor Moon' (prism)",
+    "description": "Card #1 of the first Sailor Moon Carddass series, released the same year the anime began — a prism card, and the card that opens the set. Usagi sits in her Juban school uniform against the foil's diamond pattern, the series logo printed small at the top.",
     "funFacts": [
       "Naoko Takeuchi drew the manga and the anime ran simultaneously from 1992, so early merchandise like this had to be designed before most of the story existed.",
       "The Carddass vending machines these came from dispensed one card for ¥20 — the same machines Bandai used for Dragon Ball, which is why the card stock and size match Goku’s."
     ],
-    "estimatedValue": "Usagi is #1, a prism card; #22 is one of a dozen later cards showing her. The previous figure ($10 – $40) was for #22 'Exchange Diary' and has been withdrawn rather than carried over to a card it was never a price for; this card needs its own comps. The photograph still shows #22 'Exchange Diary', so the certification below belongs to that copy.",
+    "estimatedValue": "Usagi is #1, a prism card and the first in the series. The earlier figure ($10 – $40) was measured on #22 ‘Exchange Diary’ and has been withdrawn rather than carried over to a card it was never a price for. No card-level figure is published for #1 yet: sellers of this set rarely cite a card number, and a price for the wrong card is worse than none.",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "gradedPrices": [],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "1"
+    },
     "image": "sailormoon.jpg",
     "noCardReason": "",
     "mediaRank": null,
@@ -6123,14 +6121,14 @@
     "franchise": "Aladdin",
     "character": "Princess Jasmine",
     "year": 1993,
-    "setInfo": "SkyBox Disney's Aladdin #3 'Jasmine' — shown: #69 'Jasmine Plays for Time'",
+    "setInfo": "SkyBox Disney's Aladdin #3 'Jasmine'",
     "image": "jasmine.jpg",
-    "description": "Pictured is #69 'Jasmine Plays for Time', another card of this character from the same set; the first is #3. The description below is of the copy photographed. Jasmine lit red in Jafar’s throne room, buying Aladdin the seconds he needs while Jafar looms in silhouette across the left of the frame — one of the few cards in the set where the composition does real work.",
+    "description": "Jasmine is #3, third in the portrait run that opens SkyBox's 1993 Aladdin set: the character alone on flat gold, the lamp motif above her shoulder, her name in red at the foot of the card. The scene cards that make up the rest of the set come later; this is the one that introduces her.",
     "funFacts": [
       "Jasmine was the first Disney princess who is not European, and the first whose film is named after someone else.",
       "Linda Larkin was told repeatedly during recording that her speaking voice was too high; she kept the part, but Lea Salonga sings all of Jasmine’s songs."
     ],
-    "estimatedValue": "Jasmine is #3 in the set's opening portrait run. #69 is a late scene card. Measured on this card: the middle half of ungraded sales falls between $2.50 and $4, median $3.50, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $1.49 to $4.99. A PSA 9 has sold at $50.",
+    "estimatedValue": "Jasmine is #3 in the set's opening portrait run. Measured on this card: the middle half of ungraded sales falls between $2.50 and $4, median $3.50, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $1.49 to $4.99. A PSA 9 has sold at $50.",
     "rawPriceUsd": "$2.50 – $4",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -7346,14 +7344,15 @@
     "franchise": "The Lion King",
     "character": "Rafiki",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #5 'Rafiki Lifts Simba for All to See' — shown: #72",
-    "description": "Pictured is #72, another card of this character from the same set; the first is #5. The description below is of the copy photographed. SkyBox's 1994 Lion King set runs mostly on film stills captioned with plot beats, but breaks partway through for a run of named character cards — a portrait with the character's name on a torn-parchment plate, in the film's own lettering. Rafiki is card 72, in close-up, the blue-and-red face filling the frame. Robert Guillaume played him, and the animators built the character as a mandrill despite everyone in the film calling him a baboon.",
+    "setInfo": "SkyBox The Lion King Series 1 #5 'Rafiki Lifts Simba for All to See'",
+    "description": "SkyBox's 1994 Lion King set runs mostly on film stills captioned with plot beats. Card #5, ‘Rafiki lifts Simba for all to see’, is the presentation on Pride Rock and the earliest card in the set to show him — the mandrill holding the cub above the gorge in the film's opening sequence. Robert Guillaume played him, and the animators built the character as a mandrill despite everyone in the film calling him a baboon.",
     "funFacts": [
-      "Card 72 in the named run, between Zazu and Timon",
+      "Card #5 is the presentation scene, and the lowest-numbered card in the set to show him",
+      "The set breaks partway through for a run of named character portraits; his is #72",
       "He is drawn as a mandrill, not the baboon the script calls him",
       "His name is simply the Swahili word for \"friend\""
     ],
-    "estimatedValue": "Rafiki's first card is #5, the presentation scene. The previous figure ($1 – $8) was for #72 and has been withdrawn rather than carried over to a card it was never a price for; this card needs its own comps. The photograph still shows #72, so the certification below belongs to that copy. No card-level price is published here because none exists: the 1994 SkyBox Lion King market on eBay is almost entirely sealed product, complete sets and ‘you pick’ lots, and sellers rarely cite a card number. Measuring the set instead would reproduce exactly the error this database has spent its corrections undoing.",
+    "estimatedValue": "Rafiki's first card is #5, the presentation scene. The earlier figure ($1 – $8) was measured on #72 and has been withdrawn rather than carried over to a card it was never a price for. No card-level price is published here because none exists: the 1994 SkyBox Lion King market on eBay is almost entirely sealed product, complete sets and ‘you pick’ lots, and sellers rarely cite a card number. Measuring the set instead would reproduce exactly the error this database has spent its corrections undoing.",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "gradedPrices": [],
@@ -8161,10 +8160,11 @@
     "franchise": "Sonic the Hedgehog",
     "character": "Tails",
     "year": 1993,
-    "setInfo": "Topps Sonic the Hedgehog sticker #1 ‘Sonic / Tails’ — shown: sticker #11",
-    "description": "Pictured is sticker #11, another card of this character from the same set; the first is #1. The description below is of the copy photographed. Topps put out its Sonic set in 1993, 33 cards and 33 stickers, the same release that holds Sonic's own first card. Tails gets sticker 11, drawn spinning his two tails like rotors under a banner reading TOTALLY TAILS!, on the orange-and-yellow check the set uses throughout.",
+    "setInfo": "Topps Sonic the Hedgehog sticker #1 ‘Sonic / Tails’",
+    "description": "Topps put out its Sonic set in 1993, 33 cards and 33 stickers, the same release that holds Sonic's own first card. Tails is on sticker #1 alongside him — the two of them flanking a giant red ‘2’ on the set's orange-and-yellow check — which makes one sticker the first card for both characters. He had only existed since Sonic 2 in late 1992, so the card follows within months of his creation.",
     "funFacts": [
-      "Sticker 11 of 33, printed © 1993 SEGA and The Topps Company",
+      "Sticker 1 of 33, printed © 1993 SEGA and The Topps Company",
+      "Sonic and Tails share this card, so it is the first card for both of them",
       "His real name is Miles Prower — a pun on \"miles per hour\" — with Tails as the nickname",
       "He had only existed since Sonic 2 in late 1992, so the card follows within months"
     ],
@@ -9130,22 +9130,19 @@
     "franchise": "Disney",
     "character": "Minnie Mouse",
     "year": 1935,
-    "setInfo": "Gum, Inc. Mickey Mouse (R89) #7 — the first card to name Minnie — shown: #38 ‘Look! Mickey’s in a Row with Minnie!’, PSA 3",
-    "description": "Pictured is #38 ‘Look! Mickey’s in a Row with Minnie!’, another card of this character from the same set; the first is #7. The description below is of the copy photographed. The same 96-card Philadelphia set that holds Mickey at #75. Gum, Inc. issued it in two series of 48 across 1935, two and a half by three and an eighth inches, each back carrying a pun and pointing to the answer on the previous card. Minnie turns up repeatedly through the run; on #38 she sits under a red parasol while Mickey rows.",
+    "setInfo": "Gum, Inc. Mickey Mouse (R89) #7 ‘Bad Stew Mickey! / Stew Bad Minnie!’ — the first card to name Minnie",
+    "description": "The same 96-card Philadelphia set that holds Mickey at #75. Gum, Inc. issued it in two series of 48 across 1935, two and a half by three and an eighth inches, each back carrying a pun and pointing to the answer on the previous card. Card #7 is the first to name Minnie outright: Mickey at the stove on the left under ‘BAD STEW MICKEY!’, Minnie on the right under ‘STEW BAD MINNIE!’, with the header MICKEY MOUSE—CARD NO. 7 running across the top.",
     "funFacts": [
+      "Card #7 prints her name on its own front — ‘STEW BAD MINNIE!’ — which is what makes it the first to name her",
       "Gum, Inc. sold two companion albums, one per series, for mounting the cards",
       "O-Pee-Chee issued the Canadian counterpart (V303) the same year with identical pictures, descriptions and numbers — the only tell is the printing location on the back",
       "Which card first pictures her has never been settled: she also appears on #67, and other accounts put her on #74 \"Golf\" and #81 \"Hockey\", which would make that one a vintage hockey card"
     ],
-    "estimatedValue": "Card #7 names Minnie, so #38 is not her lowest. Whether #5 shows her earlier is unresolved. Measured on this card: the middle half of ungraded sales falls between $160 and $170, median $170, from 2 sold singles, with the full range running $159 to $175.",
+    "estimatedValue": "Card #7 is the first to name Minnie. Whether #5 pictures her earlier is unresolved. Measured on this card: the middle half of ungraded sales falls between $160 and $170, median $170, from 2 sold singles, with the full range running $159 to $175.",
     "rawPriceUsd": "$160 – $170",
     "priceBasis": "raw",
     "gradedPrices": [],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "3",
-      "cert": "12509337"
-    },
+    "exampleCert": null,
     "image": "minnie-mouse.jpg",
     "noCardReason": "",
     "mediaRank": null,
@@ -9587,14 +9584,15 @@
     "franchise": "Masters of the Universe",
     "character": "He-Man",
     "year": 1984,
-    "setInfo": "Topps Masters of the Universe #1 'Welcome to Eternia!' — shown: sticker #19",
-    "description": "Pictured is sticker #19, another card of this character from the same set; the first is #1. The description below is of the copy photographed. The toy line began in 1982 and Filmation's cartoon entered US syndication in September 1983, but Topps' 88-card set with its 21 peel-off stickers is the first firmly dated US card issue. The base cards tell the story in comic panels and are mostly scenery — #3 is Snake Mountain, #25 is Skeletor monologuing — so the stickers are where the characters themselves appear. Number 19 puts He-Man on Battle Cat with the sword up.",
+    "setInfo": "Topps Masters of the Universe #1 'Welcome to Eternia!'",
+    "description": "The toy line began in 1982 and Filmation's cartoon entered US syndication in September 1983, but Topps' 88-card set with its 21 peel-off stickers is the first firmly dated US card issue. Card #1, ‘Welcome to Eternia!’, opens it with He-Man alone: a full-figure portrait, sword raised, on the set's red banner frame with ‘A TOPPS PICTURE CARD SERIES’ and the checklist count printed beneath him.",
     "funFacts": [
+      "Card #1 opens the set with He-Man alone, ahead of every other Eternia character",
       "Panini issued a 216-sticker Masters of the Universe album in Europe credited 1983, a year earlier — but every \"1983\" traces back to the same printed copyright line, and the cartoon did not reach Italian television until 1984, so the shelf date is genuinely disputed",
       "Topps shipped the set in four different wrappers: He-Man, Skeletor, Orko and Teela",
-      "Sticker #19 exists with both blue- and red-bordered puzzle backs"
+      "The card prints its own checklist on the front: 88 cards, 21 stickers"
     ],
-    "estimatedValue": "He-Man is on base card #1, a full-figure portrait, far below the sticker this entry named. The premise that the base cards are mostly scenery does not hold. Measured on this card: the middle half of ungraded sales falls between $12 and $60, median $18, from 8 sold singles, with the full range running $3 to $149.99. Certified, it runs about $100 in PSA 8 up to about $500 in PSA 9.",
+    "estimatedValue": "He-Man is on base card #1, a full-figure portrait. Measured on this card: the middle half of ungraded sales falls between $12 and $60, median $18, from 8 sold singles, with the full range running $3 to $149.99. Certified, it runs about $100 in PSA 8 up to about $500 in PSA 9.",
     "rawPriceUsd": "$12 – $60",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -9758,21 +9756,21 @@
     "franchise": "The Addams Family",
     "character": "Gomez Addams",
     "year": 1964,
-    "setInfo": "Donruss The Addams Family #1 'Gomez' — shown: #17 'Got Any Ghostly Numbers?' (Canadian)",
-    "description": "Pictured is #17 'Got Any Ghostly Numbers?' (Canadian), another card of this character from the same set; the first is #1. The description below is of the copy photographed. Charles Addams had been drawing the family in The New Yorker since 1938, but they had no names until ABC's series arrived in September 1964. Donruss carded it the same year: 66 black-and-white photo cards with red captions. Gomez has his own title card at #1; this one puts John Astin in the pinstripe suit on the Addams porch, grinning at a bookie.",
+    "setInfo": "Donruss The Addams Family #1 'Gomez'",
+    "description": "Charles Addams had been drawing the family in The New Yorker since 1938, but they had no names until ABC's series arrived in September 1964. Donruss carded it the same year: 66 black-and-white photo cards with red captions. Gomez takes the title card at #1 — John Astin in the pinstripe suit, shot full length against the house, with ‘GOMEZ’ in red beneath him and the set's instructions to collect all 66 and tile the backs into one portrait.",
     "funFacts": [
+      "Card #1 is Gomez's own title card, the first card in the set",
       "All 66 backs tile into one giant family portrait, six cards wide and eleven high, so a complete set can only ever be displayed one side at a time",
       "A decade before the 1974 Wonder Bread Hanna-Barbera cards that gave this database Scooby-Doo, and from a set nobody thinks of as a horror issue",
       "Only four characters get title cards outright — Gomez at #1, Fester at #19, Thing at #36 and Morticia at #44. Wednesday gets none"
     ],
-    "estimatedValue": "Gomez is #1 - a number the entry's own text already named. Measured on this card: the middle half of ungraded sales falls between $25 and $30, median $25, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $22.99 to $42.09.",
+    "estimatedValue": "Gomez is #1, the set's own first card. Measured on this card: the middle half of ungraded sales falls between $25 and $30, median $25, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $22.99 to $42.09.",
     "rawPriceUsd": "$25 – $30",
     "priceBasis": "raw",
     "gradedPrices": [],
     "exampleCert": {
       "grader": "PSA",
-      "grade": "5",
-      "cert": "96062160"
+      "grade": "7"
     },
     "image": "gomez-addams.jpg",
     "noCardReason": "",
@@ -10556,14 +10554,15 @@
     "franchise": "Wonder Woman",
     "character": "Wonder Woman",
     "year": 1966,
-    "setInfo": "Topps Comic Book Foldees #12 'Wonder Woman the Amazon / Wanda the Witch / Babe Ruth' — shown: #33",
-    "description": "Pictured is #33, another card of this character from the same set; the first is #12. The description below is of the copy photographed. Foldees are bubble gum cards cut into three perforated panels. A DC hero runs down the front; two other characters hide on the flaps, so one card refolds into nine mismatched figures. Topps issued forty-four of them in 1966, catalogued as R708-12, and they are where most of the Justice League finally reached cardboard. Wonder Woman had waited twenty-five years from her December 1941 debut for a card of her own.",
+    "setInfo": "Topps Comic Book Foldees #33 ‘Beautiful Wonder Woman’ — numbered on the card itself, 33 of 44",
+    "description": "Foldees are bubble gum cards cut into three perforated panels. A DC hero runs down the front; two other characters hide on the flaps, so one card refolds into nine mismatched figures. Topps issued forty-four of them in 1966, catalogued as R708-12, and they are where most of the Justice League finally reached cardboard. Wonder Woman's is #33 — the centre panel captioned BEAUTIFUL above and WONDER WOMAN below, with the number printed on the front in the set's red diamond. She had waited twenty-five years from her December 1941 debut for a card of her own.",
     "funFacts": [
-      "She is on two cards in the set — #12 \"Wonder Woman the Amazon\" and this one — and Topps never gave her a card on which she is the only subject",
+      "The card prints its own number on the front: No. 33 in a series of 44",
       "Three Wonder Woman designs exist in the 1962 Topps Superman Tattoo Bubble Gum issue four years earlier, but those are transfers you wet and press onto skin, so the Foldee is her first actual card",
+      "The ‘#12 Babe Ruth’ Wonder Woman that listings cite is the 1968 A&BC reissue sold in Britain, which renumbered the set",
       "Unfolded it runs 2½ x 4-11/16 inches, which is longer than PSA's standard holder takes — graded copies sit in the Tall Boy"
     ],
-    "estimatedValue": "Wonder Woman is #12 - a number the entry's own text already named. Measured on this card: the middle half of ungraded sales falls between $140 and $270, median $230, from 5 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $71.96 to $288.05. Certified, it runs about $400 in PSA 3 up to about $10,000 in PSA 8.5.",
+    "estimatedValue": "Wonder Woman is #33 in the 1966 Topps set, numbered on the card itself. Measured on this card: the middle half of ungraded sales falls between $140 and $270, median $230, from 5 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $71.96 to $288.05. Certified, it runs about $400 in PSA 3 up to about $10,000 in PSA 8.5.",
     "rawPriceUsd": "$140 – $270",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -10601,7 +10600,7 @@
         "url": "https://www.cosmicteams.com/jla/_docs/dcTradingCards.html"
       }
     ],
-    "note": ""
+    "note": "This entry named #12 for months, following listings that pair Wonder Woman with Babe Ruth. That card is the 1968 A&BC reissue sold in Britain, which renumbered the set. The 1966 Topps card prints its own number — No. 33 — on the front panel."
   },
   {
     "id": "aquaman-1966-foldees",
@@ -10644,14 +10643,15 @@
     "franchise": "The Flash",
     "character": "The Flash",
     "year": 1966,
-    "setInfo": "Topps Comic Book Foldees #1 'Speedy Flash / Western Explorer / Evil Devil' — shown: #41",
-    "description": "Pictured is #41, another card of this character from the same set; the first is #1. The description below is of the copy photographed. The centre panel is captioned FLASH at the top and IN ACTION at the foot, with Barry Allen mid-stride and speed lines trailing off his shoulders. Three of the forty-four Foldees carry a Flash: #1 \"Speedy Flash\", #7 \"Speedy Old Flash\" and this one, which is the only one that shows him running properly rather than as a gag figure.",
+    "setInfo": "Topps Comic Book Foldees #1 'Speedy Flash / Western Explorer / Evil Devil'",
+    "description": "Foldees are bubble gum cards cut into three perforated panels: a hero down the centre, two other figures hiding on the flaps, so one card refolds into nine mismatched pictures. Card #1 opens the 1966 Topps run with the Flash — the centre panel captioned SPEEDY above and FLASH below, with the ‘No. 1 IN A SERIES OF 44’ diamond printed on the front. Three of the forty-four carry a Flash; this is the lowest of them.",
     "funFacts": [
+      "The card prints its own number on the front: No. 1 in a series of 44",
       "Kid Flash has his own card in the same set, #4, so the Flash family reached cardboard together",
       "The 1962 Topps tattoo issue has a Flash racing past a street lamp, four years earlier, but tattoos are transfers rather than cards",
       "DC had relaunched the Flash as Barry Allen in 1956, meaning a decade passed between the Silver Age revival that started the whole superhero boom and the character's first card"
     ],
-    "estimatedValue": "The Flash is #1 - a number the entry's own text already named. Measured on this card: the middle half of ungraded sales falls between $25 and $25, median $25, from 2 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $22 to $24.",
+    "estimatedValue": "The Flash is #1, the set's own first card. Measured on this card: the middle half of ungraded sales falls between $25 and $25, median $25, from 2 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $22 to $24.",
     "rawPriceUsd": "$25",
     "priceBasis": "raw",
     "gradedPrices": [],
@@ -10763,14 +10763,15 @@
     "franchise": "Star Wars",
     "character": "R2-D2",
     "year": 1977,
-    "setInfo": "Topps Star Wars Series 1 #2 'See-Threepio and Artoo-Detoo' — shown: #3",
-    "description": "Pictured is #3, another card of this character from the same set; the first is #2. The description below is of the copy photographed. The third card in the set and the first in it to show a single character alone: R2-D2 standing on the Tatooine rocks, dome scuffed, in the moments before the Jawas take him. Topps used the pre-release spelling throughout, so every caption in 1977 calls him Artoo-Detoo rather than R2-D2.",
+    "setInfo": "Topps Star Wars Series 1 #2 'See-Threepio and Artoo-Detoo'",
+    "description": "Card #2 of Topps' first Star Wars series, ‘See-Threepio and Artoo-Detoo’ — the earliest card in the run to show R2-D2, and the only one of his early appearances that puts both droids in frame. Topps used the pre-release spelling throughout, so every caption in 1977 calls him Artoo-Detoo rather than R2-D2; the numerals only arrived in the sets that followed.",
     "funFacts": [
       "He is the most-carded figure in the set — ten of the sixty-six cards turn on him, from his imprisonment by the Jawas to being loaded aboard an X-wing",
-      "Card #2, \"See-Threepio and Artoo-Detoo\", is numerically earlier but shows both droids; #3 is the first card in the whole run devoted to one character",
-      "Topps never wrote R2-D2 or C-3PO on a 1977 card: the numerals only arrived in the sets that followed"
+      "Card #2 shows both droids, which is why it is the first card for each of them",
+      "Topps never wrote R2-D2 or C-3PO on a 1977 card: the numerals only arrived in the sets that followed",
+      "Card #3 is the first in the whole run devoted to a single character, and it is him"
     ],
-    "estimatedValue": "R2-D2 appears on #2, one card earlier. Measured on this card: the middle half of ungraded sales falls between $3 and $7, median $5, from 27 sold singles, with the full range running $1 to $40. Certified, it runs about $35 in PSA 4 up to about $270 in PSA 8.",
+    "estimatedValue": "R2-D2's first card is #2, which he shares with C-3PO, so they share its measurement. Measured on this card: the middle half of ungraded sales falls between $3 and $7, median $5, from 27 sold singles, with the full range running $1 to $40. Certified, it runs about $35 in PSA 4 up to about $270 in PSA 8.",
     "rawPriceUsd": "$3 – $7",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -10800,7 +10801,10 @@
         "sales": 3
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8"
+    },
     "image": "r2-d2.jpg",
     "noCardReason": "",
     "mediaRank": null,
@@ -10825,14 +10829,15 @@
     "franchise": "Star Wars",
     "character": "C-3PO",
     "year": 1977,
-    "setInfo": "Topps Star Wars Series 1 #2 'See-Threepio and Artoo-Detoo' — shown: #66",
-    "description": "Pictured is #66, another card of this character from the same set; the first is #2. The description below is of the copy photographed. The last card in the first series, and the one that puts his name in the caption: C-3PO between Ben Kenobi and Luke in the sandcrawler wreck, gold plating dulled with Tatooine dust. Topps had opened the same series with him on card #2 beside Artoo, so the protocol droid both starts and ends the run.",
+    "setInfo": "Topps Star Wars Series 1 #2 'See-Threepio and Artoo-Detoo'",
+    "description": "Card #2 of Topps' first Star Wars series, ‘See-Threepio and Artoo-Detoo’, opens the run proper and is the earliest card to show C-3PO. He bookends the series: the same fifty-five-card run closes at #66 with him again, between Ben Kenobi and Luke in the sandcrawler wreck. Topps used the pre-release spelling, so he is See-Threepio on every 1977 caption.",
     "funFacts": [
       "He bookends series one — card #2 and card #66 — which no other character in the set does",
+      "Card #2 shows both droids, which is why it is the first card for each of them",
       "Card #23, \"See-Threepio is injured!\", supplied sticker #5, printed in reverse so the droid faces the other way",
       "The infamous card #207, the one with the anatomically unfortunate droid, belongs to series 4 in 1978 and is a different photograph entirely"
     ],
-    "estimatedValue": "C-3PO is on #2, #23, #34 and #51; the entry named the set's last card. Both droids share card #2, so they share its measurement. Measured on this card: the middle half of ungraded sales falls between $3 and $7, median $5, from 27 sold singles, with the full range running $1 to $40. Certified, it runs about $35 in PSA 4 up to about $270 in PSA 8.",
+    "estimatedValue": "C-3PO's first card is #2; he is also on #23, #34, #51 and #66. Both droids share card #2, so they share its measurement. Measured on this card: the middle half of ungraded sales falls between $3 and $7, median $5, from 27 sold singles, with the full range running $1 to $40. Certified, it runs about $35 in PSA 4 up to about $270 in PSA 8.",
     "rawPriceUsd": "$3 – $7",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -10862,7 +10867,10 @@
         "sales": 3
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8"
+    },
     "image": "c-3po.jpg",
     "noCardReason": "",
     "mediaRank": null,

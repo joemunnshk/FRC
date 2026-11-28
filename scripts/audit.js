@@ -106,7 +106,26 @@ for (const c of cards) {
   if (headNums.length && shownNums.length && !shownNums.some((n) => headNums.includes(n))) {
     add('F. photo is a different card than the one indexed', `${id} — indexes #${headNums.join('/#')}, shows #${shownNums.join('/#')}`)
   }
-  if (!/#\s?\d/.test(c.setInfo) && c.image) add('F. no card number in setInfo', `${id} — ${c.setInfo.slice(0, 74)}`)
+  // ---- does the entry say WHICH card it indexes? ----
+  // A number is only one of the ways a card is named. Modern TCGs use
+  // alphanumeric codes (OP01-003, WTR041, 1R89, 忍-1); unnumbered sticker sets
+  // are identified by their printed caption; and some cards genuinely carry no
+  // number at all, which the entry says out loud. Only an entry that does none
+  // of these leaves the reader unable to tell which card is on the page.
+  const NAMES_A_CARD = [
+    /#\s?[A-Za-z]{0,3}\d/,                   // #12, #P1, #BO-01
+    /\b\d{1,3}\/\d{2,4}\b/,                  // 034/298
+    /\b\d+ of \d+\b/i,                      // 1 of 12
+    /\bN(?:o|°)\.?\s?\d/i,                  // No. 5533, N° 60
+    /\b[A-Z]{1,4}\d{2,3}(?:-\d+)?\b/,       // OP01-003, WTR041, 1R89, GD01-001
+    /\b[A-Z]{1,4}-[A-Z]?\d{2,3}\b/,          // SP-002, C-J09, BO-01, DPT-83
+    /[\u4e00-\u9fff]-\s?\d/,                // 忍-1
+    /['"“”‘’][^'"“”‘’]{4,}['"“”‘’]/,         // identified by its printed caption
+    /unnumbered|card number unestablished|no trading card release|carry no printed date/i,
+  ]
+  if (c.image && !NAMES_A_CARD.some((re) => re.test(c.setInfo))) {
+    add('F. entry does not say which card it is', `${id} — ${c.setInfo.slice(0, 74)}`)
+  }
 
   // ---- cross-field ----
   // A second year in setInfo is usually legitimate context — a copyright line,

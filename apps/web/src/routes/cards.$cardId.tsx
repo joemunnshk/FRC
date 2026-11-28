@@ -146,19 +146,25 @@ function CardDetailPage() {
               )}
               {card.exampleCert && (
                 <p className="cert-line">
-                  The copy shown is {card.exampleCert.grader} {card.exampleCert.grade}, cert{' '}
-                  {/* Only the graders with a public lookup get a link. */}
-                  {CERT_LOOKUP[card.exampleCert.grader] ? (
-                    <a
-                      href={CERT_LOOKUP[card.exampleCert.grader]!(card.exampleCert.cert)}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      {card.exampleCert.cert}
-                    </a>
-                  ) : (
-                    card.exampleCert.cert
-                  )}
+                  The copy shown is {card.exampleCert.grader} {card.exampleCert.grade}
+                  {/* No cert number where the label could not be read; a link
+                      that leads nowhere is worse than no link. */}
+                  {card.exampleCert.cert ? (
+                    <>
+                      , cert{' '}
+                      {CERT_LOOKUP[card.exampleCert.grader] ? (
+                        <a
+                          href={CERT_LOOKUP[card.exampleCert.grader]!(card.exampleCert.cert)}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {card.exampleCert.cert}
+                        </a>
+                      ) : (
+                        card.exampleCert.cert
+                      )}
+                    </>
+                  ) : null}
                   .
                 </p>
               )}
