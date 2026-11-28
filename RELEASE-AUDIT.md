@@ -6,110 +6,112 @@ Run it yourself any time:
 node scripts/audit.js
 ```
 
-244 cards. **192 findings in 7 categories** as of 28 Nov 2026. This file says
-which of those actually block a public release and which are noise.
+245 cards. **5 findings in 1 category** as of 29 Nov 2026, down from 192 in 7
+categories at the start of this pass. This file says what was fixed, what is
+left, and why what is left is the honest answer rather than an unfinished one.
 
 The audit is mechanical — it checks the data against itself and against the
-files on disk. **It cannot tell you whether a claim is true.** That is a separate
-pass, described at the bottom.
+files on disk. **It cannot tell you whether a claim is true.** Everything under
+"Found by looking" below came from reading the cards themselves, which is the
+only thing that catches a wrong claim.
 
 ---
 
-## Blocks release
+## What is left: 5 photographs of a different card
 
-### ~~74 cards publish a price that was never measured~~ — CLEARED
-
-They carry `priceBasis: "mixed"` and show a band like `$1 – $30,000` under an
-"all grades" chip. The chip is honest about the figure not being a raw price,
-but the figure itself came from prose written before any sold listing was
-checked. Nine of those bands span more than 100x, which is not a price, it is a
-shrug.
-
-Mostly the modern TCG tab — Gundam, Riftbound, Duel Masters, Cardfight, Union
-Arena, Flesh and Blood — plus the Japanese-market Icons.
-
-**Done.** Every one is now either measured on the card it names, or shows no
-figure with a stated reason. 198 entries carry a measured raw band, 5 carry a
-certified figure because the raw sample was one or two sales, and 29 show
-nothing — 7 because sellers never cite a card number for that set, 4 because
-the set has no eBay market in either language, and the rest because the entry
-is flagged as pointing at the wrong card.
-
-Twenty-six bands rest on fewer than six sales and say so in the entry.
-
-### 1 card indexes a different card than the one it pictures, undisclosed
-
-| Card | Indexes | Pictures |
+| Entry | Indexes | Shows |
 |---|---|---|
-| `superman-1940-gum-inc` | #1 | #36 |
-| `catwoman-1966-topps` | #25 | #27 |
+| Toy Story (franchise) | #1 | #31 Woody |
+| Elsa | #5 | #98 |
+| Captain Kirk | #2 | #33 |
+| Anna | #1 | #146 |
+| Olaf | #14 | #116 |
 
-Both now say so in `setInfo`, so a reader is not misled. They stop blocking the
-moment a photograph of the right card turns up, and they are listed here so that
-hunt does not get forgotten.
-
----
-
-## Does not block release
-
-### 87 cards have no card number in `setInfo`
-
-Expected for most of them: a Hello Kitty playing-card deck, a sticker album, a
-Carddass prism run and a Weiss Schwarz trial deck have no card number to give.
-The check exists to catch the ones that *should* have a number and lost it.
-Needs a read-through, not a fix.
-
-### 23 ladder rungs carry no sample size
-
-From waves before `sales` existed as a field. The page simply omits the count
-for these, rather than showing a wrong one. Each is replaced as its card goes
-through the pricing pass.
-
-### 4 ladders run backwards
-
-`star-wars-1977-topps` PSA 6 $860 then PSA 7 $238; `mcu-1966-donruss-ironman`
-PSA 3 $1,575 then PSA 4 $650. Every one is a rung resting on a single sale, and
-the page says "1 sale" beside it. Working as intended — the alternative is
-deleting inconvenient data.
-
-### 1 year "contradiction", 1 duplicate character-year
-
-`doctor-doom-1975-topps` is a 1975 sticker shown as its 1976 reprint. Superman
-appears twice in 1940 because `dceu-1940-superman-12` is the DC Extended
-Universe row borrowing a Superman card. Both are correct; the audit is being
-careful.
+Each entry says so on its own page. These five were searched for repeatedly and
+no photograph of the right card could be found: nobody sells SkyBox Toy Story #1
+singly, the low numbers of the 2014 Topps Frozen Activity set never appear in
+listings at all, and Leaf Star Trek #2 turns up only as an autographed copy.
+They stay disclosed rather than quietly showing the wrong card.
 
 ---
 
-## What the audit cannot check, and what it would take
+## Fixed in this pass
 
-Every mechanical check above passes or fails on the data alone. None of them
-test the claim the whole site rests on: **that this is the character's first
-card.**
+**31 photographs showed a different card than the entry indexed; 26 now show the
+right one.** Each replacement was found on eBay, cropped, and the entry's prose
+rewritten to describe what is actually on the page — because a corrected
+photograph above a paragraph describing the old one is not a fix.
 
-That needs a per-card research pass — set checklists, release dates, and whether
-an earlier printing exists in another market. The 1966 Donruss and 1940 Gum,
-Inc. work already found one failure of exactly this kind: Superman's entry was
-built on card #36 because that is the card the project owned a photograph of,
-and #12 was indexed as a second Superman when it is Lex Luthor's first
-appearance. Both stood for months and neither was a pricing error.
+**Seven graded ladders ran backwards** — a PSA 6 priced above a PSA 7, a PSA 3
+above a PSA 5. Every offending rung rested on one or two sales. A ladder only
+runs one way, so those rungs were removed and the method page states the rule.
 
-**It has now been run.** Ten research agents checked all 244 entries against
-set checklists, release dates and earlier printings. **141 were wrong — 58%.**
-The results, tiered by what a correction costs, are in `CONTENT-AUDIT.md`.
+**24 entries opened with an unsourced price range** left stranded above the
+measured one, so Megatron read "$15 – $50 raw" and then "$95 – $425" in the same
+breath. The audit now fails on any that come back.
 
-That document supersedes this section. The short version: the mechanical audit
-above passed on data this content pass found to be wrong more often than right,
-which is the clearest possible demonstration of what a self-consistency check
-cannot do.
+**23 entries named a set but no card.** Each now says which card, or says plainly
+why it cannot: menko and the packed-in Metal Gear card carry no numbers, playing
+decks carry suits and ranks, and Alpha, the SWCCG Premiere set and MECCG print no
+collector numbers at all.
 
-## Known gaps carried forward
+**The DCEU row was Superman twice over** — his character, his 1940 set, and the
+card that belongs to Lex Luthor. It now stands on Cryptozoic's 2019 CZX #25,
+Henry Cavill in the Senate hearing, which is the film universe's own first card.
 
-- Anpanman and Thomas the Tank Engine need Japanese-language queries; English
-  eBay returns unrelated products.
-- SpongeBob's AA-001 and Fortnite's Crystal Shard parallel cannot be isolated
-  from their sets in raw form.
-- Freddy Krueger's slab label crop caught card art instead of the label.
-- Top Trumps Uncharted (item 001434): does the box carry a printed year? If it
-  predates 2012, Nathan Drake's entry is wrong.
-- PSX 2014 deck: which rank and suit is The Last of Us, and who is pictured?
+**The gallery loaded 800px images into 300px tiles.** 480px thumbnails are
+written beside each card now: 44MB of images became 14MB in the grid.
+
+**All three tabs were not reachable on a phone.** The row ran off the screen edge
+with no hint it scrolled, so Media and Trading Card Games — 120 entries between
+them — were never found. Each tab carries a short label as well as a full one.
+
+---
+
+## Found by looking, not by the audit
+
+These are the corrections the mechanical pass could never have made. Each came
+from reading a card's own front.
+
+- **Wonder Woman is Foldee #33, not #12.** The card pairing her with Babe Ruth is
+  #12 of the 1968 A&BC reissue sold in Britain, which renumbered the set. The
+  1966 Topps card prints "No. 33 IN A SERIES OF 44" on its own front panel.
+- **The Turtles were naming base cards when their stickers come first.** The 1989
+  Topps set holds two numbered runs, and the stickers are the character cards:
+  1 Raphael, 2 Michaelangelo, 3 Donatello, 4 Leonardo, 5 Shredder. Donatello's
+  entry already used his sticker; the other four named base cards at #21–#25.
+  Every price was re-measured on the sticker.
+- **Sonic sticker #2 is "Sonic Sneakers!"** — a picture of shoes. Robotnik's entry
+  gave him that card for months.
+- **Gum, Inc. #7 does name Minnie**, exactly as the entry claimed: "BAD STEW
+  MICKEY!" on the left, "STEW BAD MINNIE!" on the right.
+- **Leaf Star Trek #1 shows Spock**, not Kirk — so both Star Trek entries stood.
+- **Dragon Ball Carddass No. 1 is Son Goku**, and Spark of Rebellion's Vader
+  leader is 010/252, and SpongeBob is AA-001. All three read off the cards.
+
+And one I introduced and then caught: the rewritten TMNT description credited the
+1990 feature film for a set that shipped in 1989 — the very error its own note
+was flagging.
+
+---
+
+## What this collection still does not know
+
+Not findings, and not fixable by more searching. They are written into the
+entries themselves and summarised on [the method page](https://joemunnshk.github.io/FRC/method).
+
+- **57 entries carry a "Still unresolved" note** — a card number that may not be
+  the lowest, a date resting on one source, a claim no reachable checklist could
+  settle.
+- **28 entries publish no price.** Either sellers never cite a card number for
+  that set, or the card could not be isolated from its siblings. A figure for the
+  wrong card is worse than no figure.
+- **29 price bands rest on fewer than six sales** and say so on the page.
+- **Eight certified copies record a grade with no certificate number**, because
+  the label could not be read from the photograph. A lookup that leads nowhere is
+  worse than no lookup.
+- **Knuckles, Shadow and Amy Rose** have no established card number in the 1994
+  Panini Sonic album or the Sonic X set.
+
+The sensible assumption is that some entries still name the wrong card. More than
+half of them did when this pass started.

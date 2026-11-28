@@ -39,7 +39,10 @@ function describe(c) {
 function head(c) {
   const title = `${c.character} (${c.year}) — Fictional Rookie Cards`
   const desc = describe(c)
-  const url = `${SITE}/cards/${c.id}`
+  // Trailing slash: GitHub Pages serves cards/<id>/index.html and 301s the
+  // slashless form to it. The canonical has to name the URL that answers 200,
+  // not the one that redirects.
+  const url = `${SITE}/cards/${c.id}/`
   const img = c.image ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/favicon.svg`
   return [
     `<title>${esc(title)}</title>`,
@@ -118,12 +121,12 @@ const methodDesc =
 const methodHead = [
   `<title>How this was built — Fictional Rookie Cards</title>`,
   `<meta name="description" content="${esc(methodDesc)}" />`,
-  `<link rel="canonical" href="${SITE}/method" />`,
+  `<link rel="canonical" href="${SITE}/method/" />`,
   `<meta property="og:type" content="article" />`,
   `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
   `<meta property="og:title" content="How this was built" />`,
   `<meta property="og:description" content="${esc(methodDesc)}" />`,
-  `<meta property="og:url" content="${SITE}/method" />`,
+  `<meta property="og:url" content="${SITE}/method/" />`,
   `<meta property="og:image" content="${SITE}/cards/superman-1940-no1.jpg" />`,
   `<meta name="twitter:card" content="summary_large_image" />`,
   `<meta name="twitter:title" content="How this was built" />`,
@@ -136,9 +139,9 @@ writeFileSync(join(dist, 'method', 'index.html'), shell.replace(/<title>[^<]*<\/
 const today = new Date().toISOString().slice(0, 10)
 const urls = [
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
-  `  <url><loc>${SITE}/method</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
+  `  <url><loc>${SITE}/method/</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
 ]
-  .concat(cards.map((c) => `  <url><loc>${SITE}/cards/${c.id}</loc><lastmod>${today}</lastmod></url>`))
+  .concat(cards.map((c) => `  <url><loc>${SITE}/cards/${c.id}/</loc><lastmod>${today}</lastmod></url>`))
 writeFileSync(join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
