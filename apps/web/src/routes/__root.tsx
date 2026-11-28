@@ -4,7 +4,29 @@ import { cards } from '../lib/cards'
 
 export const Route = createRootRoute({
   component: RootLayout,
+  notFoundComponent: NotFound,
 })
+
+/**
+ * A mistyped URL or a stale link used to land on the words "Not Found" and
+ * nothing else — no explanation and no way back to the collection. A dead end
+ * is the one page a visitor cannot recover from on their own.
+ */
+function NotFound() {
+  return (
+    <div className="not-found">
+      <p className="not-found-code">404</p>
+      <h1>That card isn’t here</h1>
+      <p className="not-found-note">
+        The link may be mistyped, or it may point at an entry that has since been re-pointed at a
+        different card. Everything in the collection is reachable from the gallery.
+      </p>
+      <Link to="/" className="not-found-link">
+        Browse all {cards.length} cards
+      </Link>
+    </div>
+  )
+}
 
 function RootLayout() {
   return (
