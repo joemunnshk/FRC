@@ -273,6 +273,12 @@ p {
   flex-wrap: wrap;
 }
 
+/* Each tab carries two labels, full and short; only one is ever shown. The
+   short one is for phones, where the full labels do not fit. */
+.tab-label-short {
+  display: none;
+}
+
 /* Pills, as the marketplace draws its filters — the selected one inverts to
    white rather than growing an underline. */
 .tab {
@@ -853,6 +859,18 @@ p {
 
   .tabs::-webkit-scrollbar {
     display: none;
+  }
+
+  /* All three tabs have to be visible at once: a row that runs off the screen
+     edge reads as a row that ends, and the Media and Trading Card Games tabs
+     were simply never found on a phone. The short labels fit; the full ones
+     do not. */
+  .tab-label-full {
+    display: none;
+  }
+
+  .tab-label-short {
+    display: inline;
   }
 
   .tab {

@@ -132,6 +132,16 @@ export const CATEGORY_LABELS: Record<Category, string> = {
 }
 
 /**
+ * The same three tabs, short enough that all of them fit on a phone. The full
+ * labels push the third tab off a 375px screen entirely, so it is never found.
+ */
+export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
+  media: 'Media',
+  tcg: 'Card Games',
+  icons: 'Icons',
+}
+
+/**
  * The three tabs answer three different questions and overlap freely — Pikachu
  * is on all of them — so each one says what it is rather than leaving the
  * reader to infer it from the counts.

@@ -4,6 +4,7 @@ import {
   cards,
   CATEGORY_CAPTIONS,
   CATEGORY_LABELS,
+  CATEGORY_LABELS_SHORT,
   compareChronologically,
   PRICE_BASIS_LABEL,
   type Category,
@@ -118,7 +119,8 @@ function HomePage() {
               className={`tab${tab === c ? ' active' : ''}`}
               onClick={() => switchTab(c)}
             >
-              {CATEGORY_LABELS[c]}
+              <span className="tab-label-full">{CATEGORY_LABELS[c]}</span>
+              <span className="tab-label-short">{CATEGORY_LABELS_SHORT[c]}</span>
               <span className="tab-count">{cards.filter((x) => x.categories.includes(c)).length}</span>
             </button>
           ))}
@@ -130,7 +132,7 @@ function HomePage() {
               ref={searchRef}
               type="search"
               className="search-input"
-              placeholder="Search by character, franchise or card set..."
+              placeholder="Search characters or sets"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
             />

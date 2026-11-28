@@ -19,6 +19,13 @@ function MethodPage() {
   const noPrice = cards.filter((c) => c.priceBasis === 'none').length
   const thin = cards.filter((c) => /too (few|thin)/i.test(c.estimatedValue)).length
   const certs = cards.filter((c) => c.exampleCert).length
+  const certNumbers = cards.filter((c) => c.exampleCert?.cert).length
+  const mismatched = cards.filter((c) => {
+    const [head, tail = ''] = c.setInfo.split(/shown:/i)
+    const want = [...head.matchAll(/#\s?(\d+)/g)].map((m) => m[1])
+    const have = [...tail.matchAll(/#\s?(\d+)/g)].map((m) => m[1])
+    return want.length && have.length && !have.some((n) => want.includes(n))
+  }).length
 
   return (
     <div className="method-page">
@@ -82,10 +89,12 @@ function MethodPage() {
 
       <h2>The photographs</h2>
       <p>
-        Each card is shown as it was printed. {certs} entries name the certification of the exact
-        copy photographed, so the slab can be looked up with the grader. Where the photograph is of
-        a different card from the one indexed, the entry says which — usually because the right
-        card has not been found to photograph yet.
+        Each card is shown as it was printed. {certs} entries name the grade of the exact copy
+        photographed, and {certNumbers} of those give its certification number, so the slab can be
+        looked up with the grader. A number is left off where the label could not be read, because
+        a lookup that leads nowhere is worse than no lookup. {mismatched} entries show a different
+        card from the one indexed, and each says which — the right card has not been found to
+        photograph yet.
       </p>
 
       <h2>Where it is still wrong</h2>
