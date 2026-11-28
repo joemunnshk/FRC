@@ -50,20 +50,38 @@
     "franchise": "Teenage Mutant Ninja Turtles",
     "character": "Leonardo, Michelangelo, Donatello & Raphael",
     "year": 1989,
-    "setInfo": "Topps TMNT Series 1, 88 cards + 11 stickers",
-    "description": "The first ever Teenage Mutant Ninja Turtles trading card set, released by Topps to ride the wave of the franchise's animated series and first feature film. It kicked off a run of TMNT card sets that continued into the 1990s.",
+    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #10 ‘T.M.N.T.’ — PSA 8",
+    "description": "The first ever Teenage Mutant Ninja Turtles trading card set, released by Topps in 1989 to ride the cartoon and the first feature film. It holds two numbered runs: 88 base cards telling the story, and 11 peel-off stickers that are the character cards. Individually the turtles are stickers 1 to 4 — Raphael, Michaelangelo, Donatello, Leonardo — and each has an entry of its own here. Sticker 10 is the only card in the set that puts all four of them in one frame, which is why it stands for the franchise.",
     "funFacts": [
-      "One of the earliest properties to successfully cross from Saturday-morning cartoon to trading card aisle",
-      "Set the template Topps would reuse for countless licensed-cartoon card sets through the '90s"
+      "Sticker 10 is the set's only card showing all four turtles together",
+      "The turtles take stickers 1 to 4 individually; Shredder is 5",
+      "Topps followed it with TMNT sets through the 1990s, starting with Series 2 the same year",
+      "The stickers print their own numbers in the top-right corner, which is how this set's checklist can be read off the cards themselves"
     ],
-    "estimatedValue": "Raw copies sell at $2 – $13 on recent sold listings.",
-    "rawPriceUsd": "$2 – $13",
+    "estimatedValue": "The four turtles are stickers #1–#4 individually; #10 is the first card to show them together. Measured on this card: the middle half of ungraded sales falls between $4 and $15, median $6, from 8 sold singles, with the full range running $1.25 to $20.",
+    "rawPriceUsd": "$4 – $15",
     "priceBasis": "raw",
-    "gradedPrices": [],
+    "gradedPrices": [
+      {
+        "grade": "PSA 8",
+        "price": "$188",
+        "sales": 2
+      },
+      {
+        "grade": "PSA 9",
+        "price": "$260",
+        "sales": 2
+      },
+      {
+        "grade": "PSA 10",
+        "price": "$1,623",
+        "sales": 2
+      }
+    ],
     "exampleCert": {
       "grader": "PSA",
-      "grade": "10",
-      "cert": "73186400"
+      "grade": "8",
+      "cert": "178897867"
     },
     "image": "tmnt.jpg",
     "noCardReason": "",
@@ -223,14 +241,14 @@
     "franchise": "SpongeBob SquarePants",
     "character": "SpongeBob SquarePants",
     "year": 2003,
-    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game, Base Set",
-    "description": "The first SpongeBob SquarePants trading card set, published by Upper Deck Entertainment on May 27, 2003 as a collectible card game tied to the show, four years after it first aired.",
+    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-001 ‘SpongeBob’ (Aquatic Amigos), First Edition",
+    "description": "The first SpongeBob SquarePants trading card set, published by Upper Deck Entertainment on 27 May 2003 as a collectible card game tied to the show, four years after it first aired. AA-001 opens the Aquatic Amigos run and is the set's first card: SpongeBob mid-skip on a blue wave, his name in the show's own lettering, FIRST EDITION stamped at the foot.",
     "funFacts": [
       "Arrived four years after the show's debut, once its popularity was undeniable",
       "One of the first major 2000s cartoons to get a full collectible card GAME, not just a sticker set",
       "Rode the early-2000s CCG boom that followed in the wake of Pokémon and Yu-Gi-Oh!"
     ],
-    "estimatedValue": "$5 – $30, more for first-edition or holo variants Measured on this card: the middle half of ungraded sales falls between $190 and $375, median $280, from 2 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $101.97 to $450. Certified, it runs about $375 in PSA 9 up to about $1,550 in PSA 10.",
+    "estimatedValue": "SpongeBob is #AA-001, the set's first card. Measured on this card: the middle half of ungraded sales falls between $190 and $375, median $280, from 2 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $101.97 to $450. Certified, it runs about $375 in PSA 9 up to about $1,550 in PSA 10.",
     "rawPriceUsd": "$190 – $375",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -1457,7 +1475,7 @@
       "The Avengers appear as separate heroes, never as a team, on their earliest cards",
       "The MCU made the Avengers a household name 45 years after their first cards"
     ],
-    "estimatedValue": "$50 – $1,500 depending on hero and grade Measured on this card: the middle half of ungraded sales falls between $120 and $400, median $210, from 28 sold singles, with the full range running $46.33 to $1,599. Certified, it runs about $1,200 in PSA 5 up to about $1,600 in PSA 6.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $120 and $400, median $210, from 28 sold singles, with the full range running $46.33 to $1,599. Certified, it runs about $1,200 in PSA 5 up to about $1,600 in PSA 6.",
     "rawPriceUsd": "$120 – $400",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -1717,14 +1735,14 @@
     "franchise": "Dragon Ball",
     "character": "Son Goku",
     "year": 1988,
-    "setInfo": "Bandai Dragon Ball Carddass Set 1 (November 1988), 42 cards",
-    "description": "Bandai launched Dragon Ball Carddass in November 1988, and Set 1 runs to 42 cards — 36 regular plus 6 prism cards. They were never sold in shops as packs: you fed coins into a Carddass vending machine and it dispensed cards one at a time. The format was a Japanese phenomenon and became the template Bandai reused for countless anime properties.",
+    "setInfo": "Bandai Dragon Ball Carddass Set 1 (November 1988) No. 1 孫悟空 — prism",
+    "description": "Bandai launched Dragon Ball Carddass in November 1988, and Set 1 runs to 42 cards — 36 regular plus 6 prism. They were never sold in shops as packs: you fed coins into a Carddass vending machine and it dispensed cards one at a time. No. 1 is Goku, drawn mid-kamehameha with his tail still on, captioned 武天老師直伝のかめはめ波だ！ — ‘the Kamehameha taught by Master Roshi’ — with 攻 300 / 守 0 printed at the foot. The format was a Japanese phenomenon and became the template Bandai reused for countless anime properties.",
     "funFacts": [
       "Dispensed from coin-operated vending machines rather than sold in packs",
       "Japan-only, which is why Western collectors discovered them decades late",
       "The six prism cards in Set 1 are the original Dragon Ball chase cards"
     ],
-    "estimatedValue": "Raw copies sell at $190 – $930 on recent sold listings. Certified: about $2,800 in PSA 3. A previously shown PSA 3 figure has been removed: it carried no record of how many sales it came from, could not be re-measured, and every other certified figure on this site now states its sample size.",
+    "estimatedValue": "Son Goku is No. 1, the card that opens the set. Raw copies sell at $190 – $930 on recent sold listings. An earlier PSA 3 figure has been removed: it carried no record of how many sales it came from, could not be re-measured, and every other certified figure on this site now states its sample size.",
     "rawPriceUsd": "$190 – $930",
     "priceBasis": "raw",
     "gradedPrices": [],
@@ -2928,8 +2946,8 @@
     "franchise": "Star Wars: Unlimited",
     "character": "Darth Vader",
     "year": 2024,
-    "setInfo": "Fantasy Flight Games Spark of Rebellion (8 March 2024)",
-    "description": "Star Wars returned to the trading card game shelf in March 2024, twenty-three years after Decipher's version ended. Fantasy Flight's Spark of Rebellion introduced a leader-and-base structure and landed straight in the global top ten best-selling card games, where it has stayed.",
+    "setInfo": "Fantasy Flight Games Spark of Rebellion #010/252 ‘Darth Vader, Dark Lord of the Sith’ (Leader)",
+    "description": "Star Wars returned to the trading card game shelf in March 2024, twenty-three years after Decipher's version ended. Fantasy Flight's Spark of Rebellion introduced a leader-and-base structure and landed straight in the global top ten best-selling card games, where it has stayed. Vader's leader card is 010/252, printed landscape as all leaders are, with an Epic Action that flips him onto the board once you hold seven resources.",
     "funFacts": [
       "The third distinct Star Wars entry in this database — 1977 Topps cards, the 1995 CCG, and now this",
       "Reached the worldwide top ten within its first year on sale",
@@ -2971,7 +2989,7 @@
       "Played across a spatial board rather than an abstract battlefield, unusual for a TCG",
       "A tiny Alpha print run meant singles were trading for hundreds within weeks of release"
     ],
-    "estimatedValue": "$5 – $2,000; Alpha foils reach four figures Measured on this card: the middle half of ungraded sales falls between $8 and $17, median $15, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $1.94 to $19.96.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $8 and $17, median $15, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $1.94 to $19.96.",
     "rawPriceUsd": "$8 – $17",
     "priceBasis": "raw",
     "gradedPrices": [],
@@ -3207,7 +3225,7 @@
       "The card credits no actor: Vader was played by David Prowse and voiced by James Earl Jones",
       "Series 1 packs held seven cards and one sticker"
     ],
-    "estimatedValue": "$15 – $600+, rising steeply above PSA 8 Measured on this card: the middle half of ungraded sales falls between $25 and $45, median $40, from 17 sold singles, with the full range running $1.25 to $130.27. Certified, it runs about $25 in PSA 1 up to about $2,350 in PSA 8.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $25 and $45, median $40, from 17 sold singles, with the full range running $1.25 to $130.27. Certified, it runs about $25 in PSA 1 up to about $2,350 in PSA 8.",
     "rawPriceUsd": "$25 – $45",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -3298,7 +3316,7 @@
       "Carrie Fisher was 20 when the photograph was taken",
       "Series 1 is the hardest of the five 1977 series to complete in high grade"
     ],
-    "estimatedValue": "$10 – $500+, depending on grade Measured on this card: the middle half of ungraded sales falls between $17 and $30, median $25, from 18 sold singles, with the full range running Under $1 to $49.99. Certified, it runs about $25 in PSA 2 up to about $1,000 in PSA 8.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $17 and $30, median $25, from 18 sold singles, with the full range running Under $1 to $49.99. Certified, it runs about $25 in PSA 2 up to about $1,000 in PSA 8.",
     "rawPriceUsd": "$17 – $30",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -3374,7 +3392,7 @@
       "Harrison Ford's first appearance on any trading card",
       "Topps printed five separate 1977 Star Wars series as the film kept selling"
     ],
-    "estimatedValue": "$10 – $500+, depending on grade Measured on this card: the middle half of ungraded sales falls between $10 and $30, median $17, from 28 sold singles, with the full range running $2.25 to $66. Certified, it runs about $30 in PSA 3 up to about $450 in PSA 7.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $10 and $30, median $17, from 28 sold singles, with the full range running $2.25 to $66. Certified, it runs about $30 in PSA 3 up to about $450 in PSA 7.",
     "rawPriceUsd": "$10 – $30",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -3814,7 +3832,7 @@
       "Alec Guinness had won an Oscar 20 years earlier for The Bridge on the River Kwai",
       "He negotiated a share of the gross, which made him very wealthy and rather irritated"
     ],
-    "estimatedValue": "$10 – $400+, depending on grade Measured on this card: the middle half of ungraded sales falls between $4 and $16, median $11, from 20 sold singles, with the full range running $1.25 to $34.88. Certified, it runs about $65 in PSA 5 up to about $475 in PSA 8.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $4 and $16, median $11, from 20 sold singles, with the full range running $1.25 to $34.88. Certified, it runs about $65 in PSA 5 up to about $475 in PSA 8.",
     "rawPriceUsd": "$4 – $16",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -5193,7 +5211,7 @@
       "Yoda’s card is notoriously hard to find in high grade — the red border shows every touch, so the same card that is common raw is scarce in a PSA 9 or 10.",
       "Frank Oz performed and voiced Yoda from inside a pit under the Dagobah set; Lucas briefly considered casting a monkey in a mask instead."
     ],
-    "estimatedValue": "$20–75 raw; far more graded Measured on this card: the middle half of ungraded sales falls between $8 and $30, median $16, from 29 sold singles, with the full range running $3.99 to $116.50. Certified, it runs about $130 in PSA 5 up to about $625 in PSA 8.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $8 and $30, median $16, from 29 sold singles, with the full range running $3.99 to $116.50. Certified, it runs about $130 in PSA 5 up to about $625 in PSA 8.",
     "rawPriceUsd": "$8 – $30",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -6276,7 +6294,7 @@
       "Three Nami cards shipped in the first set: C09, C10 and C11",
       "The quote translates as \"You're strong — want to team up with me?\""
     ],
-    "estimatedValue": "$50–150 raw, Measured on this card: the middle half of ungraded sales falls between $75 and $200, median $110, from 27 sold singles, with the full range running $10 to $320. Certified, it runs about $190 in PSA 6 up to about $3,650 in PSA 10.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $75 and $200, median $110, from 27 sold singles, with the full range running $10 to $320. Certified, it runs about $190 in PSA 6 up to about $3,650 in PSA 10.",
     "rawPriceUsd": "$75 – $200",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -6337,7 +6355,7 @@
       "The 鉛星 (Lead Star) shot on the card is his signature slingshot attack from the manga",
       "Its ability forces another player to discard the top card of their deck"
     ],
-    "estimatedValue": "$40–120 raw, Measured on this card: the middle half of ungraded sales falls between $35 and $280, median $60, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $15.92 to $499. A PSA 10 has sold at $1,100.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $35 and $280, median $60, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $15.92 to $499. A PSA 10 has sold at $1,100.",
     "rawPriceUsd": "$35 – $280",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -6594,7 +6612,7 @@
       "His debut card shows him being eaten rather than fighting — he was four years old",
       "Beware the 1991 reprints: PSA labels them \"Carddass '91 Reprint\" rather than Part 3"
     ],
-    "estimatedValue": "$50–150 raw, Measured on this card: the middle half of ungraded sales falls between $110 and $110, median $110, from 1 sold single — too few to lean on, and quoted here only because it is what exists, with the full range running $113.88 to $113.88. A PSA 8 has sold at $160.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $110 and $110, median $110, from 1 sold single — too few to lean on, and quoted here only because it is what exists, with the full range running $113.88 to $113.88. A PSA 8 has sold at $160.",
     "rawPriceUsd": "$110",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -6774,7 +6792,7 @@
       "Only three years after his 1972 debut in Marvel Spotlight #5",
       "The die-cut follows the flames, making it one of the odder shapes in the set"
     ],
-    "estimatedValue": "$50–150 raw, Measured on this card: the middle half of ungraded sales falls between $80 and $220, median $140, from 48 sold singles, with the full range running $1.95 to $479.99. Certified, it runs about $1,500 in PSA 9 up to about $7,750 in PSA 10.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $80 and $220, median $140, from 48 sold singles, with the full range running $1.95 to $479.99. Certified, it runs about $1,500 in PSA 9 up to about $7,750 in PSA 10.",
     "rawPriceUsd": "$80 – $220",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -6829,7 +6847,7 @@
       "Eleven years after her 1964 debut in Tales of Suspense #52",
       "The only Avenger in the set given a joke about air travel rather than her powers"
     ],
-    "estimatedValue": "$60–180 raw, more graded Measured on this card: the middle half of ungraded sales falls between $10 and $16, median $14, from 16 sold singles, with the full range running $3.25 to $35. Certified, it runs about $120 in PSA 5 up to about $160 in PSA 8.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $10 and $16, median $14, from 16 sold singles, with the full range running $3.25 to $35. Certified, it runs about $120 in PSA 5 up to about $160 in PSA 8.",
     "rawPriceUsd": "$10 – $16",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -8359,43 +8377,34 @@
     "id": "leonardo-1989-topps",
     "character": "Leonardo",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles #23 \"Leonardo!\" — PSA 7",
-    "description": "Topps built its 1989 Turtles set around the cartoon, with cards 21 to 25 introducing the cast one at a time — each name stamped on a red banner with an exclamation mark, a numbered shell in the corner, and a border drawn to look like sewer brickwork. Beware the near-identical Complete Collector's Edition reissue: PSA prints \"CE\" on those labels. Leonardo takes 23, katana drawn, mid-leap against flat blue. He is the leader and the only turtle named for a painter who also gets the blue mask, which is how a generation learned to tell them apart at all.",
+    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #4 ‘Leonardo’",
+    "description": "The 1989 Topps set holds two numbered runs — 88 base cards and 11 peel-off stickers — and the stickers are the character cards. Beware the near-identical Complete Collector's Edition reissue: PSA prints “CE” on those labels. Leonardo is sticker 4, katana drawn over his shoulder, on a red triangle over flat yellow. He is the leader and the only turtle named for a painter who also gets the blue mask, which is how a generation learned to tell them apart at all. His numbered base card is 23.",
     "funFacts": [
       "Card 23, between Raphael at 22 and Michelangelo at 24",
       "The turtles were named after Renaissance artists by Kevin Eastman and Peter Laird as a joke that stuck",
       "Colour-coded masks were invented for the cartoon and the toys — in the original comics all four wore red"
     ],
-    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $3 and $10, median $5, from 19 sold singles, with the full range running $1.68 to $35.02. Certified, it runs about $20 in PSA 5 up to about $200 in PSA 9.",
-    "rawPriceUsd": "$3 – $10",
+    "estimatedValue": "Leonardo's lowest-numbered item in the set is sticker #4; his base card is #23. Measured on this card: the middle half of ungraded sales falls between $2 and $4, median $2.60, from 21 sold singles, with the full range running $0.99 to $13.95.",
+    "rawPriceUsd": "$2 – $4",
     "priceBasis": "raw",
     "gradedPrices": [
       {
-        "grade": "PSA 5",
-        "price": "$20",
-        "sales": 1
-      },
-      {
-        "grade": "PSA 6",
-        "price": "$30",
-        "sales": 1
-      },
-      {
         "grade": "PSA 8",
         "price": "$70",
-        "sales": 5
+        "sales": 3
       },
       {
         "grade": "PSA 9",
-        "price": "$200",
-        "sales": 5
+        "price": "$281",
+        "sales": 3
+      },
+      {
+        "grade": "PSA 10",
+        "price": "$708",
+        "sales": 1
       }
     ],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "7",
-      "cert": "162655278"
-    },
+    "exampleCert": null,
     "image": "leonardo-1989-topps.jpg",
     "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here."
   },
@@ -8420,33 +8429,17 @@
     "id": "raphael-1989-topps",
     "character": "Raphael",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles #22 \"Raphael!\" — PSA 9",
-    "description": "Topps built its 1989 Turtles set around the cartoon, with cards 21 to 25 introducing the cast one at a time — each name stamped on a red banner with an exclamation mark, a numbered shell in the corner, and a border drawn to look like sewer brickwork. Beware the near-identical Complete Collector's Edition reissue: PSA prints \"CE\" on those labels. Raphael is 22, sai spinning off his hand against hot pink, the R buckle on his belt. The cartoon softened him into the sarcastic one; the comics he came from had him as the genuinely angry one.",
+    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #1 ‘Raphael’",
+    "description": "The 1989 Topps set holds two numbered runs — 88 base cards and 11 peel-off stickers — and the stickers are the character cards. Beware the near-identical Complete Collector's Edition reissue: PSA prints “CE” on those labels. Raphael is sticker 1, the first of them: sai raised, red mask, on a blue triangle over flat yellow, with the peel tab in the corner and © 1989 Mirage Studios down the side. The cartoon softened him into the sarcastic one; the comics he came from had him as the genuinely angry one. His numbered base card is 22.",
     "funFacts": [
       "Card 22, the first of the four turtles in the numbered run",
       "His belt buckle reads R — the cartoon gave each turtle an initial so children could tell them apart",
       "The sai is the only one of the four weapons that is not a blade"
     ],
-    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $2 and $5, median $3, from 16 sold singles, with the full range running Under $1 to $75. Certified, it runs about $40 in PSA 8 up to about $2,400 in PSA 10.",
-    "rawPriceUsd": "$2 – $5",
+    "estimatedValue": "Raphael's lowest-numbered item in the set is sticker #1; his base card is #22. Measured on this card: the middle half of ungraded sales falls between $3.25 and $13, median $8, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $1.49 to $45.84.",
+    "rawPriceUsd": "$3.25 – $13",
     "priceBasis": "raw",
-    "gradedPrices": [
-      {
-        "grade": "PSA 8",
-        "price": "$40",
-        "sales": 4
-      },
-      {
-        "grade": "PSA 9",
-        "price": "$160",
-        "sales": 2
-      },
-      {
-        "grade": "PSA 10",
-        "price": "$2,400",
-        "sales": 1
-      }
-    ],
+    "gradedPrices": [],
     "exampleCert": null,
     "image": "raphael-1989-topps.jpg",
     "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here."
@@ -8472,37 +8465,36 @@
     "id": "michelangelo-1989-topps",
     "character": "Michelangelo",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles #24 \"Michaelangelo!\" — PSA 9",
-    "description": "Topps built its 1989 Turtles set around the cartoon, with cards 21 to 25 introducing the cast one at a time — each name stamped on a red banner with an exclamation mark, a numbered shell in the corner, and a border drawn to look like sewer brickwork. Beware the near-identical Complete Collector's Edition reissue: PSA prints \"CE\" on those labels. Card 24 spells him MICHAELANGELO, with an extra A — the misspelling the franchise used for years across cards, toys and screen credits before quietly correcting it. He is shown mid-air with the nunchaku, on orange.",
+    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #2 ‘Michaelangelo’ — PSA 9",
+    "description": "The 1989 Topps set holds two numbered runs — 88 base cards and 11 peel-off stickers — and the stickers are the character cards. Beware the near-identical Complete Collector's Edition reissue: PSA prints “CE” on those labels. Michaelangelo is sticker 2, nunchaku swinging, on a pink triangle over flat yellow. The sticker spells him MICHAELANGELO, with an extra A — the misspelling the franchise used for years across cards, toys and screen credits before quietly correcting it. His numbered base card is 24.",
     "funFacts": [
       "The card spells it \"Michaelangelo\" — an extra A the franchise carried for years",
       "His nunchaku were cut from British and German releases of the cartoon over weapons rules",
       "He is the only turtle whose weapon got him censored"
     ],
-    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $2 and $9, median $3, from 15 sold singles, with the full range running Under $1 to $29.95. Certified, it runs about $60 in PSA 8 up to about $1,050 in PSA 10.",
-    "rawPriceUsd": "$2 – $9",
+    "estimatedValue": "Michaelangelo's lowest-numbered item in the set is sticker #2; his base card is #24. Measured on this card: the middle half of ungraded sales falls between $2 and $5, median $3, from 19 sold singles, with the full range running $0.99 to $15.95.",
+    "rawPriceUsd": "$2 – $5",
     "priceBasis": "raw",
     "gradedPrices": [
       {
         "grade": "PSA 8",
-        "price": "$60",
-        "sales": 8
+        "price": "$30",
+        "sales": 3
       },
       {
         "grade": "PSA 9",
-        "price": "$90",
-        "sales": 8
+        "price": "$119",
+        "sales": 2
       },
       {
         "grade": "PSA 10",
-        "price": "$1,050",
-        "sales": 2
+        "price": "$2,100",
+        "sales": 1
       }
     ],
     "exampleCert": {
       "grader": "PSA",
-      "grade": "9",
-      "cert": "73031074"
+      "grade": "9"
     },
     "image": "michelangelo-1989-topps.jpg",
     "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here."
@@ -8528,8 +8520,8 @@
     "id": "donatello-1989-topps",
     "character": "Donatello",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #3 \"Donatello\" — PSA 9",
-    "description": "The 1989 Topps Turtles release packed 11 stickers alongside the cards, and Donatello is sticker 3 — bo staff held overhead, purple mask, on an orange triangle over acid yellow, with the peel tab in the corner and © 1989 Mirage Studios down the side. The set's numbered card for him is 21.",
+    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #3 ‘Donatello’ — PSA 9",
+    "description": "The 1989 Topps set holds two numbered runs — 88 base cards and 11 peel-off stickers — and the stickers are the character cards. Beware the near-identical Complete Collector's Edition reissue: PSA prints “CE” on those labels. Donatello is sticker 3 — bo staff held overhead, purple mask, on an orange triangle over acid yellow, with the peel tab in the corner and © 1989 Mirage Studios down the side. His numbered base card is 21.",
     "funFacts": [
       "A peel-off sticker rather than a card — the 1989 release had both",
       "Printed © 1989 Mirage Studios, the publisher Eastman and Laird founded to self-publish the comic",
@@ -8589,44 +8581,38 @@
     "id": "shredder-1989-topps",
     "character": "The Shredder",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles #25 \"The Shredder\" — PSA 9",
-    "description": "Topps built its 1989 Turtles set around the cartoon, with cards 21 to 25 introducing the cast one at a time — each name stamped on a red banner with an exclamation mark, a numbered shell in the corner, and a border drawn to look like sewer brickwork. Beware the near-identical Complete Collector's Edition reissue: PSA prints \"CE\" on those labels. Shredder closes the run at 25, sitting in the Technodrome's control chair in bladed gauntlets — the only one of the five whose card banner drops the exclamation mark. Oroku Saki is the reason the turtles exist in the story, and the reason they had a cartoon to sell cards for.",
+    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #5 ‘The Shredder’ — PSA 9",
+    "description": "The 1989 Topps set holds two numbered runs — 88 base cards and 11 peel-off stickers — and the stickers are the character cards. Beware the near-identical Complete Collector's Edition reissue: PSA prints “CE” on those labels. Shredder is sticker 5, the only one of the five drawn landscape: bladed gauntlets up, purple cape thrown wide across a yellow field. Oroku Saki is the reason the turtles exist in the story, and the reason they had a cartoon to sell cards for. His numbered base card is 25.",
     "funFacts": [
       "The only card in the 21–25 run without an exclamation mark after the name",
       "Shown seated at the Technodrome controls rather than fighting",
       "Voiced by Uncle Phil — James Avery, later of The Fresh Prince of Bel-Air"
     ],
-    "estimatedValue": "$20–70 raw, Measured on this card: the middle half of ungraded sales falls between $2.50 and $6, median $3, from 18 sold singles, with the full range running Under $1 to $125. Certified, it runs about $16 in PSA 5 up to about $1,300 in PSA 10.",
-    "rawPriceUsd": "$2.50 – $6",
+    "estimatedValue": "The Shredder's lowest-numbered item in the set is sticker #5; his base card is #25. Measured on this card: the middle half of ungraded sales falls between $2 and $5, median $3.60, from 18 sold singles, with the full range running $0.99 to $9.99.",
+    "rawPriceUsd": "$2 – $5",
     "priceBasis": "raw",
     "gradedPrices": [
       {
-        "grade": "PSA 5",
-        "price": "$16",
-        "sales": 1
-      },
-      {
-        "grade": "PSA 6",
-        "price": "$16",
+        "grade": "PSA 7",
+        "price": "$27",
         "sales": 1
       },
       {
         "grade": "PSA 8",
-        "price": "$55",
-        "sales": 10
+        "price": "$70",
+        "sales": 1
       },
       {
         "grade": "PSA 9",
-        "price": "$200",
-        "sales": 5
-      },
-      {
-        "grade": "PSA 10",
-        "price": "$1,300",
-        "sales": 2
+        "price": "$95",
+        "sales": 3
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "9",
+      "cert": "173952534"
+    },
     "image": "shredder-1989-topps.jpg",
     "note": ""
   },
@@ -8767,7 +8753,7 @@
       "The printing is riddled with errors: #122 Shockwave exists as a reverse negative, and #105 Buzzsaw and #108 Laserbeak were run with the art rotated 180 degrees",
       "A second series was planned and never produced; the Australian edition is a different 100-card set, numbered its own way and sold four to a pack with gum"
     ],
-    "estimatedValue": "$15 – $50 raw; about Measured on this card: the middle half of ungraded sales falls between $95 and $425, median $220, from 19 sold singles, with the full range running $37 to $916. Certified, it runs about $260 in PSA 5 up to about $2,000 in PSA 10.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $95 and $425, median $220, from 19 sold singles, with the full range running $37 to $916. Certified, it runs about $260 in PSA 5 up to about $2,000 in PSA 10.",
     "rawPriceUsd": "$95 – $425",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -8921,7 +8907,7 @@
       "He exists on several background colours; this one is catalogued by PSA as the blue background",
       "The 24 stickers that came with the set are unnumbered, which makes a complete sticker run unusually hard to prove"
     ],
-    "estimatedValue": "$15 – $60 raw; about Measured on this card: the middle half of ungraded sales falls between $35 and $140, median $50, from 19 sold singles, with the full range running $1.50 to $499.99. Certified, it runs about $200 in PSA 8 up to about $2,000 in PSA 10.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $35 and $140, median $50, from 19 sold singles, with the full range running $1.50 to $499.99. Certified, it runs about $200 in PSA 8 up to about $2,000 in PSA 10.",
     "rawPriceUsd": "$35 – $140",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -8976,7 +8962,7 @@
       "He appears twice more in the same set, on action card #88 \"Snake-Eyes Fires\" and on one of the mini stickers",
       "Packs were blisters with the top card visible, so packs showing a key character face-up still carry a premium; cards 96 and 192 are checklists"
     ],
-    "estimatedValue": "$20 – $60 raw; about Measured on this card: the middle half of ungraded sales falls between $130 and $200, median $170, from 14 sold singles, with the full range running $31.59 to $635. A PSA 9 has sold at $350.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $130 and $200, median $170, from 14 sold singles, with the full range running $31.59 to $635. A PSA 9 has sold at $350.",
     "rawPriceUsd": "$130 – $200",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -9026,7 +9012,7 @@
       "His four move cards run consecutively: #85 Harpoon, #86 Teleport, #87 Throw, #88 Head Blow",
       "The set's only promo card is Sonya Blade, not Scorpion, despite him being the franchise mascot"
     ],
-    "estimatedValue": "$2 – $10 raw; Measured on this card: the middle half of ungraded sales falls between $9 and $13, median $11, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $3.99 to $15.95. Certified, it runs about $50 in PSA 7 up to about $300 in PSA 8.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $9 and $13, median $11, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $3.99 to $15.95. Certified, it runs about $50 in PSA 7 up to about $300 in PSA 8.",
     "rawPriceUsd": "$9 – $13",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -9118,7 +9104,7 @@
       "Cards 73 to 81 were a nine-card puzzle tucked into certain Deluxe Edition soundtrack CDs, and 82 to 105 were a separate Walmart-exclusive run, pushing the full checklist to 115",
       "She has a second, harder card in the same numbering — #100, Walmart exclusive"
     ],
-    "estimatedValue": "$1 – $4 raw; Measured on this card: the middle half of ungraded sales falls between $2 and $3, median $3, from 12 sold singles, with the full range running $1 to $4.99.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $2 and $3, median $3, from 12 sold singles, with the full range running $1 to $4.99.",
     "rawPriceUsd": "$2 – $3",
     "priceBasis": "raw",
     "gradedPrices": [],
@@ -9234,7 +9220,7 @@
       "He is #1 in three different subsets at once: the base set, the Embossed Foil parallel and the retail-only Flix-Pix lenticulars",
       "Hobby packs carried hand-drawn sketch cards at 1:24 and never went to retail, while the lenticulars were retail-only at 1:12, so no single box configuration could complete the master set"
     ],
-    "estimatedValue": "$5 – $20 raw; Measured on this card: the middle half of ungraded sales falls between $30 and $90, median $45, from 9 sold singles, with the full range running Under $1 to $99.99. A PSA 10 has sold at $130.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $30 and $90, median $45, from 9 sold singles, with the full range running Under $1 to $99.99. A PSA 10 has sold at $130.",
     "rawPriceUsd": "$30 – $90",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -9436,7 +9422,7 @@
       "The sticker still carries a 1984 Columbia Pictures copyright line even though Topps printed it in 1988",
       "Fright Flicks is the only mainstream card set ever to feature the original Ghostbusters; the Canadian O-Pee-Chee version runs 101 cards with blue backs instead of yellow"
     ],
-    "estimatedValue": "$4 – $8 raw; about Measured on this card: the middle half of ungraded sales falls between $2.50 and $5, median $3.50, from 12 sold singles, with the full range running $1.69 to $6.95. Certified, it runs about $9 in PSA 6 up to about $75 in PSA 8.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $2.50 and $5, median $3.50, from 12 sold singles, with the full range running $1.69 to $6.95. Certified, it runs about $9 in PSA 6 up to about $75 in PSA 8.",
     "rawPriceUsd": "$2.50 – $5",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -9487,7 +9473,7 @@
       "PSA slabs it as \"GLBTRTTRS\" because the same promotion's Harlem Globetrotters cards are catalogued by Beckett as a basketball issue, giving two hobbies a claim on identical cardboard",
       "The cards went loose into the bread bag rather than wrapped, so staining and food taint are the norm — and the Scooby checklist card is so short-printed that dealers call a 25-card set complete without it"
     ],
-    "estimatedValue": "$10 – $25 raw; Measured on this card: the middle half of ungraded sales falls between $15 and $16, median $15, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $15 to $17.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $15 and $16, median $15, from 3 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $15 to $17.",
     "rawPriceUsd": "$15 – $16",
     "priceBasis": "raw",
     "gradedPrices": [],
@@ -9583,7 +9569,7 @@
       "The whole set is unnumbered, so there is no \"#1 Steve\" — part of why graded copies barely exist",
       "Steve had no official name for years: Notch jokingly called him \"Mr. Minecraft\", then tweeted the name with a question mark, and Pocket Edition Lite called him \"Stevie\""
     ],
-    "estimatedValue": "$3 – $12 raw; Measured on this card: the middle half of ungraded sales falls between $180 and $375, median $240, from 21 sold singles, with the full range running $22.93 to $599.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $180 and $375, median $240, from 21 sold singles, with the full range running $22.93 to $599.",
     "rawPriceUsd": "$180 – $375",
     "priceBasis": "raw",
     "gradedPrices": [],
@@ -10220,7 +10206,7 @@
       "Because thirty of the seventy-two base cards are plot summaries, base #05's text is about Jon Snow leaving for the Wall without being a Jon Snow card",
       "Fantasy Flight's A Game of Thrones card game launched in 2002 with illustrated character art, so this is the first photographic Game of Thrones card rather than the first of any kind"
     ],
-    "estimatedValue": "$2 – $8 raw; Measured on this card: the middle half of ungraded sales falls between $60 and $130, median $120, from 7 sold singles, with the full range running $14.99 to $129.99.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $60 and $130, median $120, from 7 sold singles, with the full range running $14.99 to $129.99.",
     "rawPriceUsd": "$60 – $130",
     "priceBasis": "raw",
     "gradedPrices": [],
@@ -10658,7 +10644,7 @@
       "The sticker that bears his name is a crop of this card's image, so his first solo billing in the set is a cut-out of a photograph he shares",
       "Series 1 is the famous blue-bordered run; Topps worked through five colours in 1977 and 1978, and the card backs assemble into two jigsaw puzzles"
     ],
-    "estimatedValue": "$5 – $20 raw depending on centring; Measured on this card: the middle half of ungraded sales falls between $2.50 and $6, median $5, from 31 sold singles, with the full range running Under $1 to $72.45. Certified, it runs about $20 in PSA 4 up to about $90 in PSA 7.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $2.50 and $6, median $5, from 31 sold singles, with the full range running Under $1 to $72.45. Certified, it runs about $20 in PSA 4 up to about $90 in PSA 7.",
     "rawPriceUsd": "$2.50 – $6",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -10838,7 +10824,7 @@
       "The grade gap is steep for a card this recent: raw copies change hands for a dollar or two while a PSA 9 has sold around $195",
       "Her comic debut followed within the same year — The Batman Adventures #12, September 1993 — and Mad Love came in February 1994"
     ],
-    "estimatedValue": "$1 – $20 raw; about Measured on this card: the middle half of ungraded sales falls between $17 and $50, median $30, from 20 sold singles, with the full range running $5 to $58.33. Certified, it runs about $180 in PSA 7 up to about $190 in PSA 9.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $17 and $50, median $30, from 20 sold singles, with the full range running $5 to $58.33. Certified, it runs about $180 in PSA 7 up to about $190 in PSA 9.",
     "rawPriceUsd": "$17 – $50",
     "priceBasis": "raw",
     "gradedPrices": [

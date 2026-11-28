@@ -127,6 +127,20 @@ for (const c of cards) {
     add('F. entry does not say which card it is', `${id} — ${c.setInfo.slice(0, 74)}`)
   }
 
+  // ---- a price fragment stranded in front of the measured one ----
+  // Entries used to open with an unsourced range ("$15 - $50 raw; about") that
+  // a later correction left in place when the measured figure was prepended
+  // underneath it. The reader then sees two different prices for one card, the
+  // stale one first. There must be nothing but prose before "Measured on this
+  // card".
+  {
+    const v = c.estimatedValue || ''
+    const stale = v.match(/^[^.]{0,80}?\$[\d,.]+\s*[\u2013-]\s*\$?[\d,.]+[^.]{0,40}?(?=Measured on this card|Raw copies)/)
+    if (stale && !/^Measured|^Raw copies/.test(v)) {
+      add('D. stale price fragment before the measured one', `${id} — "${stale[0].trim()}"`)
+    }
+  }
+
   // ---- cross-field ----
   // A second year in setInfo is usually legitimate context — a copyright line,
   // a reprint, a dating dispute, an earlier related card — so only flag years
