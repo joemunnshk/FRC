@@ -7974,31 +7974,32 @@
     "noCardReason": "",
     "id": "kirby-1993-carddass",
     "character": "Kirby",
-    "year": 1993,
-    "setInfo": "Bandai Carddass Kirby #1 \"Vegetable Valley\" — prism holo",
-    "description": "Bandai gave Kirby a Carddass set in 1993, the year Kirby's Adventure reached the Famicom, and he takes card 1. The scene is Vegetable Valley, the game's first world, with the prism foil cut into the sky and the treetops so the whole card glitters around him.",
+    "year": 1992,
+    "setInfo": "Nintendo Power Super Power Club #1 ‘Kirby's Dream Land’ (United States)",
+    "description": "Kirby's first card came out of a magazine. Nintendo Power ran the Super Power Club as perforated cards bound into its issues, and #1 of the series is Kirby's Dream Land — the white puffball against the green of the first level, the Super Power Club wordmark in yellow across the foot. The Bandai Carddass set that this entry named for months is real, but it is 1993, a year later.",
     "funFacts": [
-      "Card number 1 of the set — the first Kirby card is also the first card in its set",
-      "Vegetable Valley is the opening world of Kirby's Adventure",
-      "Kirby was pink by accident: his designer drew him as a placeholder and Miyamoto assumed the colour was final"
+      "Card #1 of the whole Super Power Club series — Nintendo gave the slot to a character who was three months old",
+      "The cards came perforated into the magazine, so most were torn out badly and clean ones are scarce for a card worth a few dollars",
+      "Bandai's Carddass Kirby set does exist — #1 is 'Vegetable Valley' — but it is 1993",
+      "Kirby is white on this card, as he was on the American box art: Nintendo of America thought a pink hero looked soft"
     ],
-    "estimatedValue": "$30–90 raw",
-    "rawPriceUsd": "$30 – $90",
+    "estimatedValue": "Kirby's first card is this one, not the 1993 Bandai Carddass card the entry named for months. Measured on this card: the middle half of ungraded sales falls between $5 and $20, median $6, from 12 sold singles, with the full range running $4 to $24.57.",
+    "rawPriceUsd": "$5 – $20",
     "priceBasis": "raw",
     "gradedPrices": [],
     "exampleCert": null,
-    "image": "kirby-1993-carddass.jpg",
+    "image": "kirby.jpg",
     "sources": [
       {
-        "label": "WiKirby — Kirby's Adventure",
-        "url": "https://wikirby.com/wiki/Kirby%27s_Adventure"
+        "label": "Wikipedia — Nintendo Power",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Power"
       },
       {
-        "label": "Wikipedia — Kirby (character)",
-        "url": "https://en.wikipedia.org/wiki/Kirby_(character)"
+        "label": "WiKirby — Kirby’s Dream Land",
+        "url": "https://wikirby.com/wiki/Kirby%27s_Dream_Land"
       }
     ],
-    "note": "No evidence could be found that a Carddass Kirby set exists at all — WiKirby has no hits for カードダス. The pink-colour fun fact also contradicts its own cited source."
+    "note": "This entry previously carried a note saying no Carddass Kirby set could be found to exist. That was wrong — it does, dated 1993, with #1 'Vegetable Valley' and #3 'Butter Building'. It is simply a year later than the Nintendo Power card."
   },
   {
     "mediaRank": null,
@@ -12892,5 +12893,183 @@
     ],
     "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $130 and $441, median $195, from 11 sold singles, with the full range running $100 to $548. A PSA 8 has sold at $800.",
     "rawPriceUsd": "$130 – $441"
+  },
+  {
+    "franchise": "South Park",
+    "year": 1998,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 8",
+        "price": "$675",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 9",
+        "price": "$1,025",
+        "sales": 3
+      }
+    ],
+    "exampleCert": null,
+    "note": "",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Wikipedia — South Park",
+        "url": "https://en.wikipedia.org/wiki/South_Park"
+      },
+      {
+        "label": "Comic Images — company history",
+        "url": "https://en.wikipedia.org/wiki/Comic_Images"
+      }
+    ],
+    "id": "cartman-1998-comic-images",
+    "character": "Eric Cartman",
+    "image": "sp-cartman.jpg",
+    "setInfo": "Comic Images South Park, 1998 — 70-card base set #2 ‘Eric Cartman’",
+    "description": "Comic Images put out the first South Park cards in 1998, the year after the show launched, and the base set opens with a disclaimer card at #1 — the South Park road sign and the Comedy Central logo, no characters on it. The boys follow immediately: Cartman #2, Stan #3, Kyle #4, Kenny #5. Cartman takes #2, standing at the bus stop in the red coat and blue hat, mouth open. It is the most wanted card in the set by a distance — a PSA 9 has sold for over a thousand dollars, which is more than the other three boys put together.",
+    "funFacts": [
+      "Card #2, immediately after the disclaimer — the set puts him ahead of Stan and Kyle",
+      "Trey Parker voices him, and has said the character started as an impression of a man he knew at film school",
+      "PSA 9s have sold between $700 and $1,200, far above the rest of the set"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $134 and $230, median $168, from 7 sold singles, with the full range running $103.50 to $300. Certified, a PSA 8 has sold at $675 and PSA 9s at about $1,025.",
+    "rawPriceUsd": "$134 – $230"
+  },
+  {
+    "franchise": "South Park",
+    "year": 1998,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 6",
+        "price": "$150",
+        "sales": 1
+      }
+    ],
+    "exampleCert": null,
+    "note": "",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Wikipedia — South Park",
+        "url": "https://en.wikipedia.org/wiki/South_Park"
+      },
+      {
+        "label": "Comic Images — company history",
+        "url": "https://en.wikipedia.org/wiki/Comic_Images"
+      }
+    ],
+    "id": "stan-1998-comic-images",
+    "character": "Stan Marsh",
+    "image": "sp-stan.jpg",
+    "setInfo": "Comic Images South Park, 1998 — 70-card base set #3 ‘Stan Marsh’",
+    "description": "Comic Images put out the first South Park cards in 1998, the year after the show launched, and the base set opens with a disclaimer card at #1 — the South Park road sign and the Comedy Central logo, no characters on it. The boys follow immediately: Cartman #2, Stan #3, Kyle #4, Kenny #5. Stan is #3, head on against a pink wall in the brown coat and the red-and-blue bobble hat. He is the closest the show has to a lead and the third card in its first set.",
+    "funFacts": [
+      "Card #3 of 70",
+      "Trey Parker voices him and named him after himself in all but name — Stan is the stand-in",
+      "He sells for a fraction of Cartman despite being the nominal lead"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $13 and $38, median $23, from 6 sold singles, with the full range running $4.99 to $50. Certified, a CGC 8 has sold at $51 and a PSA 6 at $150.",
+    "rawPriceUsd": "$13 – $38"
+  },
+  {
+    "franchise": "South Park",
+    "year": 1998,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 8",
+        "price": "$205",
+        "sales": 2
+      },
+      {
+        "grade": "PSA 9",
+        "price": "$1,020",
+        "sales": 1
+      }
+    ],
+    "exampleCert": null,
+    "note": "",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Wikipedia — South Park",
+        "url": "https://en.wikipedia.org/wiki/South_Park"
+      },
+      {
+        "label": "Comic Images — company history",
+        "url": "https://en.wikipedia.org/wiki/Comic_Images"
+      }
+    ],
+    "id": "kyle-1998-comic-images",
+    "character": "Kyle Broflovski",
+    "image": "sp-kyle.jpg",
+    "setInfo": "Comic Images South Park, 1998 — 70-card base set #4 ‘Kyle Broslofski’ — the set misspells his name",
+    "description": "Comic Images put out the first South Park cards in 1998, the year after the show launched, and the base set opens with a disclaimer card at #1 — the South Park road sign and the Comedy Central logo, no characters on it. The boys follow immediately: Cartman #2, Stan #3, Kyle #4, Kenny #5. Kyle is #4, in the orange coat and the green ushanka. The card prints his surname as BROSLOFSKI, which is not how the show spells it, and the misspelling is carried through the whole Comic Images run.",
+    "funFacts": [
+      "The card spells him Broslofski; the show spells him Broflovski",
+      "Card #4 of 70",
+      "Matt Stone voices him and gave him his own family background, which is why Kyle is the one who gets the moral speeches"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $20 and $26, median $25, from 8 sold singles, with the full range running $18.63 to $51. Certified, PSA 8s have sold between $105 and $305 and a PSA 9 at $1,020.",
+    "rawPriceUsd": "$20 – $26"
+  },
+  {
+    "franchise": "South Park",
+    "year": 1998,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 9",
+        "price": "$900",
+        "sales": 1
+      }
+    ],
+    "exampleCert": null,
+    "note": "",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Wikipedia — South Park",
+        "url": "https://en.wikipedia.org/wiki/South_Park"
+      },
+      {
+        "label": "Comic Images — company history",
+        "url": "https://en.wikipedia.org/wiki/Comic_Images"
+      }
+    ],
+    "id": "kenny-1998-comic-images",
+    "character": "Kenny McCormick",
+    "image": "sp-kenny.jpg",
+    "setInfo": "Comic Images South Park, 1998 — 70-card base set #5 ‘Kenny McCormick’",
+    "description": "Comic Images put out the first South Park cards in 1998, the year after the show launched, and the base set opens with a disclaimer card at #1 — the South Park road sign and the Comedy Central logo, no characters on it. The boys follow immediately: Cartman #2, Stan #3, Kyle #4, Kenny #5. Kenny is #5, sitting on the school bus in the orange parka with only his eyes showing. The back runs a block of text about his family that ends by noting he would have wanted you to remember the good times.",
+    "funFacts": [
+      "Card #5 of 70",
+      "The set also carries a chase run called The Many Deaths of Kenny, printed on OmniChrome foil",
+      "He dies in almost every episode of the first five seasons, which the card back treats as a given"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $25 and $75, median $57, from 11 sold singles, with the full range running $13.50 to $102.50. Certified, a CGC 9 has sold at $47 and a PSA 9 at $900.",
+    "rawPriceUsd": "$25 – $75"
   }
 ]

@@ -149,7 +149,7 @@ export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
 export const CATEGORY_CAPTIONS: Record<Category, string> = {
   media:
     'The 50 highest-grossing media franchises of all time, ranked by lifetime revenue — and the first trading card for each one.',
-  tcg: 'A landmark card from each major trading card game, from Magic’s Black Lotus to Lorcana and beyond.',
+  tcg: 'The first card of each major trading card game — one card from each game’s debut release, from Magic’s Black Lotus to Lorcana and beyond.',
   icons: 'The first trading card ever printed for each character, however obscure the set it hid in.',
 }
 
