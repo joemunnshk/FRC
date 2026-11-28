@@ -59,6 +59,13 @@ function MethodPage() {
         sales it rests on, because one auction is an anecdote and five are a price.
       </p>
       <p>
+        A graded ladder only runs one way: the same card in a better holder is not worth less. Where
+        one went backwards the culprit was always a rung resting on a single sale — a damaged copy,
+        an auction nobody bid on, a mis-titled listing — so those rungs were removed. A rung with a
+        real sample size stays even where the ladder stays bumpy, because then it is the market that
+        is bumpy and not the measurement.
+      </p>
+      <p>
         {thin} entries rest on fewer than six sales and say so. {noPrice} show no price at all:
         either sellers never cite a card number for that set, so only the whole set could be
         measured, or the card could not be isolated from its siblings. A figure for the wrong card

@@ -391,11 +391,6 @@
         "sales": 1
       },
       {
-        "grade": "PSA 3",
-        "price": "$90",
-        "sales": 1
-      },
-      {
         "grade": "PSA 4",
         "price": "$319",
         "sales": 4
@@ -408,11 +403,6 @@
       {
         "grade": "PSA 6",
         "price": "$860",
-        "sales": 1
-      },
-      {
-        "grade": "PSA 7",
-        "price": "$238",
         "sales": 1
       },
       {
@@ -589,11 +579,6 @@
     "rawPriceUsd": "$170 – $400",
     "priceBasis": "raw",
     "gradedPrices": [
-      {
-        "grade": "PSA 3",
-        "price": "$1,575",
-        "sales": 1
-      },
       {
         "grade": "PSA 4",
         "price": "$650",
@@ -2393,35 +2378,21 @@
   {
     "id": "dceu-1940-superman-12",
     "franchise": "DC Extended Universe",
-    "character": "Superman",
-    "year": 1940,
-    "setInfo": "Gum, Inc. Superman #12 'Superman's Arch Enemy'",
-    "description": "The DCEU is a film continuity launched in 2013, not a character, so it has no debut card. The nearest real card belongs to the hero who started it: Man of Steel opened the DCEU, and Superman's own first cards are the 1940 Gum, Inc. set — seventy-three years earlier. Card #12, 'Superman's Arch Enemy', even anticipates the conflict the film series would build itself around.",
+    "character": "Superman (Henry Cavill)",
+    "year": 2019,
+    "setInfo": "Cryptozoic CZX Super Heroes & Super-Villains #25 ‘Superman Stands Trial’",
+    "description": "The DC Extended Universe is a film continuity launched in 2013 with Man of Steel, and for six years nobody carded it: the Superman sets of the period are comic-based, and the films themselves got posters and figures rather than cardboard. Cryptozoic's 2019 CZX set is the first to put the screen cast on cards, and #25 is the lowest-numbered Superman in it — Henry Cavill in the Senate hearing from Batman v Superman, the title printed across the foot as ‘Superman Stands Trial’.",
     "funFacts": [
-      "Man of Steel launched the DCEU in 2013; Superman's first cards predate it by seventy-three years",
-      "Same Philadelphia publisher, Gum Inc., that made the 1935 Mickey Mouse cards in this database",
-      "The film series was retired and rebooted as the DCU before it ever established a card identity of its own"
+      "The DCEU ran for six years and seven films before a trading card set covered it",
+      "#25 is the lowest-numbered card in the set to show Cavill's Superman; he is also on #32, #33, #34 and #36",
+      "The set is 54 base cards and mixes the DCEU with the Nolan Batman films, so Heath Ledger's Joker is in the same run",
+      "Cavill played Superman across four films before the continuity was wound up in 2022"
     ],
-    "estimatedValue": "The DCEU has no card of its own, so the figure here belongs to the card standing in for it: Gum, Inc. #12, 'Superman's Arch Enemy'. No ungraded sale of it could be found; two certified sales are on record, a PSA 1.5 at $799 and a PSA 2 at $1,600, each a single sale. The same card is also Lex Luthor's first, and it is indexed under his name elsewhere in this database.",
-    "rawPriceUsd": "$799 – $1,600",
-    "priceBasis": "graded",
-    "gradedPrices": [
-      {
-        "grade": "PSA 1.5",
-        "price": "$799",
-        "sales": 1
-      },
-      {
-        "grade": "PSA 2",
-        "price": "$1,600",
-        "sales": 1
-      }
-    ],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "2",
-      "cert": "164376585"
-    },
+    "estimatedValue": "Measured on this card: a single sold single at $10. One sale is an anecdote rather than a price, and it is quoted here only because it is what exists. The red /80 parallel of the same card sells around $50.",
+    "rawPriceUsd": "$10",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
     "image": "dceu.jpg",
     "noCardReason": "",
     "mediaRank": 50,
@@ -2431,27 +2402,11 @@
     ],
     "sources": [
       {
-        "label": "Cardboard Connection — 1940 Gum, Inc. Superman",
-        "url": "https://www.cardboardconnection.com/1940-gum-inc-superman-trading-cards"
-      },
-      {
-        "label": "PSA Set Registry — 1940 Gum Inc. Superman (R145), the Man of Steel's first set",
-        "url": "https://www.psacard.com/articles/articleview/7306/psa-set-registry-1940-gum-inc-superman-trading-card-r145-man-steels-first"
-      },
-      {
-        "label": "Pre-War Cards — 1940 Gum, Inc. Superman set and checklist",
-        "url": "https://prewarcards.com/2019/07/18/1940-gum-inc-superman-set-checklist-play-ball-cards/"
-      },
-      {
-        "label": "Trading Card Database — Gum, Inc. Superman (R145)",
-        "url": "https://www.tcdb.com/Checklist.cfm/sid/74371/1941-Gum-Inc.-Superman-(R145)"
-      },
-      {
         "label": "Wikipedia — List of highest-grossing media franchises",
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
       }
     ],
-    "note": ""
+    "note": "Whether #25 is the DCEU's first card at all is open. Cryptozoic issued Batman v Superman promo cards around the film's 2016 release, and promos count under this collection's own rule; none could be dated or numbered from a reachable source, so the 2019 base card stands until one can be."
   },
   {
     "mediaRank": null,
@@ -3434,11 +3389,6 @@
         "sales": 1
       },
       {
-        "grade": "PSA 5",
-        "price": "$100",
-        "sales": 1
-      },
-      {
         "grade": "PSA 6",
         "price": "$170",
         "sales": 3
@@ -4138,7 +4088,7 @@
         "url": "https://en.wikipedia.org/wiki/Doctor_Eggman"
       }
     ],
-    "note": "The entry previously named sticker #2, which is 'Sonic Sneakers!' — a picture of shoes. #18 is the lowest sticker in the set that has been seen to show Robotnik; stickers between #3 and #17 could not be checked, so a lower one may exist."
+    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out."
   },
   {
     "noCardReason": "",
@@ -5773,11 +5723,6 @@
         "sales": 1
       },
       {
-        "grade": "PSA 6",
-        "price": "$10",
-        "sales": 1
-      },
-      {
         "grade": "PSA 8",
         "price": "$55",
         "sales": 3
@@ -7352,9 +7297,9 @@
       "He is drawn as a mandrill, not the baboon the script calls him",
       "His name is simply the Swahili word for \"friend\""
     ],
-    "estimatedValue": "Rafiki's first card is #5, the presentation scene. The earlier figure ($1 – $8) was measured on #72 and has been withdrawn rather than carried over to a card it was never a price for. No card-level price is published here because none exists: the 1994 SkyBox Lion King market on eBay is almost entirely sealed product, complete sets and ‘you pick’ lots, and sellers rarely cite a card number. Measuring the set instead would reproduce exactly the error this database has spent its corrections undoing.",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
+    "estimatedValue": "Rafiki's first card is #5, the presentation scene. The earlier figure ($1 – $8) was measured on #72 and has been withdrawn rather than carried over to a card it was never a price for. Measured on this card: the middle half of ungraded sales falls between $1.32 and $1.99, median $1.79, from 5 sold singles, with the full range running $1 to $1.99.",
+    "rawPriceUsd": "$1.32 – $1.99",
+    "priceBasis": "raw",
     "gradedPrices": [],
     "exampleCert": null,
     "image": "rafiki-1994-skybox.jpg",
@@ -8433,11 +8378,6 @@
       {
         "grade": "PSA 6",
         "price": "$30",
-        "sales": 1
-      },
-      {
-        "grade": "PSA 7",
-        "price": "$17",
         "sales": 1
       },
       {
@@ -9836,11 +9776,6 @@
         "grade": "PSA 8",
         "price": "$575",
         "sales": 6
-      },
-      {
-        "grade": "PSA 9",
-        "price": "$220",
-        "sales": 2
       }
     ],
     "exampleCert": {
