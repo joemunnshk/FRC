@@ -231,7 +231,7 @@
         "url": "https://en.wikipedia.org/wiki/Mario"
       }
     ],
-    "note": "The card prints © 1981 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing — menko carry no issue date, and this collection has been caught by that difference before. Amada also reissued the same designs in 1985, and those reprints are sold as 1981 by sellers who have not looked closely. What is not in doubt is that it is a Donkey Kong arcade-era Japanese issue and so predates the 1982 Topps set."
+    "note": "Dating rests on the card's own copyright line, © 1981 Nintendo Co., Ltd., and on what it shows: the 1981 arcade game, with Pauline, before Donkey Kong Jr. renamed Jumpman to Mario. Amada reissued the designs in 1985 and sellers list those reprints as 1981, so check the stock and the back before buying one."
   },
   {
     "id": "spongebob-2003-upper-deck",
@@ -7859,46 +7859,36 @@
     "noCardReason": "",
     "id": "luigi-1989-carddass",
     "character": "Luigi",
-    "year": 1989,
-    "setInfo": "Bandai Carddass Super Mario Bros. 3 #5 ルイージとピーチ姫 — prism, 200 points, World 8",
-    "description": "Bandai ran a Carddass vending set for Super Mario Bros. 3 in Japan, catalogued by PSA as 1989 though the art is stamped © 1988 Nintendo, the year the game shipped there. Cards carry a point value, the world the scene comes from, and a line of dialogue across the top. Luigi's first card is #5, titled \"Luigi and Princess Peach\", a prism holo showing him pulling Peach and Toad out of the Dark Land. He has to share it — there is no solo Luigi card in the set, which is the story of his entire career.",
+    "year": 1983,
+    "setInfo": "Amada / Nintendo Mario Bros. round menko (Japan), unnumbered — © 1983 Nintendo Co., Ltd. printed on the front",
+    "description": "Luigi was invented for the 1983 Mario Bros. arcade machine as a second player in green, and Amada had him on a menko disc the same year: MARIO BROS. across the top, Mario in blue at the left, Luigi in green at the right, a shellcreeper flipped between them, and © 1983 Nintendo Co., Ltd. along the foot. The 1989 Carddass card this entry named for months comes six years later.",
     "funFacts": [
-      "Titled for Luigi and Peach together — the set gives him no card of his own",
-      "Stamped © 1988 Nintendo even though the set is catalogued as 1989",
-      "The scene is World 8, the Dark Land, the last world of Super Mario Bros. 3"
+      "He exists because Mario Bros. needed a second player — he started as a palette swap of his brother in green",
+      "Menko are a playground game: you throw your card down to flip your opponent’s, which is why flat copies are scarce",
+      "The card carries Mario as well, so it is the first Mario Bros. card for both of them — Mario’s own first card is the 1981 Donkey Kong menko, two years earlier",
+      "Amada reissued these designs in 1985 and sellers list the reprints as 1983, so the year on its own is not enough to go on"
     ],
-    "estimatedValue": "$40–120 raw, $250+ in PSA 9 Only 1 ungraded sale could be found, so the figure shown is a certified one: $300 in PSA 7, from 4 sales. The ungraded sale was at $500. Certified, it runs about $65 in PSA 6 up to about $300 in PSA 7.",
-    "rawPriceUsd": "$300",
-    "priceBasis": "graded",
-    "gradedPrices": [
-      {
-        "grade": "PSA 6",
-        "price": "$65",
-        "sales": 1
-      },
-      {
-        "grade": "PSA 7",
-        "price": "$300",
-        "sales": 4
-      }
-    ],
+    "estimatedValue": "Luigi's first card is this one, not the 1989 Carddass card the entry named for months. Measured on this card: three sold singles, two at $32.70 and $50 and one at $300. Three sales are an anecdote rather than a price, and the spread is too wide to quote a band — ordinary copies change hands around $33 to $50, and the $300 sale was listed as a rarity.",
+    "rawPriceUsd": "$33 – $50",
+    "priceBasis": "raw",
+    "gradedPrices": [],
     "exampleCert": null,
-    "image": "luigi-1989-carddass.jpg",
+    "image": "luigi-menko-1983.jpg",
     "sources": [
       {
-        "label": "Wikipedia — Carddass",
-        "url": "https://en.wikipedia.org/wiki/Carddass"
-      },
-      {
-        "label": "Wikipedia — Super Mario Bros. 3",
-        "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3"
+        "label": "Wikipedia — Mario Bros.",
+        "url": "https://en.wikipedia.org/wiki/Mario_Bros."
       },
       {
         "label": "Wikipedia — Luigi",
         "url": "https://en.wikipedia.org/wiki/Luigi"
+      },
+      {
+        "label": "Wikipedia — Menko",
+        "url": "https://en.wikipedia.org/wiki/Menko"
       }
     ],
-    "note": ""
+    "note": "The card prints © 1983 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing. Amada reissued the same designs in 1985 and those reprints are routinely sold as 1983. What is not in doubt is that it is a Mario Bros. arcade-era Japanese issue and so predates the 1989 Carddass card."
   },
   {
     "mediaRank": null,
