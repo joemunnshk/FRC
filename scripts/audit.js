@@ -121,7 +121,9 @@ for (const c of cards) {
     /\b[A-Z]{1,4}-[A-Z]?\d{2,3}\b/,          // SP-002, C-J09, BO-01, DPT-83
     /[\u4e00-\u9fff]-\s?\d/,                // 忍-1
     /['"“”‘’][^'"“”‘’]{4,}['"“”‘’]/,         // identified by its printed caption
-    /unnumbered|card number unestablished|no trading card release|carry no printed date/i,
+    /unnumbered|no trading card release|carry no printed date/i,
+    /(card|sticker|promo) number (unestablished|could not)|number unestablished/i,
+    /prints no collector numbers|carries no number|catalogued by name|identified by name|suits and ranks|was not established/i,
   ]
   if (c.image && !NAMES_A_CARD.some((re) => re.test(c.setInfo))) {
     add('F. entry does not say which card it is', `${id} — ${c.setInfo.slice(0, 74)}`)
