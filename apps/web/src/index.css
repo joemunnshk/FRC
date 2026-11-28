@@ -816,7 +816,7 @@ p {
 
 @media (max-width: 640px) {
   .site-header {
-    padding: 2rem 0 1.5rem;
+    padding: 1.4rem 0 1rem;
   }
 
   /* Too narrow to sit side by side — stack and centre instead. */
@@ -837,10 +837,18 @@ p {
     position: static;
   }
 
+  /* The base rule wraps the pills so none overflows a narrow page. On a phone
+     that turned three tabs into three stacked rows, and together with the
+     search box and both dropdowns the controls filled the whole first screen
+     before a single card appeared. One scrolling row instead. */
   .tabs {
-    gap: 1.25rem;
+    gap: 0.5rem;
+    flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
+    padding: 0.85rem 1.25rem 0;
+    /* let the row run to the screen edge, so it reads as scrollable */
+    scroll-padding-left: 1.25rem;
   }
 
   .tabs::-webkit-scrollbar {
@@ -852,11 +860,22 @@ p {
   }
 
   .controls {
-    gap: 0.6rem;
+    gap: 0.5rem;
+    padding: 0.7rem 1.25rem 0.85rem;
   }
 
+  /* Side by side, the two dropdowns cost one row instead of two. */
   .control {
-    flex: 1 1 auto;
+    flex: 1 1 calc(50% - 0.25rem);
+    min-width: 0;
+  }
+
+  .control > span {
+    display: none;
+  }
+
+  .search-field {
+    flex: 1 1 100%;
   }
 
   .control select {
@@ -1275,4 +1294,14 @@ p {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-faint);
+}
+
+
+/* The "/" badge advertises a keyboard shortcut. On a touch device there is no
+   keyboard to press it with, so it is just clutter taking width from the
+   search placeholder. */
+@media (hover: none) and (pointer: coarse) {
+  .search-hint {
+    display: none;
+  }
 }
