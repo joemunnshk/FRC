@@ -12253,5 +12253,159 @@
       }
     ],
     "note": "The card prints © 1981 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing — menko carry no issue date, and this collection has been caught by that difference before. Amada also reissued the same designs in 1985, and those reprints are sold as 1981 by sellers who have not looked closely. What is not in doubt is that it is a Donkey Kong arcade-era Japanese issue and so predates the 1982 Topps set."
+  },
+  {
+    "franchise": "Pokémon",
+    "year": 1996,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "CGC 5",
+        "price": "$349",
+        "sales": 1
+      },
+      {
+        "grade": "CGC 8",
+        "price": "$850",
+        "sales": 1
+      }
+    ],
+    "exampleCert": null,
+    "note": "",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Bulbapedia — Expansion Pack (Japanese Base Set)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Expansion_Pack_(TCG)"
+      },
+      {
+        "label": "Wikipedia — Pokémon Trading Card Game",
+        "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      }
+    ],
+    "id": "charizard-1996-base",
+    "character": "Charizard",
+    "image": "pk-charizard.jpg",
+    "setInfo": "Media Factory Pokémon Expansion Pack (Japanese Base Set) No.006 リザードン — holo",
+    "description": "The Japanese Base Set — Expansion Pack, October 1996 — is where the whole Pokémon card game starts, and Charizard is No.006 in it, holo, LV.76, 120 HP, with the Energy Burn power and a Fire Spin that costs four energy and discards two. The English Base Set card everyone knows, 4/102, is three years later. He is リザードン, Lizardon, in Japanese.",
+    "funFacts": [
+      "Three years older than the 1999 English Base Set #4/102 that the Western hobby treats as the Charizard rookie",
+      "Fire Spin costs four energy and makes you discard two, so the card almost nobody could actually play is the one everybody wanted",
+      "Ken Sugimori drew the base set art; the Charizard is his",
+      "The set is called Expansion Pack in Japan, not Base Set — the name came later, from the English release"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $190 and $350, median $220, from 17 sold singles, with the full range running $68 to $738. Certified, a CGC 5 runs about $349 and a CGC 8 about $850.",
+    "rawPriceUsd": "$190 – $350"
+  },
+  {
+    "franchise": "Pokémon",
+    "year": 1996,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [],
+    "exampleCert": null,
+    "note": "",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Bulbapedia — Expansion Pack (Japanese Base Set)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Expansion_Pack_(TCG)"
+      },
+      {
+        "label": "Wikipedia — Pokémon Trading Card Game",
+        "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      }
+    ],
+    "id": "mewtwo-1996-base",
+    "character": "Mewtwo",
+    "image": "pk-mewtwo.jpg",
+    "setInfo": "Media Factory Pokémon Expansion Pack (Japanese Base Set) No.150 ミュウツー — holo",
+    "description": "No.150 of the Japanese Base Set, October 1996: Mewtwo holo at LV.53 with 60 HP, Psychokinesis and Barrier. He is the legendary the first generation was built to end on, and the card is the one the set closes its Psychic run with.",
+    "funFacts": [
+      "The No Rarity printing — the earliest run, before Media Factory added a rarity symbol — sells for ten to thirty times the ordinary card",
+      "Mewtwo was the villain of the first Pokémon film, which arrived two years after this card",
+      "He is No.150 in the Pokédex and the card carries that number rather than a set number, which is how the Japanese base set is organised"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $50 and $85, median $68, from 17 sold singles, with the full range running $39.88 to $300. The No Rarity variant is a different market — those have sold at $977 raw and $2,330 in PSA 6.",
+    "rawPriceUsd": "$50 – $85"
+  },
+  {
+    "franchise": "Pokémon",
+    "year": 1996,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 5",
+        "price": "$578",
+        "sales": 3
+      },
+      {
+        "grade": "PSA 6",
+        "price": "$898",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 7",
+        "price": "$999",
+        "sales": 5
+      },
+      {
+        "grade": "PSA 8",
+        "price": "$1,799",
+        "sales": 3
+      },
+      {
+        "grade": "PSA 9",
+        "price": "$4,427",
+        "sales": 6
+      }
+    ],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "7"
+    },
+    "note": "Dating rests on PSA, which slabs this as 1996. Bandai ran the Carddass vending series across 1996 and 1997 and sellers use both years, so an individual card can be hard to place; the graders are the most consistent source available.",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Bulbapedia — Carddass (Bandai)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Carddass"
+      },
+      {
+        "label": "Bulbapedia — Expansion Pack (Japanese Base Set)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Expansion_Pack_(TCG)"
+      },
+      {
+        "label": "Wikipedia — Pokémon Trading Card Game",
+        "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      }
+    ],
+    "id": "gengar-1996-carddass",
+    "character": "Gengar",
+    "image": "pk-gengar.jpg",
+    "setInfo": "Bandai Pokémon Carddass Vending #94 ゲンガー — green prism, Japan — PSA 7",
+    "description": "Gengar is not in the Japanese Base Set. His first card is a Bandai vending prism: a foil disc of green diamonds with Gengar grinning out of it, sold from Carddass machines rather than in packs. PSA catalogues it as 1996 P.M. Japanese Bandai #94 Gengar-Prism, Carddass Vending, which is what dates it ahead of the 1997 Mystery of the Fossils holo the hobby usually names.",
+    "funFacts": [
+      "The Pokémon everyone assumes is in the base set is not in it — Media Factory left him to the 1997 Fossil expansion",
+      "Bandai ran Pokémon through the same Carddass vending machines it used for Dragon Ball, which is why the card is a prism disc rather than a TCG card",
+      "A PSA 9 has sold for over $7,000, which is more than most of the base set holos",
+      "The 1997 Carddass File #094 and the 1997 Mystery of the Fossils holo are both later, and both are regularly sold as his first"
+    ],
+    "estimatedValue": "Measured on this card: one raw sale traced, at $450. One sale is an anecdote rather than a price. The graded market is where it trades: about $578 in PSA 5, $898 in PSA 6, $999 in PSA 7, $1,799 in PSA 8 and $4,427 in PSA 9.",
+    "rawPriceUsd": "$450"
   }
 ]
