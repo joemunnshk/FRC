@@ -293,36 +293,50 @@
     "id": "mickey-mouse-1935-gum-inc",
     "franchise": "Disney",
     "character": "Mickey Mouse",
-    "year": 1935,
-    "setInfo": "Gum, Inc. Mickey Mouse (R89) #1 'Let's Make Hoop-ee!' - the set's first card",
-    "description": "Mickey swinging a hoop with Pluto stretched out beneath him, captioned ‘Let’s Make Hoop-ee!’ — the picture that makes this one card the first for both of them. Long before modern licensed card sets, Philadelphia's Gum, Inc. produced the first widely-distributed Mickey Mouse trading cards in 1935. Card fronts featured colorful comic-style artwork of Mickey and friends, while the backs carried jokes and trivia questions — one of the earliest examples of Disney characters hitting the collectible card market.",
+    "year": 1931,
+    "setInfo": "W.D. & H.O. Wills ‘Cinema Stars’ 3rd Series #24 — ‘Walt Disney & “Mickey Mouse”’ (Britain) — PSA 7",
+    "description": "Mickey's first card is a British cigarette card, and he is on it as a doll. Wills's ran Cinema Stars as a series of film personalities, and #24 of the third series is a sepia photograph of Walt Disney seated in a jumper, holding a Mickey Mouse figure up to the camera. The caption along the foot reads ‘Walt Disney & “Mickey Mouse”’ — the quotation marks are Wills's own, and they are treating the doll as the character. PSA catalogues it as W.DISNEY/M.MOUSE and the hobby calls it the Mickey rookie.",
     "funFacts": [
-      "Among the very first licensed non-sports trading cards of any Disney character, decades before modern sets",
-      "The 120-card set paired jokes and trivia on the back — an early example of \"edutainment\" card design",
-      "A cornerstone of the vintage non-sports card hobby; well-preserved examples are genuinely rare",
-      "Card #1 is Pluto’s first card as well as Mickey’s — the dog lies at Mickey’s feet in the same picture, so one card serves as the rookie for both"
+      "He is a doll on it, not a drawing: his first drawn card is the 1935 Gum, Inc. (R89) #1 ‘Let's Make Hoop-ee!’, which is also Pluto's first card",
+      "Cinema Stars was a cigarette card series of film people, so Mickey got in as the thing Walt Disney was famous for",
+      "It is the most valuable card in this collection by a distance — a PSA 7 has sold at $9,500",
+      "Four years older than the Gum, Inc. set that the American hobby treats as the start of Disney cards"
     ],
-    "estimatedValue": "Re-pointed from #75 to #1. The $275 - $750 band previously shown here was measured on #75, a mid-set card, so it has been withdrawn rather than carried over to a card it was never a price for. Separately, whether any 1935 card is Mickey's first is itself disputed: Pre-War Cards treats a 1931 Wills Cinema Stars card as his rookie, which would move this entry to a different set entirely. Measured on this card: the middle half of ungraded sales falls between $2,450 and $9,000, median $6,000, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $700 to $10,200.03. Certified, it runs about $8,500 in PSA 1 up to about $20,000 in PSA 2.",
-    "rawPriceUsd": "$2,450 – $9,000",
+    "estimatedValue": "Measured on this card: raw copies are scarce and the three traced sold at $225, $283 and $1,399, which is too wide and too thin to quote as a band. The graded market is where it trades: about $2,450 in PSA 4, $2,925 in SGC 5, $3,383 in PSA 6 and $7,600 in PSA 7, with a single PSA 7 at $9,500.",
+    "rawPriceUsd": "$225 – $1,399",
     "priceBasis": "raw",
     "gradedPrices": [
       {
-        "grade": "PSA 1",
-        "price": "$8,500",
+        "grade": "PSA 4",
+        "price": "$2,450",
+        "sales": 5
+      },
+      {
+        "grade": "PSA 6",
+        "price": "$3,383",
+        "sales": 3
+      },
+      {
+        "grade": "PSA 7",
+        "price": "$7,600",
+        "sales": 3
+      },
+      {
+        "grade": "SGC 4",
+        "price": "$1,964",
         "sales": 2
       },
       {
-        "grade": "PSA 2",
-        "price": "$20,000",
-        "sales": 1
+        "grade": "SGC 5",
+        "price": "$2,925",
+        "sales": 2
       }
     ],
     "exampleCert": {
       "grader": "PSA",
-      "grade": "3",
-      "cert": "180840366"
+      "grade": "7"
     },
-    "image": "gum-inc-1935-no1.jpg",
+    "image": "mickey-wills-1931.jpg",
     "noCardReason": "",
     "mediaRank": 2,
     "revenueBillions": 61.2,
@@ -332,19 +346,19 @@
     ],
     "sources": [
       {
-        "label": "PSA CardFacts — 1935 Gum, Inc. Mickey Mouse (R89 and R90)",
-        "url": "https://www.psacard.com/cardfacts/non-sports-cards/1935-gum-inc-mickey-mouse-r89-r90/27725"
+        "label": "Wikipedia — W.D. & H.O. Wills",
+        "url": "https://en.wikipedia.org/wiki/W.D._%26_H.O._Wills"
       },
       {
-        "label": "Pre-War Cards — 1935 R89 Gum, Inc. Mickey Mouse set and checklist",
-        "url": "https://prewarcards.com/2016/09/06/1935-r89-gum-inc-mickey-mouse-set-and-checklist/"
+        "label": "Wikipedia — Mickey Mouse",
+        "url": "https://en.wikipedia.org/wiki/Mickey_Mouse"
       },
       {
-        "label": "Wikipedia — List of highest-grossing media franchises",
-        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
+        "label": "Wikipedia — Cigarette card",
+        "url": "https://en.wikipedia.org/wiki/Cigarette_card"
       }
     ],
-    "note": ""
+    "note": "Two things about this entry are arguable and neither is hidden. The Mickey on the card is a merchandise doll in a photograph rather than a drawing of the character — by a strict reading that is a picture of a toy. And whether Wills's held a Disney licence could not be established; cigarette card sets of film people in 1931 routinely used press photographs without one, which would fail this collection's second test. It is here because it is the earliest card showing him, it is graded as a Mickey Mouse card by every grader, and the market calls it his rookie. His first drawn card is the 1935 Gum, Inc. (R89) #1."
   },
   {
     "id": "winnie-the-pooh-1965-card-library",
@@ -11901,60 +11915,6 @@
     ],
     "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $7 and $35, median $15, from 3 sold singles — too few to lean on, and quoted here only because it is what exists. Certified, it runs about $60 in PSA 2 up to about $600 in PSA 8.",
     "rawPriceUsd": "$7 – $35"
-  },
-  {
-    "franchise": "DC",
-    "year": 1966,
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "icons"
-    ],
-    "gradedPrices": [
-      {
-        "grade": "PSA 3",
-        "price": "$26",
-        "sales": 1
-      },
-      {
-        "grade": "PSA 5",
-        "price": "$60",
-        "sales": 3
-      },
-      {
-        "grade": "PSA 6",
-        "price": "$90",
-        "sales": 1
-      },
-      {
-        "grade": "PSA 7",
-        "price": "$110",
-        "sales": 1
-      }
-    ],
-    "exampleCert": null,
-    "note": "The card is captioned only ‘Stretching Hero’ and names nobody. Elongated Man is what the hobby calls it, and this entry follows that, but Topps never said so.",
-    "priceBasis": "raw",
-    "sources": [
-      {
-        "label": "Cardboard Connection — 1966 Topps Comic Book Foldees",
-        "url": "https://www.cardboardconnection.com/1966-topps-comic-book-foldees"
-      }
-    ],
-    "id": "elongated-man-1966-foldees",
-    "character": "Elongated Man",
-    "image": "dc-elongated.jpg",
-    "setInfo": "Topps Comic Book Foldees #36 ‘Stretching Hero’",
-    "description": "Foldees are bubble gum cards cut into three perforated panels: a figure down the centre, two others hiding on the flaps, so one card refolds into nine mismatched pictures. Topps issued forty-four of them in 1966, catalogued as R708-12, and they are where most of the DC roster first reached cardboard. Each card prints its own number on the front. #36 is captioned STRETCHING above and HERO below — the figure in red with his arms pulled out of shape. Topps never prints the name; sellers and databases have long catalogued it as Elongated Man, and a bicyclist and a pianist take the flaps.",
-    "funFacts": [
-      "Card #36 of 44, printed on the front",
-      "The card never names him: the caption is only ‘Stretching Hero’",
-      "Plastic Man, the other stretcher, is #38 of the same set",
-      "Unfolded it runs 2½ x 4-11/16 inches, longer than PSA's standard holder takes — graded copies sit in the Tall Boy."
-    ],
-    "estimatedValue": "Measured on this card: a single raw sale at $12.61. One sale is an anecdote rather than a price. Certified, it runs about $26 in PSA 3 up to about $110 in PSA 7.",
-    "rawPriceUsd": "$12.61"
   },
   {
     "franchise": "DC",

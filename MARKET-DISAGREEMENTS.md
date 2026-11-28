@@ -37,12 +37,19 @@ found anywhere; that is a photo gap, not a rule question, and the page says so.
 
 ---
 
-## Open — needs a ruling
+## Ruled — second pass
 
-### Wonder Woman — the evidence points the other way
+**Wonder Woman: take the earliest.** That is **#33**, where the entry already
+sits — no change. The reasoning is below; it is kept because the #12 claim will
+come back from anyone reading listings.
 
-You ruled **#12**. I need to put this back to you, because I have the card
-itself against it.
+**Competing numbers: take the lower.** That is what the rule already does, so
+Supergirl #13, Green Arrow #5, Jabba #14 and Freddy's Topps #1 all stand.
+
+**Elongated Man: removed.** The card named nobody and the attribution was the
+hobby's, not Topps'.
+
+### Wonder Woman — why #33 and not #12
 
 - The 1966 Topps Wonder Woman Foldee **prints "No. 33 IN A SERIES OF 44" on its
   own front panel.** I have a photograph of it.
@@ -57,8 +64,26 @@ If #12 really is the 1968 British card, it is two years *later* and cannot be
 her first card under any rule — including the market's. If there is a genuine
 1966 US Topps #12 of her, I have not been able to find one.
 
-**Currently still on #33.** Say the word and I'll switch it, but I did not want
-to make that change quietly while holding a photograph that contradicts it.
+Ruled: earliest wins, so **#33 stands**.
+
+## Open — needs a ruling
+
+### Mickey Mouse — now on a 1931 cigarette card, with two caveats
+
+Switched to **W.D. & H.O. Wills "Cinema Stars" 3rd Series #24**, four years
+earlier than the Gum, Inc. set he was on. Two things about it are arguable:
+
+- **He is a doll on it.** It is a sepia photograph of Walt Disney holding a
+  Mickey Mouse figure, captioned 'Walt Disney & "Mickey Mouse"'. By a strict
+  reading that is a picture of a toy, not a depiction of the character.
+- **Licensing is unverified.** Cigarette sets of film people in 1931 routinely
+  used press photographs without a licence, which would fail our second test.
+
+Against that: it is the earliest card showing him, every grader slabs it as a
+Mickey Mouse card, and the market calls it his rookie — a PSA 7 sold at $9,500.
+His first *drawn* card is the 1935 Gum, Inc. #1, which the entry names.
+
+Easy to reverse if you would rather Mickey sat on the drawn card.
 
 ### Tony the Tiger — "whatever is earlier" runs out of cards
 
@@ -83,14 +108,6 @@ cereal-box material into the collection.
 
 ## You asked what these are
 
-### Elongated Man
-A DC stretchy detective, Ralph Dibny, created 1960. He is a minor character and
-the only reason he is in here at all is that the 1966 Foldees set has a card of
-him. The wrinkle: **that card names nobody.** It is captioned only "Stretching
-Hero". Calling it Elongated Man is the hobby's attribution, not Topps'. The
-entry says so. If you would rather not carry a card that names no character,
-it is the easiest entry on the site to drop.
-
 ### Venom
 Not really a dispute about *which* card — it is about whether people credit the
 right one. We index the **1988 Comic Images sticker #50**, which is correct.
@@ -99,10 +116,10 @@ first, and those who do know it market theirs as "the true RC, not 1989". So
 the entry is right and the market is noisy around it. Nothing to decide unless
 you want the entry to argue the point harder than it does.
 
-### The "competing numbers" question
+### The "competing numbers" question — ruled, take the lower
 Four characters appear **twice in the same set**, and sellers list both as the
 rookie. Our rule takes the lower number every time, and each entry names the
-other one.
+other one. Ruled: the lower stands.
 
 | Character | We index | Also sold as the rookie |
 |---|---|---|
