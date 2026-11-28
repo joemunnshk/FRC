@@ -67,6 +67,12 @@ while read -r f; do
   sips -p 1000 800 --padColor 16161a "$TMP/$f" --out "$TMP/$f" >/dev/null 2>&1
 
   cp "$TMP/$f" "$CARDS/$f"
+
+  # The gallery draws its tiles at about 300px wide. Serving the 800px file
+  # there costs three times the bytes for a picture nobody can tell apart, so
+  # a 480px thumbnail is written alongside it and the grid loads that instead.
+  mkdir -p "$CARDS/thumbs"
+  sips -Z 480 "$CARDS/$f" --out "$CARDS/thumbs/$f" >/dev/null 2>&1
 done < "$LIST"
 
 echo "processed $total  |  cropped to the card $cropped  |  landscape cards rotated $rotated"

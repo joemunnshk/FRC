@@ -256,8 +256,17 @@ function HomePage() {
           return (
             <Link key={card.id} to="/cards/$cardId" params={{ cardId: card.id }} className="card-tile">
               <div className="tile-thumb">
+                {/* The gallery draws these at about 300px wide, so it loads the
+                    480px thumbnail rather than the 800px original — a third of
+                    the bytes for a tile nobody can tell apart. The card's own
+                    page still shows the full-size file. */}
                 {card.image ? (
-                  <img src={`${import.meta.env.BASE_URL}cards/${card.image}`} alt={card.character} loading="lazy" />
+                  <img
+                    src={`${import.meta.env.BASE_URL}cards/thumbs/${card.image}`}
+                    alt={card.character}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 ) : (
                   <div className="no-card-art">
                     <span className="no-card-mark">?</span>
