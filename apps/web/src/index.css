@@ -1036,6 +1036,15 @@ p {
   line-height: 1.55;
   color: var(--ink-faint);
   min-width: 22ch;
+  /* Set lines now carry the card number, the run and sometimes a 'shown:'
+     disclosure, which ran to six wrapped lines a row and pushed the value
+     column off the end of the table. Two lines, then an ellipsis; the card's
+     own page has the full text. */
+  max-width: 38ch;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 /* Stretched so the whole row is a target, while staying a real link. */
@@ -1447,4 +1456,28 @@ p {
 .site-foot .foot-link:hover {
   color: var(--ink);
   border-color: var(--ink);
+}
+
+/* The checklist's value column. Right-aligned so the figures line up and can
+   be compared down the column, which is the whole point of a dense view. */
+.checklist .col-value {
+  /* shrink to its content so it is never the column that gets squeezed out */
+  width: 1%;
+  text-align: right;
+  white-space: nowrap;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--value);
+}
+
+.checklist td.col-value .price-basis {
+  display: inline-block;
+  margin-right: 0.4rem;
+  padding: 0.05rem 0.3rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  font-size: 0.58rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
 }

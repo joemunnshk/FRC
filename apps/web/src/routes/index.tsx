@@ -200,6 +200,10 @@ function HomePage() {
                 <th>Franchise</th>
                 {tab === 'media' && <th className="col-rev">Revenue</th>}
                 <th>Set</th>
+                {/* The column a collector scans for. The gallery shows it on
+                    every tile; leaving it out of the checklist made the denser
+                    view the less useful one. */}
+                <th className="col-value">Value</th>
               </tr>
             </thead>
             <tbody>
@@ -222,6 +226,12 @@ function HomePage() {
                       </td>
                     )}
                     <td className="col-set">{card.setInfo}</td>
+                    <td className="col-value">
+                      {PRICE_BASIS_LABEL[card.priceBasis] && (
+                        <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
+                      )}
+                      {card.rawPriceUsd}
+                    </td>
                   </tr>
                 )
               })}
