@@ -1352,3 +1352,44 @@ p {
   border-color: var(--ink);
   background: var(--bg-subtle);
 }
+
+/* What an entry is unsure about. Deliberately prominent rather than buried:
+   fifty-odd cards carry one, and a database of "firsts" that never admits
+   doubt is asking to be believed on faith. */
+.card-note {
+  margin: 1.5rem 0 2rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid rgba(247, 183, 13, 0.35);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  background: rgba(247, 183, 13, 0.06);
+}
+
+.card-note-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+
+.card-note p {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--ink-soft, var(--ink-faint));
+}
+
+.card-tile .tile-note {
+  display: inline-block;
+  margin-top: 0.4rem;
+  padding: 0.1rem 0.4rem;
+  border: 1px solid rgba(247, 183, 13, 0.3);
+  border-radius: 3px;
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}

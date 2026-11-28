@@ -87,6 +87,13 @@ function CardDetailPage() {
 
           {card.noCardReason && <div className="no-card-note">{card.noCardReason}</div>}
 
+          {card.note && (
+            <aside className="card-note">
+              <span className="card-note-label">Still unresolved</span>
+              <p>{card.note}</p>
+            </aside>
+          )}
+
           <div className="field-label">History</div>
           <div className="field-value">{card.description}</div>
 

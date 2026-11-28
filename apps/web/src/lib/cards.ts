@@ -106,6 +106,14 @@ export interface Card {
   revenueBillions: number | null
   /** Which tabs this card appears in. A card can belong to both. */
   categories: Category[]
+  /**
+   * What this entry is unsure about, in its own words: a card number that may
+   * not be the lowest, a date that rests on one source, a claim that could not
+   * be checked. Shown to the reader rather than kept in a tracker, because a
+   * database of "firsts" that never admits doubt is asking to be believed on
+   * faith. Empty when nothing is outstanding.
+   */
+  note: string
   /** References for this entry's claims. Empty until the entry has been checked. */
   sources: Source[]
 }

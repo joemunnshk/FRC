@@ -32,6 +32,7 @@ interface Card {
   categories: Category[]
   mediaRank: number | null
   revenueBillions: number | null
+  note: string
   sources: Source[]
   imagePreview?: string
 }
@@ -71,6 +72,7 @@ function blankCard(): Card {
     categories: ['media'],
     mediaRank: null,
     revenueBillions: null,
+    note: '',
     sources: [],
   }
 }

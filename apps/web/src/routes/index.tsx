@@ -264,6 +264,9 @@ function HomePage() {
                 </div>
                 <h3>{display.title}</h3>
                 <div className="tile-set">{card.setInfo}</div>
+                {/* Says at a glance that this entry has an open question, so a
+                    reader meets the doubt before the price rather than after. */}
+                {card.note && <div className="tile-note">Unresolved</div>}
                 {/* Always a price, always in dollars, and labelled when the
                     figure is not for a raw single. */}
                 <div className="tile-value">
