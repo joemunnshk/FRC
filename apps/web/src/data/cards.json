@@ -12276,7 +12276,7 @@
       }
     ],
     "exampleCert": null,
-    "note": "",
+    "note": "Bandai ran a Pokémon Carddass vending series in 1996 alongside Media Factory's card game, and it covers the whole Pokédex — #3 Venusaur, #9 Blastoise, #151 Mew and the rest, all graded as 1996. Which of the two reached shops first could not be established, so a Bandai vending card of this Pokémon may predate the one named here.",
     "priceBasis": "raw",
     "sources": [
       {
@@ -12313,7 +12313,7 @@
     ],
     "gradedPrices": [],
     "exampleCert": null,
-    "note": "",
+    "note": "Bandai ran a Pokémon Carddass vending series in 1996 alongside Media Factory's card game, and it covers the whole Pokédex — #3 Venusaur, #9 Blastoise, #151 Mew and the rest, all graded as 1996. Which of the two reached shops first could not be established, so a Bandai vending card of this Pokémon may predate the one named here.",
     "priceBasis": "raw",
     "sources": [
       {
@@ -12722,5 +12722,175 @@
         "url": "https://yugipedia.com/wiki/Egyptian_God"
       }
     ]
+  },
+  {
+    "franchise": "Pokémon",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 4",
+        "price": "$203",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 6",
+        "price": "$306",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 8",
+        "price": "$710",
+        "sales": 7
+      },
+      {
+        "grade": "PSA 9",
+        "price": "$2,025",
+        "sales": 5
+      }
+    ],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8",
+      "cert": "66119864"
+    },
+    "note": "",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Bulbapedia — Carddass (Bandai)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Carddass"
+      },
+      {
+        "label": "Bulbapedia — Pokémon Trading Card Game",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      }
+    ],
+    "id": "mew-1996-carddass",
+    "character": "Mew",
+    "year": 1996,
+    "image": "pk-mew.jpg",
+    "setInfo": "Bandai Pokémon Carddass Vending #151 ミュウ — prism, Japan — PSA 8",
+    "description": "Mew's first card is a Bandai vending prism, not a game card: #151, the last number in the original Pokédex, on a foil disc of diamonds. Sellers list it as the first Mew and graders agree, slabbing it 1996. The CoroCoro promo everyone knows — Mew LV.8, No.151 — is February 1997, four months later.",
+    "funFacts": [
+      "The CoroCoro promo that the hobby usually calls the first Mew is February 1997; this is 1996",
+      "Mew was hidden in the games by a programmer without Nintendo knowing, in space left over after debugging",
+      "It exists in red-bordered and green-bordered prism versions, which trade at similar money",
+      "A PSA 9 has sold at $2,800"
+    ],
+    "estimatedValue": "Measured on this card: two raw sales at $228.50 and $250, median $239. Two sales are an anecdote rather than a price. The graded market is where it trades: about $203 in PSA 4, $306 in PSA 6, $710 in PSA 8 and $2,025 in PSA 9.",
+    "rawPriceUsd": "$229 – $250"
+  },
+  {
+    "franchise": "Pokémon",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [],
+    "exampleCert": null,
+    "note": "Sellers date the Japanese Neo Genesis set to both 1999 and 2000 and graders are no more consistent. The year here follows the majority of listings; treat it as approximate.",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Bulbapedia — Pokémon Trading Card Game",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      }
+    ],
+    "id": "lugia-2000-neo",
+    "character": "Lugia",
+    "year": 2000,
+    "image": "pk-lugia.jpg",
+    "setInfo": "Media Factory Pokémon Neo Genesis No.249 ルギア — holo, Japan",
+    "description": "Lugia opens the second generation and the second era of the card game: No.249 of the Japanese Neo Genesis set, LV.45 with 90 HP and Elemental Blast, the attack that costs one of each of three energy types. He is the box legendary of Pokémon Silver and the one the second film is built around.",
+    "funFacts": [
+      "Elemental Blast costs water, lightning and fire at once — a cost almost no deck could actually pay",
+      "He is on the cover of Pokémon Silver and is the centre of the second film, released the year before the card",
+      "The English Neo Genesis Lugia, 9/111, is the card the Western hobby chases and comes later"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $175 and $268, median $230, from 14 sold singles, with the full range running $90 to $375. A CGC 4.5 has sold at $103.",
+    "rawPriceUsd": "$175 – $268"
+  },
+  {
+    "franchise": "Pokémon",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 9",
+        "price": "$500",
+        "sales": 1
+      }
+    ],
+    "exampleCert": null,
+    "note": "",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Bulbapedia — Pokémon Trading Card Game",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      }
+    ],
+    "id": "hooh-2000-neo",
+    "character": "Ho-Oh",
+    "year": 2000,
+    "image": "pk-hooh.jpg",
+    "setInfo": "Media Factory Pokémon Neo Revelation No.250 ホウオウ — holo, Japan",
+    "description": "Ho-Oh is No.250 of Neo Revelation, the third Neo set: LV.45, 90 HP, with Sacred Fire and God Bird. The rainbow bird of Pokémon Gold, and the one the very first episode of the anime ends on — a silhouette over a rainbow that nobody could identify for two more years.",
+    "funFacts": [
+      "It appears in the first episode of the anime in 1997, three years before anyone could have a card of it",
+      "Its attack ゴッドバード — God Bird — survives into English as Sky Attack",
+      "Ho-Oh and Lugia are the pair the second generation is built on, and their cards are one set apart"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $89 and $150, median $123, from 14 sold singles, with the full range running $49.49 to $250. A PSA 9 has sold at $500.",
+    "rawPriceUsd": "$89 – $150"
+  },
+  {
+    "franchise": "Pokémon",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 8",
+        "price": "$800",
+        "sales": 1
+      }
+    ],
+    "exampleCert": null,
+    "note": "",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "Bulbapedia — Pokémon Trading Card Game",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      }
+    ],
+    "id": "rayquaza-2003-adv",
+    "character": "Rayquaza",
+    "year": 2003,
+    "image": "pk-rayquaza.jpg",
+    "setInfo": "Pokémon Card Game ADV Expansion Pack Vol.3 ‘Rulers of the Heavens’ 047/054 レックウザex — 1st Edition holo, Japan",
+    "description": "Rayquaza's first card is an ex: 047/054 of Rulers of the Heavens, the third ADV expansion, 100 HP with Spiral Grow and Dragon Burst. The set is named after him — he is the sky dragon that settles the Groudon and Kyogre fight in Pokémon Emerald.",
+    "funFacts": [
+      "The set, Rulers of the Heavens, is named for him",
+      "ex cards gave the opponent two prizes when knocked out, so the strongest cards in the era were also the riskiest",
+      "He became the most reprinted legendary in the game — this is where it starts"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $130 and $441, median $195, from 11 sold singles, with the full range running $100 to $548. A PSA 8 has sold at $800.",
+    "rawPriceUsd": "$130 – $441"
   }
 ]
