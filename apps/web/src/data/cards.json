@@ -5572,14 +5572,15 @@
     "franchise": "The Muppets",
     "character": "Kermit the Frog",
     "year": 1978,
-    "setInfo": "Samlarsaker The Muppet Show #23 'Kermit' (Sweden) — © H·A·I 1978",
-    "description": "Card #23 from the Swedish Muppet Show set licensed by Henson Associates, showing Kermit sitting on the crescent moon of the show’s closing shot.",
+    "setInfo": "Samlarsaker The Muppet Show #10 ‘Kermit’ (Sweden) — © H·A·I 1978",
+    "description": "Card #10 from the Swedish Muppet Show set licensed by Henson Associates: Kermit sitting cross-legged against flat turquoise, his name printed below the picture in the set's own small type. This entry named #23 until the cards were looked at — the set numbers its pictures on the front, and #10 is the lower.",
     "funFacts": [
-      "Kermit predates the Muppet Show by twenty years — he first appeared in 1955 on the five-minute local programme Sam and Friends, built from Jim Henson’s mother’s old coat and a ping-pong ball.",
-      "He was not originally a frog: the 1955 version had no defined species, and only acquired the collar, flippers and frog identity in the late 1960s."
+      "Card #10 of 78, printed with the number on the front, which is how the checklist can be read off the cards",
+      "Kermit predates the Muppet Show by twenty years — he first appeared in 1955 on the five-minute local programme Sam and Friends, built from Jim Henson’s mother’s old coat and a ping-pong ball",
+      "He was not originally a frog: the 1955 version had no defined species, and only acquired the collar, flippers and frog identity in the late 1960s"
     ],
-    "estimatedValue": "$5–20 raw",
-    "rawPriceUsd": "$5 – $20",
+    "estimatedValue": "Kermit’s lowest card in the set is #10; he is also on #9 by seller listings, and on #15, #23, #36, #53, #55, #57 and #63. Measured on this card: a single sold single at $300, which is far above the $7 to $20 his other cards fetch and should be read as one auction rather than a market.",
+    "rawPriceUsd": "$300",
     "priceBasis": "raw",
     "gradedPrices": [],
     "exampleCert": null,
@@ -5596,7 +5597,7 @@
         "url": "https://en.wikipedia.org/wiki/Kermit_the_Frog"
       }
     ],
-    "note": "#10 (solo) and #6 are lower-numbered; ‘Samlarsaker’ is Swedish for collectibles, not a publisher."
+    "note": "Sellers list a #9 ‘Kermit’ and a #6 carrying Miss Piggy, Kermit and Fozzie together. Neither could be found to look at, so this entry stands on the lowest card in the set that has actually been seen. If #6 is what those listings say it is, it is the first card for all three of them."
   },
   {
     "id": "the-thing-1975-topps",
@@ -11411,6 +11412,227 @@
       {
         "label": "Cardboard Connection — 2015 Topps Star Wars The Force Awakens Series 1",
         "url": "https://www.cardboardconnection.com/2015-topps-star-wars-the-force-awakens-series-1"
+      }
+    ]
+  },
+  {
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 4",
+        "price": "$164",
+        "sales": 2
+      },
+      {
+        "grade": "PSA 5",
+        "price": "$290",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 6",
+        "price": "$380",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 7",
+        "price": "$900",
+        "sales": 1
+      },
+      {
+        "grade": "CGC 5",
+        "price": "$119",
+        "sales": 1
+      }
+    ],
+    "exampleCert": {
+      "grader": "CGC",
+      "grade": "5"
+    },
+    "note": "Whether Peter Parker deserves an entry apart from Spider-Man is a fair question — they are one character. It is here because the hobby prices them apart: #39 is advertised as the first Peter Parker and sells accordingly.",
+    "priceBasis": "raw",
+    "id": "peter-parker-1966-donruss",
+    "franchise": "Spider-Man",
+    "character": "Peter Parker",
+    "year": 1966,
+    "setInfo": "Donruss Marvel Super Heroes #39 ‘I Made a Before and After Commercial’",
+    "image": "peter-parker.jpg",
+    "description": "Spider-Man's own first card is #34, the head of his eleven-card run. #39 is the first in that run to put Peter Parker on the card without the mask: the panel splits between Spider-Man's masked face on the left and Peter in jacket and hat on the right, caught in the gag the caption sets up. Collectors sell it as the first Peter Parker, which is why it has an entry of its own here.",
+    "funFacts": [
+      "The card is the earliest in the set to show him out of costume — Spider-Man's own first card is #34",
+      "It exists in grey-arm and corrected variants, and the grey sleeve version carries a large premium",
+      "Steve Ditko drew the art the panel is taken from, four years after creating the character in Amazing Fantasy #15"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $47 and $85, median $57, from 11 sold singles, with the full range running $14.08 to $108. Certified, it runs about $164 in PSA 4 up to about $900 in PSA 7.",
+    "rawPriceUsd": "$47 – $85",
+    "sources": [
+      {
+        "label": "Cardboard Connection — 1966 Donruss Marvel Super Heroes",
+        "url": "https://www.cardboardconnection.com/1966-donruss-marvel-super-heroes"
+      },
+      {
+        "label": "Wikipedia — Spider-Man",
+        "url": "https://en.wikipedia.org/wiki/Spider-Man"
+      }
+    ]
+  },
+  {
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [
+      {
+        "grade": "PSA 6",
+        "price": "$60",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 8",
+        "price": "$120",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 10",
+        "price": "$800",
+        "sales": 1
+      }
+    ],
+    "exampleCert": null,
+    "note": "The set is Marvel Universe, not a Spider-Man set — stickers #1 to #27 belong to other characters, and the Spider-Man run starts at #28. The black suit is on #28 through #34.",
+    "priceBasis": "raw",
+    "id": "spiderman-black-suit-1986",
+    "franchise": "Spider-Man",
+    "character": "Spider-Man (black suit)",
+    "year": 1986,
+    "setInfo": "Comic Images Marvel Universe Series 1 sticker #28 — the black costume",
+    "image": "spiderman-black-suit.jpg",
+    "description": "The symbiote costume arrived in Secret Wars #8 in 1984 and took two years to reach cardboard. Leaf's 1984 Secret Wars stickers show Spider-Man in red and blue throughout; Comic Images' 1986 Marvel Universe set is the first to print the black suit, and #28 is where it starts — the figure in pure black against a city, spider-emblem white across the chest.",
+    "funFacts": [
+      "The 1984 Leaf Secret Wars stickers are earlier but every Spider-Man in them is red and blue — the black suit is not in that set",
+      "He wears the black suit on #28 through #34 of this run, which is why those stickers sell as a block",
+      "The costume turns out to be alive, leaves Peter, and becomes Venom — whose own first card is the 1988 Comic Images sticker #50, indexed here separately"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $50 and $100, median $90, from 15 sold singles, with the full range running $4.99 to $150. Certified, it runs about $60 in PSA 6 up to about $800 in PSA 10.",
+    "rawPriceUsd": "$50 – $100",
+    "sources": [
+      {
+        "label": "Cardboard Connection — 1986 Comic Images Marvel Universe",
+        "url": "https://www.cardboardconnection.com/1986-comic-images-marvel-universe-stickers"
+      },
+      {
+        "label": "Wikipedia — Symbiote (Marvel Comics)",
+        "url": "https://en.wikipedia.org/wiki/Symbiote_(comics)"
+      }
+    ]
+  },
+  {
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [],
+    "exampleCert": null,
+    "note": "Sellers list a #9 ‘Kermit’ and a #6 carrying Miss Piggy, Kermit and Fozzie together. Neither could be found to look at, so this entry stands on the lowest card in the set that has actually been seen. If #6 is what those listings say it is, it is the first card for all three of them.",
+    "priceBasis": "none",
+    "id": "miss-piggy-1978-hai",
+    "franchise": "The Muppets",
+    "character": "Miss Piggy",
+    "year": 1978,
+    "setInfo": "Samlarsaker The Muppet Show #8 ‘Miss Piggy’ (Sweden) — © H·A·I 1978",
+    "image": "miss-piggy.jpg",
+    "description": "Card #8 of the Swedish Muppet Show set, and the lowest in it that has been seen to show her: a head-and-shoulders portrait, pearls on, looking past the camera with the expression the character is built on. The set prints its numbers on the front, under the picture.",
+    "funFacts": [
+      "Card #8 of 78, with the number printed under the picture",
+      "Frank Oz built the performance around the idea that she is a truck driver who became a star and is terrified anyone will find out",
+      "She was a background pig in the first series and was written up only after audiences picked her out"
+    ],
+    "estimatedValue": "No card-level figure is published. #8 has not been seen sold raw; a PSA 8 is listed at $600 as the only graded copy on record, and the set’s other Miss Piggy cards run $5 to $12. A graded outlier is not a price for a raw card.",
+    "rawPriceUsd": "—",
+    "sources": [
+      {
+        "label": "Muppet Wiki — Swedish Muppet Show collector cards",
+        "url": "https://muppet.fandom.com/wiki/Muppet_trading_cards"
+      },
+      {
+        "label": "Wikipedia — Miss Piggy",
+        "url": "https://en.wikipedia.org/wiki/Miss_Piggy"
+      }
+    ]
+  },
+  {
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [],
+    "exampleCert": null,
+    "note": "#42 is the lowest sticker seen to show her, not the lowest proven. Stickers #1 to #41 are mostly unchecked, and Topps' US Smurf Supercards set is the same year and may run earlier.",
+    "priceBasis": "none",
+    "id": "smurfette-1982-panini",
+    "franchise": "The Smurfs",
+    "character": "Smurfette",
+    "year": 1982,
+    "setInfo": "Panini The Smurfs album sticker #42 (Italy), 180 stickers",
+    "image": "smurfette.jpg",
+    "description": "Panini's 180-sticker Smurfs album is the earliest Smurf card issue this collection can date, and #42 is the lowest sticker in it seen to carry Smurfette — blonde hair and white dress, in a crowd of Smurfs with Papa Smurf in red beside her. Stickers #20, #23, #27 and #41 have been looked at and are all-blue Smurfs.",
+    "funFacts": [
+      "Stickers #20, #23, #27 and #41 were checked and none of them has her on it",
+      "Smurfette was not born a Smurf: Gargamel made her out of clay to sow discord, and Papa Smurf's magic turned her blonde and real",
+      "Topps issued a 56-card Smurf Supercards set in the United States the same year, which has not been checked for a lower card"
+    ],
+    "estimatedValue": "No card-level figure is published. Panini Smurfs stickers trade at $1.50 to $7 apiece but sellers rarely cite a number, and no sale of #42 could be isolated.",
+    "rawPriceUsd": "—",
+    "sources": [
+      {
+        "label": "Wikipedia — Smurfette",
+        "url": "https://en.wikipedia.org/wiki/Smurfette"
+      },
+      {
+        "label": "Wikipedia — Panini Group",
+        "url": "https://en.wikipedia.org/wiki/Panini_Group"
+      }
+    ]
+  },
+  {
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "gradedPrices": [],
+    "exampleCert": null,
+    "note": "This is a trivia game card, not a trading card issue, and whether it should count is arguable. It is licensed, it is a card, and graders do slab it — the autographed copies are in PSA holders — so it passes this collection's four tests. If an earlier Kellogg's card of him exists, this entry is wrong.",
+    "priceBasis": "none",
+    "id": "tony-the-tiger-1987-motto",
+    "franchise": "Kellogg's",
+    "character": "Tony the Tiger",
+    "year": 1987,
+    "setInfo": "Motto Game Cards #592 — Kellogg's Tony the Tiger",
+    "image": "tony-the-tiger.jpg",
+    "description": "Tony has sold cereal since 1952 and almost never appeared on a trading card. The nearest thing is Motto, a 1987 trivia game built entirely from brand logos and mascots, whose #592 is his: the line-drawn head in the Frosted Flakes mark, on a plain card with the game's own wordmark above it. It is a game card rather than a collectible issue, which is the honest description of it.",
+    "funFacts": [
+      "He has sold cereal since 1952 and this is the earliest card of him this collection could find",
+      "Thurl Ravenscroft voiced him for more than fifty years and also sang You’re a Mean One, Mr. Grinch",
+      "The 1993 Kellogg’s Nintendo Game Tips cards are the next cards to carry him, six years later"
+    ],
+    "estimatedValue": "No card-level figure is published. #592 has not been seen sold on its own; #585, the Charlie the Tuna card from the same game, sold at $1.95, which is the nearest thing to a comparable.",
+    "rawPriceUsd": "—",
+    "sources": [
+      {
+        "label": "Wikipedia — Tony the Tiger",
+        "url": "https://en.wikipedia.org/wiki/Tony_the_Tiger"
       }
     ]
   }
