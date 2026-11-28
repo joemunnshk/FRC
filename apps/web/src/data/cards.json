@@ -195,24 +195,21 @@
     "id": "mario-1989-topps-nintendo",
     "franchise": "Super Mario",
     "character": "Mario",
-    "year": 1989,
-    "setInfo": "Topps Nintendo Game Pack #1 — the 1982 Topps Donkey Kong set shows him earlier as ‘Jumpman’",
-    "description": "Mario's trading card history is a bit tangled: his earliest card appearance is arguably the 1982 Topps Donkey Kong set, where he appears as \"Jumpman\" before the Mario name existed. The first card set to use the Mario/Nintendo branding directly was the 1989 Topps Nintendo Game Pack. A proper full \"Super Mario Bros.\" set from Topps in the US never actually happened.",
+    "year": 1981,
+    "setInfo": "Amada / Nintendo Donkey Kong round menko (Japan), unnumbered — © 1981 Nintendo Co., Ltd. printed on the front",
+    "description": "Mario's first card is Japanese, round, and made to be thrown at the floor. Amada printed Donkey Kong menko under Nintendo licence as the arcade cabinet was going out: a card disc with DONKEY KONG across the top, the ape swinging a barrel, Pauline in the red dress above him and Mario below in the blue dungarees and red cap, climbing the girders. He is not named on it — in the 1981 arcade game he is Jumpman, and Nintendo of America renamed him the following year — but he is the character and he is on the card.",
     "funFacts": [
-      "His actual first card appearance predates the \"Mario\" name itself",
-      "Nintendo's mascot never got a proper dedicated Super Mario Bros. set from Topps in the US — a genuine gap in the hobby",
-      "A great example of how \"the first card\" can be a legitimately disputed title"
+      "He is not called Mario on it: in the 1981 arcade game he is Jumpman, renamed in 1982 after Mario Segale, the landlord of Nintendo of America's warehouse",
+      "Menko are a playground game — you throw your card down to flip your opponent’s — which is why so few survive flat",
+      "The card carries Donkey Kong, Mario and Pauline together, so it is the first card for all three",
+      "This entry named the 1989 Topps Game Pack for months, which is eight years and one country out"
     ],
-    "estimatedValue": "The entry named no card; Mario is #1 in the Game Pack. The claim that the 1982 Donkey Kong card predates ‘the Mario name’ is also wrong — he was named Mario by then. Raw copies sell at $2 – $7 on recent sold listings.",
-    "rawPriceUsd": "$2 – $7",
+    "estimatedValue": "Mario's first card is this one, not the 1989 Topps Game Pack #1 the entry named for months. Measured on this card: the middle half of ungraded sales falls between $65 and $100, median $75, from 14 sold singles, with the full range running $50 to $149. Higher-grade copies advertised as ‘grails’ have sold between $1,500 and $5,000, which is a different market from a raw card and is not folded into the band.",
+    "rawPriceUsd": "$65 – $100",
     "priceBasis": "raw",
     "gradedPrices": [],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "10",
-      "cert": "121783524"
-    },
-    "image": "mario.jpg",
+    "exampleCert": null,
+    "image": "mario-menko-1981.jpg",
     "noCardReason": "",
     "mediaRank": 42,
     "revenueBillions": 9.74,
@@ -222,19 +219,19 @@
     ],
     "sources": [
       {
-        "label": "Super Mario Wiki — Nintendo Game Pack",
-        "url": "https://www.mariowiki.com/Nintendo_Game_Pack"
+        "label": "Wikipedia — Donkey Kong (1981 video game)",
+        "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)"
       },
       {
-        "label": "Cardboard Connection — classic video game trading card sets",
-        "url": "https://www.cardboardconnection.com/classic-video-game-trading-cards"
+        "label": "Wikipedia — Menko",
+        "url": "https://en.wikipedia.org/wiki/Menko"
       },
       {
-        "label": "Wikipedia — List of highest-grossing media franchises",
-        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
+        "label": "Wikipedia — Mario",
+        "url": "https://en.wikipedia.org/wiki/Mario"
       }
     ],
-    "note": ""
+    "note": "The card prints © 1981 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing — menko carry no issue date, and this collection has been caught by that difference before. Amada also reissued the same designs in 1985, and those reprints are sold as 1981 by sellers who have not looked closely. What is not in doubt is that it is a Donkey Kong arcade-era Japanese issue and so predates the 1982 Topps set."
   },
   {
     "id": "spongebob-2003-upper-deck",
@@ -3018,40 +3015,36 @@
     "id": "donkey-kong-1982-topps",
     "franchise": "Donkey Kong",
     "character": "Donkey Kong",
-    "year": 1982,
-    "setInfo": "Topps Donkey Kong sticker 'Donkey Kong Is King!', 32 stickers and 4 rub-offs, unnumbered",
-    "description": "The description below is of the copy photographed. Donkey Kong reached arcades in 1981 and Topps had cards out the following year, which makes him one of the first video game characters ever printed on cardboard. The set is 32 stickers and four rub-off game cards, none of them numbered, sold with a stick of gum. It is also where Mario makes his own first card appearance — still called Jumpman, because the Mario name did not exist yet. Nintendo's oldest character and the company's future mascot share a debut set.",
+    "year": 1981,
+    "setInfo": "Amada / Nintendo Donkey Kong round menko (Japan), unnumbered — © 1981 Nintendo Co., Ltd. printed on the front",
+    "description": "Donkey Kong reached arcades in 1981 and Amada had him on cardboard in Japan under Nintendo licence before Topps managed it in America: a round menko disc with DONKEY KONG across the top, the ape mid-throw on the girders, Pauline above and Mario below. Topps' 1982 'Donkey Kong Is King!' sticker, which this entry named for months, comes a year later.",
     "funFacts": [
-      "One of the earliest trading card sets for any video game character, arriving about a year after the arcade cabinet",
-      "The same set carries Mario's first card appearance, printed while he was still called Jumpman",
-      "None of the 36 cards are numbered, so collectors identify them by their slogans instead",
-      "A launch fighter in Super Smash Bros. in 1999, seventeen years after this sticker"
+      "Among the earliest cards of any video game character, from the year the arcade cabinet shipped",
+      "Menko are a playground game — you throw your card down to flip your opponent’s — so flat copies are scarce",
+      "The card carries Donkey Kong, Mario and Pauline together, so it is the first card for all three",
+      "Topps' American Donkey Kong stickers followed in 1982 and are what the Western hobby knows"
     ],
-    "estimatedValue": "Raw copies sell at $3 – $35 on recent sold listings.",
-    "rawPriceUsd": "$3 – $35",
+    "estimatedValue": "Donkey Kong's first card is this one, not the 1982 Topps sticker the entry named for months. Measured on this card: the middle half of ungraded sales falls between $65 and $100, median $75, from 14 sold singles, with the full range running $50 to $149. Higher-grade copies advertised as ‘grails’ have sold between $1,500 and $5,000, which is a different market from a raw card and is not folded into the band.",
+    "rawPriceUsd": "$65 – $100",
     "priceBasis": "raw",
     "gradedPrices": [],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "8",
-      "cert": "72385063"
-    },
-    "image": "donkey-kong-1982-is-king.jpg",
+    "exampleCert": null,
+    "image": "dk-menko-1981.jpg",
     "sources": [
       {
-        "label": "Cardboard Connection — classic video game trading cards, incl. 1982 Topps Donkey Kong",
-        "url": "https://www.cardboardconnection.com/classic-video-game-trading-cards"
+        "label": "Wikipedia — Donkey Kong (1981 video game)",
+        "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)"
       },
       {
-        "label": "Wikipedia — Donkey Kong",
-        "url": "https://en.wikipedia.org/wiki/Donkey_Kong"
+        "label": "Wikipedia — Menko",
+        "url": "https://en.wikipedia.org/wiki/Menko"
       },
       {
-        "label": "Wikipedia — Super Smash Bros. (1999), for the launch roster",
-        "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._(video_game)"
+        "label": "Wikipedia — Mario",
+        "url": "https://en.wikipedia.org/wiki/Mario"
       }
     ],
-    "note": ""
+    "note": "The card prints © 1981 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing — menko carry no issue date, and this collection has been caught by that difference before. Amada also reissued the same designs in 1985, and those reprints are sold as 1981 by sellers who have not looked closely. What is not in doubt is that it is a Donkey Kong arcade-era Japanese issue and so predates the 1982 Topps set."
   },
   {
     "noCardReason": "",
@@ -12269,5 +12262,46 @@
     ],
     "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $15 and $16, median $15.50, from 4 sold singles — too few to lean on, and quoted here only because it is what exists, with the full range running $14.99 to $20.",
     "rawPriceUsd": "$15 – $16"
+  },
+  {
+    "id": "pauline-1981-menko",
+    "franchise": "Donkey Kong",
+    "character": "Pauline",
+    "year": 1981,
+    "setInfo": "Amada / Nintendo Donkey Kong round menko (Japan), unnumbered — © 1981 Nintendo Co., Ltd. printed on the front",
+    "description": "The woman Donkey Kong carries up the girders, in the red dress, drawn above the ape on the same round menko that carries Mario below him. She is the damsel of the 1981 arcade game and the reason the whole thing happens, and she shares her first card with both of them.",
+    "funFacts": [
+      "She predates Princess Peach by four years and was Nintendo’s first human heroine",
+      "Named after Polly James, the wife of a Nintendo of America warehouse manager",
+      "The card carries Donkey Kong, Mario and Pauline together, so it is the first card for all three",
+      "She vanished from the series for decades and came back in Super Mario Odyssey in 2017 as the mayor of New Donk City"
+    ],
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $65 and $100, median $75, from 14 sold singles, with the full range running $50 to $149. Higher-grade copies advertised as ‘grails’ have sold between $1,500 and $5,000, which is a different market from a raw card and is not folded into the band.",
+    "rawPriceUsd": "$65 – $100",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "pauline-menko-1981.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Donkey Kong (1981 video game)",
+        "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)"
+      },
+      {
+        "label": "Wikipedia — Menko",
+        "url": "https://en.wikipedia.org/wiki/Menko"
+      },
+      {
+        "label": "Wikipedia — Mario",
+        "url": "https://en.wikipedia.org/wiki/Mario"
+      }
+    ],
+    "note": "The card prints © 1981 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing — menko carry no issue date, and this collection has been caught by that difference before. Amada also reissued the same designs in 1985, and those reprints are sold as 1981 by sellers who have not looked closely. What is not in doubt is that it is a Donkey Kong arcade-era Japanese issue and so predates the 1982 Topps set."
   }
 ]
