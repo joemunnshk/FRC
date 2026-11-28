@@ -4,7 +4,7 @@
 #   1. crop to the card, so it fills the frame instead of floating in carpet
 #   2. rotate if the CARD is landscape, so it fills the vertical frame rather
 #      than sitting in a letterboxed strip
-#   3. fit and pad to one 800x1000 canvas in the site's surface colour
+#   3. fit and pad to one 800x1120 canvas - 5:7, a card's own proportion
 #
 # Orientation is decided AFTER the crop, on the card's own shape — not on
 # whether it sits in a slab. A portrait card photographed in a wide frame must
@@ -61,10 +61,13 @@ while read -r f; do
     rotated=$((rotated + 1))
   fi
 
-  sips -Z 1000 "$TMP/$f" --out "$TMP/$f" >/dev/null 2>&1
+  # 800x1120 is 5:7, the proportion of a trading card. A portrait card fills
+  # it edge to edge instead of floating between two bars of padding, which is
+  # what let the grid be tightened. The tile's CSS aspect-ratio matches.
+  sips -Z 1120 "$TMP/$f" --out "$TMP/$f" >/dev/null 2>&1
   w2=$(sips -g pixelWidth "$TMP/$f" | awk '/pixelWidth/{print $2}')
   [ "${w2:-0}" -gt 800 ] && sips --resampleWidth 800 "$TMP/$f" --out "$TMP/$f" >/dev/null 2>&1
-  sips -p 1000 800 --padColor 16161a "$TMP/$f" --out "$TMP/$f" >/dev/null 2>&1
+  sips -p 1120 800 --padColor 16161a "$TMP/$f" --out "$TMP/$f" >/dev/null 2>&1
 
   cp "$TMP/$f" "$CARDS/$f"
 

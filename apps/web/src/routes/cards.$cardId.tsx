@@ -6,6 +6,10 @@ import {
   compareChronologically,
   PRICE_BASIS_LABEL,
   type Card,
+  buyQuery,
+  isJapaneseIssue,
+  EBAY_SEARCH,
+  MERCARI_SEARCH,
 } from '../lib/cards'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
@@ -168,6 +172,38 @@ function CardDetailPage() {
                   .
                 </p>
               )}
+            </>
+          )}
+
+          {/* Somewhere to go next. The site values the card; the obvious
+              question after that is where one is, and a search link answers it
+              without this collection pretending to be a shop or vouching for
+              any particular seller. Japanese issues barely appear on eBay, so
+              those get Mercari too. */}
+          {card.image && (
+            <>
+              <div className="field-label">Find one</div>
+              <p className="buy-row">
+                <a
+                  className="buy-link"
+                  href={EBAY_SEARCH(buyQuery(card))}
+                  target="_blank"
+                  rel="noreferrer nofollow"
+                >
+                  Search eBay
+                </a>
+                {isJapaneseIssue(card) && (
+                  <a
+                    className="buy-link"
+                    href={MERCARI_SEARCH(buyQuery(card))}
+                    target="_blank"
+                    rel="noreferrer nofollow"
+                  >
+                    Search Mercari Japan
+                  </a>
+                )}
+                <span className="buy-note">Searches, not listings — nothing here is for sale.</span>
+              </p>
             </>
           )}
 

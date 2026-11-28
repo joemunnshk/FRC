@@ -202,3 +202,36 @@ export function compareChronologically(a: Card, b: Card, newestFirst = false): n
 
   return a.character.localeCompare(b.character)
 }
+
+/**
+ * A search string for the card, shaped the way sellers title their listings:
+ * year, set, card number. The set's long explanatory tail is dropped, because
+ * "— card number unestablished" matches nothing on any marketplace.
+ */
+export function buyQuery(card: Card): string {
+  const head = card.setInfo.split(/shown:/i)[0]
+  const core = head
+    .split(/\s+[—–]\s+/)[0]
+    .replace(/[‘’'"“”()]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+  const withYear = core.includes(String(card.year)) ? core : `${card.year} ${core}`
+  return withYear.slice(0, 120)
+}
+
+/**
+ * Japanese-market cards are barely traded on eBay and are thick on Mercari, so
+ * those entries get a second link. Detected from the set rather than a flag,
+ * so it stays right when a set is re-described.
+ */
+export function isJapaneseIssue(card: Card): boolean {
+  return /japan|carddass|menko|banpresto|bandai|sanrio|san-x|amada|takara|konami|[぀-ヿ一-鿿]/i.test(
+    `${card.setInfo} ${card.franchise}`,
+  )
+}
+
+export const EBAY_SEARCH = (q: string) =>
+  `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(q)}`
+
+export const MERCARI_SEARCH = (q: string) =>
+  `https://jp.mercari.com/search?keyword=${encodeURIComponent(q)}`
