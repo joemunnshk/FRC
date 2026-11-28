@@ -1176,23 +1176,29 @@
     "note": ""
   },
   {
-    "id": "looney-tunes-1990-comic-ball",
+    "id": "bugs-bunny-1964-primrose",
     "franchise": "Looney Tunes",
     "character": "Bugs Bunny",
-    "year": 1990,
-    "setInfo": "Upper Deck Comic Ball 1 #1/16 ‘Bugs Bunny’",
-    "description": "Looney Tunes cards are genuinely hard to date. Scattered Bugs Bunny cards turn up as far back as the 1960s, but they were regional novelties that the hobby never properly catalogued. The first major, widely-collected Looney Tunes release is Upper Deck's Comic Ball in 1990, which paired the characters with real baseball players — most famously Bugs Bunny alongside Nolan Ryan.",
+    "year": 1964,
+    "setInfo": "Primrose Confectionery Bugs Bunny #3 'My, It Is Heavy' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Bugs pushing a garden roller across a lawn, ears back, captioned 'My, it is heavy'. The back of this card reads 'Card No. 3' and names him outright: BUGS BUNNY.",
     "funFacts": [
-      "Bugs Bunny cards exist from the 1960s, but they are so poorly documented that no one agrees which came first",
-      "Comic Ball is a genuine crossover — real MLB players sharing cards with cartoon characters",
-      "Upper Deck ran several Comic Ball series through the early 1990s off the back of its success"
+      "He is not on card #1. The set opens with Sylvester and Tweety, then Speedy Gonzales, and only reaches its own title character on #3 — unusual for a set named after him, and confirmed here off the card's own back.",
+      "The back of every card in this set prints the character's name under four thumbnail figures, which is why this set can be checklisted properly where most 1960s gag sets cannot.",
+      "A PSA 8 of this card sold for $5,585 — far and away the most any single card in the set has brought."
     ],
-    "estimatedValue": "The entry named no card; Bugs is #1 of the 16-card All Stars run. The Nolan Ryan crossover belongs to Comic Ball 2 (1991) — Comic Ball 1 contains no real player at all, which the researcher verified directly against the checklist. Measured on this card: the middle half of ungraded sales falls between $1.50 and $9, median $2.50, from 7 sold singles, with the full range running Under $1 to $30.",
-    "rawPriceUsd": "$1.50 – $9",
-    "priceBasis": "raw",
-    "gradedPrices": [],
+    "estimatedValue": "One graded sale carries this card: a PSA 8 at $5,585.74. No raw single of #3 has sold where the number was stated, so there is no raw band. Other raw singles from the set run roughly $28 – $42, which is the only honest guide to what an ungraded copy does.",
+    "rawPriceUsd": "$5,586",
+    "priceBasis": "graded",
+    "gradedPrices": [
+      {
+        "grade": "PSA 8",
+        "price": "$5,586",
+        "sales": 1
+      }
+    ],
     "exampleCert": null,
-    "image": "looneytunes.jpg",
+    "image": "bugs-1964-primrose.jpg",
     "noCardReason": "",
     "mediaRank": 19,
     "revenueBillions": 17.46,
@@ -1202,19 +1208,175 @@
     ],
     "sources": [
       {
-        "label": "Trading Card Database — 1990 Upper Deck Comic Ball",
-        "url": "https://www.tcdb.com/ViewSet.cfm/sid/81752/1990-Upper-Deck-Comic-Ball"
-      },
-      {
-        "label": "Non-Sport Lists — Comic Ball 1 checklist",
-        "url": "https://www.nslists.com/comball1.htm"
-      },
-      {
-        "label": "Wikipedia — List of highest-grossing media franchises",
-        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
       }
     ],
-    "note": ""
+    "note": "Our own rule flags this: the set is called Bugs Bunny and he is on #3, not #1. The card back settles it — #1 is 'Don't Burst It' (Sylvester and Tweety) and #2 is 'A Sharp Plectrum' (Speedy), both photographed and read. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
+  },
+  {
+    "id": "speedy-gonzales-1964-primrose",
+    "franchise": "Looney Tunes",
+    "year": 1964,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
+      }
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Speedy Gonzales",
+    "setInfo": "Primrose Confectionery Bugs Bunny #2 'A Sharp Plectrum' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Speedy alone in his yellow sombrero and red neckerchief, strumming a blue guitar on a green verge. Captioned 'A sharp plectrum'. Card #2 of the set.",
+    "funFacts": [
+      "Speedy has the second card in the set — ahead of Bugs, whose name is on the box.",
+      "He is on #10 'I Forgot Gonzales' and #20 'Speedy Likes Cactus' as well, both of which sellers sometimes call his first.",
+      "The Speedy who won the 1955 Academy Award was his second design; an earlier, rattier 1953 version was quietly dropped."
+    ],
+    "estimatedValue": "One sold single of #2, at $42.11. #20 has sold raw at $28.08 and graded at $69.99. One sale is not a market.",
+    "rawPriceUsd": "$42",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "speedy-1964-primrose.jpg",
+    "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
+  },
+  {
+    "id": "elmer-fudd-1964-primrose",
+    "franchise": "Looney Tunes",
+    "year": 1964,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
+      }
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Elmer Fudd",
+    "setInfo": "Primrose Confectionery Bugs Bunny #6 'A Quick Getaway For Bugs' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Bugs making off on a scooter while Elmer comes after him swinging a broom, captioned 'A quick getaway for Bugs'. A landscape card, shown the way round it was printed.",
+    "funFacts": [
+      "Elmer has no numbered card at all in the 1990 Upper Deck Comic Ball set — he exists there only as an unnumbered hologram. This 1964 card is both earlier and properly numbered.",
+      "He is on more cards than almost anyone else here: #6, #14 'The Apple Picker', #22 'The Great Snow Fight', #23, #25, #26 'Blow, Man, Blow', #27 'Elmer Takes A Dip!', #47 and #48 'Elmer The Salesman'.",
+      "Sellers call #26 his rookie and price it there — a PSA 8 of it sold at $237.50."
+    ],
+    "estimatedValue": "No sold single of #6 could be found with the card number stated, so there is no measured band. For scale, #26 — the card the market treats as his first — sold at $237.50 in a PSA 8, and raw singles across this set run roughly $28 – $42.",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "elmer-1964-primrose.jpg",
+    "note": "The market treats #26 'Blow, Man, Blow' as the Elmer Fudd rookie. #6 is twenty cards earlier and he is plainly on it. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
+  },
+  {
+    "id": "yosemite-sam-1964-primrose",
+    "franchise": "Looney Tunes",
+    "year": 1964,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
+      }
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Yosemite Sam",
+    "setInfo": "Primrose Confectionery Bugs Bunny #17 'Sam Cleans His Gun' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Sam sat on a stool in front of a brick fireplace, hat pulled down over his eyes, polishing a long gun across his knees. Captioned 'Sam cleans his gun'. He is the only figure on the card.",
+    "funFacts": [
+      "Like Elmer, Sam has no numbered card in the 1990 Upper Deck set — only an unnumbered hologram. #17 is his first numbered card anywhere.",
+      "He is also on #19 'Goldarned Tyres', #24 'Week-End Sport' and #30 'Come And Get It'. Sellers have advertised both #19 and #24 as his rookie.",
+      "Friz Freleng built Sam as the opposite of Elmer — loud where Elmer was soft — because a rabbit outwitting a mild hunter had stopped being funny."
+    ],
+    "estimatedValue": "One sold single of #17, at $28.08 — the set's common raw price. #19 sold at $74.99 and a PSA 8 of #24 is listed higher still, both because they are mistaken for his first.",
+    "rawPriceUsd": "$28",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "yosemitesam-1964-primrose.jpg",
+    "note": "Sellers advertise #19 and #24 as the Yosemite Sam rookie, and one lists #24 as 'Yosemite Sam RC'. #17 is earlier and he is alone on it. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
+  },
+  {
+    "id": "foghorn-leghorn-1964-primrose",
+    "franchise": "Looney Tunes",
+    "year": 1964,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
+      }
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Foghorn Leghorn",
+    "setInfo": "Primrose Confectionery Bugs Bunny #8 'Time For Some Sleep' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Foghorn in a pink nightgown, blue nightcap and slippers, carrying a candle and a hot water bottle past an alarm clock. Captioned 'Time for some sleep'.",
+    "funFacts": [
+      "He also appears on #23 'Big Boy Blue', #33 'Slippery Soap!' and #50 'The Tourist!', the last card in the set. #8 is the earliest.",
+      "Sellers list #33 as the Foghorn card; it is twenty-five cards later.",
+      "Foghorn was lifted wholesale from a radio character, Senator Claghorn, down to the habit of repeating himself — I say, repeating himself."
+    ],
+    "estimatedValue": "One sold single at $9.45, well under the $28 – $42 the rest of the set runs at. A PSA 8 of #33 is offered far higher. One sale is a data point, not a market.",
+    "rawPriceUsd": "$9.45",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "foghorn-1964-primrose.jpg",
+    "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
+  },
+  {
+    "id": "pepe-le-pew-1964-primrose",
+    "franchise": "Looney Tunes",
+    "year": 1964,
+    "categories": [
+      "icons"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
+      }
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Pepé Le Pew",
+    "setInfo": "Primrose Confectionery Bugs Bunny #31 'Morning Exercise' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Pepé lifting a barbell in a red-walled room, captioned 'Morning exercise'. Photographed in a PSA 9 holder whose label reads '1964 PRIMROSE CONF. #31 “MORNING EXERCISE” BUGS BUNNY'.",
+    "funFacts": [
+      "This is the only Pepé card in the set, so there is no competing number for once.",
+      "The PSA label calls the set 'BUGS BUNNY' rather than Looney Tunes, because that is the name Primrose printed on the wrapper.",
+      "Pepé won an Academy Award in 1950 for 'For Scent-imental Reasons', which is more than Bugs managed that decade."
+    ],
+    "estimatedValue": "One sold single of #31, at $28.08, which is the set's ordinary raw price. The PSA 9 photographed here is a separate, higher-priced copy.",
+    "rawPriceUsd": "$28",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "9",
+      "cert": "85003216"
+    },
+    "image": "pepe-1964-primrose.jpg",
+    "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
   },
   {
     "id": "toy-story-1995-skybox",
@@ -4166,35 +4328,30 @@
     "categories": [
       "icons"
     ],
-    "id": "daffy-duck-1990-comic-ball",
+    "id": "daffy-duck-1964-primrose",
     "franchise": "Looney Tunes",
     "character": "Daffy Duck",
-    "year": 1990,
-    "setInfo": "Upper Deck Comic Ball #2 — Daffy Duck",
-    "description": "Daffy is card #2 in Upper Deck's 1990 Comic Ball, one place behind Bugs Bunny, in what is one of the strangest licensed sets ever printed: a Looney Tunes baseball card set, drawn as a baseball card set, with the characters playing an actual game across the checklist. Upper Deck was a baseball card company that had just launched, and Comic Ball was its attempt to sell cards to children who did not care about baseball.",
+    "year": 1964,
+    "setInfo": "Primrose Confectionery Bugs Bunny #9 'I'm Not Stock Size' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Daffy standing in front of a tailor's mirror in a too-big green suit, red tie and a straw boater, captioned “I'm not stock size”.",
     "funFacts": [
-      "Card #2, directly behind Bugs Bunny at #1",
-      "The whole set is Looney Tunes characters playing baseball, laid out like a real baseball set",
-      "Upper Deck was barely two years old and used the set to reach children who had no interest in the sport",
-      "Daffy had been on screen since 1937, so his first card came 53 years later"
+      "This is the dapper, vain Daffy of the 1950s shorts rather than the manic 1930s one — the Primrose artists drew the character as he was on screen at the time, not as he first appeared.",
+      "He turns up again on #12 'A Big Bump!' with Sniffles, #18 'Easy At This Range', #28 'A Wasted Effort', #38 'Land Ahoy!' and #46 'Very Windy To-Day'. #9 is the earliest.",
+      "Sellers routinely advertise #18 as the Daffy rookie. It is nine cards later."
     ],
-    "estimatedValue": "Raw copies sell at $1 – $3 on recent sold listings.",
-    "rawPriceUsd": "$1 – $3",
+    "estimatedValue": "One sold single of #9, at $70.19 — the highest raw price recorded for any card in this set. A PSA copy of #18, the card sellers mislabel as his first, brought $450. One sale is not a market, and this figure should be read as a single data point.",
+    "rawPriceUsd": "$70",
     "priceBasis": "raw",
     "gradedPrices": [],
     "exampleCert": null,
-    "image": "daffy.jpg",
+    "image": "daffy-1964-primrose.jpg",
     "sources": [
       {
-        "label": "Trading Card Database — 1990 Upper Deck Comic Ball",
-        "url": "https://www.tcdb.com/ViewSet.cfm/sid/81752/1990-Upper-Deck-Comic-Ball"
-      },
-      {
-        "label": "Non-Sport Lists — Comic Ball 1 checklist",
-        "url": "https://www.nslists.com/comball1.htm"
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
       }
     ],
-    "note": ""
+    "note": "The market calls #18 'Easy At This Range' his rookie and prices it as one. #9 is earlier and shows him alone. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
   },
   {
     "noCardReason": "",
@@ -4701,25 +4858,26 @@
         "url": "https://en.wikipedia.org/wiki/Wile_E._Coyote_and_the_Road_Runner"
       }
     ],
-    "note": ""
+    "note": "Still unresolved: the 1964 Primrose Bugs Bunny set predates this card by 26 years and every other Looney Tunes entry here has moved to it, but no Road Runner could be found on any of its 50 cards. One seller advertises #47 as 'Wile E Coyote Roadrunner'; the photograph shows Elmer Fudd driving, not the Road Runner. Cards #34, #36, #37, #42 and #43 remain unidentified. "
   },
   {
-    "id": "wile-e-coyote-1990-comic-ball",
+    "id": "wile-e-coyote-1964-primrose",
     "franchise": "Looney Tunes",
     "character": "Wile E. Coyote",
-    "year": 1990,
-    "setInfo": "Upper Deck Comic Ball #4 — Wile E. Coyote, one of the nine Looney Tunes All Stars cards",
-    "description": "Card #4 of the All Stars run, with Wile E. Coyote in Chicago Cubs pinstripes, balanced on top of a rock formation — the same precarious perch he falls off in most of his cartoons.",
+    "year": 1964,
+    "setInfo": "Primrose Confectionery Bugs Bunny #47 'A Fast Getaway' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Wile E. at full stretch chasing a yellow open-top car with Elmer Fudd at the wheel, captioned 'A fast getaway'. A landscape card, shown here the way round it was printed.",
     "funFacts": [
-      "Wile E. Coyote is named for the phrase \"wily coyote\"; the \"E.\" is said to stand for \"Ethelbert\".",
-      "He speaks in only a handful of shorts, all opposite Bugs Bunny rather than the Road Runner, introducing himself as \"Wile E. Coyote — super genius\"."
+      "Sellers list this card as 'Wile E Coyote Roadrunner'. There is no Road Runner on it — the car is being driven by Elmer Fudd. The photograph is on this page; judge it yourself.",
+      "He appears again on #49 'Wrong Address, Coyote!', which some sellers call his rookie. #47 is earlier.",
+      "Chuck Jones gave the Coyote a rule he never broke: no outside force could harm him, only his own devices and his own stubbornness."
     ],
-    "estimatedValue": "$2–15 raw",
-    "rawPriceUsd": "$2 – $15",
+    "estimatedValue": "Two sold singles of #47, at $29.95 and $42.11, giving $30 – $42. That sits right on the set's normal raw range. #49, the later Coyote card, sold at $3.27.",
+    "rawPriceUsd": "$30 – $42",
     "priceBasis": "raw",
     "gradedPrices": [],
     "exampleCert": null,
-    "image": "wilee.jpg",
+    "image": "wilee-1964-primrose.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -4728,37 +4886,30 @@
     ],
     "sources": [
       {
-        "label": "nslists — 1990 Upper Deck Comic Ball checklist",
-        "url": "https://www.nslists.com/comball1.htm"
-      },
-      {
-        "label": "TCDB — 1990 Upper Deck Comic Ball",
-        "url": "https://www.tcdb.com/ViewSet.cfm/sid/81752/1990-Upper-Deck-Comic-Ball"
-      },
-      {
-        "label": "Wikipedia — Wile E. Coyote and the Road Runner",
-        "url": "https://en.wikipedia.org/wiki/Wile_E._Coyote_and_the_Road_Runner"
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
       }
     ],
-    "note": ""
+    "note": "Cards #34, #36, #37, #42 and #43 of this set could not be identified from any listing or photograph, so a Coyote appearance below #47 cannot be ruled out. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
   },
   {
-    "id": "sylvester-1990-comic-ball",
+    "id": "sylvester-1964-primrose",
     "franchise": "Looney Tunes",
     "character": "Sylvester",
-    "year": 1990,
-    "setInfo": "Upper Deck Comic Ball #5 — Sylvester, one of the nine Looney Tunes All Stars cards",
-    "description": "Card #5 of the All Stars run, showing Sylvester mid-windup on the mound in a white uniform, tail up and eyes narrowed at the plate.",
+    "year": 1964,
+    "setInfo": "Primrose Confectionery Bugs Bunny #1 'Don't Burst It' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Sylvester standing in the basket of a hot-air balloon with a hand raised, Tweety hovering beside the envelope about to peck it. Captioned 'Don't burst it'. This is card #1 of the set.",
     "funFacts": [
-      "Sylvester starred in three Academy Award-winning shorts — Tweetie Pie (1947), Speedy Gonzales (1955) and Birds Anonymous (1957) — more than any other Looney Tunes character, Bugs Bunny included.",
-      "Mel Blanc based the spraying lisp on his own voice for Daffy Duck, minus the recording-speed trick used to raise Daffy’s pitch."
+      "Card #1 of a set called Bugs Bunny is not Bugs — it is Sylvester and Tweety. Bugs does not appear until #3.",
+      "Sylvester is on more cards in this set than anyone: #1, #5, #7 'Robin Sylvester Hood', #11, #16, #25 and #45.",
+      "Mel Blanc built Sylvester's voice by slowing down his own Daffy Duck — the lisp is the same, just taken off the speed."
     ],
-    "estimatedValue": "$2–15 raw",
-    "rawPriceUsd": "$2 – $15",
-    "priceBasis": "raw",
+    "estimatedValue": "No sold single of #1 could be found where the card number was stated, so there is no measured band. Raw singles elsewhere in this set run roughly $28 – $42, and #5, the other early Sylvester, sold at $19.95 and $35.10.",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
     "gradedPrices": [],
     "exampleCert": null,
-    "image": "sylvester.jpg",
+    "image": "sylvester-1964-primrose.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -4767,37 +4918,30 @@
     ],
     "sources": [
       {
-        "label": "nslists — 1990 Upper Deck Comic Ball checklist",
-        "url": "https://www.nslists.com/comball1.htm"
-      },
-      {
-        "label": "TCDB — 1990 Upper Deck Comic Ball",
-        "url": "https://www.tcdb.com/ViewSet.cfm/sid/81752/1990-Upper-Deck-Comic-Ball"
-      },
-      {
-        "label": "Wikipedia — Sylvester",
-        "url": "https://en.wikipedia.org/wiki/Sylvester_(Looney_Tunes)"
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
       }
     ],
-    "note": ""
+    "note": "Shares card #1 with Tweety; both entries index the same card, because it is the first card either appears on. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
   },
   {
-    "id": "porky-pig-1990-comic-ball",
+    "id": "porky-pig-1964-primrose",
     "franchise": "Looney Tunes",
     "character": "Porky Pig",
-    "year": 1990,
-    "setInfo": "Upper Deck Comic Ball #6 — Porky Pig, one of the nine Looney Tunes All Stars cards",
-    "description": "Card #6 of the All Stars run, with Porky Pig pitching in an Atlanta Braves uniform — the oldest continuing Looney Tunes character, and the studio’s first real star.",
+    "year": 1964,
+    "setInfo": "Primrose Confectionery Bugs Bunny #32 'Wrong Colour, Cicero' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "Porky in a blue cap painting a wall, his nephew Cicero crouched beside him with a brush and a pot of the wrong colour. Captioned 'Wrong colour, Cicero'.",
     "funFacts": [
-      "Porky Pig debuted in 1935’s \"I Haven’t Got a Hat\", predating Daffy Duck by two years and Bugs Bunny by five — he is the oldest Looney Tunes character still in use.",
-      "His stutter came from Joe Dougherty, a voice actor who genuinely stuttered; the takes ran so long and so expensively that Mel Blanc replaced him in 1937 and performed the stammer deliberately."
+      "Porky is the oldest character in this set by some distance — he debuted in 1935, five years before Bugs — and yet his first card is #32.",
+      "The other Porky cards run later still: #39 'Porky The Chef', #40 'Guy Fawkes Night', #41 'A Dusty Spring Clean' and #44.",
+      "Sellers list #41 as his rookie. It is nine cards after #32."
     ],
-    "estimatedValue": "$2–15 raw",
-    "rawPriceUsd": "$2 – $15",
+    "estimatedValue": "One sold single of #32, at $2.61 — the cheapest sale recorded for any card in this set, and far below the $28 – $42 the rest of the set runs at. A PSA 9 of #41 brought $290 by contrast. One sale at one price is not a market.",
+    "rawPriceUsd": "$2.60",
     "priceBasis": "raw",
     "gradedPrices": [],
     "exampleCert": null,
-    "image": "porky.jpg",
+    "image": "porky-1964-primrose.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -4806,37 +4950,30 @@
     ],
     "sources": [
       {
-        "label": "nslists — 1990 Upper Deck Comic Ball checklist",
-        "url": "https://www.nslists.com/comball1.htm"
-      },
-      {
-        "label": "TCDB — 1990 Upper Deck Comic Ball",
-        "url": "https://www.tcdb.com/ViewSet.cfm/sid/81752/1990-Upper-Deck-Comic-Ball"
-      },
-      {
-        "label": "Wikipedia — Porky Pig",
-        "url": "https://en.wikipedia.org/wiki/Porky_Pig"
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
       }
     ],
-    "note": ""
+    "note": "The market treats #41 'A Dusty Spring Clean' as the Porky rookie and prices it accordingly. #32 is earlier and shows him plainly. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
   },
   {
-    "id": "tweety-1990-comic-ball",
+    "id": "tweety-1964-primrose",
     "franchise": "Looney Tunes",
     "character": "Tweety",
-    "year": 1990,
-    "setInfo": "Upper Deck Comic Ball #7 — Tweety, one of the nine Looney Tunes All Stars cards",
-    "description": "Card #7 of the All Stars run, showing Tweety in an oversized red jersey that swamps him, dwarfed by the outfield wall behind.",
+    "year": 1964,
+    "setInfo": "Primrose Confectionery Bugs Bunny #1 'Don't Burst It' (UK, 1964, 50 cards, Series B.B.1.)",
+    "description": "The same card as Sylvester's: Tweety in flight beside a hot-air balloon, beak out, with Sylvester below him in the basket. Captioned 'Don't burst it'.",
     "funFacts": [
-      "Tweety won an Academy Award in 1948 for \"Tweetie Pie\", the short that first paired him with Sylvester.",
-      "His original 1942 design was pink and featherless, and censors objected that he looked naked — the yellow feathers were added partly to settle the complaint."
+      "Tweety and Sylvester share the first card in the set, which is why both entries point at the same photograph.",
+      "He is also on #4 'Important Message', #11, #16 and #45 — but #1 is where he starts.",
+      "Tweety was drawn pink in his 1942 debut and only became yellow in 1945, after the censors objected to a bird that looked naked."
     ],
-    "estimatedValue": "$2–15 raw",
-    "rawPriceUsd": "$2 – $15",
-    "priceBasis": "raw",
+    "estimatedValue": "No sold single of #1 could be found where the card number was stated. #4 'Important Message', his next card, has sold graded at PSA 7 and PSA 8 but no raw price with a number attached.",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
     "gradedPrices": [],
     "exampleCert": null,
-    "image": "tweety.jpg",
+    "image": "tweety-1964-primrose.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -4845,19 +4982,11 @@
     ],
     "sources": [
       {
-        "label": "nslists — 1990 Upper Deck Comic Ball checklist",
-        "url": "https://www.nslists.com/comball1.htm"
-      },
-      {
-        "label": "TCDB — 1990 Upper Deck Comic Ball",
-        "url": "https://www.tcdb.com/ViewSet.cfm/sid/81752/1990-Upper-Deck-Comic-Ball"
-      },
-      {
-        "label": "Wikipedia — Tweety",
-        "url": "https://en.wikipedia.org/wiki/Tweety"
+        "label": "Wikipedia — Looney Tunes",
+        "url": "https://en.wikipedia.org/wiki/Looney_Tunes"
       }
     ],
-    "note": ""
+    "note": "Shares card #1 with Sylvester. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date."
   },
   {
     "id": "tasmanian-devil-1990-comic-ball",
@@ -4896,7 +5025,7 @@
         "url": "https://en.wikipedia.org/wiki/Tasmanian_Devil_(Looney_Tunes)"
       }
     ],
-    "note": ""
+    "note": "Still unresolved: the 1964 Primrose Bugs Bunny set is 26 years earlier and holds the first card of most of this cast, but no Taz could be found on it. He had appeared in only a handful of shorts by 1964, so he may genuinely not be in the set — five of its cards (#34, #36, #37, #42, #43) could not be identified either way. "
   },
   {
     "id": "lisa-simpson-1990-topps",

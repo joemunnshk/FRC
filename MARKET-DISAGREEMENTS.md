@@ -66,6 +66,53 @@ her first card under any rule — including the market's. If there is a genuine
 
 Ruled: earliest wins, so **#33 stands**.
 
+## Looney Tunes — the whole franchise moved back 26 years
+
+Every Looney Tunes entry sat on the **1990 Upper Deck Comic Ball** set. The
+**1964 Primrose Confectionery "Bugs Bunny"** set (UK, 50 cards, Series B.B.I.)
+is twenty-six years earlier and holds the first card of nearly all of them.
+
+Its card backs **name the character on the front**, which is why this set could
+be checklisted properly rather than guessed at. They also read **"All characters
+© 1963 Warner Bros."** while PSA and the dealers all label the set **1964** —
+the entries use 1964 to match the slabs and say so.
+
+| Character | Now | Market sells as the rookie |
+|---|---|---|
+| **Sylvester** | #1 "Don't Burst It" | 1990 Upper Deck #5 |
+| **Tweety** | #1 (same card) | 1990 Upper Deck #7 |
+| **Speedy Gonzales** | #2 "A Sharp Plectrum" | #10 or #20 |
+| **Bugs Bunny** | #3 "My, It Is Heavy" | 1990 Upper Deck #1 |
+| **Elmer Fudd** | #6 "A Quick Getaway For Bugs" | #26, at $237 in a PSA 8 |
+| **Foghorn Leghorn** | #8 "Time For Some Sleep" | #33 |
+| **Daffy Duck** | #9 "I'm Not Stock Size" | #18, at $450 in a PSA |
+| **Yosemite Sam** | #17 "Sam Cleans His Gun" | #19 or #24, both sold as "RC" |
+| **Pepé Le Pew** | #31 "Morning Exercise" | no dispute — his only card |
+| **Porky Pig** | #32 "Wrong Colour, Cicero" | #41, at $290 in a PSA 9 |
+| **Wile E. Coyote** | #47 "A Fast Getaway" | #49 |
+
+Each of those numbers was read off a photograph of the card, not taken from a
+seller's title. Two seller titles turned out to be wrong: **#47 is advertised as
+"Wile E Coyote Roadrunner" and has Elmer Fudd driving the car, no Road Runner on
+it at all.**
+
+**Bugs is on #3, not #1**, in a set with his name on the wrapper — exactly the
+pattern our own audit check flags. The card back settles it: #1 is Sylvester and
+Tweety, #2 is Speedy.
+
+### Still open on this set
+
+- **Cards #34, #36, #37, #42 and #43 could not be identified** from any listing
+  or photograph. A lower Wile E. Coyote is possible; so is a Road Runner.
+- **Road Runner and Taz stay on the 1990 set.** Neither could be found anywhere
+  in the Primrose 50. Taz had barely appeared on screen by 1964, so he may
+  genuinely not be in it. Both entries say so.
+- **Marvin the Martian and Granny** are not in the Primrose set either, so far as
+  I can tell, and have no entry yet.
+- **Two of these cards are landscape** (#6 and #47). The image pipeline's rule
+  rotates landscape cards upright to fill the frame; I overrode it for these two
+  so they read the right way round. That rule may want revisiting.
+
 ## Open — needs a ruling
 
 ### Mickey Mouse — now on a 1931 cigarette card, with two caveats
