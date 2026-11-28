@@ -12570,41 +12570,50 @@
     ],
     "gradedPrices": [
       {
-        "grade": "PSA 9",
-        "price": "$555",
+        "grade": "PSA 7",
+        "price": "$150",
+        "sales": 2
+      },
+      {
+        "grade": "PSA 8",
+        "price": "$332",
         "sales": 1
       },
       {
-        "grade": "PSA 10",
-        "price": "$3,139",
-        "sales": 2
+        "grade": "PSA 9",
+        "price": "$390",
+        "sales": 5
       }
     ],
     "exampleCert": {
       "grader": "PSA",
-      "grade": "8",
-      "cert": "183134530"
+      "grade": "9",
+      "cert": "72206402"
     },
-    "note": "GBI-001 to GBI-003 are the 2003 English promos packed with Yu-Gi-Oh! The Sacred Cards and Duel Monsters International on Game Boy Advance, and they are what graders catalogue. Japanese promos tied to the Duel Monsters 4 games came earlier, around 2000, but none could be pinned to a set and number from a reachable source, so they may predate this.",
+    "note": "",
     "priceBasis": "raw",
-    "id": "slifer-2003-gbi",
+    "id": "slifer-2000-g4",
     "character": "Slifer the Sky Dragon",
-    "year": 2003,
+    "year": 2000,
     "image": "yg-slifer.jpg",
-    "setInfo": "Konami Yu-Gi-Oh! promo GBI-001 — Game Boy Advance, Ultra Rare — PSA 8",
-    "description": "The first of the three Egyptian Gods, GBI-001, packed with the Game Boy Advance releases: the red serpent with two mouths, a Divine-Beast whose attack is a thousand for every card in your hand. For years the God cards were promos only and were not legal to play, which is most of why people wanted them.",
+    "setInfo": "Konami Yu-Gi-Oh! promo #G4-01 オシリスの天空竜 — Duel Monsters 4, Game Boy Color (Japan) — PSA 9",
+    "description": "The first of the three Egyptian Gods and the first to reach a card: G4-01, the red serpent with two mouths, a Divine-Beast whose attack is a thousand for every card in your hand. Each of the three came with a different version of the Game Boy Color game Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist, released in Japan in 2000 — Yugi's deck, Kaiba's deck and Jonouchi's deck. PSA catalogues them as GB Duel Monsters Promo: S4. The English GBI-001 to GBI-003 promos, packed with the Game Boy Advance games, follow three years later in 2003.",
     "funFacts": [
-      "Named after Roger Slifer, a writer on the English dub, rather than anything Egyptian",
-      "Its attack equals 1000 times the cards in your hand, so the card has no printed number — the box reads ????",
-      "The God cards were promo-only and unplayable in tournaments for years, which did nothing to cool them",
-      "The Secret Rare version is a separate market: PSA 10s have sold above $3,000"
+      "He is オシリスの天空竜 — Osiris the Sky Dragon — in Japanese; Slifer is a dub invention, named after Roger Slifer, a producer on the English version",
+      "Its attack equals 1000 times the cards in your hand, so the box prints no number at all",
+      "The God cards were promo-only and illegal in tournaments for years, which did nothing to cool them",
+      "This entry named the 2003 English GBI-001 until the Japanese promo was checked — three years out"
     ],
-    "estimatedValue": "Measured on the Ultra Rare: the middle half of ungraded sales falls between $26 and $80, median $42, from 11 sold singles, with the full range running $10 to $91.67. The Secret Rare is a different card for pricing — $242 to $250 raw, $555 in PSA 9 and about $3,139 in PSA 10.",
-    "rawPriceUsd": "$26 – $80",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $24 and $85, median $50, from 9 sold singles, with the full range running $13 to $113. Certified, it runs about $150 in PSA 7, $332 in PSA 8 and $390 in PSA 9.",
+    "rawPriceUsd": "$24 – $85",
     "sources": [
       {
-        "label": "Yugipedia — Yu-Gi-Oh! Official Card Game",
-        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Official_Card_Game"
+        "label": "Yugipedia — Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist promotional cards",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Duel_Monsters_4:_Battle_of_Great_Duelist_promotional_cards"
+      },
+      {
+        "label": "Yugipedia — Egyptian God Cards",
+        "url": "https://yugipedia.com/wiki/Egyptian_God"
       }
     ]
   },
@@ -12620,36 +12629,44 @@
     "gradedPrices": [
       {
         "grade": "PSA 8",
-        "price": "$150",
-        "sales": 1
+        "price": "$230",
+        "sales": 2
       },
       {
-        "grade": "PSA 10",
-        "price": "$2,340",
-        "sales": 3
+        "grade": "PSA 9",
+        "price": "$339",
+        "sales": 2
       }
     ],
-    "exampleCert": null,
-    "note": "GBI-001 to GBI-003 are the 2003 English promos packed with Yu-Gi-Oh! The Sacred Cards and Duel Monsters International on Game Boy Advance, and they are what graders catalogue. Japanese promos tied to the Duel Monsters 4 games came earlier, around 2000, but none could be pinned to a set and number from a reachable source, so they may predate this.",
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "6",
+      "cert": "61095435"
+    },
+    "note": "",
     "priceBasis": "raw",
-    "id": "obelisk-2003-gbi",
+    "id": "obelisk-2000-g4",
     "character": "Obelisk the Tormentor",
-    "year": 2003,
+    "year": 2000,
     "image": "yg-obelisk.jpg",
-    "setInfo": "Konami Yu-Gi-Oh! promo GBI-002 — Game Boy Advance, Ultra Rare",
-    "description": "The second Egyptian God, GBI-002: the blue titan with 4000 attack and 4000 defence, the only one of the three with numbers printed in the box. Kaiba's god, as Slifer is Yugi's.",
+    "setInfo": "Konami Yu-Gi-Oh! promo #G4-02 オベリスクの巨神兵 — Duel Monsters 4, Game Boy Color (Japan) — PSA 6",
+    "description": "The second Egyptian God, G4-02: the blue titan with 4000 attack and 4000 defence, the only one of the three with numbers printed in the box. Kaiba's god, as Slifer is Yugi's. Each of the three came with a different version of the Game Boy Color game Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist, released in Japan in 2000 — Yugi's deck, Kaiba's deck and Jonouchi's deck. PSA catalogues them as GB Duel Monsters Promo: S4. The English GBI-001 to GBI-003 promos, packed with the Game Boy Advance games, follow three years later in 2003.",
     "funFacts": [
       "The only one of the three Gods with a printed attack and defence — 4000 and 4000",
-      "A BGS 10 Black Label of the Secret Rare sold for $21,100, the highest price traced for any card in this collection",
-      "Called Obelisk the Giant God Soldier in Japanese; the Tormentor name is a dub invention",
-      "Kaiba spends most of the Battle City arc trying to hold all three, and this is the one he keeps"
+      "オベリスクの巨神兵 is Obelisk the Giant God Soldier; the Tormentor name came with the dub",
+      "A BGS 10 Black Label of the later English Secret Rare sold for $21,100, the highest price traced for anything in this collection",
+      "This entry named the 2003 English GBI-002 until the Japanese promo was checked"
     ],
-    "estimatedValue": "Measured on the Ultra Rare: the middle half of ungraded sales falls between $26 and $50, median $35, from 9 sold singles, with the full range running $10 to $110. The Secret Rare runs $132 to $157 raw and about $2,340 in PSA 10, with one BGS 10 Black Label at $21,100.",
-    "rawPriceUsd": "$26 – $50",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $45 and $68, median $61, from 9 sold singles, with the full range running $18 to $117. Certified, it runs about $230 in PSA 8 and $339 in PSA 9.",
+    "rawPriceUsd": "$45 – $68",
     "sources": [
       {
-        "label": "Yugipedia — Yu-Gi-Oh! Official Card Game",
-        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Official_Card_Game"
+        "label": "Yugipedia — Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist promotional cards",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Duel_Monsters_4:_Battle_of_Great_Duelist_promotional_cards"
+      },
+      {
+        "label": "Yugipedia — Egyptian God Cards",
+        "url": "https://yugipedia.com/wiki/Egyptian_God"
       }
     ]
   },
@@ -12664,37 +12681,45 @@
     ],
     "gradedPrices": [
       {
-        "grade": "PSA 9",
-        "price": "$316",
-        "sales": 3
+        "grade": "PSA 8",
+        "price": "$200",
+        "sales": 1
       },
       {
-        "grade": "PSA 10",
-        "price": "$1,589",
-        "sales": 4
+        "grade": "PSA 9",
+        "price": "$328",
+        "sales": 2
       }
     ],
-    "exampleCert": null,
-    "note": "GBI-001 to GBI-003 are the 2003 English promos packed with Yu-Gi-Oh! The Sacred Cards and Duel Monsters International on Game Boy Advance, and they are what graders catalogue. Japanese promos tied to the Duel Monsters 4 games came earlier, around 2000, but none could be pinned to a set and number from a reachable source, so they may predate this.",
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "4",
+      "cert": "162516498"
+    },
+    "note": "",
     "priceBasis": "raw",
-    "id": "ra-2003-gbi",
+    "id": "ra-2000-g4",
     "character": "The Winged Dragon of Ra",
-    "year": 2003,
+    "year": 2000,
     "image": "yg-ra.jpg",
-    "setInfo": "Konami Yu-Gi-Oh! promo GBI-003 — Game Boy Advance, Ultra Rare",
-    "description": "The third Egyptian God, GBI-003: the gold dragon, attack and defence both printed as ???? because they are whatever the three monsters you sacrificed added up to. The card's effect text was famously mistranslated and half-printed for years, so what it actually did depended on which version you owned.",
+    "setInfo": "Konami Yu-Gi-Oh! promo #G4-03 ラーの翼神竜 — Duel Monsters 4, Game Boy Color (Japan) — PSA 4",
+    "description": "The third Egyptian God, G4-03: the gold dragon, attack and defence both printed as ???? because they are whatever the three monsters you sacrificed added up to. Each of the three came with a different version of the Game Boy Color game Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist, released in Japan in 2000 — Yugi's deck, Kaiba's deck and Jonouchi's deck. PSA catalogues them as GB Duel Monsters Promo: S4. The English GBI-001 to GBI-003 promos, packed with the Game Boy Advance games, follow three years later in 2003.",
     "funFacts": [
       "Attack and defence are both printed ????, taken from the monsters sacrificed to summon it",
-      "Its summoning text is written in Ancient Egyptian in the manga, which the card never reproduces",
+      "Its summoning chant is written in Ancient Egyptian in the manga, which no card has ever reproduced",
       "The English versions carried an effect so garbled that Konami had to issue rulings to explain it",
-      "PSA 10s of the Secret Rare have sold between $1,436 and $1,775"
+      "This entry named the 2003 English GBI-003 until the Japanese promo was checked"
     ],
-    "estimatedValue": "Measured on the Ultra Rare: the middle half of ungraded sales falls between $15 and $45, median $22, from 6 sold singles, with the full range running $10.50 to $55. The Secret Rare runs $70 to $186 raw, about $316 in PSA 9 and about $1,589 in PSA 10.",
-    "rawPriceUsd": "$15 – $45",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $14 and $80, median $31, from 12 sold singles, with the full range running $10.50 to $180. Certified, it runs about $200 in PSA 8 and $328 in PSA 9.",
+    "rawPriceUsd": "$14 – $80",
     "sources": [
       {
-        "label": "Yugipedia — Yu-Gi-Oh! Official Card Game",
-        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Official_Card_Game"
+        "label": "Yugipedia — Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist promotional cards",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Duel_Monsters_4:_Battle_of_Great_Duelist_promotional_cards"
+      },
+      {
+        "label": "Yugipedia — Egyptian God Cards",
+        "url": "https://yugipedia.com/wiki/Egyptian_God"
       }
     ]
   }
