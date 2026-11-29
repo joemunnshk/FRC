@@ -25,6 +25,7 @@ REPO="$(cd "$HERE/../.." && pwd)"
 ORIG="$REPO/.image-originals"
 CARDS="$REPO/apps/web/public/cards"
 AC="$HERE/autocrop"
+CR="$HERE/croprect"
 TMP="${TMPDIR:-/tmp}/frc-image-reprocess"
 
 [ -x "$AC" ] || { echo "autocrop not built — run ./build.sh first" >&2; exit 1; }
@@ -48,7 +49,20 @@ while read -r f; do
   [ -f "$ORIG/$f" ] || { echo "  no original: $f" >&2; continue; }
   total=$((total + 1))
 
-  if "$AC" "$ORIG/$f" "$TMP/$f" 0.04 >/dev/null 2>&1; then
+  # A hand-measured rectangle wins over the detector. crops.tsv exists
+  # because autocrop refuses on the photographs that need it most — a card on
+  # carpet, a slab on a decorative backdrop — and a refusal leaves the card
+  # floating in the corner of a 5:7 tile.
+  rect=$(awk -F'\t' -v n="$f" '$1 == n { print $2, $3, $4, $5; exit }' "$HERE/crops.tsv")
+  # A fifth column saying "norotate" keeps a landscape card lying flat. It is
+  # for the card whose artwork stands upright inside a wide frame — the 1984
+  # Leaf stickers — where turning the card would lay the figure on its side.
+  keepflat=$(awk -F'\t' -v n="$f" '$1 == n { print $6; exit }' "$HERE/crops.tsv")
+  if [ -n "$rect" ]; then
+    # shellcheck disable=SC2086
+    "$CR" "$ORIG/$f" "$TMP/$f" $rect >/dev/null 2>&1
+    cropped=$((cropped + 1))
+  elif "$AC" "$ORIG/$f" "$TMP/$f" 0.04 >/dev/null 2>&1; then
     cropped=$((cropped + 1))
   else
     cp "$ORIG/$f" "$TMP/$f"
@@ -56,7 +70,7 @@ while read -r f; do
 
   read -r w h < <(sips -g pixelWidth -g pixelHeight "$TMP/$f" 2>/dev/null \
     | awk '/pixelWidth/{w=$2}/pixelHeight/{h=$2}END{print w, h}')
-  if [ -n "${w:-}" ] && [ "$w" -gt "$h" ]; then
+  if [ -n "${w:-}" ] && [ "$w" -gt "$h" ] && [ "$keepflat" != "norotate" ]; then
     sips -r -90 "$TMP/$f" --out "$TMP/$f" >/dev/null 2>&1
     rotated=$((rotated + 1))
   fi

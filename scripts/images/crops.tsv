@@ -1,0 +1,31 @@
+# Manual crop rectangles, as fractions of the original: x y w h.
+#
+# autocrop refuses rather than guesses, which is right — a bad crop is worse
+# than no crop. But it refuses most often on exactly the photographs that
+# need it: a card lying on carpet, wood or a bedspread, or a slab shot
+# against a decorative eBay backdrop. Those left the card floating in a
+# corner of a 5:7 tile, and because the photo frame was square or landscape
+# the rotate step never fired either, so the card sat sideways in the grid.
+#
+# An entry here replaces autocrop for that one file. Everything after the
+# crop — the landscape rotate, the fit, the pad, the thumbnail — is
+# unchanged, so a genuinely landscape card still turns to fill the frame.
+#
+# Measured by eye off the original. Re-measure, do not nudge blindly: the
+# numbers mean nothing without the photograph in front of you.
+thing-1967-phila.jpg	0.260	0.085	0.490	0.815
+namor-1967-phila.jpg	0.265	0.085	0.450	0.815
+human-torch-1967-phila.jpg	0.255	0.090	0.495	0.810
+dr-strange-1967-phila.jpg	0.260	0.085	0.485	0.810
+sw-rey.jpg	0.130	0.058	0.660	0.930
+sw-palpatine.jpg	0.152	0.020	0.700	0.960
+sw-maul.jpg	0.055	0.260	0.890	0.500
+sp-kyle.jpg	0.075	0.272	0.830	0.600
+swedish-chef-1978-hai.jpg	0.268	0.155	0.465	0.700
+streetfighter.jpg	0.185	0.040	0.625	0.915
+rilakkuma.jpg	0.520	0.375	0.330	0.440
+pk-hooh.jpg	0.163	0.025	0.680	0.955
+naruto.jpg	0.190	0.090	0.625	0.850
+et.jpg	0.197	0.094	0.582	0.806
+dc-gold.jpg	0.010	0.368	0.950	0.400
+storm-1984-leaf.jpg	0.113	0.218	0.645	0.715	norotate
