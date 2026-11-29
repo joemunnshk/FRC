@@ -403,8 +403,14 @@ main:focus {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--bg-page);
-  border-bottom: 1px solid var(--border);
+  /* The rule under the toolbar stops where the content starts, rather than
+     running on into the gutter and poking out past the first and last
+     columns of the grid. A border cannot be inset, so the hairline is drawn
+     as a one-pixel background strip the width of the content. The colour
+     underneath it still has to be opaque: this bar is sticky and the grid
+     scrolls beneath it. */
+  background: var(--bg-page) linear-gradient(var(--border), var(--border)) no-repeat center bottom /
+    calc(100% - 2 * var(--gutter)) 1px;
 }
 
 /* Which list, and how to look at it, on one line. */
@@ -645,7 +651,10 @@ main:focus {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
   gap: 1px;
-  border-bottom: 1px solid var(--border);
+  /* Closing rule, inset to the gutter for the same reason as the toolbar's:
+     a border would run the full width of the element, gutters included. */
+  background: linear-gradient(var(--border), var(--border)) no-repeat center bottom /
+    calc(100% - 2 * var(--gutter)) 1px;
   align-items: stretch;
   flex: 1;
   align-content: start;
@@ -1482,15 +1491,34 @@ main:focus {
   line-height: 1.55;
   color: var(--ink-faint);
   min-width: 22ch;
-  /* Set lines now carry the card number, the run and sometimes a 'shown:'
+  /* Set lines carry the card number, the run and sometimes a 'shown:'
      disclosure, which ran to six wrapped lines a row and pushed the value
-     column off the end of the table. Two lines, then an ellipsis; the card's
-     own page has the full text. */
-  max-width: 38ch;
+     column off the end of the table. Wider than it was: the table went from
+     a 1200px rail to 1400, and the spare was going to the universe column,
+     which never needs it. */
+  max-width: 52ch;
+}
+
+/* The clamp lives on a span, not on the cell.
+
+   A table cell cannot be a -webkit-box: the browser blockifies any display
+   an internal table element is given, which computed to flow-root here. So
+   the clamp never applied, and all that was left was the overflow:hidden —
+   which cut the third line of every long set line in half, through the
+   middle of the letters. Two lines and an honest ellipsis, on an element
+   that is allowed to be a box. */
+.checklist .col-set .set-clamp {
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+/* Universe is one or two short words and was taking 321px of the table while
+   the set line was capped at 283. Shrink-to-fit hands that back. */
+.checklist .col-franchise,
+.checklist th:nth-child(3) {
+  width: 1%;
 }
 
 /* Stretched so the whole row is a target, while staying a real link. */

@@ -486,7 +486,10 @@ function HomePage() {
                     <td className="col-franchise">{getUniverse(card.franchise)}</td>
                     {/* An identifier, not prose — see the card page. */}
                     <td className="col-set" translate="no">
-                      {card.setInfo}
+                      {/* The span is load-bearing: a td cannot carry the
+                          line clamp, because a table cell's display is
+                          blockified whatever it is set to. */}
+                      <span className="set-clamp">{card.setInfo}</span>
                     </td>
                     <td className="col-value">
                       {PRICE_BASIS_LABEL[card.priceBasis] && (
