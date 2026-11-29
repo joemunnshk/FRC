@@ -41,16 +41,13 @@ function MethodPage() {
       </p>
 
       <h2 id="rookie">What counts as a rookie card</h2>
+      {/* The masthead link lands on this heading, so the four tests follow it
+          immediately. They used to sit under two paragraphs of background,
+          which put the thing the link promised below the fold. The background
+          is still here — it just comes after the answer now. */}
       <p>
-        There is no agreed definition, even in sports cards where the term comes from. PSA’s own
-        glossary is loose — a player’s first year of cards, and a player may have several rookie
-        cards. Other collectors insist on the first widely distributed card in a licensed
-        manufacturer’s base set, which is why Mickey Mantle’s 1952 Topps is called his rookie by
-        almost everyone although his 1951 Bowman came first.
-      </p>
-      <p>
-        Fictional characters have no rookie season to anchor any of that, so this collection uses
-        four tests. An entry has to pass all four.
+        Fictional characters have no rookie season to anchor the term, so this collection uses four
+        tests. An entry has to pass all four.
       </p>
       <ol className="rule-list">
         <li>
@@ -80,6 +77,13 @@ function MethodPage() {
         The fourth test is the one this collection keeps getting wrong, and it has a tell: when a
         set’s title character is indexed at anything other than its first card, the number is
         probably wrong. Every such entry is now flagged and re-checked.
+      </p>
+      <p>
+        There is no agreed definition to borrow, even in sports cards where the term comes from.
+        PSA’s own glossary is loose — a player’s first year of cards, and a player may have several
+        rookie cards. Other collectors insist on the first widely distributed card in a licensed
+        manufacturer’s base set, which is why Mickey Mantle’s 1952 Topps is called his rookie by
+        almost everyone although his 1951 Bowman came first.
       </p>
 
       <h2>Where the prices come from</h2>

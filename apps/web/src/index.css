@@ -1453,8 +1453,11 @@ p {
 
 /* How the collection was built. Long-form, so it reads at a comfortable
    measure rather than the full page width. */
+/* The site's one long read. It was 680px of --ink-faint, the token DESIGN.md
+   reserves for catalogue furniture, at about 80 characters a line. The card
+   pages already set prose at 65ch in --ink-soft; this now matches them. */
 .method-page {
-  max-width: 680px;
+  max-width: 65ch;
   margin: 0 auto;
   padding: 2.5rem 1.5rem 6rem;
 }
@@ -1475,7 +1478,7 @@ p {
 
 .method-page p {
   line-height: 1.75;
-  color: var(--ink-faint);
+  color: var(--ink-soft);
   margin-bottom: 1rem;
 }
 
