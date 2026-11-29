@@ -10,6 +10,32 @@ const F = {}
 const add = (k, l) => { (F[k] = F[k] || []).push(l) }
 const money = (s) => [...String(s).matchAll(/\$([\d,]+(?:\.\d+)?)/g)].map((m) => +m[1].replace(/,/g, ''))
 
+// The same rule lib/cards.ts uses for the Universe Firsts tab: earliest year
+// per universe, lowest printed number inside a year.
+const universeFirstIds = (() => {
+  const src = fs.readFileSync(ROOT + '/src/lib/universes.ts', 'utf8')
+  const map = {}
+  for (const line of src.split('\n')) {
+    const g = line.match(/^\s*'([^']+)':\s*'([^']+)',/)
+    if (g) map[g[1]] = g[2]
+  }
+  const universeOf = (f) => map[f.trim()] || f.trim()
+  const num = (s) => {
+    const a = s.match(/#\s*(\d{1,3})\b/) || s.match(/\bNo\.?\s*(\d{1,3})\b/i)
+    return a ? Number(a[1]) : Infinity
+  }
+  const best = new Map()
+  for (const c of cards) {
+    if (c.noCardReason) continue
+    const u = universeOf(c.franchise)
+    const held = best.get(u)
+    if (!held) { best.set(u, c); continue }
+    if (c.year !== held.year) { if (c.year < held.year) best.set(u, c); continue }
+    if (num(c.setInfo) < num(held.setInfo)) best.set(u, c)
+  }
+  return new Set([...best.values()].map((c) => c.id))
+})()
+
 const ids = new Set()
 const imgs = {}
 
@@ -23,7 +49,13 @@ for (const c of cards) {
   req.forEach((k) => { if (!(k in c)) add('A. missing field', `${id} — no "${k}"`) })
   if (ids.has(id)) add('A. duplicate id', id)
   ids.add(id)
-  if (!Array.isArray(c.categories) || !c.categories.length) add('A. no category', id)
+  // An entry with no category is normally unreachable — it would appear on no
+  // tab. The exception is a card that reaches the site through Universe
+  // Firsts, which is computed rather than tagged: a set's title card is the
+  // first thing its universe printed without being an icon or a game.
+  if (!Array.isArray(c.categories) || (!c.categories.length && !universeFirstIds.has(id))) {
+    add('A. no category', id)
+  }
 
   // ---- images ----
   if (c.image) {

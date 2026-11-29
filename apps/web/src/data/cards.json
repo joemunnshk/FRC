@@ -13743,6 +13743,58 @@
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
+    "categories": [],
+    "gradedPrices": [
+      {
+        "grade": "PSA 8",
+        "price": "$200",
+        "sales": 1
+      }
+    ],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8",
+      "cert": "166675941"
+    },
+    "note": "Comic Images also issued promo cards for this set, and a promo distributed to dealers ahead of release would be the earlier printing. Their dating has not been established, so the base set’s #1 stands as the first South Park card for now.",
+    "priceBasis": "raw",
+    "sources": [
+      {
+        "label": "PSA — cert 166675941",
+        "url": "https://www.psacard.com/cert/166675941"
+      },
+      {
+        "label": "PSA Population Report — 1998 South Park",
+        "url": "https://www.psacard.com/pop/non-sport-cards/1998/south-park/138153"
+      },
+      {
+        "label": "Wikipedia — South Park",
+        "url": "https://en.wikipedia.org/wiki/South_Park"
+      },
+      {
+        "label": "Comic Images — company history",
+        "url": "https://en.wikipedia.org/wiki/Comic_Images"
+      }
+    ],
+    "id": "south-park-1998-comic-images-1",
+    "character": "South Park",
+    "image": "sp-first.jpg",
+    "setInfo": "Comic Images South Park, 1998 — 70-card base set #1, the title card — PSA 8",
+    "description": "The first South Park card ever printed, and nobody is on it. Comic Images opened its 1998 base set with a title card: the South Park road sign against a green mountain, the Comedy Central logo in the corner, and a disclaimer on the back. The boys start on the card after it — Cartman #2, Stan #3, Kyle #4, Kenny #5 — and Cartman is the card the set is remembered for, worth several times this one. But the set begins here, so this is where South Park begins on cardboard.",
+    "funFacts": [
+      "Card #1 of 70, printed landscape while the rest of the set is portrait",
+      "The disclaimer on the back is the one the show opens with, about the celebrity voices being poorly imitated",
+      "PSA has graded 48 of them, six of those a 10 — scarcer than Cartman at #2, which has 110 graded"
+    ],
+    "estimatedValue": "Measured on this card, and the sales do not agree with each other: nine ungraded singles run from $1.30 to $200, with the middle half between $7 and $125 and a median of $35. The cheap copies and the dear ones sold within weeks of each other, so read the median as the only settled thing here. One PSA 8 has sold at $200.",
+    "rawPriceUsd": "$7 – $125"
+  },
+  {
+    "franchise": "South Park",
+    "year": 1998,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
     "categories": [
       "icons"
     ],
