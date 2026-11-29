@@ -44,6 +44,10 @@ function HomePage() {
       if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return
       const el = document.activeElement
       if (el instanceof HTMLInputElement || el instanceof HTMLSelectElement || el instanceof HTMLTextAreaElement) return
+      // A single-character shortcut must not fire while the user is typing.
+      // The three element checks above miss contenteditable, which is the
+      // remaining way to be typing without being in a form control.
+      if (el instanceof HTMLElement && el.isContentEditable) return
       e.preventDefault()
       searchRef.current?.focus()
     }
@@ -146,8 +150,15 @@ function HomePage() {
               <input
                 ref={searchRef}
                 type="search"
+                name="q"
                 className="search-input"
-                placeholder="Character or set"
+                /* Nothing here is worth a browser or password manager
+                   remembering, and a dropdown of past searches would cover
+                   the first row of cards. */
+                autoComplete="off"
+                autoCorrect="off"
+                spellCheck={false}
+                placeholder="Mickey Mouse, Primrose…"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
               />
