@@ -22,7 +22,13 @@ for (const line of src.split('\n')) {
 }
 const U = (f) => map[f.trim()] || f.trim()
 const num = (s) => {
-  const a = s.match(/#\s*(\d{1,3})\b/) || s.match(/\bNo\.?\s*(\d{1,3})\b/i)
+  // Same parser as lib/cards.ts: a number after "Comic" is a magazine issue,
+  // and card numbers come lettered as often as not (#OP01-001, #G4-01).
+  const t = s.replace(/\bComic\s*#\s*\d+/gi, '')
+  const a =
+    t.match(/#\s*[A-Z]{1,4}\d*[-\s]?0*(\d{1,3})\b/) ||
+    t.match(/#\s*0*(\d{1,3})\b/) ||
+    t.match(/\bNo\.?\s*0*(\d{1,3})\b/i)
   return a ? Number(a[1]) : null
 }
 const setKey = (s) => s.split(/[#—\-–(]/)[0].trim().toLowerCase()

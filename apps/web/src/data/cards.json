@@ -3236,51 +3236,33 @@
     "noCardReason": "",
     "id": "one-piece-2022-romance-dawn",
     "franchise": "One Piece Card Game",
-    "character": "Monkey D. Luffy",
+    "character": "Roronoa Zoro",
     "year": 2022,
-    "setInfo": "Bandai OP-01 Romance Dawn — OP01-003 Luffy Leader (alt art)",
-    "description": "Bandai launched the One Piece Card Game in Japan on 22 July 2022 with OP-01 Romance Dawn, named after the very first chapter of Eiichiro Oda's manga. The 121-card set introduced the Leader mechanic that defines the game, with eight Leaders anchoring deck construction. It reached the US that December and by late 2025 was outselling Yu-Gi-Oh! in monthly sales.",
+    "setInfo": "Bandai One Piece Card Game OP-01 Romance Dawn #OP01-001 ロロノア・ゾロ Leader (Japan, 22 July 2022)",
+    "description": "Bandai launched the One Piece Card Game in Japan on 22 July 2022 with OP-01 Romance Dawn, named after the very first chapter of Eiichiro Oda’s manga. The whole 121-card set went on sale in one day, so no card in it came out before any other — which leaves the number printed on it, and OP01-001 is Zoro. He is a Leader card: 5,000 power, five life, red, and the mechanic the entire game is built around. Luffy is three cards later at OP01-004. The English printing followed in December, five months behind.",
     "funFacts": [
-      "Named after the first chapter of the One Piece manga, published back in 1997",
-      "Grew fast enough to overtake Yu-Gi-Oh! in monthly sales within three years of launch",
-      "Now the third best-selling trading card game in the world behind Magic and Pokémon"
+      "Card 001 of the first set of a game that sold out everywhere in its first year",
+      "A Leader is not played from the hand: it sits face-up for the whole game and decides which colours the rest of the deck may use",
+      "The base card is worth a few dollars. The alternate art of the same number has sold for several hundred, and the 25th Anniversary premium version is a different card again"
     ],
-    "estimatedValue": "Raw copies sell at $960 – $1,350 on recent sold listings. Certified: about $1,250 in PSA 10. A previously shown PSA 10 figure has been removed: it carried no record of how many sales it came from, could not be re-measured, and every other certified figure on this site now states its sample size.",
-    "rawPriceUsd": "$960 – $1,350",
+    "estimatedValue": "Measured on the base Japanese card: the middle half of ungraded sales falls between $4 and $11, median $6, from 34 sold singles, with the full run $0.99 to $16.50. Sales above that in the same search are alternate arts and parallels carrying the same number, and are excluded.",
+    "rawPriceUsd": "$4 – $11",
     "priceBasis": "raw",
     "gradedPrices": [],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "10",
-      "cert": "157791340"
-    },
-    "image": "onepiece.jpg",
+    "exampleCert": null,
+    "image": "onepiece-op01-001.jpg",
     "sources": [
       {
-        "label": "Wikipedia — One Piece Card Game",
-        "url": "https://en.wikipedia.org/wiki/One_Piece_Card_Game"
+        "label": "Bandai — One Piece Card Game official site",
+        "url": "https://en.onepiece-cardgame.com/"
       },
       {
-        "label": "One Piece Card Game — official site",
-        "url": "https://en.onepiece-cardgame.com/"
+        "label": "PSA Population Report — One Piece OP01 Romance Dawn",
+        "url": "https://www.psacard.com/pop/tcg-cards/2022/one-piece-op01-romance-dawn/224322"
       }
     ],
-    "note": "Luffy’s first card is the Bandai Carddass Hyper Battle “First Stage” C01 of November 1999 — which this database already holds as its own entry, so the claim here was refuted by its own neighbour. The OP01-003 named here is also an alternate-art parallel rather than the base card.",
-    "psaPop": {
-      "cardNo": "003",
-      "total": 1346,
-      "byGrade": {
-        "4": 2,
-        "5": 2,
-        "6": 19,
-        "7": 83,
-        "8": 332,
-        "9": 562,
-        "10": 346
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2022/one-piece-op01-romance-dawn/224322"
-    }
+    "note": "The photograph is the Japanese base card, which is the first printing. PSA catalogues the Japanese and English Romance Dawn sets separately, and the population read for this set so far is the English one, so no population figure is shown here yet.",
+    "released": "2022-07-22"
   },
   {
     "mediaRank": null,
