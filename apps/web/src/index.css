@@ -517,13 +517,30 @@ main:focus {
   font-weight: 400;
   text-transform: none;
   letter-spacing: normal;
-  padding: 0.55rem 0.7rem;
+  /* Right side leaves room for the chevron below. */
+  padding: 0.55rem 1.75rem 0.55rem 0.7rem;
   border-radius: 6px;
   border: 1px solid var(--border-control);
-  background: var(--bg-surface);
   color: var(--ink);
   cursor: pointer;
   transition: border-color var(--ease), box-shadow var(--ease);
+
+  /* The system chevron is pinned to the right border and cannot be moved —
+     padding only widens the control around it — so it sat a few pixels from
+     the edge while the label had 11px of air on the left, which read as
+     lopsided. This is the same chevron, drawn so it can be placed: 0.75rem
+     in from the edge, optically level with the label.
+
+     The stroke is --ink-faint written out, because a data URI cannot read a
+     custom property. If that token changes, change it here too. */
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: var(--bg-surface);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%238a8a94' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  /* The same 0.7rem the label gets on the left, so the control reads even. */
+  background-position: right 0.7rem center;
+  background-size: 10px 6px;
 }
 
 .control select:hover {
@@ -1054,6 +1071,11 @@ main:focus {
   .control select {
     width: 100%;
     min-width: 0;
+    /* Both selects share one phone row, so the box is as narrow as it gets.
+       The chevron keeps its air, but less of it: at 1.75rem the default
+       "All (289)" lost its closing bracket. */
+    padding-right: 1.55rem;
+    background-position: right 0.55rem center;
   }
 
   .result-count {

@@ -325,8 +325,10 @@ function HomePage() {
               <option value="oldest">Oldest first</option>
               <option value="newest">Newest first</option>
               <option value="name">Name (A–Z)</option>
-              <option value="price-high">Price (high to low)</option>
-              <option value="price-low">Price (low to high)</option>
+              {/* Short enough to survive a 375px select, which "Price (high
+                  to low)" was not, and paired they read unambiguously. */}
+              <option value="price-high">Highest price</option>
+              <option value="price-low">Lowest price</option>
             </select>
           </label>
 
