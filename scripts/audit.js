@@ -221,7 +221,13 @@ const sameCard = (ids) => {
   const keys = ids.map((id) => {
     const c = cards.find((x) => x.id === id)
     const head = c.setInfo.split(/shown:/i)[0]
-    return (head.match(/#\s?([A-Za-z0-9\-\/]+)/) || [])[1] || id
+    const number = (head.match(/#\s?([A-Za-z0-9\-\/]+)/) || [])[1]
+    if (number) return number
+    // Plenty of cards carry no number at all — menko, Carddass promos, the
+    // 1976 Topps stickers. Two entries naming the same unnumbered card are
+    // still naming one card, so fall back to the set description rather than
+    // to the id, which can never match.
+    return head.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 48)
   })
   return new Set(keys).size === 1
 }
