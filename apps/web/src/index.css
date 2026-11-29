@@ -595,7 +595,7 @@ main:focus {
   margin-bottom: 0.5rem;
 }
 
-.card-tile h3 {
+.card-tile h2 {
   font-family: var(--sans);
   font-size: 1rem;
   font-weight: 600;
@@ -1022,7 +1022,7 @@ main:focus {
     padding: 1rem 0.85rem 0.75rem;
   }
 
-  .card-tile h3 {
+  .card-tile h2 {
     font-size: 0.9rem;
   }
 

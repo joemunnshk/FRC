@@ -101,12 +101,12 @@ function CardDetailPage() {
             </aside>
           )}
 
-          <div className="field-label">The card</div>
+          <h2 className="field-label">The card</h2>
           <div className="field-value">{card.description}</div>
 
           {card.funFacts.length > 0 && (
             <>
-              <div className="field-label">Notes</div>
+              <h2 className="field-label">Notes</h2>
               <ul className="fact-list">
                 {card.funFacts.map((fact, i) => (
                   <li key={i}>{fact}</li>
@@ -115,7 +115,7 @@ function CardDetailPage() {
             </>
           )}
 
-          <div className="field-label">{card.image ? 'Estimated value' : 'Collectibility'}</div>
+          <h2 className="field-label">{card.image ? 'Estimated value' : 'Collectibility'}</h2>
           {/* The headline figure first, then the prose that qualifies it. */}
           {card.priceBasis !== 'none' && (
             <div className="price-headline">
@@ -132,7 +132,7 @@ function CardDetailPage() {
               rather than a row of empty columns on every page. */}
           {(card.gradedPrices.length > 0 || card.exampleCert) && (
             <>
-              <div className="field-label">Graded</div>
+              <h2 className="field-label">Graded</h2>
               {card.gradedPrices.length > 0 && (
                 <dl className="graded-ladder">
                   {card.gradedPrices.map((g) => (
@@ -185,7 +185,7 @@ function CardDetailPage() {
               those get Mercari too. */}
           {card.image && (
             <>
-              <div className="field-label">Find one</div>
+              <h2 className="field-label">Find one</h2>
               <p className="buy-row">
                 <a
                   className="buy-link"
@@ -211,7 +211,7 @@ function CardDetailPage() {
 
           {card.sources.length > 0 && (
             <>
-              <div className="field-label">Sources</div>
+              <h2 className="field-label">Sources</h2>
               <ul className="source-list">
                 {card.sources.map((source) => (
                   <li key={source.url}>

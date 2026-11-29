@@ -329,7 +329,7 @@ function HomePage() {
                     </span>
                   )}
                 </div>
-                <h3>{display.title}</h3>
+                <h2>{display.title}</h2>
                 <div className="tile-set">{card.setInfo}</div>
                 {/* Always a price, always in dollars, and labelled when the
                     figure is not for a raw single. */}
