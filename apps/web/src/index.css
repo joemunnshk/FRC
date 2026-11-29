@@ -243,14 +243,6 @@ p {
   letter-spacing: 1.2px;
 }
 
-.site-header .subtitle {
-  margin: 0;
-  max-width: 42ch;
-  font-size: 1.05rem;
-  line-height: 1.55;
-  color: var(--ink-faint);
-}
-
 .masthead-copy {
   display: flex;
   flex-direction: column;
@@ -458,7 +450,10 @@ p {
 .card-grid {
   max-width: 1400px;
   width: 100%;
-  margin: 0 auto;
+  /* The tab caption used to sit above this and carry the gap. With the caption
+     cut, the grid owns its own breathing room — less than the caption took,
+     which is the point of cutting it. */
+  margin: 2.25rem auto 0;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
   gap: 1px;
@@ -844,12 +839,15 @@ p {
   gap: 0.7rem;
 }
 
-#root:has(.detail-page) .site-header .subtitle,
 #root:has(.detail-page) .rule-link {
   display: none;
 }
 
 @media (max-width: 640px) {
+  .card-grid {
+    margin-top: 1.25rem;
+  }
+
   .site-header {
     padding: 1.4rem 0 1rem;
   }
@@ -865,10 +863,6 @@ p {
 
   .masthead-copy {
     align-items: center;
-  }
-
-  .site-header .subtitle {
-    font-size: 0.95rem;
   }
 
   /* Pinned, the tabs and both dropdowns ate half a phone screen. */
@@ -959,30 +953,6 @@ p {
   .card-tile .tile-set {
     font-size: 0.72rem;
   }
-}
-
-/* Says what the open tab actually is — the counts alone implied a hierarchy
-   that does not exist, since a card can sit on all three tabs at once. */
-.tab-caption {
-  max-width: 1200px;
-  width: 100%;
-  margin: 0 auto;
-  padding: 2.25rem 1.5rem 0;
-  font-size: 0.95rem;
-  line-height: 1.6;
-  color: var(--ink-faint);
-}
-
-@media (max-width: 640px) {
-  .tab-caption {
-    padding: 1.75rem 1.25rem 0;
-    font-size: 0.9rem;
-  }
-}
-
-/* The ruled grid has no padding of its own, so the caption carries the gap. */
-.tab-caption {
-  padding-bottom: 1.75rem;
 }
 
 /* View toggle */
@@ -1205,12 +1175,6 @@ p {
   white-space: nowrap;
 }
 
-.pager-hint {
-  font-size: 0.6rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  opacity: 0.75;
-}
 
 @media (max-width: 640px) {
   .card-pager {
@@ -1584,7 +1548,3 @@ p {
   color: var(--accent);
 }
 
-.buy-note {
-  font-size: 0.78rem;
-  color: var(--ink-faint);
-}

@@ -51,16 +51,15 @@ function RootLayout() {
             </span>
           </Link>
           <div className="masthead-copy">
-            <p className="subtitle">
-              The first-ever trading card for every character you grew up with — dated, sourced and shown as it
-              was printed.
-            </p>
+            {/* The tagline that sat here said what the grid below already says
+                — dated cards, with their sets, in a ruled table. On a phone it
+                cost 71px of an 844px screen before a single card was visible. */}
             {/* What counts as a rookie card is genuinely disputed, and this
                 whole collection is one long answer to it. The rule belongs
                 where a first-time visitor will see it, not only in a footer
                 link they have to go looking for. */}
             <Link to="/method" className="rule-link">
-              What counts as a rookie card →
+              How this was built →
             </Link>
           </div>
         </div>

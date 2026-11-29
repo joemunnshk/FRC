@@ -65,12 +65,15 @@ function CardDetailPage() {
       </Link>
 
       <div className="detail-layout">
+        {/* The "No card ever released" label that sat on the placeholder said
+            what the hatched panel, the mark and the reason below it already
+            say, all in one viewport. The gallery tile keeps its label, where
+            it is the only explanation there is. */}
         {card.image ? (
           <img src={`${import.meta.env.BASE_URL}cards/${card.image}`} alt={card.character} />
         ) : (
           <div className="no-card-art">
             <span className="no-card-mark">?</span>
-            <span className="no-card-label">No card ever released</span>
           </div>
         )}
 
@@ -98,12 +101,12 @@ function CardDetailPage() {
             </aside>
           )}
 
-          <div className="field-label">History</div>
+          <div className="field-label">The card</div>
           <div className="field-value">{card.description}</div>
 
           {card.funFacts.length > 0 && (
             <>
-              <div className="field-label">Why It Matters</div>
+              <div className="field-label">Notes</div>
               <ul className="fact-list">
                 {card.funFacts.map((fact, i) => (
                   <li key={i}>{fact}</li>
@@ -202,7 +205,6 @@ function CardDetailPage() {
                     Search Mercari Japan
                   </a>
                 )}
-                <span className="buy-note">Searches, not listings — nothing here is for sale.</span>
               </p>
             </>
           )}
@@ -238,7 +240,6 @@ function CardDetailPage() {
 
         <span className="pager-position">
           {position} / {total}
-          <span className="pager-hint">Use ← →</span>
         </span>
 
         {next ? (

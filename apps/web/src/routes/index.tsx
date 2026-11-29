@@ -2,7 +2,6 @@ import { createFileRoute, Link } from '@tanstack/react-router'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   cards,
-  CATEGORY_CAPTIONS,
   CATEGORY_LABELS,
   CATEGORY_LABELS_SHORT,
   compareChronologically,
@@ -139,8 +138,10 @@ function HomePage() {
             <span className="search-hint">/</span>
           </div>
 
+          {/* The control filters by universe — Disney, Marvel — not by the
+              franchise field, so the label says universe. */}
           <label className="control">
-            <span>Franchise</span>
+            <span>Universe</span>
             <select value={universe} onChange={(e) => setUniverse(e.target.value)}>
               <option value="All">All ({inTab.length})</option>
               {universes.map(([name, count]) => (
@@ -190,7 +191,10 @@ function HomePage() {
           says it in type — but a screen reader and a search engine both need
           one h1 per page, and on this page the collection is the subject. */}
       <h1 className="sr-only">Fictional Rookie Cards — {CATEGORY_LABELS[tab]}</h1>
-      <p className="tab-caption">{CATEGORY_CAPTIONS[tab]}</p>
+      {/* The caption that sat here restated the masthead tagline almost word
+          for word, and the two together pushed the first card to 68% down a
+          phone screen. The tab a reader just pressed says which list they are
+          looking at; a paragraph repeating it is layout debt. */}
 
       {view === 'checklist' && filtered.length > 0 && (
         <div className="checklist-wrap">

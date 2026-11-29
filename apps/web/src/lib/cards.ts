@@ -142,18 +142,6 @@ export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
 }
 
 /**
- * The three tabs answer three different questions and overlap freely — Pikachu
- * is on all of them — so each one says what it is rather than leaving the
- * reader to infer it from the counts.
- */
-export const CATEGORY_CAPTIONS: Record<Category, string> = {
-  media:
-    'The 50 highest-grossing media franchises of all time, ranked by lifetime revenue — and the first trading card for each one.',
-  tcg: 'The first card of each major trading card game — one card from each game’s debut release, from Magic’s Black Lotus to Lorcana and beyond.',
-  icons: 'The first trading card ever printed for each character, however obscure the set it hid in.',
-}
-
-/**
  * A card's set, reduced to the part that is shared by every card in it.
  *
  * `setInfo` is prose, and the tail of it is per-card: "Donruss Marvel Super
