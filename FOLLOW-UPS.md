@@ -9,7 +9,7 @@ The locked constraints still apply: the Collector Crypt identity in
 `.brand-collector-crypt.md` and `DESIGN.md`, no new colours, fonts or gradients,
 and no change to any card fact in `cards.json`.
 
-Last updated 29 Nov 2026, after Step 2 of the cleanup.
+Last updated 29 Nov 2026, after the Step 4 fix pass.
 
 ---
 
@@ -150,12 +150,47 @@ assuming sharper is better.
 
 ---
 
+---
+
+## 7. Typographic polish the external guidelines ask for and this pass skipped
+
+**Where:** `apps/web/src/index.css` (headings), and the mono lines that pair a
+grader with a grade or a figure with a unit.
+
+**What is open:**
+- **`text-wrap: balance` on headings.** Card titles run long — *Leonardo,
+  Michelangelo, Donatello & Raphael* — and at the gallery's tile width they
+  break with a one-word last line. One declaration on `h1`/`h2` fixes the
+  widows with no layout change.
+- **Non-breaking spaces inside identifiers.** `PSA 8`, `$188`, `No.006` can
+  all wrap between the two halves at a narrow width, which splits one token
+  across two lines. The pairs are generated from data, so this means a helper
+  rather than typing `&nbsp;` into prose.
+
+**Why it is not in the fix pass:** neither is a defect — nothing is unreadable
+or wrong, and both change where text falls on every page at once. They belong
+to a deliberate typography pass, alongside items 1 to 3 above, not to a bug
+list.
+
+**Deliberately not done, and recorded in `DESIGN.md`:** Title Case for
+headings and buttons. The guidelines call for it; this site is sentence case
+and stays that way. It is written down so a later review does not raise it
+again.
+
 ## Resolved since this file was written
 
 - **The meta-description count.** The home page no longer carries a typed-in
   number: `prerender.mjs` counts entries that name a card (`!c.noCardReason`)
   at build time, 311 today. It had shipped "245" publicly.
 - **`<main>`, the skip link, heading hierarchy, image dimensions, reduced
-  motion, control contrast and the gallery's URL state** were all listed here
-  or in the Step 1 findings and have since been fixed in the Step 4 pass. See
-  the commits on `copy-cleanup`.
+  motion, control contrast, the half-built ARIA tablist, the search input's
+  attributes, two unused font families and the touch and safe-area defaults**
+  were all listed here or in the Step 1 findings and have since been fixed in
+  the Step 4 pass. See the commits on `copy-cleanup`.
+- **The gallery's state is in the URL**, and a back from a card now restores
+  the list the reader left — tab, search, universe, sort, view and scroll
+  position. Step 1 ranked this its highest-impact finding.
+- **The tab title follows the page** during in-app navigation, instead of
+  keeping whichever page was loaded first.
+- **Set lines, grades and cert numbers carry `translate="no"`**, so a reader
+  browsing in another language still sees the identifier that names the card.
