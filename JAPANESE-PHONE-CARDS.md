@@ -91,6 +91,53 @@ currently names. The longer that gap, the more likely a phone card fills it.
   other candidate is a US “1992-95 Nintendo Super Power Club” card, whose
   date range straddles the debut and so only wins if it can be pinned to 1992.
 
+## What a second research pass found: the same wall, everywhere
+
+Zelda, Samus and Mega Man were the three longest odds on the map above, and
+all three were searched again in Japanese on 30 November 2026. None of them
+can be dated, and the reason is the same in every case.
+
+**Princess Zelda.** A card exists. Card Shop Treasure catalogues it as
+`PS004-0082`, "ゼルダの伝説時のシナリオ 背景ゴールドメタリック", at ¥26,000 —
+and files it under PlayStation/DS/PC games rather than Famicom, which argues
+for the Ocarina era rather than 1986. No year anywhere on the listing. The
+only 1986 Zelda prize item that surfaced is a Myojo Charumera 20th-anniversary
+**disk card**, which is a floppy, not cardboard.
+
+**Samus Aran.** Nothing at all, in any source, in either language. Metroid's
+1986 promotion was television — there is a well-remembered live-action
+Japanese advert with a physical Power Suit — and no printed card has
+surfaced from it.
+
+**Mega Man.** Capcom promo phone cards certainly exist; unused ones sell on
+Yahoo Auctions. But the Rockman ones that surface are paired with Street
+Fighter II, which did not exist until 1991 — so they are 1991 at the earliest
+and barely beat the 1992 Carddass even if one could be dated. Capcom's own
+Friendly Club member cards are later still.
+
+## The conclusion, which is narrower than the question
+
+Japanese character phone cards are catalogued — Card Shop Treasure gives each
+one its own code — but **the catalogue carries codes, not years**. Every
+dealer, auction house and buy-list found in two passes prices these cards
+without dating them, because the cards themselves carry no date.
+
+So the exposure map above is real and almost none of it is resolvable the way
+it is written. Searching for "a Zelda phone card" will always succeed and
+never settle anything. What settles one is narrower:
+
+1. **A year printed on the card.** The Dragon Ball card found in the first
+   pass is the whole reason that one is actionable: it says 1987 集英社特製 on
+   its face. Anything marked 特製, 記念 or with a year is worth chasing.
+2. **A magazine tie-in.** 全プレ and 抽プレ cards were given away with a
+   specific issue of a specific magazine, and an issue is a date. This is the
+   one systematic route, and it is why the open question on Goku is "which
+   Jump issue", not "does a card exist".
+3. **A grader's slab.** Rare for phone cards, but a label carries a year.
+
+Anything else is a listing title, and a listing title is how this collection
+got Paddington wrong by two years.
+
 ## Where to look next
 
 Japanese-language sources, because the English-language card world does not
