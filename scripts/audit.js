@@ -78,6 +78,23 @@ for (const c of cards) {
   // Mojibake only. A lone £ or € is correct on a foreign-market card; the
   // damage signature is the mis-decoded byte pair, or the replacement glyph.
   if (/Â[ -¿]|â€|�/.test(JSON.stringify(c))) add('C. encoding damage', id)
+  // An entry that says the franchise never got a card, and then says in its
+  // own prose that it did. Three of them shipped like this: Dungeon Fighter
+  // Online (a licensed Korean TCG from 2007), Candy Crush (a Top Trumps deck)
+  // and GTA (Panini, plus earlier playing cards and stickers). The tile reads
+  // "NO CARD EVER RELEASED" to every visitor while the entry's own text calls
+  // that claim wrong. It is the most damaging shape of error this collection
+  // can make, so it gets a rule of its own rather than a note somewhere.
+  if (c.setInfo.startsWith('No trading card release')) {
+    const prose = `${c.description} ${c.estimatedValue} ${c.note || ''} ${c.noCardReason || ''}`
+      // "No trading cards exist" is the entry agreeing with itself. Strip the
+      // negated form first or every honest entry trips the rule.
+      .replace(/\bno (trading )?cards? (ever )?exists?\b/gi, '')
+    const claims =
+      /\b(does exist|do exist|deck exists|cards exist|is wrong|was wrong|needs rebuilding|premise is wrong|did licence|did license)\b/i
+    if (claims.test(prose)) add('C. claims no card, but its own text says one exists', id)
+  }
+
   if (!c.sources || !c.sources.length) add('C. no sources', id)
   ;(c.sources || []).forEach((s) => {
     if (!/^https?:\/\//.test(s.url || '')) add('C. bad source url', `${id} — ${s.url}`)

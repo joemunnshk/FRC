@@ -95,7 +95,14 @@ for (const c of cards) {
 // hard-coded 245 for long enough that it shipped 75 short. This counts the
 // entries that actually name a card, so the characters indexed with no card
 // ever released are excluded from the claim.
-const indexed = cards.filter((c) => !c.noCardReason).length
+//
+// The test is setInfo, not noCardReason. noCardReason carries two different
+// facts — "no card was ever made" and "a card exists but we have no
+// photograph of it" — and testing it here under-counted the collection by
+// six, because Knuckles, Shadow, Amy Rose, Paddington, Chloe and Sullivan
+// all have cards named in their own set lines. Same rule as cardExists() in
+// src/lib/cards.ts, which this script cannot import.
+const indexed = cards.filter((c) => !c.setInfo.startsWith('No trading card release')).length
 const homeDesc =
   `The first trading card ever printed for ${indexed} fictional characters. Dated, sourced, priced from sold listings, and shown as it was printed.`
 const homeHead = [
@@ -151,4 +158,6 @@ writeFileSync(join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
 
-console.log(`prerendered ${written} card pages, home page, sitemap (${cards.length + 1} urls) and robots.txt`)
+console.log(
+  `prerendered ${written} card pages, home page, sitemap (${cards.length + 2} urls) and robots.txt`,
+)

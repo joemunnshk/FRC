@@ -191,6 +191,30 @@ function HomePage() {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [])
 
+  /* The checklist's column headers are sticky at the top of the viewport,
+     which on a desktop is behind the sticky toolbar: scroll two rows and
+     YEAR / CHARACTER / UNIVERSE / SET / VALUE disappear under it, in a
+     328-row table where the whole point is knowing which column is which.
+     The toolbar's height is not a constant — it reflows with the window and
+     grows a line when a filter narrows the list — so it is measured rather
+     than guessed, and published as a custom property the stylesheet reads.
+     On a phone the toolbar is not sticky and the media query sets it back
+     to zero. */
+  const toolbarRef = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const el = toolbarRef.current
+    if (!el || typeof ResizeObserver === 'undefined') return
+    const publish = () =>
+      document.documentElement.style.setProperty(
+        '--toolbar-h',
+        `${Math.ceil(el.getBoundingClientRect().height)}px`,
+      )
+    publish()
+    const ro = new ResizeObserver(publish)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [])
+
   const inTab = useMemo(() => cardsInTab(tab), [tab])
 
   /**
@@ -294,7 +318,7 @@ function HomePage() {
 
   return (
     <>
-      <div className="toolbar">
+      <div className="toolbar" ref={toolbarRef}>
         {/* These were role="tablist" / role="tab" / aria-selected, but the
             pattern was only half built: no tabpanel, no aria-controls, no
             roving tabindex and no arrow-key handler, so a screen reader

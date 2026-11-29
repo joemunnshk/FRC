@@ -1229,10 +1229,6 @@ main:focus {
     padding: 0.5rem 0.75rem;
   }
 
-  .tabs::-webkit-scrollbar {
-    display: none;
-  }
-
   /* All three tabs have to be visible at once: a row that runs off the screen
      edge reads as a row that ends, and the Media and Trading Card Games tabs
      were simply never found on a phone. The short labels fit; the full ones
@@ -1349,8 +1345,7 @@ main:focus {
     background: var(--accent);
   }
 
-  .controls.is-collapsed .control:not(.search-control),
-  .controls.is-collapsed .view-toggle {
+  .controls.is-collapsed .control:not(.search-control) {
     display: none;
   }
 
@@ -1421,11 +1416,17 @@ main:focus {
      empty page between the table and the footer. */
   padding: 0 var(--gutter) 1.25rem;
   flex: 1;
-  overflow-x: auto;
-  /* The table is 761px wide inside a 390px phone, so this is a real scroller.
-     Without this, reaching its end hands the gesture to the page and the
-     whole document slides sideways. */
-  overscroll-behavior-x: contain;
+  /* Deliberately NOT a scroll container here.
+
+     overflow-x: auto makes the element a scrollport in both axes, and a
+     sticky <th> inside one positions against that scrollport rather than
+     against the page. The scrollport is as tall as its own content, so the
+     header row never engaged: scroll a 328-row table on a desktop and
+     YEAR / CHARACTER / UNIVERSE / SET / VALUE scrolled away with it. The
+     table is laid out to the available width above 640px and has no need to
+     scroll sideways; the phone rule below puts the scroller back where it
+     is genuinely needed. */
+  overflow-x: visible;
 }
 
 .checklist {
@@ -1436,7 +1437,18 @@ main:focus {
 
 .checklist th {
   position: sticky;
-  top: 0;
+  /* Below the toolbar, not behind it. The toolbar is sticky and opaque, so
+     a header row pinned to the top of the viewport scrolls straight under
+     it and is never seen again. The height is measured and published by the
+     gallery route. */
+  /* One pixel of deliberate overlap. The toolbar's height is rarely a whole
+     number, and a sub-pixel gap between the two shows a sliver of the row
+     passing behind. Both carry the same background, so overlapping is
+     invisible and a gap is not. */
+  top: calc(var(--toolbar-h, 0px) - 1px);
+  /* Table rows paint in document order, so without this the rows sliding
+     under the pinned header paint over it. Below the toolbar's 10. */
+  z-index: 2;
   text-align: left;
   padding: 0.7rem 1rem;
   background: var(--bg-page);
@@ -1487,8 +1499,7 @@ main:focus {
   background: var(--bg-subtle);
 }
 
-.checklist .col-year,
-.checklist .col-rev {
+.checklist .col-year {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
@@ -2227,6 +2238,23 @@ main:focus {
      page, so it comes off here. */
   .checklist td.col-value .price-basis {
     display: none;
+  }
+
+  /* The toolbar is not sticky on a phone, so the header row would pin to the
+     top of the viewport on its own — except that the scroller below makes
+     this element a scrollport and the sticky never engages. That is the
+     trade: on a phone the table can be narrower than its own content and
+     has to scroll, and three columns headed YEAR / CHARACTER / VALUE are
+     readable without a pinned header anyway. */
+  .checklist th {
+    top: 0;
+  }
+
+  .checklist-wrap {
+    overflow-x: auto;
+    /* Without this, reaching the end of the table hands the gesture to the
+       page and the whole document slides sideways. */
+    overscroll-behavior-x: contain;
   }
 
   /* The gutter is the gutter on a phone too; it is already only 12px. */
