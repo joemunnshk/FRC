@@ -31,6 +31,14 @@ function NotFound() {
 function RootLayout() {
   return (
     <>
+      {/* Every interactive control on this site sits above the content: the
+          masthead link, three tabs, search, two selects and a view toggle. A
+          keyboard user met all of them before the first card, on every visit.
+          The skip link is the standard escape and the first thing in the tab
+          order. */}
+      <a href="#main" className="skip-link">
+        Skip to content
+      </a>
       <header className="site-header">
         <div className="masthead-row">
           <Link to="/" className="masthead">
@@ -74,7 +82,11 @@ function RootLayout() {
           </div>
         </div>
       </header>
-      <Outlet />
+      {/* The gallery, the toolbar, the h1 and all 320 card pages used to sit
+          outside every landmark: the page had only a header and a footer. */}
+      <main id="main" tabIndex={-1}>
+        <Outlet />
+      </main>
       <footer className="site-foot">
         <span>Fictional Rookie Cards {new Date().getFullYear()}</span>
         <Link to="/method" className="foot-link">

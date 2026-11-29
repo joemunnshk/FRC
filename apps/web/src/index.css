@@ -115,6 +115,43 @@ p {
   border-radius: 2px;
 }
 
+/* First thing in the tab order, visible only once focused. Uses the same
+   amber focus treatment as every other control. */
+.skip-link {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -120%);
+  z-index: 100;
+  padding: 0.6rem 1.1rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.skip-link:focus-visible {
+  transform: translate(-50%, 0.5rem);
+}
+
+/* #root is the flex column; main has to inherit that so the gallery can still
+   stretch and the footer stays at the bottom on short pages. */
+main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+main:focus {
+  outline: none;
+}
+
 /* Numbers that line up: years, counts, grades. */
 .tabular {
   font-variant-numeric: tabular-nums;
