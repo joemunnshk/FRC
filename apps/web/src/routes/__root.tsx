@@ -57,8 +57,18 @@ function RootLayout() {
             {/* What counts as a rookie card is genuinely disputed, and this
                 whole collection is one long answer to it. The rule belongs
                 where a first-time visitor will see it, not only in a footer
-                link they have to go looking for. */}
-            <Link to="/method" className="rule-link">
+                link they have to go looking for.
+
+                It used to be named "What counts as a rookie card" here and
+                "How this was built" in the footer: two names for one page.
+                One name now, and it lands on the section that answers the
+                question rather than at the top of the page. */}
+            <Link
+              to="/method"
+              hash="rookie"
+              className="rule-link"
+              activeProps={{ 'aria-current': 'page' }}
+            >
               How this was built →
             </Link>
           </div>

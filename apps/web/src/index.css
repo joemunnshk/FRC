@@ -266,6 +266,14 @@ p {
   border-bottom-color: var(--accent, #e8b84b);
 }
 
+/* On the page it points at, the link is a self-link. Say so rather than
+   inviting a click that goes nowhere. */
+.rule-link[aria-current='page'] {
+  color: var(--ink-faint);
+  border-bottom-color: transparent;
+  pointer-events: none;
+}
+
 /* Sticky toolbar: tabs + filters stay put while 157 cards scroll past. */
 
 .toolbar {
