@@ -194,7 +194,7 @@ function printedNumber(setInfo: string): number | null {
   // Charizard at No.006 ahead of it.
   const text = setInfo.replace(/\bComic\s*#\s*\d+/gi, '')
   const match =
-    text.match(/#\s*[A-Z]{1,4}[-\s]?0*(\d{1,3})\b/) ??
+    text.match(/#\s*[A-Z]{1,4}\d*[-\s]?0*(\d{1,3})\b/) ??
     text.match(/#\s*0*(\d{1,3})\b/) ??
     text.match(/\bNo\.?\s*0*(\d{1,3})\b/i)
   return match ? Number(match[1]) : null
