@@ -44,12 +44,20 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'The Incredibles': 'Disney',
   'Pirates of the Caribbean': 'Disney',
 
-  // Nintendo, including Pokémon — owned by The Pokémon Company rather than
-  // Nintendo alone, but nobody browsing for Pikachu looks anywhere else.
-  'Super Mario': 'Nintendo',
+  // Nintendo, minus its two giants.
+  //
+  // Pokémon and Super Mario stand on their own. Grouping by parent company is
+  // the rule everywhere else here, and it is the right rule: nobody browsing
+  // for Iron Man wants a separate Iron Man shelf. But these two are each
+  // bigger than most of the companies on this list, and burying Pikachu and
+  // Mario inside a Nintendo list makes the one thing a visitor came for
+  // harder to find than the things they did not. Donkey Kong stays with
+  // Nintendo: it is where Mario started, but the DK cards are DK's own.
+  //
+  // This is a deliberate exception, and it is the only one. Adding a third
+  // means the rule has stopped being a rule.
   'Donkey Kong': 'Nintendo',
   'The Legend of Zelda': 'Nintendo',
-  'Pokémon': 'Nintendo',
   'Kirby': 'Nintendo',
   'Metroid': 'Nintendo',
   'Animal Crossing': 'Nintendo',

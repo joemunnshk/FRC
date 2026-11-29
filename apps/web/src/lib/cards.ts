@@ -146,6 +146,14 @@ export interface Card {
   sources: Source[]
   /** PSA's population figures, where they have been read for this card. */
   psaPop?: PsaPop
+  /**
+   * The day this card was released, ISO, where it is known and matters.
+   *
+   * Almost no set is dated finer than a year, and almost nothing needs it.
+   * It is here for the cases where two cards from one year compete to be
+   * their universe's first and only a date can separate them.
+   */
+  released?: string
 }
 
 export const cards = raw as Card[]
@@ -181,7 +189,14 @@ function priceFigure(card: Card): number | null {
  * sorts after the parsed ones rather than guessing.
  */
 function printedNumber(setInfo: string): number | null {
-  const match = setInfo.match(/#\s*(\d{1,3})\b/) ?? setInfo.match(/\bNo\.?\s*(\d{1,3})\b/i)
+  // A number after "Comic" is a magazine issue, not a card: the first Pokemon
+  // card sits in CoroCoro Comic #223, and reading that as card 223 put
+  // Charizard at No.006 ahead of it.
+  const text = setInfo.replace(/\bComic\s*#\s*\d+/gi, '')
+  const match =
+    text.match(/#\s*[A-Z]{1,4}[-\s]?0*(\d{1,3})\b/) ??
+    text.match(/#\s*0*(\d{1,3})\b/) ??
+    text.match(/\bNo\.?\s*0*(\d{1,3})\b/i)
   return match ? Number(match[1]) : null
 }
 
@@ -210,6 +225,13 @@ export const universeFirsts: Card[] = (() => {
     }
     if (card.year !== held.year) {
       if (card.year < held.year) best.set(universe, card)
+      continue
+    }
+    // Inside one year, a release date beats everything — it is the only thing
+    // that actually answers "which came first". Most entries have none, since
+    // most sets are dated no finer than a year.
+    if (card.released && held.released && card.released !== held.released) {
+      if (card.released < held.released) best.set(universe, card)
       continue
     }
     const a = printedNumber(card.setInfo) ?? Infinity

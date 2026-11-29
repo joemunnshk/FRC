@@ -6,7 +6,7 @@ the card numbered **#0 or #1** of that set. Where the first printing was in
 another language, that printing is the first card — an English reprint is not.
 Prefer a PSA-graded example for the photograph and the price.
 
-Status as of 29 Nov 2026. Nothing in this file has been applied to
+Status as of 29 Nov 2026. Pokémon is settled, below. Nothing in this file has been applied to
 `cards.json` yet except where it says **done**.
 
 | # | Game | Entry today | Verdict |
@@ -40,6 +40,35 @@ their own because the set carries no numbers at all, and four look right.
 Each correction is more than a number change: a new card means a new
 photograph, a new price measured on that card's own sold listings, and new
 text. That is the same work a card entry took the first time round.
+
+---
+
+## Pokémon, settled: three dates inside one year
+
+Four Pokémon products shipped in autumn 1996, and only the order of them
+decides what the first Pokémon card is.
+
+| Date | Product | What it means |
+|---|---|---|
+| **21–30 Sept 1996** | Bandai Carddass **Part 1**, cards #0–77 | The first Pokémon cards. Opens with a **title card at #0** |
+| 1–10 Oct 1996 | Bandai Carddass **Part 2**, #78 up | Where our Gengar (#94) and Mew (#151) come from |
+| 15 Oct 1996 | CoroCoro Comic promo, Pikachu and Jigglypuff | The first card of the **trading card game** |
+| 20 Oct 1996 | Media Factory Expansion Pack (Japanese Base Set) | The game on sale |
+
+Bulbapedia dates Part 1 from an advert in the October CoroCoro, which itself
+went on sale on 15 September 1996, and is explicit that Carddass cards are not
+TCG cards: no attacks, no HP, and they cannot be played.
+
+**What changed here.** Our Pikachu entry claimed to be "the genuine first
+Pokémon card ever released to the public". It is not — Carddass beat it by
+three weeks. It is now described as what it actually is, the first card of the
+Pokémon TCG, and it says so about Carddass in its own text.
+
+**What is still open.** The true first Pokémon card is Carddass Part 1 **#0,
+the green title card** — the same shape as South Park's #1, a set opening on
+a title card rather than a character. No copy could be found for sale at any
+price, graded or raw, so it is recorded here rather than indexed on a guess.
+If one surfaces, it becomes Pokémon's Universe First and Gengar steps back.
 
 ## The two that need a rule
 

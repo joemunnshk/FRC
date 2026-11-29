@@ -5,7 +5,7 @@
     "character": "Pikachu",
     "year": 1996,
     "setInfo": "CoroCoro Comic #223 glossy promo (unnumbered), Japan",
-    "description": "The genuine first Pokémon card ever released to the public. On October 15, 1996, the November issue of CoroCoro Comic, a Japanese monthly manga magazine from Shogakukan, hit newsstands with a two-card glossy insert of Pikachu and Jigglypuff. It landed five days before the Pokémon Trading Card Game officially went on sale. The cards were glued onto a sheet bound inside the magazine and had to be physically peeled out, which is why genuinely undamaged copies barely exist.",
+    "description": "The first card of the Pokémon Trading Card Game, out five days before the game itself. On October 15, 1996, the November issue of CoroCoro Comic, a Japanese monthly manga magazine from Shogakukan, hit newsstands with a two-card glossy insert of Pikachu and Jigglypuff. It landed five days before the Pokémon Trading Card Game officially went on sale. The cards were glued onto a sheet bound inside the magazine and had to be physically peeled out, which is why genuinely undamaged copies barely exist. It is not the first Pokémon card of any kind. Bandai had been selling Carddass cards out of vending machines since late September, three weeks earlier — but those carry no attacks, no HP and cannot be played, which is why the game’s own first card is this one.",
     "funFacts": [
       "Predates the official Pokémon TCG launch by five days. Manga readers had it before the game was on shelves",
       "The illustrator credit is disputed: the card is generally attributed to Keiji Kinebuchi, though a Ken Sugimori credit appears on some copies, and which way round the error runs is unsettled",
@@ -41,9 +41,14 @@
       {
         "label": "Wikipedia — List of highest-grossing media franchises",
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
+      },
+      {
+        "label": "Bulbapedia — Pokémon Carddass Part 1 & 2",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2"
       }
     ],
-    "note": ""
+    "note": "Described here as the Pokémon TCG’s first card, not as the first Pokémon card. Bandai’s Carddass Part 1 reached vending machines on 21–30 September 1996, three weeks earlier.",
+    "released": "1996-10-15"
   },
   {
     "id": "tmnt-1989-topps",
@@ -13782,7 +13787,8 @@
       "The set is called Expansion Pack in Japan, not Base Set. That name came later, from the English release"
     ],
     "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $190 and $350, median $220, from 17 sold singles, with the full range running $68 to $738. Certified, a CGC 5 runs about $349 and a CGC 8 about $850.",
-    "rawPriceUsd": "$190 – $350"
+    "rawPriceUsd": "$190 – $350",
+    "released": "1996-10-20"
   },
   {
     "franchise": "Pokémon",
@@ -13818,7 +13824,8 @@
       "He is No.150 in the Pokédex and the card carries that number rather than a set number, which is how the Japanese base set is organised"
     ],
     "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $50 and $85, median $68, from 17 sold singles, with the full range running $39.88 to $300. The No Rarity variant is a different market. Those have sold at $977 raw and $2,330 in PSA 6.",
-    "rawPriceUsd": "$50 – $85"
+    "rawPriceUsd": "$50 – $85",
+    "released": "1996-10-20"
   },
   {
     "franchise": "Pokémon",
@@ -13860,7 +13867,7 @@
       "grader": "PSA",
       "grade": "7"
     },
-    "note": "Dating rests on PSA, which slabs this as 1996. Bandai ran the Carddass vending series across 1996 and 1997 and sellers use both years, so an individual card can be hard to place; the graders are the most consistent source available.",
+    "note": "The earliest Pokémon card in this collection, but not the earliest Pokémon card. Gengar is #94, which puts him in Carddass Part 2 (1–10 October 1996); Part 1, numbers 0 to 77, reached the machines on 21–30 September and opens with a title card at #0. No copy of that title card could be found for sale, so it is recorded here rather than indexed.",
     "priceBasis": "raw",
     "sources": [
       {
@@ -13874,6 +13881,10 @@
       {
         "label": "Wikipedia — Pokémon Trading Card Game",
         "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      },
+      {
+        "label": "Bulbapedia — Pokémon Carddass Part 1 & 2",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2"
       }
     ],
     "id": "gengar-1996-carddass",
@@ -13888,7 +13899,8 @@
       "The 1997 Carddass File #094 and the 1997 Mystery of the Fossils holo are both later, and both are regularly sold as his first"
     ],
     "estimatedValue": "Measured on this card: one raw sale traced, at $450. One sale is an anecdote rather than a price. The graded market is where it trades: about $578 in PSA 5, $898 in PSA 6, $999 in PSA 7, $1,799 in PSA 8 and $4,427 in PSA 9.",
-    "rawPriceUsd": "$450"
+    "rawPriceUsd": "$450",
+    "released": "1996-10-01"
   },
   {
     "franchise": "Yu-Gi-Oh!",
@@ -14259,7 +14271,8 @@
       "A PSA 9 has sold at $2,800"
     ],
     "estimatedValue": "Measured on this card: two raw sales at $228.50 and $250, median $239. Two sales are an anecdote rather than a price. The graded market is where it trades: about $203 in PSA 4, $306 in PSA 6, $710 in PSA 8 and $2,025 in PSA 9.",
-    "rawPriceUsd": "$229 – $250"
+    "rawPriceUsd": "$229 – $250",
+    "released": "1996-10-01"
   },
   {
     "franchise": "Pokémon",
