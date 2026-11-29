@@ -14538,7 +14538,11 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "10",
+      "cert": "179895904"
+    },
     "note": "Bandai ran a Pokémon Carddass vending series in 1996 alongside Media Factory's card game, and it covers the whole Pokédex — #3 Venusaur, #9 Blastoise, #151 Mew and the rest, all graded as 1996. Which of the two reached shops first could not be established, so a Bandai vending card of this Pokémon may predate the one named here.",
     "priceBasis": "raw",
     "sources": [
@@ -14549,11 +14553,15 @@
       {
         "label": "Wikipedia — Pokémon Trading Card Game",
         "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      },
+      {
+        "label": "PSA Population Report — 1996 Pokémon Japanese Basic",
+        "url": "https://www.psacard.com/pop/tcg-cards/1996/pokemon-japanese-basic/55428"
       }
     ],
     "id": "charizard-1996-base",
     "character": "Charizard",
-    "image": "pk-charizard.jpg",
+    "image": "charizard-1996-base.jpg",
     "setInfo": "Media Factory Pokémon Expansion Pack (Japanese Base Set) No.006 リザードン — holo",
     "description": "The Japanese Base Set, Expansion Pack of October 1996, is where the whole Pokémon card game starts, and Charizard is No.006 in it, holo, LV.76, 120 HP, with the Energy Burn power and a Fire Spin that costs four energy and discards two. The English Base Set card everyone knows, 4/102, is three years later. He is リザードン, Lizardon, in Japanese.",
     "funFacts": [
@@ -14564,7 +14572,25 @@
     ],
     "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $190 and $350, median $220, from 17 sold singles, with the full range running $68 to $738. Certified, a CGC 5 runs about $349 and a CGC 8 about $850.",
     "rawPriceUsd": "$190 – $350",
-    "released": "1996-10-20"
+    "released": "1996-10-20",
+    "psaPop": {
+      "cardNo": "6",
+      "total": 23508,
+      "byGrade": {
+        "1": 2688,
+        "2": 1093,
+        "3": 1394,
+        "4": 1803,
+        "5": 2235,
+        "6": 2683,
+        "7": 2481,
+        "8": 3795,
+        "9": 4294,
+        "10": 1007
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/1996/pokemon-japanese-basic/55428"
+    }
   },
   {
     "franchise": "Pokémon",
@@ -14576,7 +14602,10 @@
       "icons"
     ],
     "gradedPrices": [],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "10"
+    },
     "note": "Bandai ran a Pokémon Carddass vending series in 1996 alongside Media Factory's card game, and it covers the whole Pokédex — #3 Venusaur, #9 Blastoise, #151 Mew and the rest, all graded as 1996. Which of the two reached shops first could not be established, so a Bandai vending card of this Pokémon may predate the one named here.",
     "priceBasis": "raw",
     "sources": [
@@ -14587,11 +14616,15 @@
       {
         "label": "Wikipedia — Pokémon Trading Card Game",
         "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      },
+      {
+        "label": "PSA Population Report — 1996 Pokémon Japanese Basic",
+        "url": "https://www.psacard.com/pop/tcg-cards/1996/pokemon-japanese-basic/55428"
       }
     ],
     "id": "mewtwo-1996-base",
     "character": "Mewtwo",
-    "image": "pk-mewtwo.jpg",
+    "image": "mewtwo-1996-base.jpg",
     "setInfo": "Media Factory Pokémon Expansion Pack (Japanese Base Set) No.150 ミュウツー — holo",
     "description": "No.150 of the Japanese Base Set, October 1996: Mewtwo holo at LV.53 with 60 HP, Psychokinesis and Barrier. He is the legendary the first generation was built to end on, and the card is the one the set closes its Psychic run with.",
     "funFacts": [
@@ -14601,7 +14634,25 @@
     ],
     "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $50 and $85, median $68, from 17 sold singles, with the full range running $39.88 to $300. The No Rarity variant is a different market. Those have sold at $977 raw and $2,330 in PSA 6.",
     "rawPriceUsd": "$50 – $85",
-    "released": "1996-10-20"
+    "released": "1996-10-20",
+    "psaPop": {
+      "cardNo": "150",
+      "total": 6005,
+      "byGrade": {
+        "1": 324,
+        "2": 75,
+        "3": 91,
+        "4": 186,
+        "5": 310,
+        "6": 480,
+        "7": 598,
+        "8": 1167,
+        "9": 1979,
+        "10": 795
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/1996/pokemon-japanese-basic/55428"
+    }
   },
   {
     "franchise": "Pokémon",
