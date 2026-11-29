@@ -85,6 +85,17 @@ body {
 
 /* The masthead link, the header and the footer run edge to edge, so on a
    notched phone in landscape they would sit under the cutout. */
+/* The page has no sideways axis.
+
+   The content overflow that caused one has been fixed, but a restored scroll
+   position outlives the bug that created it — the router remembers where a
+   page was scrolled to, both axes, so a window that once overflowed opens
+   shifted left for the rest of that session. clip rather than hidden: it
+   makes no scroll container, so the sticky toolbar still sticks. */
+html {
+  overflow-x: clip;
+}
+
 .site-header,
 .site-foot,
 .skip-link {

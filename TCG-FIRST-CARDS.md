@@ -51,13 +51,20 @@ decides what the first Pokémon card is.
 | Date | Product | What it means |
 |---|---|---|
 | **21–30 Sept 1996** | Bandai Carddass **Part 1**, cards #0–77 | The first Pokémon cards. Opens with a **title card at #0** |
-| 1–10 Oct 1996 | Bandai Carddass **Part 2**, #78 up | Where our Gengar (#94) and Mew (#151) come from |
+| 1–10 Oct 1996 | Bandai Carddass **Part 2** | Where our Gengar (set #23) and Mew (set #76) come from |
 | 15 Oct 1996 | CoroCoro Comic promo, Pikachu and Jigglypuff | The first card of the **trading card game** |
 | 20 Oct 1996 | Media Factory Expansion Pack (Japanese Base Set) | The game on sale |
 
 Bulbapedia dates Part 1 from an advert in the October CoroCoro, which itself
 went on sale on 15 September 1996, and is explicit that Carddass cards are not
 TCG cards: no attacks, no HP, and they cannot be played.
+
+**Two numberings, and they are not the same.** Each part restarts its set
+numbering at 1 — Part 1 runs to 75, Part 2 to 76 — while the Pokédex number
+is printed separately. Part 1 covers Pokédex 1 to 127 and Part 2 covers 13 to
+151, so a Pokédex number tells you nothing about which part a card is in.
+Gengar is set #23 of Part 2 and Pokédex #94; Mew is set #76 and Pokédex #151.
+PSA lists both under the Pokédex number, which is where "#94" came from.
 
 **What changed here.** Our Pikachu entry claimed to be "the genuine first
 Pokémon card ever released to the public". It is not — Carddass beat it by

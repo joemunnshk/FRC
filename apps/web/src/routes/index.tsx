@@ -8,6 +8,8 @@ import {
   PRICE_BASIS_LABEL,
   priceValue,
   popValue,
+  fold,
+  matchesSearch,
   type Tab,
 } from '../lib/cards'
 import { getCardDisplay } from '../lib/cardDisplay'
@@ -229,16 +231,11 @@ function HomePage() {
   const filtersChanged = universe !== 'All' || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
 
   const filtered = useMemo(() => {
-    const query = search.trim().toLowerCase()
+    // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
+    const query = fold(search.trim())
     const result = inTab.filter((card) => {
       const matchesUniverse = universe === 'All' || getUniverse(card.franchise) === universe
-      const matchesSearch =
-        query === '' ||
-        card.character.toLowerCase().includes(query) ||
-        card.franchise.toLowerCase().includes(query) ||
-        getUniverse(card.franchise).toLowerCase().includes(query) ||
-        card.setInfo.toLowerCase().includes(query)
-      return matchesUniverse && matchesSearch
+      return matchesUniverse && (query === '' || matchesSearch(card, query))
     })
 
     return result.sort((a, b) => {

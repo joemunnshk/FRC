@@ -14643,7 +14643,7 @@
       "grader": "PSA",
       "grade": "7"
     },
-    "note": "The earliest Pokémon card in this collection, but not the earliest Pokémon card. Gengar is #94, which puts him in Carddass Part 2 (1–10 October 1996); Part 1, numbers 0 to 77, reached the machines on 21–30 September and opens with a title card at #0. No copy of that title card could be found for sale, so it is recorded here rather than indexed.",
+    "note": "The earliest Pokémon card in this collection, but not the earliest Pokémon card. Carddass Part 1 reached the machines on 21–30 September 1996 and opens with a title card at #0; Part 2, which this card is in, followed on 1–10 October. No copy of that title card could be found for sale, so it is recorded in TCG-FIRST-CARDS.md rather than indexed. Note that the two numberings differ: this is card 23 of Part 2, and 94 is Gengar’s Pokédex number, which is what PSA lists it under.",
     "priceBasis": "raw",
     "sources": [
       {
@@ -14659,14 +14659,14 @@
         "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game"
       },
       {
-        "label": "Bulbapedia — Pokémon Carddass Part 1 & 2",
+        "label": "Bulbapedia — Pokémon Carddass Part 1 & 2 set lists",
         "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2"
       }
     ],
     "id": "gengar-1996-carddass",
     "character": "Gengar",
     "image": "pk-gengar.jpg",
-    "setInfo": "Bandai Pokémon Carddass Vending #94 ゲンガー — green prism, Japan — PSA 7",
+    "setInfo": "Bandai Pokémon Carddass Part 2 #23 ゲンガー (Pokédex #94) — green prism, Japan — PSA 7",
     "description": "Gengar is not in the Japanese Base Set. His first card is a Bandai vending prism: a foil disc of green diamonds with Gengar grinning out of it, sold from Carddass machines rather than in packs. PSA catalogues it as 1996 P.M. Japanese Bandai #94 Gengar-Prism, Carddass Vending, which is what dates it ahead of the 1997 Mystery of the Fossils holo the hobby usually names.",
     "funFacts": [
       "The Pokémon everyone assumes is in the base set is not in it. Media Factory left him to the 1997 Fossil expansion",
@@ -14678,7 +14678,7 @@
     "rawPriceUsd": "$450",
     "released": "1996-10-01",
     "psaPop": {
-      "cardNo": "94",
+      "cardNo": "94 (PSA’s numbering)",
       "total": 1612,
       "byGrade": {
         "1": 2,
@@ -15094,7 +15094,7 @@
       "grade": "8",
       "cert": "66119864"
     },
-    "note": "",
+    "note": "Card 76 of Carddass Part 2, which reached vending machines on 1–10 October 1996. The 151 this card is usually listed under, PSA included, is Mew’s Pokédex number rather than its number in the set.",
     "priceBasis": "raw",
     "sources": [
       {
@@ -15104,13 +15104,17 @@
       {
         "label": "Bulbapedia — Pokémon Trading Card Game",
         "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Card_Game"
+      },
+      {
+        "label": "Bulbapedia — Pokémon Carddass Part 1 & 2 set lists",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2"
       }
     ],
     "id": "mew-1996-carddass",
     "character": "Mew",
     "year": 1996,
     "image": "pk-mew.jpg",
-    "setInfo": "Bandai Pokémon Carddass Vending #151 ミュウ — prism, Japan — PSA 8",
+    "setInfo": "Bandai Pokémon Carddass Part 2 #76 ミュウ (Pokédex #151) — prism, Japan — PSA 8",
     "description": "Mew's first card is a Bandai vending prism, not a game card: #151, the last number in the original Pokédex, on a foil disc of diamonds. Sellers list it as the first Mew and graders agree, slabbing it 1996. The CoroCoro promo everyone knows, Mew LV.8, No.151, is February 1997, four months later.",
     "funFacts": [
       "The CoroCoro promo that the hobby usually calls the first Mew is February 1997; this is 1996",
@@ -15122,7 +15126,7 @@
     "rawPriceUsd": "$229 – $250",
     "released": "1996-10-01",
     "psaPop": {
-      "cardNo": "151",
+      "cardNo": "151 (PSA’s numbering)",
       "total": 1409,
       "byGrade": {
         "1": 3,

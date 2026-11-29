@@ -261,6 +261,34 @@ export function priceValue(card: Card): number | null {
   return PRICE_FIGURES.get(card.id) ?? null
 }
 
+/**
+ * Search text, accents removed.
+ *
+ * Typing "pokemon" has to find Pokémon, "pepe" has to find Pepé Le Pew, and
+ * "yu-gi-oh" the same card as "yugioh". The accented spellings are the
+ * correct ones and stay on the cards; it is the matching that has to be
+ * forgiving, not the data.
+ */
+export function fold(text: string): string {
+  return text
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+}
+
+/** Folded once per card, not per keystroke. */
+const SEARCH_TEXT = new Map(
+  cards.map((c) => [
+    c.id,
+    fold([c.character, c.franchise, getUniverse(c.franchise), c.setInfo].join(' ')),
+  ]),
+)
+
+/** Whether a card matches an already-folded query. */
+export function matchesSearch(card: Card, foldedQuery: string): boolean {
+  return (SEARCH_TEXT.get(card.id) ?? '').includes(foldedQuery)
+}
+
 /** Every certified copy of this card, or null where PSA's report has not been read. */
 export function popValue(card: Card): number | null {
   return card.psaPop ? card.psaPop.total : null
@@ -287,10 +315,14 @@ export const TAB_LABELS: Record<Tab, string> = {
   tcg: 'Trading Card Games',
 }
 
+/**
+ * The phone labels. "Firsts" on its own said nothing about what it was the
+ * first of, and "Card Games" is not what anybody calls them.
+ */
 export const TAB_LABELS_SHORT: Record<Tab, string> = {
   icons: 'Icons',
-  universe: 'Firsts',
-  tcg: 'Card Games',
+  universe: 'Universe Firsts',
+  tcg: 'TCGs',
 }
 
 export const CATEGORY_LABELS: Record<Category, string> = {
