@@ -651,7 +651,7 @@ main:focus {
   text-decoration: none;
   background: var(--bg-page);
   box-shadow: 0 0 0 1px var(--border);
-  transition: background var(--ease);
+  transition: background var(--ease), box-shadow var(--ease);
   /* The gallery renders 289 tiles into one grid, 2,624 DOM nodes over a
      24,000px document. Rather than virtualise and give up native find-in-page
      and Cmd-click, let the browser skip rendering tiles that are off screen.
@@ -673,8 +673,47 @@ main:focus {
   min-width: 0;
 }
 
+/* Hover: the card lifts and the tile's hairline turns amber.
+   Borrowed from Joe's own collectibles page, which lifts the image, tilts it
+   a fraction and lights its border — minus the coloured glow, because
+   DESIGN.md is flat by policy and amber is already what an active state
+   looks like here. The tilt is under a degree: enough to read as a card
+   being picked up, not enough to look like an animation.
+   Pointer devices only, so a tap on a phone does not leave a tile stuck
+   looking hovered. */
 .card-tile:hover {
   background: var(--bg-surface);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-tile:hover {
+    box-shadow: 0 0 0 1px var(--accent);
+  }
+
+  .card-tile:hover .tile-thumb img {
+    transform: translateY(-3px) rotate(-0.6deg);
+    /* The card already sits on a drop-shadow; lifting it deepens the shadow
+       it casts. That is the existing shadow doing its job, not a new depth
+       system — and it is what makes 3px of movement read as a lift rather
+       than a jitter. */
+    filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.9));
+  }
+
+  .card-tile:hover h2 {
+    color: var(--accent);
+  }
+}
+
+.card-tile .tile-thumb img {
+  transition: transform var(--ease), filter var(--ease);
+}
+
+/* The global reduced-motion block kills the transition but not the movement
+   itself, so the lift is removed outright for anyone who asks for less. */
+@media (prefers-reduced-motion: reduce) {
+  .card-tile:hover .tile-thumb img {
+    transform: none;
+  }
 }
 
 /* Cards vary wildly in shape — graded slabs, raw cards, landscape promos,
@@ -751,6 +790,7 @@ main:focus {
   line-height: 1.25;
   letter-spacing: -0.01em;
   margin-bottom: 0.3rem;
+  transition: color var(--ease);
 }
 
 .card-tile .tile-set {

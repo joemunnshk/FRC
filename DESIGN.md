@@ -134,6 +134,14 @@ stand-ins that collectorcrypt.com itself loads.
 `#1b1b1d`) and from hairlines, not shadows. The five `box-shadow` declarations
 in the stylesheet are incidental, not a system; do not grow them into one.
 
+The one piece of movement in the grid: hovering a card tile turns its hairline
+amber, turns the character's name amber, and lifts the card itself 3px with a
+0.6-degree tilt, deepening the drop-shadow the card art already casts. That is
+the existing shadow following the lift, not a new depth layer — a coloured
+glow under the tile would be the thing this section forbids. Pointer devices
+only, so a tap on a phone does not strand a tile looking hovered, and the lift
+is removed outright under `prefers-reduced-motion`.
+
 One atmospheric layer: a fixed, non-interactive SVG turbulence grain at 0.35
 opacity over the whole page, because the deck prints everything over a fine
 paper grain. It is `pointer-events: none` and must stay that way.
