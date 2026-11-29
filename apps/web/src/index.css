@@ -256,7 +256,7 @@ main:focus {
 
 .site-header {
   position: relative;
-  padding: 1.75rem 0 1.5rem;
+  padding: 1.1rem 0 0.9rem;
 }
 
 /* The signature gradient, full bleed, standing in for the usual hairline.
@@ -315,7 +315,11 @@ main:focus {
 
 .masthead-full {
   display: block;
-  width: clamp(142px, 16vw, 172px);
+  /* This is what sets the height of the whole masthead — the lockup is an
+     SVG sized in pixels, not in ems, so nothing else moves it. A fifth
+     smaller still reads as the mark and buys back about thirty pixels
+     above the first card. */
+  width: clamp(124px, 12vw, 140px);
   height: auto;
   margin: 0 auto;
 }
@@ -418,7 +422,7 @@ main:focus {
   max-width: 1200px;
   width: 100%;
   margin: 0 auto;
-  padding: 1.15rem 1.5rem 0;
+  padding: 0.8rem 1.5rem 0;
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -496,7 +500,7 @@ main:focus {
   max-width: 1200px;
   width: 100%;
   margin: 0 auto;
-  padding: 0.9rem 1.5rem 1.15rem;
+  padding: 0.7rem 1.5rem 0.85rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -651,10 +655,9 @@ main:focus {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
   gap: 1px;
-  /* Closing rule, inset to the gutter for the same reason as the toolbar's:
-     a border would run the full width of the element, gutters included. */
-  background: linear-gradient(var(--border), var(--border)) no-repeat center bottom /
-    calc(100% - 2 * var(--gutter)) 1px;
+  /* No closing rule of its own: the footer's top rule sits a short gap
+     below and drew a second hairline parallel to it. One line. */
+  margin-bottom: 1.25rem;
   align-items: stretch;
   flex: 1;
   align-content: start;
@@ -891,7 +894,7 @@ main:focus {
   max-width: 1000px;
   width: 100%;
   margin: 0 auto;
-  padding: 1.6rem 1.5rem 4.5rem;
+  padding: 1.6rem 1.5rem 2rem;
   flex: 1;
 }
 
@@ -1159,7 +1162,7 @@ main:focus {
   }
 
   .site-header {
-    padding: 0.5rem 0 0.7rem;
+    padding: 0.35rem 0 0.5rem;
   }
 
   /* Card and method pages set their own header padding; they get the same
@@ -1178,7 +1181,7 @@ main:focus {
 
 
   .masthead-copy {
-    gap: 0.4rem;
+    gap: 0.3rem;
   }
 
   /* Too narrow to sit side by side — stack and centre instead. */
@@ -1186,7 +1189,7 @@ main:focus {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 1.1rem;
+    gap: 0.6rem;
     padding: 0 1.25rem;
   }
 
@@ -1209,20 +1212,17 @@ main:focus {
     position: static;
   }
 
-  /* The base rule wraps the pills so none overflows a narrow page. On a phone
-     that turned three tabs into three stacked rows, and together with the
-     search box and both dropdowns the controls filled the whole first screen
-     before a single card appeared. One scrolling row instead. */
-  /* The three pills wrap rather than scroll.
-     A scrolling row looks like a cut-off row: "TCGs 20" sat half off the
-     screen edge and read as a layout fault, not an invitation to swipe. Two
-     short rows cost about 40px and show all three lists at once. The padding
-     below is tightened so they usually fit on one row anyway. */
+  /* All three pills on one row, which is what the tighter pill below pays
+     for. They must all be visible at once: a row that scrolls off the screen
+     edge reads as a row that ends, and the Media and Trading Card Games tabs
+     were simply never found on a phone when it did.
+
+     No padding here — .tabs-row already carries it, and having both meant
+     the pills were inset from the top twice. */
   .tabs {
     gap: 0.4rem;
-    flex-wrap: wrap;
     overflow-x: visible;
-    padding: 0.85rem 1.1rem 0;
+    padding: 0;
   }
 
   .tab {
@@ -1274,7 +1274,11 @@ main:focus {
      lives behind the Filters button, so the only neighbour is the button, and
      two controls on one row beat two rows. */
   .search-control {
-    flex: 1 1 auto;
+    /* A small basis, not auto. The placeholder is long, so auto made the
+       field claim the whole row and pushed the Filters button onto the next
+       one — which then stole the row the two dropdowns were meant to share,
+       costing two rows rather than one. */
+    flex: 1 1 8rem;
     min-width: 0;
   }
 
@@ -1412,8 +1416,10 @@ main:focus {
   width: 100%;
   margin: 0 auto;
   /* Same gutter as the gallery, and the same flush top, so the toggle
-     between the two views does not shift the content sideways or down. */
-  padding: 0 var(--gutter) 6rem;
+     between the two views does not shift the content sideways or down.
+     The 6rem that used to sit under the last row left a hand's width of
+     empty page between the table and the footer. */
+  padding: 0 var(--gutter) 1.25rem;
   flex: 1;
   overflow-x: auto;
   /* The table is 761px wide inside a 390px phone, so this is a real scroller.
@@ -1552,7 +1558,7 @@ main:focus {
 
 @media (max-width: 640px) {
   .checklist-wrap {
-    padding: 0 var(--gutter) 4rem;
+    padding: 0 var(--gutter) 1rem;
   }
 
   /* Year, character and value are what a phone has room for. Universe and
@@ -1665,8 +1671,11 @@ main:focus {
   max-width: 1400px;
   width: 100%;
   margin: 0 auto;
-  padding: 1.5rem;
-  border-top: 1px solid var(--border);
+  padding: 0.9rem 1.5rem;
+  /* Inset to the gutter like every other rule on the page: a border would
+     run the full width of the element and poke past the content. */
+  background: linear-gradient(var(--border), var(--border)) no-repeat center top /
+    calc(100% - 2 * var(--gutter)) 1px;
   display: flex;
   justify-content: space-between;
   gap: 1rem;
@@ -1689,8 +1698,19 @@ main:focus {
 @media (max-width: 640px) {
   .site-foot {
     flex-direction: column;
-    gap: 0.5rem;
+    /* Without this the three lines stretch to the full width, and the
+       "how this was built" link's underline stretches with them — a rule
+       across the whole screen that looks like a divider and is not one. */
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.7rem 1.5rem 0.9rem;
     text-align: center;
+  }
+
+  /* Three stacked lines is a lot of footer on a phone, and the total is
+     already on the first tab pill at the top of the page. */
+  .site-foot > span:last-child {
+    display: none;
   }
 }
 
@@ -2013,7 +2033,7 @@ main:focus {
 .method-page {
   max-width: 65ch;
   margin: 0 auto;
-  padding: 1.75rem 1.5rem 3.5rem;
+  padding: 1.75rem 1.5rem 2rem;
 }
 
 /* The back link's 3rem gap is right above a card, where it separates the
@@ -2157,11 +2177,11 @@ main:focus {
    masthead keeping 1.4rem of padding after it was told to take 0.5rem. */
 @media (max-width: 640px) {
   .method-page {
-    padding: 1.1rem 1.25rem 2.5rem;
+    padding: 1.1rem 1.25rem 1.5rem;
   }
 
   .detail-page {
-    padding: 1.1rem 1.25rem 4.5rem;
+    padding: 1.1rem 1.25rem 1.5rem;
   }
 }
 
@@ -2231,15 +2251,37 @@ main:focus {
   .tabs-row {
     flex-wrap: wrap;
     gap: 0.4rem;
-    padding: 0.85rem 1.1rem 0;
+    padding: 0.6rem 1.1rem 0;
   }
 
   .tabs-row .tabs {
     flex: 1 1 100%;
+    /* All three on one line. They used to wrap onto two, which with the
+       view toggle below made three rows of pills before the search box. */
+    flex-wrap: nowrap;
+    gap: 0.35rem;
   }
 
+  /* What pays for one line: a tighter pill. The labels are unchanged. */
+  .tabs .tab {
+    padding: 0.5rem 0.6rem;
+    gap: 0.35rem;
+    letter-spacing: 0.03em;
+  }
+
+  /* Gallery/Checklist took its own row and sat right-aligned on it, which
+     left two thirds of that row empty and made the control look dropped
+     rather than placed. Full width instead: the row is spent either way,
+     and this is the choice the page is really about. */
   .tabs-row .view-toggle {
-    margin-left: auto;
+    margin-left: 0;
+    display: flex;
+    width: 100%;
+  }
+
+  .tabs-row .view-toggle button {
+    flex: 1 1 0;
+    padding-block: 0.55rem;
   }
 }
 
