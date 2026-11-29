@@ -404,7 +404,10 @@ function HomePage() {
                         {card.revenueBillions === null ? '—' : `$${card.revenueBillions}B`}
                       </td>
                     )}
-                    <td className="col-set">{card.setInfo}</td>
+                    {/* An identifier, not prose — see the card page. */}
+                    <td className="col-set" translate="no">
+                      {card.setInfo}
+                    </td>
                     <td className="col-value">
                       {PRICE_BASIS_LABEL[card.priceBasis] && (
                         <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
@@ -479,7 +482,9 @@ function HomePage() {
                   )}
                 </div>
                 <h2>{display.title}</h2>
-                <div className="tile-set">{card.setInfo}</div>
+                <div className="tile-set" translate="no">
+                  {card.setInfo}
+                </div>
                 {/* Always a price, always in dollars, and labelled when the
                     figure is not for a raw single. */}
                 <div className="tile-value">

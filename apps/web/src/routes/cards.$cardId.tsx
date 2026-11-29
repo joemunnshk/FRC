@@ -102,7 +102,12 @@ function CardDetailPage() {
               {card.franchise.trim() !== universe && ` · ${card.franchise.trim()}`}
             </div>
           )}
-          <div className="meta">{card.setInfo}</div>
+          {/* A set name is an identifier, not prose: "Gum Inc." and "No.006
+              リザードン" have to survive a reader's auto-translate intact or
+              the line stops naming the card it describes. */}
+          <div className="meta" translate="no">
+            {card.setInfo}
+          </div>
 
           {card.noCardReason && <div className="no-card-note">{card.noCardReason}</div>}
 
@@ -149,7 +154,7 @@ function CardDetailPage() {
                 <dl className="graded-ladder">
                   {card.gradedPrices.map((g) => (
                     <div className="graded-row" key={g.grade}>
-                      <dt>{g.grade}</dt>
+                      <dt translate="no">{g.grade}</dt>
                       <dd>
                         {g.price}
                         {/* One sale is an anecdote, five are a price. Say which. */}
@@ -165,23 +170,28 @@ function CardDetailPage() {
               )}
               {card.exampleCert && (
                 <p className="cert-line">
-                  The copy shown is {card.exampleCert.grader} {card.exampleCert.grade}
+                  The copy shown is{' '}
+                  <span translate="no">
+                    {card.exampleCert.grader} {card.exampleCert.grade}
+                  </span>
                   {/* No cert number where the label could not be read; a link
                       that leads nowhere is worse than no link. */}
                   {card.exampleCert.cert ? (
                     <>
                       , cert{' '}
-                      {CERT_LOOKUP[card.exampleCert.grader] ? (
-                        <a
-                          href={CERT_LOOKUP[card.exampleCert.grader]!(card.exampleCert.cert)}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          {card.exampleCert.cert}
-                        </a>
-                      ) : (
-                        card.exampleCert.cert
-                      )}
+                      <span translate="no">
+                        {CERT_LOOKUP[card.exampleCert.grader] ? (
+                          <a
+                            href={CERT_LOOKUP[card.exampleCert.grader]!(card.exampleCert.cert)}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            {card.exampleCert.cert}
+                          </a>
+                        ) : (
+                          card.exampleCert.cert
+                        )}
+                      </span>
                     </>
                   ) : null}
                   .
