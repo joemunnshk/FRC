@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from '@tanstack/react-router'
+import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   cards,
@@ -11,14 +11,12 @@ import {
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 
-export const Route = createFileRoute('/')({
-  component: HomePage,
-})
-
 type SortKey = 'oldest' | 'newest' | 'revenue' | 'name'
 type View = 'gallery' | 'checklist'
 
 const CATEGORIES: Category[] = ['icons', 'media', 'tcg']
+const SORT_KEYS: SortKey[] = ['oldest', 'newest', 'revenue', 'name']
+const VIEWS: View[] = ['gallery', 'checklist']
 
 /** The tab the site opens on. Must be a member of CATEGORIES. */
 const DEFAULT_TAB: Category = 'icons'
@@ -30,13 +28,113 @@ const DEFAULT_SORT: Record<Category, SortKey> = {
   icons: 'oldest',
 }
 
+/**
+ * The gallery's state lives in the URL.
+ *
+ * Every control on this page was useState, so the list a reader was looking
+ * at had no address. Opening a card and pressing back returned them to the
+ * default tab on the default sort — still scrolled to where their own list
+ * had been, now showing somebody else's. A filtered list could not be
+ * linked, bookmarked or reopened in a second tab either.
+ *
+ * Defaults are never written to the query string, so the bare URL stays bare.
+ */
+type GallerySearch = {
+  tab?: Category
+  q?: string
+  universe?: string
+  sort?: SortKey
+  view?: View
+}
+
+/** A query string is user input: take a value only if it is one we issue. */
+function oneOf<T extends string>(value: unknown, allowed: readonly T[]): T | undefined {
+  return typeof value === 'string' && (allowed as readonly string[]).includes(value)
+    ? (value as T)
+    : undefined
+}
+
+/**
+ * Drops anything sitting at its default, so the query string carries only
+ * what a reader actually changed. The default sort depends on the tab, so the
+ * tab has to be resolved first.
+ */
+function withoutDefaults(s: GallerySearch): GallerySearch {
+  const tab = s.tab ?? DEFAULT_TAB
+  const out: GallerySearch = {}
+  if (tab !== DEFAULT_TAB) out.tab = tab
+  if (s.q) out.q = s.q
+  if (s.universe && s.universe !== 'All') out.universe = s.universe
+  if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
+  if (s.view && s.view !== 'gallery') out.view = s.view
+  return out
+}
+
+export const Route = createFileRoute('/')({
+  validateSearch: (search: Record<string, unknown>): GallerySearch =>
+    withoutDefaults({
+      tab: oneOf(search.tab, CATEGORIES),
+      // Longer than the longest set name in the database.
+      q: typeof search.q === 'string' ? search.q.slice(0, 100) : undefined,
+      universe: typeof search.universe === 'string' ? search.universe : undefined,
+      sort: oneOf(search.sort, SORT_KEYS),
+      view: oneOf(search.view, VIEWS),
+    }),
+  component: HomePage,
+})
+
 function HomePage() {
-  const [tab, setTab] = useState<Category>(DEFAULT_TAB)
-  const [search, setSearch] = useState('')
-  const [universe, setUniverse] = useState('All')
-  const [sort, setSort] = useState<SortKey>(DEFAULT_SORT[DEFAULT_TAB])
-  const [view, setView] = useState<View>('gallery')
+  const params = Route.useSearch()
+  const navigate = useNavigate({ from: Route.fullPath })
+
+  /**
+   * Every value is re-checked here rather than trusted. The router calls
+   * validateSearch, but the object it hands the component still carries the
+   * raw query string, so `?tab=nonsense` would otherwise leave the gallery
+   * with no list selected, no sort, and nothing in it.
+   */
+  const tab = oneOf(params.tab, CATEGORIES) ?? DEFAULT_TAB
+  const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
+  const view = oneOf(params.view, VIEWS) ?? 'gallery'
+  const urlQuery = typeof params.q === 'string' ? params.q.slice(0, 100) : ''
+  const requestedUniverse = typeof params.universe === 'string' ? params.universe : 'All'
+
+  /**
+   * One writer for the whole toolbar.
+   *
+   * `replace` keeps a change out of the history stack: right for a keystroke,
+   * wrong for a deliberate press of a tab, which back should undo. Every call
+   * passes resetScroll: false, because a router navigation jumps to the top by
+   * default — which would throw a reader up there on every letter they type.
+   */
+  function update(next: GallerySearch, opts?: { replace?: boolean }) {
+    navigate({
+      search: (prev: GallerySearch) => withoutDefaults({ ...prev, ...next }),
+      replace: opts?.replace,
+      resetScroll: false,
+    })
+  }
+
+  /**
+   * The search box types against local state and writes to the URL a beat
+   * later. A controlled input reading straight off the router drops
+   * characters when the typing outruns the navigation.
+   */
+  const [search, setSearch] = useState(urlQuery)
   const searchRef = useRef<HTMLInputElement>(null)
+
+  // The URL changed from somewhere other than the box itself: back, forward,
+  // a pasted link, or Reset all filters.
+  useEffect(() => {
+    setSearch(urlQuery)
+  }, [urlQuery])
+
+  useEffect(() => {
+    if (search === urlQuery) return
+    const timer = setTimeout(() => update({ q: search || undefined }, { replace: true }), 200)
+    return () => clearTimeout(timer)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [search, urlQuery])
 
   // "/" jumps to the search box, the way it does in every database UI.
   useEffect(() => {
@@ -84,6 +182,16 @@ function HomePage() {
     )
   }, [inTab])
 
+  /**
+   * A universe that is not on this tab's own list — a stale link, a value
+   * typed by hand, a franchise that only appears under Icons — falls back to
+   * All instead of rendering an empty gallery.
+   */
+  const universe =
+    requestedUniverse !== 'All' && universes.some(([name]) => name === requestedUniverse)
+      ? requestedUniverse
+      : 'All'
+
   const filtered = useMemo(() => {
     const query = search.trim().toLowerCase()
     const result = inTab.filter((card) => {
@@ -111,9 +219,8 @@ function HomePage() {
   }, [inTab, search, universe, sort])
 
   function switchTab(next: Category) {
-    setTab(next)
-    setUniverse('All')
-    setSort(DEFAULT_SORT[next])
+    // A deliberate press, so it goes on the history stack and back undoes it.
+    update({ tab: next, universe: undefined, sort: DEFAULT_SORT[next] })
     // Switching list changes what is under the toolbar, so go back to the top.
     // Smooth-scrolling a 24,000px document is exactly the motion that triggers
     // vestibular symptoms, so honour the system setting and jump instead.
@@ -123,8 +230,7 @@ function HomePage() {
 
   function resetFilters() {
     setSearch('')
-    setUniverse('All')
-    setSort(DEFAULT_SORT[tab])
+    update({ q: undefined, universe: undefined, sort: DEFAULT_SORT[tab] })
   }
 
   return (
@@ -186,7 +292,7 @@ function HomePage() {
               franchise field, so the label says universe. */}
           <label className="control">
             <span>Universe</span>
-            <select value={universe} onChange={(e) => setUniverse(e.target.value)}>
+            <select value={universe} onChange={(e) => update({ universe: e.target.value })}>
               <option value="All">All ({inTab.length})</option>
               {universes.map(([name, count]) => (
                 <option key={name} value={name}>
@@ -198,7 +304,7 @@ function HomePage() {
 
           <label className="control">
             <span>Sort</span>
-            <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
+            <select value={sort} onChange={(e) => update({ sort: e.target.value as SortKey })}>
               <option value="revenue">Franchise revenue</option>
               <option value="oldest">Oldest first</option>
               <option value="newest">Newest first</option>
@@ -210,14 +316,14 @@ function HomePage() {
             <button
               className={view === 'gallery' ? 'on' : ''}
               aria-pressed={view === 'gallery'}
-              onClick={() => setView('gallery')}
+              onClick={() => update({ view: 'gallery' })}
             >
               Gallery
             </button>
             <button
               className={view === 'checklist' ? 'on' : ''}
               aria-pressed={view === 'checklist'}
-              onClick={() => setView('checklist')}
+              onClick={() => update({ view: 'checklist' })}
             >
               Checklist
             </button>
