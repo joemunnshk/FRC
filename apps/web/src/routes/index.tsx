@@ -300,6 +300,10 @@ function HomePage() {
             announced "tab, 1 of 3" pointing at nothing and the keys a tablist
             promises did nothing. They are three filter buttons, so they are
             marked as three filter buttons, matching the view toggle below. */}
+        {/* Which list, and how to look at it, on one line. The view toggle
+            used to sit at the bottom of the controls, two rows below the
+            thing it changes. */}
+        <div className="tabs-row">
         <div className="tabs" role="group" aria-label="Card lists">
           {TABS.map((c) => (
             <button
@@ -314,6 +318,26 @@ function HomePage() {
               <span className="tab-count">{tabCounts[c]}</span>
             </button>
           ))}
+        </div>
+
+        <div className="view-toggle" role="group" aria-label="View">
+          <button
+            type="button"
+            className={view === 'gallery' ? 'on' : ''}
+            aria-pressed={view === 'gallery'}
+            onClick={() => update({ view: 'gallery' })}
+          >
+            Gallery
+          </button>
+          <button
+            type="button"
+            className={view === 'checklist' ? 'on' : ''}
+            aria-pressed={view === 'checklist'}
+            onClick={() => update({ view: 'checklist' })}
+          >
+            Checklist
+          </button>
+        </div>
         </div>
 
         <div className={`controls${showFilters ? '' : ' is-collapsed'}`}>
@@ -336,7 +360,7 @@ function HomePage() {
                 autoComplete="off"
                 autoCorrect="off"
                 spellCheck={false}
-                placeholder="Mickey Mouse, Primrose…"
+                placeholder="Mario, Scooby-Doo, SpongeBob…"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
               />
@@ -388,23 +412,6 @@ function HomePage() {
               <option value="pop-low">Fewest PSA graded</option>
             </select>
           </label>
-
-          <div className="view-toggle" role="group" aria-label="View">
-            <button
-              className={view === 'gallery' ? 'on' : ''}
-              aria-pressed={view === 'gallery'}
-              onClick={() => update({ view: 'gallery' })}
-            >
-              Gallery
-            </button>
-            <button
-              className={view === 'checklist' ? 'on' : ''}
-              aria-pressed={view === 'checklist'}
-              onClick={() => update({ view: 'checklist' })}
-            >
-              Checklist
-            </button>
-          </div>
 
           {/* Three counts used to sit on screen at once: this one, the active
               tab's own count two rows above, and the footer total — two of

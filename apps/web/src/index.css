@@ -248,7 +248,9 @@ main:focus {
    squeeze, so the catalogue reads as a catalogue rather than a wall. */
 .card-grid .decade-rule {
   grid-column: 1 / -1;
-  padding: 1.6rem 0.9rem 0.7rem;
+  /* Equal air above and below. It was 1.6rem over 0.7rem, which read as a
+     label belonging to the gap rather than to the decade under it. */
+  padding: 0.85rem 0.9rem;
   background: var(--bg-page);
   /* The grid draws hairlines with 1px gaps over a lighter backdrop; without
      this the rule would sit in a gap and look like a missing tile. */
@@ -258,6 +260,14 @@ main:focus {
 .card-grid .decade-rule .year {
   font-size: 0.86rem;
   color: var(--ink-soft);
+}
+
+/* The year line ends in a hairline running to the edge, which is the device
+   DESIGN.md describes. Inside the grid there are already hairlines above and
+   below every row, so a third one beside the year made three lines where the
+   eye needed one word. The year stands alone here. */
+.card-grid .decade-rule::after {
+  content: none;
 }
 
 /* Header */
@@ -415,11 +425,26 @@ main:focus {
   border-bottom: 1px solid var(--border);
 }
 
-.tabs {
+/* Which list, and how to look at it, on one line. */
+.tabs-row {
   max-width: 1200px;
   width: 100%;
   margin: 0 auto;
   padding: 1.15rem 1.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.tabs-row .view-toggle {
+  margin-left: auto;
+  flex: none;
+}
+
+.tabs {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0;
   display: flex;
   gap: 0.5rem;
   /* "Top-Grossing Media Franchises" is long enough to push the third pill off
@@ -2076,5 +2101,46 @@ main:focus {
   .checklist-wrap {
     padding-left: 0.9rem;
     padding-right: 0.9rem;
+  }
+}
+
+/* Phone toolbar, last in the file so it wins.
+
+   Gallery/Checklist sits to the right of the tabs on a desktop. On a phone
+   the three pills already need two rows, and the toggle beside them squeezed
+   the widest pill until its count was clipped. It takes the next line
+   instead, still right-aligned, still above the thing it changes. */
+@media (max-width: 640px) {
+  .tabs-row {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0.85rem 1.1rem 0;
+  }
+
+  .tabs-row .tabs {
+    flex: 1 1 100%;
+  }
+
+  .tabs-row .view-toggle {
+    margin-left: auto;
+  }
+}
+
+/* Phone card page, last in the file so it wins.
+
+   Same spacing pass as the gallery: the sections were set for a desktop
+   column and each heading carried 2.5rem above it, which on a phone is a
+   quarter of the screen spent on gaps between things that belong together. */
+@media (max-width: 640px) {
+  .detail-layout {
+    gap: 1.4rem;
+  }
+
+  .detail-info .field-label {
+    margin-top: 1.75rem;
+  }
+
+  .card-note {
+    margin: 1.1rem 0 1.4rem;
   }
 }
