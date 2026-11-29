@@ -77,6 +77,28 @@
 
 body {
   margin: 0;
+  /* Removes the 300ms wait a browser spends deciding whether a tap was a
+     double-tap zoom. Every target here is a link or a button. */
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(247, 183, 13, 0.2);
+}
+
+/* The masthead link, the header and the footer run edge to edge, so on a
+   notched phone in landscape they would sit under the cutout. */
+.site-header,
+.site-foot,
+.skip-link {
+  padding-left: max(0px, env(safe-area-inset-left));
+  padding-right: max(0px, env(safe-area-inset-right));
+}
+
+/* The masthead links straight to #rookie. :target does not reliably match
+   under client-side routing, so this hangs off the id instead: any heading
+   that can be linked to keeps clear of the top edge when jumped to. */
+h1[id],
+h2[id],
+h3[id] {
+  scroll-margin-top: 2rem;
 }
 
 /* The deck prints everything over a fine paper grain. One SVG turbulence
@@ -1105,6 +1127,10 @@ main:focus {
   padding: 2.25rem 1.5rem 6rem;
   flex: 1;
   overflow-x: auto;
+  /* The table is 761px wide inside a 390px phone, so this is a real scroller.
+     Without this, reaching its end hands the gesture to the page and the
+     whole document slides sideways. */
+  overscroll-behavior-x: contain;
 }
 
 .checklist {
