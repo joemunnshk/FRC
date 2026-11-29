@@ -1,0 +1,84 @@
+// Does each "first" actually sit on the first card of its set?
+//
+// The Universe Firsts tab picks the earliest card of each universe, breaking
+// ties within a year on the lowest printed number. That is only as good as
+// what the collection holds: if the set's own #1 is not in the data, the tab
+// shows whichever card is, and quietly claims it was first.
+//
+// This finds those. A card above #1 is not automatically wrong — Mickey's
+// 1931 Wills card is #24 of a general film-star set, and the PlayStation
+// cards are multi-game sets where #1 belongs to another franchise entirely.
+// It is wrong when the set is dedicated to that universe, because then #1 is
+// by definition the earlier card.
+//
+// Run: node scripts/first-card-audit.js
+const fs = require('fs')
+const cards = require(__dirname + '/../apps/web/src/data/cards.json')
+const src = fs.readFileSync(__dirname + '/../apps/web/src/lib/universes.ts', 'utf8')
+const map = {}
+for (const line of src.split('\n')) {
+  const g = line.match(/^\s*'([^']+)':\s*'([^']+)',/)
+  if (g) map[g[1]] = g[2]
+}
+const U = (f) => map[f.trim()] || f.trim()
+const num = (s) => {
+  const a = s.match(/#\s*(\d{1,3})\b/) || s.match(/\bNo\.?\s*(\d{1,3})\b/i)
+  return a ? Number(a[1]) : null
+}
+const setKey = (s) => s.split(/[#—\-–(]/)[0].trim().toLowerCase()
+
+// the computed universe first, same rule as lib/cards.ts
+const best = new Map()
+for (const c of cards) {
+  if (c.noCardReason) continue
+  const u = U(c.franchise)
+  const h = best.get(u)
+  if (!h) { best.set(u, c); continue }
+  if (c.year !== h.year) { if (c.year < h.year) best.set(u, c); continue }
+  if ((num(c.setInfo) ?? Infinity) < (num(h.setInfo) ?? Infinity)) best.set(u, c)
+}
+
+const rows = []
+for (const [u, c] of best) {
+  const n = num(c.setInfo)
+  if (n === null) { rows.push([u, c.id, c.year, 'no number', c.setInfo.slice(0, 60)]); continue }
+  if (n > 1) rows.push([u, c.id, c.year, '#' + n, c.setInfo.slice(0, 60)])
+}
+rows.sort((a, b) => a[0].localeCompare(b[0]))
+
+console.log('=== UNIVERSE FIRSTS NOT ON #1 OR #0 ===')
+console.log(rows.filter((r) => r[3] !== 'no number').length, 'numbered above 1 |',
+  rows.filter((r) => r[3] === 'no number').length, 'with no readable number')
+console.log()
+for (const r of rows.filter((x) => x[3] !== 'no number')) {
+  console.log('  ' + r[3].padEnd(6), r[0].padEnd(26), r[2], r[4])
+}
+
+// Does a lower-numbered card of the SAME set already exist in the data?
+console.log()
+console.log('=== A LOWER CARD OF THE SAME SET IS ALREADY IN THE DATA ===')
+let fixable = 0
+for (const [u, c] of best) {
+  const n = num(c.setInfo) ?? Infinity
+  if (n <= 1) continue
+  const k = setKey(c.setInfo)
+  const lower = cards.filter(
+    (x) => !x.noCardReason && U(x.franchise) === u && x.year === c.year &&
+      setKey(x.setInfo) === k && (num(x.setInfo) ?? Infinity) < n,
+  )
+  if (lower.length) {
+    fixable++
+    console.log('  ' + u + ': showing ' + c.character + ' #' + n +
+      ' but ' + lower.map((x) => x.character + ' #' + num(x.setInfo)).join(', ') + ' is lower')
+  }
+}
+console.log(fixable === 0 ? '  none — the rule already picks the lowest we hold' : '')
+
+// TCG tab: same question
+console.log()
+console.log('=== TRADING CARD GAMES NOT ON #1 OR #0 ===')
+for (const c of cards.filter((x) => x.categories.includes('tcg'))) {
+  const n = num(c.setInfo)
+  const label = n === null ? 'no number' : '#' + n
+  if (n === null || n > 1) console.log('  ' + label.padEnd(10), c.franchise.padEnd(26), c.character)
+}
