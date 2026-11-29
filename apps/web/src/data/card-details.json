@@ -2624,7 +2624,11 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "6",
+      "cert": "176341391"
+    },
     "sources": [
       {
         "label": "StarWarsCards.net — 1977 Topps Star Wars Series 1 checklist",
@@ -2783,7 +2787,11 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "5",
+      "cert": "120443896"
+    },
     "sources": [
       {
         "label": "Cardboard Connection — 1966 Topps Batman Black Bat checklist",
@@ -2826,7 +2834,11 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "5",
+      "cert": "149267357"
+    },
     "sources": [
       {
         "label": "Cardboard Connection — 1966 Topps Batman Black Bat checklist",
@@ -2864,7 +2876,11 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8",
+      "cert": "16119457"
+    },
     "sources": [
       {
         "label": "Cardboard Connection — 1966 Topps Batman Black Bat checklist",
@@ -2954,7 +2970,11 @@
         "sales": 2
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "7",
+      "cert": "93340100"
+    },
     "sources": [
       {
         "label": "StarWarsCards.net — 1977 Topps Star Wars Series 1 checklist",
@@ -3841,7 +3861,11 @@
         "sales": 2
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8",
+      "cert": "178975106"
+    },
     "sources": [
       {
         "label": "Cardboard Connection — 1980 Topps Empire Strikes Back Series 1 checklist",
@@ -6045,7 +6069,11 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8",
+      "cert": "174305226"
+    },
     "sources": [
       {
         "label": "Wikipedia — Teenage Mutant Ninja Turtles (1987 TV series)",
@@ -7604,7 +7632,11 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8",
+      "cert": "122089877"
+    },
     "sources": [
       {
         "label": "Jeff Allender's House of Checklists — Star Wars Series 1 (Blue), full 66-card checklist plus the eleven stickers and the cards they were cropped from",
