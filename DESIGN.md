@@ -189,6 +189,41 @@ upright, never rotated to fill the frame.
 - Borrow marketplace affordances — badges, urgency, floating product cards.
 - Use lowercase in the mono face.
 
+## Easter eggs
+
+The reference database has one piece of play in it, and it is kept on a short
+lead. Nineteen typed words set off an effect for a second or two: `mario`,
+`007`, `drake`, `joel`, `yugioh`, `pokemon`, `disney`, `dc`, `marvel`,
+`first`, `shiny`, `psa 10`, `sold`, `menko`, `xyzzy`, `tattoo`, `konami`,
+`holy grail` and `joe`. Each rests on something true about the collection —
+Mario's ramp is the overworld because his first card is two years older than
+the game those colours come from; `dc` folds a tile down the middle because
+DC's strangest entry here is a Comic Book Foldee.
+
+Four rules hold them in place.
+
+**They fire on Enter, or on typing with nothing focused.** The gallery
+filters as you type, so Enter has never done anything — which makes it free.
+That matters because seven of these words are among the most common real
+searches on the site, and an animation that fired every time somebody looked
+for Marvel would be a tax rather than a delight. Typing into the search box
+never sets one off.
+
+**Nothing moves layout.** Transform, filter, colour and opacity only — no
+widths, heights or margins. A tile cannot reflow or slide out from under a
+cursor mid-click, and the results underneath stay exactly where they were.
+
+**One at a time, and they clean up after themselves.** An egg is a class on
+`<html>` with a timer; starting a second removes the first's class rather
+than stacking.
+
+**Reduced motion keeps the words and drops the movement.** The toast is the
+part that says anything, so it stays; the fireflies, the iris and every
+animation go.
+
+See `src/lib/eggs.ts` for the trigger table and `src/eggs.css` for the
+effects.
+
 ## Deliberate deviations from external guidelines
 
 Recorded so a later review does not flag them again as defects.

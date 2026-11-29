@@ -1,6 +1,7 @@
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
+  cards,
   cardsInTab,
   cardStatus,
   TAB_LABELS,
@@ -9,11 +10,13 @@ import {
   PRICE_BASIS_LABEL,
   priceValue,
   popValue,
+  isUniverseFirst,
   fold,
   matchesSearch,
   type Tab,
   type CardStatus,
 } from '../lib/cards'
+import { useEasterEggs, type Egg } from '../lib/eggs'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
@@ -27,6 +30,63 @@ const NO_CARD_LABEL: Record<CardStatus, string> = {
   named: 'Photograph still to come',
   unidentified: 'No card identified yet',
   none: 'No card ever released',
+}
+
+/**
+ * Whatever an easter egg needs on the page: a line of text, a swarm of
+ * fireflies, or one card that is not a card.
+ */
+function EggStage({ egg }: { egg: Egg | null }) {
+  if (!egg) return null
+  return (
+    <>
+      {egg.cls === 'egg-joel' && (
+        <div aria-hidden="true">
+          {Array.from({ length: 16 }, (_, i) => (
+            <span
+              key={i}
+              className="egg-firefly"
+              style={
+                {
+                  left: `${6 + ((i * 97) % 88)}%`,
+                  animationDelay: `${(i % 8) * 170}ms`,
+                  '--drift': `${((i % 5) - 2) * 26}px`,
+                } as React.CSSProperties
+              }
+            />
+          ))}
+        </div>
+      )}
+
+      {egg.panel === 'joe' && (
+        <div className="egg-joe-card" role="img" aria-label="Joe Munns, rookie card">
+          <div className="egg-joe-art">
+            <span className="egg-joe-mark">FRC</span>
+            <span className="egg-joe-sub">One of one</span>
+          </div>
+          <div className="egg-joe-info">
+            <div className="franchise">
+              <span>Fictional Rookie Cards</span>
+              <span>2026</span>
+            </div>
+            <h2>Joe Munns</h2>
+            <p>
+              Built this because nobody had written down which card came first. Hong Kong, by way of
+              London. No print run, no grader, no population report.
+            </p>
+            <span className="tile-value">No comparable sale</span>
+          </div>
+        </div>
+      )}
+
+      {egg.say && (
+        <div className="egg-toast" role="status">
+          <span>{egg.say}</span>
+          {egg.link && <Link to={egg.link.to}>{egg.link.label} →</Link>}
+        </div>
+      )}
+    </>
+  )
 }
 
 type SortKey =
@@ -226,6 +286,27 @@ function HomePage() {
     ro.observe(el)
     return () => ro.disconnect()
   }, [])
+
+  /* Easter eggs. Typed with nothing focused, or typed into the search box
+     and entered — see lib/eggs.ts for why Enter rather than the typing. */
+  const egg = useEasterEggs({
+    scrollToCard: (id) => {
+      const el = document.querySelector<HTMLElement>(`a.card-tile[href$="/cards/${id}"]`)
+      if (!el) return
+      el.scrollIntoView({ block: 'center', behavior: 'smooth' })
+      el.classList.add('egg-found')
+      setTimeout(() => el.classList.remove('egg-found'), 1800)
+    },
+    setSort: (next) => update({ sort: next as SortKey }),
+    dearestCardId: () =>
+      cards.reduce<{ id: string | null; v: number }>(
+        (best, c) => {
+          const v = priceValue(c) ?? -1
+          return v > best.v ? { id: c.id, v } : best
+        },
+        { id: null, v: -1 },
+      ).id,
+  })
 
   const inTab = useMemo(() => cardsInTab(tab), [tab])
 
@@ -541,6 +622,8 @@ function HomePage() {
         </div>
       )}
 
+      <EggStage egg={egg} />
+
       {/* With no matches the grid would still draw its top and bottom rules,
           stacking two stray hairlines under the empty state. */}
       <div
@@ -551,7 +634,14 @@ function HomePage() {
         {filtered.map((card) => {
           const display = getCardDisplay(card, tab)
           return (
-            <Link key={card.id} to="/cards/$cardId" params={{ cardId: card.id }} className="card-tile">
+            <Link
+              key={card.id}
+              to="/cards/$cardId"
+              params={{ cardId: card.id }}
+              className="card-tile"
+              /* Only read by the "first" easter egg, which stamps them. */
+              data-first={isUniverseFirst(card) ? '' : undefined}
+            >
               <div className="tile-thumb">
                 {/* The gallery draws these at about 300px wide, so it loads the
                     480px thumbnail rather than the 800px original — a third of

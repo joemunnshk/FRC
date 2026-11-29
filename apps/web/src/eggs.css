@@ -1,0 +1,522 @@
+/* Easter eggs.
+ *
+ * Type one into the search box and press Enter, or type it anywhere on the
+ * page with nothing focused. See lib/eggs.ts for why Enter and not the
+ * typing itself: most of these words are real searches.
+ *
+ * Every effect here is a class on <html>, lasts a second or two, and touches
+ * nothing the reader was doing. None of them move layout — no widths, no
+ * heights, no margins — so the grid underneath cannot reflow and a tile
+ * cannot slide out from under a cursor mid-click. Transform, filter, colour
+ * and opacity only.
+ *
+ * The whole file is dropped to nothing but its text under
+ * prefers-reduced-motion, at the end.
+ */
+
+/* The toast. One line, bottom centre, out of the way of everything. */
+.egg-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translateX(-50%);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  max-width: min(92vw, 42rem);
+  padding: 0.7rem 1.1rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+  animation: egg-toast-in 220ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.egg-toast a {
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+@keyframes egg-toast-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 0.6rem);
+  }
+}
+
+/* Where an egg scrolls to a card, the card says so for a moment. */
+.card-tile.egg-found {
+  animation: egg-found 1.6s ease-out;
+}
+
+@keyframes egg-found {
+  0%,
+  100% {
+    box-shadow: 0 0 0 1px var(--border);
+  }
+  15%,
+  70% {
+    box-shadow: 0 0 0 2px var(--accent);
+  }
+}
+
+/* mario — the ramp under the masthead becomes the overworld.
+   His universe's first card is a 1983 menko, two years older than the game
+   these colours come from. */
+.egg-mario .site-header::after {
+  background: linear-gradient(
+    90deg,
+    #5c94fc 0%,
+    #5c94fc 34%,
+    #e45c10 34%,
+    #e45c10 50%,
+    #00a800 50%,
+    #00a800 66%,
+    #fcd800 66%,
+    #fcd800 82%,
+    #5c94fc 82%
+  );
+  height: 8px;
+  transition: height 200ms var(--ease);
+}
+
+/* 007 — the gun barrel closes and opens once. */
+.egg-bond::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 46%, transparent 0 18%, #000 18.6%);
+  animation: egg-iris 2.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes egg-iris {
+  0% {
+    opacity: 1;
+    transform: scale(0.12);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(7);
+  }
+}
+
+/* drake — everything tilts, and catches itself. */
+.egg-drake .card-tile {
+  animation: egg-tilt 2s cubic-bezier(0.3, 1.4, 0.4, 1);
+}
+
+@keyframes egg-tilt {
+  0% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(3deg) translateY(5px);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+/* joel — fireflies. Amber is already the accent, so this costs no new colour.
+   The dots are real elements, spawned by the stage; this only moves them. */
+.egg-firefly {
+  position: fixed;
+  bottom: -10px;
+  z-index: 54;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px 3px rgba(247, 183, 13, 0.55);
+  pointer-events: none;
+  animation: egg-drift 3.2s ease-in forwards;
+}
+
+@keyframes egg-drift {
+  0% {
+    opacity: 0;
+    transform: translateY(0) translateX(0);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-80vh) translateX(var(--drift, 30px));
+  }
+}
+
+.egg-joel .card-grid,
+.egg-joel .checklist {
+  filter: brightness(0.55);
+  transition: filter 500ms var(--ease);
+}
+
+/* yugioh — the grid deals itself. Nine steps, so a long grid does not take
+   all day; after that every tile lands together. */
+.egg-duel .card-tile {
+  animation: egg-deal 700ms cubic-bezier(0.2, 0.9, 0.3, 1) backwards;
+}
+
+.egg-duel .card-tile:nth-child(9n + 1) { animation-delay: 0ms; }
+.egg-duel .card-tile:nth-child(9n + 2) { animation-delay: 60ms; }
+.egg-duel .card-tile:nth-child(9n + 3) { animation-delay: 120ms; }
+.egg-duel .card-tile:nth-child(9n + 4) { animation-delay: 180ms; }
+.egg-duel .card-tile:nth-child(9n + 5) { animation-delay: 240ms; }
+.egg-duel .card-tile:nth-child(9n + 6) { animation-delay: 300ms; }
+.egg-duel .card-tile:nth-child(9n + 7) { animation-delay: 360ms; }
+.egg-duel .card-tile:nth-child(9n + 8) { animation-delay: 420ms; }
+.egg-duel .card-tile:nth-child(9n) { animation-delay: 480ms; }
+
+@keyframes egg-deal {
+  from {
+    transform: rotateY(90deg);
+    opacity: 0.2;
+  }
+}
+
+/* pokemon — nothing but the toast and a scroll. The joke is the sentence. */
+
+/* disney — the collection drains to 1931 and comes back.
+   Mickey's W.D. & H.O. Wills card is the oldest thing here, and it is a
+   black and white photograph. */
+.egg-disney .card-grid img {
+  animation: egg-ink 2.8s ease-in-out;
+}
+
+@keyframes egg-ink {
+  0%,
+  100% {
+    filter: none;
+  }
+  25%,
+  55% {
+    filter: grayscale(1) sepia(0.35) contrast(1.1);
+  }
+}
+
+/* dc — a Comic Book Foldee folds down the middle. */
+.egg-dc .card-tile .tile-thumb img {
+  animation: egg-fold 2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes egg-fold {
+  0%,
+  100% {
+    transform: perspective(600px) rotateX(0deg);
+  }
+  40% {
+    transform: perspective(600px) rotateX(78deg);
+  }
+}
+
+/* marvel — 1966 Donruss were printed about this cheaply. */
+.egg-marvel .tile-thumb::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.55) 34%, transparent 36%);
+  background-size: 5px 5px;
+  mix-blend-mode: multiply;
+  animation: egg-fade 2.4s ease-in-out;
+}
+
+@keyframes egg-fade {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  20%,
+  70% {
+    opacity: 1;
+  }
+}
+
+/* first — every card that is the first of its universe says so. */
+.egg-first .card-tile[data-first] .tile-thumb::before {
+  content: '1ST';
+  position: absolute;
+  top: 0.55rem;
+  left: 0.55rem;
+  z-index: 3;
+  padding: 0.2rem 0.45rem;
+  background: var(--accent);
+  color: #101010;
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  border-radius: 3px;
+  animation: egg-stamp 2.8s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+@keyframes egg-stamp {
+  0% {
+    opacity: 0;
+    transform: scale(2.4) rotate(-12deg);
+  }
+  18% {
+    opacity: 1;
+    transform: scale(1) rotate(-6deg);
+  }
+  85% {
+    opacity: 1;
+    transform: scale(1) rotate(-6deg);
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* shiny — the collection is full of prism Carddass. This finds them. */
+.egg-shiny .tile-thumb::after,
+.egg-slab .tile-thumb::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  animation: egg-sweep 1.6s ease-in-out;
+}
+
+.egg-shiny .tile-thumb::after {
+  background: linear-gradient(
+    115deg,
+    transparent 38%,
+    rgba(255, 0, 128, 0.5) 45%,
+    rgba(255, 220, 0, 0.5) 50%,
+    rgba(0, 220, 255, 0.5) 55%,
+    transparent 62%
+  );
+  background-size: 300% 100%;
+}
+
+/* psa 10 — light across a slab. */
+.egg-slab .tile-thumb::after {
+  background: linear-gradient(
+    115deg,
+    transparent 42%,
+    rgba(255, 255, 255, 0.65) 50%,
+    transparent 58%
+  );
+  background-size: 300% 100%;
+}
+
+@keyframes egg-sweep {
+  from {
+    background-position: 160% 0;
+  }
+  to {
+    background-position: -160% 0;
+  }
+}
+
+/* sold — every figure here is a sold listing, and for two seconds it behaves
+   like one. */
+.egg-sold .tile-value,
+.egg-sold .col-value {
+  animation: egg-ticker 2.2s steps(9);
+}
+
+@keyframes egg-ticker {
+  0%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  20% {
+    opacity: 0.45;
+    transform: translateY(-2px);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(2px);
+  }
+  60% {
+    opacity: 0.45;
+    transform: translateY(-2px);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(1px);
+  }
+}
+
+/* menko — the floor game you won by flipping the other player's card.
+   One tile slams, its neighbour goes over. */
+.egg-menko .card-tile:nth-child(3n + 1) {
+  animation: egg-slam 900ms cubic-bezier(0.3, 1.5, 0.4, 1);
+}
+
+.egg-menko .card-tile:nth-child(3n + 2) .tile-thumb img {
+  animation: egg-flipover 900ms 160ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes egg-slam {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  35% {
+    transform: translateY(-14px) scale(1.04);
+  }
+  55% {
+    transform: translateY(0) scale(0.97);
+  }
+}
+
+@keyframes egg-flipover {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(180deg) scale(0.9);
+  }
+}
+
+/* xyzzy — face down, until any key. The oldest joke in computing. */
+.egg-xyzzy .tile-thumb img,
+.egg-xyzzy .no-card-art {
+  opacity: 0;
+}
+
+.egg-xyzzy .tile-thumb {
+  background:
+    repeating-linear-gradient(
+      45deg,
+      rgba(247, 183, 13, 0.14) 0 6px,
+      transparent 6px 12px
+    ),
+    var(--bg-subtle);
+  transition: background 300ms var(--ease);
+}
+
+/* konami — only the sort, and the line. */
+
+/* joe — the one card in the collection that is not a card. */
+.egg-joe-card {
+  position: fixed;
+  z-index: 60;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(86vw, 300px);
+  background: var(--bg-page);
+  box-shadow: 0 0 0 1px var(--accent), 0 30px 80px rgba(0, 0, 0, 0.85);
+  animation: egg-joe-in 420ms cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+@keyframes egg-joe-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -46%) scale(0.92) rotate(-2deg);
+  }
+}
+
+.egg-joe-art {
+  aspect-ratio: 5 / 7;
+  display: grid;
+  place-content: center;
+  gap: 0.5rem;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(247, 183, 13, 0.1), transparent 70%);
+  border-bottom: 1px solid var(--border);
+}
+
+.egg-joe-art .egg-joe-mark {
+  font-family: var(--display);
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.egg-joe-art .egg-joe-sub {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.egg-joe-info {
+  padding: 0 1.25rem 1.25rem;
+}
+
+.egg-joe-info .franchise {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 0.5rem;
+}
+
+.egg-joe-info h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+
+.egg-joe-info p {
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  margin-bottom: 0.7rem;
+}
+
+.egg-joe-info .tile-value {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--value);
+}
+
+/* Anyone who has asked for less movement gets the words and none of the
+   motion. The toast still appears; it is the part that says anything. */
+@media (prefers-reduced-motion: reduce) {
+  .egg-mario .site-header::after,
+  .egg-bond::before,
+  .egg-drake .card-tile,
+  .egg-duel .card-tile,
+  .egg-disney .card-grid img,
+  .egg-dc .card-tile .tile-thumb img,
+  .egg-marvel .tile-thumb::after,
+  .egg-shiny .tile-thumb::after,
+  .egg-slab .tile-thumb::after,
+  .egg-sold .tile-value,
+  .egg-sold .col-value,
+  .egg-menko .card-tile:nth-child(3n + 1),
+  .egg-menko .card-tile:nth-child(3n + 2) .tile-thumb img,
+  .egg-first .card-tile[data-first] .tile-thumb::before,
+  .egg-joe-card,
+  .egg-toast,
+  .card-tile.egg-found {
+    animation: none;
+  }
+
+  .egg-bond::before,
+  .egg-firefly {
+    display: none;
+  }
+
+  .egg-joel .card-grid,
+  .egg-joel .checklist {
+    filter: none;
+  }
+}
