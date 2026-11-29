@@ -146,11 +146,96 @@ function priceFigure(card: Card): number | null {
   return numbers.reduce((total, n) => total + n, 0) / numbers.length
 }
 
+/**
+ * The number printed on the card, where the set prints one.
+ *
+ * Only used to order cards inside a single year. Set lines are written for a
+ * reader, so the number appears in a dozen shapes — "#1 of 66", "No. 1",
+ * "#010/252", "OP01-001". This reads the first plain "#n" or "No. n" and
+ * gives up on anything else, which is the right answer: an unparsed number
+ * sorts after the parsed ones rather than guessing.
+ */
+function printedNumber(setInfo: string): number | null {
+  const match = setInfo.match(/#\s*(\d{1,3})\b/) ?? setInfo.match(/\bNo\.?\s*(\d{1,3})\b/i)
+  return match ? Number(match[1]) : null
+}
+
+/**
+ * The first card of each universe — what the Universe Firsts tab shows.
+ *
+ * Derived from the collection rather than tagged on each card, so it cannot
+ * drift: add an older Marvel card and Marvel's entry changes by itself.
+ *
+ * The rule is the one the rest of the collection uses. Earliest year wins.
+ * Inside one year the lower printed number wins, because a set that shipped
+ * in a single day has no card that came first by date — which is how Star
+ * Wars resolves to Luke at #1 of the 1977 Topps set rather than Chewbacca at
+ * #44 of it. Characters with no card ever released are not eligible: a
+ * universe is represented by a card or not at all.
+ */
+export const universeFirsts: Card[] = (() => {
+  const best = new Map<string, Card>()
+  for (const card of cards) {
+    if (card.noCardReason) continue
+    const universe = getUniverse(card.franchise)
+    const held = best.get(universe)
+    if (!held) {
+      best.set(universe, card)
+      continue
+    }
+    if (card.year !== held.year) {
+      if (card.year < held.year) best.set(universe, card)
+      continue
+    }
+    const a = printedNumber(card.setInfo) ?? Infinity
+    const b = printedNumber(held.setInfo) ?? Infinity
+    if (a < b) best.set(universe, card)
+  }
+  return [...best.values()]
+})()
+
+const UNIVERSE_FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
+
+/** The cards a tab shows. Only `universe` is computed rather than tagged. */
+export function cardsInTab(tab: Tab): Card[] {
+  if (tab === 'universe') return universeFirsts
+  return cards.filter((c) => c.categories.includes(tab))
+}
+
+/** Whether this card is the first of its universe, for the card's own page. */
+export function isUniverseFirst(card: Card): boolean {
+  return UNIVERSE_FIRST_IDS.has(card.id)
+}
+
 /** Parsed once: the sort runs over 320 entries on every keystroke. */
 const PRICE_FIGURES = new Map(cards.map((c) => [c.id, priceFigure(c)]))
 
 export function priceValue(card: Card): number | null {
   return PRICE_FIGURES.get(card.id) ?? null
+}
+
+/**
+ * The three lists the gallery offers.
+ *
+ * Note that a tab is not the same thing as a card's `categories`. Two of them
+ * map straight onto a stored category, but `universe` is derived from the
+ * whole collection rather than tagged on each card — see `universeFirsts`.
+ * The stored `media` category stays what it always was: a note that this
+ * franchise appears on the highest-grossing list, which is what gives the
+ * entry a revenue figure at all.
+ */
+export type Tab = 'icons' | 'universe' | 'tcg'
+
+export const TAB_LABELS: Record<Tab, string> = {
+  icons: 'Icons',
+  universe: 'Universe Firsts',
+  tcg: 'Trading Card Games',
+}
+
+export const TAB_LABELS_SHORT: Record<Tab, string> = {
+  icons: 'Icons',
+  universe: 'Firsts',
+  tcg: 'Card Games',
 }
 
 export const CATEGORY_LABELS: Record<Category, string> = {

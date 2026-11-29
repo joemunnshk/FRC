@@ -1,13 +1,13 @@
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
-  cards,
-  CATEGORY_LABELS,
-  CATEGORY_LABELS_SHORT,
+  cardsInTab,
+  TAB_LABELS,
+  TAB_LABELS_SHORT,
   compareChronologically,
   PRICE_BASIS_LABEL,
   priceValue,
-  type Category,
+  type Tab,
 } from '../lib/cards'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
@@ -16,16 +16,16 @@ import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
 type SortKey = 'oldest' | 'newest' | 'revenue' | 'name' | 'price-high' | 'price-low'
 type View = 'gallery' | 'checklist'
 
-const CATEGORIES: Category[] = ['icons', 'media', 'tcg']
+const TABS: Tab[] = ['icons', 'universe', 'tcg']
 const SORT_KEYS: SortKey[] = ['oldest', 'newest', 'revenue', 'name', 'price-high', 'price-low']
 const VIEWS: View[] = ['gallery', 'checklist']
 
-/** The tab the site opens on. Must be a member of CATEGORIES. */
-const DEFAULT_TAB: Category = 'icons'
+/** The tab the site opens on. Must be a member of TABS. */
+const DEFAULT_TAB: Tab = 'icons'
 
-/** Only the media list is ranked by revenue; the other tabs read best chronologically. */
-const DEFAULT_SORT: Record<Category, SortKey> = {
-  media: 'revenue',
+/** Every list reads best in the order it happened. */
+const DEFAULT_SORT: Record<Tab, SortKey> = {
+  universe: 'oldest',
   tcg: 'oldest',
   icons: 'oldest',
 }
@@ -42,7 +42,7 @@ const DEFAULT_SORT: Record<Category, SortKey> = {
  * Defaults are never written to the query string, so the bare URL stays bare.
  */
 type GallerySearch = {
-  tab?: Category
+  tab?: Tab
   q?: string
   universe?: string
   sort?: SortKey
@@ -75,7 +75,7 @@ function withoutDefaults(s: GallerySearch): GallerySearch {
 export const Route = createFileRoute('/')({
   validateSearch: (search: Record<string, unknown>): GallerySearch =>
     withoutDefaults({
-      tab: oneOf(search.tab, CATEGORIES),
+      tab: oneOf(search.tab, TABS),
       // Longer than the longest set name in the database.
       q: typeof search.q === 'string' ? search.q.slice(0, 100) : undefined,
       universe: typeof search.universe === 'string' ? search.universe : undefined,
@@ -96,7 +96,7 @@ function HomePage() {
    * raw query string, so `?tab=nonsense` would otherwise leave the gallery
    * with no list selected, no sort, and nothing in it.
    */
-  const tab = oneOf(params.tab, CATEGORIES) ?? DEFAULT_TAB
+  const tab = oneOf(params.tab, TABS) ?? DEFAULT_TAB
   const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
   const view = oneOf(params.view, VIEWS) ?? 'gallery'
   const urlQuery = typeof params.q === 'string' ? params.q.slice(0, 100) : ''
@@ -156,7 +156,7 @@ function HomePage() {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [])
 
-  const inTab = useMemo(() => cards.filter((c) => c.categories.includes(tab)), [tab])
+  const inTab = useMemo(() => cardsInTab(tab), [tab])
 
   /**
    * How many cards sit behind each filter. These are three constants over a
@@ -166,9 +166,7 @@ function HomePage() {
    */
   const tabCounts = useMemo(
     () =>
-      Object.fromEntries(
-        CATEGORIES.map((c) => [c, cards.filter((x) => x.categories.includes(c)).length]),
-      ) as Record<Category, number>,
+      Object.fromEntries(TABS.map((t) => [t, cardsInTab(t).length])) as Record<Tab, number>,
     [],
   )
 
@@ -234,7 +232,7 @@ function HomePage() {
     })
   }, [inTab, search, universe, sort])
 
-  function switchTab(next: Category) {
+  function switchTab(next: Tab) {
     // A deliberate press, so it goes on the history stack and back undoes it.
     update({ tab: next, universe: undefined, sort: DEFAULT_SORT[next] })
     // Switching list changes what is under the toolbar, so go back to the top.
@@ -259,7 +257,7 @@ function HomePage() {
             promises did nothing. They are three filter buttons, so they are
             marked as three filter buttons, matching the view toggle below. */}
         <div className="tabs" role="group" aria-label="Card lists">
-          {CATEGORIES.map((c) => (
+          {TABS.map((c) => (
             <button
               key={c}
               type="button"
@@ -267,8 +265,8 @@ function HomePage() {
               className={`tab${tab === c ? ' active' : ''}`}
               onClick={() => switchTab(c)}
             >
-              <span className="tab-label-full">{CATEGORY_LABELS[c]}</span>
-              <span className="tab-label-short">{CATEGORY_LABELS_SHORT[c]}</span>
+              <span className="tab-label-full">{TAB_LABELS[c]}</span>
+              <span className="tab-label-short">{TAB_LABELS_SHORT[c]}</span>
               <span className="tab-count">{tabCounts[c]}</span>
             </button>
           ))}
@@ -367,7 +365,7 @@ function HomePage() {
       {/* The gallery's own heading. Hidden, because the masthead above already
           says it in type — but a screen reader and a search engine both need
           one h1 per page, and on this page the collection is the subject. */}
-      <h1 className="sr-only">Fictional Rookie Cards, {CATEGORY_LABELS[tab]}</h1>
+      <h1 className="sr-only">Fictional Rookie Cards, {TAB_LABELS[tab]}</h1>
       {/* The caption that sat here restated the masthead tagline almost word
           for word, and the two together pushed the first card to 68% down a
           phone screen. The tab a reader just pressed says which list they are
@@ -395,7 +393,9 @@ function HomePage() {
                 <th className="col-year">Year</th>
                 <th>Character</th>
                 <th>Universe</th>
-                {tab === 'media' && <th className="col-rev">Revenue</th>}
+                {/* Revenue belongs to a ranked media franchise, and only some
+                    universes have one, so the column would be mostly dashes.
+                    The figure is still on the card's own page. */}
                 <th>Set</th>
                 {/* The column a collector scans for. The gallery shows it on
                     every tile; leaving it out of the checklist made the denser
@@ -417,11 +417,6 @@ function HomePage() {
                       </Link>
                     </td>
                     <td className="col-franchise">{getUniverse(card.franchise)}</td>
-                    {tab === 'media' && (
-                      <td className="col-rev">
-                        {card.revenueBillions === null ? '—' : `$${card.revenueBillions}B`}
-                      </td>
-                    )}
                     {/* An identifier, not prose — see the card page. */}
                     <td className="col-set" translate="no">
                       {card.setInfo}

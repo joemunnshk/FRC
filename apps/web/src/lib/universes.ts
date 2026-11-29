@@ -17,11 +17,17 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'X-Men': 'Marvel',
   'Avengers': 'Marvel',
   'Fantastic Four': 'Marvel',
+  'Venom': 'Marvel',
 
   // DC — Superman is ranked twice on the media list, as himself and as the DCEU.
   'Batman': 'DC',
   'Superman': 'DC',
   'DC Extended Universe': 'DC',
+  'Wonder Woman': 'DC',
+  'Aquaman': 'DC',
+  'The Flash': 'DC',
+  'Green Lantern': 'DC',
+  'Metal Men': 'DC',
 
   // Walt Disney Animation and Pixar, the Princess line and the Lorcana cards.
   'Disney Princess': 'Disney',
@@ -33,6 +39,10 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'Disney Lorcana': 'Disney',
   'Toy Story': 'Disney',
   'Cars': 'Disney',
+  'Monsters, Inc.': 'Disney',
+  'Finding Nemo': 'Disney',
+  'The Incredibles': 'Disney',
+  'Pirates of the Caribbean': 'Disney',
 
   // Nintendo, including Pokémon — owned by The Pokémon Company rather than
   // Nintendo alone, but nobody browsing for Pikachu looks anywhere else.
@@ -42,6 +52,7 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'Pokémon': 'Nintendo',
   'Kirby': 'Nintendo',
   'Metroid': 'Nintendo',
+  'Animal Crossing': 'Nintendo',
 
   'Wizarding World': 'Harry Potter',
 

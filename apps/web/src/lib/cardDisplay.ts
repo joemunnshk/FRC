@@ -1,4 +1,4 @@
-import type { Category } from './cards'
+import type { Tab } from './cards'
 import { getUniverse } from './universes'
 
 interface CardLike {
@@ -12,15 +12,16 @@ interface CardLike {
  * Kitty, Garfield, Godzilla) repeat the name across both lines — that
  * repetition is intentional, so the grid stays visually consistent.
  *
- * Icons is a shelf of characters, so its label is the universe. The other two
- * tabs label the exact franchise instead: on Media the revenue figure beside it
- * belongs to that ranked franchise rather than the wider universe, and on TCG
- * the product name is the whole point — badging both Darth Vader entries "Star
- * Wars" would hide that one is the 1995 CCG and the other 2024's Unlimited.
+ * Icons is a shelf of characters and Universe Firsts is a shelf of universes,
+ * so both label the universe. TCG labels the exact franchise instead, because
+ * there the product name is the whole point — badging both Darth Vader entries
+ * "Star Wars" would hide that one is the 1995 CCG and the other 2024's
+ * Unlimited.
  */
-export function getCardDisplay(card: CardLike, tab?: Category): { title: string; badge: string } {
+export function getCardDisplay(card: CardLike, tab?: Tab): { title: string; badge: string } {
   return {
     title: card.character.trim(),
-    badge: tab === 'icons' ? getUniverse(card.franchise) : card.franchise.trim(),
+    badge:
+      tab === 'icons' || tab === 'universe' ? getUniverse(card.franchise) : card.franchise.trim(),
   }
 }
