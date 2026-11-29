@@ -37,7 +37,7 @@ function describe(c) {
 }
 
 function head(c) {
-  const title = `${c.character} (${c.year}) — Fictional Rookie Cards`
+  const title = `${c.character} (${c.year}) | Fictional Rookie Cards`
   const desc = describe(c)
   // Trailing slash: GitHub Pages serves cards/<id>/index.html and 301s the
   // slashless form to it. The canonical has to name the URL that answers 200,
@@ -91,10 +91,15 @@ for (const c of cards) {
 
 // The home page gets the same treatment, and a sitemap so the card pages are
 // discoverable rather than merely reachable.
+// Counted from the data at build time rather than typed in. It had been a
+// hard-coded 245 for long enough that it shipped 75 short. This counts the
+// entries that actually name a card, so the characters indexed with no card
+// ever released are excluded from the claim.
+const indexed = cards.filter((c) => !c.noCardReason).length
 const homeDesc =
-  'The first trading card ever printed for 245 fictional characters — dated, sourced, priced from sold listings, and shown as it was printed.'
+  `The first trading card ever printed for ${indexed} fictional characters. Dated, sourced, priced from sold listings, and shown as it was printed.`
 const homeHead = [
-  `<title>Fictional Rookie Cards — the first card for every character</title>`,
+  `<title>Fictional Rookie Cards | The first card for every character</title>`,
   `<meta name="description" content="${esc(homeDesc)}" />`,
   `<link rel="canonical" href="${SITE}/" />`,
   `<meta property="og:type" content="website" />`,
@@ -119,7 +124,7 @@ writeFileSync(join(dist, '404.html'), home)
 const methodDesc =
   'How Fictional Rookie Cards decides what counts as a first card, where the prices come from, and what it is still unsure about.'
 const methodHead = [
-  `<title>How this was built — Fictional Rookie Cards</title>`,
+  `<title>How this was built | Fictional Rookie Cards</title>`,
   `<meta name="description" content="${esc(methodDesc)}" />`,
   `<link rel="canonical" href="${SITE}/method/" />`,
   `<meta property="og:type" content="article" />`,

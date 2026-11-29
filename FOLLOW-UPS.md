@@ -118,7 +118,6 @@ surviving the back button are all from the Step 1 critique and audit. They are
 larger than design follow-ups and are tracked in that findings list rather than
 here.
 
-One of them is worth repeating because it is live and wrong:
-`apps/web/scripts/prerender.mjs:95` ships
-`"The first trading card ever printed for 245 fictional characters"` as the
-meta description on every page. It is **320**.
+The wrong meta-description count that used to sit here is **fixed**. The home
+page no longer carries a typed-in number: `prerender.mjs` counts the entries
+that name a card (`!c.noCardReason`) at build time, which is 311 today.
