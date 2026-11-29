@@ -332,10 +332,18 @@ p {
   color: var(--bg-page);
 }
 
+/* How much sits behind each tab is the main discovery cue in the toolbar, and
+   it was the least legible text on the page: 0.65rem at opacity 0.55 measured
+   2.4:1 inactive and 4.2:1 active, both under AA. Size up over the 11px floor
+   and drop the opacity — the colour tokens already pass on their own. */
 .tab-count {
-  font-size: 0.65rem;
-  opacity: 0.55;
+  font-size: 0.78rem;
+  color: var(--ink-faint);
   font-variant-numeric: tabular-nums;
+}
+
+.tab.active .tab-count {
+  color: var(--bg-page);
 }
 
 /* Controls */
