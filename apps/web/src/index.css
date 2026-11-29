@@ -448,6 +448,9 @@ p {
 
 .result-count {
   margin-left: auto;
+  /* Reserved so appearing and disappearing never reflows the control row. */
+  min-width: 14ch;
+  text-align: right;
   font-family: var(--mono);
   font-size: 0.7rem;
   letter-spacing: 0.06em;

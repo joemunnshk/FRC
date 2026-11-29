@@ -80,7 +80,9 @@ function RootLayout() {
         <Link to="/method" className="foot-link">
           How this was built
         </Link>
-        <span>{cards.length} indexed</span>
+        {/* The one collection total. The toolbar used to print a second,
+            different number under the same word. */}
+        <span>{cards.length} cards in all</span>
       </footer>
     </>
   )

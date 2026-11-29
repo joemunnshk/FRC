@@ -179,11 +179,18 @@ function HomePage() {
             </button>
           </div>
 
-          <div className="result-count">
-            {filtered.length === inTab.length
-              ? `${inTab.length} indexed`
-              : `Showing ${filtered.length} of ${inTab.length}`}
-          </div>
+          {/* Three counts used to sit on screen at once: this one, the active
+              tab's own count two rows above, and the footer total — two of
+              them labelled "indexed" and showing different numbers. The tab
+              pill already says how big the list is, so this line now appears
+              only when a filter has actually narrowed it, and says so. It is
+              also width-reserved, because it used to be wider than the idle
+              text and shunted the whole grid down on the first keystroke. */}
+          {filtered.length !== inTab.length && (
+            <div className="result-count" role="status">
+              Showing {filtered.length} of {inTab.length}
+            </div>
+          )}
         </div>
       </div>
 
