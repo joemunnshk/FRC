@@ -227,6 +227,22 @@ main:focus {
   font-variant-numeric: tabular-nums;
 }
 
+/* The decade rule inside the gallery: a full-bleed row the grid cannot
+   squeeze, so the catalogue reads as a catalogue rather than a wall. */
+.card-grid .decade-rule {
+  grid-column: 1 / -1;
+  padding: 1.6rem 0.9rem 0.7rem;
+  background: var(--bg-page);
+  /* The grid draws hairlines with 1px gaps over a lighter backdrop; without
+     this the rule would sit in a gap and look like a missing tile. */
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+.card-grid .decade-rule .year {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
 /* Header */
 
 .site-header {

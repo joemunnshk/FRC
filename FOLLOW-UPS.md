@@ -63,7 +63,7 @@ feels, so it deserves looking at before it is kept.
 
 ---
 
-## 3. A 289-item chronological wall with no chronological wayfinding
+## 3. ~~A 289-item chronological wall with no chronological wayfinding~~ — DONE
 
 **Where:** `apps/web/src/routes/index.tsx` — the gallery grid; the device
 already exists as `.year-line` in `apps/web/src/index.css`.
@@ -78,9 +78,11 @@ followed by a hairline running to the edge — is described in `DESIGN.md` as
 "the catalogue device the whole design hangs off". It is used on the detail
 page and **not** in the gallery, which is where it would do the most work.
 
-**What the fix is:** under the chronological sorts only, insert `.year-line` as
-a full-bleed `grid-column: 1 / -1` row whenever the decade changes. Zero new
-design language.
+**Done**, as described: under the chronological sorts only, `.year-line` is
+inserted as a full-bleed `grid-column: 1 / -1` row whenever the decade turns.
+Ten rules from the 1930s to the 2020s, and none at all under the name and
+price sorts, where a rule saying "1930s" would be a lie. Zero new design
+language.
 
 ---
 

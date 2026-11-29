@@ -1,5 +1,5 @@
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import {
   cardsInTab,
   TAB_LABELS,
@@ -502,10 +502,34 @@ function HomePage() {
           view === 'checklist' || filtered.length === 0 ? 'card-grid is-hidden' : 'card-grid'
         }
       >
-        {filtered.map((card) => {
+        {filtered.map((card, i) => {
           const display = getCardDisplay(card, tab)
+          /**
+           * A decade rule, every time the decade turns.
+           *
+           * The Icons list is 290 cards and 61,000 pixels tall, and the only
+           * date on a tile is 10px of mono inside it. Scrolling it was
+           * falling through time with nothing to hold. DESIGN.md calls the
+           * year line "the catalogue device the whole design hangs off" and
+           * it was used everywhere except the one place with 61,000 pixels to
+           * organise.
+           *
+           * Only under the chronological sorts: under name or price the
+           * decades are not in order, so a rule saying 1930s would be a lie.
+           */
+          const decade = Math.floor(card.year / 10) * 10
+          const previous = filtered[i - 1]
+          const chronological = sort === 'oldest' || sort === 'newest'
+          const startsDecade =
+            chronological && (!previous || Math.floor(previous.year / 10) * 10 !== decade)
           return (
-            <Link key={card.id} to="/cards/$cardId" params={{ cardId: card.id }} className="card-tile">
+            <Fragment key={card.id}>
+              {startsDecade && (
+                <div className="year-line decade-rule" aria-hidden="true">
+                  <span className="year tabular">{decade}s</span>
+                </div>
+              )}
+            <Link to="/cards/$cardId" params={{ cardId: card.id }} className="card-tile">
               <div className="tile-thumb">
                 {/* The gallery draws these at about 300px wide, so it loads the
                     480px thumbnail rather than the 800px original — a third of
@@ -568,6 +592,7 @@ function HomePage() {
                 </div>
               </div>
             </Link>
+            </Fragment>
           )
         })}
       </div>
