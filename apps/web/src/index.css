@@ -94,6 +94,12 @@ body {
    makes no scroll container, so the sticky toolbar still sticks. */
 html {
   overflow-x: clip;
+  /* iOS Safari inflates text it decides is too small for the viewport, which
+     widens everything measured in characters — pill labels, table columns —
+     on an iPhone and on no emulator. The site sets its own sizes and a
+     reader's own zoom still works; this only turns off the guessing. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 .site-header,
@@ -1126,14 +1132,20 @@ main:focus {
      that turned three tabs into three stacked rows, and together with the
      search box and both dropdowns the controls filled the whole first screen
      before a single card appeared. One scrolling row instead. */
+  /* The three pills wrap rather than scroll.
+     A scrolling row looks like a cut-off row: "TCGs 20" sat half off the
+     screen edge and read as a layout fault, not an invitation to swipe. Two
+     short rows cost about 40px and show all three lists at once. The padding
+     below is tightened so they usually fit on one row anyway. */
   .tabs {
-    gap: 0.5rem;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    padding: 0.85rem 1.25rem 0;
-    /* let the row run to the screen edge, so it reads as scrollable */
-    scroll-padding-left: 1.25rem;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding: 0.85rem 1.1rem 0;
+  }
+
+  .tab {
+    padding: 0.5rem 0.75rem;
   }
 
   .tabs::-webkit-scrollbar {
@@ -1425,9 +1437,18 @@ main:focus {
     padding: 1.5rem 1.25rem 4rem;
   }
 
-  .checklist .col-set {
+  /* Year, character and value are what a phone has room for. Universe and
+     set are both long free text, and keeping them meant the table ran off
+     the screen with the price — the column a collector actually scans for —
+     furthest off it. Both are on the card's own page. */
+  .checklist .col-franchise,
+  .checklist th:nth-child(3),
+  .checklist .col-set,
+  .checklist th:nth-child(4) {
     display: none;
   }
+
+
 }
 
 /* Prev / next pager on a card's own page */
@@ -2012,5 +2033,48 @@ main:focus {
 
   .detail-page {
     padding: 1.1rem 1.25rem 4.5rem;
+  }
+}
+
+/* Phone checklist, last in the file for the same reason the page padding is.
+
+   .checklist and .col-value declare their sizes several hundred lines below
+   the media query that used to hold these rules, and a media query adds no
+   specificity — so the overrides lost and the table kept pushing the price
+   column off the screen. This is the third time that shape of bug has turned
+   up in this stylesheet; rules that must win now live at the end. */
+@media (max-width: 640px) {
+  .checklist {
+    font-size: 0.88rem;
+  }
+
+  /* 1rem each side of three columns is 96px of a 393px screen. */
+  .checklist th,
+  .checklist td {
+    padding: 0.6rem 0.5rem;
+  }
+
+  /* The character may wrap; the price may not — a range broken over two lines
+     reads as two prices. */
+  .checklist td:nth-child(2) {
+    white-space: normal;
+  }
+
+  .checklist .col-value {
+    font-size: 0.76rem;
+  }
+
+  /* The widest rows are not the longest names, they are the ones carrying a
+     basis chip beside the range: "GRADED $799 – $1,699". The chip sets the
+     table's width for every other row, and what it says is on the card's own
+     page, so it comes off here. */
+  .checklist td.col-value .price-basis {
+    display: none;
+  }
+
+  /* 1.25rem each side of the scroller is 40px the table could be using. */
+  .checklist-wrap {
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
   }
 }
