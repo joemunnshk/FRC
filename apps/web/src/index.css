@@ -829,13 +829,23 @@ main:focus {
   }
 }
 
+/* 5:7, the proportion every card file is generated at and the one DESIGN.md
+   declares. It was mounted 4:5, so a 5:7 image sat letterboxed inside a
+   squarer box — dead space top and bottom on the one page where the card is
+   the subject, and most of a phone screen of it. */
 .detail-layout img {
   width: 100%;
+  /* The img carries width="800" height="1120" so the box is reserved before
+     the file arrives. Those attributes act as a CSS height when none is set,
+     and aspect-ratio only governs while one dimension is auto — so the box
+     was 350px wide and 1120px TALL on a phone, with the card floating in the
+     middle of it. This line is what lets the ratio below do its job. */
+  height: auto;
   border-radius: 8px;
   border: 1px solid var(--border);
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 5 / 7;
   object-fit: contain;
-  padding: 1.5rem;
+  padding: 1rem;
   background: var(--bg-surface);
 }
 

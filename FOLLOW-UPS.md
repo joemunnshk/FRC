@@ -13,7 +13,7 @@ Last updated 29 Nov 2026, after the Step 4 fix pass.
 
 ---
 
-## 1. The detail image is 4:5; everything else is 5:7
+## 1. ~~The detail image is 4:5; everything else is 5:7~~ — DONE
 
 **Where:** `apps/web/src/index.css` — `.detail-layout` grid and the image's
 `aspect-ratio`.
@@ -27,11 +27,15 @@ padding renders a card at roughly **180×290 real pixels on a 1440px screen**,
 while the text column beside it runs 556px. The full-size 800×1120 file is
 already loaded, so the page downloads a large image and then shows it small.
 
-**What the fix is:**
-- switch the detail image to 5:7, matching the tiles and `DESIGN.md`
-- widen the left column to about `minmax(320px, 460px)`
-- make the image a plain link to the full file, so a collector can actually
-  look at the card
+**Done**, and it was worse than this entry knew. The mount is now 5:7, but
+the ratio was not even being applied: the `width`/`height` attributes added
+for layout stability act as a CSS height when none is set, and `aspect-ratio`
+only governs while one dimension is auto. The box was 350px wide and **1120px
+tall** on a phone with the card floating in the middle of it. `height: auto`
+is what lets the ratio work.
+
+Still open from this item: widening the desktop column, and making the image
+a link to the full file.
 
 **Why it was not done in Step 2:** it is a design change, not copy carrying the
 layout's weight. On a phone the image is already the hero and reads well, so
