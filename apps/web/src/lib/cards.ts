@@ -29,6 +29,29 @@ export const PRICE_BASIS_LABEL: Record<PriceBasis, string> = {
   none: '',
 }
 
+/**
+ * How many of this card PSA has graded, and at what grades.
+ *
+ * Read from PSA's own population report, which is the only published count of
+ * how many copies of a card exist in certified holders. It is not how many
+ * exist: most cards were never sent in, and a population of 48 for a 1998
+ * title card says the card is rarely graded as much as it says it is rare.
+ *
+ * It also moves. Every figure carries the date it was read.
+ */
+export interface PsaPop {
+  /** The card number as PSA's report lists it, which is how the row was found. */
+  cardNo: string
+  /** Every certified copy, all grades. */
+  total: number
+  /** Grade to count, highest first in the report. Grades with none are left out. */
+  byGrade: Record<string, number>
+  /** The day the report was read, ISO. These counts rise over time. */
+  checked: string
+  /** The report itself. */
+  source: string
+}
+
 export interface GradedPrice {
   /** As the grading company writes it, e.g. "PSA 8" or "CGC NM 7". */
   grade: string
@@ -121,6 +144,8 @@ export interface Card {
   note: string
   /** References for this entry's claims. Empty until the entry has been checked. */
   sources: Source[]
+  /** PSA's population figures, where they have been read for this card. */
+  psaPop?: PsaPop
 }
 
 export const cards = raw as Card[]
@@ -213,6 +238,14 @@ const PRICE_FIGURES = new Map(cards.map((c) => [c.id, priceFigure(c)]))
 export function priceValue(card: Card): number | null {
   return PRICE_FIGURES.get(card.id) ?? null
 }
+
+/** Every certified copy of this card, or null where PSA's report has not been read. */
+export function popValue(card: Card): number | null {
+  return card.psaPop ? card.psaPop.total : null
+}
+
+/** How many cards carry a population figure, for the method page to be honest about. */
+export const cardsWithPop = cards.filter((c) => c.psaPop).length
 
 /**
  * The three lists the gallery offers.

@@ -159,11 +159,13 @@ function CardDetailPage() {
               <summary>
                 <h2 className="field-label">Graded</h2>
                 <span className="graded-summary-note">
-                  {card.gradedPrices.length > 0
-                    ? card.gradedPrices.length === 1
-                      ? '1 grade'
-                      : `${card.gradedPrices.length} grades`
-                    : 'the copy shown'}
+                  {card.psaPop
+                    ? `PSA pop ${card.psaPop.total.toLocaleString()}`
+                    : card.gradedPrices.length > 0
+                      ? card.gradedPrices.length === 1
+                        ? '1 grade'
+                        : `${card.gradedPrices.length} grades`
+                      : 'the copy shown'}
                 </span>
               </summary>
               {card.gradedPrices.length > 0 && (
@@ -184,6 +186,37 @@ function CardDetailPage() {
                   ))}
                 </dl>
               )}
+              {/* What PSA has actually certified. It is not how many exist —
+                  most copies of most cards were never sent in — so the line
+                  says "graded", and carries the date, because these counts
+                  only ever rise. */}
+              {card.psaPop && (
+                <div className="pop-block">
+                  <p className="pop-line">
+                    PSA has graded <strong>{card.psaPop.total.toLocaleString()}</strong> of this
+                    card.
+                  </p>
+                  <ul className="pop-ladder">
+                    {Object.entries(card.psaPop.byGrade)
+                      .sort((a, b) => Number(b[0]) - Number(a[0]))
+                      .map(([grade, count]) => (
+                        <li key={grade}>
+                          <span className="pop-grade" translate="no">
+                            {grade}
+                          </span>
+                          <span className="pop-count tabular">{count.toLocaleString()}</span>
+                        </li>
+                      ))}
+                  </ul>
+                  <p className="pop-asof">
+                    PSA population report, read {card.psaPop.checked}.{' '}
+                    <a href={card.psaPop.source} target="_blank" rel="noreferrer">
+                      The report
+                    </a>
+                  </p>
+                </div>
+              )}
+
               {card.exampleCert && (
                 <p className="cert-line">
                   The copy shown is{' '}

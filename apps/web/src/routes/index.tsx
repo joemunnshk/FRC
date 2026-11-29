@@ -7,17 +7,35 @@ import {
   compareChronologically,
   PRICE_BASIS_LABEL,
   priceValue,
+  popValue,
   type Tab,
 } from '../lib/cards'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
 
-type SortKey = 'oldest' | 'newest' | 'revenue' | 'name' | 'price-high' | 'price-low'
+type SortKey =
+  | 'oldest'
+  | 'newest'
+  | 'revenue'
+  | 'name'
+  | 'price-high'
+  | 'price-low'
+  | 'pop-high'
+  | 'pop-low'
 type View = 'gallery' | 'checklist'
 
 const TABS: Tab[] = ['icons', 'universe', 'tcg']
-const SORT_KEYS: SortKey[] = ['oldest', 'newest', 'revenue', 'name', 'price-high', 'price-low']
+const SORT_KEYS: SortKey[] = [
+  'oldest',
+  'newest',
+  'revenue',
+  'name',
+  'price-high',
+  'price-low',
+  'pop-high',
+  'pop-low',
+]
 const VIEWS: View[] = ['gallery', 'checklist']
 
 /** The tab the site opens on. Must be a member of TABS. */
@@ -208,6 +226,18 @@ function HomePage() {
 
     return result.sort((a, b) => {
       if (sort === 'name') return getCardDisplay(a).title.localeCompare(getCardDisplay(b).title)
+      if (sort === 'pop-high' || sort === 'pop-low') {
+        const aPop = popValue(a)
+        const bPop = popValue(b)
+        // Most cards have no figure yet — PSA's report has to be read one set
+        // at a time. Those sort last either way rather than reading as a
+        // population of nothing.
+        if (aPop === null && bPop === null) return compareChronologically(a, b)
+        if (aPop === null) return 1
+        if (bPop === null) return -1
+        if (aPop === bPop) return compareChronologically(a, b)
+        return sort === 'pop-high' ? bPop - aPop : aPop - bPop
+      }
       if (sort === 'price-high' || sort === 'price-low') {
         const aValue = priceValue(a)
         const bValue = priceValue(b)
@@ -327,6 +357,8 @@ function HomePage() {
                   to low)" was not, and paired they read unambiguously. */}
               <option value="price-high">Highest price</option>
               <option value="price-low">Lowest price</option>
+              <option value="pop-high">Most PSA graded</option>
+              <option value="pop-low">Fewest PSA graded</option>
             </select>
           </label>
 

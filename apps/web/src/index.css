@@ -1501,6 +1501,68 @@ main:focus {
   margin-bottom: 1.25rem;
 }
 
+/* PSA's population, under the prices it explains.
+
+   A row per grade, the count right-aligned on tabular figures so the column
+   reads as a column. Grades PSA has certified none of are left out entirely
+   rather than printed as zeroes. */
+.pop-block {
+  margin: 1.1rem 0 0;
+}
+
+.pop-line {
+  margin: 0 0 0.5rem;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.pop-line strong {
+  font-family: var(--mono);
+  font-weight: 400;
+  color: var(--value);
+  font-variant-numeric: tabular-nums;
+}
+
+.pop-ladder {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.pop-ladder li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.5rem 0.6rem;
+  background: var(--bg-surface);
+}
+
+.pop-grade {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-faint);
+}
+
+.pop-count {
+  font-family: var(--mono);
+  font-size: 0.86rem;
+  color: var(--ink);
+}
+
+.pop-asof {
+  margin: 0.55rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+}
+
 .graded-ladder {
   margin: 0 0 0.75rem;
   display: flex;
