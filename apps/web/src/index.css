@@ -61,6 +61,14 @@
 
   --ease: 150ms cubic-bezier(0.4, 0, 0.2, 1);
 
+  /* The page gutter: the sliver of background left on either side of the
+     content so the grid reads as a thing placed on a page rather than
+     something that ran off the edge of one. Half of the 1.5rem the checklist
+     used to take, and the checklist now takes the same half — so the two
+     views share one rail and switching between them moves nothing
+     horizontally. */
+  --gutter: 0.75rem;
+
   font: 400 16px/1.6 var(--sans);
   color: var(--ink-soft);
   background: var(--bg-page);
@@ -627,14 +635,17 @@ main:focus {
   /* The tab caption used to sit above this and carry the gap. With the caption
      cut, the grid owns its own breathing room — less than the caption took,
      which is the point of cutting it. */
-  /* Straight on to the cards. This was 2.25rem, which with the grid's own
-     top rule and the toolbar's bottom rule made an empty band between two
-     lines. */
-  margin: 0.6rem auto 0;
+  /* Flush to the toolbar. The grid used to draw its own top rule 0.6rem
+     below the masthead's, which put two hairlines and a dark band between
+     the filters and the first row of cards. The masthead's rule is the one
+     that survives a scroll — it is sticky — so it is the one that stays, and
+     the grid begins directly beneath it. */
+  margin: 0 auto;
+  padding-inline: var(--gutter);
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
   gap: 1px;
-  border-block: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
   align-items: stretch;
   flex: 1;
   align-content: start;
@@ -1385,10 +1396,15 @@ main:focus {
 /* Checklist */
 
 .checklist-wrap {
-  max-width: 1200px;
+  /* The same 1400px the gallery uses. At 1200px the table's left edge sat
+     100px inside the grid's, so the toggle between the two views slid the
+     whole page sideways. One rail, two views. */
+  max-width: 1400px;
   width: 100%;
   margin: 0 auto;
-  padding: 2.25rem 1.5rem 6rem;
+  /* Same gutter as the gallery, and the same flush top, so the toggle
+     between the two views does not shift the content sideways or down. */
+  padding: 0 var(--gutter) 6rem;
   flex: 1;
   overflow-x: auto;
   /* The table is 761px wide inside a 390px phone, so this is a real scroller.
@@ -1417,6 +1433,19 @@ main:focus {
   color: var(--ink-faint);
   font-weight: 500;
   white-space: nowrap;
+}
+
+/* A tile insets its text 1.25rem from its own edge. The first and last
+   columns take the same inset, so toggling Gallery/Checklist leaves the
+   character names and the prices exactly where they were. */
+.checklist th:first-child,
+.checklist td:first-child {
+  padding-left: 1.25rem;
+}
+
+.checklist th:last-child,
+.checklist td:last-child {
+  padding-right: 1.25rem;
 }
 
 .checklist td {
@@ -1495,7 +1524,7 @@ main:focus {
 
 @media (max-width: 640px) {
   .checklist-wrap {
-    padding: 1.5rem 1.25rem 4rem;
+    padding: 0 var(--gutter) 4rem;
   }
 
   /* Year, character and value are what a phone has room for. Universe and
@@ -1956,16 +1985,27 @@ main:focus {
 .method-page {
   max-width: 65ch;
   margin: 0 auto;
-  padding: 2.5rem 1.5rem 6rem;
+  padding: 1.75rem 1.5rem 3.5rem;
+}
+
+/* The back link's 3rem gap is right above a card, where it separates the
+   furniture from a photograph. Above a 3rem headline it just reads as a
+   missing paragraph. */
+.method-page .back-link {
+  margin-bottom: 1.5rem;
 }
 
 .method-page h1 {
   font-size: clamp(2rem, 5vw, 3rem);
-  margin: 1.5rem 0 1.25rem;
+  /* The back link above already carries the space. */
+  margin: 0 0 1rem;
 }
 
+/* The gap above every amber heading. Margins collapse, so this single number
+   is also the gap under the lede and under the paragraph before it — which
+   is why tightening the lede alone never moved anything. */
 .method-page h2 {
-  margin: 2.75rem 0 0.85rem;
+  margin: 1.9rem 0 0.7rem;
   font-size: 1.05rem;
   font-family: var(--mono);
   text-transform: uppercase;
@@ -1982,7 +2022,7 @@ main:focus {
 .method-page .method-lede {
   font-size: 1.1rem;
   color: var(--ink);
-  margin-bottom: 2rem;
+  margin-bottom: 1.25rem;
 }
 
 .method-page strong {
@@ -1991,7 +2031,7 @@ main:focus {
 }
 
 .method-page .not-found-link {
-  margin-top: 2.5rem;
+  margin-top: 1.5rem;
 }
 
 .site-foot .foot-link {
@@ -2089,7 +2129,7 @@ main:focus {
    masthead keeping 1.4rem of padding after it was told to take 0.5rem. */
 @media (max-width: 640px) {
   .method-page {
-    padding: 1.1rem 1.25rem 4rem;
+    padding: 1.1rem 1.25rem 2.5rem;
   }
 
   .detail-page {
@@ -2133,10 +2173,23 @@ main:focus {
     display: none;
   }
 
-  /* 1.25rem each side of the scroller is 40px the table could be using. */
+  /* The gutter is the gutter on a phone too; it is already only 12px. */
   .checklist-wrap {
-    padding-left: 0.9rem;
-    padding-right: 0.9rem;
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+  }
+
+  /* A tile insets its text 0.85rem on a phone, so the outer columns do too.
+     The :first-child selectors outrank the shorthand above whatever their
+     order, which is why they are restated here rather than left to it. */
+  .checklist th:first-child,
+  .checklist td:first-child {
+    padding-left: 0.85rem;
+  }
+
+  .checklist th:last-child,
+  .checklist td:last-child {
+    padding-right: 0.85rem;
   }
 }
 

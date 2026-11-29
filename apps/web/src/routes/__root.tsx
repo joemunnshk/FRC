@@ -1,4 +1,4 @@
-import { createRootRoute, Link, Outlet } from '@tanstack/react-router'
+import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-router'
 import { Logo, LogoMark } from '../components/Logo'
 import { cards } from '../lib/cards'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
@@ -31,6 +31,14 @@ function NotFound() {
 }
 
 function RootLayout() {
+  /* The footer used to offer "How this was built" on every page including
+     that page, where it is a link to where you already are — and the method
+     page's own way back was a single button at the end of a long read. The
+     footer now always points at the other one of the two. */
+  const onMethod = useRouterState({
+    select: (state) => state.location.pathname.replace(/\/$/, '').endsWith('/method'),
+  })
+
   return (
     <>
       {/* Every interactive control on this site sits above the content: the
@@ -96,9 +104,15 @@ function RootLayout() {
       </main>
       <footer className="site-foot">
         <span>Fictional Rookie Cards {new Date().getFullYear()}</span>
-        <Link to="/method" className="foot-link">
-          How this was built
-        </Link>
+        {onMethod ? (
+          <Link to="/" className="foot-link">
+            Back to all cards
+          </Link>
+        ) : (
+          <Link to="/method" className="foot-link">
+            How this was built
+          </Link>
+        )}
         {/* The one collection total. The toolbar used to print a second,
             different number under the same word. */}
         <span>{cards.length} cards in all</span>
