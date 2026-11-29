@@ -37,6 +37,13 @@
   --bg-subtle: #1b1b1d;
   --border: rgba(117, 117, 117, 0.3);
   --border-strong: #44444b;
+  /* WCAG 1.4.11 wants 3:1 for the visible boundary of a control. --border
+     composites to #2e2e2e, which is 1.40:1 on the page, and --border-strong
+     only reaches 1.97:1, so neither passes. --ink-faint is an existing brand
+     token and measures 5.28:1 on a surface. Used for the edges of things you
+     operate, never for the hairlines that divide sections. One line to
+     revert. */
+  --border-control: var(--ink-faint);
   --ink: #ffffff;
   --ink-soft: #b4b4bd;
   --ink-faint: #8a8a94;
@@ -346,7 +353,7 @@ main:focus {
   align-items: center;
   gap: 0.55rem;
   padding: 0.55rem 1rem;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-control);
   border-radius: 999px;
   background: var(--bg-subtle);
   color: var(--ink-faint);
@@ -415,7 +422,7 @@ main:focus {
   font-family: var(--sans);
   font-size: 0.92rem;
   border-radius: 8px;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-control);
   background: var(--bg-surface);
   color: var(--ink);
   transition: border-color var(--ease), box-shadow var(--ease);
@@ -474,7 +481,7 @@ main:focus {
   letter-spacing: normal;
   padding: 0.55rem 0.7rem;
   border-radius: 6px;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-control);
   background: var(--bg-surface);
   color: var(--ink);
   cursor: pointer;
@@ -659,7 +666,7 @@ main:focus {
 .empty-state .reset-filters {
   margin-top: 1.5rem;
   padding: 0.55rem 1.1rem;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-control);
   border-radius: 6px;
   background: var(--bg-surface);
   color: var(--ink);
@@ -1035,7 +1042,7 @@ main:focus {
 
 .view-toggle {
   display: inline-flex;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-control);
   border-radius: 8px;
   overflow: hidden;
 }
@@ -1437,7 +1444,7 @@ main:focus {
 .not-found-link {
   display: inline-block;
   padding: 0.8rem 1.6rem;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-control);
   border-radius: 999px;
   font-family: var(--mono);
   font-size: 0.78rem;
