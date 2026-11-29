@@ -65,7 +65,13 @@ A caution before indexing it: Japanese telephone cards are easy to misdate.
 They carry no printed year, 50-unit cards were sold from 1982 to the present,
 and sellers routinely date a card by the game on it rather than by the print
 run. Take the year from a grader's slab or a catalogue, not from a listing
-title.
+title. See [JAPANESE-PHONE-CARDS.md](JAPANESE-PHONE-CARDS.md), which maps the
+whole exposure the rule change opened up — Wario is one case of about a dozen.
+
+A second pass for the phone card found nothing Wario-specific: searches
+return Nintendo and Super Mario cards, and one Yahoo closed listing mentioning
+"Mario & Wario", which is a different 1993 game. His debut was 21 October
+1992, so any 1992 card has a ten-week window to have been printed in.
 
 **Waluigi** (debut Mario Tennis, 2000). Nothing from the 2000s surfaced at
 all. Every Waluigi card found is an amiibo card from 2017 or a 2022 Panini
