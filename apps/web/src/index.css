@@ -562,6 +562,13 @@ main:focus {
   background: var(--bg-page);
   box-shadow: 0 0 0 1px var(--border);
   transition: background var(--ease);
+  /* The gallery renders 289 tiles into one grid, 2,624 DOM nodes over a
+     24,000px document. Rather than virtualise and give up native find-in-page
+     and Cmd-click, let the browser skip rendering tiles that are off screen.
+     contain-intrinsic-size is the tile's real height, so the scrollbar stays
+     honest for skipped tiles instead of jumping as they come into view. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 420px;
 }
 
 .card-tile:hover {
