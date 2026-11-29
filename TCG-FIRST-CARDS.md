@@ -1,0 +1,62 @@
+# The 20 trading card games: is each entry the game's first card?
+
+The rule, same as every other category: **the first card ever printed for that
+game**. Where a whole set released at once and no single card came first, take
+the card numbered **#0 or #1** of that set. Where the first printing was in
+another language, that printing is the first card — an English reprint is not.
+Prefer a PSA-graded example for the photograph and the price.
+
+Status as of 29 Nov 2026. Nothing in this file has been applied to
+`cards.json` yet except where it says **done**.
+
+| # | Game | Entry today | Verdict |
+|---|---|---|---|
+| 1 | Pokémon | 1996 CoroCoro promo, unnumbered | **Check.** Which came first, the CoroCoro Pikachu promo or Expansion Pack #001? |
+| 2 | Yu-Gi-Oh! | Bandai 1st Gen 1998 | **Check** it is #1 of that set |
+| 3 | Naruto | Bandai vol. 1, Dec 2002 | **Check** it is #1 |
+| 4 | Warcraft | Heroes of Azeroth **267**/361 | **Wrong.** Needs #1 of the set |
+| 5 | Dragon Ball | Carddass Set 1, **No. 1** | **Looks right.** Confirm Set 1 is the first Carddass |
+| 6 | Magic: The Gathering | Alpha, unnumbered | **Flag.** Alpha prints no collector numbers, so #1 cannot apply. Needs a rule of its own |
+| 7 | One Piece | OP01-**003** Luffy, alt art | **Wrong.** Needs OP01-001, and a base print rather than an alt art |
+| 8 | Disney Lorcana | First Chapter **#40** Elsa | **Wrong.** Needs #1 of The First Chapter |
+| 9 | Digimon | 1999 set, 2000 printing shown | **Wrong on the photograph** at least: shows a later printing than the entry claims |
+| 10 | Star Wars CCG | Decipher Premiere, 1995 | **Flag.** Premiere cards carry no numbers either |
+| 11 | Flesh and Blood | WTR**041** cold foil | **Wrong.** Needs WTR001, and a base print rather than a cold foil |
+| 12 | Gundam | GD01-**001** | **Looks right** |
+| 13 | League of Legends (Riftbound) | Origins OGN **034**/298, English | **Wrong twice.** Origins launched in **China on 1 Aug 2025**, three months before the English release on 31 Oct. Chinese Origins uses the same /298 numbering, so the first card is **OGN-001, Blazing Scorcher**, Simplified Chinese |
+| 14 | The Lord of the Rings TCG | Fellowship **1R89** Aragorn | **Wrong.** Needs 1R1 |
+| 15 | Duel Masters | DM-01 Base Set, Japan | **Check** it is #1 |
+| 16 | Weiss Schwarz | 2008 trial decks | **Check.** Which trial deck shipped first, and its card 001 |
+| 17 | Cardfight!! Vanguard | **TD02**/001 | **Wrong.** TD01 and TD02 launched together; TD01/001 is the lower number |
+| 18 | Union Arena | 2023 Hunter × Hunter promo | **Check.** A promo may genuinely predate the first set — needs dating |
+| 19 | Star Wars: Unlimited | Spark of Rebellion **#010** Vader | **Wrong.** Needs #001 |
+| 20 | Sorcery: Contested Realm | Alpha, "Foil Unique" | **Check** whether Alpha is numbered, and what #1 is |
+
+## What this means
+
+Nine entries are wrong against the rule, five need checking, two need a rule of
+their own because the set carries no numbers at all, and four look right.
+
+Each correction is more than a number change: a new card means a new
+photograph, a new price measured on that card's own sold listings, and new
+text. That is the same work a card entry took the first time round.
+
+## The two that need a rule
+
+**Magic Alpha and Star Wars CCG Premiere print no collector numbers.** Both
+released as a whole set on one day, so there is no first card by date and no
+#1 by number. The options are: the alphabetically first card, the card the
+market treats as the set's headline (Black Lotus, Darth Vader), or an explicit
+note that the set has no first card and the entry stands for the set. This is
+a decision for Joe, not for the code.
+
+## Riftbound, in full
+
+Riot launched Riftbound in China on 1 August 2025 and in English on 31 October
+2025 — a three-month gap, closed only from the fourth set onwards. Retailer
+listings of Simplified Chinese singles carry the same numbers as the English
+cards (Jinx at 251/298 in both), so the numbering is shared and **OGN-001
+Blazing Scorcher** is the first card of the first set in its first language.
+
+A 2025 Chinese common will have little or no PSA population, so the "prefer a
+graded example" preference will not be satisfiable here. Raw it is.
