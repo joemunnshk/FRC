@@ -3463,16 +3463,57 @@
     "noCardReason": "",
     "id": "riftbound-2025-origins",
     "franchise": "League of Legends",
+    "character": "Blazing Scorcher",
+    "year": 2025,
+    "setInfo": "Riot Games / UVS Games — Riftbound: Origins #OGN-001/298 灼焰飞龙 ‘Blazing Scorcher’ (Simplified Chinese, China, 1 August 2025)",
+    "description": "Riot Games put League of Legends on cardboard in 2025 with Riftbound, and the first set went on sale in China on 1 August, three months before the English release on 31 October. The Chinese and English printings share one numbering, 298 cards, so the first card of the first set in its first language is OGN-001: 灼焰飞龙, Blazing Scorcher, a five-cost red dragon unit. It is a common. No champion, no Jinx or Yasuo — the set opens on a dragon almost nobody plays.",
+    "funFacts": [
+      "China got the game three months before anyone else. Riot closed the gap from the fourth set onward, so this is a one-off",
+      "Card 001 of 298, and a common: the numbering runs by colour and cost, not by who is famous",
+      "The English card of the same number is a different object to a collector, and sells for about the same — a dollar either way"
+    ],
+    "estimatedValue": "About a dollar or two. Of 29 sold singles of this card, almost all fall between $1 and $1.30, and the Chinese copies sit alongside the English ones at the same money. A 2025 common has no graded market to speak of.",
+    "rawPriceUsd": "$1 – $2",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "riftbound-ogn-001.jpg",
+    "sources": [
+      {
+        "label": "Wikipedia — Riftbound",
+        "url": "https://en.wikipedia.org/wiki/Riftbound"
+      },
+      {
+        "label": "Sheep Esports — Riftbound launches in China 1 August, English October 2025",
+        "url": "https://www.sheepesports.com/en/articles/riftbound-to-launch-august-1-in-china-english-release-scheduled-for-october-2025/en"
+      },
+      {
+        "label": "Riftbound — Origins set information",
+        "url": "https://riftbound.gg/origins/"
+      }
+    ],
+    "note": "The Chinese printing is the first, which is why it is the card shown. PSA has no population report for the Chinese set.",
+    "released": "2025-08-01"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "noCardReason": "",
+    "id": "tryndamere-2025-riftbound",
+    "franchise": "League of Legends",
     "character": "Tryndamere",
     "year": 2025,
-    "setInfo": "Riot Games / UVS Games — Riftbound: Origins, OGN 034/298",
-    "description": "Riot Games brought League of Legends to physical cardboard with Riftbound, whose first set Origins launched globally on 31 October 2025. Riot had tried digital cards before with Legends of Runeterra, but Riftbound is the first physical League of Legends trading card game, and it posted one of the strongest debut quarters the category has seen.",
+    "setInfo": "Riot Games / UVS Games — Riftbound: Origins #OGN-034/298 Tryndamere (2025)",
+    "description": "League of Legends ran for sixteen years without a printed card of its own. Riot tried cards digitally with Legends of Runeterra, then put the game on cardboard properly in 2025 with Riftbound, which went on sale in China in August and in English that October. Tryndamere is OGN-034, a champion card — the kind of card a League player actually came for, and worth several times the common at the front of the set.",
     "funFacts": [
-      "Riot's first physical card game after years of the digital-only Legends of Runeterra",
-      "Launched in China months ahead of the global release, an unusual order of operations",
-      "Posted one of the biggest debut quarters of any new TCG on record"
+      "Riot’s first physical card game, after years of the digital-only Legends of Runeterra",
+      "Riftbound posted one of the biggest debut quarters of any new trading card game on record",
+      "The set opens on a common dragon at OGN-001, not on a champion; the champions sit further in"
     ],
-    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $2.50 and $25, median $4.50, from 8 sold singles, with the full range running Under $1 to $70. Certified, it runs about $50 in PSA 9 up to about $160 in PSA 10.",
+    "estimatedValue": "Measured on this card: the middle half of ungraded sales falls between $2.50 and $25, median $4.50, from 8 sold singles, with the full range running under $1 to $70. Certified, about $50 in PSA 9 and about $160 in PSA 10.",
     "rawPriceUsd": "$2.50 – $25",
     "priceBasis": "raw",
     "gradedPrices": [
@@ -3499,7 +3540,8 @@
         "url": "https://riftbound.leagueoflegends.com/en-us/"
       }
     ],
-    "note": "The “launched globally on 31 October 2025” claim is wrong — China came first in August 2025 and other regions follow in 2026. The card number OGN 034/298 is correct."
+    "note": "",
+    "released": "2025-08-01"
   },
   {
     "mediaRank": null,
