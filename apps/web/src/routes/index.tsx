@@ -6,17 +6,18 @@ import {
   CATEGORY_LABELS_SHORT,
   compareChronologically,
   PRICE_BASIS_LABEL,
+  priceValue,
   type Category,
 } from '../lib/cards'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
 
-type SortKey = 'oldest' | 'newest' | 'revenue' | 'name'
+type SortKey = 'oldest' | 'newest' | 'revenue' | 'name' | 'price-high' | 'price-low'
 type View = 'gallery' | 'checklist'
 
 const CATEGORIES: Category[] = ['icons', 'media', 'tcg']
-const SORT_KEYS: SortKey[] = ['oldest', 'newest', 'revenue', 'name']
+const SORT_KEYS: SortKey[] = ['oldest', 'newest', 'revenue', 'name', 'price-high', 'price-low']
 const VIEWS: View[] = ['gallery', 'checklist']
 
 /** The tab the site opens on. Must be a member of CATEGORIES. */
@@ -209,6 +210,19 @@ function HomePage() {
 
     return result.sort((a, b) => {
       if (sort === 'name') return getCardDisplay(a).title.localeCompare(getCardDisplay(b).title)
+      if (sort === 'price-high' || sort === 'price-low') {
+        const aValue = priceValue(a)
+        const bValue = priceValue(b)
+        // 42 entries carry no figure at all — a character with no card, or a
+        // card with no sales to read. They sort last whichever way the list
+        // points, rather than stacking up at the cheap end as if they were
+        // worth nothing.
+        if (aValue === null && bValue === null) return compareChronologically(a, b)
+        if (aValue === null) return 1
+        if (bValue === null) return -1
+        if (aValue === bValue) return compareChronologically(a, b)
+        return sort === 'price-high' ? bValue - aValue : aValue - bValue
+      }
       if (sort === 'revenue') {
         // TCG-only entries have no media revenue figure — sort those last.
         if (a.revenueBillions === null && b.revenueBillions === null) return compareChronologically(a, b)
@@ -311,6 +325,8 @@ function HomePage() {
               <option value="oldest">Oldest first</option>
               <option value="newest">Newest first</option>
               <option value="name">Name (A–Z)</option>
+              <option value="price-high">Price (high to low)</option>
+              <option value="price-low">Price (low to high)</option>
             </select>
           </label>
 

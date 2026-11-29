@@ -125,6 +125,34 @@ export interface Card {
 
 export const cards = raw as Card[]
 
+/**
+ * The one figure a price sorts on.
+ *
+ * Prices here are written for a reader rather than for a machine: "$4 – $15",
+ * "About $30", "Under $5", "Near $150,000". Ordering them needs a single
+ * number each, so a range sorts on its midpoint — the only point in a range
+ * that does not favour one end of it — and a lone figure sorts on itself.
+ *
+ * An entry with no figure at all ("—", "No public sales") returns null and
+ * sorts last whichever way the list is pointing, rather than pretending to be
+ * worth nothing. Note that the figures are not all the same kind of price:
+ * priceBasis says whether one is a raw single, a graded copy, a sealed box or
+ * an asking price, and the sort does not try to reconcile them.
+ */
+function priceFigure(card: Card): number | null {
+  const figures = card.rawPriceUsd.match(/\$[\d,]+(?:\.\d+)?/g)
+  if (!figures) return null
+  const numbers = figures.map((f) => Number(f.slice(1).replace(/,/g, '')))
+  return numbers.reduce((total, n) => total + n, 0) / numbers.length
+}
+
+/** Parsed once: the sort runs over 320 entries on every keystroke. */
+const PRICE_FIGURES = new Map(cards.map((c) => [c.id, priceFigure(c)]))
+
+export function priceValue(card: Card): number | null {
+  return PRICE_FIGURES.get(card.id) ?? null
+}
+
 export const CATEGORY_LABELS: Record<Category, string> = {
   media: 'Top Grossing Media Franchises',
   tcg: 'Trading Card Games',
