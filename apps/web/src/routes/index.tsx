@@ -309,18 +309,28 @@ function HomePage() {
               </div>
               <div className="card-tile-info">
                 {/* Franchise, year, and the money when that is what we sorted by
-                    — one mono line, the way a listing reads. */}
+                    — one mono line, the way a listing reads.
+
+                    The open-question flag rides on the end of this line. It
+                    used to be a bordered UNRESOLVED chip under the set, but it
+                    appears on 116 of 289 tiles: at 40% density it read as
+                    texture rather than a flag, and spent the brand accent
+                    across most of the grid. The card's own page still carries
+                    the full note, where there is room to say what is open. */}
                 <div className="franchise">
                   {display.badge}
                   {display.badge && ' · '}
                   {card.year}
                   {sort === 'revenue' && card.revenueBillions !== null && ` · $${card.revenueBillions}B`}
+                  {card.note && (
+                    <span className="tile-note" title="Still unresolved">
+                      <span aria-hidden="true">•</span>
+                      <span className="sr-only"> still unresolved</span>
+                    </span>
+                  )}
                 </div>
                 <h3>{display.title}</h3>
                 <div className="tile-set">{card.setInfo}</div>
-                {/* Says at a glance that this entry has an open question, so a
-                    reader meets the doubt before the price rather than after. */}
-                {card.note && <div className="tile-note">Unresolved</div>}
                 {/* Always a price, always in dollars, and labelled when the
                     figure is not for a raw single. */}
                 <div className="tile-value">

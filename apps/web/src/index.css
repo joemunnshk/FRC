@@ -1444,16 +1444,10 @@ p {
   color: var(--ink-soft, var(--ink-faint));
 }
 
+/* A mark on the end of the tile's existing mono meta line, not a chip of its
+   own. See the note in index.tsx: at 116 of 289 tiles the chip was texture. */
 .card-tile .tile-note {
-  display: inline-block;
-  margin-top: 0.4rem;
-  padding: 0.1rem 0.4rem;
-  border: 1px solid rgba(247, 183, 13, 0.3);
-  border-radius: 3px;
-  font-family: var(--mono);
-  font-size: 0.58rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  margin-left: 0.45rem;
   color: var(--accent);
 }
 
