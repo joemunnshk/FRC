@@ -144,6 +144,18 @@ function HomePage() {
   const [search, setSearch] = useState(urlQuery)
   const searchRef = useRef<HTMLInputElement>(null)
 
+  /**
+   * On a phone the toolbar was the first screen: three tabs, a search box,
+   * two dropdowns and a view toggle came to 482px of an 844px window, so a
+   * first-time visitor met a control panel and one card. Universe, sort and
+   * view now sit behind a button at that size. Search and the tabs stay out,
+   * because they are what somebody actually arrives wanting.
+   *
+   * The button is hidden above 640px, where there is room for all of it, and
+   * this class does nothing there.
+   */
+  const [showFilters, setShowFilters] = useState(false)
+
   // The URL changed from somewhere other than the box itself: back, forward,
   // a pasted link, or Reset all filters.
   useEffect(() => {
@@ -210,6 +222,9 @@ function HomePage() {
     requestedUniverse !== 'All' && universes.some(([name]) => name === requestedUniverse)
       ? requestedUniverse
       : 'All'
+
+  /** Whether anything inside the collapsed drawer is actually doing work. */
+  const filtersChanged = universe !== 'All' || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
 
   const filtered = useMemo(() => {
     const query = search.trim().toLowerCase()
@@ -302,7 +317,7 @@ function HomePage() {
           ))}
         </div>
 
-        <div className="controls">
+        <div className={`controls${showFilters ? '' : ' is-collapsed'}`}>
           {/* Universe and Sort carry visible mono labels; search carried only
               a placeholder, which vanishes on the first keystroke and gave the
               control no accessible name at all. Same label as its neighbours
@@ -331,6 +346,19 @@ function HomePage() {
               </span>
             </span>
           </label>
+
+          <button
+            type="button"
+            className="filters-toggle"
+            aria-expanded={showFilters}
+            onClick={() => setShowFilters((open) => !open)}
+          >
+            {showFilters ? 'Hide filters' : 'Filters'}
+            {/* A dot, so a reader who has collapsed the drawer can still see
+                that something inside it is doing work. */}
+            {!showFilters && filtersChanged && <span className="filters-dot" aria-hidden="true" />}
+            {!showFilters && filtersChanged && <span className="sr-only"> (filters applied)</span>}
+          </button>
 
           {/* The control filters by universe — Disney, Marvel — not by the
               franchise field, so the label says universe. */}

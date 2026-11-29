@@ -343,6 +343,11 @@ main:focus {
   text-wrap: pretty;
 }
 
+/* Phones only: above 640px every control fits on one row already. */
+.filters-toggle {
+  display: none;
+}
+
 /* The one claim the whole collection rests on, one click from every page. */
 .rule-link {
   font-family: var(--mono, ui-monospace, SFMono-Regular, Menlo, monospace);
@@ -618,7 +623,19 @@ main:focus {
      contain-intrinsic-size is the tile's real height, so the scrollbar stays
      honest for skipped tiles instead of jumping as they come into view. */
   content-visibility: auto;
-  contain-intrinsic-size: auto 420px;
+  /* Height only, and deliberately split across the two properties.
+     contain-intrinsic-size with a single value applies it to BOTH axes, so
+     every off-screen tile was telling the grid it was 420px WIDE. Grid
+     columns size to their content, so on a 390px phone the two columns came
+     out 420px each: 840px of grid in a 390px window, which is why the page
+     scrolled sideways before it scrolled down. The width comes from the
+     column; only the height needs a guess. */
+  contain-intrinsic-width: none;
+  contain-intrinsic-height: auto 420px;
+  /* A grid item will not shrink below its content's min-content width unless
+     it is told it may. Without this, one long unbroken set name does the same
+     damage the line above used to. */
+  min-width: 0;
 }
 
 .card-tile:hover {
@@ -994,6 +1011,37 @@ main:focus {
     margin-top: 1.25rem;
   }
 
+  /* The point of the phone layout: get to the cards.
+     Masthead, strapline and toolbar together used to fill 482px of an 844px
+     screen, so the first thing a visitor saw was one card and a lot of
+     furniture. The drawn lockup gives way to the mark and the wordmark on
+     one line, which is the same thing a card page already does. */
+  .masthead-full {
+    display: none;
+  }
+
+  .masthead-compact {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+  }
+
+  .masthead-mark {
+    width: 38px;
+  }
+
+  .masthead-wordmark {
+    font-size: 1.15rem;
+  }
+
+  .site-header {
+    padding: 0.9rem 0 0.75rem;
+  }
+
+  .masthead-copy {
+    gap: 0.4rem;
+  }
+
   .site-header {
     padding: 1.4rem 0 1rem;
   }
@@ -1107,6 +1155,37 @@ main:focus {
      the gallery into a scroll marathon. */
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Universe, sort and view collapse behind one button. */
+  .filters-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    align-self: flex-start;
+    margin-top: 0.1rem;
+    padding: 0.45rem 0.8rem;
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-control);
+    border-radius: 999px;
+    cursor: pointer;
+  }
+
+  .filters-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .controls.is-collapsed .control:not(.search-control),
+  .controls.is-collapsed .view-toggle {
+    display: none;
   }
 
   .card-tile .card-tile-info {
