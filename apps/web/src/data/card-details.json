@@ -3687,7 +3687,10 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "8"
+    },
     "sources": [
       {
         "label": "Harry Potter Wiki — Trading Card Game Base Set",
@@ -7772,7 +7775,10 @@
         "sales": 6
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "9"
+    },
     "sources": [
       {
         "label": "Jeff Allender's House of Checklists — Batman: The Animated Series, Topps 1993, with Harley Quinn at #36",
@@ -9221,7 +9227,10 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "7"
+    },
     "sources": [
       {
         "label": "Bulbapedia — Pokémon Trading Card Game",
