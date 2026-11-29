@@ -1470,6 +1470,14 @@ main:focus {
   vertical-align: top;
 }
 
+/* The last row draws no rule beneath it. The footer's own rule follows a
+   fifth of an inch later, and two hairlines that close a table parallel to
+   each other read as a mistake rather than as an ending. The footer's is
+   the one that survives: in the gallery there is no table to close. */
+.checklist tbody tr:last-child td {
+  border-bottom: 0;
+}
+
 .checklist tbody tr {
   position: relative;
   transition: background var(--ease);
