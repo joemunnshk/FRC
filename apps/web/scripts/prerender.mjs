@@ -23,6 +23,8 @@ const SITE = 'https://joemunnshk.github.io/FRC'
 // download a card page's worth of prose for all 328 of them. Here they go
 // back together: a prerendered page carries the whole entry.
 const details = JSON.parse(readFileSync(join(root, 'src/data/card-details.json'), 'utf8'))
+// The method page renders these too, from the same file.
+const rules = JSON.parse(readFileSync(join(root, 'src/data/method-rules.json'), 'utf8'))
 const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8')).map((c) => ({
   ...c,
   ...details[c.id],
@@ -177,7 +179,31 @@ const methodHead = [
   `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
 ].join('\n    ')
 mkdirSync(join(dist, 'method'), { recursive: true })
-writeFileSync(join(dist, 'method', 'index.html'), shell.replace(/<title>[^<]*<\/title>/, methodHead))
+/* The method page is the one page that justifies the rest, and until now it
+   shipped nothing at all without JavaScript — every card page carries a
+   noscript copy of its facts and this one carried none. The four tests are
+   what the masthead link promises and what a crawler most wants, so they go
+   in, read from the same method-rules.json the page itself renders rather
+   than transcribed beside it. The surrounding prose is still JavaScript-only. */
+const methodNoscript = [
+  '<noscript>',
+  '<h1>How this was built</h1>',
+  `<p>${esc(rules.lede)}</p>`,
+  '<h2>What counts as a rookie card</h2>',
+  `<p>${esc(rules.intro)}</p>`,
+  '<ol>',
+  ...rules.tests.map((t) => `<li><strong>${esc(t.title)}</strong> ${esc(t.body)}</li>`),
+  '</ol>',
+  `<p><a href="${SITE}/">Browse all ${cards.length} cards</a></p>`,
+  '</noscript>',
+].join('\n    ')
+
+writeFileSync(
+  join(dist, 'method', 'index.html'),
+  shell
+    .replace(/<title>[^<]*<\/title>/, methodHead)
+    .replace('<div id="root"></div>', `<div id="root"></div>\n    ${methodNoscript}`),
+)
 
 const today = new Date().toISOString().slice(0, 10)
 const urls = [

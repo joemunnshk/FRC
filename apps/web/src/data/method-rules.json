@@ -1,0 +1,22 @@
+{
+  "lede": "Every entry here claims to name a character’s first trading card. That is a stronger claim than it sounds, and it is the one this collection has got wrong most often.",
+  "intro": "Fictional characters have no rookie season to anchor the term, so this collection uses four tests. An entry has to pass all four.",
+  "tests": [
+    {
+      "title": "It has to be a card.",
+      "body": "Something PSA or CGC would put in a holder: licensed cardboard, printed to be kept. Stickers, menko, promos, telephone cards and playing-card decks all count, and all are graded. Tattoos, transfers, pogs and tokens do not — nothing you stick to your arm or stack on a table. Where the line is arguable the entry says so out loud."
+    },
+    {
+      "title": "It has to be officially licensed.",
+      "body": "Printed under licence from whoever owns the character. Custom cards, fantasy issues and unlicensed reprints are not firsts, however old they look."
+    },
+    {
+      "title": "It has to be the earliest set.",
+      "body": "An earlier set beats a lower number every time. Wolverine’s 1984 Leaf sticker comes before his 1986 Comic Images one."
+    },
+    {
+      "title": "Within that set, the lowest-numbered card that shows the character in the artwork.",
+      "body": "Shows, not names. A character on the card is on the card whether or not the caption mentions them, and the scene card collectors chase usually sits far above the one that comes first. Genie is #6 of the 1993 SkyBox Aladdin set, not the #43 scene card this collection named for months."
+    }
+  ]
+}

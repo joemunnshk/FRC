@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { cards } from '../lib/cards'
 import { cardDetails } from '../lib/cardDetails'
+import RULES from '../data/method-rules.json'
 import { METHOD_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createFileRoute('/method')({
@@ -38,44 +39,24 @@ function MethodPage() {
 
       <h1>How this was built</h1>
 
-      <p className="method-lede">
-        Every entry here claims to name a character’s first trading card. That is a stronger claim
-        than it sounds, and it is the one this collection has got wrong most often.
-      </p>
+      <p className="method-lede">{RULES.lede}</p>
 
       <h2 id="rookie">What counts as a rookie card</h2>
       {/* The masthead link lands on this heading, so the four tests follow it
           immediately. They used to sit under two paragraphs of background,
           which put the thing the link promised below the fold. The background
           is still here — it just comes after the answer now. */}
-      <p>
-        Fictional characters have no rookie season to anchor the term, so this collection uses four
-        tests. An entry has to pass all four.
-      </p>
+      <p>{RULES.intro}</p>
+      {/* The lede and the four tests are the one part of this page a reader
+          with no JavaScript still gets — the prerender writes them into a
+          <noscript> block. They live in method-rules.json so that copy is
+          the same copy, not a transcription of it. */}
       <ol className="rule-list">
-        <li>
-          <strong>It has to be a card.</strong> Something PSA or CGC would put in a holder:
-          licensed cardboard, printed to be kept. Stickers, menko, promos, telephone cards and
-          playing-card decks all count, and all are graded. Tattoos, transfers, pogs and tokens do
-          not — nothing you stick to your arm or stack on a table. Where the line is arguable the
-          entry says so out loud.
-        </li>
-        <li>
-          <strong>It has to be officially licensed.</strong> Printed under licence from whoever owns
-          the character. Custom cards, fantasy issues and unlicensed reprints are not firsts, however
-          old they look.
-        </li>
-        <li>
-          <strong>It has to be the earliest set.</strong> An earlier set beats a lower number every
-          time. Wolverine’s 1984 Leaf sticker comes before his 1986 Comic Images one.
-        </li>
-        <li>
-          <strong>Within that set, the lowest-numbered card that shows the character in the
-          artwork.</strong> Shows, not names. A character on the card is on the card whether or not
-          the caption mentions them, and the scene card collectors chase usually sits far above the
-          one that comes first. Genie is #6 of the 1993 SkyBox Aladdin set, not the #43
-          scene card this collection named for months.
-        </li>
+        {RULES.tests.map((test) => (
+          <li key={test.title}>
+            <strong>{test.title}</strong> {test.body}
+          </li>
+        ))}
       </ol>
       <p>
         The first test used to be narrower: telephone cards and playing-card decks were excluded on
