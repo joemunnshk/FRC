@@ -332,6 +332,17 @@ main:focus {
   align-items: flex-start;
 }
 
+/* What the site is, in one line, beside the mark. Capped at 46 characters a
+   line so it breaks into two tidy lines rather than one long ribbon. */
+.subtitle {
+  margin: 0;
+  max-width: 46ch;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+
 /* The one claim the whole collection rests on, one click from every page. */
 .rule-link {
   font-family: var(--mono, ui-monospace, SFMono-Regular, Menlo, monospace);
@@ -998,6 +1009,16 @@ main:focus {
 
   .masthead-copy {
     align-items: center;
+  }
+
+  /* The reason this line was cut in the first place: at body size it took
+     71px of an 844px screen before a single card appeared. Smaller, tighter
+     and centred, it costs about half that. */
+  .subtitle {
+    font-size: 0.82rem;
+    line-height: 1.45;
+    text-align: center;
+    max-width: 34ch;
   }
 
   /* Pinned, the tabs and both dropdowns ate half a phone screen. */

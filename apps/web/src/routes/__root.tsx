@@ -61,9 +61,14 @@ function RootLayout() {
             </span>
           </Link>
           <div className="masthead-copy">
-            {/* The tagline that sat here said what the grid below already says
-                — dated cards, with their sets, in a ruled table. On a phone it
-                cost 71px of an 844px screen before a single card was visible. */}
+            {/* Says what the site is, for someone who has arrived on it for
+                the first time and has no idea. It was cut in the layout pass
+                for the room it took on a phone; it reads smaller and tighter
+                there now rather than not at all. */}
+            <p className="subtitle">
+              The first-ever trading card for every character you grew up with. Dated, sourced, and
+              shown as it was printed.
+            </p>
             {/* What counts as a rookie card is genuinely disputed, and this
                 whole collection is one long answer to it. The rule belongs
                 where a first-time visitor will see it, not only in a footer
