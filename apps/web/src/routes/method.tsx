@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { cards } from '../lib/cards'
+import { METHOD_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createFileRoute('/method')({
   component: MethodPage,
@@ -14,6 +15,7 @@ export const Route = createFileRoute('/method')({
  * choice, and a visitor has no way to tell unless it is written down.
  */
 function MethodPage() {
+  usePageTitle(METHOD_TITLE)
   const withNote = cards.filter((c) => c.note).length
   const measured = cards.filter((c) => c.priceBasis === 'raw').length
   const noPrice = cards.filter((c) => c.priceBasis === 'none').length

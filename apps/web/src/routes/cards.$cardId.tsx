@@ -13,6 +13,7 @@ import {
 } from '../lib/cards'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
+import { cardTitle, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createFileRoute('/cards/$cardId')({
   loader: ({ params }) => {
@@ -39,6 +40,7 @@ function neighbours(card: Card) {
 
 function CardDetailPage() {
   const card = Route.useLoaderData()
+  usePageTitle(cardTitle(card.character, card.year))
   const display = getCardDisplay(card)
   const universe = getUniverse(card.franchise)
   const navigate = useNavigate()

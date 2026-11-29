@@ -10,6 +10,7 @@ import {
 } from '../lib/cards'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
+import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
 
 type SortKey = 'oldest' | 'newest' | 'revenue' | 'name'
 type View = 'gallery' | 'checklist'
@@ -84,6 +85,7 @@ export const Route = createFileRoute('/')({
 })
 
 function HomePage() {
+  usePageTitle(HOME_TITLE)
   const params = Route.useSearch()
   const navigate = useNavigate({ from: Route.fullPath })
 

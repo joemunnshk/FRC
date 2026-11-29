@@ -1,6 +1,7 @@
 import { createRootRoute, Link, Outlet } from '@tanstack/react-router'
 import { Logo, LogoMark } from '../components/Logo'
 import { cards } from '../lib/cards'
+import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createRootRoute({
   component: RootLayout,
@@ -13,6 +14,7 @@ export const Route = createRootRoute({
  * is the one page a visitor cannot recover from on their own.
  */
 function NotFound() {
+  usePageTitle(NOT_FOUND_TITLE)
   return (
     <div className="not-found">
       <p className="not-found-code">404</p>
