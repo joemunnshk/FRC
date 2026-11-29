@@ -147,14 +147,16 @@ function HomePage() {
   /**
    * On a phone the toolbar was the first screen: three tabs, a search box,
    * two dropdowns and a view toggle came to 482px of an 844px window, so a
-   * first-time visitor met a control panel and one card. Universe, sort and
-   * view now sit behind a button at that size. Search and the tabs stay out,
-   * because they are what somebody actually arrives wanting.
+   * first-time visitor met a control panel and one card.
+   *
+   * They open on the page, as they do on a desktop, and can be put away. A
+   * control nobody can see is a control nobody uses, and hiding universe and
+   * sort by default made them cost a tap to discover rather than none.
    *
    * The button is hidden above 640px, where there is room for all of it, and
    * this class does nothing there.
    */
-  const [showFilters, setShowFilters] = useState(false)
+  const [showFilters, setShowFilters] = useState(true)
 
   // The URL changed from somewhere other than the box itself: back, forward,
   // a pasted link, or Reset all filters.

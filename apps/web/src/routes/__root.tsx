@@ -76,14 +76,14 @@ function RootLayout() {
 
                 It used to be named "What counts as a rookie card" here and
                 "How this was built" in the footer: two names for one page.
-                One name now, and it lands on the section that answers the
-                question rather than at the top of the page. */}
-            <Link
-              to="/method"
-              hash="rookie"
-              className="rule-link"
-              activeProps={{ 'aria-current': 'page' }}
-            >
+                One name now.
+
+                It used to carry hash="rookie" so it landed on the section
+                answering the question. On a phone that section is most of a
+                screen down, so following the link dropped you into the middle
+                of a page you had never seen the top of. A link to a page goes
+                to the page. */}
+            <Link to="/method" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
               How this was built →
             </Link>
           </div>

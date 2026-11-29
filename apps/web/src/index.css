@@ -1051,15 +1051,26 @@ main:focus {
   }
 
   .site-header {
-    padding: 0.9rem 0 0.75rem;
+    padding: 0.5rem 0 0.7rem;
   }
+
+  /* Card and method pages set their own header padding; they get the same
+     trim, and keep the side padding those pages need. */
+  #root:has(.detail-page) .site-header,
+  #root:has(.method-page) .site-header {
+    padding: 0.5rem 1.25rem 0.7rem;
+  }
+
+  /* The back link had 3rem under it and 2.5–3rem of page padding above it,
+     which put most of a thumb-scroll between the header and the first word
+     on a screen that has none to spare. */
+  .back-link {
+    margin-bottom: 1rem;
+  }
+
 
   .masthead-copy {
     gap: 0.4rem;
-  }
-
-  .site-header {
-    padding: 1.4rem 0 1rem;
   }
 
   /* Too narrow to sit side by side — stack and centre instead. */
@@ -1967,3 +1978,18 @@ main:focus {
   color: var(--accent);
 }
 
+/* Phone page padding, last in the file on purpose.
+
+   .method-page and .detail-page declare their padding further up, and a media
+   query adds no specificity — so an override written earlier in the file loses
+   to the base rule no matter how narrow the screen. The same shadowing had the
+   masthead keeping 1.4rem of padding after it was told to take 0.5rem. */
+@media (max-width: 640px) {
+  .method-page {
+    padding: 1.1rem 1.25rem 4rem;
+  }
+
+  .detail-page {
+    padding: 1.1rem 1.25rem 4.5rem;
+  }
+}
