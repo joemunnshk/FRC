@@ -70,7 +70,17 @@ function CardDetailPage() {
             say, all in one viewport. The gallery tile keeps its label, where
             it is the only explanation there is. */}
         {card.image ? (
-          <img src={`${import.meta.env.BASE_URL}cards/${card.image}`} alt={card.character} />
+          /* This is the page's LCP image and the reason the page exists, so
+             it gets an explicit priority hint rather than competing with the
+             font and script requests. Every card file is 800x1120. */
+          <img
+            src={`${import.meta.env.BASE_URL}cards/${card.image}`}
+            alt={card.character}
+            width={800}
+            height={1120}
+            fetchPriority="high"
+            decoding="async"
+          />
         ) : (
           <div className="no-card-art">
             <span className="no-card-mark">?</span>

@@ -317,6 +317,13 @@ function HomePage() {
                   <img
                     src={`${import.meta.env.BASE_URL}cards/thumbs/${card.image}`}
                     alt={card.character}
+                    /* Every thumbnail is generated at 480x672 by
+                       scripts/images/reprocess.sh, so the ratio is known and
+                       fixed. .tile-thumb already reserves the box with
+                       aspect-ratio, but the attributes make the reservation
+                       survive a stylesheet that has not loaded yet. */
+                    width={480}
+                    height={672}
                     loading="lazy"
                     decoding="async"
                   />
