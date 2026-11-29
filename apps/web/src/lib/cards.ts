@@ -214,6 +214,29 @@ function printedNumber(setInfo: string): number | null {
  * universe is represented by a card or not at all.
  */
 /**
+ * What the entry knows about whether a card exists.
+ *
+ * Three states, because the collection has three and used to show two:
+ *   'named'        — the entry names a set. Most entries.
+ *   'unidentified' — a card almost certainly exists, and nobody has pinned
+ *                    one down. Totoro: Ghibli licensed telephone cards from
+ *                    1988 and not one survivor can be dated.
+ *   'none'         — no card was ever made. Calvin and Hobbes, where
+ *                    Watterson refused every licence.
+ *
+ * The middle one is why this exists. It used to be folded into 'none', so
+ * the gallery told readers flatly that no card was ever released for a
+ * character whose own entry explains that one probably exists.
+ */
+export type CardStatus = 'named' | 'unidentified' | 'none'
+
+export function cardStatus(card: Pick<Card, 'setInfo'>): CardStatus {
+  if (card.setInfo.startsWith('No trading card release')) return 'none'
+  if (card.setInfo.startsWith('No card identified')) return 'unidentified'
+  return 'named'
+}
+
+/**
  * Whether a card was ever printed of this character.
  *
  * noCardReason carries two different facts, which is why this exists.
@@ -228,7 +251,7 @@ function printedNumber(setInfo: string): number | null {
  * has a card whether or not we have photographed it.
  */
 export function cardExists(card: Pick<Card, 'setInfo'>): boolean {
-  return !card.setInfo.startsWith('No trading card release')
+  return cardStatus(card) === 'named'
 }
 
 export const universeFirsts: Card[] = (() => {

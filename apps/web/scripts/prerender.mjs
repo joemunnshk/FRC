@@ -102,7 +102,8 @@ for (const c of cards) {
 // six, because Knuckles, Shadow, Amy Rose, Paddington, Chloe and Sullivan
 // all have cards named in their own set lines. Same rule as cardExists() in
 // src/lib/cards.ts, which this script cannot import.
-const indexed = cards.filter((c) => !c.setInfo.startsWith('No trading card release')).length
+const NAMES_A_CARD = (c) => !/^(No trading card release|No card identified)/.test(c.setInfo)
+const indexed = cards.filter(NAMES_A_CARD).length
 const homeDesc =
   `The first trading card ever printed for ${indexed} fictional characters. Dated, sourced, priced from sold listings, and shown as it was printed.`
 const homeHead = [

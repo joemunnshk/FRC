@@ -2,7 +2,7 @@ import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   cardsInTab,
-  cardExists,
+  cardStatus,
   TAB_LABELS,
   TAB_LABELS_SHORT,
   compareChronologically,
@@ -12,10 +12,22 @@ import {
   fold,
   matchesSearch,
   type Tab,
+  type CardStatus,
 } from '../lib/cards'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
+
+/* Three absences, and saying the wrong one is a lie about the franchise.
+   Knuckles has a 1994 Panini sticker named in his own set line; what he has
+   not got is a photograph of it. Totoro has neither — but Ghibli did licence
+   telephone cards, so "never released" would be false of him too. Calvin and
+   Hobbes is the only kind this collection can state flatly. */
+const NO_CARD_LABEL: Record<CardStatus, string> = {
+  named: 'Photograph still to come',
+  unidentified: 'No card identified yet',
+  none: 'No card ever released',
+}
 
 type SortKey =
   | 'oldest'
@@ -562,13 +574,7 @@ function HomePage() {
                 ) : (
                   <div className="no-card-art">
                     <span className="no-card-mark">?</span>
-                    {/* Two different absences, and saying the wrong one is a
-                        lie about the franchise. Knuckles has a 1994 Panini
-                        sticker named in his own set line; what he has not got
-                        is a photograph of it. */}
-                    <span className="no-card-label">
-                      {cardExists(card) ? 'Photograph still to come' : 'No card ever released'}
-                    </span>
+                    <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
                   </div>
                 )}
               </div>

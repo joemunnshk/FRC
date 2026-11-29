@@ -29,7 +29,7 @@ const universeFirstIds = (() => {
     // Only entries where no card was ever printed are ineligible. An entry
     // that names a set but has no photograph yet is still that universe's
     // first card. See cardExists() in apps/web/src/lib/cards.ts.
-    if (c.setInfo.startsWith('No trading card release')) continue
+    if (c.setInfo.match(/^(No trading card release|No card identified)/)) continue
     const u = universeOf(c.franchise)
     const held = best.get(u)
     if (!held) { best.set(u, c); continue }
