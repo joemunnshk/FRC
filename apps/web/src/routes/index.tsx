@@ -213,6 +213,20 @@ function HomePage() {
           phone screen. The tab a reader just pressed says which list they are
           looking at; a paragraph repeating it is layout debt. */}
 
+      {/* The empty state used to live inside .card-grid, which carries
+          is-hidden (display:none) in checklist view — so searching for
+          something with no matches in that view rendered a blank page, and
+          the one escape hatch the design provides was unreachable at exactly
+          the moment it was needed. It sits outside both views now. */}
+      {filtered.length === 0 && (
+        <div className="empty-state">
+          <p>No cards match your search.</p>
+          <button className="reset-filters" onClick={resetFilters}>
+            Reset all filters
+          </button>
+        </div>
+      )}
+
       {view === 'checklist' && filtered.length > 0 && (
         <div className="checklist-wrap">
           <table className="checklist">
@@ -263,15 +277,13 @@ function HomePage() {
         </div>
       )}
 
-      <div className={view === 'checklist' ? 'card-grid is-hidden' : 'card-grid'}>
-        {filtered.length === 0 && (
-          <div className="empty-state">
-            <p>No cards match your search.</p>
-            <button className="reset-filters" onClick={resetFilters}>
-              Reset all filters
-            </button>
-          </div>
-        )}
+      {/* With no matches the grid would still draw its top and bottom rules,
+          stacking two stray hairlines under the empty state. */}
+      <div
+        className={
+          view === 'checklist' || filtered.length === 0 ? 'card-grid is-hidden' : 'card-grid'
+        }
+      >
         {filtered.map((card) => {
           const display = getCardDisplay(card, tab)
           return (

@@ -605,8 +605,10 @@ p {
 
 /* Empty state */
 
+/* Sits outside both views now, not inside the grid, so it no longer needs a
+   grid-column — it needs to hold the space the grid would have filled. */
 .empty-state {
-  grid-column: 1 / -1;
+  flex: 1;
   text-align: center;
   padding: 6rem 1rem;
 }
