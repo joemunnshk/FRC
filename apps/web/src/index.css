@@ -359,9 +359,17 @@ p {
   gap: 0.75rem;
 }
 
+/* The search control is a .control like Universe and Sort, but its field is
+   the one that should absorb the spare width in the row. */
+.search-control {
+  flex: 1 1 320px;
+}
+
 .search-field {
   position: relative;
-  flex: 1 1 280px;
+  display: block;
+  flex: 1;
+  min-width: 0;
 }
 
 .search-input {
@@ -934,8 +942,18 @@ p {
     min-width: 0;
   }
 
+  /* These used to be display:none below 640px, which removed the only
+     accessible name the selects had, on the device PRODUCT.md calls
+     first-class. Keep the name; shrink it instead. */
   .control > span {
-    display: none;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+  }
+
+  /* Sharing a row with Universe left the search field about five characters
+     wide. It gets the row to itself. */
+  .search-control {
+    flex: 1 0 100%;
   }
 
   .search-field {

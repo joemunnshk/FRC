@@ -126,17 +126,27 @@ function HomePage() {
         </div>
 
         <div className="controls">
-          <div className="search-field">
-            <input
-              ref={searchRef}
-              type="search"
-              className="search-input"
-              placeholder="Search characters or sets"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-            />
-            <span className="search-hint">/</span>
-          </div>
+          {/* Universe and Sort carry visible mono labels; search carried only
+              a placeholder, which vanishes on the first keystroke and gave the
+              control no accessible name at all. Same label as its neighbours
+              now, and the placeholder drops to the example it should always
+              have been. */}
+          <label className="control search-control">
+            <span>Search</span>
+            <span className="search-field">
+              <input
+                ref={searchRef}
+                type="search"
+                className="search-input"
+                placeholder="Character or set"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+              />
+              <span className="search-hint" aria-hidden="true">
+                /
+              </span>
+            </span>
+          </label>
 
           {/* The control filters by universe — Disney, Marvel — not by the
               franchise field, so the label says universe. */}
