@@ -50,7 +50,22 @@ function head(c) {
   // slashless form to it. The canonical has to name the URL that answers 200,
   // not the one that redirects.
   const url = `${SITE}/cards/${c.id}/`
-  const img = c.image ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/favicon.svg`
+  /* The card's own photograph where there is one. The old fallback was
+     favicon.svg, which almost no platform will render as a preview — the
+     eleven entries without a photograph were being shared with no image at
+     all. They get the site card instead.
+
+     The card photographs are 5:7. Every platform crops an og:image to about
+     1.91:1, which through a portrait card is a horizontal slice of its
+     middle, so those pages ask for the square summary layout rather than the
+     wide one. Only the site card, which is drawn at 1200x630, asks for wide. */
+  const hasPhoto = Boolean(c.image)
+  const img = hasPhoto ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/og.jpg`
+  const dims = hasPhoto
+    ? [`<meta property="og:image:width" content="800" />`,
+       `<meta property="og:image:height" content="1120" />`]
+    : [`<meta property="og:image:width" content="1200" />`,
+       `<meta property="og:image:height" content="630" />`]
   return [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(desc)}" />`,
@@ -61,7 +76,9 @@ function head(c) {
     `<meta property="og:description" content="${esc(desc)}" />`,
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:image" content="${esc(img)}" />`,
-    `<meta name="twitter:card" content="summary_large_image" />`,
+    ...dims,
+    `<meta property="og:image:alt" content="${esc(c.setInfo.slice(0, 120))}" />`,
+    `<meta name="twitter:card" content="${hasPhoto ? 'summary' : 'summary_large_image'}" />`,
     `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(desc)}" />`,
     `<meta name="twitter:image" content="${esc(img)}" />`,
@@ -122,11 +139,14 @@ const homeHead = [
   `<meta property="og:title" content="Fictional Rookie Cards" />`,
   `<meta property="og:description" content="${esc(homeDesc)}" />`,
   `<meta property="og:url" content="${SITE}/" />`,
-  `<meta property="og:image" content="${SITE}/cards/superman-1940-no1.jpg" />`,
+  `<meta property="og:image" content="${SITE}/og.jpg" />`,
+  `<meta property="og:image:width" content="1200" />`,
+  `<meta property="og:image:height" content="630" />`,
+  `<meta property="og:image:alt" content="Fictional Rookie Cards — Mickey Mouse 1931, Popeye 1933, Superman 1940 and Charizard 1996" />`,
   `<meta name="twitter:card" content="summary_large_image" />`,
   `<meta name="twitter:title" content="Fictional Rookie Cards" />`,
   `<meta name="twitter:description" content="${esc(homeDesc)}" />`,
-  `<meta name="twitter:image" content="${SITE}/cards/superman-1940-no1.jpg" />`,
+  `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
 ].join('\n    ')
 
 const home = shell.replace(/<title>[^<]*<\/title>/, homeHead)
@@ -147,11 +167,14 @@ const methodHead = [
   `<meta property="og:title" content="How this was built" />`,
   `<meta property="og:description" content="${esc(methodDesc)}" />`,
   `<meta property="og:url" content="${SITE}/method/" />`,
-  `<meta property="og:image" content="${SITE}/cards/superman-1940-no1.jpg" />`,
+  `<meta property="og:image" content="${SITE}/og.jpg" />`,
+  `<meta property="og:image:width" content="1200" />`,
+  `<meta property="og:image:height" content="630" />`,
+  `<meta property="og:image:alt" content="Fictional Rookie Cards — Mickey Mouse 1931, Popeye 1933, Superman 1940 and Charizard 1996" />`,
   `<meta name="twitter:card" content="summary_large_image" />`,
   `<meta name="twitter:title" content="How this was built" />`,
   `<meta name="twitter:description" content="${esc(methodDesc)}" />`,
-  `<meta name="twitter:image" content="${SITE}/cards/superman-1940-no1.jpg" />`,
+  `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
 ].join('\n    ')
 mkdirSync(join(dist, 'method'), { recursive: true })
 writeFileSync(join(dist, 'method', 'index.html'), shell.replace(/<title>[^<]*<\/title>/, methodHead))
