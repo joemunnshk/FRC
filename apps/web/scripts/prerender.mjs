@@ -19,7 +19,14 @@ const root = join(here, '..')
 const dist = join(root, 'dist')
 const SITE = 'https://joemunnshk.github.io/FRC'
 
-const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8'))
+// The collection is stored in two files so the gallery does not have to
+// download a card page's worth of prose for all 328 of them. Here they go
+// back together: a prerendered page carries the whole entry.
+const details = JSON.parse(readFileSync(join(root, 'src/data/card-details.json'), 'utf8'))
+const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8')).map((c) => ({
+  ...c,
+  ...details[c.id],
+}))
 const shell = readFileSync(join(dist, 'index.html'), 'utf8')
 
 const esc = (s) =>

@@ -3,7 +3,9 @@
 // claim is TRUE — that is the separate, per-card content pass.
 const fs = require('fs')
 const ROOT = require('path').join(__dirname, '..', 'apps', 'web')
+const details = JSON.parse(fs.readFileSync(ROOT + '/src/data/card-details.json', 'utf8'))
 const cards = JSON.parse(fs.readFileSync(ROOT + '/src/data/cards.json', 'utf8'))
+  .map((c) => ({ ...c, ...details[c.id] }))
 const onDisk = new Set(fs.readdirSync(ROOT + '/public/cards'))
 
 const F = {}

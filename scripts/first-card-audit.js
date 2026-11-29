@@ -13,7 +13,9 @@
 //
 // Run: node scripts/first-card-audit.js
 const fs = require('fs')
+const details = require(__dirname + '/../apps/web/src/data/card-details.json')
 const cards = require(__dirname + '/../apps/web/src/data/cards.json')
+  .map((c) => ({ ...c, ...details[c.id] }))
 const src = fs.readFileSync(__dirname + '/../apps/web/src/lib/universes.ts', 'utf8')
 const map = {}
 for (const line of src.split('\n')) {

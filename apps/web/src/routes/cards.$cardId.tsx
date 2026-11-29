@@ -16,10 +16,17 @@ import { getUniverse } from '../lib/universes'
 import { cardTitle, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createFileRoute('/cards/$cardId')({
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     const card = cards.find((c) => c.id === params.cardId)
     if (!card) throw notFound()
-    return card
+    /* Imported here rather than at the top of the file, and that is the whole
+       point of it. A static import makes card-details.json a dependency of
+       this route's chunk, and Vite then preloads it from index.html — so the
+       home page fetched 130KB of descriptions and source lists it never
+       draws. Asked for at the moment a card is opened, it is fetched when it
+       is wanted and not before. */
+    const { fullCard } = await import('../lib/cardDetails')
+    return fullCard(card)
   },
   component: CardDetailPage,
 })

@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { cards } from '../lib/cards'
+import { cardDetails } from '../lib/cardDetails'
 import { METHOD_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createFileRoute('/method')({
@@ -19,9 +20,9 @@ function MethodPage() {
   const withNote = cards.filter((c) => c.note).length
   const measured = cards.filter((c) => c.priceBasis === 'raw').length
   const noPrice = cards.filter((c) => c.priceBasis === 'none').length
-  const thin = cards.filter((c) => /too (few|thin)/i.test(c.estimatedValue)).length
-  const certs = cards.filter((c) => c.exampleCert).length
-  const certNumbers = cards.filter((c) => c.exampleCert?.cert).length
+  const thin = cards.filter((c) => /too (few|thin)/i.test(cardDetails[c.id].estimatedValue)).length
+  const certs = cards.filter((c) => cardDetails[c.id].exampleCert).length
+  const certNumbers = cards.filter((c) => cardDetails[c.id].exampleCert?.cert).length
   const mismatched = cards.filter((c) => {
     const [head, tail = ''] = c.setInfo.split(/shown:/i)
     const want = [...head.matchAll(/#\s?(\d+)/g)].map((m) => m[1])

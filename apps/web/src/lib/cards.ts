@@ -95,16 +95,21 @@ export const CERT_LOOKUP: Partial<Record<Grader, (cert: string) => string>> = {
   BGS: (c) => `https://www.beckett.com/grading/card-lookup?certnum=${c}`,
 }
 
+/**
+ * A card as the gallery and the checklist need it.
+ *
+ * Six fields live in card-details.json instead — description, funFacts,
+ * estimatedValue, gradedPrices, exampleCert and sources. They are 85% of the
+ * data by weight and nothing outside a card's own page reads them, and the
+ * home page was downloading all of it to draw a grid of names and prices.
+ * See lib/cardDetails.ts, which only the card and method routes import.
+ */
 export interface Card {
   id: string
   franchise: string
   character: string
   year: number
   setInfo: string
-  description: string
-  funFacts: string[]
-  /** The full prose valuation, shown on the card's own page. */
-  estimatedValue: string
   /**
    * The one-line price for the grid, always in US dollars: "$25 – $140",
    * "Under $1", "—". Derived from estimatedValue but authored, not parsed, so
@@ -113,17 +118,6 @@ export interface Card {
   rawPriceUsd: string
   /** What rawPriceUsd is a price for. Most are ungraded singles. */
   priceBasis: PriceBasis
-  /**
-   * Sold prices for certified copies, cheapest grade first. Empty until the
-   * card has been through a comps pass — most entries have none, which is why
-   * this is a block on the card's own page and not a column in the grid.
-   */
-  gradedPrices: GradedPrice[]
-  /**
-   * The slab actually pictured on this card's page, read off its label. Null
-   * when the photograph is of a raw card.
-   */
-  exampleCert: ExampleCert | null
   /** Filename in public/cards. Empty when this franchise never had a trading card. */
   image: string
   /** Why no card exists. Empty when the franchise does have one. */
@@ -142,8 +136,6 @@ export interface Card {
    * faith. Empty when nothing is outstanding.
    */
   note: string
-  /** References for this entry's claims. Empty until the entry has been checked. */
-  sources: Source[]
   /** PSA's population figures, where they have been read for this card. */
   psaPop?: PsaPop
   /**
