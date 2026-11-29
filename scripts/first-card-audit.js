@@ -36,7 +36,7 @@ const setKey = (s) => s.split(/[#—\-–(]/)[0].trim().toLowerCase()
 // the computed universe first, same rule as lib/cards.ts
 const best = new Map()
 for (const c of cards) {
-  if (c.noCardReason) continue
+  if (c.setInfo.startsWith('No trading card release')) continue
   const u = U(c.franchise)
   const h = best.get(u)
   if (!h) { best.set(u, c); continue }
@@ -69,7 +69,7 @@ for (const [u, c] of best) {
   if (n <= 1) continue
   const k = setKey(c.setInfo)
   const lower = cards.filter(
-    (x) => !x.noCardReason && U(x.franchise) === u && x.year === c.year &&
+    (x) => !x.setInfo.startsWith('No trading card release') && U(x.franchise) === u && x.year === c.year &&
       setKey(x.setInfo) === k && (num(x.setInfo) ?? Infinity) < n,
   )
   if (lower.length) {

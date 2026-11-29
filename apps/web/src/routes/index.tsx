@@ -2,6 +2,7 @@ import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   cardsInTab,
+  cardExists,
   TAB_LABELS,
   TAB_LABELS_SHORT,
   compareChronologically,
@@ -534,7 +535,13 @@ function HomePage() {
                 ) : (
                   <div className="no-card-art">
                     <span className="no-card-mark">?</span>
-                    <span className="no-card-label">No card ever released</span>
+                    {/* Two different absences, and saying the wrong one is a
+                        lie about the franchise. Knuckles has a 1994 Panini
+                        sticker named in his own set line; what he has not got
+                        is a photograph of it. */}
+                    <span className="no-card-label">
+                      {cardExists(card) ? 'Photograph still to come' : 'No card ever released'}
+                    </span>
                   </div>
                 )}
               </div>

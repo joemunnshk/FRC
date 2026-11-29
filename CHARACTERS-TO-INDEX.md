@@ -15,13 +15,21 @@ been indexed.
 
 ## Nintendo: two characters, two different problems
 
-**Wario** (debut Super Mario Land 2, 1992). The only graded 1992 Japanese
-Wario card found is a **telephone card**, and this collection's own rule
-excludes those — "Tattoos, transfers, pogs, game pieces and playing-card decks
-do not" count, and a phone card belongs with them. A "1992-95 Nintendo Super
-Power Club" Wario card also surfaced and is the better lead: a US Nintendo
-Power subscriber card, which would be cardboard issued to be collected.
-Needs dating and a photograph.
+**Wario** (debut Super Mario Land 2, 1992). The blocker here has been removed:
+the only graded 1992 Japanese Wario card found is a **telephone card**, and
+the rule that excluded those is gone as of 29 November 2026. The phone card is
+now the leading candidate and is the earliest thing we have. What it still
+needs is the usual: the graded listing found again, the grader and cert read
+off the slab, the issuer established, and a photograph. A "1992-95 Nintendo
+Super Power Club" Wario card also surfaced — a US Nintendo Power subscriber
+card — but its date range straddles 1992, so it only wins if it can be pinned
+to 1992 and the phone card cannot.
+
+A caution before indexing it: Japanese telephone cards are easy to misdate.
+They carry no printed year, 50-unit cards were sold from 1982 to the present,
+and sellers routinely date a card by the game on it rather than by the print
+run. Take the year from a grader's slab or a catalogue, not from a listing
+title.
 
 **Waluigi** (debut Mario Tennis, 2000). Nothing from the 2000s surfaced at
 all. Every Waluigi card found is an amiibo card from 2017 or a 2022 Panini

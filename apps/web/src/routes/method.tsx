@@ -54,9 +54,10 @@ function MethodPage() {
       <ol className="rule-list">
         <li>
           <strong>It has to be a card.</strong> Something PSA or CGC would put in a holder:
-          cardboard issued to be collected. Stickers, menko and promos count, and are graded every
-          day. Tattoos, transfers, pogs, game pieces and playing-card decks do not, and where the
-          line is arguable the entry says so out loud.
+          licensed cardboard, printed to be kept. Stickers, menko, promos, telephone cards and
+          playing-card decks all count, and all are graded. Tattoos, transfers, pogs and tokens do
+          not — nothing you stick to your arm or stack on a table. Where the line is arguable the
+          entry says so out loud.
         </li>
         <li>
           <strong>It has to be officially licensed.</strong> Printed under licence from whoever owns
@@ -75,6 +76,16 @@ function MethodPage() {
           scene card this collection named for months.
         </li>
       </ol>
+      <p>
+        The first test used to be narrower: telephone cards and playing-card decks were excluded on
+        the grounds that you use them rather than collect them. That line never survived contact
+        with the collection. Donald Duck’s 1938 first card is from a card game, Winnie-the-Pooh’s
+        1965 first card is from a card game, and Hello Kitty’s 1976 first card is an ordinary
+        playing deck. Japanese telephone cards are catalogued, traded and graded exactly like
+        trading cards, and through the 1980s they were often the only licensed card a character
+        had. So the rule now asks what it should have asked from the start: was it printed on card
+        stock, under licence, with the character on it.
+      </p>
       <p>
         The fourth test is the one this collection keeps getting wrong, and it has a tell: when a
         set’s title character is indexed at anything other than its first card, the number is

@@ -213,10 +213,28 @@ function printedNumber(setInfo: string): number | null {
  * #44 of it. Characters with no card ever released are not eligible: a
  * universe is represented by a card or not at all.
  */
+/**
+ * Whether a card was ever printed of this character.
+ *
+ * noCardReason carries two different facts, which is why this exists.
+ * Sometimes it means no card was ever made — Calvin and Hobbes, where
+ * Watterson refused every licence. Sometimes it means a card exists and we
+ * simply have no photograph of it yet — Knuckles, whose 1994 Panini sticker
+ * is named in his own setInfo. Only the first kind should ever be described
+ * to a reader as "no card ever released".
+ *
+ * setInfo is the marker, because it is the field that names the card: an
+ * entry with nothing to name says so there, and an entry that names a set
+ * has a card whether or not we have photographed it.
+ */
+export function cardExists(card: Pick<Card, 'setInfo'>): boolean {
+  return !card.setInfo.startsWith('No trading card release')
+}
+
 export const universeFirsts: Card[] = (() => {
   const best = new Map<string, Card>()
   for (const card of cards) {
-    if (card.noCardReason) continue
+    if (!cardExists(card)) continue
     const universe = getUniverse(card.franchise)
     const held = best.get(universe)
     if (!held) {
