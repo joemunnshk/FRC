@@ -57,6 +57,20 @@ function HomePage() {
 
   const inTab = useMemo(() => cards.filter((c) => c.categories.includes(tab)), [tab])
 
+  /**
+   * How many cards sit behind each filter. These are three constants over a
+   * fixed dataset, but they were being recomputed inside the render loop:
+   * three passes over 320 cards on every render, including every keystroke in
+   * the search box, for numbers that can never change.
+   */
+  const tabCounts = useMemo(
+    () =>
+      Object.fromEntries(
+        CATEGORIES.map((c) => [c, cards.filter((x) => x.categories.includes(c)).length]),
+      ) as Record<Category, number>,
+    [],
+  )
+
   /** How many cards sit in each universe, so the dropdown can show its size. */
   const universes = useMemo(() => {
     const counts = new Map<string, number>()
@@ -133,7 +147,7 @@ function HomePage() {
             >
               <span className="tab-label-full">{CATEGORY_LABELS[c]}</span>
               <span className="tab-label-short">{CATEGORY_LABELS_SHORT[c]}</span>
-              <span className="tab-count">{cards.filter((x) => x.categories.includes(c)).length}</span>
+              <span className="tab-count">{tabCounts[c]}</span>
             </button>
           ))}
         </div>
