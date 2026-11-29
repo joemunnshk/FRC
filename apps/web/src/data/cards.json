@@ -2593,7 +2593,21 @@
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "16",
+      "total": 49,
+      "byGrade": {
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 7,
+        "9": 16,
+        "10": 23
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1993/jurassic-park/117396"
+    }
   },
   {
     "id": "gta-no-card",
@@ -2758,7 +2772,21 @@
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "1",
+      "total": 11,
+      "byGrade": {
+        "2": 3,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 4,
+        "7": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1964/somportex-ltd-james-bond-film-scenes/84736"
+    }
   },
   {
     "id": "angry-birds-cards",
@@ -3237,7 +3265,22 @@
         "url": "https://en.onepiece-cardgame.com/"
       }
     ],
-    "note": "Luffy’s first card is the Bandai Carddass Hyper Battle “First Stage” C01 of November 1999 — which this database already holds as its own entry, so the claim here was refuted by its own neighbour. The OP01-003 named here is also an alternate-art parallel rather than the base card."
+    "note": "Luffy’s first card is the Bandai Carddass Hyper Battle “First Stage” C01 of November 1999 — which this database already holds as its own entry, so the claim here was refuted by its own neighbour. The OP01-003 named here is also an alternate-art parallel rather than the base card.",
+    "psaPop": {
+      "cardNo": "003",
+      "total": 1346,
+      "byGrade": {
+        "4": 2,
+        "5": 2,
+        "6": 19,
+        "7": 83,
+        "8": 332,
+        "9": 562,
+        "10": 346
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2022/one-piece-op01-romance-dawn/224322"
+    }
   },
   {
     "mediaRank": null,
