@@ -77,6 +77,33 @@ a title card rather than a character. No copy could be found for sale at any
 price, graded or raw, so it is recorded here rather than indexed on a guess.
 If one surfaces, it becomes Pokémon's Universe First and Gengar steps back.
 
+---
+
+## Two the tab still has wrong, both raised by Joe
+
+**Dragon Ball is not in a trading card game at all.** The entry is Bandai
+Carddass Set 1, November 1988 — and Carddass is not a TCG. Bulbapedia puts it
+plainly for the Pokémon equivalent: no attacks, no HP, cannot be played. The
+same is true here. Carddass is right for the *universe* first, where this
+collection already counts menko and confectionery issues as cards, but the
+Trading Card Games tab is a tab of games.
+
+The first actual Dragon Ball trading card game is **Score Entertainment's
+Dragon Ball Z Collectible Card Game, 2000** — Score's first product, later
+passed to Panini and discontinued in 2017. Bandai's own Dragon Ball
+Collectible Card Game did not arrive until July 2008.
+
+What that needs: the first set (Saiyan Saga), its card #1, a photograph and a
+price measured on that card. The Carddass Son Goku stays where it belongs, as
+Dragon Ball's universe first.
+
+**Beyblade is on #007 and should probably not be.** The entry is Takara /
+Hudson Soft Beyblade CCG #007 フロスティックドランザー. The collection holds
+#007, #012, #047, #120, #122, #182 and SP-002 from that set, so #007 is the
+lowest it *holds* — which is exactly the failure mode the first-card audit
+was written to catch. What #001 and #002 of that set are has not been
+established.
+
 ## The two that need a rule
 
 **Magic Alpha and Star Wars CCG Premiere print no collector numbers.** Both
