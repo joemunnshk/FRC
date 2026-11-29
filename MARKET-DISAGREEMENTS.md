@@ -188,18 +188,36 @@ debuted after 1967 and could never have been in it.
 The set's checklist is not published anywhere I could find, which is why every
 number above came off a slab or a photograph rather than a list.
 
-### Marvel characters still with no entry
+### All eight are now in
 
-You asked for eight. **Loki** (1966 Donruss #61) and **the Punisher** (1976 Topps)
-are in. The other six are not, and each needs its own dig:
+| Character | Card |
+|---|---|
+| Loki | 1966 Donruss #61 |
+| Punisher | 1976 Topps Marvel Super Heroes sticker |
+| Magneto | 1984 Leaf Secret Wars #60 |
+| Storm | 1984 Leaf Secret Wars #71 |
+| Professor X | 1987 Comic Images Marvel Universe #65 |
+| Silver Surfer | 1987 Comic Images Marvel Universe #67 |
+| Nick Fury | 1987 Comic Images Marvel Universe #78 |
+| Black Panther | 1987 Comic Images Marvel Universe #87 |
 
-- **Black Panther** — the earliest I found is a 1979 sticker #100 and a 1980
-  Reyauca (Venezuela) set. Neither is verified, and a 1967 or 1975 appearance may
-  exist.
-- **Silver Surfer** — nothing before the modern Topps sets turned up at all.
-- **Magneto**, **Professor X**, **Storm**, **Nick Fury** — searches returned
-  nothing usable. Storm and the others are probably 1980s (Leaf Secret Wars 1984
-  or Marvel Universe 1987), but I would be guessing.
+Two things worth knowing about these:
+
+**Storm is on #71, not the #72 sellers list.** The Secret Wars stickers are
+mosaic pieces: #71 is her head and torso, #72 is her legs and nothing else.
+Magneto is split the same way across #60, #61 and #62, and all three get sold
+as his rookie.
+
+**The 1980 Reyauca set (Venezuela) may beat four of these.** It carries Marvel
+stickers that sellers list as rookies for Black Panther and others, and it
+predates both the Leaf and Comic Images sets. I could not establish whether
+Reyauca was officially licensed, and our second test requires that, so none of
+these entries uses it. If it turns out to be licensed, Black Panther at least
+moves.
+
+How long these characters waited is itself striking: **Black Panther and the
+Silver Surfer both first appeared in 1966 and had no card until 1987** —
+twenty-one years. Magneto and Professor X waited twenty-one and twenty-four.
 
 ## Open — needs a ruling
 
