@@ -1432,6 +1432,75 @@ main:focus {
 }
 
 /* A short ladder, so it reads as a list of sales rather than a table. */
+/* The grade ladder, behind a disclosure.
+
+   The headline price above is the figure most readers came for; the ladder
+   answers a further question, so it opens on a click rather than sitting
+   under every price with more numbers than the headline. Native <details>:
+   no JavaScript, and Enter opens it from the keyboard. */
+.graded-detail {
+  border-top: 1px solid var(--border);
+  margin-top: 1.75rem;
+}
+
+.graded-detail summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  cursor: pointer;
+  padding: 0.9rem 1.6rem 0.9rem 0;
+  position: relative;
+  /* The default triangle sits outside the flex layout and cannot be placed;
+     the chevron below replaces it, matching the one on the selects. */
+  list-style: none;
+}
+
+.graded-detail summary::-webkit-details-marker {
+  display: none;
+}
+
+/* The field label is a heading, so it keeps the document outline; inside a
+   summary it loses the 2.5rem of air it gets elsewhere. */
+.graded-detail summary .field-label {
+  margin: 0;
+}
+
+.graded-summary-note {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Same chevron as the selects, same written-out --ink-faint, same reason. */
+.graded-detail summary::after {
+  content: '';
+  position: absolute;
+  right: 0.2rem;
+  top: 50%;
+  width: 10px;
+  height: 6px;
+  margin-top: -3px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%238a8a94' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    no-repeat center / 10px 6px;
+  transition: transform var(--ease);
+}
+
+.graded-detail[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.graded-detail summary:hover .field-label,
+.graded-detail summary:hover .graded-summary-note {
+  color: var(--ink-soft);
+}
+
+.graded-detail > *:last-child {
+  margin-bottom: 1.25rem;
+}
+
 .graded-ladder {
   margin: 0 0 0.75rem;
   display: flex;

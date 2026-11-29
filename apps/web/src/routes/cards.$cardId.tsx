@@ -146,10 +146,26 @@ function CardDetailPage() {
 
           {/* Graded sales and the certified copy in the photograph. Only a
               minority of cards have either, so the whole block is optional
-              rather than a row of empty columns on every page. */}
+              rather than a row of empty columns on every page.
+
+              It sits behind a disclosure now. The figure most readers want is
+              the raw one above — what an ungraded copy sells for — and the
+              grade ladder underneath it was answering a question they had not
+              asked yet, in more numbers than the headline itself. Open it and
+              it is all still here, in the same order. Native <details>, so it
+              works without JavaScript and a keyboard opens it with Enter. */}
           {(card.gradedPrices.length > 0 || card.exampleCert) && (
-            <>
-              <h2 className="field-label">Graded</h2>
+            <details className="graded-detail">
+              <summary>
+                <h2 className="field-label">Graded</h2>
+                <span className="graded-summary-note">
+                  {card.gradedPrices.length > 0
+                    ? card.gradedPrices.length === 1
+                      ? '1 grade'
+                      : `${card.gradedPrices.length} grades`
+                    : 'the copy shown'}
+                </span>
+              </summary>
               {card.gradedPrices.length > 0 && (
                 <dl className="graded-ladder">
                   {card.gradedPrices.map((g) => (
@@ -197,7 +213,7 @@ function CardDetailPage() {
                   .
                 </p>
               )}
-            </>
+            </details>
           )}
 
           {/* Somewhere to go next. The site values the card; the obvious
