@@ -3659,28 +3659,32 @@
     "noCardReason": "",
     "id": "cardfight-vanguard-2011",
     "franchise": "Cardfight!! Vanguard",
-    "character": "Dragonic Overlord",
+    "character": "Crimson Butterfly, Brigitte",
     "year": 2011,
-    "setInfo": "Bushiroad Cardfight!! Vanguard Trial Deck 2 TD02/001 ‘Dragonic Overlord’ (26 Feb 2011) — shown: BT01/S04 SP",
-    "description": "Pictured is BT01/S04 SP, another card of this character from the same set; the first. The description below is of the copy photographed. Bushiroad followed Weiss Schwarz with an original property of its own. Cardfight!! Vanguard launched on 12 March 2011 with Booster Set 1, Descent of the King of Knights, alongside a manga and anime built to promote it. Blaster Blade is the game's signature unit and the face of its first set.",
+    "setInfo": "Bushiroad Cardfight!! Vanguard Trial Deck 1 #TD01/001 紅蓮の蝶 ブリジッド ‘Crimson Butterfly, Brigitte’ (Japan, 2011)",
+    "description": "Bushiroad launched Cardfight!! Vanguard in Japan in 2011 with two trial decks released together, so neither came first by date and the lower deck number decides it: Trial Deck 1, card 001. That is not Blaster Blade, the card the game is named around and the one on the box — he is TD01/005. The first card is Crimson Butterfly, Brigitte, a grade 3 Royal Paladin with 10,000 power whose job is to be revealed on a drive check. English decks followed in December, six months behind.",
     "funFacts": [
-      "Launched simultaneously with its own manga and anime, all designed together as one product",
-      "Notably had no cost or mana system, an unusual design choice for a major TCG",
-      "Spent years as a top-ten seller before slipping out of the leading pack in 2025"
+      "Card 001 of Trial Deck 1. Blaster Blade, who the deck is named after, is 005",
+      "The two launch trial decks shipped on the same day, which is why the deck number breaks the tie rather than the date",
+      "The English printing of the same card, TD01/001EN, sells for about a dollar and a half — the Japanese original is the scarce one in the West"
     ],
-    "estimatedValue": "Dragonic Overlord’s first card is TD02/001 from Trial Deck 2, released 26 February 2011; even within Booster Set 1 he is BT01/004, so the BT01/S04 SP this entry used to name is neither his first card nor his first in that set. The previous figure was for the SP and has been withdrawn.",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
+    "estimatedValue": "Thinly traded outside Japan. The Japanese card shown is offered at about $17, with too few sales to measure a band. The English reprint of the same number is common and changes hands at $1.40 to $2, holo or not. The figure here is an asking price, not a measured one, and is marked as such.",
+    "rawPriceUsd": "$17",
+    "priceBasis": "asking",
     "gradedPrices": [],
     "exampleCert": null,
-    "image": "vanguard.jpg",
+    "image": "vanguard-td01-001.jpg",
     "sources": [
+      {
+        "label": "Cardfight!! Vanguard — official Trial Deck Vol.01 contents",
+        "url": "https://en.cf-vanguard.com/products/cat/trial"
+      },
       {
         "label": "Wikipedia — Cardfight!! Vanguard",
         "url": "https://en.wikipedia.org/wiki/Cardfight!!_Vanguard"
       }
     ],
-    "note": ""
+    "note": "The entry previously named Trial Deck 2, TD02/001 Dragonic Overlord, while showing a photograph of a different card again (BT01/S04 SP). Both are now replaced by the card the rule actually points at."
   },
   {
     "mediaRank": null,
