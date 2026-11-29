@@ -109,12 +109,18 @@ function HomePage() {
   return (
     <>
       <div className="toolbar">
-        <div className="tabs" role="tablist">
+        {/* These were role="tablist" / role="tab" / aria-selected, but the
+            pattern was only half built: no tabpanel, no aria-controls, no
+            roving tabindex and no arrow-key handler, so a screen reader
+            announced "tab, 1 of 3" pointing at nothing and the keys a tablist
+            promises did nothing. They are three filter buttons, so they are
+            marked as three filter buttons, matching the view toggle below. */}
+        <div className="tabs" role="group" aria-label="Card lists">
           {CATEGORIES.map((c) => (
             <button
               key={c}
-              role="tab"
-              aria-selected={tab === c}
+              type="button"
+              aria-pressed={tab === c}
               className={`tab${tab === c ? ' active' : ''}`}
               onClick={() => switchTab(c)}
             >
