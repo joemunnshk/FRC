@@ -244,32 +244,6 @@ main:focus {
   font-variant-numeric: tabular-nums;
 }
 
-/* The decade rule inside the gallery: a full-bleed row the grid cannot
-   squeeze, so the catalogue reads as a catalogue rather than a wall. */
-.card-grid .decade-rule {
-  grid-column: 1 / -1;
-  /* Equal air above and below. It was 1.6rem over 0.7rem, which read as a
-     label belonging to the gap rather than to the decade under it. */
-  padding: 0.85rem 0.9rem;
-  background: var(--bg-page);
-  /* The grid draws hairlines with 1px gaps over a lighter backdrop; without
-     this the rule would sit in a gap and look like a missing tile. */
-  box-shadow: 0 0 0 1px var(--border);
-}
-
-.card-grid .decade-rule .year {
-  font-size: 0.86rem;
-  color: var(--ink-soft);
-}
-
-/* The year line ends in a hairline running to the edge, which is the device
-   DESIGN.md describes. Inside the grid there are already hairlines above and
-   below every row, so a third one beside the year made three lines where the
-   eye needed one word. The year stands alone here. */
-.card-grid .decade-rule::after {
-  content: none;
-}
-
 /* Header */
 
 .site-header {
@@ -653,7 +627,10 @@ main:focus {
   /* The tab caption used to sit above this and carry the gap. With the caption
      cut, the grid owns its own breathing room — less than the caption took,
      which is the point of cutting it. */
-  margin: 2.25rem auto 0;
+  /* Straight on to the cards. This was 2.25rem, which with the grid's own
+     top rule and the toolbar's bottom rule made an empty band between two
+     lines. */
+  margin: 0.6rem auto 0;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
   gap: 1px;
@@ -742,12 +719,29 @@ main:focus {
 /* Franchise, year and — on the revenue sort — the money, all on one mono
    line above the name, as the marketplace sets its listings. */
 .card-tile .franchise {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
   font-family: var(--mono);
   font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--ink-faint);
   margin-bottom: 0.5rem;
+}
+
+/* The name gives way, the year does not. */
+.card-tile .franchise-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-tile .tile-year {
+  margin-left: auto;
+  flex: none;
+  white-space: nowrap;
 }
 
 .card-tile h2 {
@@ -837,7 +831,7 @@ main:focus {
   max-width: 1000px;
   width: 100%;
   margin: 0 auto;
-  padding: 3rem 1.5rem 7rem;
+  padding: 1.6rem 1.5rem 4.5rem;
   flex: 1;
 }
 
@@ -923,7 +917,9 @@ main:focus {
 }
 
 .detail-info .field-label {
-  margin-top: 2.5rem;
+  /* 2.5rem above every section was a centimetre of nothing between things
+     that belong together, repeated six times down a card page. */
+  margin-top: 1.6rem;
   font-family: var(--mono);
   font-size: 0.66rem;
   text-transform: uppercase;
@@ -1076,7 +1072,7 @@ main:focus {
 
 @media (max-width: 640px) {
   .card-grid {
-    margin-top: 1.25rem;
+    margin-top: 0.5rem;
   }
 
   /* The point of the phone layout: get to the cards.
@@ -1881,7 +1877,7 @@ main:focus {
    fifty-odd cards carry one, and a database of "firsts" that never admits
    doubt is asking to be believed on faith. */
 .card-note {
-  margin: 1.5rem 0 2rem;
+  margin: 1.1rem 0 1.4rem;
   padding: 1rem 1.15rem;
   border: 1px solid rgba(247, 183, 13, 0.35);
   border-left: 3px solid var(--accent);
@@ -2134,10 +2130,6 @@ main:focus {
 @media (max-width: 640px) {
   .detail-layout {
     gap: 1.4rem;
-  }
-
-  .detail-info .field-label {
-    margin-top: 1.75rem;
   }
 
   .card-note {

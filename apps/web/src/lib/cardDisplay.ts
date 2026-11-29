@@ -19,9 +19,13 @@ interface CardLike {
  * Unlimited.
  */
 export function getCardDisplay(card: CardLike, tab?: Tab): { title: string; badge: string } {
+  const universe = getUniverse(card.franchise)
+  // Universe Firsts answers "what is the first Marvel card", so Marvel is the
+  // headline and the character is the caption. Everywhere else the character
+  // is what a reader came for.
+  if (tab === 'universe') return { title: universe, badge: card.character.trim() }
   return {
     title: card.character.trim(),
-    badge:
-      tab === 'icons' || tab === 'universe' ? getUniverse(card.franchise) : card.franchise.trim(),
+    badge: tab === 'icons' ? universe : card.franchise.trim(),
   }
 }

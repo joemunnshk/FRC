@@ -1,5 +1,5 @@
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
-import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   cardsInTab,
   TAB_LABELS,
@@ -508,34 +508,10 @@ function HomePage() {
           view === 'checklist' || filtered.length === 0 ? 'card-grid is-hidden' : 'card-grid'
         }
       >
-        {filtered.map((card, i) => {
+        {filtered.map((card) => {
           const display = getCardDisplay(card, tab)
-          /**
-           * A decade rule, every time the decade turns.
-           *
-           * The Icons list is 290 cards and 61,000 pixels tall, and the only
-           * date on a tile is 10px of mono inside it. Scrolling it was
-           * falling through time with nothing to hold. DESIGN.md calls the
-           * year line "the catalogue device the whole design hangs off" and
-           * it was used everywhere except the one place with 61,000 pixels to
-           * organise.
-           *
-           * Only under the chronological sorts: under name or price the
-           * decades are not in order, so a rule saying 1930s would be a lie.
-           */
-          const decade = Math.floor(card.year / 10) * 10
-          const previous = filtered[i - 1]
-          const chronological = sort === 'oldest' || sort === 'newest'
-          const startsDecade =
-            chronological && (!previous || Math.floor(previous.year / 10) * 10 !== decade)
           return (
-            <Fragment key={card.id}>
-              {startsDecade && (
-                <div className="year-line decade-rule" aria-hidden="true">
-                  <span className="year tabular">{decade}s</span>
-                </div>
-              )}
-            <Link to="/cards/$cardId" params={{ cardId: card.id }} className="card-tile">
+            <Link key={card.id} to="/cards/$cardId" params={{ cardId: card.id }} className="card-tile">
               <div className="tile-thumb">
                 {/* The gallery draws these at about 300px wide, so it loads the
                     480px thumbnail rather than the 800px original — a third of
@@ -572,15 +548,27 @@ function HomePage() {
                     texture rather than a flag, and spent the brand accent
                     across most of the grid. The card's own page still carries
                     the full note, where there is room to say what is open. */}
+                {/* Two halves, not one run of text: the name truncates and
+                    the year holds the right edge, so a long franchise can
+                    never push the line onto a second row. */}
                 <div className="franchise">
-                  {display.badge}
-                  {display.badge && ' · '}
-                  {card.year}
-                  {sort === 'revenue' && card.revenueBillions !== null && ` · $${card.revenueBillions}B`}
-                  {card.note && (
-                    <span className="tile-note" title="Still unresolved">
-                      <span aria-hidden="true">•</span>
-                      <span className="sr-only"> still unresolved</span>
+                  <span className="franchise-name">
+                    {display.badge}
+                    {card.note && (
+                      <span className="tile-note" title="Still unresolved">
+                        <span aria-hidden="true">•</span>
+                        <span className="sr-only"> still unresolved</span>
+                      </span>
+                    )}
+                  </span>
+                  {/* Universe Firsts is a shelf of universes, and the
+                      universe is the headline there; the year is detail that
+                      belongs on the card's own page. */}
+                  {tab !== 'universe' && (
+                    <span className="tile-year tabular">
+                      {sort === 'revenue' && card.revenueBillions !== null
+                        ? `$${card.revenueBillions}B`
+                        : card.year}
                     </span>
                   )}
                 </div>
@@ -598,7 +586,6 @@ function HomePage() {
                 </div>
               </div>
             </Link>
-            </Fragment>
           )
         })}
       </div>
