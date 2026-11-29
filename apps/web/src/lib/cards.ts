@@ -188,10 +188,15 @@ function printedNumber(setInfo: string): number | null {
   const match =
     // #OP01-001, #G4-01 — a hash, a set code, then the card.
     text.match(/#\s*[A-Z]{1,4}\d*[-\s]?0*(\d{1,3})\b/) ??
-    // GD01-001, DM-01 — the same shape with no hash in front of it. Without
-    // this, Gundam and the Lord of the Rings TCG read as having no number at
-    // all, when both are on their set's card 1.
-    text.match(/\b[A-Z]{2,4}\d{0,2}-0*(\d{1,3})\b/) ??
+    // GD01-001, OP01-001 — the same shape with no hash in front of it, and
+    // without this Gundam and the Lord of the Rings TCG read as having no
+    // number at all when both are on their set's card 1.
+    //
+    // The set code has to carry digits of its own. "DM-01" is a set name
+    // with no card in it, and matching it made Duel Masters read as card 1
+    // when its card is 8/110 — a false reading that hid a real question
+    // about which card belongs in that entry.
+    text.match(/\b[A-Z]{2,4}\d{1,2}-0*(\d{1,3})\b/) ??
     // #1R1 — Decipher numbers a card by set, rarity and position, so the
     // digits that matter come first and a letter follows them.
     text.match(/#\s*0*(\d{1,3})(?=[A-Za-z]\d)/) ??
@@ -201,7 +206,11 @@ function printedNumber(setInfo: string): number | null {
     text.match(/\b0*(\d{1,3})\/\d{2,4}\b/) ??
     // WTR041 — a set code run straight into the card number. Two digits at
     // least, so the "1" in a set called ACT1 is not read as a card.
-    text.match(/\b[A-Z]{3}(\d{2,3})\b/)
+    text.match(/\b[A-Z]{3}(\d{2,3})\b/) ??
+    // "card 忍-1" — Bandai numbered the Naruto game by card type in kanji,
+    // and the word "card" in front is what keeps this from matching dates
+    // and set codes elsewhere in the line.
+    text.match(/\bcard\s+\S{1,6}-0*(\d{1,3})\b/i)
   return match ? Number(match[1]) : null
 }
 
