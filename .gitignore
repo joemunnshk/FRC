@@ -8,3 +8,8 @@ scripts/images/autocrop
 scripts/images/croprect
 scripts/images/inspect
 scripts/images/grid
+
+# Impeccable local caches (config.json is committed; caches are not)
+.impeccable/hook.cache.json
+.impeccable/critique/
+.impeccable/live/
