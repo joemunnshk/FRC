@@ -18,8 +18,8 @@ function NotFound() {
       <p className="not-found-code">404</p>
       <h1>That card isn’t here</h1>
       <p className="not-found-note">
-        The link may be mistyped, or it may point at an entry that has since been re-pointed at a
-        different card. Everything in the collection is reachable from the gallery.
+        The link may be mistyped, or it points at an entry that now names a different card.
+        Everything in the collection is reachable from the gallery.
       </p>
       <Link to="/" className="not-found-link">
         Browse all {cards.length} cards

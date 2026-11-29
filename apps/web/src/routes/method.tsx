@@ -51,7 +51,7 @@ function MethodPage() {
       </p>
       <ol className="rule-list">
         <li>
-          <strong>It has to be a card.</strong> Something PSA or CGC would put in a holder —
+          <strong>It has to be a card.</strong> Something PSA or CGC would put in a holder:
           cardboard issued to be collected. Stickers, menko and promos count, and are graded every
           day. Tattoos, transfers, pogs, game pieces and playing-card decks do not, and where the
           line is arguable the entry says so out loud.
@@ -63,13 +63,13 @@ function MethodPage() {
         </li>
         <li>
           <strong>It has to be the earliest set.</strong> An earlier set beats a lower number every
-          time — Wolverine’s 1984 Leaf sticker comes before his 1986 Comic Images one.
+          time. Wolverine’s 1984 Leaf sticker comes before his 1986 Comic Images one.
         </li>
         <li>
           <strong>Within that set, the lowest-numbered card that shows the character in the
           artwork.</strong> Shows, not names. A character on the card is on the card whether or not
           the caption mentions them, and the scene card collectors chase usually sits far above the
-          one that actually comes first. Genie is #6 of the 1993 SkyBox Aladdin set, not the #43
+          one that comes first. Genie is #6 of the 1993 SkyBox Aladdin set, not the #43
           scene card this collection named for months.
         </li>
       </ol>
@@ -80,7 +80,7 @@ function MethodPage() {
       </p>
       <p>
         There is no agreed definition to borrow, even in sports cards where the term comes from.
-        PSA’s own glossary is loose — a player’s first year of cards, and a player may have several
+        PSA’s own glossary is loose: a player’s first year of cards, and a player may have several
         rookie cards. Other collectors insist on the first widely distributed card in a licensed
         manufacturer’s base set, which is why Mickey Mantle’s 1952 Topps is called his rookie by
         almost everyone although his 1951 Bowman came first.
@@ -88,20 +88,20 @@ function MethodPage() {
 
       <h2>Where the prices come from</h2>
       <p>
-        Sold listings, measured on the card the entry names — never on the set, and never on the
+        Sold listings, measured on the card the entry names, never on the set, and never on the
         character’s other cards. {measured} entries carry a figure measured that way. It is the{' '}
         <strong>middle half of sold singles</strong>: the cheapest and dearest quarter are trimmed,
         because a 1966 card’s price is mostly its condition and the tails are not a market.
       </p>
       <p>
-        Sealed packs, boxes, lots and “you pick” listings are excluded — each of them inflates the
+        Sealed packs, boxes, lots and “you pick” listings are excluded. Each of them inflates the
         top of a band. Certified figures are the median per grade, and every one shows how many
         sales it rests on, because one auction is an anecdote and five are a price.
       </p>
       <p>
         A graded ladder only runs one way: the same card in a better holder is not worth less. Where
-        one went backwards the culprit was always a rung resting on a single sale — a damaged copy,
-        an auction nobody bid on, a mis-titled listing — so those rungs were removed. A rung with a
+        one went backwards the culprit was always a rung resting on a single sale: a damaged copy,
+        an auction nobody bid on, a mis-titled listing. Those rungs were removed. A rung with a
         real sample size stays even where the ladder stays bumpy, because then it is the market that
         is bumpy and not the measurement.
       </p>
@@ -114,7 +114,7 @@ function MethodPage() {
 
       <h2>What “Still unresolved” means</h2>
       <p>
-        {withNote} entries carry a note saying what is open — a card number that may not be the
+        {withNote} entries carry a note saying what is open: a card number that may not be the
         lowest, a date resting on a single source, a claim no reachable checklist could settle.
         Those notes are the point, not an embarrassment. A collection of “firsts” that never admits
         doubt is asking to be believed on faith.
@@ -126,14 +126,14 @@ function MethodPage() {
         photographed, and {certNumbers} of those give its certification number, so the slab can be
         looked up with the grader. A number is left off where the label could not be read, because
         a lookup that leads nowhere is worse than no lookup. {mismatched} entries show a different
-        card from the one indexed, and each says which — the right card has not been found to
+        card from the one indexed, and each says which. The right card has not been found to
         photograph yet.
       </p>
 
       <h2>Where it is still wrong</h2>
       <p>
         Probably in places nobody has checked. Every entry was re-checked against set checklists and
-        sold listings, and more than half were found to name the wrong card — so the sensible
+        sold listings, and more than half were found to name the wrong card, so the sensible
         assumption is that some still do. If you own a card that contradicts an entry, the entry is
         wrong and the card is right.
       </p>

@@ -115,7 +115,7 @@ function CardDetailPage() {
             </>
           )}
 
-          <div className="field-label">{card.image ? 'Estimated Value' : 'Collectibility'}</div>
+          <div className="field-label">{card.image ? 'Estimated value' : 'Collectibility'}</div>
           {/* The headline figure first, then the prose that qualifies it. */}
           {card.priceBasis !== 'none' && (
             <div className="price-headline">

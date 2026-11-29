@@ -207,7 +207,7 @@ function HomePage() {
       {/* The gallery's own heading. Hidden, because the masthead above already
           says it in type — but a screen reader and a search engine both need
           one h1 per page, and on this page the collection is the subject. */}
-      <h1 className="sr-only">Fictional Rookie Cards — {CATEGORY_LABELS[tab]}</h1>
+      <h1 className="sr-only">Fictional Rookie Cards, {CATEGORY_LABELS[tab]}</h1>
       {/* The caption that sat here restated the masthead tagline almost word
           for word, and the two together pushed the first card to 68% down a
           phone screen. The tab a reader just pressed says which list they are
@@ -234,7 +234,7 @@ function HomePage() {
               <tr>
                 <th className="col-year">Year</th>
                 <th>Character</th>
-                <th>Franchise</th>
+                <th>Universe</th>
                 {tab === 'media' && <th className="col-rev">Revenue</th>}
                 <th>Set</th>
                 {/* The column a collector scans for. The gallery shows it on
