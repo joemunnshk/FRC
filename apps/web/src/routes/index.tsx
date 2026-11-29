@@ -96,8 +96,11 @@ function HomePage() {
     setTab(next)
     setUniverse('All')
     setSort(DEFAULT_SORT[next])
-    // The caption explaining the new tab sits above the grid, so go back up to it.
-    window.scrollTo({ top: 0, behavior: 'smooth' })
+    // Switching list changes what is under the toolbar, so go back to the top.
+    // Smooth-scrolling a 24,000px document is exactly the motion that triggers
+    // vestibular symptoms, so honour the system setting and jump instead.
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
   }
 
   function resetFilters() {

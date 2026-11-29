@@ -122,6 +122,22 @@ p {
   border-radius: 2px;
 }
 
+/* The transitions here are colour and border only, at 150ms, so there is
+   nothing to replace: cutting them to near-zero keeps every state change
+   legible while removing the movement. The one genuinely harmful motion is
+   the smooth scroll on tab switch, handled in index.tsx. Scroll behaviour is
+   pinned here too, in case a future rule sets scroll-behavior globally. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 /* First thing in the tab order, visible only once focused. Uses the same
    amber focus treatment as every other control. */
 .skip-link {
