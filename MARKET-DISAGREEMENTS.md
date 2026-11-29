@@ -219,6 +219,44 @@ How long these characters waited is itself striking: **Black Panther and the
 Silver Surfer both first appeared in 1966 and had no card until 1987** —
 twenty-one years. Magneto and Professor X waited twenty-one and twenty-four.
 
+## Space Invaders — moved to 1978, on weaker evidence than most
+
+Space Invaders sat on a **Taito menko stamped © TAITO CORP. 1985**, which had a
+printed year. It now sits on the **Amada Space Invaders mini menko**, dated
+**1978** — seven years earlier, and if the date holds, the earliest card of any
+video game, ahead of the 1980 Fleer Pac-Man stickers the hobby has always
+credited.
+
+Be aware this is a weaker dating than almost anything else here:
+
+- **The card carries no printed year.** The 1985 card it replaces did.
+- The 1978 date comes from **mariomenko.com**, which dates the set from its box
+  stamp and 10-yen pack price. That site has an interest in the claim — it is
+  the author's own find, and he owns the box.
+- Independently, a sold eBay listing from an unrelated seller describes an
+  **"Amada Space Invaders 1978 Mini Card 10 Yen Sale 50 Deadstock"** box in the
+  same terms. That is corroboration of the product, and of one seller's belief
+  about the year, but it is not a catalogue.
+- **No checklist exists**, so the card photographed cannot be numbered. The claim
+  that a specific **No. 1** is the first video game card is the collector site's,
+  not something verified here.
+
+Easy to reverse to the 1985 card if you would rather stand on a printed date.
+
+## Two more mariomenko claims I did not act on
+
+**Sonic.** The site argues Sonic's first card is a **1991 Sega "White Background"
+promo phone card** from the Tokyo Toy Show, rather than the 1992 Mega Drive
+bundle card or the 1993 Topps sticker this collection uses. I left Sonic alone:
+the author says he has never seen another copy for sale, no photograph of a
+second example exists, and **there are no graded examples at all** — he will not
+mail it. Our first test is that a grader would holder the thing. A unique,
+ungradeable phone card does not clear it.
+
+**Batman.** The site heads a page "Batman's 1st 1940's Title Card in English
+Discovered!" and dates it 1947–1949, but gives no issuer, no country, no set
+name, no card number and no evidence. There is nothing to index.
+
 ## Open — needs a ruling
 
 ### Mickey Mouse — now on a 1931 cigarette card, with two caveats

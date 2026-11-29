@@ -1709,7 +1709,7 @@
     "setInfo": "Fleer Pac-Man sticker #1 ‘Waka! Waka! Waka!’ — the no-eyes first printing",
     "description": "Fleer put Pac-Man on cardboard in 1980, the same year the arcade cabinet arrived, making it one of the earliest video game trading card sets ever produced. Card #1 is the set's own introduction of him: the yellow wedge mid-chomp against black, three pellets ahead of him, ‘WAKA! WAKA! WAKA!’ in the balloon above. The first printing draws him with no eyes at all, the way the arcade screen did — a later run added them, and the no-eyes version is the one collectors chase. The 54-sticker run came with a separate rub-off game series, and packs shipped with three stickers, three rub-offs and a stick of gum.",
     "funFacts": [
-      "One of the first trading card sets built around a video game rather than a film or TV show",
+      "For years this was understood to be the first trading card of any video game. A 1978 Amada Space Invaders menko set, also in this collection, appears to predate it by two years.",
       "The first printing gives him no eyes, exactly as the arcade screen drew him",
       "Packs contained an actual playable element — scratch-off rub-off game cards",
       "Fleer moved fast: cards were on shelves the same year the arcade machine launched"
@@ -1935,24 +1935,24 @@
     "note": ""
   },
   {
-    "id": "space-invaders-1985-menko",
+    "id": "space-invaders-1978-amada",
     "franchise": "Space Invaders",
     "character": "Space Invaders",
-    "year": 1985,
-    "setInfo": "Taito Space Invaders menko card (Japan), © Taito Corp. 1985 — menko are unnumbered",
-    "description": "Space Invaders does have cards, and they are Japanese. Taito licensed Space Invaders menko — thick paper cards used in a floor-slapping game — printed with the arcade's UFO and pixel invaders and stamped © TAITO CORP. 1985. A Shinseisha Taito Game History card followed in 1998. No Western set was ever made, which is why the franchise is usually assumed to have none at all.",
+    "year": 1978,
+    "setInfo": "Amada Space Invaders mini menko, 'Mini Menko Pull Pack' (Japan) — menko carry no card numbers",
+    "description": "A small black menko printed with the arcade screen itself: the SCORE(1) / HI-SCORE / SCORE(2) header, five rows of coloured invaders, the player's cannon and 'CREDIT 00' along the bottom. There is no character portrait — the card is a photograph of the game.",
     "funFacts": [
-      "The card is stamped © TAITO CORP. 1985, so it is officially licensed rather than a bootleg",
-      "Menko was the dominant Japanese card format from the 1970s to about 1985 — this one lands right at the end",
-      "Fleer put Pac-Man on cards in 1980, but no Western publisher ever did the same for Space Invaders",
-      "Sourcing caveat: the card itself is documented only by Japanese marketplace listings — no checklist, catalogue or publisher page for it could be found, so treat the set details as provisional. The © TAITO CORP. 1985 line printed on the card is the only hard evidence of its year"
+      "If the 1978 date holds, this is the earliest card of any video game. The hobby's long-standing answer was the 1980 Fleer Pac-Man stickers, which are two years later and also in this collection.",
+      "The cards were sold in 'Mini Menko Pull Pack' boxes at 10 yen a pack, 50 packs to a box — a sold eBay listing describes a deadstock box in exactly those terms, independently of the collector site that first made the claim.",
+      "Amada also made Mario's 1981 menko, which is the card this collection indexes for Mario. The same company therefore holds the first card of both Space Invaders and Mario.",
+      "A second version followed in about 1980 in a different box at 20 yen a pack, with no invader sprite on the reverse. The two are easy to confuse."
     ],
-    "estimatedValue": "$15 – $120 for vintage licensed menko depending on condition",
-    "rawPriceUsd": "$15 – $120",
-    "priceBasis": "raw",
+    "estimatedValue": "No single card of this set trades on its own with a reliable identity, so there is no per-card figure. What sells is lots and boxes: 35-card sets with the album have sold at $49.30, $83, $97 and $134.80, a box of mini cards at $270.99, and a deadstock 10-yen box at $320.59. Three-card lots have sold three times at $39.99, which works out around $13 a card.",
+    "rawPriceUsd": "$49 – $135",
+    "priceBasis": "set",
     "gradedPrices": [],
     "exampleCert": null,
-    "image": "spaceinvaders.jpg",
+    "image": "space-invaders-1978-amada.jpg",
     "noCardReason": "",
     "mediaRank": 30,
     "revenueBillions": 13.9,
@@ -1969,7 +1969,7 @@
         "url": "https://nslists.com/jaall.htm"
       }
     ],
-    "note": ""
+    "note": "Still unresolved, and this is a weaker dating than most entries here. The card carries no printed year. The 1978 date rests on two things: the collector site mariomenko.com, which dates the set from its box stamp and the 10-yen pack price and argues card No. 1 is the first video game card ever printed, and separately a sold eBay listing from an unrelated seller describing an 'Amada Space Invaders 1978 Mini Card 10 Yen Sale 50 Deadstock' box in the same terms. Neither is a catalogue. No checklist for the set could be found, so the card photographed here cannot be given a number, and the claim that a specific No. 1 exists is the collector site's, not something this collection has verified. This entry previously sat on a Taito menko stamped © TAITO CORP. 1985, which has a printed date this one lacks; that card is seven years later and is now treated as a subsequent issue."
   },
   {
     "id": "warcraft-2006-upper-deck",
