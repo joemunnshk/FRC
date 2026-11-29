@@ -170,16 +170,23 @@ appears in both sets, eight years apart.
 Sellers list **#34** as the Dr. Strange sticker as often as #24. #34 is a
 different gag and ten cards later.
 
-### Still to check in this set
+### Checked — two more moved, the rest stay
 
-The other ten 1975 Topps entries are characters who could not be in a 1967 set —
-Ghost Rider, Punisher, Luke Cage, Iron Fist, Shang-Chi and the Falcon all debuted
-after 1967, so 1975 stands for them. But **Doctor Doom, Mr. Fantastic, Hawkeye,
-Black Widow and Doctor Octopus all existed by 1967** and may well be in the
-Philadelphia 55. I have not checked them. If they are, those five move too.
+**Mr. Fantastic and the Invisible Girl both move to #6**, "But—I thought YOU
+took the garbage out!" — the only two figures on it. That is the Fantastic
+Four's earliest card: the 1966 Donruss set runs only six characters in
+eleven-card blocks (Captain America, Iron Man, Daredevil, Spider-Man, Hulk,
+Thor) and has no FF at all. The Thing is *not* on #6, so he stays at #7.
+
+**Doctor Doom, Hawkeye, Black Widow and Doctor Octopus are not in the
+Philadelphia 55.** The set's cast is small — Human Torch, the Thing,
+Spider-Man, Thor, Hulk, Captain America, Daredevil, Iron Man, Sub-Mariner,
+Dr. Strange and the FF — so all four stay on their 1975/76 Topps stickers.
+Ghost Rider, Punisher, Luke Cage, Iron Fist, Shang-Chi and the Falcon all
+debuted after 1967 and could never have been in it.
 
 The set's checklist is not published anywhere I could find, which is why every
-number above came off a slab rather than a list.
+number above came off a slab or a photograph rather than a list.
 
 ### Marvel characters still with no entry
 
