@@ -101,23 +101,61 @@ pages. Measured 5.57:1 → 9.25:1.
 - `h1` is "How this was built" while the masthead link, the footer link and the
   anchor all now say the same thing — but the page's own `h1` is the odd one
   out in the sense that a reader arriving at `#rookie` never sees it.
-- The page has no `<main>` landmark and no skip link (see the accessibility
-  list from Step 1, which is a separate piece of work).
-
 **Why it was not finished:** laying the lede beside the tests is a two-column
 layout decision on the one page that is pure long-form reading, and it is worth
 deciding deliberately rather than as a side effect of a copy pass.
 
 ---
 
-## Not in this file
+## 5. The entry chunk ships the whole database on every route
 
-The accessibility failures, the 869 kB entry chunk, the image resolution work,
-the missing per-page `<title>` and share metadata, and the gallery state not
-surviving the back button are all from the Step 1 critique and audit. They are
-larger than design follow-ups and are tracked in that findings list rather than
-here.
+**Where:** `apps/web/src/lib/cards.ts:1` imports `cards.json` synchronously, so
+Vite inlines it into the entry chunk.
 
-The wrong meta-description count that used to sit here is **fixed**. The home
-page no longer carries a typed-in number: `prerender.mjs` counts the entries
-that name a card (`!c.noCardReason`) at build time, which is 311 today.
+**Measured:** the entry chunk is **869,186 bytes** (243 kB gzipped), over Vite's
+500 kB warning, and the build prints that warning on every run. The dataset
+starts at character 329,600 of 862,782, so roughly **533 kB — 61% of the
+chunk — is card data**. Route splitting already works (`method` 6.13 kB,
+`cards.$cardId` 5.30 kB) but is defeated: `/method` needs six counts and
+downloads all 320 records to get them.
+
+**What the fix is:** move `cards.json` behind an async route loader so each
+route fetches it rather than inlining it, or precompute the handful of counts
+`/method` needs at build time and let only the gallery pull the full set.
+
+**Why it is not in the fix pass:** it is an architecture change across
+`lib/cards.ts` and all four routes, not a defect to patch. Every consumer of
+`cards` is currently synchronous. Worth doing deliberately, with its own
+before/after measurement.
+
+---
+
+## 6. Gallery thumbnails are under-resolved on retina
+
+**Where:** `apps/web/public/cards/thumbs/` (480px) and
+`apps/web/src/routes/index.tsx`.
+
+**Measured:** at a 1440px viewport a tile renders **233×326 CSS px**, and the
+thumbnail is **343×480 natural**. At DPR 2 that is **0.74× of the 466 device
+pixels needed**, so every tile is slightly soft on a modern screen. At 375px it
+is 187×262 rendered against 343×480 natural, which also falls short.
+
+**What the fix is:** regenerate thumbnails at roughly 720px and add a `srcset`
+so 1× screens keep the small file. The pipeline that makes them already exists
+(`scripts/images/reprocess.sh`).
+
+**Why it is not in the fix pass:** it is a bytes-versus-sharpness trade, and
+the gallery already loads lazily and correctly. Worth deciding rather than
+assuming sharper is better.
+
+---
+
+## Resolved since this file was written
+
+- **The meta-description count.** The home page no longer carries a typed-in
+  number: `prerender.mjs` counts entries that name a card (`!c.noCardReason`)
+  at build time, 311 today. It had shipped "245" publicly.
+- **`<main>`, the skip link, heading hierarchy, image dimensions, reduced
+  motion, control contrast and the gallery's URL state** were all listed here
+  or in the Step 1 findings and have since been fixed in the Step 4 pass. See
+  the commits on `copy-cleanup`.

@@ -180,3 +180,17 @@ upright, never rotated to fill the frame.
 - Crop a card image to fill a frame, or rotate a landscape card to fill it.
 - Borrow marketplace affordances — badges, urgency, floating product cards.
 - Use lowercase in the mono face.
+
+## Deliberate deviations from external guidelines
+
+Recorded so a later review does not flag them again as defects.
+
+**Sentence case for headings, labels and buttons.** Vercel's Web Interface
+Guidelines call for Title Case (Chicago style). This site uses sentence case
+throughout, and keeps it. Two reasons: it matches the dry catalogue register
+PRODUCT.md records, and it is what the unslop rule set used on this copy
+requires (rule 17). The two guidelines genuinely contradict each other; this
+one wins here. `Estimated value`, `Find one`, `The card`, `Notes`, `Sources`
+are correct as written.
+
+Every other Vercel rule is either followed or tracked as a real finding.
