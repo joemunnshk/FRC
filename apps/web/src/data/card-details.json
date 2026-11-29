@@ -9375,5 +9375,95 @@
         "url": "https://en.wikipedia.org/wiki/Comic_Images"
       }
     ]
+  },
+  "dbz-ccg-2000-saiyan-saga": {
+    "description": "The Trading Card Games tab used to show Dragon Ball’s 1988 Carddass, which is a vending-machine card and not a game at all. This is the franchise’s real first trading card game: Score Entertainment’s Dragon Ball Z CCG, built around the Saiyan Saga and sold as starter decks and boosters from 2000. Its first card is a physical-combat card rather than a character — the game numbers its attacks before its fighters — and the set runs to 246 in the Limited printing. Score closed in 2009 and the licence went to Panini, who eventually stopped printing it.",
+    "funFacts": [
+      "Score marketed its first card game through Burger King, which is not how most trading card games are launched",
+      "The attacks come before the characters: #1 is a punch, not a fighter",
+      "Score made alternate art for every ultra-rare from Saiyan Saga through to Babidi Saga",
+      "Goku’s own first card is twelve years older and comes out of a vending machine — see his entry in Icons"
+    ],
+    "estimatedValue": "No price is published for this card. Common cards from the set trade in bulk rather than singly, and no sold listing for this number could be isolated.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Trading Card Database — 2000 Score Dragon Ball Z Saiyan Saga checklist",
+        "url": "https://www.tcdb.com/Checklist.cfm/sid/81178/2000-Score-Dragon-Ball-Z-Saiyan-Saga"
+      },
+      {
+        "label": "PriceCharting — Dragon Ball Z Saiyan Saga checklist by card number",
+        "url": "https://www.pricecharting.com/console/dragon-ball-z-saiyan-saga?sort=model-number"
+      },
+      {
+        "label": "Wikipedia — Dragon Ball Z Collectible Card Game, Score Entertainment, 2000",
+        "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z_Collectible_Card_Game"
+      },
+      {
+        "label": "RetroDBZccg — history of Score’s run",
+        "url": "https://retrodbzccg.com/history/"
+      }
+    ]
+  },
+  "wario-1994-super-power-club": {
+    "description": "Wario arrived on 21 October 1992 as the villain of Super Mario Land 2, and for a long time this collection could find him no card at all. The earliest that can actually be dated is American and comes out of a magazine: Nintendo Power cut perforated sheets of six Power Challenge cards into its issues between 1992 and 1994, 170 cards in all, each one a game with its artwork and a challenge to beat. Number 129 is Wario Land: Super Mario Land 3 — the game where he stopped being the villain and got his own series.",
+    "funFacts": [
+      "Not sold: you got six at a time, perforated into a magazine, and had to tear them out",
+      "A mail-order Collector’s Edition of the same set was printed with gold foil",
+      "He is the rare Mario character whose first card is American rather than Japanese, and the reason is that nobody has been able to date the Japanese one",
+      "Wario Land is where the villain of one game became the star of the next, which is why the card exists at all"
+    ],
+    "estimatedValue": "No price is published for this card. The sheets are traded as sets and as magazines rather than as singles, and no sold listing for this number could be isolated.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Trading Card Database — 1992-95 Nintendo Power Super Power Club, 170 cards",
+        "url": "https://www.tcdb.com/ViewSet.cfm/sid/231169/1992-95-Nintendo-Power-Super-Power-Club"
+      },
+      {
+        "label": "Kandor Archives — Nintendo Power Super Power Club Power Challenge cards",
+        "url": "https://www.kandorarchives.com/p/nintendo-power.html"
+      },
+      {
+        "label": "Nintendo Wiki — Power Challenge Trading Cards, volumes 41 to 67",
+        "url": "https://nintendo.fandom.com/wiki/Power_Challenge_Trading_Cards"
+      },
+      {
+        "label": "Wikipedia — Super Mario Land 2: 6 Golden Coins, Wario’s debut",
+        "url": "https://en.wikipedia.org/wiki/Super_Mario_Land_2:_6_Golden_Coins"
+      }
+    ]
+  },
+  "waluigi-2003-mario-party-e": {
+    "description": "Waluigi was invented in 2000 because Wario needed a doubles partner in Mario Tennis, and his first card is from the strangest product Nintendo ever printed. Mario Party-e is a board game of cards you also swipe through an e-Reader plugged into a Game Boy Advance: the stripe down the edge of the card carries the dot-code for a minigame. Card 27 is Super Waluigi, and swiping it loads Waluigi’s Reign. A real licensed card that is also a cartridge.",
+    "funFacts": [
+      "The card is also software: a dot-code along its edge loads the minigame when it is swiped through the e-Reader",
+      "Thirty unique cards in a deck of sixty-four, and only eleven of them carry dot-codes",
+      "Super Waluigi and Super Wario both need an In-Play Coin card before they can be played",
+      "He exists because Mario Tennis needed a fourth for doubles, which may be the thinnest origin story of any character in this collection"
+    ],
+    "estimatedValue": "No price is published for this card. Mario Party-e sells as a complete boxed deck; the individual cards are not traded, so there is no single to measure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "e-Reader Encyclopedia — Mario Party-e base set, February 2003, card 06-A027 Super Waluigi",
+        "url": "https://ereader.no-intro.org/info.php?set=Mario+Party-e"
+      },
+      {
+        "label": "GameFAQs — Mario Party-e card list, #27 Super Waluigi",
+        "url": "https://gamefaqs.gamespot.com/ereader/915707-mario-party-e/faqs/21946"
+      },
+      {
+        "label": "Nintendo — Mario Party-e instruction manual",
+        "url": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/mariopartye"
+      },
+      {
+        "label": "Wikipedia — Mario Tennis, Waluigi’s debut",
+        "url": "https://en.wikipedia.org/wiki/Mario_Tennis"
+      }
+    ]
   }
 }

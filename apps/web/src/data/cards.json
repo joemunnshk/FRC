@@ -1145,10 +1145,26 @@
     "revenueBillions": 10.7,
     "categories": [
       "media",
-      "tcg",
       "icons"
     ],
     "note": "Still unresolved, and this is probably not Goku’s first card. Telephone cards now count, and a licensed Weekly Shōnen Jump card marked “1987 集英社特製” — a Shueisha special, Goku on the front, Toriyama credited — predates this Carddass by about a year. It is not an obscure object: Mandarake buys it at ¥25,000, a Yahoo auction took 68 bids and closed at ¥28,550, and a telephone-card shop lists it at ¥60,000 under its own code SJ111-0214. What is missing is the month, whether an earlier 1986 Dragon Ball card exists, and a photograph. Until those are settled the entry stays on the card that can be seen, dated and priced — and says plainly what is likely to displace it."
+  },
+  {
+    "id": "dbz-ccg-2000-saiyan-saga",
+    "franchise": "Dragon Ball",
+    "character": "Orange Standing Fist Punch",
+    "year": 2000,
+    "setInfo": "Score Entertainment Dragon Ball Z Collectible Card Game, Saiyan Saga (2000) — #1 of the first set, Limited run numbered 1–246",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph because no copy has been obtained.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "tcg"
+    ],
+    "note": "Still unresolved: whether card #1 carries a fighter in its artwork, and a photograph of it. Two checklists agree it is “Orange Standing Fist Punch”, but neither shows the card. The set’s total is also disputed — Limited runs to 246 and one fan list runs to 250."
   },
   {
     "id": "street-fighter-1992-carddass",
@@ -1869,6 +1885,40 @@
     "priceBasis": "raw",
     "image": "yoshi.jpg",
     "note": ""
+  },
+  {
+    "id": "wario-1994-super-power-club",
+    "franchise": "Super Mario",
+    "character": "Wario",
+    "year": 1994,
+    "setInfo": "Nintendo Power “Super Power Club” Power Challenge card #129, Wario Land: Super Mario Land 3 (United States) — 170 cards, issued six to a perforated sheet inside the magazine",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph because no copy has been obtained.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "note": "Still unresolved, in two directions. The card’s year: the set ran from Nintendo Power volume 41 in October 1992 to volume 67 in December 1994 and the cards carry no date, so 1994 is read off the game it is for rather than off the card. And whether it is first at all: a 1992 Japanese Wario telephone card was seen once in earlier research and could not be found again. Telephone cards count here now, and Wario debuted on 21 October 1992, so anything Japanese from that November or December would beat this."
+  },
+  {
+    "id": "waluigi-2003-mario-party-e",
+    "franchise": "Super Mario",
+    "character": "Waluigi",
+    "year": 2003,
+    "setInfo": "Nintendo “Mario Party-e” base set #27 ‘Super Waluigi’ (February 2003, United States) — an e-Reader card, catalogue 49637A 06-A027; 30 unique cards in a 64-card deck",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph because no copy has been obtained.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "note": "Still unresolved: whether anything between his debut in Mario Tennis in 2000 and this card exists in Japan. Nothing from those three years could be found, and the entries this collection used to carry for him were a 2017 amiibo card and a 2022 Panini sticker — both fourteen years and more too late."
   },
   {
     "noCardReason": "",

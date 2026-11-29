@@ -49,34 +49,24 @@ indexes on, and Joe's own Top Trumps pack would settle it in one photograph.
 pack by the publisher's own copy, but not yet indexed and worth adding if the
 board game turns out not to have him earlier.
 
-## Nintendo: two characters, two different problems
+## Nintendo: both now indexed
 
-**Wario** (debut Super Mario Land 2, 1992). The blocker here has been removed:
-the only graded 1992 Japanese Wario card found is a **telephone card**, and
-the rule that excluded those is gone as of 29 November 2026. The phone card is
-now the leading candidate and is the earliest thing we have. What it still
-needs is the usual: the graded listing found again, the grader and cert read
-off the slab, the issuer established, and a photograph. A "1992-95 Nintendo
-Super Power Club" Wario card also surfaced — a US Nintendo Power subscriber
-card — but its date range straddles 1992, so it only wins if it can be pinned
-to 1992 and the phone card cannot.
+**Wario** — Nintendo Power "Super Power Club" Power Challenge card #129,
+*Wario Land: Super Mario Land 3*, indexed at 1994 without a photograph. The
+set is 170 cards, cut six to a perforated sheet inside the magazine between
+volume 41 (October 1992) and volume 67 (December 1994). Two things remain
+open and the entry says both: the cards carry no date, so 1994 is read off
+the game rather than off the card; and the 1992 Japanese telephone card seen
+once in earlier research could not be found again. Telephone cards count
+now, and Wario debuted on 21 October 1992, so anything Japanese from that
+November or December beats this.
 
-A caution before indexing it: Japanese telephone cards are easy to misdate.
-They carry no printed year, 50-unit cards were sold from 1982 to the present,
-and sellers routinely date a card by the game on it rather than by the print
-run. Take the year from a grader's slab or a catalogue, not from a listing
-title. See [JAPANESE-PHONE-CARDS.md](JAPANESE-PHONE-CARDS.md), which maps the
-whole exposure the rule change opened up — Wario is one case of about a dozen.
-
-A second pass for the phone card found nothing Wario-specific: searches
-return Nintendo and Super Mario cards, and one Yahoo closed listing mentioning
-"Mario & Wario", which is a different 1993 game. His debut was 21 October
-1992, so any 1992 card has a ten-week window to have been printed in.
-
-**Waluigi** (debut Mario Tennis, 2000). Nothing from the 2000s surfaced at
-all. Every Waluigi card found is an amiibo card from 2017 or a 2022 Panini
-sticker. If his first card really is a 2017 amiibo card that is a genuinely
-interesting fact, but it has not been established yet.
+**Waluigi** — Mario Party-e base set #27 "Super Waluigi", February 2003,
+catalogue 49637A 06-A027, indexed without a photograph. An e-Reader card: a
+dot-code along its edge loads the minigame Waluigi's Reign when swiped
+through a Game Boy Advance. Fourteen years earlier than the 2017 amiibo card
+this file used to point at. Nothing between his 2000 debut and 2003 could be
+found in any territory.
 
 # Naughty Dog on cardboard: what exists, and what is first
 
