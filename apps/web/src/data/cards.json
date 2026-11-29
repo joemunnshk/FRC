@@ -3552,32 +3552,33 @@
     "noCardReason": "",
     "id": "lotr-tcg-2001-decipher",
     "franchise": "The Lord of the Rings TCG",
-    "character": "Aragorn",
+    "character": "The One Ring",
     "year": 2001,
-    "setInfo": "Decipher The Lord of the Rings TCG: Fellowship of the Ring 1R89 'Aragorn, Ranger of the North' (foil)",
-    "description": "The card pictured here is 2001 Decipher Fellowship of the Ring 1R89 'Aragorn, Ranger of the North', BGS 9.5, not the card this entry now indexes; the description below is of the copy photographed. Decipher launched The Lord of the Rings TCG in November 2001 alongside the first film, with a 365-card Fellowship of the Ring set. It was not the first Middle-earth card game, since Iron Crown's MECCG beat it by six years and appears in the media tab, but it was the first built on the film licence, and it became far the bigger seller of the two.",
+    "setInfo": "Decipher The Lord of the Rings TCG: The Fellowship of the Ring #1R1 ‘The One Ring, Isildur’s Bane’ (2001)",
+    "description": "Decipher launched the Lord of the Rings TCG on 6 November 2001, three weeks before the first film reached cinemas. The Fellowship of the Ring shipped as one set, so the first card is the lowest number — and card 1R1 is the Ring itself: The One Ring, Isildur’s Bane, a Rare. Its text is the mechanic the whole game turns on: the bearer can wear the Ring to avoid a wound, and takes two burdens for doing it. A card game about carrying something you should not use, opening on the thing you should not use.",
     "funFacts": [
-      "Not the first Middle-earth card game. Iron Crown's 1995 MECCG came first",
-      "Decipher had already done the same trick with Star Wars in 1995",
-      "Won the Origins Award for best trading card game of its year"
+      "Card 1 of the set, and not a character: the Ring takes the number before Frodo, Gandalf or Aragorn",
+      "Released three weeks before the film, so the first Lord of the Rings TCG card existed before most people had seen the trilogy",
+      "The quotation on it is “…the Ring slipped from his finger as he swam…”"
     ],
-    "estimatedValue": "Aragorn's own first card is Iron Crown's Middle-earth CCG TW009 (1995), which has its own entry here; this one is the Lord of the Rings TCG's landmark card, not his debut. The entry even conceded MECCG came first and then claimed the 2001 card as his debut. The previous figure ($1 – $150) was for 2001 Decipher Fellowship of the Ring 1R89 'Aragorn, Ranger of the North', BGS 9.5 and has been withdrawn. The photograph still shows 2001 Decipher Fellowship of the Ring 1R89 'Aragorn, Ranger of the North', BGS 9.5. No card-level price is published here because none exists: the 1995 Middle-earth CCG market on eBay is almost entirely sealed product, complete sets and ‘you pick’ lots, and sellers rarely cite a card number. Measuring the set instead would reproduce exactly the error this database has spent its corrections undoing.",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
+    "estimatedValue": "Thin: only three clean sales of this card could be found, at $15, $18 and about $22, against asking prices of $20 to $52. Treat it as a $15–$22 card and no more precisely than that. The foil and Tengwar printings are separate cards and are excluded.",
+    "rawPriceUsd": "$15 – $22",
+    "priceBasis": "raw",
     "gradedPrices": [],
-    "exampleCert": {
-      "grader": "BGS",
-      "grade": "9.5",
-      "cert": "0019055049"
-    },
-    "image": "lotrtcg.jpg",
+    "exampleCert": null,
+    "image": "lotr-1r1.jpg",
     "sources": [
       {
         "label": "Wikipedia — The Lord of the Rings Trading Card Game",
         "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Trading_Card_Game"
+      },
+      {
+        "label": "House of Checklists — Fellowship of the Ring card list",
+        "url": "https://nslists.com/lrccgfel.htm"
       }
     ],
-    "note": ""
+    "note": "Aragorn used to hold this slot at 1R89. His own first card is Iron Crown’s 1995 Middle-earth CCG, which has its own entry here, so moving this one to the set’s first card costs the collection nothing.",
+    "released": "2001-11-06"
   },
   {
     "mediaRank": null,
