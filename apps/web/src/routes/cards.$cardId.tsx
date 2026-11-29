@@ -154,7 +154,7 @@ function CardDetailPage() {
               asked yet, in more numbers than the headline itself. Open it and
               it is all still here, in the same order. Native <details>, so it
               works without JavaScript and a keyboard opens it with Enter. */}
-          {(card.gradedPrices.length > 0 || card.exampleCert) && (
+          {(card.gradedPrices.length > 0 || card.exampleCert || card.psaPop) && (
             <details className="graded-detail">
               <summary>
                 <h2 className="field-label">Graded</h2>
