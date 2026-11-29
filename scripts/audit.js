@@ -154,6 +154,25 @@ for (const c of cards) {
   // Only a real mismatch when a card number is claimed BEFORE "shown:" and a
   // different one appears after it. "Set — shown: #7" names no other card, so
   // #7 is the card; that is phrasing, not a contradiction.
+  /* Replacing a photograph is three changes — the image, the set line and the
+     prose — and it is easy to make two of them. Kirk's page opened "Pictured
+     is #33" above a picture of #2 and then spent a paragraph describing a
+     card that was no longer there; Elsa, Olaf and Anna all did the same on
+     the same day. Rule F below catches a set line that admits a mismatch.
+     This catches prose that still describes one the set line has stopped
+     admitting, which is the same error one step downstream and invisible
+     from the tile. */
+  const picturedAs = `${c.description} ${(c.funFacts || []).join(' ')} ${c.estimatedValue}`
+    .match(/\bPictured is #\s?(\d+)|\bphotograph (?:still )?shows #\s?(\d+)/i)
+  if (picturedAs) {
+    const claimed = picturedAs[1] || picturedAs[2]
+    const indexed = (c.setInfo.split(/shown:/i)[0].match(/#\s?(\d+)/) || [])[1]
+    const admitted = /shown:/i.test(c.setInfo)
+    if (!admitted || (indexed && claimed === indexed)) {
+      add('C. prose describes a photograph that is no longer there', `${id} — prose says #${claimed}, set line does not`)
+    }
+  }
+
   const [head, shownTail = ''] = c.setInfo.split(/shown:/i)
   const headNums = [...head.matchAll(/#\s?(\d+)/g)].map((m) => m[1])
   const shownNums = [...shownTail.matchAll(/#\s?(\d+)/g)].map((m) => m[1])
