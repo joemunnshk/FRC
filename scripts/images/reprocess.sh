@@ -88,8 +88,14 @@ while read -r f; do
   # The gallery draws its tiles at about 300px wide. Serving the 800px file
   # there costs three times the bytes for a picture nobody can tell apart, so
   # a 480px thumbnail is written alongside it and the grid loads that instead.
+  # WebP, and only here. The gallery loads hundreds of thumbnails and a card
+  # page loads one full-size image, so the format that halves the bytes goes
+  # where the bytes are. The full-size files stay JPEG because they are also
+  # the og:image for a card page, and X will not render a WebP one.
   mkdir -p "$CARDS/thumbs"
-  sips -Z 480 "$CARDS/$f" --out "$CARDS/thumbs/$f" >/dev/null 2>&1
+  sips -Z 480 "$CARDS/$f" --out "$TMP/thumb-$f" >/dev/null 2>&1
+  cwebp -q 80 -quiet "$TMP/thumb-$f" -o "$CARDS/thumbs/${f%.jpg}.webp" >/dev/null 2>&1 \
+    || sips -Z 480 "$CARDS/$f" --out "$CARDS/thumbs/$f" >/dev/null 2>&1
 done < "$LIST"
 
 echo "processed $total  |  cropped to the card $cropped  |  landscape cards rotated $rotated"

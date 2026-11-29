@@ -559,7 +559,15 @@ function HomePage() {
                     page still shows the full-size file. */}
                 {card.image ? (
                   <img
-                    src={`${import.meta.env.BASE_URL}cards/thumbs/${card.image}`}
+                    /* The thumbnails are WebP, the full-size cards are not.
+                        The gallery loads a few hundred of these and a card
+                        page loads one, so the format that halves the bytes
+                        goes where the bytes are. The full-size files stay
+                        JPEG because they are also the social preview image,
+                        and X will not render a WebP one. cards.json names
+                        the JPEG; the extension is swapped here rather than
+                        stored twice. */
+                      src={`${import.meta.env.BASE_URL}cards/thumbs/${card.image.replace(/\.jpg$/, '.webp')}`}
                     alt={card.character}
                     /* Every thumbnail is generated at 480x672 by
                        scripts/images/reprocess.sh, so the ratio is known and
