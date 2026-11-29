@@ -3555,6 +3555,117 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "icons"
+    ],
+    "noCardReason": "",
+    "id": "ellie-2025-secret-lair",
+    "franchise": "The Last of Us",
+    "character": "Ellie",
+    "year": 2025,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x The Last of Us Part I #SLD 2197 ‘Ellie, Brick Master’ (2025)",
+    "description": "The Last of Us went twelve years without a trading card of its own characters. Ellie’s first is a Magic card: Wizards of the Coast put Joel, Ellie and Abby into a Secret Lair drop in October 2025, each of them a Legendary Creature — Human Survivor. Ellie is a 2/1 for two mana whose ability, Distract the Horde, turns an attacking creature into a Cordyceps Infected token pointed at its own side. Art by Irvin Rodriguez.",
+    "funFacts": [
+      "A 2/1 for two, with Partner—Survivors, so she and Joel can lead a deck together",
+      "Her ability is named Distract the Horde and makes the attacker’s own zombie",
+      "She is the first card of the character, twelve years after the game — Joel and Ellie first appeared in the 2013 comic, not on cardboard"
+    ],
+    "estimatedValue": "Measured on this card: ungraded singles run $1.75 to $4.99, clustering around $2 to $5, from sold listings of the non-foil. The rainbow foil of the same card is a separate market at roughly three times that.",
+    "rawPriceUsd": "$2 – $5",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "tlou-ellie-sld2197.jpg",
+    "sources": [
+      {
+        "label": "MTGStocks — Secret Lair x The Last of Us prints",
+        "url": "https://www.mtgstocks.com/prints/133859"
+      },
+      {
+        "label": "Wikipedia — The Last of Us",
+        "url": "https://en.wikipedia.org/wiki/The_Last_of_Us"
+      }
+    ],
+    "note": "Dark Horse issued an American Dreams promo trading card in 2013, which would be earlier. No copy of it could be found for sale at any price, and the 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters. Recorded in TLOU-UNCHARTED-CARDS.md rather than indexed on a guess.",
+    "released": "2025-10-27"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "noCardReason": "",
+    "id": "joel-2025-secret-lair",
+    "franchise": "The Last of Us",
+    "character": "Joel",
+    "year": 2025,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x The Last of Us Part I #SLD 2198 ‘Joel, Resolute Survivor’ (2025)",
+    "description": "Joel’s first card, and like Ellie’s it is a Magic card rather than anything from the game itself. A 4/4 for five with menace, who grows and draws a card whenever a creature token dies — which in this deck means whenever one of the infected does. Art by Yongjae Choi, showing him on the overgrown motorway outside the quarantine zone.",
+    "funFacts": [
+      "A 4/4 with menace for five mana, and he grows every time a token creature dies",
+      "Partner—Survivors pairs him with Ellie, which is the whole joke of the drop",
+      "The Secret Lair went on sale on 27 October 2025 at $39.99 non-foil"
+    ],
+    "estimatedValue": "Measured on this card: ungraded singles run $2.76 to $4.69, clustering between $3 and $4.50. The foil is a separate market.",
+    "rawPriceUsd": "$3 – $4.50",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "tlou-joel-sld2198.jpg",
+    "sources": [
+      {
+        "label": "MTGStocks — Secret Lair x The Last of Us prints",
+        "url": "https://www.mtgstocks.com/prints/133859"
+      },
+      {
+        "label": "Wikipedia — The Last of Us",
+        "url": "https://en.wikipedia.org/wiki/The_Last_of_Us"
+      }
+    ],
+    "note": "Dark Horse issued an American Dreams promo trading card in 2013, which would be earlier. No copy of it could be found for sale at any price, and the 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters. Recorded in TLOU-UNCHARTED-CARDS.md rather than indexed on a guess.",
+    "released": "2025-10-27"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "noCardReason": "",
+    "id": "abby-2025-secret-lair",
+    "franchise": "The Last of Us",
+    "character": "Abby",
+    "year": 2025,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x The Last of Us Part II #SLD 2202 ‘Abby, Merciless Soldier’ (2025)",
+    "description": "Abby arrived in 2020 and reached cardboard in 2025, in the Part II half of the same Secret Lair drop. A 4/4 who makes Cordyceps Infected tokens equal to the mana spent on her, and then enters under an opponent’s control — a card that joins the other side, which is the most on-the-nose piece of design in the drop.",
+    "funFacts": [
+      "She enters the battlefield under an opponent’s control, by design",
+      "Cheapest of the three characters on the market, at about two dollars",
+      "Part II is the second half of the drop; Joel and Ellie come from the Part I half"
+    ],
+    "estimatedValue": "Measured on this card: ungraded singles run $1.65 to $2.84, clustering around $2 to $2.80.",
+    "rawPriceUsd": "$2 – $2.80",
+    "priceBasis": "raw",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "image": "tlou-abby-sld2202.jpg",
+    "sources": [
+      {
+        "label": "MTGStocks — Secret Lair x The Last of Us prints",
+        "url": "https://www.mtgstocks.com/prints/133859"
+      },
+      {
+        "label": "Wikipedia — The Last of Us",
+        "url": "https://en.wikipedia.org/wiki/The_Last_of_Us"
+      }
+    ],
+    "note": "Dark Horse issued an American Dreams promo trading card in 2013, which would be earlier. No copy of it could be found for sale at any price, and the 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters. Recorded in TLOU-UNCHARTED-CARDS.md rather than indexed on a guess.",
+    "released": "2025-10-27"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "tcg"
     ],
     "noCardReason": "",
