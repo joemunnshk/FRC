@@ -1,3 +1,33 @@
+# Characters still to index, and what is blocking each
+
+Three sections: Naughty Dog, where the blocker is photographs; Nintendo, where
+two characters still need their first card establishing; and what has since
+been indexed.
+
+## Indexed since this file was written
+
+- **Joel, Ellie and Abby** — Magic Secret Lair, October 2025, SLD 2197, 2198
+  and 2202. Each priced on its own sold singles. Each carries the open
+  question below about the 2013 Dark Horse promo.
+- **Princess Daisy** — Bandai Carddass Super Mario Land #7, 1990, from a CGC
+  Certified Authentic copy. Priced on an asking price, and says so: no sold
+  single of it could be found anywhere.
+
+## Nintendo: two characters, two different problems
+
+**Wario** (debut Super Mario Land 2, 1992). The only graded 1992 Japanese
+Wario card found is a **telephone card**, and this collection's own rule
+excludes those — "Tattoos, transfers, pogs, game pieces and playing-card decks
+do not" count, and a phone card belongs with them. A "1992-95 Nintendo Super
+Power Club" Wario card also surfaced and is the better lead: a US Nintendo
+Power subscriber card, which would be cardboard issued to be collected.
+Needs dating and a photograph.
+
+**Waluigi** (debut Mario Tennis, 2000). Nothing from the 2000s surfaced at
+all. Every Waluigi card found is an amiibo card from 2017 or a 2022 Panini
+sticker. If his first card really is a 2017 amiibo card that is a genuinely
+interesting fact, but it has not been established yet.
+
 # Naughty Dog on cardboard: what exists, and what is first
 
 Built from Joe's own TLOU & Uncharted Master Database (Trading Cards sheet,
