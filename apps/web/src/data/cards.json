@@ -9,7 +9,8 @@
     "funFacts": [
       "Predates the official Pokémon TCG launch by five days. Manga readers had it before the game was on shelves",
       "The illustrator credit is disputed: the card is generally attributed to Keiji Kinebuchi, though a Ken Sugimori credit appears on some copies, and which way round the error runs is unsettled",
-      "Because the cards were glued into the magazine, decades of damage means not a single PSA 10 is known to exist"
+      "Because the cards were glued into the magazine, decades of damage means not a single PSA 10 is known to exist",
+      "Collectors call it the Ivy Pikachu, for the vines it is sitting among. Glossy and non-glossy versions both exist"
     ],
     "estimatedValue": "Enormous but volatile. Sealed CoroCoro #223 issues have been valued near $150,000, while peeled singles vary with condition",
     "rawPriceUsd": "Near $150,000",
@@ -45,6 +46,10 @@
       {
         "label": "Bulbapedia — Pokémon Carddass Part 1 & 2",
         "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2"
+      },
+      {
+        "label": "PSA Set Registry — collecting Japanese Pokémon CoroCoro promos",
+        "url": "https://www.psacard.com/articles/articleview/9880/psa-set-registry-collecting-japanese-poke-mon-corocoro-promo-cards-beginning-promos"
       }
     ],
     "note": "Described here as the Pokémon TCG’s first card, not as the first Pokémon card. Bandai’s Carddass Part 1 reached vending machines on 21–30 September 1996, three weeks earlier.",
@@ -1089,7 +1094,25 @@
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "8",
+      "total": 746,
+      "byGrade": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 8,
+        "5": 16,
+        "6": 59,
+        "7": 128,
+        "8": 294,
+        "9": 224,
+        "10": 13
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2001/wotc-harry-potter/54189"
+    }
   },
   {
     "id": "hello-kitty-1976-sanrio",
@@ -1241,7 +1264,24 @@
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "1",
+      "total": 1903,
+      "byGrade": {
+        "1": 226,
+        "2": 313,
+        "3": 361,
+        "4": 379,
+        "5": 208,
+        "6": 205,
+        "7": 128,
+        "8": 66,
+        "9": 13
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
+    }
   },
   {
     "id": "spiderman-1966-donruss",
@@ -1882,7 +1922,20 @@
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "1",
+      "total": 11,
+      "byGrade": {
+        "5": 1,
+        "6": 2,
+        "7": 1,
+        "8": 5,
+        "9": 2
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1995/skybox-toy-story/111399"
+    }
   },
   {
     "id": "lion-king-1994-skybox",
@@ -3039,7 +3092,23 @@
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "1",
+      "total": 162,
+      "byGrade": {
+        "1": 43,
+        "2": 50,
+        "3": 22,
+        "4": 23,
+        "5": 10,
+        "6": 6,
+        "7": 6,
+        "8": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1940/superman/49197"
+    }
   },
   {
     "id": "dceu-1940-superman-12",
@@ -3760,7 +3829,23 @@
         "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._(video_game)"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "12",
+      "total": 193,
+      "byGrade": {
+        "3": 2,
+        "4": 3,
+        "5": 12,
+        "6": 16,
+        "7": 16,
+        "8": 32,
+        "9": 71,
+        "10": 41
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-nintendo-game-tip-stickers/78509"
+    }
   },
   {
     "noCardReason": "",
@@ -4366,7 +4451,25 @@
         "url": "https://www.tradercracks.com/1966-topps-batman-black-bat-trading-cards-checklist"
       }
     ],
-    "note": "“appears on six cards” is badly understated — Robin is on sixteen or more of the first thirty-six alone."
+    "note": "“appears on six cards” is badly understated — Robin is on sixteen or more of the first thirty-six alone.",
+    "psaPop": {
+      "cardNo": "2",
+      "total": 1007,
+      "byGrade": {
+        "1": 30,
+        "2": 90,
+        "3": 175,
+        "4": 223,
+        "5": 162,
+        "6": 174,
+        "7": 87,
+        "8": 49,
+        "9": 10,
+        "10": 3
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
+    }
   },
   {
     "noCardReason": "",
@@ -4424,7 +4527,25 @@
         "url": "https://www.tradercracks.com/1966-topps-batman-black-bat-trading-cards-checklist"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "9",
+      "total": 639,
+      "byGrade": {
+        "1": 8,
+        "2": 28,
+        "3": 56,
+        "4": 106,
+        "5": 123,
+        "6": 110,
+        "7": 91,
+        "8": 99,
+        "9": 17,
+        "10": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
+    }
   },
   {
     "noCardReason": "",
@@ -4477,7 +4598,24 @@
         "url": "https://www.tradercracks.com/1966-topps-batman-black-bat-trading-cards-checklist"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "25",
+      "total": 421,
+      "byGrade": {
+        "1": 4,
+        "2": 13,
+        "3": 16,
+        "4": 39,
+        "5": 73,
+        "6": 87,
+        "7": 91,
+        "8": 83,
+        "9": 15
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
+    }
   },
   {
     "noCardReason": "",
@@ -4544,7 +4682,25 @@
         "url": "https://www.tradercracks.com/1966-topps-batman-black-bat-trading-cards-checklist"
       }
     ],
-    "note": "“appeared just twice in twenty years” is wrong — the Riddler returned in Batman #171 (1965) and #179 (1966), before the television series."
+    "note": "“appeared just twice in twenty years” is wrong — the Riddler returned in Batman #171 (1965) and #179 (1966), before the television series.",
+    "psaPop": {
+      "cardNo": "36",
+      "total": 680,
+      "byGrade": {
+        "1": 11,
+        "2": 26,
+        "3": 51,
+        "4": 95,
+        "5": 99,
+        "6": 108,
+        "7": 117,
+        "8": 120,
+        "9": 45,
+        "10": 8
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
+    }
   },
   {
     "noCardReason": "",
@@ -4796,7 +4952,20 @@
         "url": "https://en.wikipedia.org/wiki/The_Simpsons"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "5",
+      "total": 29,
+      "byGrade": {
+        "6": 2,
+        "7": 1,
+        "8": 5,
+        "9": 17,
+        "10": 4
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1990/topps-simpsons/51041"
+    }
   },
   {
     "noCardReason": "",
@@ -4837,7 +5006,24 @@
         "url": "https://en.wikipedia.org/wiki/Spock"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "1",
+      "total": 104,
+      "byGrade": {
+        "1": 2,
+        "2": 12,
+        "3": 12,
+        "4": 13,
+        "5": 23,
+        "6": 15,
+        "7": 13,
+        "8": 13,
+        "9": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1967/star-trek/47064"
+    }
   },
   {
     "noCardReason": "",
@@ -4917,7 +5103,24 @@
         "url": "https://www.tradercracks.com/1966-topps-batman-black-bat-trading-cards-checklist"
       }
     ],
-    "note": "#16 ‘The Penguin’s Trap’ may not show the Penguin at all — one auction photograph shows Batman alone — in which case his first appearance is #19 ‘Fiery Encounter’."
+    "note": "#16 ‘The Penguin’s Trap’ may not show the Penguin at all — one auction photograph shows Batman alone — in which case his first appearance is #19 ‘Fiery Encounter’.",
+    "psaPop": {
+      "cardNo": "16",
+      "total": 302,
+      "byGrade": {
+        "1": 6,
+        "2": 4,
+        "3": 22,
+        "4": 40,
+        "5": 45,
+        "6": 52,
+        "7": 79,
+        "8": 46,
+        "9": 8
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
+    }
   },
   {
     "noCardReason": "",
@@ -5333,7 +5536,23 @@
         "url": "https://en.wikipedia.org/wiki/James_T._Kirk"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "2",
+      "total": 90,
+      "byGrade": {
+        "1": 1,
+        "2": 2,
+        "3": 8,
+        "4": 14,
+        "5": 19,
+        "6": 19,
+        "7": 10,
+        "8": 17
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1967/star-trek/47064"
+    }
   },
   {
     "noCardReason": "",
@@ -5738,7 +5957,21 @@
         "url": "https://en.wikipedia.org/wiki/Lisa_Simpson"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "3",
+      "total": 49,
+      "byGrade": {
+        "5": 2,
+        "6": 2,
+        "7": 1,
+        "8": 10,
+        "9": 18,
+        "10": 16
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1990/topps-simpsons/51041"
+    }
   },
   {
     "id": "hermione-granger-2001-wotc",
@@ -5788,7 +6021,22 @@
         "url": "https://en.wikipedia.org/wiki/Hermione_Granger"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "9",
+      "total": 235,
+      "byGrade": {
+        "2": 1,
+        "5": 1,
+        "6": 9,
+        "7": 25,
+        "8": 113,
+        "9": 82,
+        "10": 4
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2001/wotc-harry-potter/54189"
+    }
   },
   {
     "id": "ron-weasley-2001-wotc",
@@ -5827,7 +6075,21 @@
         "url": "https://en.wikipedia.org/wiki/Ron_Weasley"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "17",
+      "total": 225,
+      "byGrade": {
+        "5": 3,
+        "6": 5,
+        "7": 24,
+        "8": 103,
+        "9": 88,
+        "10": 2
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2001/wotc-harry-potter/54189"
+    }
   },
   {
     "id": "severus-snape-2001-wotc",
@@ -5866,7 +6128,21 @@
         "url": "https://en.wikipedia.org/wiki/Severus_Snape"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "16",
+      "total": 190,
+      "byGrade": {
+        "5": 5,
+        "6": 8,
+        "7": 19,
+        "8": 67,
+        "9": 85,
+        "10": 6
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2001/wotc-harry-potter/54189"
+    }
   },
   {
     "id": "buzz-lightyear-1995-skybox",
@@ -5920,7 +6196,19 @@
         "url": "https://www.nslists.com/toysto1.htm"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "5",
+      "total": 7,
+      "byGrade": {
+        "7": 3,
+        "8": 2,
+        "9": 1,
+        "10": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1995/skybox-toy-story/111399"
+    }
   },
   {
     "id": "bowser-1989-topps",
@@ -5959,7 +6247,22 @@
         "url": "https://en.wikipedia.org/wiki/Bowser_(character)"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "23",
+      "total": 189,
+      "byGrade": {
+        "4": 1,
+        "5": 13,
+        "6": 15,
+        "7": 11,
+        "8": 34,
+        "9": 80,
+        "10": 35
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-nintendo-game-tip-stickers/78509"
+    }
   },
   {
     "id": "vegeta-1989-carddass",
@@ -6057,7 +6360,25 @@
         "url": "https://en.wikipedia.org/wiki/Yoda"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "9",
+      "total": 760,
+      "byGrade": {
+        "1": 4,
+        "2": 5,
+        "3": 16,
+        "4": 35,
+        "5": 67,
+        "6": 121,
+        "7": 169,
+        "8": 239,
+        "9": 100,
+        "10": 4
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1980/star-wars-empire-strikes-back/47082"
+    }
   },
   {
     "id": "boba-fett-1980-topps",
@@ -6130,7 +6451,25 @@
         "url": "https://en.wikipedia.org/wiki/Boba_Fett"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "11",
+      "total": 1042,
+      "byGrade": {
+        "1": 2,
+        "2": 10,
+        "3": 21,
+        "4": 52,
+        "5": 107,
+        "6": 192,
+        "7": 234,
+        "8": 273,
+        "9": 141,
+        "10": 10
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1980/star-wars-empire-strikes-back/47082"
+    }
   },
   {
     "id": "lando-calrissian-1980-topps",
@@ -6173,7 +6512,23 @@
         "url": "https://en.wikipedia.org/wiki/Lando_Calrissian"
       }
     ],
-    "note": "Card #8 is correct, but the fun fact claiming Lando returned 39 years later in The Rise of Skywalker overlooks Return of the Jedi in 1983."
+    "note": "Card #8 is correct, but the fun fact claiming Lando returned 39 years later in The Rise of Skywalker overlooks Return of the Jedi in 1983.",
+    "psaPop": {
+      "cardNo": "8",
+      "total": 259,
+      "byGrade": {
+        "3": 3,
+        "4": 10,
+        "5": 14,
+        "6": 42,
+        "7": 48,
+        "8": 77,
+        "9": 62,
+        "10": 3
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1980/star-wars-empire-strikes-back/47082"
+    }
   },
   {
     "id": "genie-1993-skybox",
@@ -6396,7 +6751,21 @@
         "url": "https://en.wikipedia.org/wiki/Kermit_the_Frog"
       }
     ],
-    "note": "Sellers list a #9 ‘Kermit’ and a #6 carrying Miss Piggy, Kermit and Fozzie together. Neither could be found to look at, so this entry stands on the lowest card in the set that has actually been seen. If #6 is what those listings say it is, it is the first card for all three of them."
+    "note": "Sellers list a #9 ‘Kermit’ and a #6 carrying Miss Piggy, Kermit and Fozzie together. Neither could be found to look at, so this entry stands on the lowest card in the set that has actually been seen. If #6 is what those listings say it is, it is the first card for all three of them.",
+    "psaPop": {
+      "cardNo": "10",
+      "total": 16,
+      "byGrade": {
+        "3": 1,
+        "4": 4,
+        "5": 2,
+        "6": 2,
+        "8": 3,
+        "9": 4
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
+    }
   },
   {
     "id": "the-thing-1967-phila",
@@ -6846,7 +7215,19 @@
         "url": "https://en.wikipedia.org/wiki/The_Flintstones"
       }
     ],
-    "note": "Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
+    "note": "Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
+    "psaPop": {
+      "cardNo": "1",
+      "total": 9,
+      "byGrade": {
+        "6": 3,
+        "7": 3,
+        "8": 2,
+        "9": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
+    }
   },
   {
     "id": "barney-rubble-1963-primrose",
@@ -6887,7 +7268,17 @@
         "url": "https://en.wikipedia.org/wiki/The_Flintstones"
       }
     ],
-    "note": "The figure is not named in the caption. Dealers who run the full 50-card checklist title #2 as Barney, and he is the only male character besides Fred in the set — Fred has #1 to himself. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
+    "note": "The figure is not named in the caption. Dealers who run the full 50-card checklist title #2 as Barney, and he is the only male character besides Fred in the set — Fred has #1 to himself. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
+    "psaPop": {
+      "cardNo": "2",
+      "total": 9,
+      "byGrade": {
+        "8": 3,
+        "9": 6
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
+    }
   },
   {
     "id": "wilma-flintstone-1963-primrose",
@@ -6919,7 +7310,18 @@
         "url": "https://en.wikipedia.org/wiki/The_Flintstones"
       }
     ],
-    "note": "The caption does not name her, and Primrose coloured her blonde, so the identification rests on the setting — Fred's own kitchen, with Dino — and on her design rather than on anything printed. A stricter reading would move her to #4, the beauty salon card, where she is the figure under the drier. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
+    "note": "The caption does not name her, and Primrose coloured her blonde, so the identification rests on the setting — Fred's own kitchen, with Dino — and on her design rather than on anything printed. A stricter reading would move her to #4, the beauty salon card, where she is the figure under the drier. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
+    "psaPop": {
+      "cardNo": "3",
+      "total": 13,
+      "byGrade": {
+        "6": 2,
+        "8": 4,
+        "9": 7
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
+    }
   },
   {
     "id": "dino-1963-primrose",
@@ -6951,7 +7353,18 @@
         "url": "https://en.wikipedia.org/wiki/The_Flintstones"
       }
     ],
-    "note": "The market disagrees with this one. Sellers list #13 'Who Made This Kennel?' as the Dino card and price it accordingly; #3 is ten cards earlier and shows him plainly, so the rule takes #3. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
+    "note": "The market disagrees with this one. Sellers list #13 'Who Made This Kennel?' as the Dino card and price it accordingly; #3 is ten cards earlier and shows him plainly, so the rule takes #3. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
+    "psaPop": {
+      "cardNo": "3",
+      "total": 13,
+      "byGrade": {
+        "6": 2,
+        "8": 4,
+        "9": 7
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
+    }
   },
   {
     "id": "betty-rubble-1963-primrose",
@@ -6987,7 +7400,19 @@
         "url": "https://en.wikipedia.org/wiki/The_Flintstones"
       }
     ],
-    "note": "Card #5, 'What's The Bill Like, Barney?', also shows a dark-haired woman who is almost certainly Betty, but #4 is earlier and names her outright. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself."
+    "note": "Card #5, 'What's The Bill Like, Barney?', also shows a dark-haired woman who is almost certainly Betty, but #4 is earlier and names her outright. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
+    "psaPop": {
+      "cardNo": "4",
+      "total": 9,
+      "byGrade": {
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 6
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
+    }
   },
   {
     "id": "jasmine-1993-skybox",
@@ -7118,7 +7543,25 @@
       "cert": "163611453"
     },
     "image": "luffy-1999-carddass.jpg",
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "1",
+      "total": 633,
+      "byGrade": {
+        "1": 14,
+        "2": 11,
+        "3": 26,
+        "4": 39,
+        "5": 65,
+        "6": 87,
+        "7": 139,
+        "8": 140,
+        "9": 106,
+        "10": 6
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/1999/one-piece-carddass-hyper-battle-first-stage/234337"
+    }
   },
   {
     "mediaRank": null,
@@ -7174,7 +7617,23 @@
       "cert": "153533043"
     },
     "image": "zoro-1999-carddass.jpg",
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "6",
+      "total": 147,
+      "byGrade": {
+        "1": 1,
+        "4": 2,
+        "5": 4,
+        "6": 6,
+        "7": 14,
+        "8": 23,
+        "9": 55,
+        "10": 42
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/1999/one-piece-carddass-hyper-battle-first-stage/234337"
+    }
   },
   {
     "mediaRank": null,
@@ -7235,7 +7694,21 @@
       "cert": "153577306"
     },
     "image": "nami-1999-carddass.jpg",
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "9",
+      "total": 164,
+      "byGrade": {
+        "5": 4,
+        "6": 5,
+        "7": 4,
+        "8": 37,
+        "9": 61,
+        "10": 53
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/1999/one-piece-carddass-hyper-battle-first-stage/234337"
+    }
   },
   {
     "mediaRank": null,
@@ -7281,7 +7754,21 @@
       "cert": "150265866"
     },
     "image": "usopp-1999-carddass.jpg",
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "12",
+      "total": 33,
+      "byGrade": {
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 3,
+        "9": 11,
+        "10": 16
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/1999/one-piece-carddass-hyper-battle-first-stage/234337"
+    }
   },
   {
     "mediaRank": null,
@@ -9627,7 +10114,23 @@
     ],
     "exampleCert": null,
     "image": "leonardo-1989-topps.jpg",
-    "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here."
+    "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here.",
+    "psaPop": {
+      "cardNo": "4",
+      "total": 269,
+      "byGrade": {
+        "3": 2,
+        "4": 6,
+        "5": 12,
+        "6": 25,
+        "7": 16,
+        "8": 68,
+        "9": 106,
+        "10": 34
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
+    }
   },
   {
     "mediaRank": null,
@@ -9663,7 +10166,23 @@
     "gradedPrices": [],
     "exampleCert": null,
     "image": "raphael-1989-topps.jpg",
-    "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here."
+    "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here.",
+    "psaPop": {
+      "cardNo": "1",
+      "total": 215,
+      "byGrade": {
+        "3": 1,
+        "4": 6,
+        "5": 10,
+        "6": 25,
+        "7": 33,
+        "8": 64,
+        "9": 63,
+        "10": 13
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
+    }
   },
   {
     "mediaRank": null,
@@ -9718,7 +10237,23 @@
       "grade": "9"
     },
     "image": "michelangelo-1989-topps.jpg",
-    "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here."
+    "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here.",
+    "psaPop": {
+      "cardNo": "2",
+      "total": 234,
+      "byGrade": {
+        "3": 2,
+        "4": 5,
+        "5": 15,
+        "6": 24,
+        "7": 29,
+        "8": 56,
+        "9": 72,
+        "10": 31
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
+    }
   },
   {
     "mediaRank": null,
@@ -9779,7 +10314,24 @@
       "cert": "75793740"
     },
     "image": "donatello-1989-topps.jpg",
-    "note": "Sticker #3 is confirmed by the slab, but the set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede it. The same question applies to the other three Turtles."
+    "note": "Sticker #3 is confirmed by the slab, but the set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede it. The same question applies to the other three Turtles.",
+    "psaPop": {
+      "cardNo": "3",
+      "total": 236,
+      "byGrade": {
+        "2": 1,
+        "3": 3,
+        "4": 6,
+        "5": 9,
+        "6": 26,
+        "7": 23,
+        "8": 64,
+        "9": 78,
+        "10": 26
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
+    }
   },
   {
     "mediaRank": null,
@@ -9835,7 +10387,22 @@
       "cert": "173952534"
     },
     "image": "shredder-1989-topps.jpg",
-    "note": "The set's story cards #1-#20 show the Turtles and Shredder, so a lower-numbered base card may precede the sticker named here."
+    "note": "The set's story cards #1-#20 show the Turtles and Shredder, so a lower-numbered base card may precede the sticker named here.",
+    "psaPop": {
+      "cardNo": "5",
+      "total": 213,
+      "byGrade": {
+        "4": 3,
+        "5": 18,
+        "6": 24,
+        "7": 18,
+        "8": 58,
+        "9": 71,
+        "10": 21
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
+    }
   },
   {
     "id": "fortnite-2018-psx",
@@ -12268,7 +12835,23 @@
         "url": "https://www.psacard.com/cert/164376585"
       }
     ],
-    "note": ""
+    "note": "",
+    "psaPop": {
+      "cardNo": "12",
+      "total": 130,
+      "byGrade": {
+        "1": 19,
+        "2": 31,
+        "3": 16,
+        "4": 23,
+        "5": 12,
+        "6": 11,
+        "7": 10,
+        "8": 7
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1940/superman/49197"
+    }
   },
   {
     "franchise": "Sonic the Hedgehog",
@@ -12854,7 +13437,18 @@
         "label": "Wikipedia — Miss Piggy",
         "url": "https://en.wikipedia.org/wiki/Miss_Piggy"
       }
-    ]
+    ],
+    "psaPop": {
+      "cardNo": "8",
+      "total": 4,
+      "byGrade": {
+        "2": 1,
+        "7": 2,
+        "8": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
+    }
   },
   {
     "id": "fozzie-bear-1978-hai",
@@ -12876,7 +13470,7 @@
     "exampleCert": {
       "grader": "PSA",
       "grade": "8",
-      "cert": "147830892"
+      "cert": "147830992"
     },
     "character": "Fozzie Bear",
     "setInfo": "Samlarsaker The Muppet Show #2 'Fozzie' (Sweden) — © H·A·I 1978",
@@ -12890,7 +13484,19 @@
     "rawPriceUsd": "$6",
     "priceBasis": "raw",
     "image": "fozzie-1978-hai.jpg",
-    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out."
+    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
+    "psaPop": {
+      "cardNo": "2",
+      "total": 7,
+      "byGrade": {
+        "3": 1,
+        "4": 1,
+        "6": 1,
+        "8": 4
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
+    }
   },
   {
     "id": "gonzo-1978-hai",
@@ -12922,7 +13528,17 @@
     "rawPriceUsd": "$6 – $13",
     "priceBasis": "raw",
     "image": "gonzo-1978-hai.jpg",
-    "note": "The market treats #29 as the Gonzo card and prices it higher. #12 is earlier and the card prints his name. Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out."
+    "note": "The market treats #29 as the Gonzo card and prices it higher. #12 is earlier and the card prints his name. Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
+    "psaPop": {
+      "cardNo": "12",
+      "total": 3,
+      "byGrade": {
+        "3": 1,
+        "7": 2
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
+    }
   },
   {
     "id": "animal-1978-hai",
@@ -12954,7 +13570,20 @@
     "rawPriceUsd": "$10",
     "priceBasis": "raw",
     "image": "animal-1978-hai.jpg",
-    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out."
+    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
+    "psaPop": {
+      "cardNo": "22",
+      "total": 6,
+      "byGrade": {
+        "4": 1,
+        "5": 1,
+        "7": 1,
+        "8": 1,
+        "9": 2
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
+    }
   },
   {
     "id": "scooter-1978-hai",
@@ -12986,7 +13615,17 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "scooter-1978-hai.jpg",
-    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out."
+    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
+    "psaPop": {
+      "cardNo": "34",
+      "total": 4,
+      "byGrade": {
+        "8": 3,
+        "9": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
+    }
   },
   {
     "id": "swedish-chef-1978-hai",
@@ -13018,7 +13657,19 @@
     "rawPriceUsd": "$8 – $18",
     "priceBasis": "raw",
     "image": "swedish-chef-1978-hai.jpg",
-    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out."
+    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
+    "psaPop": {
+      "cardNo": "51",
+      "total": 10,
+      "byGrade": {
+        "4": 1,
+        "7": 2,
+        "8": 6,
+        "9": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
+    }
   },
   {
     "id": "papa-smurf-1982-panini",
