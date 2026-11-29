@@ -186,9 +186,22 @@ function printedNumber(setInfo: string): number | null {
   // Charizard at No.006 ahead of it.
   const text = setInfo.replace(/\bComic\s*#\s*\d+/gi, '')
   const match =
+    // #OP01-001, #G4-01 — a hash, a set code, then the card.
     text.match(/#\s*[A-Z]{1,4}\d*[-\s]?0*(\d{1,3})\b/) ??
+    // GD01-001, DM-01 — the same shape with no hash in front of it. Without
+    // this, Gundam and the Lord of the Rings TCG read as having no number at
+    // all, when both are on their set's card 1.
+    text.match(/\b[A-Z]{2,4}\d{0,2}-0*(\d{1,3})\b/) ??
+    // #1R1 — Decipher numbers a card by set, rarity and position, so the
+    // digits that matter come first and a letter follows them.
+    text.match(/#\s*0*(\d{1,3})(?=[A-Za-z]\d)/) ??
     text.match(/#\s*0*(\d{1,3})\b/) ??
-    text.match(/\bNo\.?\s*0*(\d{1,3})\b/i)
+    text.match(/\bNo\.?\s*0*(\d{1,3})\b/i) ??
+    // 267/361 — a card out of a set total, with no hash in front of it.
+    text.match(/\b0*(\d{1,3})\/\d{2,4}\b/) ??
+    // WTR041 — a set code run straight into the card number. Two digits at
+    // least, so the "1" in a set called ACT1 is not read as a card.
+    text.match(/\b[A-Z]{3}(\d{2,3})\b/)
   return match ? Number(match[1]) : null
 }
 
