@@ -1,0 +1,112 @@
+# Per-card overrides for heads.sh. Tab-separated: card id, then either "none"
+# or a rectangle as fractions of the 800x1120 card file (x y w h).
+#
+# "none" is for a card where the detector is confidently wrong and no crop
+# would be right either: the named character is not the face on the card.
+mickey-mouse-1935-gum-inc	none
+
+# Reviewed 30 November 2026 against a labelled contact sheet of all 317.
+# Each is a grading label, a speech bubble, a set logo, the wrong face on a
+# multi-figure card, or too blurred to read at 48px.
+yugioh-bandai-1998	none
+gary-2003-upperdeck	none
+mr-krabs-2003-upperdeck	none
+anpanman-1991-carddass	none
+mcu-1966-donruss-ironman	none
+harry-potter-2001-wotc	none
+hello-kitty-1976-sanrio	none
+call-of-duty-2021-upper-deck	none
+transformers-1985-action-cards	none
+pepe-le-pew-1964-primrose	none
+dora-panini-stickers	none
+avengers-1966-donruss	none
+space-invaders-1978-amada	none
+warcraft-2006-upper-deck	none
+monster-strike-wafer-cards	none
+thomas-1992-banpresto	none
+power-rangers-1970s-gorenger	none
+middle-earth-1995-meccg	none
+magic-1993-alpha	none
+star-wars-ccg-1995-decipher	none
+flesh-and-blood-2019	none
+lotr-tcg-2001-decipher	none
+hulk-1966-donruss	none
+homer-simpson-1990-topps	none
+spock-1967-leaf	none
+robotnik-1993-topps	none
+wolverine-1986-comic-images	none
+road-runner-1990-comic-ball	none
+tasmanian-devil-1990-comic-ball	none
+lisa-simpson-1990-topps	none
+hermione-granger-2001-wotc	none
+ron-weasley-2001-wotc	none
+severus-snape-2001-wotc	none
+buzz-lightyear-1995-skybox	none
+yoda-1980-topps	none
+boba-fett-1980-topps	none
+the-thing-1967-phila	none
+doctor-doom-1975-topps	none
+human-torch-1967-phila	none
+hawkeye-1975-topps	none
+sub-mariner-1967-phila	none
+godzilla-1950s-menko	none
+falcon-1975-topps	none
+fred-flintstone-monty-gum	none
+dino-1963-primrose	none
+betty-rubble-1963-primrose	none
+usopp-1999-carddass	none
+loki-1966-donruss	none
+storm-1984-leaf	none
+silver-surfer-1987-ci	none
+black-panther-1987-ci	none
+black-widow-1975-topps	none
+doc-ock-1975-topps	none
+luke-cage-1975-topps	none
+iron-fist-1975-topps	none
+mufasa-1994-skybox	none
+pumbaa-1994-skybox	none
+iceman-1976-topps	none
+chopper-2001-carddass	none
+kirby-1993-carddass	none
+samus-1993-amurol	none
+michelangelo-1989-topps	none
+uncharted-2012-gamestop-italia	none
+disney-1935-minnie	none
+monstersinc-2001-sulley	none
+finalfantasy-1997-cloud	none
+ghostbusters-1988-slimer	none
+scoobydoo-1974-scooby	none
+amongus-2021-crewmate	none
+doctorwho-1965-dalek	none
+wallacegromit-1995-wallace	none
+popeye-1933-orbit	none
+pinkpanther-1972-fher	none
+aquaman-1966-foldees	none
+greenlantern-1966-foldees	none
+r2d2-1977-topps	none
+c3po-1977-topps	none
+venom-1988-comicimages	none
+spiderman-black-suit-1986	none
+scooter-1978-hai	none
+papa-smurf-1982-panini	none
+tony-the-tiger-1987-motto	none
+kid-flash-1966-foldees	none
+supergirl-1966-foldees	none
+hawkgirl-1966-foldees	none
+bizarro-1966-foldees	none
+hawkman-1966-foldees	none
+plastic-man-1966-foldees	none
+green-arrow-1966-foldees	none
+gold-1966-foldees	none
+alfred-1966-foldees	none
+metamorpho-1966-foldees	none
+dark-magician-1998-bandai	none
+rayquaza-2003-adv	none
+
+
+# Three characters on one 1981 menko. The detector found CGC's label; each
+# face is measured by hand from the same 800x1120 file. Mario is Jumpman here,
+# top centre, mid-leap.
+mario-1989-topps-nintendo	0.375	0.405	0.15	0.107
+donkey-kong-1982-topps	0.42	0.635	0.15	0.107
+pauline-1981-menko	0.315	0.655	0.115	0.082

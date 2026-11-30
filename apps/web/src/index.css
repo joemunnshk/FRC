@@ -3539,3 +3539,81 @@ html.has-peek .to-top {
   font-size: 0.72rem;
   letter-spacing: 0.06em;
 }
+
+/* ---------------------------------------------------------------------------
+   Headshots
+
+   A round face before the name. The file is already a circle with a
+   transparent corner, so this only sizes it and gives it the hairline every
+   other surface on the page has.
+   --------------------------------------------------------------------------- */
+
+.head {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  /* A ring, not a shadow: it is a boundary, and a shadow on a 28px circle
+     reads as a smudge. */
+  box-shadow: 0 0 0 1px var(--border-control);
+  background: var(--bg-subtle);
+}
+
+.tile-name {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* The name keeps its own clamp; the head does not shrink with it. */
+.tile-name > span {
+  min-width: 0;
+}
+
+.checklist .row-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.checklist .head {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 640px) {
+  .tile-name .head {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* .card-tile img is the card photograph's rule: absolute, inset 0, full
+   size, padded, with a drop shadow. It outranks .head on specificity, and
+   the headshot inside the tile's name came out the size of the whole tile.
+   Everything it sets is put back here. */
+.card-tile .head {
+  position: static;
+  inset: auto;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  object-fit: cover;
+  filter: none;
+  transform: none;
+}
+
+@media (max-width: 640px) {
+  .card-tile .head {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* The space a headshot would take, kept where there is none. Nothing drawn:
+   a placeholder circle on 98 rows would read as 98 missing pictures. */
+.head-empty {
+  display: inline-block;
+  box-shadow: none;
+  background: none;
+}

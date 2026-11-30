@@ -1,4 +1,5 @@
 import raw from '../data/cards.json'
+import HEAD_IDS from '../data/heads.json'
 import { getUniverse } from './universes'
 
 export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon'
@@ -624,4 +625,24 @@ export function sortedGradedPrices<T extends { grade: string }>(prices: T[]): T[
     const y = parse(b.grade)
     return y.n - x.n || x.rank - y.rank
   })
+}
+
+/* ---------------------------------------------------------------------------
+   Headshots
+   --------------------------------------------------------------------------- */
+
+
+const HEADS = new Set<string>(HEAD_IDS)
+
+/**
+ * The round headshot beside a character's name, or null.
+ *
+ * 220 of the 317 cards with a photograph have one. The rest were ruled out by
+ * hand against a contact sheet: a grading label, a speech bubble, a set logo,
+ * or, on a card with several figures, the wrong face. Mickey Mouse's first
+ * card came back as Walt Disney. A missing headshot is an absence; a wrong
+ * one tells a reader the card is of someone else.
+ */
+export function headSrc(card: Card): string | null {
+  return HEADS.has(card.id) ? `${import.meta.env.BASE_URL}cards/heads/${card.id}.webp` : null
 }

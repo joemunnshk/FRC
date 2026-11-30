@@ -18,6 +18,7 @@ import {
   CATEGORY_LABELS_SHORT,
   priceValue,
   listPrice,
+  headSrc,
   popValue,
   isUniverseFirst,
   listFromPath,
@@ -231,6 +232,31 @@ function PeekPanel({
         </Link>
       </footer>
     </aside>
+  )
+}
+
+/**
+ * The round headshot before a character's name.
+ *
+ * Decorative: the name beside it says who it is, so it is hidden from
+ * assistive tech and carries an empty alt. Lazy and async, and sized in the
+ * markup, because there are up to 294 of them on one page and none of them
+ * is the reason the page exists.
+ */
+function Head({ card, reserve = false }: { card: Card; reserve?: boolean }) {
+  const src = headSrc(card)
+  if (!src) return reserve ? <span className="head head-empty" aria-hidden="true" /> : null
+  return (
+    <img
+      className="head"
+      src={src}
+      alt=""
+      aria-hidden="true"
+      width={28}
+      height={28}
+      loading="lazy"
+      decoding="async"
+    />
   )
 }
 
@@ -1111,6 +1137,10 @@ export function HomePage() {
                           showPeek(card, e.currentTarget)
                         }}
                       >
+                        {/* A column of names reads as a column only if they
+                            share a left edge. Without the gap, the 98 with no
+                            headshot started 32px left of the rest. */}
+                        <Head card={card} reserve />
                         {display.title}
                       </Link>
                     </td>
@@ -1294,7 +1324,13 @@ export function HomePage() {
                     </span>
                   )}
                 </div>
-                <h2>{display.title}</h2>
+                {/* The face beside the name, so a glance at the grid says
+                    which character a card is of before the eye reaches the
+                    set line. See headSrc for why 98 cards have none. */}
+                <h2 className="tile-name">
+                  <Head card={card} />
+                  <span>{display.title}</span>
+                </h2>
                 <div className="tile-set" translate="no">
                   {card.setInfo}
                 </div>
