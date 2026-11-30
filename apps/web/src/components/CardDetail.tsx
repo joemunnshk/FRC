@@ -94,10 +94,26 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
           <h1>{display.title}</h1>
           {/* The universe leads, but the exact franchise is the more useful fact
               — Belle reads "Disney · Beauty and the Beast" — so keep both here. */}
-          {universe && (
-            <div className="franchise">
-              {universe}
-              {card.franchise.trim() !== universe && ` · ${card.franchise.trim()}`}
+          {(universe || SUBMISSIONS_OPEN) && (
+            <div className="franchise-row">
+              {universe && (
+                <div className="franchise">
+                  {universe}
+                  {card.franchise.trim() !== universe && ` · ${card.franchise.trim()}`}
+                </div>
+              )}
+              {/* Up beside the universe, where a reader who doubts the entry
+                  sees it before reading on. It carries the card, so the form
+                  opens already knowing which entry is being questioned. */}
+              {SUBMISSIONS_OPEN && (
+                <Link
+                  to="/contribute"
+                  search={{ card: card.id, kind: 'correction' }}
+                  className="fix-link"
+                >
+                  Send a correction
+                </Link>
+              )}
             </div>
           )}
           {/* A set name is an identifier, not prose: "Gum Inc." and "No.006
@@ -302,18 +318,6 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                   ))}
                 </ul>
               </>
-            )}
-
-            {/* The last line of the entry, where a reader who has just found
-                a mistake in it is actually sitting. It carries the card, so
-                the form opens already knowing which entry is being argued
-                with. */}
-            {SUBMISSIONS_OPEN && (
-              <p className="entry-challenge">
-                <Link to="/contribute" search={{ card: card.id, kind: 'correction' }}>
-                  Something here wrong? Send a correction →
-                </Link>
-              </p>
             )}
             </>
           )}

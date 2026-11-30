@@ -41,6 +41,11 @@ function RootLayout() {
   const onMethod = useRouterState({
     select: (state) => state.location.pathname.replace(/\/$/, '').endsWith('/method'),
   })
+  /* On a card page the bar's correction link carries the card, so the form
+     opens already knowing which entry is being questioned. */
+  const cardId = useRouterState({
+    select: (state) => state.location.pathname.match(/\/cards\/([^/]+)/)?.[1],
+  })
 
   /* The header, and the one continuous movement it makes.
 
@@ -157,6 +162,17 @@ function RootLayout() {
             <Link to="/method" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
               Definition of a rookie card →
             </Link>
+            {SUBMISSIONS_OPEN && (
+              <Link
+                to="/contribute"
+                search={cardId ? { card: cardId, kind: 'correction' } : {}}
+                className="fix-link"
+                activeProps={{ 'aria-current': 'page' }}
+              >
+                <span className="fix-long">Send a correction</span>
+                <span className="fix-short">Correction</span>
+              </Link>
+            )}
           </div>
         </div>
       </header>

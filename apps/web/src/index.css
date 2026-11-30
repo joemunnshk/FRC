@@ -4763,3 +4763,76 @@ html.has-peek .to-top {
     display: none;
   }
 }
+
+/* Send a correction: in the bar on every page, and beside the universe on
+   each card. An outlined pill in the accent, so it reads as an action
+   rather than one more caption. */
+.fix-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0 0.85rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.fix-link:hover {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border-color: var(--accent);
+}
+
+.fix-link[aria-current='page'] {
+  color: var(--ink-faint);
+  border-color: var(--border);
+  pointer-events: none;
+}
+
+.fix-short {
+  display: none;
+}
+
+.mast-bar {
+  gap: 1.1rem;
+}
+
+.detail-info .franchise-row {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+}
+
+.detail-info .franchise-row .franchise {
+  margin-top: 0;
+}
+
+@media (max-width: 640px) {
+  .mast-bar {
+    gap: 0.6rem;
+  }
+
+  .mast-bar .fix-link {
+    min-height: 1.75rem;
+    padding: 0 0.65rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.06em;
+  }
+
+  .mast-bar .fix-long {
+    display: none;
+  }
+
+  .mast-bar .fix-short {
+    display: inline;
+  }
+}
