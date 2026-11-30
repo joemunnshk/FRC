@@ -165,7 +165,7 @@ function PeekPanel({
             onOpenFull(card.id)
           }}
         >
-          Open full entry →
+          Open full entry
         </Link>
       </footer>
     </aside>

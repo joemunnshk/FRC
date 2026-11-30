@@ -2438,7 +2438,7 @@ html.has-peek body {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  padding: 0.75rem 1.1rem 0.6rem;
+  padding: 0.6rem 1rem 0.35rem;
   background: inherit;
 }
 
@@ -2490,8 +2490,13 @@ html.has-peek body {
   flex: 1 1 auto;
   min-height: 0;
   display: grid;
-  place-items: center;
-  padding: 0.2rem 1.2rem 0;
+  /* Bottom-aligned, not centred. The stage grows to take the panel's spare
+     height and the card keeps its proportion, so there is always slack
+     somewhere; centring split it above and below and put 66px between the
+     card and its own name. All of it goes above the card now, next to the
+     arrow, where it reads as a margin rather than a gap. */
+  place-items: end center;
+  padding: 0 1rem;
 }
 
 .peek-art {
@@ -2517,7 +2522,7 @@ html.has-peek body {
 
 .peek-body {
   flex: none;
-  padding: 1.1rem 1.2rem 0;
+  padding: 0.75rem 1rem 0;
 }
 
 .peek-body .franchise {
@@ -2530,7 +2535,7 @@ html.has-peek body {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--ink-faint);
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.3rem;
 }
 
 .peek-body h2 {
@@ -2539,7 +2544,7 @@ html.has-peek body {
   line-height: 1.1;
   letter-spacing: -0.01em;
   color: var(--ink);
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.45rem;
 }
 
 .peek-body h2:focus-visible {
@@ -2554,7 +2559,7 @@ html.has-peek body {
   font-size: 0.72rem;
   line-height: 1.6;
   color: var(--ink-soft);
-  margin-bottom: 1.1rem;
+  margin-bottom: 0.75rem;
 }
 
 /* The measurable facts, each on its own rule. The panel used to stop after
@@ -2568,7 +2573,7 @@ html.has-peek body {
 }
 
 .peek-facts > div {
-  padding: 0.65rem 0.1rem 0.7rem;
+  padding: 0.5rem 0.1rem 0.55rem;
   background: var(--bg-surface);
   background: color-mix(in srgb, var(--bg-surface) 82%, transparent);
 }
@@ -2584,10 +2589,13 @@ html.has-peek body {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-faint);
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.22rem;
 }
 
+/* A dd carries a 40px indent by default, which left every value sitting
+   out of line with the label above it. */
 .peek-facts dd {
+  margin: 0;
   font-family: var(--mono);
   font-size: 0.86rem;
   color: var(--ink);
@@ -2618,15 +2626,14 @@ html.has-peek body {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  padding: 1rem 1.2rem 1.2rem;
+  padding: 0.75rem 1rem 0.9rem;
   background: inherit;
-  box-shadow: 0 -1px 0 var(--border);
 }
 
 .peek-open {
   flex: 1;
   text-align: center;
-  padding: 0.7rem 1rem;
+  padding: 0.65rem 1rem;
   border: 1px solid var(--border-control);
   border-radius: 10px;
   font-family: var(--mono);
