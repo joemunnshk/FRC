@@ -24,7 +24,7 @@
  */
 
 /** Tally form id — the part after tally.so/r/ in the form's own URL. */
-export const TALLY_FORM_ID: string = ''
+export const TALLY_FORM_ID: string = 'EqWoXN'
 
 /** A plain POST endpoint, used only when there is no Tally id. */
 export const SUBMIT_ENDPOINT: string = ''
