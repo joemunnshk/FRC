@@ -26,6 +26,6 @@ export function getCardDisplay(card: CardLike, tab?: Tab): { title: string; badg
   if (tab === 'universe') return { title: universe, badge: card.character.trim() }
   return {
     title: card.character.trim(),
-    badge: tab === 'icons' ? universe : card.franchise.trim(),
+    badge: tab === 'rookies' ? universe : card.franchise.trim(),
   }
 }

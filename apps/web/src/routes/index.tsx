@@ -6,6 +6,7 @@ import {
   cardStatus,
   TAB_LABELS,
   TAB_LABELS_SHORT,
+  TAB_BLURBS,
   compareChronologically,
   PRICE_BASIS_LABEL,
   CATEGORY_LABELS_SHORT,
@@ -290,7 +291,7 @@ type SortKey =
   | 'pop-low'
 type View = 'gallery' | 'checklist'
 
-const TABS: Tab[] = ['icons', 'universe', 'tcg']
+const TABS: Tab[] = ['rookies', 'universe', 'tcg']
 const SORT_KEYS: SortKey[] = [
   'oldest',
   'newest',
@@ -304,13 +305,13 @@ const SORT_KEYS: SortKey[] = [
 const VIEWS: View[] = ['gallery', 'checklist']
 
 /** The tab the site opens on. Must be a member of TABS. */
-const DEFAULT_TAB: Tab = 'icons'
+const DEFAULT_TAB: Tab = 'rookies'
 
 /** Every list reads best in the order it happened. */
 const DEFAULT_SORT: Record<Tab, SortKey> = {
   universe: 'oldest',
   tcg: 'oldest',
-  icons: 'oldest',
+  rookies: 'oldest',
 }
 
 /**
@@ -798,9 +799,19 @@ function HomePage() {
               key={c}
               type="button"
               aria-pressed={tab === c}
+              /* title, rather than a hand-built tooltip: it is help text, it
+                 must not steal focus or trap it, and the browser already
+                 places it, delays it and dismisses it correctly. The same
+                 string is read out, because it is also the accessible
+                 description. */
+              title={TAB_BLURBS[c]}
+              aria-describedby={`tab-blurb-${c}`}
               className={`tab${tab === c ? ' active' : ''}`}
               onClick={() => switchTab(c)}
             >
+              <span id={`tab-blurb-${c}`} className="sr-only">
+                {TAB_BLURBS[c]}
+              </span>
               <span className="tab-label-full">{TAB_LABELS[c]}</span>
               <span className="tab-label-short">{TAB_LABELS_SHORT[c]}</span>
               <span className="tab-count">{tabCounts[c]}</span>
@@ -1162,15 +1173,12 @@ function HomePage() {
                     the year holds the right edge, so a long franchise can
                     never push the line onto a second row. */}
                 <div className="franchise">
-                  <span className="franchise-name">
-                    {display.badge}
-                    {card.note && (
-                      <span className="tile-note" title="Still unresolved">
-                        <span aria-hidden="true">•</span>
-                        <span className="sr-only"> still unresolved</span>
-                      </span>
-                    )}
-                  </span>
+                  {/* A dot used to sit here on every tile whose entry had
+                      an open question. That is 155 of 333 tiles, so it marked
+                      nothing: it read as decoration, in the one colour the
+                      page uses for things that matter. The open question is
+                      still on the entry, where it can be read. */}
+                  <span className="franchise-name">{display.badge}</span>
                   {/* Universe Firsts is a shelf of universes, and the
                       universe is the headline there; the year is detail that
                       belongs on the card's own page. */}

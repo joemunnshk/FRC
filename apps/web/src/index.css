@@ -261,8 +261,20 @@ main:focus {
 
 /* Header */
 
+/* Fixed to the top of every page.
+   
+   It used to scroll away, which on a 333-entry grid meant the way back to
+   the front page was wherever you had come from. The height it occupies is
+   published as --header-h by the root layout, because the toolbar and the
+   checklist's own sticky header both have to stack under it and neither can
+   know the number: it changes with the viewport and with which page is on
+   screen. */
 .site-header {
-  position: relative;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  /* Opaque. The grid scrolls under this. */
+  background: var(--bg-page);
   padding: 1.1rem 0 0.9rem;
 }
 
@@ -412,7 +424,8 @@ main:focus {
 
 .toolbar {
   position: sticky;
-  top: 0;
+  /* Under the header, not behind it. */
+  top: var(--header-h, 0px);
   z-index: 10;
   /* The rule under the toolbar stops where the content starts, rather than
      running on into the gutter and poking out past the first and last
@@ -1123,8 +1136,9 @@ main:focus {
   margin-top: 1.5rem;
   max-width: 65ch;
   padding: 1rem 1.25rem;
-  border-left: 2px solid var(--accent);
-  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-subtle);
   color: var(--ink);
   line-height: 1.65;
   font-size: 0.95rem;
@@ -1143,8 +1157,10 @@ main:focus {
   padding-left: 0.25rem;
 }
 
+/* The marker is punctuation, not a value. In the accent it read as a
+   highlight on every line of every list. */
 .fact-list li::marker {
-  color: var(--accent);
+  color: var(--ink-faint);
 }
 
 /* Still quiet — no badge, no box — but set in the brand's money colour, the
@@ -1518,7 +1534,7 @@ main:focus {
      number, and a sub-pixel gap between the two shows a sliver of the row
      passing behind. Both carry the same background, so overlapping is
      invisible and a gap is not. */
-  top: calc(var(--toolbar-h, 0px) - 1px);
+  top: calc(var(--header-h, 0px) + var(--toolbar-h, 0px) - 1px);
   /* Table rows paint in document order, so without this the rows sliding
      under the pinned header paint over it. Below the toolbar's 10. */
   z-index: 2;
@@ -2085,13 +2101,16 @@ main:focus {
 /* What an entry is unsure about. Deliberately prominent rather than buried:
    fifty-odd cards carry one, and a database of "firsts" that never admits
    doubt is asking to be believed on faith. */
+/* A quiet panel, not a callout. The thick accent bar down the left edge
+   and the tinted fill made an open question look like a warning, and the
+   same shape appears in a thousand generated pages. The label already says
+   what it is. */
 .card-note {
   margin: 1.1rem 0 1.4rem;
-  padding: 1rem 1.15rem;
-  border: 1px solid rgba(247, 183, 13, 0.35);
-  border-left: 3px solid var(--accent);
-  border-radius: 6px;
-  background: rgba(247, 183, 13, 0.06);
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-subtle);
 }
 
 .card-note-label {
@@ -2478,7 +2497,10 @@ main:focus {
   position: fixed;
   inset-block: 0;
   right: 0;
-  z-index: 20;
+  /* Between the fixed header (30) and the full-entry overlay (40). The
+     panel runs the whole height of the window and the body is already inset
+     by its width, so nothing in the header ends up underneath it. */
+  z-index: 35;
   width: 380px;
   display: flex;
   flex-direction: column;
@@ -3299,3 +3321,120 @@ html.has-overlay body {
   text-transform: uppercase;
   letter-spacing: 0.1em;
 }
+
+/* ---------------------------------------------------------------------------
+   Back to top
+   --------------------------------------------------------------------------- */
+
+.to-top {
+  position: fixed;
+  right: max(1.25rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  /* Under the peek and the overlay, above everything on the page itself. */
+  z-index: 25;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--border-control);
+  border-radius: 999px;
+  background: var(--bg-surface);
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transform: translateY(0.5rem);
+  pointer-events: none;
+  transition:
+    opacity 180ms var(--ease-out, ease),
+    transform 180ms var(--ease-out, ease),
+    color var(--ease),
+    border-color var(--ease);
+}
+
+.to-top.is-shown {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.to-top:hover {
+  color: var(--ink);
+  border-color: var(--ink-faint);
+}
+
+/* It sits in the bottom-right corner, which is where the peek panel is. */
+html.has-peek .to-top {
+  right: calc(380px + 1.25rem);
+}
+
+@media (max-width: 640px) {
+  .to-top-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .to-top {
+    padding: 0.7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .to-top {
+    transition:
+      opacity 180ms linear,
+      color var(--ease);
+    transform: none;
+  }
+
+  .to-top.is-shown {
+    transform: none;
+  }
+}
+
+/* The compacted header.
+
+   Set by the root layout once the page has scrolled. The full lockup gets
+   the top of the page; everything after it gets the wordmark, which costs
+   about a third of the height and says the same thing. */
+.site-header.is-stuck {
+  padding: 0.5rem 0 0.55rem;
+}
+
+.site-header.is-stuck .masthead-full {
+  display: none;
+}
+
+.site-header.is-stuck .masthead-compact {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.site-header.is-stuck .masthead-mark {
+  width: 30px;
+}
+
+.site-header.is-stuck .masthead-wordmark {
+  font-size: 1rem;
+}
+
+/* The lockup and the link sit on one line when compacted, rather than the
+   link dropping below a wordmark a third of its old height. */
+.site-header.is-stuck .masthead-row {
+  align-items: center;
+}
+
+/* No transition on the padding. The height is measured and published to
+   --header-h, which the toolbar pins itself to; animating it meant the
+   observer reported a mid-animation number and the toolbar sat 15px below
+   the header with the grid showing through the gap. The swap is one frame
+   and reads as a swap, which is what it is. */

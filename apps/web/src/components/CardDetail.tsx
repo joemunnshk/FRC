@@ -39,7 +39,7 @@ export interface CardDetailProps {
 }
 
 function neighbours(card: Card) {
-  const tab = card.categories.includes('icons') ? 'icons' : card.categories[0]
+  const tab = card.categories.includes('rookies') ? 'rookies' : card.categories[0]
   const run = cards
     .filter((c) => c.categories.includes(tab))
     .sort((a, b) => compareChronologically(a, b))

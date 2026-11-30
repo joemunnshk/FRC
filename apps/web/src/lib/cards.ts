@@ -1,7 +1,7 @@
 import raw from '../data/cards.json'
 import { getUniverse } from './universes'
 
-export type Category = 'media' | 'tcg' | 'icons'
+export type Category = 'media' | 'tcg' | 'rookies'
 
 /** A reference backing up the claims in a card's entry. */
 export interface Source {
@@ -386,10 +386,10 @@ export const cardsWithPop = cards.filter((c) => c.psaPop).length
  * franchise appears on the highest-grossing list, which is what gives the
  * entry a revenue figure at all.
  */
-export type Tab = 'icons' | 'universe' | 'tcg'
+export type Tab = 'rookies' | 'universe' | 'tcg'
 
 export const TAB_LABELS: Record<Tab, string> = {
-  icons: 'Icons',
+  rookies: 'Rookies',
   universe: 'Universe Firsts',
   tcg: 'Trading Card Games',
 }
@@ -398,8 +398,21 @@ export const TAB_LABELS: Record<Tab, string> = {
  * The phone labels. "Firsts" on its own said nothing about what it was the
  * first of, and "Card Games" is not what anybody calls them.
  */
+/**
+ * What each list actually is, for the tooltip on its pill.
+ *
+ * The three names are not self-explanatory and never were. "Universe Firsts"
+ * in particular reads as a synonym for the other two until someone explains
+ * that it is one card per universe, not one per character.
+ */
+export const TAB_BLURBS: Record<Tab, string> = {
+  rookies: 'The first card ever printed for each character, one entry per character.',
+  universe: 'The single earliest card in each universe. Disney has one, Marvel has one.',
+  tcg: 'The first card of each trading card game, from the game itself rather than its characters.',
+}
+
 export const TAB_LABELS_SHORT: Record<Tab, string> = {
-  icons: 'Icons',
+  rookies: 'Rookies',
   universe: 'Universe Firsts',
   tcg: 'TCGs',
 }
@@ -407,7 +420,7 @@ export const TAB_LABELS_SHORT: Record<Tab, string> = {
 export const CATEGORY_LABELS: Record<Category, string> = {
   media: 'Top Grossing Media Franchises',
   tcg: 'Trading Card Games',
-  icons: 'Icons',
+  rookies: 'Rookies',
 }
 
 /**
@@ -417,7 +430,7 @@ export const CATEGORY_LABELS: Record<Category, string> = {
 export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
   media: 'Media',
   tcg: 'Card Games',
-  icons: 'Icons',
+  rookies: 'Rookies',
 }
 
 /**

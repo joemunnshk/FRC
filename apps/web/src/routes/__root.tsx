@@ -1,4 +1,5 @@
 import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-router'
+import { useEffect, useRef, useState } from 'react'
 import { Logo, LogoMark } from '../components/Logo'
 import { cards } from '../lib/cards'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
@@ -40,6 +41,37 @@ function RootLayout() {
     select: (state) => state.location.pathname.replace(/\/$/, '').endsWith('/method'),
   })
 
+  /* The header is fixed, so everything that pins itself below it needs to
+     know how tall it is: the gallery toolbar, and the checklist's own sticky
+     column headings under that. It is not a constant. It reflows with the
+     viewport, and card and method pages give it different padding. Measured
+     and published, the same way the toolbar publishes its own height. */
+  const headRef = useRef<HTMLElement>(null)
+  useEffect(() => {
+    const el = headRef.current
+    if (!el) return
+    const publish = () =>
+      document.documentElement.style.setProperty('--header-h', `${el.offsetHeight}px`)
+    publish()
+    const observer = new ResizeObserver(publish)
+    observer.observe(el)
+
+    /* Compacted once the page has moved at all.
+    
+       At full size the lockup makes the header 143px tall. Fixed, that is
+       143px taken from every screen of every page for a logo the reader
+       looked at once. The full lockup keeps the top of the page, where it is
+       the first thing seen; past that the compact wordmark says the same
+       thing in a third of the height. */
+    const onScroll = () => el.classList.toggle('is-stuck', window.scrollY > 4)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('scroll', onScroll)
+    }
+  }, [])
+
   return (
     <>
       {/* Every interactive control on this site sits above the content: the
@@ -50,7 +82,7 @@ function RootLayout() {
       <a href="#main" className="skip-link">
         Skip to content
       </a>
-      <header className="site-header">
+      <header className="site-header" ref={headRef}>
         <div className="masthead-row">
           <Link to="/" className="masthead">
             {/* Not a heading: this masthead sits on every page, and on a
@@ -70,28 +102,12 @@ function RootLayout() {
             </span>
           </Link>
           <div className="masthead-copy">
-            {/* Says what the site is, for someone who has arrived on it for
-                the first time and has no idea. It was cut in the layout pass
-                for the room it took on a phone; it reads smaller and tighter
-                there now rather than not at all. */}
-            <p className="subtitle">
-              The first-ever trading card for every character you grew up with. Dated, sourced, and
-              shown as it was printed.
-            </p>
-            {/* What counts as a rookie card is genuinely disputed, and this
-                whole collection is one long answer to it. The rule belongs
-                where a first-time visitor will see it, not only in a footer
-                link they have to go looking for.
-
-                It used to be named "What counts as a rookie card" here and
-                "How this was built" in the footer: two names for one page.
-                One name now.
-
-                It used to carry hash="rookie" so it landed on the section
-                answering the question. On a phone that section is most of a
-                screen down, so following the link dropped you into the middle
-                of a page you had never seen the top of. A link to a page goes
-                to the page. */}
+            {/* The tagline that sat here said what the site is to a
+                first-time visitor, and then went on saying it on all 333 card
+                pages to people who had worked it out several pages ago. The
+                header is fixed now, so every line in it is paid for on every
+                scroll of every page. The one link survives; the sentence does
+                not. */}
             <Link to="/method" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
               How this was built →
             </Link>
@@ -103,6 +119,7 @@ function RootLayout() {
       <main id="main" tabIndex={-1}>
         <Outlet />
       </main>
+      <BackToTop />
       <footer className="site-foot">
         <span>Fictional Rookie Cards {new Date().getFullYear()}</span>
         {onMethod ? (
@@ -124,5 +141,51 @@ function RootLayout() {
         <span>{cards.length} cards in all</span>
       </footer>
     </>
+  )
+}
+
+/**
+ * Back to the top.
+ *
+ * The gallery is 333 tiles and a card entry runs to several screens of
+ * prose, so the way back up was a long scroll or a keyboard shortcut not
+ * everyone knows. It appears once there is enough page behind you to make it
+ * worth having, and stays out of the way until then.
+ */
+function BackToTop() {
+  const [shown, setShown] = useState(false)
+
+  useEffect(() => {
+    /* Two viewport heights, not a fixed pixel count: on a phone 600px is
+       most of a screen and on a desktop it is a third of one. */
+    const check = () => setShown(window.scrollY > window.innerHeight * 2)
+    check()
+    window.addEventListener('scroll', check, { passive: true })
+    window.addEventListener('resize', check)
+    return () => {
+      window.removeEventListener('scroll', check)
+      window.removeEventListener('resize', check)
+    }
+  }, [])
+
+  return (
+    <button
+      type="button"
+      className={`to-top${shown ? ' is-shown' : ''}`}
+      /* Hidden from everything, not just from view: a button that cannot be
+         seen must not be reachable by tab either. */
+      aria-hidden={!shown}
+      tabIndex={shown ? 0 : -1}
+      onClick={() => {
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
+        /* Send focus where the page now is, rather than leaving it on a
+           button that has just faded out. */
+        document.getElementById('main')?.focus()
+      }}
+    >
+      <span aria-hidden="true">↑</span>
+      <span className="to-top-label">Top</span>
+    </button>
   )
 }
