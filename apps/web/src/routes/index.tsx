@@ -641,6 +641,18 @@ function HomePage() {
               className="card-tile"
               /* Only read by the "first" easter egg, which stamps them. */
               data-first={isUniverseFirst(card) ? '' : undefined}
+              /* The thumbnail you click grows into the card page's photograph
+                 rather than the page simply being replaced. A view-transition
+                 name has to be unique on the page, and there are 331 tiles, so
+                 exactly one carries it: the one being opened. The class comes
+                 off on the way back. */
+              viewTransition
+              onClick={(e) => {
+                document
+                  .querySelectorAll('.card-tile.is-opening')
+                  .forEach((el) => el.classList.remove('is-opening'))
+                e.currentTarget.classList.add('is-opening')
+              }}
             >
               <div className="tile-thumb">
                 {/* The gallery draws these at about 300px wide, so it loads the

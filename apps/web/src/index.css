@@ -2335,3 +2335,43 @@ main:focus {
     margin: 1.1rem 0 1.4rem;
   }
 }
+
+/* Opening a card, without it feeling like leaving the collection.
+
+   The complaint this answers is about flow: click a card and the gallery is
+   gone, and coming back feels like starting again. It is not really about
+   where the content lives — a card page is two screens of reading on a
+   desktop and three and a half on a phone, which is an article and not a
+   panel — it is about the cut between the two.
+
+   So the page still changes, the URL is still the card's own, and all 331
+   pages stay prerendered and shareable. What changes is that the thumbnail
+   you clicked grows into the photograph on the page you land on, and the
+   rest cross-fades around it. Nothing else about the navigation moves;
+   scroll position on the way back was already restored.
+
+   Browsers without view transitions get exactly what they get today, which
+   is why this is worth trying before anything more invasive. */
+.card-tile.is-opening .tile-thumb img,
+.detail-layout img:first-of-type {
+  view-transition-name: card-hero;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 240ms;
+}
+
+::view-transition-group(card-hero) {
+  animation-duration: 340ms;
+  animation-timing-function: cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+/* Anyone who asked for less movement gets the navigation they have today. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

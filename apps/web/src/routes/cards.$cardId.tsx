@@ -69,7 +69,7 @@ function CardDetailPage() {
 
   return (
     <div className="detail-page">
-      <Link to="/" className="back-link">
+      <Link to="/" className="back-link" viewTransition>
         ← Back to all cards
       </Link>
 
