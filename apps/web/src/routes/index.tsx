@@ -961,7 +961,9 @@ export function HomePage() {
           Random
         </button>
 
-        <div className="view-toggle" role="group" aria-label="View">
+        {/* A segmented control. data-view drives the sliding thumb behind
+            the two labels, so the selection moves rather than blinks. */}
+        <div className="view-toggle" role="group" aria-label="View" data-view={view}>
           <button
             type="button"
             className={view === 'gallery' ? 'on' : ''}
@@ -989,8 +991,14 @@ export function HomePage() {
               now, and the placeholder drops to the example it should always
               have been. */}
           <label className="control search-control">
-            <span>Search</span>
+            {/* Still the accessible name; no longer a visible word above the
+                field. The magnifier and the placeholder say what it is. */}
+            <span className="sr-only">Search</span>
             <span className="search-field">
+              <svg className="search-icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" strokeWidth="1.6" />
+                <path d="M10.6 10.6 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+              </svg>
               <input
                 ref={searchRef}
                 type="search"
@@ -1002,13 +1010,32 @@ export function HomePage() {
                 autoComplete="off"
                 autoCorrect="off"
                 spellCheck={false}
-                placeholder="Mario, Scooby-Doo, SpongeBob…"
+                placeholder={`Search ${inTab.length} cards`}
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
               />
-              <span className="search-hint" aria-hidden="true">
-                /
-              </span>
+              {search ? (
+                /* Clearing by hand meant selecting the text and deleting it.
+                   The browser's own clear button on type="search" is hidden
+                   by the reset stylesheet, so this is drawn. */
+                <button
+                  type="button"
+                  className="search-clear"
+                  aria-label="Clear search"
+                  onClick={() => {
+                    setSearch('')
+                    searchRef.current?.focus()
+                  }}
+                >
+                  <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true">
+                    <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                  </svg>
+                </button>
+              ) : (
+                <kbd className="search-hint" aria-hidden="true">
+                  /
+                </kbd>
+              )}
             </span>
           </label>
 
@@ -1027,8 +1054,8 @@ export function HomePage() {
 
           {/* The control filters by universe — Disney, Marvel — not by the
               franchise field, so the label says universe. */}
-          <label className="control">
-            <span>Universe</span>
+          <label className="control pill-select">
+            <span className="pill-label">Universe</span>
             <select value={universe} onChange={(e) => update({ universe: e.target.value })}>
               <option value="All">All ({inTab.length})</option>
               {universes.map(([name, count]) => (
@@ -1039,8 +1066,8 @@ export function HomePage() {
             </select>
           </label>
 
-          <label className="control">
-            <span>Sort</span>
+          <label className="control pill-select">
+            <span className="pill-label">Sort</span>
             <select value={sort} onChange={(e) => update({ sort: e.target.value as SortKey })}>
               <option value="revenue">Franchise revenue</option>
               <option value="oldest">Oldest first</option>

@@ -3617,3 +3617,393 @@ html.has-peek .to-top {
   box-shadow: none;
   background: none;
 }
+
+/* ===========================================================================
+   The toolbar, rebuilt
+
+   Asked for: the search and filter bar, "think Apple". What that means here
+   is the shape and treatment of the controls, not the brand. The colours,
+   the three faces and the ruled-catalogue layout stay; what changes is that
+   every control was an uppercase Space Mono word above a bordered box, and
+   none of them is now.
+
+     - Filled, not outlined. A soft fill reads as a control; a hairline box
+       reads as a form field from 2009.
+     - Inter in sentence case. Space Mono stays where DESIGN.md puts it, on
+       catalogue data: years, prices, counts.
+     - Labels inside the control, not stacked above it as eyebrows.
+     - Drawn icons, one stroke weight, rather than a "/" and a system arrow.
+     - One segmented control for the view, with a thumb that slides.
+
+   Scoped under .toolbar so it wins over the original rules without
+   !important; those rules still set the parts this does not touch.
+   =========================================================================== */
+
+.toolbar {
+  --ctl-h: 2.25rem;
+  --ctl-fill: rgba(255, 255, 255, 0.06);
+  --ctl-fill-hover: rgba(255, 255, 255, 0.09);
+  --ctl-radius: 10px;
+}
+
+/* --- The lists --------------------------------------------------------- */
+
+.toolbar .tab {
+  height: var(--ctl-h);
+  padding: 0 0.95rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ctl-fill);
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: -0.005em;
+}
+
+.toolbar .tab:hover {
+  background: var(--ctl-fill-hover);
+  color: var(--ink);
+}
+
+.toolbar .tab.active {
+  background: var(--ink);
+  color: var(--bg-page);
+}
+
+/* The count is data, so it keeps the catalogue face, quieter. */
+.toolbar .tab-count {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 400;
+  opacity: 0.6;
+}
+
+.toolbar .tab.active .tab-count {
+  opacity: 0.55;
+}
+
+/* --- Search ------------------------------------------------------------ */
+
+.toolbar .search-control {
+  flex: 1 1 18rem;
+}
+
+.toolbar .search-field {
+  display: flex;
+  align-items: center;
+}
+
+.toolbar .search-icon {
+  position: absolute;
+  left: 0.8rem;
+  color: var(--ink-faint);
+  pointer-events: none;
+}
+
+.toolbar .search-input {
+  height: var(--ctl-h);
+  padding: 0 2.4rem 0 2.25rem;
+  border: 0;
+  border-radius: var(--ctl-radius);
+  background: var(--ctl-fill);
+  font-size: 0.92rem;
+  /* The fill brightens and a ring appears on focus; no border appears from
+     nowhere and shifts the text by a pixel. */
+  box-shadow: inset 0 0 0 1px transparent;
+  transition:
+    background var(--ease),
+    box-shadow var(--ease);
+}
+
+.toolbar .search-input:hover {
+  background: var(--ctl-fill-hover);
+}
+
+.toolbar .search-input:focus-visible {
+  outline: none;
+  background: var(--ctl-fill-hover);
+  box-shadow:
+    inset 0 0 0 1px rgba(247, 183, 13, 0.55),
+    0 0 0 3px rgba(247, 183, 13, 0.16);
+}
+
+.toolbar .search-input::placeholder {
+  color: var(--ink-faint);
+}
+
+/* The browser's own cancel button, which the reset hides on some engines
+   and not on others. There is one clear button now, and it is drawn. */
+.toolbar .search-input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+.toolbar .search-hint {
+  right: 0.55rem;
+  min-width: 1.35rem;
+  padding: 0.05rem 0.35rem;
+  border: 0;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-align: center;
+}
+
+.toolbar .search-clear {
+  position: absolute;
+  right: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background var(--ease);
+}
+
+.toolbar .search-clear:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+/* --- The two selects, label inside the pill ---------------------------- */
+
+.toolbar .pill-select {
+  position: relative;
+  gap: 0;
+  height: var(--ctl-h);
+  padding-left: 0.85rem;
+  border-radius: 999px;
+  background: var(--ctl-fill);
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--ink-faint);
+  transition: background var(--ease);
+}
+
+.toolbar .pill-select:hover {
+  background: var(--ctl-fill-hover);
+}
+
+.toolbar .pill-select:focus-within {
+  box-shadow: 0 0 0 3px rgba(247, 183, 13, 0.16), inset 0 0 0 1px rgba(247, 183, 13, 0.55);
+}
+
+/* "Universe" then the value, as one phrase: Universe · All (294). */
+.toolbar .pill-label::after {
+  content: '';
+  display: inline-block;
+  width: 0.45rem;
+}
+
+.toolbar .pill-select select {
+  height: 100%;
+  padding: 0 2rem 0 0;
+  border: 0;
+  border-radius: 999px;
+  background-color: transparent;
+  background-position: right 0.85rem center;
+  color: var(--ink);
+  font-weight: 500;
+  box-shadow: none;
+}
+
+.toolbar .pill-select select:focus-visible {
+  outline: none;
+}
+
+/* --- Gallery / checklist: a segmented control -------------------------- */
+
+.toolbar .view-toggle {
+  position: relative;
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  height: var(--ctl-h);
+  padding: 3px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ctl-fill);
+  overflow: visible;
+}
+
+/* The thumb. One element that moves, so the selection travels between the
+   two halves instead of switching off in one place and on in another. */
+.toolbar .view-toggle::before {
+  content: '';
+  position: absolute;
+  inset: 3px auto 3px 3px;
+  width: calc(50% - 3px);
+  border-radius: 999px;
+  background: var(--ink);
+  transition: transform 260ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.toolbar .view-toggle[data-view='checklist']::before {
+  transform: translateX(100%);
+}
+
+.toolbar .view-toggle button {
+  position: relative;
+  z-index: 1;
+  padding: 0 0.95rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: normal;
+  transition: color 200ms ease;
+}
+
+.toolbar .view-toggle button.on {
+  background: transparent;
+  color: var(--bg-page);
+}
+
+.toolbar .view-toggle button:not(.on):hover {
+  color: var(--ink);
+}
+
+/* --- Random ------------------------------------------------------------ */
+
+.toolbar .random-btn {
+  height: var(--ctl-h);
+  padding: 0 0.9rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ctl-fill);
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.toolbar .random-btn:hover {
+  background: var(--ctl-fill-hover);
+  color: var(--ink);
+  border-color: transparent;
+}
+
+/* Press feedback, the same on every control in the bar. */
+.toolbar .tab:active,
+.toolbar .random-btn:active,
+.toolbar .view-toggle button:active,
+.toolbar .search-clear:active {
+  transform: scale(0.96);
+}
+
+/* --- The count of what a filter left ----------------------------------- */
+
+.toolbar .result-count {
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--ink-faint);
+}
+
+/* --- Phone ------------------------------------------------------------- */
+
+@media (max-width: 640px) {
+  .toolbar {
+    --ctl-h: 2.4rem;
+  }
+
+  .toolbar .tab {
+    padding: 0 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  .toolbar .filters-toggle {
+    height: var(--ctl-h);
+    padding: 0 0.9rem;
+    border: 0;
+    background: var(--ctl-fill);
+    font-family: var(--sans);
+    font-size: 0.84rem;
+    font-weight: 500;
+    letter-spacing: normal;
+    text-transform: none;
+    color: var(--ink-soft);
+  }
+
+  .toolbar .pill-select {
+    flex: 1 1 calc(50% - 0.25rem);
+  }
+
+  .toolbar .pill-select select {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toolbar .view-toggle::before {
+    transition: none;
+  }
+
+  .toolbar .tab:active,
+  .toolbar .random-btn:active,
+  .toolbar .view-toggle button:active,
+  .toolbar .search-clear:active {
+    transform: none;
+  }
+}
+
+/* Phone, continued.
+
+   Four lists do not fit on one 375px row, and the Pokemon pill ran off the
+   edge. A row that runs off the screen reads as a row that ends, which is
+   why the old rule refused to scroll it, so it wraps instead: two and two,
+   each pill taking its share of the line. */
+@media (max-width: 640px) {
+  .toolbar .tabs-row .tabs {
+    flex-wrap: wrap;
+  }
+
+  .toolbar .tabs .tab {
+    flex: 1 1 calc(50% - 0.35rem);
+    justify-content: center;
+  }
+
+  /* The old mobile rule shrank every control label to 0.6rem uppercase.
+     Inside a pill that floated the word above its own value. */
+  .toolbar .pill-select .pill-label {
+    font-size: inherit;
+    letter-spacing: normal;
+    text-transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  /* width: 100% (from the old phone rule, and the one above) made the select
+     claim the whole pill and shoved its own label up out of line. It takes
+     what is left after the label instead. */
+  .toolbar .pill-select {
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+
+  .toolbar .pill-select select {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+  }
+
+  .toolbar .pill-select .pill-label {
+    flex: none;
+  }
+}
