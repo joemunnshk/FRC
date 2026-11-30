@@ -370,17 +370,97 @@ export function fold(text: string): string {
     .toLowerCase()
 }
 
-/** Folded once per card, not per keystroke. */
-const SEARCH_TEXT = new Map(
-  cards.map((c) => [
-    c.id,
-    fold([c.character, c.franchise, getUniverse(c.franchise), c.setInfo].join(' ')),
-  ]),
-)
+/* ---------------------------------------------------------------------------
+   Fuzzy search
 
-/** Whether a card matches an already-folded query. */
-export function matchesSearch(card: Card, foldedQuery: string): boolean {
-  return (SEARCH_TEXT.get(card.id) ?? '').includes(foldedQuery)
+   Three ways a query can match, tried cheapest first:
+
+   1. Plain: the folded query appears in the folded text. "pepe" finds Pepé.
+   2. Compacted: with every space and punctuation mark removed from both
+      sides. "yugioh" finds Yu-Gi-Oh!, "spiderman" finds Spider-Man,
+      "mrkrabs" finds Mr. Krabs. "&" is read as "and" first, so "calvin and
+      hobbes" finds Calvin & Hobbes.
+   3. Forgiving: every word of the query is the start of some word in the
+      text, allowing a typo or two in the longer ones. "charzard" finds
+      Charizard, "skywlaker" finds Skywalker. Words under four letters must
+      match exactly, or "mew" would find "new" and every search would be
+      noise.
+   --------------------------------------------------------------------------- */
+
+const normalise = (text: string) =>
+  fold(text)
+    .replace(/&/g, ' and ')
+    .replace(/[^a-z0-9\u3040-\u30ff\u4e00-\u9fff]+/g, ' ')
+    .trim()
+
+interface Haystack {
+  plain: string
+  compact: string
+  words: string[]
+}
+
+const HAYSTACKS = new Map<string, Haystack>()
+
+/** Built once per card, the first time it is searched. */
+function haystack(card: Card): Haystack {
+  const cached = HAYSTACKS.get(card.id)
+  if (cached) return cached
+  const parts = [card.character, card.franchise, getUniverse(card.franchise), card.setInfo]
+  if (card.dex) {
+    // A Pokémon is also found by its number, its region and its types.
+    parts.push(String(card.dex.no), String(card.dex.no).padStart(3, '0'), card.dex.region, ...card.dex.types)
+  }
+  const plain = normalise(parts.join(' '))
+  const built = { plain, compact: plain.replace(/ /g, ''), words: [...new Set(plain.split(' '))] }
+  HAYSTACKS.set(card.id, built)
+  return built
+}
+
+/** Edit distance, with a swapped pair of letters counting as one edit. */
+function distance(a: string, b: string, limit: number): number {
+  if (Math.abs(a.length - b.length) > limit) return limit + 1
+  const d: number[][] = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)])
+  for (let j = 1; j <= b.length; j++) d[0][j] = j
+  for (let i = 1; i <= a.length; i++) {
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + cost)
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1)
+      }
+    }
+  }
+  return d[a.length][b.length]
+}
+
+function wordMatches(token: string, word: string): boolean {
+  if (word.startsWith(token)) return true
+  if (token.length < 4) return false
+  const limit = token.length >= 8 ? 2 : 1
+  // Against the whole word, and against its start, so a typo still matches
+  // while the rest of the word has not been typed yet.
+  return (
+    distance(token, word, limit) <= limit ||
+    (word.length > token.length && distance(token, word.slice(0, token.length), limit) <= limit)
+  )
+}
+
+/** Whether a card matches what was typed. */
+export function matchesSearch(card: Card, query: string): boolean {
+  const q = normalise(query)
+  if (!q) return true
+  const h = haystack(card)
+  /* A number is matched as a whole number. Compacting the text runs numbers
+     together, so "025" was finding Dewott, whose "502 502" squeezes to
+     "502502". "25" and "025" both find Pikachu. */
+  if (/^[0-9]+$/.test(q)) {
+    const n = String(Number(q))
+    return h.words.some((w) => w === q || (/^[0-9]+$/.test(w) && String(Number(w)) === n))
+  }
+  if (h.plain.includes(q)) return true
+  const compact = q.replace(/ /g, '')
+  if (compact.length >= 2 && h.compact.includes(compact)) return true
+  return q.split(' ').every((token) => h.words.some((word) => wordMatches(token, word)))
 }
 
 /** Every certified copy of this card, or null where PSA's report has not been read. */

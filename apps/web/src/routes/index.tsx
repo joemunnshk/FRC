@@ -1090,6 +1090,14 @@ export function HomePage() {
               <span className="tab-label-full">{TAB_LABELS[c]}</span>
               <span className="tab-label-short">{TAB_LABELS_SHORT[c]}</span>
               <span className="tab-count">{tabCounts[c]}</span>
+              {/* Says there is something to hover for. Drawn, not a letter
+                  in a font, so it sits on the same stroke as the other
+                  icons in the bar. */}
+              <svg className="tab-info" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+                <circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" strokeWidth="1.3" />
+                <path d="M8 7.2v4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
+              </svg>
             </button>
           ))}
         </div>

@@ -4743,3 +4743,23 @@ html.has-peek .to-top {
     transform: none;
   }
 }
+
+/* The "i" on each list pill: there is a definition behind it. */
+.tab-info {
+  flex: none;
+  margin-left: -0.15rem;
+  opacity: 0.45;
+  transition: opacity var(--ease);
+}
+
+.toolbar .tab:hover .tab-info,
+.toolbar .tab:focus-visible .tab-info {
+  opacity: 0.9;
+}
+
+/* No hover on a touch screen, so nothing to promise there. */
+@media (hover: none) {
+  .tab-info {
+    display: none;
+  }
+}
