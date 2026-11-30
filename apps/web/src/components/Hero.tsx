@@ -32,9 +32,9 @@ const SLIDES = [
     set: 'Gum, Inc. Superman, #1.',
   },
   {
-    id: 'batman-1966-topps',
-    story: 'Painted by Norman Saunders, the illustrator behind Mars Attacks, to ride the Adam West series.',
-    set: 'Topps Batman, Black Bat #1.',
+    id: 'mcu-1966-donruss-ironman',
+    story: 'Forty-two years older than the film that made him a star, from the 1966 set that also debuted Spider-Man and Captain America.',
+    set: 'Donruss Marvel Super Heroes, #12.',
   },
   {
     id: 'star-wars-1977-topps',

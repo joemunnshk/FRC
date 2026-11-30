@@ -1074,17 +1074,17 @@ export function HomePage() {
               key={c}
               type="button"
               aria-pressed={tab === c}
-              /* title, rather than a hand-built tooltip: it is help text, it
-                 must not steal focus or trap it, and the browser already
-                 places it, delays it and dismisses it correctly. The same
-                 string is read out, because it is also the accessible
+              /* A drawn tooltip, not the browser's title attribute. The
+                 title tooltip waits about a second, is the size of the
+                 system font and never appears on a touch screen, so in
+                 practice nobody saw it. This shows on hover and on keyboard
+                 focus, and the same element is the button's accessible
                  description. */
-              title={TAB_BLURBS[c]}
               aria-describedby={`tab-blurb-${c}`}
               className={`tab${tab === c ? ' active' : ''}`}
               onClick={() => switchTab(c)}
             >
-              <span id={`tab-blurb-${c}`} className="sr-only">
+              <span id={`tab-blurb-${c}`} className="tab-tip" role="tooltip">
                 {TAB_BLURBS[c]}
               </span>
               <span className="tab-label-full">{TAB_LABELS[c]}</span>
@@ -1094,6 +1094,9 @@ export function HomePage() {
           ))}
         </div>
 
+        {/* A phone cannot hover, so the tooltips never show there. The list
+            you are on is defined in one line instead. */}
+        <p className="tab-caption">{TAB_BLURBS[tab]}</p>
         <div className="tabs-row-end">
         {/* Sits beside the view toggle rather than inside it: the toggle is a
             two-state control and this is an action, so it gets its own box. */}
