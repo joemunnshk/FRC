@@ -1,4 +1,10 @@
-import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
+import {
+  createFileRoute,
+  Link,
+  useNavigate,
+  useRouterState,
+  useSearch,
+} from '@tanstack/react-router'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   cards,
@@ -13,9 +19,12 @@ import {
   priceValue,
   popValue,
   isUniverseFirst,
+  listFromPath,
+  listPath,
   fold,
   matchesSearch,
   type Tab,
+  type View,
   type Card,
   type CardStatus,
 } from '../lib/cards'
@@ -289,7 +298,6 @@ type SortKey =
   | 'price-low'
   | 'pop-high'
   | 'pop-low'
-type View = 'gallery' | 'checklist'
 
 const TABS: Tab[] = ['rookies', 'universe', 'tcg']
 const SORT_KEYS: SortKey[] = [
@@ -369,30 +377,56 @@ if (typeof window !== 'undefined' && /[?&]card=/.test(window.location.search)) {
   void import('../lib/cardDetails')
 }
 
+/**
+ * The router's navigate options, with `to` and `search` loosened.
+ *
+ * This page is the component for four routes, so the literal-union types the
+ * router infers from a single `from` do not describe it. The runtime shape is
+ * unchanged: these are the same strings and the same reducer.
+ */
+type Navigate = ReturnType<typeof useNavigate>
+type NavArgs = Parameters<Navigate>[0]
+
+/** The path without the site's base, whether or not the base is on it. */
+function stripBase(pathname: string): string {
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+  return base && pathname.startsWith(base) ? pathname.slice(base.length) || '/' : pathname
+}
+
+/** Shared by this route and the /$list routes, which render the same page. */
+export const gallerySearch = (search: Record<string, unknown>): GallerySearch =>
+  withoutDefaults({
+    /* Kept only so a link made before the lists became paths still
+       resolves. The component reads the path, sees a legacy parameter and
+       replaces the URL with the path it means. */
+    tab: oneOf(search.tab, TABS),
+    // Longer than the longest set name in the database.
+    q: typeof search.q === 'string' ? search.q.slice(0, 100) : undefined,
+    universe: typeof search.universe === 'string' ? search.universe : undefined,
+    sort: oneOf(search.sort, SORT_KEYS),
+    view: oneOf(search.view, VIEWS),
+    /* The card being read without leaving the gallery. It is a search
+       param rather than a route because the grid has to stay mounted
+       underneath — that is the whole feature — and because it makes the
+       state shareable and undoable with the back button for free. The
+       card's own page at /cards/<id> is still the canonical URL, still
+       prerendered, and is what the overlay's own link offers. */
+    card: typeof search.card === 'string' ? search.card.slice(0, 80) : undefined,
+  })
+
 export const Route = createFileRoute('/')({
-  validateSearch: (search: Record<string, unknown>): GallerySearch =>
-    withoutDefaults({
-      tab: oneOf(search.tab, TABS),
-      // Longer than the longest set name in the database.
-      q: typeof search.q === 'string' ? search.q.slice(0, 100) : undefined,
-      universe: typeof search.universe === 'string' ? search.universe : undefined,
-      sort: oneOf(search.sort, SORT_KEYS),
-      view: oneOf(search.view, VIEWS),
-      /* The card being read without leaving the gallery. It is a search
-         param rather than a route because the grid has to stay mounted
-         underneath — that is the whole feature — and because it makes the
-         state shareable and undoable with the back button for free. The
-         card's own page at /cards/<id> is still the canonical URL, still
-         prerendered, and is what the overlay's own link offers. */
-      card: typeof search.card === 'string' ? search.card.slice(0, 80) : undefined,
-    }),
+  validateSearch: gallerySearch,
   component: HomePage,
 })
 
-function HomePage() {
+export function HomePage() {
   usePageTitle(HOME_TITLE)
-  const params = Route.useSearch()
-  const navigate = useNavigate({ from: Route.fullPath })
+  /* Not Route.useSearch(): this component is the page for four routes now
+     (/, /$list, /$list/checklist and the legacy query-string form), and a
+     route-bound hook throws on every match that is not its own. They all
+     validate with the same gallerySearch, so the shape is the same. */
+  const params = useSearch({ strict: false }) as GallerySearch
+  const navigate = useNavigate()
 
   /**
    * Every value is re-checked here rather than trusted. The router calls
@@ -400,12 +434,34 @@ function HomePage() {
    * raw query string, so `?tab=nonsense` would otherwise leave the gallery
    * with no list selected, no sort, and nothing in it.
    */
-  const tab = oneOf(params.tab, TABS) ?? DEFAULT_TAB
+  /* Which list, and how to look at it, are the path. See listFromPath. */
+  /* The router reports the path with the site's base already removed, so
+     this is "/universe", not "/FRC/universe". The base is stripped anyway
+     when it is there, because a prerendered page hydrates from the real
+     document location before the router has normalised it. */
+  const pathname = useRouterState({ select: (s) => s.location.pathname })
+  const fromPath = listFromPath(stripBase(pathname))
+  const tab = fromPath?.tab ?? DEFAULT_TAB
+  const view: View = fromPath?.view ?? 'gallery'
   const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
-  const view = oneOf(params.view, VIEWS) ?? 'gallery'
   const urlQuery = typeof params.q === 'string' ? params.q.slice(0, 100) : ''
   const requestedUniverse = typeof params.universe === 'string' ? params.universe : 'All'
   const openCardId = typeof params.card === 'string' ? params.card : undefined
+
+  /* A link made before the lists became paths. Resolve it to the path it
+     means and replace the URL, so the old form never shows in the bar and
+     never gets shared on again. */
+  useEffect(() => {
+    if (!params.tab && !params.view) return
+    const legacyTab = oneOf(params.tab, TABS) ?? DEFAULT_TAB
+    const legacyView: View = oneOf(params.view, VIEWS) ?? 'gallery'
+    navigate({
+      to: listPath(legacyTab, legacyView),
+      search: () => withoutDefaults({ ...params, tab: undefined, view: undefined }),
+      replace: true,
+      resetScroll: false,
+    } as unknown as NavArgs)
+  }, [params, navigate])
 
   /**
    * One writer for the whole toolbar.
@@ -417,10 +473,11 @@ function HomePage() {
    */
   function update(next: GallerySearch, opts?: { replace?: boolean }) {
     navigate({
+      to: '.',
       search: (prev: GallerySearch) => withoutDefaults({ ...prev, ...next }),
       replace: opts?.replace,
       resetScroll: false,
-    })
+    } as unknown as NavArgs)
   }
 
   /**
@@ -765,9 +822,25 @@ function HomePage() {
     })
   }, [inTab, search, universe, sort])
 
+  /**
+   * Go to another list, or another view of this one.
+   *
+   * These two are the path now, so they navigate rather than rewrite the
+   * query string. The filters that survive the move travel with it: a
+   * search you have typed still applies, a universe that only exists on the
+   * list you are leaving does not.
+   */
+  function goTo(nextTab: Tab, nextView: View, keep?: GallerySearch) {
+    navigate({
+      to: listPath(nextTab, nextView),
+      search: () => withoutDefaults({ q: params.q, card: params.card, ...keep }),
+      resetScroll: false,
+    } as unknown as NavArgs)
+  }
+
   function switchTab(next: Tab) {
     // A deliberate press, so it goes on the history stack and back undoes it.
-    update({ tab: next, universe: undefined, sort: DEFAULT_SORT[next] })
+    goTo(next, view, { sort: DEFAULT_SORT[next] })
     // Switching list changes what is under the toolbar, so go back to the top.
     // Smooth-scrolling a 24,000px document is exactly the motion that triggers
     // vestibular symptoms, so honour the system setting and jump instead.
@@ -844,7 +917,7 @@ function HomePage() {
             type="button"
             className={view === 'gallery' ? 'on' : ''}
             aria-pressed={view === 'gallery'}
-            onClick={() => update({ view: 'gallery' })}
+            onClick={() => goTo(tab, 'gallery')}
           >
             Gallery
           </button>
@@ -852,7 +925,7 @@ function HomePage() {
             type="button"
             className={view === 'checklist' ? 'on' : ''}
             aria-pressed={view === 'checklist'}
-            onClick={() => update({ view: 'checklist' })}
+            onClick={() => goTo(tab, 'checklist')}
           >
             Checklist
           </button>

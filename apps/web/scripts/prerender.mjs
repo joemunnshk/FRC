@@ -155,6 +155,70 @@ const home = shell.replace(/<title>[^<]*<\/title>/, homeHead)
 writeFileSync(join(dist, 'index.html'), home)
 writeFileSync(join(dist, '404.html'), home)
 
+/* The three lists are paths now, not query strings, so each needs a real file
+   on disk. GitHub Pages serves static files: a direct hit on /universe with
+   nothing there answers 404, and the 404.html fallback renders the app for a
+   person while still telling a crawler the page does not exist. Each gets its
+   own title and description too, because "the first card in each universe" and
+   "the first card of each game" are different pages and were competing for
+   the same one before. */
+const LISTS = [
+  {
+    path: '/universe',
+    title: 'Universe firsts | Fictional Rookie Cards',
+    desc: 'The single earliest trading card in each universe. One card for Disney, one for Marvel, one for Star Wars, dated and sourced.',
+  },
+  {
+    path: '/tcg',
+    title: 'First cards of every trading card game | Fictional Rookie Cards',
+    desc: 'The first card printed for each trading card game, from Magic and Pokemon to Yu-Gi-Oh and Digimon, with dates and sold prices.',
+  },
+  {
+    path: '/rookies',
+    title: 'Rookie cards | Fictional Rookie Cards',
+    desc: `The first trading card ever printed for ${indexed} fictional characters, dated, sourced and shown as it was printed.`,
+    canonical: '/',
+  },
+]
+
+for (const list of LISTS) {
+  for (const view of ['', '/checklist']) {
+    const url = `${list.path}${view}`
+    const title = view ? list.title.replace(' | ', ' checklist | ') : list.title
+    const canonical = view ? url : (list.canonical ?? url)
+    const head = [
+      `<title>${esc(title)}</title>`,
+      `<meta name="description" content="${esc(list.desc)}" />`,
+      `<link rel="canonical" href="${SITE}${canonical}${canonical === '/' ? '' : '/'}" />`,
+      `<meta property="og:type" content="website" />`,
+      `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
+      `<meta property="og:title" content="${esc(title)}" />`,
+      `<meta property="og:description" content="${esc(list.desc)}" />`,
+      `<meta property="og:url" content="${SITE}${url}/" />`,
+      `<meta property="og:image" content="${SITE}/og.jpg" />`,
+      `<meta name="twitter:card" content="summary_large_image" />`,
+      `<meta name="twitter:title" content="${esc(title)}" />`,
+      `<meta name="twitter:description" content="${esc(list.desc)}" />`,
+      `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
+    ].join('\n    ')
+    mkdirSync(join(dist, url.slice(1)), { recursive: true })
+    writeFileSync(join(dist, url.slice(1), 'index.html'), shell.replace(/<title>[^<]*<\/title>/, head))
+  }
+}
+/* The home page is the rookies gallery, so /checklist is its checklist. */
+mkdirSync(join(dist, 'checklist'), { recursive: true })
+writeFileSync(
+  join(dist, 'checklist', 'index.html'),
+  shell.replace(
+    /<title>[^<]*<\/title>/,
+    [
+      `<title>Rookie cards checklist | Fictional Rookie Cards</title>`,
+      `<meta name="description" content="${esc(homeDesc)}" />`,
+      `<link rel="canonical" href="${SITE}/checklist/" />`,
+    ].join('\n    '),
+  ),
+)
+
 // The method page explains how the collection was built; it is the page that
 // makes the "Still unresolved" notes read as rigour rather than confusion, so
 // it gets a real head of its own too.
@@ -240,6 +304,10 @@ const today = new Date().toISOString().slice(0, 10)
 const urls = [
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
   `  <url><loc>${SITE}/method/</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
+  // The lists. Checklist views are the same cards in a table, so they are
+  // left out rather than offered to a crawler as separate pages.
+  `  <url><loc>${SITE}/universe/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
+  `  <url><loc>${SITE}/tcg/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
 ]
   .concat(
     submissionsOpen

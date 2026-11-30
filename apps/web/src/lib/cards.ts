@@ -388,6 +388,9 @@ export const cardsWithPop = cards.filter((c) => c.psaPop).length
  */
 export type Tab = 'rookies' | 'universe' | 'tcg'
 
+/** The lists, in the order their pills appear. */
+export const TAB_IDS: Tab[] = ['rookies', 'universe', 'tcg']
+
 export const TAB_LABELS: Record<Tab, string> = {
   rookies: 'Rookies',
   universe: 'Universe Firsts',
@@ -527,3 +530,48 @@ export function cardImages(card: Card): { file: string; caption: string }[] {
   if (!card.image) return []
   return [{ file: card.image, caption: 'The card' }, ...(card.extraImages ?? [])]
 }
+
+/* ---------------------------------------------------------------------------
+   Lists as paths
+
+   The three lists used to be ?tab=universe on the home page, and the
+   checklist a second parameter beside it. Both are navigation, not filters:
+   they choose which page you are on. Search, universe and sort stay in the
+   query string, because those narrow a page rather than change it.
+
+   Rookies is the site's front page, so it is "/" rather than "/rookies";
+   "/rookies" is accepted and resolves to the same thing.
+   --------------------------------------------------------------------------- */
+
+export type View = 'gallery' | 'checklist'
+
+/** The path for a list and a view. */
+export function listPath(tab: Tab, view: View): string {
+  const list = tab === 'rookies' ? '' : `/${tab}`
+  return `${list}${view === 'checklist' ? '/checklist' : ''}` || '/'
+}
+
+/**
+ * Which list and view a path names, or null if it names neither.
+ *
+ * Takes the pathname with the site's base already removed.
+ */
+export function listFromPath(path: string): { tab: Tab; view: View } | null {
+  const segments = path.split('/').filter(Boolean)
+  if (segments.length === 0) return { tab: 'rookies', view: 'gallery' }
+
+  const last = segments[segments.length - 1]
+  const view: View = last === 'checklist' ? 'checklist' : 'gallery'
+  const head = view === 'checklist' ? segments.slice(0, -1) : segments
+  if (head.length === 0) return { tab: 'rookies', view }
+  if (head.length > 1) return null
+
+  const name = head[0] === 'rookies' ? 'rookies' : head[0]
+  const tab = TAB_IDS.find((t) => t === name)
+  return tab ? { tab, view } : null
+}
+
+/** Every list-and-view path, for the sitemap and the prerenderer. */
+export const LIST_PATHS: { path: string; tab: Tab; view: View }[] = TAB_IDS.flatMap((tab) =>
+  (['gallery', 'checklist'] as View[]).map((view) => ({ path: listPath(tab, view), tab, view })),
+)
