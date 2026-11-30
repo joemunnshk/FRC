@@ -55,6 +55,7 @@ fi
 
 cropped=0
 landscape=0
+turned=0
 total=0
 
 while read -r f; do
@@ -89,6 +90,15 @@ while read -r f; do
   #
   # They are centred on the portrait canvas instead, which is what the padding
   # step below already does for anything that does not fill it.
+  # A portrait card photographed lying on its side is turned upright, but only
+  # because rotate.tsv names it. See that file for why this is a list and not
+  # a rule.
+  turn=$(awk -F'\t' -v n="$f" '$1 == n { print $2; exit }' "$HERE/rotate.tsv")
+  if [ -n "$turn" ]; then
+    sips -r "$turn" "$TMP/$f" --out "$TMP/$f" >/dev/null 2>&1
+    turned=$((turned + 1))
+  fi
+
   read -r w h < <(sips -g pixelWidth -g pixelHeight "$TMP/$f" 2>/dev/null \
     | awk '/pixelWidth/{w=$2}/pixelHeight/{h=$2}END{print w, h}')
   if [ -n "${w:-}" ] && [ "$w" -gt "$h" ]; then
@@ -118,4 +128,4 @@ while read -r f; do
     || sips -Z 480 "$CARDS/$f" --out "$CARDS/thumbs/$f" >/dev/null 2>&1
 done < "$LIST"
 
-echo "processed $total  |  cropped to the card $cropped  |  landscape cards centred $landscape"
+echo "processed $total  |  cropped to the card $cropped  |  turned upright $turned  |  landscape cards centred $landscape"

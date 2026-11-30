@@ -33,6 +33,7 @@ import {
 } from '../lib/cards'
 import { useEasterEggs, type Egg } from '../lib/eggs'
 import { CardDetail } from '../components/CardDetail'
+import { Hero } from '../components/Hero'
 import type { FullCard } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
@@ -886,6 +887,8 @@ export function HomePage() {
     update({ q: undefined, universe: undefined, sort: DEFAULT_SORT[tab] })
   }
 
+  const showHero = tab === 'rookies' && view === 'gallery'
+
   if (unknownList) {
     return (
       <div className="not-found">
@@ -904,6 +907,10 @@ export function HomePage() {
 
   return (
     <>
+      {/* The introduction belongs to the front page only: the rookies,
+          as a gallery. On the other lists and in the checklist a reader is
+          already working, and a hero above the controls is in the way. */}
+      {showHero && <Hero />}
       <div className="toolbar" ref={toolbarRef}>
         {/* These were role="tablist" / role="tab" / aria-selected, but the
             pattern was only half built: no tabpanel, no aria-controls, no
@@ -1100,7 +1107,9 @@ export function HomePage() {
       {/* The gallery's own heading. Hidden, because the masthead above already
           says it in type — but a screen reader and a search engine both need
           one h1 per page, and on this page the collection is the subject. */}
-      <h1 className="sr-only">Fictional Rookie Cards, {TAB_LABELS[tab]}</h1>
+      {/* The hero carries the page's h1 where it is shown. Everywhere else
+          this does, so every list page still has exactly one. */}
+      {!showHero && <h1 className="sr-only">Fictional Rookie Cards, {TAB_LABELS[tab]}</h1>}
       {/* The caption that sat here restated the masthead tagline almost word
           for word, and the two together pushed the first card to 68% down a
           phone screen. The tab a reader just pressed says which list they are

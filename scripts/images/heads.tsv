@@ -110,3 +110,12 @@ rayquaza-2003-adv	none
 mario-1989-topps-nintendo	0.375	0.405	0.15	0.107
 donkey-kong-1982-topps	0.42	0.635	0.15	0.107
 pauline-1981-menko	0.315	0.655	0.115	0.082
+
+# Portrait cards with the artwork printed sideways (rotate.tsv). Turned
+# upright, every face on them lies on its side, and on the Foldees the
+# detector found the wrong figure entirely: Krypto came back as a woman.
+spiderman-1966-donruss	none
+theflash-1966-foldees	none
+krypto-1966-foldees	none
+martian-manhunter-1966-foldees	none
+blackhawk-1966-foldees	none

@@ -1,0 +1,28 @@
+# Cards that are portrait but were photographed lying on their side.
+#
+# reprocess.sh used to rotate every card wider than it is tall. That was
+# wrong for genuinely landscape cards (77 of them ended up sideways), so the
+# rule was removed, and removing it was wrong for these: portrait cards whose
+# photograph happens to be landscape. The old rule fixed them by accident.
+#
+# Now it is a decision per file, not a guess from the shape. Degrees
+# clockwise, as sips takes them.
+#
+# 1966 Donruss Marvel Super Heroes. Portrait cards: the set line runs along
+# the bottom edge. Only the artwork is printed sideways.
+spiderman.jpg	-90
+loki-1966-donruss.jpg	-90
+# 1966 Topps Comic Book Foldees. Portrait strips; the middle figure is the
+# part printed sideways on some.
+aquaman.jpg	-90
+the-flash.jpg	-90
+green-lantern.jpg	-90
+dc-krypto.jpg	-90
+dc-supergirl.jpg	-90
+dc-bizarro.jpg	-90
+dc-hawkman.jpg	-90
+dc-plasticman.jpg	-90
+dc-greenarrow.jpg	-90
+dc-manhunter.jpg	-90
+dc-gold.jpg	-90
+dc-blackhawk.jpg	-90
