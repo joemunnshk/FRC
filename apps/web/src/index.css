@@ -4638,3 +4638,20 @@ html.has-peek .to-top {
 #root:has(.detail-page) .mast-bar .rule-link {
   display: inline-block;
 }
+
+/* The hero lost its lede, so the headline sits straight on the specimen.
+   The gap that used to separate three blocks now separates two. */
+.hero-specimen {
+  margin-top: clamp(1.25rem, 2.2vw, 1.9rem);
+}
+
+.hero {
+  padding-top: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+@media (max-width: 640px) {
+  .hero-card,
+  .hero-specimen {
+    margin-top: 1.1rem;
+  }
+}

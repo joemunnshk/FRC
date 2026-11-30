@@ -4,10 +4,10 @@
     "franchise": "Pokémon",
     "character": "Pikachu",
     "year": 1996,
-    "setInfo": "CoroCoro Comic #223 glossy promo (unnumbered), Japan",
-    "rawPriceUsd": "Near $150,000",
-    "priceBasis": "sealed",
-    "image": "pikachu.jpg",
+    "setInfo": "CoroCoro Comic promo Pikachu, Marketing Variation, No.025 (Japan), CGC 8.5",
+    "rawPriceUsd": "$3,300,000",
+    "priceBasis": "graded",
+    "image": "pikachu-marketing.jpg",
     "noCardReason": "",
     "mediaRank": 1,
     "revenueBillions": 130.7,
@@ -16,8 +16,21 @@
       "media",
       "tcg"
     ],
-    "note": "Described here as the Pokémon TCG’s first card, not as the first Pokémon card. Bandai’s Carddass Part 1 reached vending machines on 21–30 September 1996, three weeks earlier. A pre-release “marketing” variant of this very Pikachu, made public in 2026, is argued to have been printed earlier still — it carries no date, no printer’s mark and no document, so it is recorded below rather than indexed above.",
-    "released": "1996-10-15"
+    "note": "The Marketing Variation carries no printed date, no printer’s mark and no document. The CardBound documentary puts it at around 10 September 1996, worked backwards from publisher lead times rather than read off anything, and Bulbapedia records Pokémon cards reaching CoroCoro earlier still. So it is the first Pikachu, but whether it or Bandai’s Carddass is the first Pokémon card of all is not settled. The standard CoroCoro copy followed on 15 October 1996.",
+    "extraImages": [
+      {
+        "file": "pikachu-marketing-back.jpg",
+        "caption": "The back, in the same CGC holder. The label reads The Card Bound Collection."
+      },
+      {
+        "file": "pikachu-marketing-standard-copy.jpg",
+        "caption": "The standard CoroCoro copy, given away with the November issue on 15 October 1996. PSA 7."
+      },
+      {
+        "file": "pikachu-marketing-compare.jpg",
+        "caption": "Two standard copies side by side, from an Elite Fourum comparison thread. Both carry the Ken Sugimori credit."
+      }
+    ]
   },
   {
     "id": "tmnt-1989-topps",

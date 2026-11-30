@@ -38,6 +38,12 @@ let size = args.count > 3 ? (Int(args[3]) ?? 160) : 160
 /// inside it found a feature of the face and zoomed in a second time, which
 /// turned Mario into an unreadable blob of red and yellow.
 let whole = args.count > 4 && args[4] == "whole"
+/// "art": the input is a picture of the character, not a card. A face or an
+/// animal face is used if one is found; otherwise the square from the top of
+/// the picture, which on character art is where the head is. The card mode's
+/// saliency step skips the top of the frame to avoid grading labels, and on a
+/// full-length drawing that is exactly where the head is.
+let art = args.count > 4 && args[4] == "art"
 
 guard let src = CGImageSourceCreateWithURL(URL(fileURLWithPath: inPath) as CFURL, nil),
       let cg = CGImageSourceCreateImageAtIndex(src, 0, nil) else { exit(1) }
@@ -80,6 +86,13 @@ if found == nil {
     }
 }
 
+// 3a. Character art with no face found: the square at the top.
+if found == nil && art {
+    let side = min(W, H)
+    found = CGRect(x: (W - side) / 2, y: 0, width: side, height: side)
+    how = "top"
+}
+
 // 3. Whatever the eye goes to.
 //
 //    Not the observation's bounding box: on a card photograph that box is
@@ -107,7 +120,7 @@ guard var box = found else {
 // as a mugshot. Saliency usually returns the whole figure, which at 48px is a
 // smudge. Both are pulled towards the same thing: a square centred on the
 // subject, generous around a face and tight around a figure.
-let grow: CGFloat = (how == "saliency" || how == "manual") ? 0 : 0.55
+let grow: CGFloat = (how == "saliency" || how == "manual" || how == "top") ? 0 : 0.55
 let centre = CGPoint(x: box.midX, y: box.midY)
 var side = max(box.width, box.height) * (1 + grow)
 

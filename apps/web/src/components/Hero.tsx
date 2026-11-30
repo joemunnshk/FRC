@@ -48,15 +48,13 @@ const SLIDES = [
   },
   {
     id: 'pikachu-corocoro-1996',
-    story: 'Glued inside a manga magazine, and out five days before the game it was advertising.',
-    set: 'CoroCoro Comic #223 promo. Japan.',
+    story: 'Never given away. Made before the magazine that advertised it, and sold in 2026 for $3.3 million.',
+    set: 'CoroCoro Comic promo, Marketing Variation. Japan.',
   },
 ] as const
 
 /** How long each card stays before the next, when nobody has touched it. */
 const DWELL_MS = 6500
-
-const NAMES_A_CARD = (setInfo: string) => !/^(No trading card release|No card identified)/.test(setInfo)
 
 export function Hero() {
   const slides = SLIDES.map((s) => ({ ...s, card: cards.find((c) => c.id === s.id)! })).filter(
@@ -72,8 +70,6 @@ export function Hero() {
   const [chosen, setChosen] = useState(false)
   const [paused, setPaused] = useState(false)
   const root = useRef<HTMLElement>(null)
-
-  const total = cards.filter((c) => NAMES_A_CARD(c.setInfo)).length
 
   useEffect(() => {
     if (chosen || paused) return
@@ -115,10 +111,6 @@ export function Hero() {
         <h1 id="hero-title" className="hero-title">
           The first card ever printed, for every character.
         </h1>
-        <p className="hero-lede">
-          Before the film or the game anyone remembers, there was a card. Here is the first one for
-          each of {total} characters, with where it came from and what it sells for.
-        </p>
 
         <div className={`hero-specimen${moved ? ' is-moving' : ''}`} key={moved ? slide.id : undefined}>
           {/* The recurring device of the whole catalogue: a year, and a

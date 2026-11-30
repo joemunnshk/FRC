@@ -1,21 +1,25 @@
 {
   "pikachu-corocoro-1996": {
-    "description": "The first card of the Pokémon Trading Card Game, out five days before the game itself. On October 15, 1996, the November issue of CoroCoro Comic, a Japanese monthly manga magazine from Shogakukan, hit newsstands with a two-card glossy insert of Pikachu and Jigglypuff. It landed five days before the Pokémon Trading Card Game officially went on sale. The cards were glued onto a sheet bound inside the magazine and had to be physically peeled out, which is why genuinely undamaged copies barely exist. It is not the first Pokémon card of any kind. Bandai had been selling Carddass cards out of vending machines since late September, three weeks earlier. Those carry no attacks, no HP and cannot be played, which is why the game’s own first card is this one.\n\nIn July 2026 a documentary, CardBound, put a rival claim in front of the hobby. A pre-release variant of this same Pikachu, catalogued by CGC as the Marketing Variation, is identifiable by a pair of leaves below Pikachu’s left foot, the art shifted slightly right in its box, a greenish cast, and the correct Keiji Kinebuchi illustrator credit where the published card carries the Ken Sugimori error. It was never sold to anyone. The working theory, stated as a hypothesis on Bulbapedia, is that copies went to Shogakukan so CoroCoro could photograph a real card for the magazine’s pages. That is how printing worked before scanning: lay the object down, shoot a negative, print from the negative. If that is right, a physical card existed before the issue that advertised it. One copy, graded CGC 8.5, sold privately for $3.3 million in August 2026.\n\nThe glossy promo above is still this entry’s card, on the same rule that keeps a prototype out of any other entry here: the marketing variant has no printed date, no printer’s mark and no document. The film’s estimate of around 10 September 1996 is worked backwards from typical publisher lead times, not read off the card. Bulbapedia dates the variant’s first appearance to the November issue and records that other Pokémon cards reached the magazine earlier still: playtest cards in the August 1996 CoroCoro, Carddass Parts 1 and 2 in the October issue. A press copy that was never distributed is a different object from a card that was, and CGC and the broker who sold it both stop short of calling it first.",
+    "description": "Pikachu’s first card was never given away. This is the Marketing Variation of the CoroCoro Comic promo: a copy of the Ivy Pikachu made before the version readers got, and kept out of circulation. It differs from the published card in ways a collector can check. There is a pair of leaves below Pikachu’s left foot, the art sits slightly right in its box, the colour runs greener, and the illustrator credit names Kinebuchi where the published card prints Ken Sugimori. The working theory, recorded as a hypothesis on Bulbapedia, is that copies went to the publisher Shogakukan so the magazine could photograph a real card for its pages. That is how a printed page was made before scanning: lay the card down, shoot a negative, print from the negative.\n\nThe copy shown is graded CGC 8.5, cert 6155238001, and its label names The Card Bound Collection. It sold privately for $3.3 million in August 2026. CGC’s population report lists two marketing copies; Bulbapedia counts three accounted for.\n\nThe standard copy came next. On 15 October 1996 the November issue of CoroCoro Comic reached newsstands with a two-card glossy insert of Pikachu and Jigglypuff, glued to a sheet inside the magazine and peeled out by hand, five days before the Pokémon Trading Card Game went on sale. That copy is in the photographs here. Bandai’s Carddass cards were already in vending machines by late September, which is why the date in the note above matters.",
     "funFacts": [
-      "Predates the official Pokémon TCG launch by five days. Manga readers had it before the game was on shelves",
-      "The illustrator credit is disputed: the card is generally attributed to Keiji Kinebuchi, though a Ken Sugimori credit appears on some copies, and which way round the error runs is unsettled",
-      "Because the cards were glued into the magazine, decades of damage means not a single PSA 10 is known to exist",
-      "Collectors call it the Ivy Pikachu, for the vines it is sitting among. Glossy and non-glossy versions both exist",
-      "A pre-release “Marketing Variation” of this card sold privately for $3.3 million in August 2026 at CGC 8.5, more than twenty times the price of the card it was printed to advertise",
-      "Five variants of the Ivy Pikachu are catalogued. The marketing copy is the only one with leaves under Pikachu’s left foot, and the only one the public could never buy",
-      "CGC’s population report lists two marketing copies; Bulbapedia counts three accounted for in total"
+      "Sold privately for $3.3 million in August 2026 at CGC 8.5, more than twenty times the price of the card it was made to advertise",
+      "Five variants of the Ivy Pikachu are catalogued. This is the only one with leaves under Pikachu’s left foot, and the only one the public could never get",
+      "CGC’s population report lists two marketing copies; Bulbapedia counts three accounted for in total",
+      "The standard copy that followed was glued into the magazine and peeled out by hand, which is why undamaged ones barely exist",
+      "Collectors call both the Ivy Pikachu, for the leaves he sits among"
     ],
-    "estimatedValue": "Enormous but volatile. Sealed CoroCoro #223 issues have been valued near $150,000, while peeled singles vary with condition",
-    "gradedPrices": [],
+    "estimatedValue": "One sale, privately: $3,300,000 at CGC 8.5 in August 2026. With two copies graded, a single private sale is a record, not a market",
+    "gradedPrices": [
+      {
+        "grade": "CGC 8.5",
+        "price": "$3,300,000",
+        "sales": 1
+      }
+    ],
     "exampleCert": {
-      "grader": "PSA",
-      "grade": "7",
-      "cert": "163760285"
+      "grader": "CGC",
+      "grade": "8.5",
+      "cert": "6155238001"
     },
     "sources": [
       {
@@ -57,6 +61,14 @@
       {
         "label": "Elite Fourum — collectors’ response to the CardBound claim",
         "url": "https://www.elitefourum.com/t/cardbound-project-documentary/63228"
+      },
+      {
+        "label": "Nostalgix — Marketing Variation sells for $3.3 million",
+        "url": "https://nostalgix.io/blog/pikachu-corocoro-comic-promo-1996-marketing-variation-sells-for-3-3-million"
+      },
+      {
+        "label": "Elite Fourum — Ivy Pikachu reprinted CoroCoro variant",
+        "url": "https://www.elitefourum.com/t/japanese-ivy-pikachu-reprinted-corocoro-variant/29544"
       }
     ]
   },
