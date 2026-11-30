@@ -168,10 +168,17 @@ function PeekPanel({
             height={672}
           />
         ) : (
-          <div className="peek-art no-card-art">
+card.dex ? (
+          <div className="peek-art dex-peek-art">
+            <img src={dexArt(card)!} alt={card.character} width={240} height={240} />
+            <span className="dex-uncarded">Photograph still to come</span>
+          </div>
+        ) : (
+                    <div className="peek-art no-card-art">
             <span className="no-card-mark">?</span>
             <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
           </div>
+        )
         )}
       </div>
 
@@ -1561,10 +1568,28 @@ export function HomePage() {
                     decoding="async"
                   />
                 ) : (
+                  card.dex ? (
+                    /* A Pokémon whose first card is named but not yet
+                       photographed: the official artwork, saying so, rather
+                       than a question mark that suggests nothing is known. */
+                    <>
+                      <img
+                        className="dex-art"
+                        src={dexArt(card)!}
+                        alt={card.character}
+                        width={240}
+                        height={240}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span className="dex-uncarded">Photograph still to come</span>
+                    </>
+                  ) : (
                   <div className="no-card-art">
                     <span className="no-card-mark">?</span>
                     <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
                   </div>
+                  )
                 )}
               </div>
               <div className="card-tile-info">

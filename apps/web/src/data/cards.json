@@ -16,7 +16,7 @@
       "media",
       "tcg"
     ],
-    "note": "The Marketing Variation carries no printed date, no printer’s mark and no document. The CardBound documentary puts it at around 10 September 1996, worked backwards from publisher lead times rather than read off anything, and Bulbapedia records Pokémon cards reaching CoroCoro earlier still. So it is the first Pikachu, but whether it or Bandai’s Carddass is the first Pokémon card of all is not settled. The standard CoroCoro copy followed on 15 October 1996.",
+    "note": "The Marketing Variation carries no printed date, no printer’s mark and no document. The CardBound documentary puts it at around 10 September 1996, worked backwards from publisher lead times rather than read off anything, and Bulbapedia records Pokémon cards reaching CoroCoro earlier still. So it is the first Pikachu, but it is not the first dated one: Bandai’s Carddass Part 1 #21 Pikachu was in vending machines on 21–30 September 1996, and that date is printed in CoroCoro. The standard CoroCoro copy followed on 15 October 1996.",
     "extraImages": [
       {
         "file": "pikachu-marketing-back.jpg",
@@ -6765,14 +6765,14 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Bandai ran a Pokémon Carddass vending series in 1996 alongside Media Factory's card game, and it covers the whole Pokédex — #3 Venusaur, #9 Blastoise, #151 Mew and the rest, all graded as 1996. Which of the two reached shops first could not be established, so a Bandai vending card of this Pokémon may predate the one named here.",
-    "priceBasis": "raw",
+    "note": "The first card is the Bandai Carddass one; the photograph is of the Base Set card that followed on 20 October 1996, because no photograph of the Carddass card has been obtained yet. This entry used to index the Base Set card and said a Bandai vending card might predate it. It does: Bulbapedia, citing CoroCoro’s October 1996 issue, dates Carddass Part 1 to 21–30 September and Part 2 to 1–10 October.",
+    "priceBasis": "none",
     "id": "charizard-1996-base",
     "character": "Charizard",
     "image": "charizard-1996-base.jpg",
-    "setInfo": "Media Factory Pokémon Expansion Pack (Japanese Base Set) No.006 リザードン — holo",
-    "rawPriceUsd": "$190 – $350",
-    "released": "1996-10-20",
+    "setInfo": "Bandai Pokémon Carddass Part 1 #6 (Pokédex #6), Japan, 21–30 September 1996 — shown: the Media Factory Japanese Base Set No.006 リザードン, 20 October 1996",
+    "rawPriceUsd": "—",
+    "released": "1996-09-21",
     "psaPop": {
       "cardNo": "6",
       "total": 23508,
@@ -6801,14 +6801,14 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Bandai ran a Pokémon Carddass vending series in 1996 alongside Media Factory's card game, and it covers the whole Pokédex — #3 Venusaur, #9 Blastoise, #151 Mew and the rest, all graded as 1996. Which of the two reached shops first could not be established, so a Bandai vending card of this Pokémon may predate the one named here.",
-    "priceBasis": "raw",
+    "note": "The first card is the Bandai Carddass one; the photograph is of the Base Set card that followed on 20 October 1996, because no photograph of the Carddass card has been obtained yet. This entry used to index the Base Set card and said a Bandai vending card might predate it. It does: Bulbapedia, citing CoroCoro’s October 1996 issue, dates Carddass Part 1 to 21–30 September and Part 2 to 1–10 October.",
+    "priceBasis": "none",
     "id": "mewtwo-1996-base",
     "character": "Mewtwo",
     "image": "mewtwo-1996-base.jpg",
-    "setInfo": "Media Factory Pokémon Expansion Pack (Japanese Base Set) No.150 ミュウツー — holo",
-    "rawPriceUsd": "$50 – $85",
-    "released": "1996-10-20",
+    "setInfo": "Bandai Pokémon Carddass Part 2 #75 (Pokédex #150), Japan, 1–10 October 1996 — shown: the Media Factory Japanese Base Set No.150 ミュウツー, 20 October 1996",
+    "rawPriceUsd": "—",
+    "released": "1996-10-01",
     "psaPop": {
       "cardNo": "150",
       "total": 6005,
@@ -6837,7 +6837,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "The earliest Pokémon card in this collection, but not the earliest Pokémon card. Carddass Part 1 reached the machines on 21–30 September 1996 and opens with a title card at #0; Part 2, which this card is in, followed on 1–10 October. No copy of that title card could be found for sale, so it is recorded in TCG-FIRST-CARDS.md rather than indexed. Note that the two numberings differ: this is card 23 of Part 2, and 94 is Gengar’s Pokédex number, which is what PSA lists it under.",
+    "note": "Carddass Part 1 reached the machines on 21–30 September 1996 and opens with a title card at #0; Part 2, which this card is in, followed on 1–10 October. No copy of that title card could be found for sale, so it is recorded in TCG-FIRST-CARDS.md rather than indexed. Note that the two numberings differ: this is card 23 of Part 2, and 94 is Gengar’s Pokédex number, which is what PSA lists it under.",
     "priceBasis": "raw",
     "id": "gengar-1996-carddass",
     "character": "Gengar",
@@ -7327,5 +7327,2633 @@
       "rookies"
     ],
     "note": "The year is this database’s, not the owner’s. The documentation supplied with these photographs dates the card 1997. The folder’s own copyright line reads ©BANDAI 1997・1998, and a copyright line cannot name a year that has not happened yet — so the folder was printed in 1998, and it advertises Part 1 as still to come. What is genuinely unresolved is which magazine ran the giveaway and in which issue, which would date the card to the month."
+  },
+  {
+    "id": "bulbasaur-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Bulbasaur",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #1 (Pokédex #1), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "ivysaur-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Ivysaur",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #2 (Pokédex #2), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "venusaur-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Venusaur",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #3 (Pokédex #3), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "charmander-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Charmander",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #4 (Pokédex #4), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "charmeleon-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Charmeleon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #5 (Pokédex #5), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "squirtle-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Squirtle",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #7 (Pokédex #7), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "wartortle-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Wartortle",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #8 (Pokédex #8), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "blastoise-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Blastoise",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #9 (Pokédex #9), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "caterpie-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Caterpie",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #10 (Pokédex #10), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "metapod-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Metapod",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #11 (Pokédex #11), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "butterfree-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Butterfree",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #12 (Pokédex #12), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "weedle-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Weedle",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #1 (Pokédex #13), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "kakuna-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Kakuna",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #2 (Pokédex #14), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "beedrill-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Beedrill",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #13 (Pokédex #15), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "pidgey-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Pidgey",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #14 (Pokédex #16), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "pidgeotto-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Pidgeotto",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #15 (Pokédex #17), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "pidgeot-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Pidgeot",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #16 (Pokédex #18), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "rattata-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Rattata",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #17 (Pokédex #19), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "raticate-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Raticate",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #18 (Pokédex #20), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "spearow-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Spearow",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #19 (Pokédex #21), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "fearow-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Fearow",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #20 (Pokédex #22), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "ekans-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Ekans",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #3 (Pokédex #23), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "arbok-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Arbok",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #4 (Pokédex #24), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "raichu-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Raichu",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #22 (Pokédex #26), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "sandshrew-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Sandshrew",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #23 (Pokédex #27), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "sandslash-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Sandslash",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #24 (Pokédex #28), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "nidoran-f-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Nidoran♀",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #25 (Pokédex #29), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "nidorina-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Nidorina",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #26 (Pokédex #30), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "nidoqueen-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Nidoqueen",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #27 (Pokédex #31), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "nidoran-m-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Nidoran♂",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #5 (Pokédex #32), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "nidorino-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Nidorino",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #6 (Pokédex #33), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "nidoking-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Nidoking",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #28 (Pokédex #34), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "clefairy-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Clefairy",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #29 (Pokédex #35), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "clefable-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Clefable",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #30 (Pokédex #36), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "vulpix-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Vulpix",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #31 (Pokédex #37), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "ninetales-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Ninetales",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #32 (Pokédex #38), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "jigglypuff-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Jigglypuff",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #33 (Pokédex #39), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "wigglytuff-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Wigglytuff",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #34 (Pokédex #40), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "zubat-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Zubat",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #35 (Pokédex #41), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "golbat-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Golbat",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #36 (Pokédex #42), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "oddish-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Oddish",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #7 (Pokédex #43), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "gloom-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Gloom",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #8 (Pokédex #44), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "vileplume-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Vileplume",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #37 (Pokédex #45), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "paras-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Paras",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #9 (Pokédex #46), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "parasect-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Parasect",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #38 (Pokédex #47), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "venonat-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Venonat",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #39 (Pokédex #48), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "venomoth-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Venomoth",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #40 (Pokédex #49), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "diglett-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Diglett",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #41 (Pokédex #50), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "dugtrio-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Dugtrio",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #42 (Pokédex #51), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "meowth-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Meowth",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #43 (Pokédex #52), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "persian-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Persian",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #44 (Pokédex #53), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "psyduck-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Psyduck",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #45 (Pokédex #54), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "golduck-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Golduck",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #46 (Pokédex #55), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "mankey-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Mankey",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #10 (Pokédex #56), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "primeape-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Primeape",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #11 (Pokédex #57), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "growlithe-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Growlithe",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #12 (Pokédex #58), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "arcanine-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Arcanine",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #13 (Pokédex #59), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "poliwag-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Poliwag",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #47 (Pokédex #60), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "poliwhirl-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Poliwhirl",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #48 (Pokédex #61), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "poliwrath-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Poliwrath",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #49 (Pokédex #62), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "abra-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Abra",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #50 (Pokédex #63), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "kadabra-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Kadabra",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #51 (Pokédex #64), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "alakazam-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Alakazam",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #52 (Pokédex #65), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "machop-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Machop",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #53 (Pokédex #66), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "machoke-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Machoke",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #54 (Pokédex #67), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "machamp-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Machamp",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #55 (Pokédex #68), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "bellsprout-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Bellsprout",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #56 (Pokédex #69), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "weepinbell-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Weepinbell",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #57 (Pokédex #70), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "victreebel-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Victreebel",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #58 (Pokédex #71), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "tentacool-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Tentacool",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #59 (Pokédex #72), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "tentacruel-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Tentacruel",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #60 (Pokédex #73), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "geodude-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Geodude",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #61 (Pokédex #74), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "graveler-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Graveler",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #62 (Pokédex #75), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "golem-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Golem",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #63 (Pokédex #76), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "ponyta-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Ponyta",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #64 (Pokédex #77), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "rapidash-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Rapidash",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #65 (Pokédex #78), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "slowpoke-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Slowpoke",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #14 (Pokédex #79), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "slowbro-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Slowbro",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #15 (Pokédex #80), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "magnemite-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Magnemite",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #66 (Pokédex #81), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "magneton-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Magneton",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #67 (Pokédex #82), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "farfetchd-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Farfetch’d",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #68 (Pokédex #83), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "doduo-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Doduo",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #69 (Pokédex #84), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "dodrio-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Dodrio",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #16 (Pokédex #85), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "seel-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Seel",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #17 (Pokédex #86), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "dewgong-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Dewgong",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #18 (Pokédex #87), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "grimer-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Grimer",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #70 (Pokédex #88), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "muk-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Muk",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #71 (Pokédex #89), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "shellder-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Shellder",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #19 (Pokédex #90), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "cloyster-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Cloyster",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #20 (Pokédex #91), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "gastly-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Gastly",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #21 (Pokédex #92), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "haunter-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Haunter",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #22 (Pokédex #93), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "onix-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Onix",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #24 (Pokédex #95), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "drowzee-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Drowzee",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #25 (Pokédex #96), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "hypno-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Hypno",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #26 (Pokédex #97), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "krabby-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Krabby",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #72 (Pokédex #98), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "kingler-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Kingler",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #73 (Pokédex #99), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "voltorb-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Voltorb",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #27 (Pokédex #100), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "electrode-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Electrode",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #28 (Pokédex #101), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "exeggcute-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Exeggcute",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #29 (Pokédex #102), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "exeggutor-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Exeggutor",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #30 (Pokédex #103), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "cubone-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Cubone",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #31 (Pokédex #104), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "marowak-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Marowak",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #32 (Pokédex #105), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "hitmonlee-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Hitmonlee",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #33 (Pokédex #106), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "hitmonchan-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Hitmonchan",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #34 (Pokédex #107), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "lickitung-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Lickitung",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #35 (Pokédex #108), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "koffing-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Koffing",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #36 (Pokédex #109), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "weezing-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Weezing",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #37 (Pokédex #110), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "rhyhorn-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Rhyhorn",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #38 (Pokédex #111), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "rhydon-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Rhydon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #39 (Pokédex #112), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "chansey-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Chansey",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #40 (Pokédex #113), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "tangela-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Tangela",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #41 (Pokédex #114), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "kangaskhan-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Kangaskhan",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #42 (Pokédex #115), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "horsea-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Horsea",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #43 (Pokédex #116), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "seadra-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Seadra",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #44 (Pokédex #117), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "goldeen-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Goldeen",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #45 (Pokédex #118), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "seaking-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Seaking",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #46 (Pokédex #119), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "staryu-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Staryu",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #47 (Pokédex #120), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "starmie-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Starmie",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #48 (Pokédex #121), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "mr-mime-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Mr. Mime",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #49 (Pokédex #122), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "scyther-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Scyther",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #50 (Pokédex #123), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "jynx-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Jynx",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #51 (Pokédex #124), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "electabuzz-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Electabuzz",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #52 (Pokédex #125), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "magmar-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Magmar",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #74 (Pokédex #126), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "pinsir-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Pinsir",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 1 #75 (Pokédex #127), Japan, 21–30 September 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "tauros-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Tauros",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #53 (Pokédex #128), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "magikarp-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Magikarp",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #54 (Pokédex #129), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "gyarados-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Gyarados",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #55 (Pokédex #130), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "lapras-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Lapras",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #56 (Pokédex #131), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "ditto-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Ditto",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #57 (Pokédex #132), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "eevee-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Eevee",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #58 (Pokédex #133), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "vaporeon-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Vaporeon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #59 (Pokédex #134), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "jolteon-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Jolteon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #60 (Pokédex #135), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "flareon-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Flareon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #61 (Pokédex #136), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "porygon-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Porygon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #62 (Pokédex #137), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "omanyte-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Omanyte",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #63 (Pokédex #138), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "omastar-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Omastar",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #64 (Pokédex #139), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "kabuto-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Kabuto",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #65 (Pokédex #140), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "kabutops-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Kabutops",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #66 (Pokédex #141), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "aerodactyl-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Aerodactyl",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #67 (Pokédex #142), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "snorlax-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Snorlax",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #68 (Pokédex #143), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "articuno-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Articuno",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #69 (Pokédex #144), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "zapdos-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Zapdos",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #70 (Pokédex #145), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "moltres-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Moltres",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #71 (Pokédex #146), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "dratini-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Dratini",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #72 (Pokédex #147), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "dragonair-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Dragonair",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #73 (Pokédex #148), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "dragonite-1996-carddass",
+    "franchise": "Pokémon",
+    "character": "Dragonite",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Carddass Part 2 #74 (Pokédex #149), Japan, 1–10 October 1996; red and green versions",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "",
+    "released": "1996-10-01"
   }
 ]

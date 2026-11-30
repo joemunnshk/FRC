@@ -122,6 +122,9 @@ function describe(c) {
   return base.length + 1 + first.length <= 155 ? `${base} ${first}` : clip(base, 155)
 }
 
+/** A Pokémon entry with a named first card but no photograph yet. */
+const isThinPokemon = (c) => (c.categories || []).includes('pokemon') && !c.image
+
 function head(c) {
   /* Character and year first: that is what the page is about and what gets
      read in a tab. The set earns the next slot, because "1931 Wills Cinema
@@ -197,7 +200,12 @@ function head(c) {
 
 let written = 0
 for (const c of cards) {
-  const html = await page(`/cards/${c.id}`, head(c))
+  let html = await page(`/cards/${c.id}`, head(c))
+  /* A Pokémon entry whose first card is named but not yet photographed is a
+     thin page to a search engine. It stays reachable and followable, but is
+     kept out of the index and the sitemap until it has a photograph. */
+  if (isThinPokemon(c))
+    html = html.replace(/<meta name="robots" content="[^"]*" \/>/, '<meta name="robots" content="noindex, follow" />')
   const dir = join(dist, 'cards', c.id)
   mkdirSync(dir, { recursive: true })
   writeFileSync(join(dir, 'index.html'), html)
@@ -424,7 +432,7 @@ const urls = [
       ? [`  <url><loc>${SITE}/contribute/</loc><lastmod>${today}</lastmod><priority>0.5</priority></url>`]
       : [],
   )
-  .concat(cards.map((c) => `  <url><loc>${SITE}/cards/${c.id}/</loc><lastmod>${today}</lastmod></url>`))
+  .concat(cards.filter((c) => !isThinPokemon(c)).map((c) => `  <url><loc>${SITE}/cards/${c.id}/</loc><lastmod>${today}</lastmod></url>`))
 writeFileSync(join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
