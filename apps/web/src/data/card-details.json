@@ -9569,5 +9569,35 @@
     ],
     "gradedPrices": [],
     "exampleCert": null
+  },
+  "digimon-1998-carddass-no00": {
+    "description": "The first Digimon card, and it was never for sale. Bandai’s Vender Division made it to advertise the first Carddass Digital Monster set, and gave 100 of them away through a magazine competition — “a super rare card you can’t buy in shops!!”, as the page put it. It is numbered 00, before card 01 of the set it was promoting, and where every other card in the series prints a hit-point figure, this one prints ∞. The art is the original virtual-pet roster: a black MetalGreymon front and centre, with Monzaemon, Mamemon, MetalMamemon, Etemon, Garurumon and a hatching Digitama behind him. The caption reads “Digital Monster, warriors of the Digital World”. It came mounted in a black presentation folder marked with the D-1 Grand Prix emblem, sealed in a clear bag.\n\nThe date is the interesting part, and this entry does not follow the usual answer. Almost everyone, including the documentation that came with these photographs, calls the card 1997 — the year the Digital Monster virtual pet launched. But the back of its folder reads ©BANDAI 1997・1998, and a copyright line can name the year a work was made; it cannot name a year that has not happened yet. The folder was printed in 1998. Inside, it announces the Carddass set for “late October”, still to come.\n\nWhich October is settled by what is in that set. Wikimon’s own listing says Part 1 covers the Digital Monster Ver. 1–5 pets and the Digimon Pendulum Nature Spirits, and dates its nine prism foils at cards 1, 16, 31, 46, 61, 76, 94, 95 and 96 — an evenly spaced structure, not a later amendment. Ver. 5 did not ship until August 1998 and the Pendulum until 24 October 1998. A set cannot picture toys that do not exist, so Part 1 is late October 1998, and the folder that advertises it as forthcoming is 1998 too. The same page dates Part 1 to 1997 two columns earlier, which is where the figure everyone repeats comes from.",
+    "funFacts": [
+      "Numbered 00, so it sits before card 1 of the set it was made to advertise",
+      "Its HP is printed as ∞. Every other card in the series carries a number",
+      "100 copies were given away. It was never sold at any price, and the folder says so in English: NOT FOR SALE",
+      "The art is the Digimon anyone who owned the 1997 virtual pet would recognise — this is the roster from the device, two years before the anime"
+    ],
+    "estimatedValue": "No public sold listings found. A not-for-sale promo of 100 copies trades privately when it trades at all, and no price here would be worth printing",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "The object itself — folder, bag and magazine page, photographed for this entry",
+        "url": "https://joemunnshk.github.io/FRC/cards/digimon-1998-carddass-no00/"
+      },
+      {
+        "label": "Wikimon — Carddass Digital Monster (set contents and foil numbering)",
+        "url": "https://wikimon.net/Carddass_Digital_Monster"
+      },
+      {
+        "label": "Wikimon — Digital Monster (Ver. 5, August 1998)",
+        "url": "https://wikimon.net/Digital_Monster"
+      },
+      {
+        "label": "Wikimon — Digimon Pendulum (Nature Spirits, 24 October 1998)",
+        "url": "https://wikimon.net/Digimon_Pendulum"
+      }
+    ]
   }
 }

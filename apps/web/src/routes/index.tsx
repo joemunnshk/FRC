@@ -128,6 +128,13 @@ function PeekPanel({
             <span aria-hidden="true">←</span> Back
           </button>
         )}
+        {/* The peek does not step through photographs — it has one arrow for
+            Back already, and a second pair on the picture would read as a
+            card pager. It says how many there are, which is the thing a
+            reader needs in order to know the full entry is worth opening. */}
+        {card.extraImages && card.extraImages.length > 0 && (
+          <span className="peek-photo-count">{card.extraImages.length + 1} photographs</span>
+        )}
         {card.image ? (
           <img
             className="peek-art"

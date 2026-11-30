@@ -7256,6 +7256,57 @@
     "categories": [
       "icons"
     ],
-    "note": "The year is deduced, not sourced. Wikimon dates Carddass Digital Monster Part 1 to 1997, but its own set table says Part 1 covers the Digital Monster Ver. 1–5 pets and the Digimon Pendulum Nature Spirits — and Ver. 5 did not ship until August 1998, the Pendulum until 24 October 1998. A set depicting an October 1998 toy cannot have been printed in 1997, so 1998 is the earliest defensible date. No Bandai release date for the set has been found, and no photograph of card #4."
+    "note": "Not the first Digimon card: Bandai’s not-for-sale No.00 premium card was given away ahead of this set to advertise it, and is indexed separately. This is the first card of Part 1 proper to show Agumon. The year is deduced — Wikimon dates Part 1 to 1997, but its own set table says Part 1 covers the Digital Monster Ver. 1–5 pets and the Pendulum Nature Spirits, and those shipped in August and October 1998. No photograph of card #4 has been obtained."
+  },
+  {
+    "id": "digimon-1998-carddass-no00",
+    "franchise": "Digimon",
+    "character": "Digital Monster",
+    "year": 1998,
+    "setInfo": "Carddass「デジタルモンスター」発売記念プレミアム No.00 card — Bandai Vender Division, Japan; NOT FOR SALE, 100 given away by magazine competition",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-no00.jpg",
+    "extraImages": [
+      {
+        "file": "digimon-no00-in-folder.jpg",
+        "caption": "The card mounted in its presentation folder, under the title “Carddass ‘Digital Monster’ Release Commemoration Premium No.00 Card”."
+      },
+      {
+        "file": "digimon-no00-angle.jpg",
+        "caption": "The same mount at an angle, showing the card is held in corner slits rather than fixed down."
+      },
+      {
+        "file": "digimon-no00-part1-announcement.jpg",
+        "caption": "Inside the folder: Part 1 announced for late October at ¥100 a pull, with the Carddass vending machines it would be sold from."
+      },
+      {
+        "file": "digimon-no00-folder-back.jpg",
+        "caption": "The back of the folder: NOT FOR SALE, ©BANDAI 1997・1998, MADE IN JAPAN, Bandai Vender Division, Taito-ku, Tokyo."
+      },
+      {
+        "file": "digimon-no00-cover.jpg",
+        "caption": "The front cover of the folder."
+      },
+      {
+        "file": "digimon-no00-bag-front.jpg",
+        "caption": "Still sealed in its original clear bag, front."
+      },
+      {
+        "file": "digimon-no00-bag-back.jpg",
+        "caption": "The same bag from the back."
+      },
+      {
+        "file": "digimon-no00-ad.jpg",
+        "caption": "The magazine giveaway page: “a super rare card you can’t buy in shops!!”, a present for 100 readers."
+      }
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "note": "The year is this database’s, not the owner’s. The documentation supplied with these photographs dates the card 1997. The folder’s own copyright line reads ©BANDAI 1997・1998, and a copyright line cannot name a year that has not happened yet — so the folder was printed in 1998, and it advertises Part 1 as still to come. What is genuinely unresolved is which magazine ran the giveaway and in which issue, which would date the card to the month."
   }
 ]

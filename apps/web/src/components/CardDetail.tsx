@@ -1,7 +1,8 @@
 import { Link, useNavigate } from '@tanstack/react-router'
-import { useEffect, useMemo } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import {
   cards,
+  cardImages,
   CERT_LOOKUP,
   compareChronologically,
   PRICE_BASIS_LABEL,
@@ -78,17 +79,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
             say, all in one viewport. The gallery tile keeps its label, where
             it is the only explanation there is. */}
         {card.image ? (
-          /* This is the page's LCP image and the reason the page exists, so
-             it gets an explicit priority hint rather than competing with the
-             font and script requests. Every card file is 800x1120. */
-          <img
-            src={`${import.meta.env.BASE_URL}cards/${card.image}`}
-            alt={card.character}
-            width={800}
-            height={1120}
-            fetchPriority="high"
-            decoding="async"
-          />
+          <CardPhotos card={card} />
         ) : (
           <div className="no-card-art">
             <span className="no-card-mark">?</span>
@@ -378,6 +369,101 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
           <span />
         )}
       </nav>
+    </div>
+  )
+}
+
+/**
+ * The card, and whatever else was photographed with it.
+ *
+ * Almost every entry has one picture, and for those this is exactly what was
+ * here before: one <img>, priority-hinted, no controls, no extra bytes. The
+ * controls appear only when there is somewhere to go.
+ *
+ * One <img> whose src changes, rather than a strip of them. It keeps the
+ * view-transition-name that animates a tile into this page (which is bound to
+ * `img:first-of-type`), it keeps the LCP hint on the one picture that is the
+ * reason the page exists, and it means the eight supporting photographs of an
+ * entry like the Digimon No.00 folder cost nothing until someone asks for the
+ * second one.
+ */
+function CardPhotos({ card }: { card: Card }) {
+  const photos = useMemo(() => cardImages(card), [card])
+  const [at, setAt] = useState(0)
+
+  /* A different card under the same component — the overlay's pager swaps it
+     without unmounting — must start at its own first photograph, not at
+     whatever index the last one was left on. */
+  useEffect(() => setAt(0), [card.id])
+
+  const show = Math.min(at, photos.length - 1)
+  const photo = photos[show]
+  const many = photos.length > 1
+  const step = (by: number) => setAt((i) => (i + by + photos.length) % photos.length)
+
+  return (
+    <div className={`card-photos${many ? ' has-more' : ''}`}>
+      <img
+        /* Every card file is 800x1120. A supporting photograph keeps the
+           shape it was shot at and is letterboxed into the same frame by
+           object-fit, so the box never changes size between pictures. */
+        src={`${import.meta.env.BASE_URL}cards/${photo.file}`}
+        alt={show === 0 ? card.character : `${card.character} — ${photo.caption}`}
+        width={800}
+        height={1120}
+        /* The hint belongs to the first photograph only: it is the LCP
+           candidate. The others are fetched when someone asks for them. */
+        fetchPriority={show === 0 ? 'high' : 'auto'}
+        decoding="async"
+      />
+
+      {many && (
+        <>
+          {/* Arrow keys work while anything in here has focus, rather than
+              window-wide: on a card page the window's arrows belong to the
+              page, and on the overlay they would fight the card pager. */}
+          <div
+            className="photo-controls"
+            onKeyDown={(e) => {
+              if (e.key === 'ArrowLeft') {
+                e.preventDefault()
+                step(-1)
+              }
+              if (e.key === 'ArrowRight') {
+                e.preventDefault()
+                step(1)
+              }
+            }}
+          >
+            <button type="button" className="photo-step" onClick={() => step(-1)} aria-label="Previous photograph">
+              ←
+            </button>
+            <div className="photo-dots" role="group" aria-label="Photographs">
+              {photos.map((p, i) => (
+                <button
+                  key={p.file}
+                  type="button"
+                  className={`photo-dot${i === show ? ' on' : ''}`}
+                  aria-current={i === show}
+                  aria-label={`${i + 1}. ${p.caption}`}
+                  onClick={() => setAt(i)}
+                />
+              ))}
+            </div>
+            <button type="button" className="photo-step" onClick={() => step(1)} aria-label="Next photograph">
+              →
+            </button>
+          </div>
+          {/* role="status" so the caption is announced on change rather than
+              silently replaced under a reader. */}
+          <p className="photo-caption" role="status">
+            <span className="photo-count">
+              {show + 1}/{photos.length}
+            </span>{' '}
+            {photo.caption}
+          </p>
+        </>
+      )}
     </div>
   )
 }

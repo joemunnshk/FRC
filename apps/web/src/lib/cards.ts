@@ -118,8 +118,32 @@ export interface Card {
   rawPriceUsd: string
   /** What rawPriceUsd is a price for. Most are ungraded singles. */
   priceBasis: PriceBasis
-  /** Filename in public/cards. Empty when this franchise never had a trading card. */
+  /**
+   * Filename in public/cards. Empty when this franchise never had a trading
+   * card.
+   *
+   * This is always the FIRST picture shown, and it is always the best
+   * photograph of the card itself — the graded slab where one exists. Keeping
+   * it a separate field from the ones below is what makes that structural
+   * rather than a convention someone has to remember: there is no array to
+   * get the order of, and no card can accidentally lead with a photograph of
+   * its own packaging.
+   */
   image: string
+  /**
+   * Further photographs of the same object, in the order they should be
+   * read, shown after `image`.
+   *
+   * Most entries have none and want none: one card, one picture. It is for
+   * the few where the evidence is not all on the card — a promotional folder
+   * that dates the set, a magazine page that proves how it was given away,
+   * the thing still sealed in its bag. Those are the entries where a reader
+   * has to take the database's word for it, and now does not have to.
+   *
+   * Each caption says what the picture SHOWS, not what it proves; the
+   * argument belongs in the entry's prose.
+   */
+  extraImages?: { file: string; caption: string }[]
   /** Why no card exists. Empty when the franchise does have one. */
   noCardReason: string
   /** Position on Wikipedia's highest-grossing media franchises list, or null. */
@@ -478,3 +502,15 @@ export const EBAY_SEARCH = (q: string) =>
 
 export const MERCARI_SEARCH = (q: string) =>
   `https://jp.mercari.com/search?keyword=${encodeURIComponent(q)}`
+
+/**
+ * Every photograph for a card, primary first.
+ *
+ * The primary is `image`, always — see the field's own note. A card with no
+ * extras returns one entry, which is the case for all but a handful, and the
+ * viewer shows no controls for a list of one.
+ */
+export function cardImages(card: Card): { file: string; caption: string }[] {
+  if (!card.image) return []
+  return [{ file: card.image, caption: 'The card' }, ...(card.extraImages ?? [])]
+}

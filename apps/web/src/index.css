@@ -2440,7 +2440,7 @@ main:focus {
    Browsers without view transitions get exactly what they get today, which
    is why this is worth trying before anything more invasive. */
 .card-tile.is-opening .tile-thumb img,
-.detail-layout img:first-of-type {
+.detail-layout .card-photos img {
   view-transition-name: card-hero;
 }
 
@@ -3186,4 +3186,116 @@ html.has-overlay body {
 .peek-back:hover {
   color: var(--ink);
   border-color: var(--border-control);
+}
+
+/* ---------------------------------------------------------------------------
+   Card photographs
+
+   One picture is the normal case and costs nothing: .card-photos without
+   .has-more is a bare wrapper round the same <img> that was here before.
+   --------------------------------------------------------------------------- */
+
+.card-photos img {
+  /* Inherits the 5:7 frame, border and object-fit from .detail-layout img.
+     A supporting photograph keeps its own shape and is letterboxed into that
+     frame, so stepping through eight pictures of different proportions never
+     resizes the box or moves the text beside it. */
+  display: block;
+}
+
+.photo-controls {
+  margin-top: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.photo-step {
+  width: 2rem;
+  height: 2rem;
+  flex: none;
+  border: 1px solid var(--border-control);
+  border-radius: 7px;
+  background: var(--bg-surface);
+  color: var(--ink-faint);
+  font-size: 0.9rem;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    color var(--ease),
+    border-color var(--ease);
+}
+
+.photo-step:hover {
+  color: var(--ink);
+  border-color: var(--ink-faint);
+}
+
+.photo-dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.photo-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--border-control);
+  cursor: pointer;
+  transition:
+    background var(--ease),
+    transform var(--ease);
+}
+
+.photo-dot:hover {
+  background: var(--ink-faint);
+}
+
+.photo-dot.on {
+  background: var(--ink);
+  transform: scale(1.25);
+}
+
+/* Two lines' worth of height is reserved, because the captions differ in
+   length and the controls above them must not jump as you step through. */
+.photo-caption {
+  margin: 0.55rem 0 0;
+  min-height: 2.6em;
+  color: var(--ink-faint);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.photo-count {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  opacity: 0.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-dot {
+    transition: background var(--ease);
+  }
+
+  .photo-dot.on {
+    transform: none;
+  }
+}
+
+/* Sits in the same reserved strip as Back, at the other end. */
+.peek-photo-count {
+  position: absolute;
+  top: 0.45rem;
+  right: 1rem;
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
 }

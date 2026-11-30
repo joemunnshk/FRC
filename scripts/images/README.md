@@ -10,7 +10,22 @@ truth, so the grid stays uniform and any change can be redone from scratch.
 ```bash
 cd scripts/images && ./build.sh          # compile the four tools
 ./reprocess.sh <list-of-filenames>       # rebuild those images from originals
+./extras.sh <dir> <id> <slug>...         # supporting photographs, not cards
 ```
+
+## Two pipelines, because there are two kinds of picture
+
+`reprocess.sh` is for the card: crop to it, stand it upright, pad it onto one
+5:7 canvas so every tile in the grid is the same shape.
+
+`extras.sh` is for the pictures that come *with* a card and are referenced by
+`extraImages` — the back of a presentation folder, a magazine giveaway page,
+the thing still sealed in its bag. None of the card steps are right for those:
+cropping "to the card" in a photograph with no card in it finds whatever is
+brightest, rotating a wide magazine scan lays its text on its side. They are
+resized and thumbnailed, and keep the shape they were shot at; the viewer
+letterboxes them into the same fixed frame, so stepping through them never
+moves the page.
 
 ## What the pipeline does, and why
 

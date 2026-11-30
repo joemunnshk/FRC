@@ -275,7 +275,12 @@ const sameCard = (ids) => {
 Object.entries(imgs).forEach(([f, who]) => {
   if (who.length > 1 && !sameCard(who)) add('B. image shared by cards that are not the same card', `${f} — ${who.join(', ')}`)
 })
-const used = new Set(cards.map((c) => c.image).filter(Boolean))
+// A card's own photograph, plus any supporting ones — the folder, the
+// magazine page, the thing still in its bag. Miss the second kind and every
+// one of them reads as an orphan.
+const used = new Set(
+  cards.flatMap((c) => [c.image, ...(c.extraImages ?? []).map((e) => e.file)]).filter(Boolean),
+)
 // Kept on purpose: the photographs an entry used before it was re-pointed.
 // They are the evidence for what the entry used to claim, so they stay.
 // Kept on purpose: photographs an entry used before it was re-pointed or
