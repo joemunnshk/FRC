@@ -1,6 +1,6 @@
 import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
-import { Logo, LogoMark } from '../components/Logo'
+import { LogoMark } from '../components/Logo'
 import { cards } from '../lib/cards'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LEGAL_READY } from '../lib/legal'
@@ -42,30 +42,87 @@ function RootLayout() {
     select: (state) => state.location.pathname.replace(/\/$/, '').endsWith('/method'),
   })
 
-  /* The header is fixed, so everything that pins itself below it needs to
-     know how tall it is: the gallery toolbar, and the checklist's own sticky
-     column headings under that. It is not a constant. It reflows with the
-     viewport, and card and method pages give it different padding. Measured
-     and published, the same way the toolbar publishes its own height. */
-  const headRef = useRef<HTMLElement>(null)
-  useEffect(() => {
-    const el = headRef.current
-    if (!el) return
-    const publish = () =>
-      document.documentElement.style.setProperty('--header-h', `${el.offsetHeight}px`)
-    publish()
-    const observer = new ResizeObserver(publish)
-    observer.observe(el)
+  /* The header, and the one continuous movement it makes.
 
-    /* Compacted once the page has moved at all.
-    
-       At full size the lockup makes the header 143px tall. Fixed, that is
-       143px taken from every screen of every page for a logo the reader
-       looked at once. The full lockup keeps the top of the page, where it is
-       the first thing seen; past that the compact wordmark says the same
-       thing in a third of the height. */
-    const onScroll = () => el.classList.toggle('is-stuck', window.scrollY > 4)
-    onScroll()
+     It used to be two lockups swapped at a scroll threshold: a 143px header
+     with the curved logo, then at 4px of scroll an 89px header with the
+     wordmark. One frame to the next, the logo changed, the height changed
+     and everything under it moved. That was the jump.
+
+     Now the header's box never changes height. It is sticky with a negative
+     top, so as the page scrolls it slides up under its own edge until only
+     its bottom strip is showing, and that strip is the compact bar. One logo,
+     laid out large and centred, is moved and scaled into the bar's left end
+     at exactly the rate the page scrolls: half way down the slide, it is half
+     way there. Nothing reflows, so nothing can jump, and it runs backwards
+     just as smoothly. It is driven by transform alone.
+
+     Without JavaScript the logo simply sits large and centred and scrolls
+     away with the header, which is a perfectly good page too. */
+  const headRef = useRef<HTMLElement>(null)
+  const logoRef = useRef<HTMLAnchorElement>(null)
+  const descRef = useRef<HTMLParagraphElement>(null)
+  useEffect(() => {
+    const head = headRef.current
+    const logo = logoRef.current
+    const desc = descRef.current
+    if (!head || !logo || !desc) return
+
+    let geometry = { travel: 1, dx: 0, dy: 0, k: 1 }
+    const measure = () => {
+      const styles = getComputedStyle(head)
+      const expanded = head.offsetHeight
+      const compact = Number.parseFloat(styles.getPropertyValue('--hc')) || 60
+      const target = Number.parseFloat(styles.getPropertyValue('--logo-compact')) || 30
+      const inner = head.querySelector<HTMLElement>('.mast-inner')!
+      // The logo's laid-out box: large and centred. Transforms do not move
+      // offsets, so this is stable however far the page has scrolled.
+      const k = target / logo.offsetHeight
+      geometry = {
+        travel: Math.max(1, expanded - compact),
+        k,
+        // Both offsets are inside .mast-inner, which is the logo's offset
+        // parent. Adding the inner box's own offset as well put the logo 40px
+        // right of the toolbar's first pill on a wide screen.
+        dx: Number.parseFloat(getComputedStyle(inner).paddingLeft) - logo.offsetLeft,
+        dy: expanded - compact + (compact - logo.offsetHeight * k) / 2 - logo.offsetTop,
+      }
+      paint()
+    }
+
+    let queued = false
+    const paint = () => {
+      queued = false
+      const p = Math.min(1, Math.max(0, window.scrollY / geometry.travel))
+      const { dx, dy, k } = geometry
+      logo.style.transform = `translate(${dx * p}px, ${dy * p}px) scale(${1 - (1 - k) * p})`
+      // The definition is for the top of the page. It is gone by the time the
+      // logo is a third of the way to the bar, so the two never overlap.
+      const fade = Math.max(0, 1 - p * 2.6)
+      desc.style.opacity = String(fade)
+      desc.style.transform = `translateY(${-10 * p}px)`
+      desc.style.visibility = fade === 0 ? 'hidden' : ''
+      // On a phone the bar is too narrow for the arriving logo and the link
+      // side by side, so the link gives way as the logo comes in, at the same
+      // rate. It is in the footer of every page as well.
+      const link = head.querySelector<HTMLElement>('.mast-bar .rule-link')
+      if (link) {
+        const narrow = window.innerWidth <= 640
+        const lf = narrow ? Math.max(0, 1 - p * 1.7) : 1
+        link.style.opacity = String(lf)
+        link.style.visibility = lf === 0 ? 'hidden' : ''
+      }
+      head.classList.toggle('is-compact', p >= 1)
+    }
+    const onScroll = () => {
+      if (queued) return
+      queued = true
+      requestAnimationFrame(paint)
+    }
+
+    measure()
+    const observer = new ResizeObserver(measure)
+    observer.observe(head)
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => {
       observer.disconnect()
@@ -84,31 +141,19 @@ function RootLayout() {
         Skip to content
       </a>
       <header className="site-header" ref={headRef}>
-        <div className="masthead-row">
-          <Link to="/" className="masthead">
-            {/* Not a heading: this masthead sits on every page, and on a
-                card's own page the card is the subject, so the card name is
-                the h1. Two h1s on one page tells a screen reader and a search
-                engine that the page is about two things. */}
-            <span className="masthead-title">
-              {/* The full lockup on the front page; on a card's own page the
-                  masthead shrinks, and the curved lettering stops being legible,
-                  so the eye pairs with a plain wordmark instead. */}
-              <Logo className="masthead-full" plural />
-              <span className="masthead-compact">
-                <LogoMark className="masthead-mark" />
-                <span className="masthead-wordmark">Fictional Rookie Cards</span>
-              </span>
-              <span className="sr-only">Fictional Rookie Cards</span>
-            </span>
+        <div className="mast-inner">
+          {/* One lockup, large and centred at the top of the page, carried
+              into the bar's left end as the page scrolls. See the effect
+              above. */}
+          <Link to="/" className="mast-logo" ref={logoRef}>
+            <LogoMark className="mast-mark" />
+            <span className="mast-wordmark">Fictional Rookie Cards</span>
           </Link>
-          <div className="masthead-copy">
-            {/* The tagline that sat here said what the site is to a
-                first-time visitor, and then went on saying it on all 333 card
-                pages to people who had worked it out several pages ago. The
-                header is fixed now, so every line in it is paid for on every
-                scroll of every page. The one link survives; the sentence does
-                not. */}
+          <p className="mast-desc" ref={descRef}>
+            An FRC is the first trading card ever printed for a fictional character.
+          </p>
+          {/* The bar: the strip of the header that stays on screen. */}
+          <div className="mast-bar">
             <Link to="/method" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
               Definition of a rookie card →
             </Link>

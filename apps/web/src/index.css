@@ -4462,3 +4462,179 @@ html.has-peek .to-top {
 .toolbar .pill-select .pill-label {
   flex: none;
 }
+
+/* ===========================================================================
+   The header, as one continuous movement
+
+   --he is the header's whole height and never changes. --hc is the strip of
+   it that stays on screen: the bar. Sticky with top set to (hc - he), the
+   header slides up under its own edge as the page scrolls until only the
+   bar is showing, and then holds. Because the box never changes size, the
+   page under it never moves; the only thing that changes frame to frame is
+   the logo's transform and the definition's opacity, set by the root layout
+   in step with the scroll position.
+
+   The toolbar pins itself to the bar's height, which is a constant now, so
+   there is nothing to measure.
+   =========================================================================== */
+
+:root {
+  --he: 188px;
+  --hc: 60px;
+  /* How tall the logo is once it reaches the bar. */
+  --logo-compact: 28px;
+  --header-h: var(--hc);
+}
+
+#root .site-header.site-header {
+  position: sticky;
+  top: calc(var(--hc) - var(--he));
+  height: var(--he);
+  padding: 0;
+  z-index: 30;
+  background: var(--bg-page);
+}
+
+.mast-inner {
+  position: relative;
+  /* The same measure as the toolbar under it, so the logo lands on the same
+     left edge as the first pill. */
+  max-width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 1.35rem 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* One lockup. Laid out large and centred; moved into the bar by transform
+   alone, from the top-left corner, so the arithmetic is the same on every
+   width. */
+.mast-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: var(--ink);
+  text-decoration: none;
+  transform-origin: 0 0;
+}
+
+.mast-mark {
+  width: 74px;
+  height: auto;
+  flex: none;
+}
+
+.mast-wordmark {
+  font-family: var(--display);
+  font-size: 2.6rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.mast-desc {
+  margin: 0.7rem 0 0;
+  max-width: 52ch;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+/* The bar: the strip of the header that stays. Its left end is where the
+   logo arrives; the right end carries the one link. */
+.mast-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--hc);
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  pointer-events: none;
+}
+
+.mast-bar a {
+  pointer-events: auto;
+}
+
+/* The brand ramp sits on the bar's bottom edge, which is the header's. */
+#root .site-header.site-header::after {
+  bottom: 0;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --he: 148px;
+    --hc: 52px;
+    --logo-compact: 24px;
+  }
+
+  .mast-inner {
+    padding: 1rem 1.1rem 0;
+  }
+
+  .mast-mark {
+    width: 52px;
+  }
+
+  .mast-wordmark {
+    font-size: 1.85rem;
+  }
+
+  .mast-desc {
+    margin-top: 0.45rem;
+    font-size: 0.86rem;
+    max-width: 34ch;
+  }
+
+  .mast-bar {
+    padding: 0 1.1rem;
+  }
+
+  /* On a phone the bar is narrow; the link keeps its words but drops the
+     arrow's worth of tracking so it fits beside the logo. */
+  .mast-bar .rule-link {
+    font-size: 0.6rem;
+    letter-spacing: 0.08em;
+  }
+}
+
+/* Larger at the top of the page, as asked. The header grows to hold it; the
+   bar it arrives in is the same 60px. */
+:root {
+  --he: 214px;
+}
+
+.mast-mark {
+  width: 104px;
+}
+
+.mast-wordmark {
+  font-size: 3.4rem;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --he: 160px;
+  }
+
+  .mast-mark {
+    width: 60px;
+  }
+
+  .mast-wordmark {
+    font-size: 2.05rem;
+  }
+}
+
+/* Card pages used to hide this link, when their header was the compact one
+   and had no room. The header is the same on every page now, and the bar has
+   room for it. */
+#root:has(.detail-page) .mast-bar .rule-link {
+  display: inline-block;
+}
