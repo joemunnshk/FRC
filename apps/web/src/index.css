@@ -2566,25 +2566,40 @@ html.has-peek body {
 /* The card takes whatever the panel has spare. On a tall window that means
    a big photograph rather than a big gap, which is the right answer to
    "there is dead space here": fill it with the thing being looked at. */
+/* The photograph holds still.
+   
+   Every card image is the same 800x1120, and the art measured 480x343 on
+   every roll — but its TOP moved by up to 122px, which is what reads as the
+   pictures being different sizes. The stage used to take whatever height the
+   panel had left over, and the body below it swings from 180px to 303px as
+   set lines wrap and the optional rows (PSA graded, Franchise rank, Still
+   unresolved) come and go. A taller body meant a shorter stage, and with the
+   art pinned to the stage's bottom edge it got shoved up by exactly that
+   much. Roll through ten cards and the picture hops around the panel.
+   
+   So the stage no longer flexes. Its height comes from the art, the art's
+   height comes from the viewport, and neither has anything to do with how
+   much text is underneath. The body takes the remainder and the panel
+   scrolls on the longest entries, which is the right thing to give up: text
+   that moves is normal, a photograph that moves is not. */
 .peek-stage {
-  flex: 1 1 auto;
-  min-height: 0;
+  flex: none;
+  position: relative;
   display: grid;
-  /* Bottom-aligned, not centred. The stage grows to take the panel's spare
-     height and the card keeps its proportion, so there is always slack
-     somewhere; centring split it above and below and put 66px between the
-     card and its own name. All of it goes above the card now, next to the
-     arrow, where it reads as a margin rather than a gap. */
   place-items: end center;
-  padding: 0 1rem;
+  /* Reserved whether or not Back is showing, so it costs no movement when
+     it appears on the second roll. */
+  padding: 2.1rem 1rem 0;
 }
 
 .peek-art {
   display: block;
+  /* Height first, width derived. The other way round the art would track
+     the panel's width, which is fixed anyway, and give up the one lever that
+     keeps the whole panel on screen without scrolling on a short window. */
+  height: min(28rem, 50vh);
   width: auto;
   max-width: 100%;
-  max-height: 100%;
-  height: auto;
   aspect-ratio: 5 / 7;
   object-fit: contain;
   border-radius: 10px;
@@ -2593,7 +2608,13 @@ html.has-peek body {
 }
 
 .peek-art.no-card-art {
-  width: 100%;
+  /* The base rule is `position: absolute; inset: 0`, for the card page where
+     it fills a positioned frame. The stage became positioned when Back moved
+     into it, so here that pinned the placeholder to the stage's padding box
+     and it sat 33px above where every photograph sits. It is a grid item
+     like the image is. */
+  position: static;
+  width: auto;
   display: grid;
   place-content: center;
   gap: 0.6rem;
@@ -3136,4 +3157,33 @@ html.has-overlay body {
   color: var(--ink-faint);
   font-size: 0.86rem;
   line-height: 1.6;
+}
+
+/* Back, in the reserved strip above the photograph. Shown only once Random
+   has been rolled twice, because until then there is nothing behind you. */
+.peek-back {
+  position: absolute;
+  top: 0.15rem;
+  left: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition:
+    color var(--ease),
+    border-color var(--ease);
+}
+
+.peek-back:hover {
+  color: var(--ink);
+  border-color: var(--border-control);
 }

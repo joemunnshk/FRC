@@ -30,6 +30,36 @@ import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
    not got is a photograph of it. Totoro has neither — but Ghibli did licence
    telephone cards, so "never released" would be false of him too. Calvin and
    Hobbes is the only kind this collection can state flatly. */
+/** How far Random can be walked back. Longer than anyone reaches for. */
+const MAX_TRAIL = 30
+
+/** The thumbnail the peek panel shows. */
+const thumbSrc = (image: string) =>
+  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
+
+/**
+ * Resolves once an image is decoded and ready to paint in the same frame it
+ * is assigned — or after `cap` ms, whichever comes first.
+ *
+ * The cap is the point. Waiting on the network before honouring a click is a
+ * trade: a few frames buys a clean swap, half a second buys a button that
+ * feels broken. A cached thumbnail resolves immediately; a cold one on a bad
+ * line gives up and swaps anyway, which is no worse than before.
+ */
+function decoded(src: string, cap = 260): Promise<void> {
+  return new Promise((resolve) => {
+    const img = new Image()
+    const done = () => resolve()
+    const timer = setTimeout(done, cap)
+    const finish = () => {
+      clearTimeout(timer)
+      done()
+    }
+    img.src = src
+    img.decode().then(finish, finish)
+  })
+}
+
 const NO_CARD_LABEL: Record<CardStatus, string> = {
   named: 'Photograph still to come',
   unidentified: 'No card identified yet',
@@ -47,10 +77,13 @@ function PeekPanel({
   card,
   onClose,
   onOpenFull,
+  onBack,
 }: {
   card: Card | null
   onClose: () => void
   onOpenFull?: (id: string) => void
+  /** Only passed once Random has somewhere to go back to. */
+  onBack?: () => void
 }) {
   const heading = useRef<HTMLHeadingElement>(null)
   useEffect(() => {
@@ -85,10 +118,20 @@ function PeekPanel({
       </header>
 
       <div className="peek-stage">
+        {/* The strip this sits in is reserved whether the button is there or
+            not, so the photo does not move the first time Random is rolled
+            twice. It is above the art rather than on it: on a slab scan the
+            top of the picture is the PSA label, which is the part of the
+            photograph a reader most wants unobstructed. */}
+        {onBack && (
+          <button type="button" className="peek-back" onClick={onBack}>
+            <span aria-hidden="true">←</span> Back
+          </button>
+        )}
         {card.image ? (
           <img
             className="peek-art"
-            src={`${import.meta.env.BASE_URL}cards/thumbs/${card.image.replace(/\.jpg$/, '.webp')}`}
+            src={thumbSrc(card.image)}
             alt={card.character}
             width={480}
             height={672}
@@ -485,6 +528,22 @@ function HomePage() {
   const [peek, setPeek] = useState<Card | null>(null)
   const peekedTile = useRef<HTMLElement | null>(null)
 
+  /* Where Random has been, newest last. Only Random fills it: clicking a tile
+     is a deliberate move somewhere else, so it starts the trail again. */
+  const [trail, setTrail] = useState<Card[]>([])
+
+  /* Clicks come faster than images decode. Without this, three quick rolls
+     can resolve out of order and leave the panel on the second card. */
+  const roll = useRef(0)
+
+  /** A tile or checklist row opening the panel, which is not a roll. */
+  const showPeek = useCallback((card: Card, from: HTMLElement | null) => {
+    roll.current++
+    peekedTile.current = from
+    setTrail([])
+    setPeek(card)
+  }, [])
+
   /**
    * Random: one card out of the whole database, every entry equally likely.
    *
@@ -498,7 +557,7 @@ function HomePage() {
    * Re-rolling with the panel open never hands back the card already open —
    * a button that looks like it did nothing reads as broken.
    */
-  const openRandom = useCallback(() => {
+  const openRandom = useCallback(async () => {
     const open = peek?.id ?? openCardId
     let card = cards[Math.floor(Math.random() * cards.length)]
     if (open && cards.length > 1) {
@@ -508,14 +567,36 @@ function HomePage() {
       navigate({ to: '/cards/$cardId', params: { cardId: card.id } })
       return
     }
+    const token = ++roll.current
+    /* The <img> element survives the swap, so changing its src re-lays the
+       panel out at once while the pixels still show the old card: you watch
+       the card you were reading jump to the next one's size and only then
+       become the next one. Decoding first makes the change a single frame.
+       It is capped, so a cold image on a slow line delays the click by a
+       quarter second rather than swallowing it. */
+    if (card.image) await decoded(thumbSrc(card.image))
+    /* A later click already won. Drop this one rather than overwriting it. */
+    if (token !== roll.current) return
     /* No tile to come back to — focus stays on the button, so you can hit it
        again and again without reaching for the mouse. */
     peekedTile.current = null
+    if (peek) setTrail((t) => [...t, peek].slice(-MAX_TRAIL))
     setPeek(card)
   }, [peek, openCardId, navigate])
 
+  /** Back to the card the last roll replaced. Already decoded, so instant. */
+  const goBack = useCallback(() => {
+    roll.current++
+    const previous = trail[trail.length - 1]
+    if (!previous) return
+    setTrail((t) => t.slice(0, -1))
+    setPeek(previous)
+  }, [trail])
+
   const closePeek = useCallback(() => {
+    roll.current++
     setPeek(null)
+    setTrail([])
     peekedTile.current?.focus()
     peekedTile.current = null
   }, [])
@@ -913,8 +994,7 @@ function HomePage() {
                           if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
                           if (!window.matchMedia('(min-width: 1024px)').matches) return
                           e.preventDefault()
-                          peekedTile.current = e.currentTarget
-                          setPeek(card)
+                          showPeek(card, e.currentTarget)
                         }}
                       >
                         {display.title}
@@ -944,6 +1024,7 @@ function HomePage() {
 
       <PeekPanel
         card={peek}
+        onBack={trail.length > 0 ? goBack : undefined}
         onClose={closePeek}
         /* The peek is deliberately left open. Closing it first took the
            360px back off the page, which re-columned all 298 tiles a frame
@@ -1017,8 +1098,7 @@ function HomePage() {
                 if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
                 if (window.matchMedia('(min-width: 1024px)').matches) {
                   e.preventDefault()
-                  peekedTile.current = e.currentTarget
-                  setPeek(card)
+                  showPeek(card, e.currentTarget)
                   return
                 }
                 document
@@ -1042,7 +1122,7 @@ function HomePage() {
                         and X will not render a WebP one. cards.json names
                         the JPEG; the extension is swapped here rather than
                         stored twice. */
-                      src={`${import.meta.env.BASE_URL}cards/thumbs/${card.image.replace(/\.jpg$/, '.webp')}`}
+                      src={thumbSrc(card.image)}
                     alt={card.character}
                     /* Every thumbnail is generated at 480x672 by
                        scripts/images/reprocess.sh, so the ratio is known and
