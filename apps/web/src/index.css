@@ -3438,3 +3438,9 @@ html.has-peek .to-top {
    observer reported a mid-animation number and the toolbar sat 15px below
    the header with the grid showing through the gap. The swap is one frame
    and reads as a swap, which is what it is. */
+
+/* A list has no figure for this card: its only price is a graded sale, and
+   that belongs on the entry where the grade can be named. */
+.price-none {
+  color: var(--ink-faint);
+}

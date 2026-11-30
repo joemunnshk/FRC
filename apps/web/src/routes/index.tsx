@@ -17,6 +17,7 @@ import {
   PRICE_BASIS_LABEL,
   CATEGORY_LABELS_SHORT,
   priceValue,
+  listPrice,
   popValue,
   isUniverseFirst,
   listFromPath,
@@ -179,8 +180,8 @@ function PeekPanel({
             these are the facts a reader was opening the entry to check. */}
         <dl className="peek-facts">
           <div>
-            <dt>{PRICE_BASIS_LABEL[card.priceBasis] || 'Value'}</dt>
-            <dd className="peek-price">{card.rawPriceUsd}</dd>
+            <dt>{listPrice(card) ? PRICE_BASIS_LABEL[card.priceBasis] || 'Value' : 'Value'}</dt>
+            <dd className="peek-price">{listPrice(card) ?? '—'}</dd>
           </div>
           {pop !== null && (
             <div>
@@ -1122,10 +1123,18 @@ export function HomePage() {
                       <span className="set-clamp">{card.setInfo}</span>
                     </td>
                     <td className="col-value">
-                      {PRICE_BASIS_LABEL[card.priceBasis] && (
-                        <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
+                      {listPrice(card) ? (
+                        <>
+                          {PRICE_BASIS_LABEL[card.priceBasis] && (
+                            <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
+                          )}
+                          {listPrice(card)}
+                        </>
+                      ) : (
+                        <span className="price-none" title="On the entry: this card's figure is a graded sale">
+                          —
+                        </span>
                       )}
-                      {card.rawPriceUsd}
                     </td>
                   </tr>
                 )
@@ -1289,13 +1298,20 @@ export function HomePage() {
                 <div className="tile-set" translate="no">
                   {card.setInfo}
                 </div>
-                {/* Always a price, always in dollars, and labelled when the
-                    figure is not for a raw single. */}
+                {/* One kind of number in a list. See listPrice: a graded or
+                    sealed figure is left to the entry, where it can say which
+                    grade it is. */}
                 <div className="tile-value">
-                  {PRICE_BASIS_LABEL[card.priceBasis] && (
-                    <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
+                  {listPrice(card) ? (
+                    <>
+                      {PRICE_BASIS_LABEL[card.priceBasis] && (
+                        <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
+                      )}
+                      {listPrice(card)}
+                    </>
+                  ) : (
+                    <span className="price-none">—</span>
                   )}
-                  {card.rawPriceUsd}
                 </div>
               </div>
             </Link>

@@ -580,3 +580,48 @@ export function listFromPath(path: string): { tab: Tab; view: View } | null {
 export const LIST_PATHS: { path: string; tab: Tab; view: View }[] = TAB_IDS.flatMap((tab) =>
   (['gallery', 'checklist'] as View[]).map((view) => ({ path: listPath(tab, view), tab, view })),
 )
+
+/* ---------------------------------------------------------------------------
+   Prices in a list, and prices on an entry
+   --------------------------------------------------------------------------- */
+
+/**
+ * Whether a list may print this card's headline figure.
+ *
+ * A list column holds one kind of number or it holds none. Three entries
+ * quote a graded sale as their headline and one quotes a sealed magazine,
+ * and printing those beside 266 ungraded ones made a PSA 9 price read as
+ * what a loose copy costs. Grades belong on the entry, where there is room
+ * to say which grade. Set and asking prices stay: both are ungraded market
+ * figures, and both carry their own word beside them.
+ */
+export function listPrice(card: Card): string | null {
+  if (card.priceBasis === 'graded' || card.priceBasis === 'sealed') return null
+  if (!card.rawPriceUsd || card.rawPriceUsd === '—') return null
+  return card.rawPriceUsd
+}
+
+/** PSA first, then BGS, then SGC, then CGC. Anything else sorts after. */
+const GRADER_ORDER = ['PSA', 'BGS', 'SGC', 'CGC']
+
+/**
+ * Graded prices, best grade first.
+ *
+ * They were stored and printed ascending, so the figure a reader is looking
+ * for, the top grade, was last. Highest grade first, and inside one grade the
+ * graders in the order collectors rank them, whatever order the data happens
+ * to be in.
+ */
+export function sortedGradedPrices<T extends { grade: string }>(prices: T[]): T[] {
+  const parse = (g: string) => {
+    const [grader = '', ...rest] = g.split(/\s+/)
+    const n = Number.parseFloat(rest.join(' ').replace(/[^\d.]/g, ''))
+    const rank = GRADER_ORDER.indexOf(grader.toUpperCase())
+    return { n: Number.isFinite(n) ? n : -1, rank: rank === -1 ? GRADER_ORDER.length : rank }
+  }
+  return [...prices].sort((a, b) => {
+    const x = parse(a.grade)
+    const y = parse(b.grade)
+    return y.n - x.n || x.rank - y.rank
+  })
+}

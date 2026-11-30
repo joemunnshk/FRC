@@ -4,6 +4,7 @@ import {
   cards,
   cardImages,
   CERT_LOOKUP,
+  sortedGradedPrices,
   compareChronologically,
   PRICE_BASIS_LABEL,
   type Card,
@@ -178,7 +179,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                 </summary>
                 {card.gradedPrices!.length > 0 && (
                   <dl className="graded-ladder">
-                    {card.gradedPrices!.map((g) => (
+                    {sortedGradedPrices(card.gradedPrices!).map((g) => (
                       <div className="graded-row" key={g.grade}>
                         <dt translate="no">{g.grade}</dt>
                         <dd>
