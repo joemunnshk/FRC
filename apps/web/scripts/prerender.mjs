@@ -209,9 +209,9 @@ writeFileSync(
    go, and that is decided by one constant in src/lib/submit.ts. Read it here
    rather than keeping a second switch in sync: a prerendered page for a route
    that renders "not open yet" is a dead end for a crawler to find. */
-const submissionsOpen = !/export const SUBMIT_ENDPOINT\s*(?::\s*string\s*)?=\s*''/.test(
-  readFileSync(join(root, 'src/lib/submit.ts'), 'utf8'),
-)
+const submitSrc = readFileSync(join(root, 'src/lib/submit.ts'), 'utf8')
+const submissionsOpen = [/TALLY_FORM_ID\s*:\s*string\s*=\s*'([^']*)'/, /SUBMIT_ENDPOINT\s*:\s*string\s*=\s*'([^']*)'/]
+  .some((re) => (submitSrc.match(re)?.[1] ?? '') !== '')
 
 if (submissionsOpen) {
   const contributeDesc =

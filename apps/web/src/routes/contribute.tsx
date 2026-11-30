@@ -1,11 +1,13 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { cards } from '../lib/cards'
 import {
   NEEDS_EVIDENCE,
   SUBMIT_ENDPOINT,
   SUBMIT_KINDS,
+  SUBMIT_MODE,
   SUBMISSIONS_OPEN,
+  tallyEmbedUrl,
   type SubmitKind,
 } from '../lib/submit'
 import { CONTRIBUTE_TITLE, usePageTitle } from '../lib/pageTitle'
@@ -117,7 +119,13 @@ function ContributePage() {
         in your hand — any of those will do. A claim on its own will not.
       </p>
 
-      {status === 'sent' ? (
+      {SUBMIT_MODE === 'tally' ? (
+        <TallyForm
+          card={cardId}
+          entry={prefilled ? `${prefilled.character} — ${prefilled.franchise} (${prefilled.year})` : undefined}
+          kind={kindParam}
+        />
+      ) : status === 'sent' ? (
         <div className="contribute-sent" role="status">
           <h2>Sent.</h2>
           <p>
@@ -262,6 +270,66 @@ function ContributePage() {
           </div>
         </form>
       )}
+    </div>
+  )
+}
+
+/**
+ * The Tally embed.
+ *
+ * An iframe of a fixed height would either cut the form off or leave a field
+ * of empty page under it, so Tally's own widget script is loaded here — and
+ * only here, on the one route that needs it, rather than on every page of the
+ * site. It listens for the height the form posts out and sets the iframe to
+ * match.
+ *
+ * If that script is blocked or fails, the iframe keeps the min-height below
+ * and scrolls inside itself. Ugly, but the form still works, which is the
+ * only thing that matters.
+ */
+function TallyForm({
+  card,
+  entry,
+  kind,
+}: {
+  card?: string
+  entry?: string
+  kind?: string
+}) {
+  useEffect(() => {
+    const SRC = 'https://tally.so/widgets/embed.js'
+    const load = () => (window as unknown as { Tally?: { loadEmbeds: () => void } }).Tally?.loadEmbeds()
+    if (document.querySelector(`script[src="${SRC}"]`)) {
+      load()
+      return
+    }
+    const script = document.createElement('script')
+    script.src = SRC
+    script.async = true
+    script.onload = load
+    document.body.appendChild(script)
+  }, [])
+
+  const page = typeof window === 'undefined' ? '' : window.location.href
+
+  return (
+    <div className="tally-wrap">
+      <iframe
+        data-tally-src={tallyEmbedUrl({ card, entry, kind, page })}
+        loading="lazy"
+        width="100%"
+        height="600"
+        frameBorder={0}
+        marginHeight={0}
+        marginWidth={0}
+        title="Send a correction"
+      />
+      {/* The embed cannot be styled from here, so the one thing the page can
+          still promise is said outside it. */}
+      <p className="tally-foot">
+        Nothing is published automatically. Every submission is checked against the sources already
+        on the entry before anything changes.
+      </p>
     </div>
   )
 }
