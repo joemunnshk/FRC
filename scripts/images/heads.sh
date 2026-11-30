@@ -35,12 +35,19 @@ TMP="${TMPDIR:-/tmp}/frc-heads"
 mkdir -p "$OUT" "$TMP"
 touch "$TSV"
 
-# id <tab> image, for every card that has a photograph.
+# id <tab> image, for every card that has a photograph. Cards whose headshot
+# came from the character's Wikipedia lead image (head-sources.json) are left
+# alone: that picture is the recognisable one, and the card crop is the
+# fallback, not the other way round.
 node -e '
+  const fs = require("fs");
   const cards = require("'"$REPO"'/apps/web/src/data/cards.json");
+  const srcPath = "'"$HERE"'/head-sources.json";
+  const sources = fs.existsSync(srcPath) ? JSON.parse(fs.readFileSync(srcPath, "utf8")) : {};
   const want = process.argv.slice(1);
   for (const c of cards) {
     if (!c.image) continue;
+    if (sources[c.id]?.source === "wikipedia") continue;
     if (want.length && !want.includes(c.id)) continue;
     console.log(c.id + "\t" + c.image);
   }
