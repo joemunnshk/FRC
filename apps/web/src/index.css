@@ -2410,8 +2410,12 @@ main:focus {
      is first for anything that cannot blur. */
   background: var(--bg-surface);
   background: color-mix(in srgb, var(--bg-surface) 82%, transparent);
-  backdrop-filter: blur(26px) saturate(150%);
-  -webkit-backdrop-filter: blur(26px) saturate(150%);
+  /* One filter function, deliberately. The CSS minifier joins a list of
+     them without the space between — blur(26px)saturate(150%) — which is
+     unparseable, so the browser drops the whole declaration and there is no
+     blur at all. A single function has no space to lose. */
+  backdrop-filter: blur(26px);
+  -webkit-backdrop-filter: blur(26px);
   box-shadow: -1px 0 0 var(--border), -30px 0 70px rgba(0, 0, 0, 0.5);
   animation: peek-in 260ms cubic-bezier(0.32, 0.72, 0, 1);
 }

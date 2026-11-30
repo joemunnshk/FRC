@@ -195,6 +195,15 @@
   animation: egg-ink 2.8s ease-in-out;
 }
 
+/* The filter list lives in a custom property because the CSS minifier joins
+   a list of filter functions without the spaces between them —
+   grayscale()sepia(.35)contrast(1.1) — which is unparseable, so the browser
+   drops the declaration and the effect never runs. It had never run. A
+   custom property's value is a token stream the minifier leaves alone. */
+:root {
+  --egg-ink: grayscale(1) sepia(0.35) contrast(1.1);
+}
+
 @keyframes egg-ink {
   0%,
   100% {
@@ -202,7 +211,7 @@
   }
   25%,
   55% {
-    filter: grayscale(1) sepia(0.35) contrast(1.1);
+    filter: var(--egg-ink);
   }
 }
 
