@@ -529,3 +529,115 @@
     filter: none;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Eight more, all from the collection's own material.
+
+   Each is one class on <html> for a couple of seconds. Nothing blocks,
+   nothing navigates, and prefers-reduced-motion drops the movement and keeps
+   the line of text, the same rule as the rest.
+   --------------------------------------------------------------------------- */
+
+/* Carddass: a hundred yen, four cards, out of a machine on the street. */
+@keyframes egg-vend {
+  0%, 100% { transform: none; }
+  15% { transform: translateY(-3px) rotate(-0.35deg); }
+  35% { transform: translateY(2px) rotate(0.3deg); }
+  55% { transform: translateY(-2px) rotate(-0.2deg); }
+  75% { transform: translateY(1px); }
+}
+
+.egg-carddass .card-grid,
+.egg-carddass .checklist-wrap {
+  animation: egg-vend 520ms ease-in-out 3;
+}
+
+/* CoroCoro: the magazine, which is to say newsprint. */
+.egg-print .card-tile img,
+.egg-print .peek-art,
+.egg-print .detail-layout img {
+  filter: grayscale(1) contrast(1.35) brightness(1.08);
+}
+
+/* Black Lotus. Alpha's corners were visibly rounder than anything after. */
+.egg-lotus .card-tile {
+  border-radius: 22px;
+}
+
+.egg-lotus .card-tile img {
+  filter: hue-rotate(255deg) saturate(1.4);
+}
+
+/* 1931: a cigarette card, photographed in sepia. */
+.egg-sepia .card-tile img,
+.egg-sepia .peek-art,
+.egg-sepia .detail-layout img {
+  filter: var(--egg-aged);
+}
+
+/* Centering: most of the difference between a 9 and a 10. A different nudge
+   per column, so the grid reads as a bad print run rather than a slide. */
+.egg-centering .card-tile img {
+  transform: translate(3px, -2px);
+}
+
+.egg-centering .card-tile:nth-child(3n) img {
+  transform: translate(-4px, 2px);
+}
+
+.egg-centering .card-tile:nth-child(4n) img {
+  transform: translate(2px, 4px);
+}
+
+/* Misprint: the plates have slipped. Built as a shadow pair rather than a
+   filter, because a filter list is what the minifier joins without spaces. */
+.egg-misprint .card-tile img,
+.egg-misprint .detail-layout img {
+  box-shadow:
+    3px 0 0 rgba(255, 0, 80, 0.55),
+    -3px 0 0 rgba(0, 220, 255, 0.55);
+}
+
+/* Unnumbered, and wax: the line of text is the egg. These two only quieten
+   the grid so it is read. */
+.egg-unnumbered .card-grid,
+.egg-wax .card-grid {
+  opacity: 0.55;
+}
+
+.egg-wax .card-tile:first-child {
+  opacity: 1;
+  transform: scale(1.04);
+}
+
+.egg-carddass .card-grid,
+.egg-lotus .card-tile,
+.egg-centering .card-tile img,
+.egg-wax .card-tile:first-child,
+.egg-unnumbered .card-grid {
+  transition:
+    transform 240ms ease,
+    opacity 240ms ease,
+    border-radius 240ms ease;
+}
+
+/* A single function, not a list: esbuild joins a multi-function filter
+   without spaces and the browser drops the whole declaration. A custom
+   property is a token stream it leaves alone. */
+:root {
+  --egg-aged: sepia(0.85);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .egg-carddass .card-grid,
+  .egg-carddass .checklist-wrap {
+    animation: none;
+  }
+
+  .egg-centering .card-tile img,
+  .egg-centering .card-tile:nth-child(3n) img,
+  .egg-centering .card-tile:nth-child(4n) img,
+  .egg-wax .card-tile:first-child {
+    transform: none;
+  }
+}

@@ -131,6 +131,10 @@ function RootLayout() {
             How this was built
           </Link>
         )}
+        {/* The only link to it anywhere. */}
+        <Link to="/eggs" className="foot-link">
+          Hidden things
+        </Link>
         {SUBMISSIONS_OPEN && (
           <Link to="/contribute" className="foot-link">
             Send a correction

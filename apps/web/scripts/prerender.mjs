@@ -381,6 +381,33 @@ if (submissionsOpen) {
   )
 }
 
+/* The eggs page. Linked from the footer and nowhere else, but it is a real
+   page, so it is rendered and indexed like one. */
+const eggsDesc =
+  'Everything hidden in the gallery and how to set it off. Type a word into the search box and press Enter.'
+mkdirSync(join(dist, 'eggs'), { recursive: true })
+writeFileSync(
+  join(dist, 'eggs', 'index.html'),
+  await page(
+    '/eggs',
+    [
+      `<title>What is hidden in here | Fictional Rookie Cards</title>`,
+      `<meta name="description" content="${esc(eggsDesc)}" />`,
+      `<link rel="canonical" href="${SITE}/eggs/" />`,
+      `<meta property="og:type" content="website" />`,
+      `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
+      `<meta property="og:title" content="What is hidden in here | Fictional Rookie Cards" />`,
+      `<meta property="og:description" content="${esc(eggsDesc)}" />`,
+      `<meta property="og:url" content="${SITE}/eggs/" />`,
+      `<meta property="og:image" content="${SITE}/og.jpg" />`,
+      `<meta name="twitter:card" content="summary_large_image" />`,
+      `<meta name="twitter:title" content="What is hidden in here | Fictional Rookie Cards" />`,
+      `<meta name="twitter:description" content="${esc(eggsDesc)}" />`,
+      `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
+    ].join('\n    '),
+  ),
+)
+
 const today = new Date().toISOString().slice(0, 10)
 const urls = [
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
@@ -390,6 +417,7 @@ const urls = [
   `  <url><loc>${SITE}/universe/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/tcg/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/pokemon/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
+  `  <url><loc>${SITE}/eggs/</loc><lastmod>${today}</lastmod><priority>0.4</priority></url>`,
 ]
   .concat(
     submissionsOpen

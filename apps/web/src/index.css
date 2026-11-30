@@ -3444,3 +3444,58 @@ html.has-peek .to-top {
 .price-none {
   color: var(--ink-faint);
 }
+
+/* The eggs page */
+
+.egg-list {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  max-width: 44rem;
+  display: grid;
+  gap: 1px;
+  background: var(--border);
+  border-block: 1px solid var(--border);
+}
+
+.egg-list li {
+  padding: 1rem 0.2rem;
+  background: var(--bg-page);
+}
+
+.egg-list h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.egg-what {
+  margin: 0.3rem 0 0;
+  max-width: 55ch;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.egg-keys {
+  margin: 0.55rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.egg-keys code {
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--border-control);
+  border-radius: 6px;
+  background: var(--bg-surface);
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+}
+
+.egg-foot {
+  margin-top: 1.5rem;
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+}
