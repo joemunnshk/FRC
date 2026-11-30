@@ -174,6 +174,11 @@ const LISTS = [
     desc: 'The first card printed for each trading card game, from Magic and Pokemon to Yu-Gi-Oh and Digimon, with dates and sold prices.',
   },
   {
+    path: '/pokemon',
+    title: 'Every Pokemon card first | Fictional Rookie Cards',
+    desc: 'The first card for each Pokemon in the database, from the 1996 CoroCoro Pikachu onward, with dates and sold prices.',
+  },
+  {
     path: '/rookies',
     title: 'Rookie cards | Fictional Rookie Cards',
     desc: `The first trading card ever printed for ${indexed} fictional characters, dated, sourced and shown as it was printed.`,
@@ -308,6 +313,7 @@ const urls = [
   // left out rather than offered to a crawler as separate pages.
   `  <url><loc>${SITE}/universe/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/tcg/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
+  `  <url><loc>${SITE}/pokemon/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
 ]
   .concat(
     submissionsOpen

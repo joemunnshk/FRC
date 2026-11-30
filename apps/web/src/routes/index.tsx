@@ -21,6 +21,7 @@ import {
   isUniverseFirst,
   listFromPath,
   listPath,
+  TAB_IDS,
   fold,
   matchesSearch,
   type Tab,
@@ -299,7 +300,7 @@ type SortKey =
   | 'pop-high'
   | 'pop-low'
 
-const TABS: Tab[] = ['rookies', 'universe', 'tcg']
+const TABS: Tab[] = TAB_IDS
 const SORT_KEYS: SortKey[] = [
   'oldest',
   'newest',
@@ -320,6 +321,7 @@ const DEFAULT_SORT: Record<Tab, SortKey> = {
   universe: 'oldest',
   tcg: 'oldest',
   rookies: 'oldest',
+  pokemon: 'oldest',
 }
 
 /**

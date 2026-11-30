@@ -1,7 +1,7 @@
 import raw from '../data/cards.json'
 import { getUniverse } from './universes'
 
-export type Category = 'media' | 'tcg' | 'rookies'
+export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon'
 
 /** A reference backing up the claims in a card's entry. */
 export interface Source {
@@ -386,12 +386,13 @@ export const cardsWithPop = cards.filter((c) => c.psaPop).length
  * franchise appears on the highest-grossing list, which is what gives the
  * entry a revenue figure at all.
  */
-export type Tab = 'rookies' | 'universe' | 'tcg'
+export type Tab = 'rookies' | 'universe' | 'tcg' | 'pokemon'
 
 /** The lists, in the order their pills appear. */
-export const TAB_IDS: Tab[] = ['rookies', 'universe', 'tcg']
+export const TAB_IDS: Tab[] = ['rookies', 'universe', 'tcg', 'pokemon']
 
 export const TAB_LABELS: Record<Tab, string> = {
+  pokemon: 'Pokémon',
   rookies: 'Rookies',
   universe: 'Universe Firsts',
   tcg: 'Trading Card Games',
@@ -412,15 +413,18 @@ export const TAB_BLURBS: Record<Tab, string> = {
   rookies: 'The first card ever printed for each character, one entry per character.',
   universe: 'The single earliest card in each universe. Disney has one, Marvel has one.',
   tcg: 'The first card of each trading card game, from the game itself rather than its characters.',
+  pokemon: 'Every Pokemon in the database, kept apart from the rest so one franchise does not crowd the others.',
 }
 
 export const TAB_LABELS_SHORT: Record<Tab, string> = {
+  pokemon: 'Pokémon',
   rookies: 'Rookies',
   universe: 'Universe Firsts',
   tcg: 'TCGs',
 }
 
 export const CATEGORY_LABELS: Record<Category, string> = {
+  pokemon: 'Pokémon',
   media: 'Top Grossing Media Franchises',
   tcg: 'Trading Card Games',
   rookies: 'Rookies',
@@ -431,6 +435,7 @@ export const CATEGORY_LABELS: Record<Category, string> = {
  * labels push the third tab off a 375px screen entirely, so it is never found.
  */
 export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
+  pokemon: 'Pokémon',
   media: 'Media',
   tcg: 'Card Games',
   rookies: 'Rookies',
