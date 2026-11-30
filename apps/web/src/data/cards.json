@@ -16,7 +16,7 @@
       "tcg",
       "icons"
     ],
-    "note": "Described here as the Pokémon TCG’s first card, not as the first Pokémon card. Bandai’s Carddass Part 1 reached vending machines on 21–30 September 1996, three weeks earlier.",
+    "note": "Described here as the Pokémon TCG’s first card, not as the first Pokémon card. Bandai’s Carddass Part 1 reached vending machines on 21–30 September 1996, three weeks earlier. A pre-release “marketing” variant of this very Pikachu, made public in 2026, is argued to have been printed earlier still — it carries no date, no printer’s mark and no document, so it is recorded below rather than indexed above.",
     "released": "1996-10-15"
   },
   {
@@ -1493,7 +1493,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "tcg"
+      "tcg",
+      "icons"
     ],
     "noCardReason": "",
     "id": "magic-1993-alpha",
@@ -1556,7 +1557,7 @@
     "rawPriceUsd": "$13 – $40",
     "priceBasis": "raw",
     "image": "digimon.jpg",
-    "note": "The photograph is the 2000 English Digi-Battle card, not the 1999 Japanese set this entry indexes, and no verified image of a 1999 Japanese MetalGreymon could be found. Sellers list Japanese MetalGreymon cards as Bo-80, Bo-115 and Bo-143, which cannot be reconciled from any source reachable here, so no substitute has been made."
+    "note": "The photograph is the 2000 English Digi-Battle card, not the 1999 Japanese set this entry indexes, and no verified image of a 1999 Japanese MetalGreymon could be found. Sellers list Japanese MetalGreymon cards as Bo-80, Bo-115 and Bo-143, which cannot be reconciled from any source reachable here, so no substitute has been made. Indexed as the first card of the Digimon card *game*: Bandai’s Carddass Digital Monster gachapon cards came first, and are indexed separately."
   },
   {
     "mediaRank": null,
@@ -7093,7 +7094,9 @@
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
-    "categories": [],
+    "categories": [
+      "icons"
+    ],
     "note": "Comic Images also issued promo cards for this set, and a promo distributed to dealers ahead of release would be the earlier printing. Their dating has not been established, so the base set’s #1 stands as the first South Park card for now.",
     "priceBasis": "raw",
     "id": "south-park-1998-comic-images-1",
@@ -7237,5 +7240,22 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1998/south-park/138153"
     }
+  },
+  {
+    "id": "digimon-1998-carddass-agumon",
+    "franchise": "Digimon",
+    "character": "Agumon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster Part 1 #4 (Japan, gachapon) — 96 cards, 100 yen for a pack of four; no copy obtained",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph because no copy has been obtained.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "icons"
+    ],
+    "note": "The year is deduced, not sourced. Wikimon dates Carddass Digital Monster Part 1 to 1997, but its own set table says Part 1 covers the Digital Monster Ver. 1–5 pets and the Digimon Pendulum Nature Spirits — and Ver. 5 did not ship until August 1998, the Pendulum until 24 October 1998. A set depicting an October 1998 toy cannot have been printed in 1997, so 1998 is the earliest defensible date. No Bandai release date for the set has been found, and no photograph of card #4."
   }
 ]

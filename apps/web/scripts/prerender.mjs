@@ -205,16 +205,52 @@ writeFileSync(
     .replace('<div id="root"></div>', `<div id="root"></div>\n    ${methodNoscript}`),
 )
 
+/* The contribute page only exists when there is somewhere for a submission to
+   go, and that is decided by one constant in src/lib/submit.ts. Read it here
+   rather than keeping a second switch in sync: a prerendered page for a route
+   that renders "not open yet" is a dead end for a crawler to find. */
+const submissionsOpen = !/export const SUBMIT_ENDPOINT\s*(?::\s*string\s*)?=\s*''/.test(
+  readFileSync(join(root, 'src/lib/submit.ts'), 'utf8'),
+)
+
+if (submissionsOpen) {
+  const contributeDesc =
+    'Send a correction, a missing card, or a photograph. Evidence required: a link, a scan, or the card in your hand.'
+  const contributeHead = [
+    '<title>Send a correction | Fictional Rookie Cards</title>',
+    `<meta name="description" content="${esc(contributeDesc)}" />`,
+    `<link rel="canonical" href="${SITE}/contribute/" />`,
+    '<meta property="og:type" content="website" />',
+    '<meta property="og:title" content="Send a correction | Fictional Rookie Cards" />',
+    `<meta property="og:description" content="${esc(contributeDesc)}" />`,
+    `<meta property="og:url" content="${SITE}/contribute/" />`,
+    `<meta property="og:image" content="${SITE}/og.jpg" />`,
+    '<meta name="twitter:card" content="summary_large_image" />',
+    '<meta name="twitter:title" content="Send a correction | Fictional Rookie Cards" />',
+    `<meta name="twitter:description" content="${esc(contributeDesc)}" />`,
+  ].join('\n    ')
+  mkdirSync(join(dist, 'contribute'), { recursive: true })
+  writeFileSync(
+    join(dist, 'contribute', 'index.html'),
+    shell.replace(/<title>[^<]*<\/title>/, contributeHead),
+  )
+}
+
 const today = new Date().toISOString().slice(0, 10)
 const urls = [
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
   `  <url><loc>${SITE}/method/</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
 ]
+  .concat(
+    submissionsOpen
+      ? [`  <url><loc>${SITE}/contribute/</loc><lastmod>${today}</lastmod><priority>0.5</priority></url>`]
+      : [],
+  )
   .concat(cards.map((c) => `  <url><loc>${SITE}/cards/${c.id}/</loc><lastmod>${today}</lastmod></url>`))
 writeFileSync(join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
 
 console.log(
-  `prerendered ${written} card pages, home page, sitemap (${cards.length + 2} urls) and robots.txt`,
+  `prerendered ${written} card pages, home page, sitemap (${urls.length} urls) and robots.txt`,
 )

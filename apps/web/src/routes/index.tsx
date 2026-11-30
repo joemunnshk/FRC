@@ -485,6 +485,35 @@ function HomePage() {
   const [peek, setPeek] = useState<Card | null>(null)
   const peekedTile = useRef<HTMLElement | null>(null)
 
+  /**
+   * Random: one card out of the whole database, every entry equally likely.
+   *
+   * Deliberately NOT drawn from the tab you are looking at, and not weighted
+   * by how many lists a card belongs to. Mario sits in Icons, Universe Firsts
+   * and Media; if the draw ran over the lists he would come up three times as
+   * often as a card that sits in one. The pool is the card table itself, so
+   * each entry is one ticket. It is also the only way to reach the handful of
+   * entries that no tab currently lists.
+   *
+   * Re-rolling with the panel open never hands back the card already open —
+   * a button that looks like it did nothing reads as broken.
+   */
+  const openRandom = useCallback(() => {
+    const open = peek?.id ?? openCardId
+    let card = cards[Math.floor(Math.random() * cards.length)]
+    if (open && cards.length > 1) {
+      while (card.id === open) card = cards[Math.floor(Math.random() * cards.length)]
+    }
+    if (!window.matchMedia('(min-width: 1024px)').matches) {
+      navigate({ to: '/cards/$cardId', params: { cardId: card.id } })
+      return
+    }
+    /* No tile to come back to — focus stays on the button, so you can hit it
+       again and again without reaching for the mouse. */
+    peekedTile.current = null
+    setPeek(card)
+  }, [peek, openCardId, navigate])
+
   const closePeek = useCallback(() => {
     setPeek(null)
     peekedTile.current?.focus()
@@ -691,6 +720,26 @@ function HomePage() {
           ))}
         </div>
 
+        <div className="tabs-row-end">
+        {/* Sits beside the view toggle rather than inside it: the toggle is a
+            two-state control and this is an action, so it gets its own box. */}
+        <button type="button" className="random-btn" onClick={openRandom}>
+          <span aria-hidden="true" className="random-die">
+            {/* Five pips, so it reads as a die at 14px rather than as a
+                generic square. */}
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor">
+              <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none"
+                    stroke="currentColor" strokeWidth="1.5" />
+              <circle cx="4.6" cy="4.6" r="1.25" />
+              <circle cx="11.4" cy="4.6" r="1.25" />
+              <circle cx="8" cy="8" r="1.25" />
+              <circle cx="4.6" cy="11.4" r="1.25" />
+              <circle cx="11.4" cy="11.4" r="1.25" />
+            </svg>
+          </span>
+          Random
+        </button>
+
         <div className="view-toggle" role="group" aria-label="View">
           <button
             type="button"
@@ -708,6 +757,7 @@ function HomePage() {
           >
             Checklist
           </button>
+        </div>
         </div>
         </div>
 

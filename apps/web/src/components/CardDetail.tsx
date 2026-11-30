@@ -13,6 +13,7 @@ import {
 } from '../lib/cards'
 import type { CardDetail as CardDetailData } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
+import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { getUniverse } from '../lib/universes'
 
 export interface CardDetailProps {
@@ -126,7 +127,16 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
           {card.description !== undefined && (
             <>
             <h2 className="field-label">The card</h2>
-            <div className="field-value">{card.description}</div>
+            {/* Most descriptions are a single block, but the longer ones —
+                where a card's claim has to be set against a rival claim —
+                were an unbroken wall. A blank line in the data now breaks
+                the paragraph, and a description without one renders exactly
+                as it did before. */}
+            <div className="field-value">
+              {card.description!.split('\n\n').map((para, i) => (
+                <p key={i}>{para}</p>
+              ))}
+            </div>
 
             {card.funFacts && card.funFacts.length > 0 && (
               <>
@@ -300,6 +310,18 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                   ))}
                 </ul>
               </>
+            )}
+
+            {/* The last line of the entry, where a reader who has just found
+                a mistake in it is actually sitting. It carries the card, so
+                the form opens already knowing which entry is being argued
+                with. */}
+            {SUBMISSIONS_OPEN && (
+              <p className="entry-challenge">
+                <Link to="/contribute" search={{ card: card.id, kind: 'correction' }}>
+                  Something here wrong? Send a correction →
+                </Link>
+              </p>
             )}
             </>
           )}

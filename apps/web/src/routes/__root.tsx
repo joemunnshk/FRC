@@ -1,6 +1,7 @@
 import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-router'
 import { Logo, LogoMark } from '../components/Logo'
 import { cards } from '../lib/cards'
+import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createRootRoute({
@@ -111,6 +112,11 @@ function RootLayout() {
         ) : (
           <Link to="/method" className="foot-link">
             How this was built
+          </Link>
+        )}
+        {SUBMISSIONS_OPEN && (
+          <Link to="/contribute" className="foot-link">
+            Send a correction
           </Link>
         )}
         {/* The one collection total. The toolbar used to print a second,
