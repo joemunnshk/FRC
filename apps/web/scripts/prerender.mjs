@@ -322,12 +322,12 @@ writeFileSync(
 const methodDesc =
   'How Fictional Rookie Cards decides what counts as a first card, where the prices come from, and what it is still unsure about.'
 const methodHead = [
-  `<title>How this was built | Fictional Rookie Cards</title>`,
+  `<title>Definition of a rookie card | Fictional Rookie Cards</title>`,
   `<meta name="description" content="${esc(methodDesc)}" />`,
   `<link rel="canonical" href="${SITE}/method/" />`,
   `<meta property="og:type" content="article" />`,
   `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
-  `<meta property="og:title" content="How this was built" />`,
+  `<meta property="og:title" content="Definition of a rookie card" />`,
   `<meta property="og:description" content="${esc(methodDesc)}" />`,
   `<meta property="og:url" content="${SITE}/method/" />`,
   `<meta property="og:image" content="${SITE}/og.jpg" />`,
@@ -335,7 +335,7 @@ const methodHead = [
   `<meta property="og:image:height" content="630" />`,
   `<meta property="og:image:alt" content="Fictional Rookie Cards — Mickey Mouse 1931, Popeye 1933, Superman 1940 and Charizard 1996" />`,
   `<meta name="twitter:card" content="summary_large_image" />`,
-  `<meta name="twitter:title" content="How this was built" />`,
+  `<meta name="twitter:title" content="Definition of a rookie card" />`,
   `<meta name="twitter:description" content="${esc(methodDesc)}" />`,
   `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
 ].join('\n    ')

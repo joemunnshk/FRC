@@ -1,5 +1,6 @@
 import raw from '../data/cards.json'
 import HEAD_IDS from '../data/heads.json'
+import POKEDEX from '../data/pokedex.json'
 import { getUniverse } from './universes'
 
 export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon'
@@ -145,6 +146,18 @@ export interface Card {
    * argument belongs in the entry's prose.
    */
   extraImages?: { file: string; caption: string }[]
+  /**
+   * Where this character sits in the National Pokédex. Only Pokémon have one;
+   * it drives the Generation, Region and Type filters on that list.
+   */
+  dex?: DexEntry
+  /**
+   * An entry that exists only so the Pokémon list is complete: a Pokémon
+   * whose first card has not been identified yet. It has no page of its own,
+   * no price and no photograph, is never counted as a card, and never
+   * appears outside the Pokémon list.
+   */
+  virtual?: boolean
   /** Why no card exists. Empty when the franchise does have one. */
   noCardReason: string
   /** Position on Wikipedia's highest-grossing media franchises list, or null. */
@@ -326,6 +339,7 @@ const UNIVERSE_FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
 /** The cards a tab shows. Only `universe` is computed rather than tagged. */
 export function cardsInTab(tab: Tab): Card[] {
   if (tab === 'universe') return universeFirsts
+  if (tab === 'pokemon') return pokemonList
   return cards.filter((c) => c.categories.includes(tab))
 }
 
@@ -644,5 +658,82 @@ const HEADS = new Set<string>(HEAD_IDS)
  * one tells a reader the card is of someone else.
  */
 export function headSrc(card: Card): string | null {
+  // A Pokémon's official artwork is the most recognisable picture of it
+  // there is, so it is the headshot, carded or not.
+  if (card.dex) return dexArt(card)
   return HEADS.has(card.id) ? `${import.meta.env.BASE_URL}cards/heads/${card.id}.webp` : null
 }
+
+
+/* ---------------------------------------------------------------------------
+   The Pokémon list: all 1,025, not only the ones with a card
+
+   From the National Dex, Generation I to IX. Eight of them have a first card
+   in this collection, with its photograph and its price. The other 1,017 are
+   here so the list is the whole Pokédex: each carries its number, its
+   generation, its region and its types, its official artwork, and nothing
+   that would imply a card has been found. They are never counted as cards,
+   have no page, and never leave this list.
+   --------------------------------------------------------------------------- */
+
+export interface DexEntry {
+  no: number
+  name: string
+  gen: string
+  region: string
+  types: string[]
+}
+
+export const DEX: DexEntry[] = POKEDEX as DexEntry[]
+
+/** Generation numerals in order, for the filter. */
+export const GENERATIONS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX']
+
+/** Regions in the order the games introduced them. */
+export const REGIONS = [...new Set(DEX.map((d) => d.region))]
+
+/** Every type that appears, alphabetically. */
+export const TYPES = [...new Set(DEX.flatMap((d) => d.types))].sort()
+
+/**
+ * The year each generation's games came out in Japan.
+ *
+ * Used only to place an uncarded Pokémon in date order beside the carded
+ * ones. It is never shown as the year of a card, because there is no card:
+ * the tile shows the Pokédex number and generation instead.
+ */
+const GEN_YEAR: Record<string, number> = {
+  I: 1996, II: 1999, III: 2002, IV: 2006, V: 2010, VI: 2013, VII: 2016, VIII: 2019, IX: 2022,
+}
+
+const fold2 = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+
+export const pokemonList: Card[] = DEX.map((d) => {
+  const carded = cards.find((c) => c.categories.includes('pokemon') && fold2(c.character) === fold2(d.name))
+  if (carded) return { ...carded, dex: d }
+  return {
+    id: `pokedex-${String(d.no).padStart(4, '0')}`,
+    franchise: 'Pokémon',
+    character: d.name,
+    year: GEN_YEAR[d.gen] ?? 1996,
+    setInfo: 'No card identified yet',
+    rawPriceUsd: '—',
+    priceBasis: 'none',
+    image: '',
+    noCardReason: '',
+    mediaRank: null,
+    revenueBillions: null,
+    categories: ['pokemon'],
+    note: '',
+    dex: d,
+    virtual: true,
+  } satisfies Card
+})
+
+/** The official artwork for a Pokémon, or null for anything else. */
+export function dexArt(card: Card): string | null {
+  return card.dex ? `${import.meta.env.BASE_URL}cards/pokemon/${card.dex.no}.webp` : null
+}
+
+/** "#025", the way the Pokédex prints it. */
+export const dexNumber = (d: DexEntry) => `#${String(d.no).padStart(3, '0')}`

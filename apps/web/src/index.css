@@ -4298,3 +4298,167 @@ html.has-peek .to-top {
     margin-top: 1.1rem;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Nothing in the controls or the checklist changes width between lists.
+
+   The search box, the filter pills and the table columns all sized
+   themselves to their content, so moving from Rookies (294) to Trading Card
+   Games (20) shrank the Universe pill and nudged the search box, and the
+   checklist re-laid itself out around whichever name was longest. Fixed
+   widths on desktop; on a phone they already fill their row.
+   --------------------------------------------------------------------------- */
+
+@media (min-width: 641px) {
+  .toolbar .search-control {
+    flex: 0 0 22rem;
+    max-width: 22rem;
+  }
+
+  .toolbar .pill-select {
+    flex: 0 0 auto;
+  }
+
+  .toolbar .pill-select.w-universe {
+    width: 15rem;
+  }
+
+  .toolbar .pill-select.w-sort {
+    width: 13.5rem;
+  }
+
+  .toolbar .pill-select.w-dex {
+    width: 9.5rem;
+  }
+
+  .toolbar .pill-select select {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+    text-overflow: ellipsis;
+  }
+}
+
+.checklist {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.checklist col.w-year {
+  width: 5.5rem;
+}
+
+.checklist col.w-name {
+  width: 17rem;
+}
+
+.checklist col.w-universe {
+  width: 12rem;
+}
+
+.checklist col.w-value {
+  width: 9.5rem;
+}
+
+.checklist td {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------------------------------------------------------------------------
+   Uncarded Pokémon
+
+   A tile that belongs in the grid without pretending to be a card: the
+   official artwork sits on the tile's own surface, smaller than a card would,
+   and the frame says plainly that no card has been identified. It is a
+   button, not a link, because there is no page behind it.
+   --------------------------------------------------------------------------- */
+
+.dex-tile {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+@media (hover: none), (max-width: 1023px) {
+  .dex-tile {
+    cursor: default;
+  }
+}
+
+.dex-tile .tile-thumb {
+  display: grid;
+  place-items: center;
+}
+
+.card-tile .dex-art,
+.dex-peek-art img {
+  position: static;
+  width: 62%;
+  height: auto;
+  padding: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45));
+}
+
+.dex-uncarded {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.7rem;
+  text-align: center;
+  color: var(--ink-faint);
+  font-family: var(--sans);
+  font-size: 0.72rem;
+}
+
+.dex-peek-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--bg-subtle);
+}
+
+.dex-peek-art img {
+  width: 70%;
+}
+
+/* A checklist row with nothing to open: a button styled as the row link. */
+.row-link-plain {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.peek-open-none {
+  color: var(--ink-faint);
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Pokémon official artwork is a full figure on transparency, not a cut
+   circle, so the headshot frames it on the surface colour. */
+.head[src*='/cards/pokemon/'] {
+  object-fit: contain;
+  background: var(--bg-subtle);
+}
+
+/* A label and its value are one phrase and stay on one line. "Pokédex order"
+   is long enough that the Sort label wrapped above it. */
+.toolbar .pill-select {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.toolbar .pill-select .pill-label {
+  flex: none;
+}

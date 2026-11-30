@@ -222,7 +222,7 @@ export const EGGS: Egg[] = [
     cls: '',
     ms: 4500,
     say: 'Not a card. See rule one.',
-    link: { label: 'How this was built', to: '/method' },
+    link: { label: 'Definition of a rookie card', to: '/method' },
     name: 'Not a card',
     what: 'What this collection refuses to count, and where the rule is written down.',
   },

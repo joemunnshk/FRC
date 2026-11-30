@@ -110,7 +110,7 @@ function RootLayout() {
                 scroll of every page. The one link survives; the sentence does
                 not. */}
             <Link to="/method" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
-              How this was built →
+              Definition of a rookie card →
             </Link>
           </div>
         </div>
@@ -129,7 +129,7 @@ function RootLayout() {
           </Link>
         ) : (
           <Link to="/method" className="foot-link">
-            How this was built
+            Definition of a rookie card
           </Link>
         )}
         {LEGAL_READY && (

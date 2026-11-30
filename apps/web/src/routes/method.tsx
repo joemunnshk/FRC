@@ -37,7 +37,7 @@ function MethodPage() {
         ← Back to all cards
       </Link>
 
-      <h1>How this was built</h1>
+      <h1>Definition of a rookie card</h1>
 
       <p className="method-lede">{RULES.lede}</p>
 

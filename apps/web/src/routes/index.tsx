@@ -24,6 +24,11 @@ import {
   listFromPath,
   listPath,
   TAB_IDS,
+  GENERATIONS,
+  REGIONS,
+  TYPES,
+  dexArt,
+  dexNumber,
   fold,
   matchesSearch,
   type Tab,
@@ -149,7 +154,12 @@ function PeekPanel({
         {card.extraImages && card.extraImages.length > 0 && (
           <span className="peek-photo-count">{card.extraImages.length + 1} photographs</span>
         )}
-        {card.image ? (
+        {card.virtual ? (
+          <div className="peek-art dex-peek-art">
+            <img src={dexArt(card)!} alt={card.character} width={240} height={240} />
+            <span className="dex-uncarded">First card not yet identified</span>
+          </div>
+        ) : card.image ? (
           <img
             className="peek-art"
             src={thumbSrc(card.image)}
@@ -167,20 +177,34 @@ function PeekPanel({
 
       <div className="peek-body">
         <div className="franchise">
-          <span className="franchise-name">{getUniverse(card.franchise)}</span>
-          <span className="tile-year">{card.year}</span>
+          <span className="franchise-name">
+            {card.dex ? `Pokémon ${dexNumber(card.dex)}` : getUniverse(card.franchise)}
+          </span>
+          <span className="tile-year">{card.virtual ? `Gen ${card.dex!.gen}` : card.year}</span>
         </div>
         <h2 tabIndex={-1} ref={heading}>
           {card.character}
         </h2>
         <p className="peek-set" translate="no">
-          {card.setInfo}
+          {card.virtual ? 'No card identified yet.' : card.setInfo}
         </p>
 
         {/* Everything measurable about the card, on its own rules. The panel
             used to end after the button and leave a third of itself empty;
             these are the facts a reader was opening the entry to check. */}
         <dl className="peek-facts">
+          {card.dex && (
+            <>
+              <div>
+                <dt>Region</dt>
+                <dd>{card.dex.region}</dd>
+              </div>
+              <div>
+                <dt>Type</dt>
+                <dd>{card.dex.types.join(' / ')}</dd>
+              </div>
+            </>
+          )}
           <div>
             <dt>{listPrice(card) ? PRICE_BASIS_LABEL[card.priceBasis] || 'Value' : 'Value'}</dt>
             <dd className="peek-price">{listPrice(card) ?? '—'}</dd>
@@ -217,6 +241,9 @@ function PeekPanel({
 
       <footer className="peek-foot">
         {dismiss('bottom')}
+        {card.virtual ? (
+          <span className="peek-open peek-open-none">No entry yet</span>
+        ) : (
         <Link
           to="/cards/$cardId"
           params={{ cardId: card.id }}
@@ -231,8 +258,70 @@ function PeekPanel({
         >
           Open full entry
         </Link>
+        )}
       </footer>
     </aside>
+  )
+}
+
+/**
+ * A Pokémon whose first card has not been found yet.
+ *
+ * It is in the list so the list is the whole Pokédex, and it has to look
+ * like it belongs there without pretending to be a card. So the frame shows
+ * the official artwork, not a photograph, and says outright that no card has
+ * been identified; the line that carries a set name on every other tile
+ * carries its region and types instead, and the price reads as nothing.
+ *
+ * There is no page to open, so on a desktop it opens the summary panel and
+ * on a phone it does nothing: everything it knows is already on the tile.
+ */
+function DexTile({
+  card,
+  peeked,
+  onOpen,
+}: {
+  card: Card
+  peeked: boolean
+  onOpen: (el: HTMLElement) => void
+}) {
+  const d = card.dex!
+  return (
+    <button
+      type="button"
+      className={`card-tile dex-tile${peeked ? ' is-peeked' : ''}`}
+      onClick={(e) => {
+        if (window.matchMedia('(min-width: 1024px)').matches) onOpen(e.currentTarget)
+      }}
+    >
+      <div className="tile-thumb">
+        <img
+          className="dex-art"
+          src={dexArt(card)!}
+          alt={d.name}
+          width={240}
+          height={240}
+          loading="lazy"
+          decoding="async"
+        />
+        <span className="dex-uncarded">First card not yet identified</span>
+      </div>
+      <div className="card-tile-info">
+        <div className="franchise">
+          <span className="franchise-name">{dexNumber(d)}</span>
+          <span className="tile-year">Gen {d.gen}</span>
+        </div>
+        <h2 className="tile-name">
+          <span>{d.name}</span>
+        </h2>
+        <div className="tile-set">
+          {d.region} · {d.types.join(' / ')}
+        </div>
+        <div className="tile-value">
+          <span className="price-none">—</span>
+        </div>
+      </div>
+    </button>
   )
 }
 
@@ -327,6 +416,7 @@ type SortKey =
   | 'price-low'
   | 'pop-high'
   | 'pop-low'
+  | 'dex'
 
 const TABS: Tab[] = TAB_IDS
 const SORT_KEYS: SortKey[] = [
@@ -338,6 +428,7 @@ const SORT_KEYS: SortKey[] = [
   'price-low',
   'pop-high',
   'pop-low',
+  'dex',
 ]
 const VIEWS: View[] = ['gallery', 'checklist']
 
@@ -349,7 +440,8 @@ const DEFAULT_SORT: Record<Tab, SortKey> = {
   universe: 'oldest',
   tcg: 'oldest',
   rookies: 'oldest',
-  pokemon: 'oldest',
+  // The Pokédex's own order is the one every player already knows.
+  pokemon: 'dex',
 }
 
 /**
@@ -371,6 +463,10 @@ type GallerySearch = {
   view?: View
   /** The card open over the grid, if one is. */
   card?: string
+  /** Pokémon only: generation, region and type, in place of universe. */
+  gen?: string
+  region?: string
+  type?: string
 }
 
 /** A query string is user input: take a value only if it is one we issue. */
@@ -391,6 +487,9 @@ function withoutDefaults(s: GallerySearch): GallerySearch {
   if (tab !== DEFAULT_TAB) out.tab = tab
   if (s.q) out.q = s.q
   if (s.universe && s.universe !== 'All') out.universe = s.universe
+  if (s.gen) out.gen = s.gen
+  if (s.region) out.region = s.region
+  if (s.type) out.type = s.type
   if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
   if (s.view && s.view !== 'gallery') out.view = s.view
   if (s.card) out.card = s.card
@@ -423,6 +522,17 @@ function stripBase(pathname: string): string {
   return base && pathname.startsWith(base) ? pathname.slice(base.length) || '/' : pathname
 }
 
+/**
+ * What the search box suggests, per list. Nobody types Mario into the
+ * Pokemon list, so each one offers names that are actually in it.
+ */
+const SEARCH_EXAMPLES: Record<Tab, string> = {
+  rookies: 'Mario, Scooby-Doo, SpongeBob…',
+  universe: 'Disney, Star Wars, Marvel…',
+  tcg: 'Magic, Yu-Gi-Oh!, One Piece…',
+  pokemon: 'Pikachu, Charizard, Mewtwo…',
+}
+
 /** Shared by this route and the /$list routes, which render the same page. */
 export const gallerySearch = (search: Record<string, unknown>): GallerySearch =>
   withoutDefaults({
@@ -433,6 +543,9 @@ export const gallerySearch = (search: Record<string, unknown>): GallerySearch =>
     // Longer than the longest set name in the database.
     q: typeof search.q === 'string' ? search.q.slice(0, 100) : undefined,
     universe: typeof search.universe === 'string' ? search.universe : undefined,
+    gen: oneOf(search.gen, GENERATIONS),
+    region: oneOf(search.region, REGIONS),
+    type: oneOf(search.type, TYPES),
     sort: oneOf(search.sort, SORT_KEYS),
     view: oneOf(search.view, VIEWS),
     /* The card being read without leaving the gallery. It is a search
@@ -480,6 +593,10 @@ export function HomePage() {
   const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
   const urlQuery = typeof params.q === 'string' ? params.q.slice(0, 100) : ''
   const requestedUniverse = typeof params.universe === 'string' ? params.universe : 'All'
+  const gen = oneOf(params.gen, GENERATIONS)
+  const region = oneOf(params.region, REGIONS)
+  const dexType = oneOf(params.type, TYPES)
+  const isPokemon = tab === 'pokemon'
   const openCardId = typeof params.card === 'string' ? params.card : undefined
 
   /* A link made before the lists became paths. Resolve it to the path it
@@ -658,9 +775,15 @@ export function HomePage() {
    */
   const openRandom = useCallback(async () => {
     const open = peek?.id ?? openCardId
-    let card = cards[Math.floor(Math.random() * cards.length)]
-    if (open && cards.length > 1) {
-      while (card.id === open) card = cards[Math.floor(Math.random() * cards.length)]
+    /* The list on screen, not the whole table. On Pokemon a roll is a
+       Pokemon; on trading card games it is a game's first card. Still one
+       ticket per entry in that list, and deliberately blind to the search
+       box and the filters: Random is for finding something you were not
+       looking for, so narrowing it to what you typed would defeat it. */
+    const pool = cardsInTab(tab)
+    let card = pool[Math.floor(Math.random() * pool.length)]
+    if (open && pool.length > 1) {
+      while (card.id === open) card = pool[Math.floor(Math.random() * pool.length)]
     }
     if (!window.matchMedia('(min-width: 1024px)').matches) {
       navigate({ to: '/cards/$cardId', params: { cardId: card.id } })
@@ -681,7 +804,7 @@ export function HomePage() {
     peekedTile.current = null
     if (peek) setTrail((t) => [...t, peek].slice(-MAX_TRAIL))
     setPeek(card)
-  }, [peek, openCardId, navigate])
+  }, [peek, openCardId, navigate, tab])
 
   /** Back to the card the last roll replaced. Already decoded, so instant. */
   const goBack = useCallback(() => {
@@ -808,17 +931,33 @@ export function HomePage() {
       : 'All'
 
   /** Whether anything inside the collapsed drawer is actually doing work. */
-  const filtersChanged = universe !== 'All' || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
+  const filtersChanged =
+    universe !== 'All' || !!gen || !!region || !!dexType || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
 
   const filtered = useMemo(() => {
     // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
     const query = fold(search.trim())
     const result = inTab.filter((card) => {
+      const matchesQuery = query === '' || matchesSearch(card, query)
+      /* The Pokémon list is all one universe, so its filters are the
+         Pokédex's own: generation, region and type. A type matches either
+         of a Pokémon's two. */
+      if (isPokemon) {
+        const d = card.dex
+        if (!d) return false
+        return (
+          matchesQuery &&
+          (!gen || d.gen === gen) &&
+          (!region || d.region === region) &&
+          (!dexType || d.types.includes(dexType))
+        )
+      }
       const matchesUniverse = universe === 'All' || getUniverse(card.franchise) === universe
-      return matchesUniverse && (query === '' || matchesSearch(card, query))
+      return matchesUniverse && matchesQuery
     })
 
     return result.sort((a, b) => {
+      if (sort === 'dex') return (a.dex?.no ?? 9999) - (b.dex?.no ?? 9999)
       if (sort === 'name') return getCardDisplay(a).title.localeCompare(getCardDisplay(b).title)
       if (sort === 'pop-high' || sort === 'pop-low') {
         const aPop = popValue(a)
@@ -854,7 +993,7 @@ export function HomePage() {
       }
       return compareChronologically(a, b, sort === 'newest')
     })
-  }, [inTab, search, universe, sort])
+  }, [inTab, search, universe, sort, isPokemon, gen, region, dexType])
 
   /**
    * Go to another list, or another view of this one.
@@ -884,7 +1023,14 @@ export function HomePage() {
 
   function resetFilters() {
     setSearch('')
-    update({ q: undefined, universe: undefined, sort: DEFAULT_SORT[tab] })
+    update({
+      q: undefined,
+      universe: undefined,
+      gen: undefined,
+      region: undefined,
+      type: undefined,
+      sort: DEFAULT_SORT[tab],
+    })
   }
 
   const showHero = tab === 'rookies' && view === 'gallery'
@@ -1017,7 +1163,7 @@ export function HomePage() {
                 autoComplete="off"
                 autoCorrect="off"
                 spellCheck={false}
-                placeholder={`Search ${inTab.length} cards`}
+                placeholder={SEARCH_EXAMPLES[tab]}
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
               />
@@ -1061,21 +1207,64 @@ export function HomePage() {
 
           {/* The control filters by universe — Disney, Marvel — not by the
               franchise field, so the label says universe. */}
-          <label className="control pill-select">
-            <span className="pill-label">Universe</span>
-            <select value={universe} onChange={(e) => update({ universe: e.target.value })}>
-              <option value="All">All ({inTab.length})</option>
-              {universes.map(([name, count]) => (
-                <option key={name} value={name}>
-                  {name} ({count})
-                </option>
-              ))}
-            </select>
-          </label>
+          {isPokemon ? (
+            /* Three filters in place of Universe: the whole list is one
+               universe, and these are the three ways players actually sort
+               the Pokédex. Each is the width the Universe pill was not, but
+               fixed, so moving between lists moves nothing else. */
+            <>
+              <label className="control pill-select w-dex">
+                <span className="pill-label">Gen</span>
+                <select value={gen ?? ''} onChange={(e) => update({ gen: e.target.value || undefined })}>
+                  <option value="">All</option>
+                  {GENERATIONS.map((g) => (
+                    <option key={g} value={g}>
+                      {g}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label className="control pill-select w-dex">
+                <span className="pill-label">Region</span>
+                <select value={region ?? ''} onChange={(e) => update({ region: e.target.value || undefined })}>
+                  <option value="">All</option>
+                  {REGIONS.map((r) => (
+                    <option key={r} value={r}>
+                      {r}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label className="control pill-select w-dex">
+                <span className="pill-label">Type</span>
+                <select value={dexType ?? ''} onChange={(e) => update({ type: e.target.value || undefined })}>
+                  <option value="">All</option>
+                  {TYPES.map((t) => (
+                    <option key={t} value={t}>
+                      {t}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            </>
+          ) : (
+            <label className="control pill-select w-universe">
+              <span className="pill-label">Universe</span>
+              <select value={universe} onChange={(e) => update({ universe: e.target.value })}>
+                <option value="All">All ({inTab.length})</option>
+                {universes.map(([name, count]) => (
+                  <option key={name} value={name}>
+                    {name} ({count})
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
 
-          <label className="control pill-select">
+          <label className="control pill-select w-sort">
             <span className="pill-label">Sort</span>
             <select value={sort} onChange={(e) => update({ sort: e.target.value as SortKey })}>
+              {isPokemon && <option value="dex">Pokédex order</option>}
               <option value="revenue">Franchise revenue</option>
               <option value="oldest">Oldest first</option>
               <option value="newest">Newest first</option>
@@ -1132,11 +1321,20 @@ export function HomePage() {
       {view === 'checklist' && filtered.length > 0 && (
         <div className="checklist-wrap">
           <table className="checklist">
+            {/* Fixed widths, so flicking between lists does not re-lay the
+                table out around whichever name or set line is longest. */}
+            <colgroup>
+              <col className="w-year" />
+              <col className="w-name" />
+              <col className="w-universe" />
+              <col />
+              <col className="w-value" />
+            </colgroup>
             <thead>
               <tr>
-                <th className="col-year">Year</th>
+                <th className="col-year">{isPokemon ? 'No.' : 'Year'}</th>
                 <th>Character</th>
-                <th>Universe</th>
+                <th>{isPokemon ? 'Type' : 'Universe'}</th>
                 {/* Revenue belongs to a ranked media franchise, and only some
                     universes have one, so the column would be mostly dashes.
                     The figure is still on the card's own page. */}
@@ -1152,7 +1350,9 @@ export function HomePage() {
                 const display = getCardDisplay(card, tab)
                 return (
                   <tr key={card.id} className={peek?.id === card.id ? 'is-peeked' : undefined}>
-                    <td className="col-year">{card.year}</td>
+                    {/* On the Pokémon list the first column is the Pokédex
+                        number: an uncarded Pokémon has no card year to show. */}
+                    <td className="col-year">{isPokemon && card.dex ? dexNumber(card.dex) : card.year}</td>
                     <td>
                       {/* The link stretches over the whole row, so the row is
                           clickable without giving up a real keyboard target.
@@ -1162,6 +1362,18 @@ export function HomePage() {
                           views and the one you scan when you are comparing,
                           so being able to look at an entry without losing the
                           row you were on matters more here, not less. */}
+                      {card.virtual ? (
+                        <button
+                          type="button"
+                          className="row-link row-link-plain"
+                          onClick={(e) => {
+                            if (window.matchMedia('(min-width: 1024px)').matches) showPeek(card, e.currentTarget)
+                          }}
+                        >
+                          <Head card={card} reserve />
+                          {card.character}
+                        </button>
+                      ) : (
                       <Link
                         to="/cards/$cardId"
                         params={{ cardId: card.id }}
@@ -1179,8 +1391,13 @@ export function HomePage() {
                         <Head card={card} reserve />
                         {display.title}
                       </Link>
+                      )}
                     </td>
-                    <td className="col-franchise">{getUniverse(card.franchise)}</td>
+                    {/* Same column, same width: on the Pokémon list it is the
+                        types, since every row would otherwise say Pokémon. */}
+                    <td className="col-franchise">
+                      {isPokemon && card.dex ? card.dex.types.join(' / ') : getUniverse(card.franchise)}
+                    </td>
                     {/* An identifier, not prose — see the card page. */}
                     <td className="col-set" translate="no">
                       {/* The span is load-bearing: a td cannot carry the
@@ -1263,6 +1480,16 @@ export function HomePage() {
         }
       >
         {filtered.map((card) => {
+          if (card.virtual) {
+            return (
+              <DexTile
+                key={card.id}
+                card={card}
+                peeked={peek?.id === card.id}
+                onOpen={(el) => showPeek(card, el)}
+              />
+            )
+          }
           const display = getCardDisplay(card, tab)
           return (
             <Link
