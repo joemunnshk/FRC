@@ -2631,6 +2631,10 @@ html.has-peek body {
   border-color: var(--accent);
 }
 
+.overlay-waiting {
+  min-height: 60vh;
+}
+
 /* The page behind must not scroll with the overlay. */
 html.has-overlay body {
   overflow: hidden;

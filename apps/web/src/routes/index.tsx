@@ -428,9 +428,14 @@ function HomePage() {
 
   useEffect(() => {
     if (!peek) return
+    /* The entry this panel is summarising is the one most likely to be
+       opened next, and its prose is a separate 130KB chunk. Fetching it now
+       means the overlay has nothing to wait for later. */
+    void import('../lib/cardDetails')
     document.documentElement.classList.add('has-peek')
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') closePeek()
+      // The overlay is on top, so Escape belongs to it first.
+      if (e.key === 'Escape' && !document.querySelector('.overlay-sheet')) closePeek()
     }
     window.addEventListener('keydown', onKey)
     return () => {
@@ -808,19 +813,21 @@ function HomePage() {
       <PeekPanel
         card={peek}
         onClose={closePeek}
-        onOpenFull={(id) => {
-          closePeek()
-          update({ card: id })
-        }}
+        /* The peek is deliberately left open. Closing it first took the
+           360px back off the page, which re-columned all 298 tiles a frame
+           before the overlay arrived to cover them — the flash. It sits
+           under the scrim instead, and is still there when the overlay
+           closes, which is also where you were. */
+        onOpenFull={(id) => update({ card: id })}
       />
 
-      {openCard && (
+      {openCardId && (
         <div className="overlay-scrim" onClick={closeCard}>
           <div
             className="overlay-sheet"
             role="dialog"
             aria-modal="true"
-            aria-label={`${openCard.character}, full entry`}
+            aria-label={openCard ? `${openCard.character}, full entry` : 'Loading entry'}
             onClick={(e) => e.stopPropagation()}
           >
             <button
@@ -831,7 +838,14 @@ function HomePage() {
             >
               ✕
             </button>
-            <CardDetail card={openCard} onOpenCard={(id) => update({ card: id })} />
+            {openCard ? (
+              <CardDetail card={openCard} onOpenCard={(id) => update({ card: id })} />
+            ) : (
+              /* Only ever seen on a cold cache: the prose is a separate
+                 chunk and the peek has usually fetched it already. Holding
+                 the sheet's shape is better than holding the old view. */
+              <div className="overlay-waiting" aria-hidden="true" />
+            )}
           </div>
         </div>
       )}
