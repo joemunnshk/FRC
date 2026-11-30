@@ -189,6 +189,35 @@ upright, never rotated to fill the frame.
 - Borrow marketplace affordances — badges, urgency, floating product cards.
 - Use lowercase in the mono face.
 
+## Opening a card
+
+Two mechanisms, for two different things people do with a catalogue.
+
+**Reading one card** is a navigation. A card page is two screens on a
+desktop and three and a half on a phone — a description, fun facts, a prose
+valuation, a graded ladder, a population table, sources — which is an
+article, not a panel. It keeps its own URL, stays prerendered and shareable,
+and the thumbnail you clicked grows into the photograph on the page you land
+on so the cut does not read as leaving. Scroll position on the way back was
+already restored and still is.
+
+**Deciding which card to read** is not a navigation, and the gallery had no
+answer for it. The peek panel is that answer: click a tile on a desktop and
+a summary opens beside the grid — the set line in full rather than clamped,
+the price, the population, whether the entry has an open question, and a way
+in. It is not modal. The grid stays live, so clicking another tile swaps the
+panel, and you can go through twenty cards without leaving.
+
+What the panel must never become is the card page in a drawer. The moment it
+holds the whole entry it is a scroll trap inside a scroll, and two
+implementations of the same text — which is how four pages here ended up
+describing photographs that had been replaced.
+
+Below 1024px there is no panel: a drawer wide enough to say anything is the
+whole screen, which is the page that already exists. A modifier click, a
+middle click or a keyboard-modified click is the browser's and is left
+alone.
+
 ## Easter eggs
 
 The reference database has one piece of play in it, and it is kept on a short

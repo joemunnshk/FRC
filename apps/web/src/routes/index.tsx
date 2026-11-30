@@ -1,5 +1,5 @@
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   cards,
   cardsInTab,
@@ -14,6 +14,7 @@ import {
   fold,
   matchesSearch,
   type Tab,
+  type Card,
   type CardStatus,
 } from '../lib/cards'
 import { useEasterEggs, type Egg } from '../lib/eggs'
@@ -30,6 +31,69 @@ const NO_CARD_LABEL: Record<CardStatus, string> = {
   named: 'Photograph still to come',
   unidentified: 'No card identified yet',
   none: 'No card ever released',
+}
+
+/**
+ * The handful of facts you want before deciding whether to open a card.
+ *
+ * Not the card page in a drawer: that is an article. This is the year, the
+ * set line in full rather than clamped to two lines, what it sells for, and
+ * whether the entry has an open question — then a way in.
+ */
+function PeekPanel({ card, onClose }: { card: Card | null; onClose: () => void }) {
+  const heading = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    if (card) heading.current?.focus()
+  }, [card])
+
+  if (!card) return null
+  const pop = popValue(card)
+  return (
+    <aside className="peek" aria-label={`${card.character}, summary`}>
+      <button type="button" className="peek-close" onClick={onClose} aria-label="Close summary">
+        ✕
+      </button>
+
+      {card.image ? (
+        <img
+          className="peek-art"
+          src={`${import.meta.env.BASE_URL}cards/thumbs/${card.image.replace(/\.jpg$/, '.webp')}`}
+          alt={card.character}
+          width={480}
+          height={672}
+        />
+      ) : (
+        <div className="peek-art no-card-art">
+          <span className="no-card-mark">?</span>
+          <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
+        </div>
+      )}
+
+      <div className="peek-body">
+        <div className="franchise">
+          <span className="franchise-name">{getUniverse(card.franchise)}</span>
+          <span className="tile-year">{card.year}</span>
+        </div>
+        <h2 tabIndex={-1} ref={heading}>
+          {card.character}
+        </h2>
+        <p className="peek-set" translate="no">
+          {card.setInfo}
+        </p>
+        <p className="tile-value">
+          {PRICE_BASIS_LABEL[card.priceBasis] && (
+            <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
+          )}
+          {card.rawPriceUsd}
+        </p>
+        {pop !== null && <p className="peek-pop">PSA has graded {pop.toLocaleString()}</p>}
+        {card.note && <p className="peek-note">Still unresolved — see the full entry</p>}
+        <Link to="/cards/$cardId" params={{ cardId: card.id }} className="peek-open" viewTransition>
+          Open full entry →
+        </Link>
+      </div>
+    </aside>
+  )
 }
 
 /**
@@ -307,6 +371,41 @@ function HomePage() {
         { id: null, v: -1 },
       ).id,
   })
+
+  /* The peek panel. See eggs.ts for the other keyboard listener on this page.
+
+     A card page is two screens of reading on a desktop and three and a half
+     on a phone, so it is an article and does not belong in a panel. This is
+     deliberately not that: the handful of facts you want when deciding
+     whether to open a card at all. Clicking another tile swaps it, which is
+     the thing the gallery could not do before — you can go through twenty
+     cards without leaving the grid.
+
+     Desktop only, and not modal. The grid stays live behind it and the page
+     simply narrows, so nothing is covered. Below 1024px a tile navigates the
+     way it always has, because a panel holding anything useful would be the
+     whole screen, which is the page we already have. */
+  const [peek, setPeek] = useState<Card | null>(null)
+  const peekedTile = useRef<HTMLElement | null>(null)
+
+  const closePeek = useCallback(() => {
+    setPeek(null)
+    peekedTile.current?.focus()
+    peekedTile.current = null
+  }, [])
+
+  useEffect(() => {
+    if (!peek) return
+    document.documentElement.classList.add('has-peek')
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closePeek()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => {
+      document.documentElement.classList.remove('has-peek')
+      window.removeEventListener('keydown', onKey)
+    }
+  }, [peek, closePeek])
 
   const inTab = useMemo(() => cardsInTab(tab), [tab])
 
@@ -622,6 +721,8 @@ function HomePage() {
         </div>
       )}
 
+      <PeekPanel card={peek} onClose={closePeek} />
+
       <EggStage egg={egg} />
 
       {/* With no matches the grid would still draw its top and bottom rules,
@@ -638,7 +739,6 @@ function HomePage() {
               key={card.id}
               to="/cards/$cardId"
               params={{ cardId: card.id }}
-              className="card-tile"
               /* Only read by the "first" easter egg, which stamps them. */
               data-first={isUniverseFirst(card) ? '' : undefined}
               /* The thumbnail you click grows into the card page's photograph
@@ -647,7 +747,19 @@ function HomePage() {
                  exactly one carries it: the one being opened. The class comes
                  off on the way back. */
               viewTransition
+              className={`card-tile${peek?.id === card.id ? ' is-peeked' : ''}`}
               onClick={(e) => {
+                /* Anything that means "open this somewhere else" is left
+                   alone: a modifier click, a middle click, a click with the
+                   keyboard's own meaning. Those are the browser's, not
+                   ours. */
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+                if (window.matchMedia('(min-width: 1024px)').matches) {
+                  e.preventDefault()
+                  peekedTile.current = e.currentTarget
+                  setPeek(card)
+                  return
+                }
                 document
                   .querySelectorAll('.card-tile.is-opening')
                   .forEach((el) => el.classList.remove('is-opening'))
