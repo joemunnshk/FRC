@@ -2550,3 +2550,105 @@ html.has-peek body {
     animation: none;
   }
 }
+
+/* A whole card entry, over the grid, without leaving it.
+
+   The gallery stays mounted underneath — that is the point — so closing this
+   lands exactly where you were with no scroll restoration involved, and the
+   pager inside it swaps the card under the overlay rather than navigating.
+   What it shows is components/CardDetail, the same component the card's own
+   page renders. One implementation of an entry in two places; the moment
+   there are two, they drift, and four pages here once ended up describing
+   photographs that had been replaced.
+
+   The card's own URL is still the canonical one and still prerendered. This
+   is ?card= on the gallery, which the back button undoes for free.
+
+   Below 1024px it does not exist: an overlay that covers the whole screen
+   is the page, and the page is better at being the page. */
+.overlay-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: start center;
+  padding: 3vh 1.5rem;
+  background: rgba(0, 0, 0, 0.72);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  animation: overlay-fade 180ms var(--ease);
+}
+
+@keyframes overlay-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.overlay-sheet {
+  position: relative;
+  width: min(1000px, 100%);
+  background: var(--bg-page);
+  box-shadow: 0 0 0 1px var(--border), 0 40px 100px rgba(0, 0, 0, 0.7);
+  animation: overlay-rise 220ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+@keyframes overlay-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* The sheet carries the page's own padding, so the component inside needs
+   none of its own and the back link it draws is redundant here. */
+.overlay-sheet .detail-page {
+  padding: 2rem 2.25rem 2.5rem;
+}
+
+.overlay-sheet .back-link {
+  display: none;
+}
+
+.overlay-close {
+  position: absolute;
+  top: 1rem;
+  right: 1.1rem;
+  z-index: 1;
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 1px solid var(--border-control);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: color var(--ease), border-color var(--ease);
+}
+
+.overlay-close:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* The page behind must not scroll with the overlay. */
+html.has-overlay body {
+  overflow: hidden;
+}
+
+@media (max-width: 1023px) {
+  .overlay-scrim {
+    display: none;
+  }
+
+  html.has-overlay body {
+    overflow: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay-scrim,
+  .overlay-sheet {
+    animation: none;
+  }
+}

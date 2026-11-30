@@ -18,6 +18,8 @@ import {
   type CardStatus,
 } from '../lib/cards'
 import { useEasterEggs, type Egg } from '../lib/eggs'
+import { CardDetail } from '../components/CardDetail'
+import type { FullCard } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
@@ -40,7 +42,15 @@ const NO_CARD_LABEL: Record<CardStatus, string> = {
  * set line in full rather than clamped to two lines, what it sells for, and
  * whether the entry has an open question — then a way in.
  */
-function PeekPanel({ card, onClose }: { card: Card | null; onClose: () => void }) {
+function PeekPanel({
+  card,
+  onClose,
+  onOpenFull,
+}: {
+  card: Card | null
+  onClose: () => void
+  onOpenFull?: (id: string) => void
+}) {
   const heading = useRef<HTMLHeadingElement>(null)
   useEffect(() => {
     if (card) heading.current?.focus()
@@ -88,7 +98,18 @@ function PeekPanel({ card, onClose }: { card: Card | null; onClose: () => void }
         </p>
         {pop !== null && <p className="peek-pop">PSA has graded {pop.toLocaleString()}</p>}
         {card.note && <p className="peek-note">Still unresolved — see the full entry</p>}
-        <Link to="/cards/$cardId" params={{ cardId: card.id }} className="peek-open" viewTransition>
+        <Link
+          to="/cards/$cardId"
+          params={{ cardId: card.id }}
+          className="peek-open"
+          viewTransition
+          onClick={(e) => {
+            if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+            if (!onOpenFull) return
+            e.preventDefault()
+            onOpenFull(card.id)
+          }}
+        >
           Open full entry →
         </Link>
       </div>
@@ -204,6 +225,8 @@ type GallerySearch = {
   universe?: string
   sort?: SortKey
   view?: View
+  /** The card open over the grid, if one is. */
+  card?: string
 }
 
 /** A query string is user input: take a value only if it is one we issue. */
@@ -226,6 +249,7 @@ function withoutDefaults(s: GallerySearch): GallerySearch {
   if (s.universe && s.universe !== 'All') out.universe = s.universe
   if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
   if (s.view && s.view !== 'gallery') out.view = s.view
+  if (s.card) out.card = s.card
   return out
 }
 
@@ -238,6 +262,13 @@ export const Route = createFileRoute('/')({
       universe: typeof search.universe === 'string' ? search.universe : undefined,
       sort: oneOf(search.sort, SORT_KEYS),
       view: oneOf(search.view, VIEWS),
+      /* The card being read without leaving the gallery. It is a search
+         param rather than a route because the grid has to stay mounted
+         underneath — that is the whole feature — and because it makes the
+         state shareable and undoable with the back button for free. The
+         card's own page at /cards/<id> is still the canonical URL, still
+         prerendered, and is what the overlay's own link offers. */
+      card: typeof search.card === 'string' ? search.card.slice(0, 80) : undefined,
     }),
   component: HomePage,
 })
@@ -258,6 +289,7 @@ function HomePage() {
   const view = oneOf(params.view, VIEWS) ?? 'gallery'
   const urlQuery = typeof params.q === 'string' ? params.q.slice(0, 100) : ''
   const requestedUniverse = typeof params.universe === 'string' ? params.universe : 'All'
+  const openCardId = typeof params.card === 'string' ? params.card : undefined
 
   /**
    * One writer for the whole toolbar.
@@ -406,6 +438,58 @@ function HomePage() {
       window.removeEventListener('keydown', onKey)
     }
   }, [peek, closePeek])
+
+  /* The overlay: a whole card entry, over the grid, without leaving it.
+
+     The grid stays mounted, so closing lands exactly where you were with no
+     scroll restoration involved, and the pager inside swaps the card under
+     the overlay instead of navigating. The content is components/CardDetail
+     — the same component the card's own page renders, not a copy of it.
+
+     The detail data is asked for here rather than imported, for the reason
+     the card route asks for it: a static import would put 130KB of prose
+     back into the home page's first load. */
+  const [openCard, setOpenCard] = useState<FullCard | null>(null)
+  useEffect(() => {
+    if (!openCardId) {
+      setOpenCard(null)
+      return
+    }
+    const card = cards.find((c) => c.id === openCardId)
+    if (!card) return
+    /* A ?card= link shared to a phone would otherwise land on the gallery
+       with the overlay suppressed and no sign of what was meant. Below the
+       width where the overlay exists, the link resolves to the card's own
+       page — which is the canonical URL for it anyway. */
+    if (!window.matchMedia('(min-width: 1024px)').matches) {
+      navigate({ to: '/cards/$cardId', params: { cardId: card.id }, replace: true })
+      return
+    }
+    let live = true
+    import('../lib/cardDetails').then(({ fullCard }) => {
+      if (live) setOpenCard(fullCard(card))
+    })
+    return () => {
+      live = false
+    }
+  }, [openCardId, navigate])
+
+  const closeCard = useCallback(() => {
+    update({ card: undefined })
+  }, [])
+
+  useEffect(() => {
+    if (!openCardId) return
+    document.documentElement.classList.add('has-overlay')
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeCard()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => {
+      document.documentElement.classList.remove('has-overlay')
+      window.removeEventListener('keydown', onKey)
+    }
+  }, [openCardId, closeCard])
 
   const inTab = useMemo(() => cardsInTab(tab), [tab])
 
@@ -721,7 +805,36 @@ function HomePage() {
         </div>
       )}
 
-      <PeekPanel card={peek} onClose={closePeek} />
+      <PeekPanel
+        card={peek}
+        onClose={closePeek}
+        onOpenFull={(id) => {
+          closePeek()
+          update({ card: id })
+        }}
+      />
+
+      {openCard && (
+        <div className="overlay-scrim" onClick={closeCard}>
+          <div
+            className="overlay-sheet"
+            role="dialog"
+            aria-modal="true"
+            aria-label={`${openCard.character}, full entry`}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              className="overlay-close"
+              onClick={closeCard}
+              aria-label="Close entry"
+            >
+              ✕
+            </button>
+            <CardDetail card={openCard} onOpenCard={(id) => update({ card: id })} />
+          </div>
+        </div>
+      )}
 
       <EggStage egg={egg} />
 

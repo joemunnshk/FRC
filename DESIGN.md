@@ -201,6 +201,14 @@ and the thumbnail you clicked grows into the photograph on the page you land
 on so the cut does not read as leaving. Scroll position on the way back was
 already restored and still is.
 
+**Reading one without leaving** is the overlay. On a desktop, opening a full
+entry from the peek puts it over the grid at `?card=<id>`, and the grid stays
+mounted underneath — so closing lands exactly where you were with no scroll
+restoration involved, and the prev/next pager swaps the card under the
+overlay rather than navigating. Back undoes it for free. The card's own page
+is still the canonical URL and still prerendered; a `?card=` link opened on a
+phone resolves to it.
+
 **Deciding which card to read** is not a navigation, and the gallery had no
 answer for it. The peek panel is that answer: click a tile on a desktop and
 a summary opens beside the grid — the set line in full rather than clamped,
@@ -208,10 +216,12 @@ the price, the population, whether the entry has an open question, and a way
 in. It is not modal. The grid stays live, so clicking another tile swaps the
 panel, and you can go through twenty cards without leaving.
 
-What the panel must never become is the card page in a drawer. The moment it
-holds the whole entry it is a scroll trap inside a scroll, and two
-implementations of the same text — which is how four pages here ended up
-describing photographs that had been replaced.
+What the peek must never become is the card page in a drawer — two screens
+of reading in a 360px column is a scroll trap inside a scroll. The overlay
+is where a whole entry goes, and it renders `components/CardDetail`, the
+same component the card's own page renders. One implementation of an entry
+in two places. The moment there are two they drift, which is how four pages
+here ended up describing photographs that had been replaced.
 
 Below 1024px there is no panel: a drawer wide enough to say anything is the
 whole screen, which is the page that already exists. A modifier click, a
