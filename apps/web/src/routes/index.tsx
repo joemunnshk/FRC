@@ -8,6 +8,7 @@ import {
   TAB_LABELS_SHORT,
   compareChronologically,
   PRICE_BASIS_LABEL,
+  CATEGORY_LABELS_SHORT,
   priceValue,
   popValue,
   isUniverseFirst,
@@ -58,26 +59,47 @@ function PeekPanel({
 
   if (!card) return null
   const pop = popValue(card)
+  const first = isUniverseFirst(card)
+
+  /* The panel came in from the right, so what sends it back is an arrow
+     pointing right — not a cross, which says "destroy" rather than "put
+     away". There are two because the panel is tall: one where you arrived
+     and one where you finish reading, so the way out is never a scroll
+     away. */
+  const dismiss = (where: string) => (
+    <button
+      type="button"
+      className={`peek-dismiss peek-dismiss-${where}`}
+      onClick={onClose}
+      aria-label="Close summary"
+    >
+      <span aria-hidden="true">→</span>
+    </button>
+  )
+
   return (
     <aside className="peek" aria-label={`${card.character}, summary`}>
-      <button type="button" className="peek-close" onClick={onClose} aria-label="Close summary">
-        ✕
-      </button>
+      <header className="peek-bar">
+        {dismiss('top')}
+        {first && <span className="peek-badge">Universe first</span>}
+      </header>
 
-      {card.image ? (
-        <img
-          className="peek-art"
-          src={`${import.meta.env.BASE_URL}cards/thumbs/${card.image.replace(/\.jpg$/, '.webp')}`}
-          alt={card.character}
-          width={480}
-          height={672}
-        />
-      ) : (
-        <div className="peek-art no-card-art">
-          <span className="no-card-mark">?</span>
-          <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
-        </div>
-      )}
+      <div className="peek-stage">
+        {card.image ? (
+          <img
+            className="peek-art"
+            src={`${import.meta.env.BASE_URL}cards/thumbs/${card.image.replace(/\.jpg$/, '.webp')}`}
+            alt={card.character}
+            width={480}
+            height={672}
+          />
+        ) : (
+          <div className="peek-art no-card-art">
+            <span className="no-card-mark">?</span>
+            <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
+          </div>
+        )}
+      </div>
 
       <div className="peek-body">
         <div className="franchise">
@@ -90,14 +112,47 @@ function PeekPanel({
         <p className="peek-set" translate="no">
           {card.setInfo}
         </p>
-        <p className="tile-value">
-          {PRICE_BASIS_LABEL[card.priceBasis] && (
-            <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
+
+        {/* Everything measurable about the card, on its own rules. The panel
+            used to end after the button and leave a third of itself empty;
+            these are the facts a reader was opening the entry to check. */}
+        <dl className="peek-facts">
+          <div>
+            <dt>{PRICE_BASIS_LABEL[card.priceBasis] || 'Value'}</dt>
+            <dd className="peek-price">{card.rawPriceUsd}</dd>
+          </div>
+          {pop !== null && (
+            <div>
+              <dt>PSA graded</dt>
+              <dd>{pop.toLocaleString()}</dd>
+            </div>
           )}
-          {card.rawPriceUsd}
-        </p>
-        {pop !== null && <p className="peek-pop">PSA has graded {pop.toLocaleString()}</p>}
-        {card.note && <p className="peek-note">Still unresolved — see the full entry</p>}
+          {card.mediaRank !== null && (
+            <div>
+              <dt>Franchise rank</dt>
+              <dd>#{card.mediaRank}</dd>
+            </div>
+          )}
+          <div>
+            <dt>Appears in</dt>
+            <dd className="peek-lists">
+              {[
+                ...card.categories.map((c) => CATEGORY_LABELS_SHORT[c]),
+                ...(first ? ['Universe firsts'] : []),
+              ].join(' · ') || '—'}
+            </dd>
+          </div>
+          {card.note && (
+            <div className="peek-fact-wide">
+              <dt>Still unresolved</dt>
+              <dd className="peek-open-question">This entry has an open question</dd>
+            </div>
+          )}
+        </dl>
+      </div>
+
+      <footer className="peek-foot">
+        {dismiss('bottom')}
         <Link
           to="/cards/$cardId"
           params={{ cardId: card.id }}
@@ -112,7 +167,7 @@ function PeekPanel({
         >
           Open full entry →
         </Link>
-      </div>
+      </footer>
     </aside>
   )
 }

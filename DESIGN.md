@@ -217,6 +217,22 @@ the price, the population, whether the entry has an open question, and a way
 in. It is not modal. The grid stays live, so clicking another tile swaps the
 panel, and you can go through twenty cards without leaving.
 
+The panel is the one surface here with vibrancy on it — a translucent
+background over a real blur — and it is deliberate rather than drift. It
+sits over the thing it describes, and the grid staying faintly visible
+behind it is the same argument as the grid staying live: you have not gone
+anywhere. Nothing else on the site blurs.
+
+Its way out is an arrow pointing right, not a cross, in two places — the top
+of the panel and the foot of it. The panel came in from the right, so the
+arrow sends it back; a cross says destroy, which is the wrong verb for
+putting something away. Two of them because the panel is tall and the way
+out should never be a scroll away.
+
+The card takes whatever height the panel has spare, so a tall window gets a
+big photograph rather than a big gap. That is the answer to dead space in a
+panel about an object: show the object.
+
 What the peek must never become is the card page in a drawer — two screens
 of reading in a 360px column is a scroll trap inside a scroll. The overlay
 is where a whole entry goes, and it renders `components/CardDetail`, the
