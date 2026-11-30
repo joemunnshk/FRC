@@ -865,13 +865,15 @@ function HomePage() {
             >
               ✕
             </button>
-            {openCard ? (
-              <CardDetail card={openCard} onOpenCard={(id) => update({ card: id })} />
-            ) : (
-              /* Only ever seen on a cold cache: the prose is a separate
-                 chunk and the peek has usually fetched it already. Holding
-                 the sheet's shape is better than holding the old view. */
-              <div className="overlay-waiting" aria-hidden="true" />
+            {/* The list card draws the sheet immediately — photograph, name,
+                set line, open question, price — and the prose fills in under
+                it when its chunk lands. An empty sheet that fills a beat
+                later is the flicker; this has nothing empty in it. */}
+            {(openCard ?? cards.find((c) => c.id === openCardId)) && (
+              <CardDetail
+                card={openCard ?? cards.find((c) => c.id === openCardId)!}
+                onOpenCard={(id) => update({ card: id })}
+              />
             )}
           </div>
         </div>

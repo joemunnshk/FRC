@@ -11,12 +11,22 @@ import {
   EBAY_SEARCH,
   MERCARI_SEARCH,
 } from '../lib/cards'
-import type { FullCard } from '../lib/cardDetails'
+import type { CardDetail as CardDetailData } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 
 export interface CardDetailProps {
-  card: FullCard
+  /**
+   * The prose may not be here yet. Everything above "The card" — the
+   * photograph, the name, the set line, the open question, the price — is in
+   * the list data the page already has, so it draws immediately; the
+   * description and what follows it arrive with the separate prose chunk.
+   *
+   * This is what stops the overlay opening as an empty sheet and filling in
+   * a beat later, which reads as a flicker and is what it was doing on a
+   * cold load of a ?card= link.
+   */
+  card: Card & Partial<CardDetailData>
   /**
    * Set only when this is rendered inside the gallery's overlay. The page
    * navigates between cards; the overlay swaps the card under it without
@@ -113,180 +123,184 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
             </aside>
           )}
 
-          <h2 className="field-label">The card</h2>
-          <div className="field-value">{card.description}</div>
-
-          {card.funFacts.length > 0 && (
+          {card.description !== undefined && (
             <>
-              <h2 className="field-label">Notes</h2>
-              <ul className="fact-list">
-                {card.funFacts.map((fact, i) => (
-                  <li key={i}>{fact}</li>
-                ))}
-              </ul>
-            </>
-          )}
+            <h2 className="field-label">The card</h2>
+            <div className="field-value">{card.description}</div>
 
-          <h2 className="field-label">{card.image ? 'Estimated value' : 'Collectibility'}</h2>
-          {/* The headline figure first, then the prose that qualifies it. */}
-          {card.priceBasis !== 'none' && (
-            <div className="price-headline">
-              {PRICE_BASIS_LABEL[card.priceBasis] && (
-                <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
-              )}
-              {card.rawPriceUsd}
-            </div>
-          )}
-          <div className="value-badge">{card.estimatedValue}</div>
-
-          {/* Graded sales and the certified copy in the photograph. Only a
-              minority of cards have either, so the whole block is optional
-              rather than a row of empty columns on every page.
-
-              It sits behind a disclosure now. The figure most readers want is
-              the raw one above — what an ungraded copy sells for — and the
-              grade ladder underneath it was answering a question they had not
-              asked yet, in more numbers than the headline itself. Open it and
-              it is all still here, in the same order. Native <details>, so it
-              works without JavaScript and a keyboard opens it with Enter. */}
-          {(card.gradedPrices.length > 0 || card.exampleCert || card.psaPop) && (
-            <details className="graded-detail">
-              <summary>
-                <h2 className="field-label">Graded</h2>
-                <span className="graded-summary-note">
-                  {card.psaPop
-                    ? `PSA pop ${card.psaPop.total.toLocaleString()}`
-                    : card.gradedPrices.length > 0
-                      ? card.gradedPrices.length === 1
-                        ? '1 grade'
-                        : `${card.gradedPrices.length} grades`
-                      : 'the copy shown'}
-                </span>
-              </summary>
-              {card.gradedPrices.length > 0 && (
-                <dl className="graded-ladder">
-                  {card.gradedPrices.map((g) => (
-                    <div className="graded-row" key={g.grade}>
-                      <dt translate="no">{g.grade}</dt>
-                      <dd>
-                        {g.price}
-                        {/* One sale is an anecdote, five are a price. Say which. */}
-                        {g.sales !== undefined && (
-                          <span className="graded-n">
-                            {g.sales === 1 ? '1 sale' : `${g.sales} sales`}
-                          </span>
-                        )}
-                      </dd>
-                    </div>
+            {card.funFacts && card.funFacts.length > 0 && (
+              <>
+                <h2 className="field-label">Notes</h2>
+                <ul className="fact-list">
+                  {card.funFacts!.map((fact, i) => (
+                    <li key={i}>{fact}</li>
                   ))}
-                </dl>
-              )}
-              {/* What PSA has actually certified. It is not how many exist —
-                  most copies of most cards were never sent in — so the line
-                  says "graded", and carries the date, because these counts
-                  only ever rise. */}
-              {card.psaPop && (
-                <div className="pop-block">
-                  <p className="pop-line">
-                    PSA has graded <strong>{card.psaPop.total.toLocaleString()}</strong> of this
-                    card.
-                  </p>
-                  <ul className="pop-ladder">
-                    {Object.entries(card.psaPop.byGrade)
-                      .sort((a, b) => Number(b[0]) - Number(a[0]))
-                      .map(([grade, count]) => (
-                        <li key={grade}>
-                          <span className="pop-grade" translate="no">
-                            {grade}
-                          </span>
-                          <span className="pop-count tabular">{count.toLocaleString()}</span>
-                        </li>
-                      ))}
-                  </ul>
-                  <p className="pop-asof">
-                    PSA population report, read {card.psaPop.checked}.{' '}
-                    <a href={card.psaPop.source} target="_blank" rel="noreferrer">
-                      The report
-                    </a>
-                  </p>
-                </div>
-              )}
+                </ul>
+              </>
+            )}
 
-              {card.exampleCert && (
-                <p className="cert-line">
-                  The copy shown is{' '}
-                  <span translate="no">
-                    {card.exampleCert.grader} {card.exampleCert.grade}
+            <h2 className="field-label">{card.image ? 'Estimated value' : 'Collectibility'}</h2>
+            {/* The headline figure first, then the prose that qualifies it. */}
+            {card.priceBasis !== 'none' && (
+              <div className="price-headline">
+                {PRICE_BASIS_LABEL[card.priceBasis] && (
+                  <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
+                )}
+                {card.rawPriceUsd}
+              </div>
+            )}
+            <div className="value-badge">{card.estimatedValue}</div>
+
+            {/* Graded sales and the certified copy in the photograph. Only a
+                minority of cards have either, so the whole block is optional
+                rather than a row of empty columns on every page.
+
+                It sits behind a disclosure now. The figure most readers want is
+                the raw one above — what an ungraded copy sells for — and the
+                grade ladder underneath it was answering a question they had not
+                asked yet, in more numbers than the headline itself. Open it and
+                it is all still here, in the same order. Native <details>, so it
+                works without JavaScript and a keyboard opens it with Enter. */}
+            {(card.gradedPrices!.length > 0 || card.exampleCert || card.psaPop) && (
+              <details className="graded-detail">
+                <summary>
+                  <h2 className="field-label">Graded</h2>
+                  <span className="graded-summary-note">
+                    {card.psaPop
+                      ? `PSA pop ${card.psaPop.total.toLocaleString()}`
+                      : card.gradedPrices!.length > 0
+                        ? card.gradedPrices!.length === 1
+                          ? '1 grade'
+                          : `${card.gradedPrices!.length} grades`
+                        : 'the copy shown'}
                   </span>
-                  {/* No cert number where the label could not be read; a link
-                      that leads nowhere is worse than no link. */}
-                  {card.exampleCert.cert ? (
-                    <>
-                      , cert{' '}
-                      <span translate="no">
-                        {CERT_LOOKUP[card.exampleCert.grader] ? (
-                          <a
-                            href={CERT_LOOKUP[card.exampleCert.grader]!(card.exampleCert.cert)}
-                            target="_blank"
-                            rel="noreferrer"
-                          >
-                            {card.exampleCert.cert}
-                          </a>
-                        ) : (
-                          card.exampleCert.cert
-                        )}
-                      </span>
-                    </>
-                  ) : null}
-                  .
-                </p>
-              )}
-            </details>
-          )}
+                </summary>
+                {card.gradedPrices!.length > 0 && (
+                  <dl className="graded-ladder">
+                    {card.gradedPrices!.map((g) => (
+                      <div className="graded-row" key={g.grade}>
+                        <dt translate="no">{g.grade}</dt>
+                        <dd>
+                          {g.price}
+                          {/* One sale is an anecdote, five are a price. Say which. */}
+                          {g.sales !== undefined && (
+                            <span className="graded-n">
+                              {g.sales === 1 ? '1 sale' : `${g.sales} sales`}
+                            </span>
+                          )}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+                {/* What PSA has actually certified. It is not how many exist —
+                    most copies of most cards were never sent in — so the line
+                    says "graded", and carries the date, because these counts
+                    only ever rise. */}
+                {card.psaPop && (
+                  <div className="pop-block">
+                    <p className="pop-line">
+                      PSA has graded <strong>{card.psaPop.total.toLocaleString()}</strong> of this
+                      card.
+                    </p>
+                    <ul className="pop-ladder">
+                      {Object.entries(card.psaPop.byGrade)
+                        .sort((a, b) => Number(b[0]) - Number(a[0]))
+                        .map(([grade, count]) => (
+                          <li key={grade}>
+                            <span className="pop-grade" translate="no">
+                              {grade}
+                            </span>
+                            <span className="pop-count tabular">{count.toLocaleString()}</span>
+                          </li>
+                        ))}
+                    </ul>
+                    <p className="pop-asof">
+                      PSA population report, read {card.psaPop.checked}.{' '}
+                      <a href={card.psaPop.source} target="_blank" rel="noreferrer">
+                        The report
+                      </a>
+                    </p>
+                  </div>
+                )}
 
-          {/* Somewhere to go next. The site values the card; the obvious
-              question after that is where one is, and a search link answers it
-              without this collection pretending to be a shop or vouching for
-              any particular seller. Japanese issues barely appear on eBay, so
-              those get Mercari too. */}
-          {card.image && (
-            <>
-              <h2 className="field-label">Find one</h2>
-              <p className="buy-row">
-                <a
-                  className="buy-link"
-                  href={EBAY_SEARCH(buyQuery(card))}
-                  target="_blank"
-                  rel="noreferrer nofollow"
-                >
-                  Search eBay
-                </a>
-                {isJapaneseIssue(card) && (
+                {card.exampleCert && (
+                  <p className="cert-line">
+                    The copy shown is{' '}
+                    <span translate="no">
+                      {card.exampleCert.grader} {card.exampleCert.grade}
+                    </span>
+                    {/* No cert number where the label could not be read; a link
+                        that leads nowhere is worse than no link. */}
+                    {card.exampleCert.cert ? (
+                      <>
+                        , cert{' '}
+                        <span translate="no">
+                          {CERT_LOOKUP[card.exampleCert.grader] ? (
+                            <a
+                              href={CERT_LOOKUP[card.exampleCert.grader]!(card.exampleCert.cert)}
+                              target="_blank"
+                              rel="noreferrer"
+                            >
+                              {card.exampleCert.cert}
+                            </a>
+                          ) : (
+                            card.exampleCert.cert
+                          )}
+                        </span>
+                      </>
+                    ) : null}
+                    .
+                  </p>
+                )}
+              </details>
+            )}
+
+            {/* Somewhere to go next. The site values the card; the obvious
+                question after that is where one is, and a search link answers it
+                without this collection pretending to be a shop or vouching for
+                any particular seller. Japanese issues barely appear on eBay, so
+                those get Mercari too. */}
+            {card.image && (
+              <>
+                <h2 className="field-label">Find one</h2>
+                <p className="buy-row">
                   <a
                     className="buy-link"
-                    href={MERCARI_SEARCH(buyQuery(card))}
+                    href={EBAY_SEARCH(buyQuery(card))}
                     target="_blank"
                     rel="noreferrer nofollow"
                   >
-                    Search Mercari Japan
+                    Search eBay
                   </a>
-                )}
-              </p>
-            </>
-          )}
-
-          {card.sources.length > 0 && (
-            <>
-              <h2 className="field-label">Sources</h2>
-              <ul className="source-list">
-                {card.sources.map((source) => (
-                  <li key={source.url}>
-                    <a href={source.url} target="_blank" rel="noreferrer">
-                      {source.label}
+                  {isJapaneseIssue(card) && (
+                    <a
+                      className="buy-link"
+                      href={MERCARI_SEARCH(buyQuery(card))}
+                      target="_blank"
+                      rel="noreferrer nofollow"
+                    >
+                      Search Mercari Japan
                     </a>
-                  </li>
-                ))}
-              </ul>
+                  )}
+                </p>
+              </>
+            )}
+
+            {card.sources && card.sources.length > 0 && (
+              <>
+                <h2 className="field-label">Sources</h2>
+                <ul className="source-list">
+                  {card.sources!.map((source) => (
+                    <li key={source.url}>
+                      <a href={source.url} target="_blank" rel="noreferrer">
+                        {source.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
             </>
           )}
         </div>
