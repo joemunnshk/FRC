@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Logo, LogoMark } from '../components/Logo'
 import { cards } from '../lib/cards'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
+import { LEGAL_READY } from '../lib/legal'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createRootRoute({
@@ -130,6 +131,16 @@ function RootLayout() {
           <Link to="/method" className="foot-link">
             How this was built
           </Link>
+        )}
+        {LEGAL_READY && (
+          <>
+            <Link to="/terms" className="foot-link">
+              Terms
+            </Link>
+            <Link to="/privacy" className="foot-link">
+              Privacy
+            </Link>
+          </>
         )}
         {/* The only link to it anywhere. */}
         <Link to="/eggs" className="foot-link">

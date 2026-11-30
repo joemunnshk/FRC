@@ -3499,3 +3499,43 @@ html.has-peek .to-top {
   font-size: 0.74rem;
   letter-spacing: 0.06em;
 }
+
+/* The two legal documents. Long prose, read once, so they take the method
+   page's measure and nothing else. */
+.legal-page h2 {
+  margin: 2.2rem 0 0;
+  font-size: 1.15rem;
+}
+
+.legal-page h3 {
+  margin: 1.6rem 0 0;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.legal-page p,
+.legal-page li {
+  max-width: 68ch;
+  color: var(--ink-soft);
+  line-height: 1.75;
+}
+
+.legal-page p {
+  margin: 0.8rem 0 0;
+}
+
+.legal-page ul {
+  margin: 0.8rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.legal-page li {
+  margin-bottom: 0.5rem;
+}
+
+.legal-updated {
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+}

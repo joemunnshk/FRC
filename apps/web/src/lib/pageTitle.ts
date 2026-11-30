@@ -18,6 +18,8 @@ export const HOME_TITLE = `${SITE} | The first card for every character`
 export const METHOD_TITLE = `How this was built | ${SITE}`
 export const CONTRIBUTE_TITLE = `Send a correction | ${SITE}`
 export const EGGS_TITLE = `What is hidden in here | ${SITE}`
+export const TERMS_TITLE = `Terms of use | ${SITE}`
+export const PRIVACY_TITLE = `Privacy policy | ${SITE}`
 export const NOT_FOUND_TITLE = `Page not found | ${SITE}`
 
 export const cardTitle = (character: string, year: number | string) =>
