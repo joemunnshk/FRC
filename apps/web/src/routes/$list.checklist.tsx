@@ -1,12 +1,8 @@
-import { createFileRoute, notFound } from '@tanstack/react-router'
-import { listFromPath } from '../lib/cards'
+import { createFileRoute } from '@tanstack/react-router'
 import { HomePage, gallerySearch } from './index'
 
-/** /universe/checklist, /tcg/checklist, /rookies/checklist. */
+/** /universe/checklist, /tcg/checklist, /pokemon/checklist, /rookies/checklist. */
 export const Route = createFileRoute('/$list/checklist')({
   validateSearch: gallerySearch,
-  loader: ({ params }) => {
-    if (!listFromPath(`/${params.list}/checklist`)) throw notFound()
-  },
   component: HomePage,
 })

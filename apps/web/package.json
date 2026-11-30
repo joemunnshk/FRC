@@ -8,7 +8,7 @@
     "generate-routes": "tsr generate",
     "predev": "npm run generate-routes",
     "prebuild": "npm run generate-routes",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && vite build --config vite.ssg.config.ts",
     "postbuild": "node scripts/prerender.mjs",
     "lint": "oxlint",
     "preview": "vite preview"

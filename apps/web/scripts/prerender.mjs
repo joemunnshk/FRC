@@ -12,7 +12,7 @@
 // something to read without JavaScript. The app takes over on load.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const root = join(here, '..')
@@ -29,24 +29,110 @@ const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8')
   ...c,
   ...details[c.id],
 }))
+/** The site's base path, as vite.config.ts sets it. */
+const BASE = '/FRC'
+
 const shell = readFileSync(join(dist, 'index.html'), 'utf8')
+/* The renderer is a browser build (see vite.ssg.config.ts), so it expects a
+   window to exist. It only reads window.origin, and only to decide what a
+   relative URL resolves against. Nothing else in the app touches the DOM
+   while rendering: effects do not run under renderToString. `document` is
+   deliberately left undefined, which is what keeps the router from reaching
+   for browser history instead of the memory history it is handed. */
+globalThis.window ??= {
+  origin: SITE,
+  // The gallery reads this at module scope to start fetching the prose chunk
+  // early when a ?card= link is opened. There is no such link here.
+  location: { search: '', href: `${SITE}/`, pathname: '/' },
+  matchMedia: () => ({ matches: false, addEventListener() {}, removeEventListener() {} }),
+  addEventListener() {},
+  removeEventListener() {},
+}
+
+/* The app, compiled for the server by `vite build --ssr`. Every page below
+   is rendered through this and written into the shell, so a deployed page is
+   the real page rather than an empty div waiting for 132KB of JavaScript.
+   The browser hydrates what is already there. */
+const { render } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
+
+/**
+ * The rendered app, in the shell, with the page's own head.
+ *
+ * The URL passed in is the site-relative one. The router is built with
+ * basepath '/FRC/', so the memory history it reads has to carry that prefix
+ * or nothing matches and the render comes back as an empty string with no
+ * error of any kind.
+ */
+async function page(url, head) {
+  const html = await render(`${BASE}${url}`.replace(/\/{2,}/g, '/'))
+  return shell
+    .replace('<!--head-->', head)
+    .replace('<div id="root"></div>', `<div id="root">${html}</div>`)
+}
+
+/* The shell is read from dist/index.html and then that same file is
+   overwritten with the home page's full head. Every injection below replaces
+   only the <title> element, so running this script twice over an
+   already-prerendered dist leaves the home page's canonical, description and
+   twelve og tags in place underneath the new ones: two canonicals on all 333
+   card pages, each half-claiming to be the home page. vite build empties the
+   directory first, which is the only reason this has never happened. Fail
+   loudly rather than corrupt quietly. */
+if (shell.includes('rel="canonical"')) {
+  throw new Error('dist/index.html is already prerendered. Run vite build first.')
+}
 
 const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;').replace(/'/g, '&#39;')
 
-/** One sentence a search result or a link preview can show. */
+/** The set name on its own, without the caption, grade and country. */
+const setName = (c) => (c.setInfo || '').split(/\s+[—-]\s+/)[0].trim()
+
+/** Whether this entry names a card at all. */
+const NAMES_A_CARD = (c) => !/^(No trading card release|No card identified)/.test(c.setInfo || '')
+
+/** Cut at a word, never mid-token, and never mid-price. */
+function clip(s, limit) {
+  if (s.length <= limit) return s
+  const cut = s.slice(0, limit)
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:·]$/, '') + '…'
+}
+
+/**
+ * One sentence a search result or a link preview can show.
+ *
+ * This used to be the record's fields joined with middle dots: no verb, a
+ * shape Google discards and rewrites from the page text, which pre-JavaScript
+ * was a noscript block. It also produced two descriptions that contradicted
+ * their own page, promising a first trading card and then saying none exists.
+ * A sentence now, leading with the character and the set, because that is the
+ * vocabulary of the search that should find this page.
+ */
 function describe(c) {
-  const bits = [`${c.character}'s first trading card`]
-  if (c.setInfo) bits.push(c.setInfo.split(/\s+[—-]\s+/)[0].trim())
-  if (c.year) bits.push(String(c.year))
-  let s = bits.join(' · ')
-  if (c.rawPriceUsd && c.rawPriceUsd !== '—') s += ` · ${c.rawPriceUsd}`
-  return s.length > 180 ? s.slice(0, 177) + '…' : s
+  if (!NAMES_A_CARD(c)) {
+    return clip(`${c.character} has no identified first trading card. ${c.noCardReason || ''}`.trim(), 155)
+  }
+  const lead = `${c.character}'s first trading card: ${setName(c)}, ${c.year}.`
+  const price = c.rawPriceUsd && c.rawPriceUsd !== '—' ? ` Sold copies ${c.rawPriceUsd}.` : ''
+  // The entry's own opening sentence, where there is room for it. It is
+  // written prose; the two facts above are a list.
+  const first = (c.description || '').match(/^.*?[.!?](?=\s|$)/)?.[0] ?? ''
+  const base = lead + price
+  return base.length + 1 + first.length <= 155 ? `${base} ${first}` : clip(base, 155)
 }
 
 function head(c) {
-  const title = `${c.character} (${c.year}) | Fictional Rookie Cards`
+  /* Character and year first: that is what the page is about and what gets
+     read in a tab. The set earns the next slot, because "1931 Wills Cinema
+     Stars Mickey Mouse" is how a collector types this card and none of those
+     words were in the title. The old form is the fallback where the set
+     pushes it past the length a result shows. */
+  const withSet = `${c.character} (${c.year}) — ${setName(c)} | FRC`
+  const title =
+    NAMES_A_CARD(c) && withSet.length <= 62
+      ? withSet
+      : `${c.character} (${c.year}) | Fictional Rookie Cards`
   const desc = describe(c)
   // Trailing slash: GitHub Pages serves cards/<id>/index.html and 301s the
   // slashless form to it. The canonical has to name the URL that answers 200,
@@ -62,6 +148,13 @@ function head(c) {
      middle, so those pages ask for the square summary layout rather than the
      wide one. Only the site card, which is drawn at 1200x630, asks for wide. */
   const hasPhoto = Boolean(c.image)
+  /* What the picture shows, not which set it belongs to. This was setInfo
+     sliced to 120 characters, which on Mickey read as a catalogue line and
+     described nothing. It was also the one unguarded field access in here,
+     and would have taken the whole build down on a card without a setInfo. */
+  const imgAlt = hasPhoto
+    ? `${c.character}'s first trading card: ${setName(c)}, ${c.year}`
+    : 'Fictional Rookie Cards'
   const img = hasPhoto ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/og.jpg`
   const dims = hasPhoto
     ? [`<meta property="og:image:width" content="800" />`,
@@ -79,36 +172,32 @@ function head(c) {
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:image" content="${esc(img)}" />`,
     ...dims,
-    `<meta property="og:image:alt" content="${esc(c.setInfo.slice(0, 120))}" />`,
+    `<meta property="og:image:alt" content="${esc(imgAlt)}" />`,
     `<meta name="twitter:card" content="${hasPhoto ? 'summary' : 'summary_large_image'}" />`,
     `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(desc)}" />`,
     `<meta name="twitter:image" content="${esc(img)}" />`,
+    `<meta name="twitter:image:alt" content="${esc(imgAlt)}" />`,
+    `<meta property="og:locale" content="en_GB" />`,
   ].join('\n    ')
 }
 
-/** Readable without JavaScript, and something for a crawler to index. */
-function noscript(c) {
-  const facts = (c.funFacts || []).map((f) => `<li>${esc(f)}</li>`).join('')
-  return [
-    '<noscript>',
-    `<h1>${esc(c.character)}</h1>`,
-    `<p>${esc(c.franchise)} · ${esc(c.year)}</p>`,
-    `<p>${esc(c.setInfo)}</p>`,
-    c.image ? `<img src="${SITE}/cards/${encodeURIComponent(c.image)}" alt="${esc(c.character)}" width="400" />` : '',
-    `<p>${esc(c.description)}</p>`,
-    facts ? `<ul>${facts}</ul>` : '',
-    c.rawPriceUsd && c.rawPriceUsd !== '—' ? `<p>Estimated value: ${esc(c.rawPriceUsd)}</p>` : '',
-    `<p>${esc(c.estimatedValue)}</p>`,
-    '</noscript>',
-  ].filter(Boolean).join('\n')
-}
+/* The <noscript> copy of a card's facts that used to live here is gone, and
+   so is the one on the method page. Both existed because the deployed page
+   was an empty div: a reader with JavaScript off got a black screen, so the
+   facts were written out a second time in a block that only they would see.
+   Every page is now rendered through entry-server.tsx at build time, so what
+   they get is the page. Two copies of the same prose in one document is a
+   duplicate-content signal and another thing to keep in step.
+
+   What survives from that arrangement is the thing it was reaching for: the
+   home page ships 298 real anchors to card pages, and a card page ships 20,
+   without a line of markup written by hand.
+*/
 
 let written = 0
 for (const c of cards) {
-  const html = shell
-    .replace(/<title>[^<]*<\/title>/, head(c))
-    .replace('<div id="root"></div>', `<div id="root"></div>\n    ${noscript(c)}`)
+  const html = await page(`/cards/${c.id}`, head(c))
   const dir = join(dist, 'cards', c.id)
   mkdirSync(dir, { recursive: true })
   writeFileSync(join(dir, 'index.html'), html)
@@ -127,8 +216,8 @@ for (const c of cards) {
 // photograph of it" — and testing it here under-counted the collection by
 // six, because Knuckles, Shadow, Amy Rose, Paddington, Chloe and Sullivan
 // all have cards named in their own set lines. Same rule as cardExists() in
-// src/lib/cards.ts, which this script cannot import.
-const NAMES_A_CARD = (c) => !/^(No trading card release|No card identified)/.test(c.setInfo)
+// src/lib/cards.ts, which this script cannot import. NAMES_A_CARD is defined
+// once, up beside describe(), rather than a third time here.
 const indexed = cards.filter(NAMES_A_CARD).length
 const homeDesc =
   `The first trading card ever printed for ${indexed} fictional characters. Dated, sourced, priced from sold listings, and shown as it was printed.`
@@ -151,8 +240,11 @@ const homeHead = [
   `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
 ].join('\n    ')
 
-const home = shell.replace(/<title>[^<]*<\/title>/, homeHead)
+const home = await page('/', homeHead)
 writeFileSync(join(dist, 'index.html'), home)
+/* The 404 page is the home page: GitHub Pages serves it with a real 404
+   status for any path with no file behind it, so a mistyped URL lands on the
+   collection rather than on GitHub's own error page. */
 writeFileSync(join(dist, '404.html'), home)
 
 /* The three lists are paths now, not query strings, so each needs a real file
@@ -207,15 +299,15 @@ for (const list of LISTS) {
       `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
     ].join('\n    ')
     mkdirSync(join(dist, url.slice(1)), { recursive: true })
-    writeFileSync(join(dist, url.slice(1), 'index.html'), shell.replace(/<title>[^<]*<\/title>/, head))
+    writeFileSync(join(dist, url.slice(1), 'index.html'), await page(url, head))
   }
 }
 /* The home page is the rookies gallery, so /checklist is its checklist. */
 mkdirSync(join(dist, 'checklist'), { recursive: true })
 writeFileSync(
   join(dist, 'checklist', 'index.html'),
-  shell.replace(
-    /<title>[^<]*<\/title>/,
+  await page(
+    '/checklist',
     [
       `<title>Rookie cards checklist | Fictional Rookie Cards</title>`,
       `<meta name="description" content="${esc(homeDesc)}" />`,
@@ -254,25 +346,9 @@ mkdirSync(join(dist, 'method'), { recursive: true })
    what the masthead link promises and what a crawler most wants, so they go
    in, read from the same method-rules.json the page itself renders rather
    than transcribed beside it. The surrounding prose is still JavaScript-only. */
-const methodNoscript = [
-  '<noscript>',
-  '<h1>How this was built</h1>',
-  `<p>${esc(rules.lede)}</p>`,
-  '<h2>What counts as a rookie card</h2>',
-  `<p>${esc(rules.intro)}</p>`,
-  '<ol>',
-  ...rules.tests.map((t) => `<li><strong>${esc(t.title)}</strong> ${esc(t.body)}</li>`),
-  '</ol>',
-  `<p><a href="${SITE}/">Browse all ${cards.length} cards</a></p>`,
-  '</noscript>',
-].join('\n    ')
+// (method noscript removed; see the note above)
 
-writeFileSync(
-  join(dist, 'method', 'index.html'),
-  shell
-    .replace(/<title>[^<]*<\/title>/, methodHead)
-    .replace('<div id="root"></div>', `<div id="root"></div>\n    ${methodNoscript}`),
-)
+writeFileSync(join(dist, 'method', 'index.html'), await page('/method', methodHead))
 
 /* The contribute page only exists when there is somewhere for a submission to
    go, and that is decided by one constant in src/lib/submit.ts. Read it here
@@ -301,7 +377,7 @@ if (submissionsOpen) {
   mkdirSync(join(dist, 'contribute'), { recursive: true })
   writeFileSync(
     join(dist, 'contribute', 'index.html'),
-    shell.replace(/<title>[^<]*<\/title>/, contributeHead),
+    await page('/contribute', contributeHead),
   )
 }
 

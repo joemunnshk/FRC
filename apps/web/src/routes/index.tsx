@@ -443,6 +443,10 @@ export function HomePage() {
      document location before the router has normalised it. */
   const pathname = useRouterState({ select: (s) => s.location.pathname })
   const fromPath = listFromPath(stripBase(pathname))
+  /* A name that is not a list: /FRC/nonsense matched the /$list route. This
+     was the route's loader until the loader cost the page its server-rendered
+     markup; the check is the same, it just happens during render. */
+  const unknownList = fromPath === null
   const tab = fromPath?.tab ?? DEFAULT_TAB
   const view: View = fromPath?.view ?? 'gallery'
   const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
@@ -853,6 +857,22 @@ export function HomePage() {
   function resetFilters() {
     setSearch('')
     update({ q: undefined, universe: undefined, sort: DEFAULT_SORT[tab] })
+  }
+
+  if (unknownList) {
+    return (
+      <div className="not-found">
+        <p className="not-found-code">404</p>
+        <h1>No list by that name</h1>
+        <p className="not-found-note">
+          The collection comes in four lists: rookies, universe firsts, trading card games and
+          Pokémon.
+        </p>
+        <Link to="/" className="not-found-link">
+          Browse all {cards.length} cards
+        </Link>
+      </div>
+    )
   }
 
   return (
