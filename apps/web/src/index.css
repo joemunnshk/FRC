@@ -79,6 +79,13 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* The gutter is always reserved, so hiding the page's overflow behind an
+   overlay cannot take the scrollbar away and shift the whole layout
+   sideways for a frame. */
+html {
+  scrollbar-gutter: stable;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -2527,6 +2534,18 @@ html.has-peek body {
 .peek-open:hover {
   border-color: var(--ink);
   background: var(--bg-subtle);
+}
+
+/* Which row the panel is about. The hover rule lives later in the file and
+   would otherwise win, so this carries the same weight as the row it marks. */
+.checklist tbody tr.is-peeked,
+.checklist tbody tr.is-peeked:hover {
+  background: var(--bg-subtle);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.checklist tbody tr.is-peeked .row-link {
+  color: var(--accent);
 }
 
 /* Which tile the panel is about. */

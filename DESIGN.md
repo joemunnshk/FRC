@@ -210,8 +210,9 @@ is still the canonical URL and still prerendered; a `?card=` link opened on a
 phone resolves to it.
 
 **Deciding which card to read** is not a navigation, and the gallery had no
-answer for it. The peek panel is that answer: click a tile on a desktop and
-a summary opens beside the grid — the set line in full rather than clamped,
+answer for it. The peek panel is that answer: click a tile — or a checklist
+row, where it matters more, because the checklist is the view you scan when
+you are comparing — and a summary opens beside the grid — the set line in full rather than clamped,
 the price, the population, whether the entry has an open question, and a way
 in. It is not modal. The grid stays live, so clicking another tile swaps the
 panel, and you can go through twenty cards without leaving.

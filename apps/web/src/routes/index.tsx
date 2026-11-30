@@ -253,6 +253,16 @@ function withoutDefaults(s: GallerySearch): GallerySearch {
   return out
 }
 
+/* A ?card= link is going to need the prose chunk, and asking for it from
+   React's first effect put the request 60ms after the page was already
+   interactive — long enough to watch the sheet open empty and then fill.
+   Asked for here it goes out with the other chunks. Nothing is fetched on
+   an ordinary visit, which is the whole reason the prose is a separate
+   file. */
+if (typeof window !== 'undefined' && /[?&]card=/.test(window.location.search)) {
+  void import('../lib/cardDetails')
+}
+
 export const Route = createFileRoute('/')({
   validateSearch: (search: Record<string, unknown>): GallerySearch =>
     withoutDefaults({
@@ -779,12 +789,29 @@ function HomePage() {
               {filtered.map((card) => {
                 const display = getCardDisplay(card, tab)
                 return (
-                  <tr key={card.id}>
+                  <tr key={card.id} className={peek?.id === card.id ? 'is-peeked' : undefined}>
                     <td className="col-year">{card.year}</td>
                     <td>
                       {/* The link stretches over the whole row, so the row is
-                          clickable without giving up a real keyboard target. */}
-                      <Link to="/cards/$cardId" params={{ cardId: card.id }} className="row-link">
+                          clickable without giving up a real keyboard target.
+
+                          It opens the summary panel on a desktop, exactly as
+                          a tile does. The checklist is the denser of the two
+                          views and the one you scan when you are comparing,
+                          so being able to look at an entry without losing the
+                          row you were on matters more here, not less. */}
+                      <Link
+                        to="/cards/$cardId"
+                        params={{ cardId: card.id }}
+                        className="row-link"
+                        onClick={(e) => {
+                          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+                          if (!window.matchMedia('(min-width: 1024px)').matches) return
+                          e.preventDefault()
+                          peekedTile.current = e.currentTarget
+                          setPeek(card)
+                        }}
+                      >
                         {display.title}
                       </Link>
                     </td>
