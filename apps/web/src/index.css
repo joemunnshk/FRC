@@ -5318,3 +5318,45 @@ html.has-peek body {
     margin: -0.7rem -0.7rem -0.7rem -0.55rem;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   The peek panel's longer half: what is on the card, where to find one, and
+   the sources, under the facts. Labels match the facts' own; the prose is
+   the entry's description at the panel's reading size.
+   --------------------------------------------------------------------------- */
+
+.peek-section {
+  margin-top: 1.1rem;
+}
+
+.peek-section .field-label {
+  margin: 0 0 0.4rem;
+  font-family: var(--mono);
+  font-size: 0.56rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.peek-prose {
+  margin: 0 0 0.6rem;
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.peek-section .buy-row {
+  margin: 0;
+}
+
+.peek-section .source-list {
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+/* The last section clears the sticky footer's button. */
+.peek-body {
+  padding-bottom: 1.25rem;
+}

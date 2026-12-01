@@ -31,6 +31,10 @@ import {
   dexNumber,
   fold,
   matchesSearch,
+  buyQuery,
+  EBAY_SEARCH,
+  MERCARI_SEARCH,
+  isJapaneseIssue,
   type Tab,
   type View,
   type Card,
@@ -39,7 +43,7 @@ import {
 import { useEasterEggs, type Egg } from '../lib/eggs'
 import { CardDetail } from '../components/CardDetail'
 import { Hero } from '../components/Hero'
-import type { FullCard } from '../lib/cardDetails'
+import type { CardDetail as CardDetailData, FullCard } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
@@ -92,6 +96,27 @@ const NO_CARD_LABEL: Record<CardStatus, string> = {
  * set line in full rather than clamped to two lines, what it sells for, and
  * whether the entry has an open question — then a way in.
  */
+/* The prose chunk, once it has arrived. The panel prefetches it the moment
+   it opens, so by the second card it is always here and the panel draws its
+   description, shop links and sources in the same frame as everything else. */
+let detailsCache: Record<string, CardDetailData> | null = null
+
+function usePeekDetail(id: string | undefined): CardDetailData | undefined {
+  const [, setLoaded] = useState(detailsCache !== null)
+  useEffect(() => {
+    if (detailsCache) return
+    let live = true
+    void import('../lib/cardDetails').then((m) => {
+      detailsCache = m.cardDetails
+      if (live) setLoaded(true)
+    })
+    return () => {
+      live = false
+    }
+  }, [])
+  return id && detailsCache ? detailsCache[id] : undefined
+}
+
 function PeekPanel({
   card,
   onClose,
@@ -108,6 +133,7 @@ function PeekPanel({
   useEffect(() => {
     if (card) heading.current?.focus()
   }, [card])
+  const detail = usePeekDetail(card?.virtual ? undefined : card?.id)
 
   if (!card) return null
   const pop = popValue(card)
@@ -244,6 +270,52 @@ card.dex ? (
             </div>
           )}
         </dl>
+
+        {/* The rest of what a reader opens the entry for, in the room the
+            panel had left over: what is on the card, where to find one, and
+            where the claims come from. The full entry still has the notes,
+            the graded prices and the pager. */}
+        {detail?.description && (
+          <section className="peek-section">
+            <h3 className="field-label">The card</h3>
+            {detail.description.split('\n\n').map((para, i) => (
+              <p key={i} className="peek-prose">
+                {para}
+              </p>
+            ))}
+          </section>
+        )}
+
+        {card.image && !card.virtual && (
+          <section className="peek-section">
+            <h3 className="field-label">Find one</h3>
+            <p className="buy-row">
+              <a className="buy-link" href={EBAY_SEARCH(buyQuery(card))} target="_blank" rel="noreferrer nofollow">
+                Search eBay
+              </a>
+              {isJapaneseIssue(card) && (
+                <a className="buy-link" href={MERCARI_SEARCH(buyQuery(card))} target="_blank" rel="noreferrer nofollow">
+                  Search Mercari Japan
+                </a>
+              )}
+            </p>
+          </section>
+        )}
+
+        {detail?.sources && detail.sources.length > 0 && (
+          <section className="peek-section">
+            <h3 className="field-label">Sources</h3>
+            <ul className="source-list">
+              {detail.sources.map((source) => (
+                <li key={source.url}>
+                  <a href={source.url} target="_blank" rel="noreferrer">
+                    {source.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
 
       <footer className="peek-foot">
