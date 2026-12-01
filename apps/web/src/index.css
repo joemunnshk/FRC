@@ -5269,3 +5269,52 @@ html.has-peek body {
     margin-top: 0;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   The "i" on touch screens
+
+   The phone used to drop the "i" and print the current list's definition as
+   a line under the pills. Now it has the "i" as a desktop does, and a tap on
+   it opens the same drawn tooltip, at once (no hover delay), until the next
+   tap or scroll. The rest of the pill still switches list.
+   --------------------------------------------------------------------------- */
+
+.tab-info-hit {
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (hover: none) {
+  .tab-tip {
+    display: block;
+    max-width: min(17rem, calc(100vw - 2.5rem));
+  }
+
+  .tab-tip.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition:
+      opacity 140ms ease,
+      transform 140ms ease,
+      visibility 0s linear 0s;
+  }
+
+  /* Pills in the right-hand column open their definition leftward, so it
+     stays on screen. */
+  .toolbar .tabs > .tab:nth-child(even) .tab-tip {
+    left: auto;
+    right: 0;
+  }
+
+  .tab-info {
+    display: block;
+    opacity: 0.7;
+  }
+
+  /* A 13px icon with a thumb-sized target around it, taking no extra room. */
+  .tab-info-hit {
+    padding: 0.7rem;
+    margin: -0.7rem -0.7rem -0.7rem -0.55rem;
+  }
+}

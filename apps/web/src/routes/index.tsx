@@ -701,6 +701,22 @@ export function HomePage() {
      to zero. */
   const toolbarRef = useRef<HTMLDivElement>(null)
   const toolbarAnchor = useRef<HTMLDivElement>(null)
+  /* The list definition opened by a tap on a pill's "i" (touch screens). */
+  const [tipOpen, setTipOpen] = useState<Tab | null>(null)
+  useEffect(() => {
+    if (!tipOpen) return
+    // Any other tap, or a scroll, puts it away.
+    const close = (e: Event) => {
+      if (e.type === 'pointerdown' && (e.target as Element).closest?.('.tab-info-hit')) return
+      setTipOpen(null)
+    }
+    document.addEventListener('pointerdown', close)
+    window.addEventListener('scroll', close, { passive: true })
+    return () => {
+      document.removeEventListener('pointerdown', close)
+      window.removeEventListener('scroll', close)
+    }
+  }, [tipOpen])
   useEffect(() => {
     const el = toolbarRef.current
     if (!el || typeof ResizeObserver === 'undefined') return
@@ -1118,9 +1134,26 @@ export function HomePage() {
                  description. */
               aria-describedby={`tab-blurb-${c}`}
               className={`tab${tab === c ? ' active' : ''}`}
-              onClick={() => switchTab(c)}
+              onClick={(e) => {
+                /* A touch screen has no hover, so there the "i" is its own
+                   target: a tap on it opens the definition and leaves the
+                   list alone. Anywhere else on the pill switches list. */
+                if (
+                  (e.target as Element).closest('.tab-info-hit') &&
+                  window.matchMedia('(hover: none)').matches
+                ) {
+                  setTipOpen((open) => (open === c ? null : c))
+                  return
+                }
+                setTipOpen(null)
+                switchTab(c)
+              }}
             >
-              <span id={`tab-blurb-${c}`} className="tab-tip" role="tooltip">
+              <span
+                id={`tab-blurb-${c}`}
+                className={`tab-tip${tipOpen === c ? ' is-open' : ''}`}
+                role="tooltip"
+              >
                 {TAB_BLURBS[c]}
               </span>
               <span className="tab-label-full">{TAB_LABELS[c]}</span>
@@ -1129,18 +1162,17 @@ export function HomePage() {
               {/* Says there is something to hover for. Drawn, not a letter
                   in a font, so it sits on the same stroke as the other
                   icons in the bar. */}
-              <svg className="tab-info" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
-                <circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" strokeWidth="1.3" />
-                <path d="M8 7.2v4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-                <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
-              </svg>
+              <span className="tab-info-hit">
+                <svg className="tab-info" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+                  <circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" strokeWidth="1.3" />
+                  <path d="M8 7.2v4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                  <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
+                </svg>
+              </span>
             </button>
           ))}
         </div>
 
-        {/* A phone cannot hover, so the tooltips never show there. The list
-            you are on is defined in one line instead. */}
-        <p className="tab-caption">{TAB_BLURBS[tab]}</p>
         <div className="tabs-row-end">
         {/* The filter count on wide windows: in the free run of the list
             row, left of Random, taking no space in the flow. The controls
