@@ -43,6 +43,7 @@ import {
 import { useEasterEggs, type Egg } from '../lib/eggs'
 import { CardDetail } from '../components/CardDetail'
 import { Hero } from '../components/Hero'
+import { retryImage } from '../lib/retryImage'
 import type { CardDetail as CardDetailData, FullCard } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
@@ -189,6 +190,7 @@ function PeekPanel({
           <img
             className="peek-art"
             src={thumbSrc(card.image)}
+                    onError={retryImage}
             alt={card.character}
             width={480}
             height={672}
@@ -1712,6 +1714,7 @@ export function HomePage() {
                         the JPEG; the extension is swapped here rather than
                         stored twice. */
                       src={thumbSrc(card.image)}
+                    onError={retryImage}
                     alt={card.character}
                     /* Every thumbnail is generated at 480x672 by
                        scripts/images/reprocess.sh, so the ratio is known and

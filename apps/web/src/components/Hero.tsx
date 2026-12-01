@@ -1,6 +1,7 @@
 import { Link } from '@tanstack/react-router'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { cards } from '../lib/cards'
+import { retryImage } from '../lib/retryImage'
 
 /**
  * The front page's introduction, told through six of its most famous entries.
@@ -146,6 +147,7 @@ export function Hero() {
             }}
             className={i === at ? 'is-on' : undefined}
             src={`${base}cards/${s.card.image}`}
+            onError={retryImage}
             alt=""
             width={800}
             height={1120}

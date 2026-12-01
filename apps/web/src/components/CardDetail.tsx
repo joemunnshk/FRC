@@ -19,6 +19,7 @@ import type { CardDetail as CardDetailData } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { getUniverse } from '../lib/universes'
+import { retryImage } from '../lib/retryImage'
 
 export interface CardDetailProps {
   /**
@@ -426,6 +427,7 @@ function CardPhotos({ card }: { card: Card }) {
            shape it was shot at and is letterboxed into the same frame by
            object-fit, so the box never changes size between pictures. */
         src={`${import.meta.env.BASE_URL}cards/${photo.file}`}
+        onError={retryImage}
         alt={show === 0 ? card.character : `${card.character} — ${photo.caption}`}
         width={800}
         height={1120}
