@@ -17,7 +17,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 const here = dirname(fileURLToPath(import.meta.url))
 const root = join(here, '..')
 const dist = join(root, 'dist')
-const SITE = 'https://joemunnshk.github.io/FRC'
+const SITE = 'https://fictionalrookiecards.com'
 
 // The collection is stored in two files so the gallery does not have to
 // download a card page's worth of prose for all 328 of them. Here they go
@@ -30,7 +30,7 @@ const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8')
   ...details[c.id],
 }))
 /** The site's base path, as vite.config.ts sets it. */
-const BASE = '/FRC'
+const BASE = ''
 
 const shell = readFileSync(join(dist, 'index.html'), 'utf8')
 /* The renderer is a browser build (see vite.ssg.config.ts), so it expects a
@@ -59,7 +59,7 @@ const { render } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.
  * The rendered app, in the shell, with the page's own head.
  *
  * The URL passed in is the site-relative one. The router is built with
- * basepath '/FRC/', so the memory history it reads has to carry that prefix
+ * basepath from vite.config.ts, so the memory history it reads has to carry it
  * or nothing matches and the render comes back as an empty string with no
  * error of any kind.
  */

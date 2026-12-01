@@ -1,4 +1,4 @@
-name: Deploy web to GitHub Pages
+name: Forward the old GitHub Pages address to fictionalrookiecards.com
 
 on:
   push:
@@ -22,14 +22,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: npm ci
-      - run: npm run build --workspace=apps/web
+      # The site itself is built and served by Cloudflare Pages from this
+      # repository. GitHub Pages now only serves a forwarder, so old links
+      # to joemunnshk.github.io/FRC/... land on the same page on the domain.
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: apps/web/dist
+          path: apps/web/redirect
 
   deploy:
     needs: build
