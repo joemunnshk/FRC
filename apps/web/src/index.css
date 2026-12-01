@@ -5360,3 +5360,92 @@ html.has-peek body {
 .peek-body {
   padding-bottom: 1.25rem;
 }
+
+/* ---------------------------------------------------------------------------
+   Price by grade
+
+   The list quotes one figure, the median ungraded sale. Opened, the card
+   shows it again as the first row, a size up, then each grade from the top
+   with a dotted rule carrying the eye to the money, and the sale count each
+   figure rests on. The spread behind the ungraded median is one quiet line
+   underneath.
+   --------------------------------------------------------------------------- */
+
+.price-ladder {
+  margin: 0 0 1rem;
+}
+
+.price-ladder dl {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.pl-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+}
+
+.pl-row::before {
+  content: '';
+  order: 1;
+  flex: 1;
+  border-bottom: 1px dotted var(--border);
+  transform: translateY(-0.25rem);
+}
+
+.pl-row dt {
+  color: var(--ink-soft);
+  flex: none;
+}
+
+.pl-row dd {
+  order: 2;
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pl-price {
+  color: var(--value);
+}
+
+.pl-raw {
+  font-size: 1rem;
+}
+
+.pl-raw .pl-price {
+  font-size: 1.35rem;
+}
+
+.pl-n {
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.pl-spread {
+  margin: 0.5rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-faint);
+}
+
+.peek-section .price-ladder {
+  margin-bottom: 0;
+}
+
+.peek-section .pl-row {
+  font-size: 0.78rem;
+}
+
+.peek-section .pl-raw .pl-price {
+  font-size: 1.1rem;
+}

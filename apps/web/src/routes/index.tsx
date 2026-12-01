@@ -43,6 +43,7 @@ import {
 import { useEasterEggs, type Egg } from '../lib/eggs'
 import { CardDetail } from '../components/CardDetail'
 import { Hero } from '../components/Hero'
+import { PriceLadder } from '../components/PriceLadder'
 import { retryImage } from '../lib/retryImage'
 import type { CardDetail as CardDetailData, FullCard } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
@@ -277,6 +278,13 @@ card.dex ? (
             panel had left over: what is on the card, where to find one, and
             where the claims come from. The full entry still has the notes,
             the graded prices and the pager. */}
+        {!card.virtual && (card.rawMedian || (detail?.gradedPrices?.length ?? 0) > 0) && (
+          <section className="peek-section">
+            <h3 className="field-label">Price by grade</h3>
+            <PriceLadder card={card} graded={detail?.gradedPrices} />
+          </section>
+        )}
+
         {detail?.description && (
           <section className="peek-section">
             <h3 className="field-label">The card</h3>

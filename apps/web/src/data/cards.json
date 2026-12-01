@@ -39,6 +39,8 @@
     "year": 1989,
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #10 ‘T.M.N.T.’ — PSA 8",
     "rawPriceUsd": "$4 – $15",
+    "rawMedian": "$6",
+    "rawSales": 8,
     "priceBasis": "raw",
     "image": "tmnt-1989-topps-psa.jpg",
     "extraImages": [
@@ -80,6 +82,8 @@
     "year": 1998,
     "setInfo": "Bandai 1st Generation, released September 1998 (Japan) — 42 cards, Blue-Eyes White Dragon #9",
     "rawPriceUsd": "$30 – $75",
+    "rawMedian": "$50",
+    "rawSales": 13,
     "priceBasis": "raw",
     "image": "yugioh-bandai-1998-psa.jpg",
     "extraImages": [
@@ -126,6 +130,8 @@
     "year": 1981,
     "setInfo": "Amada / Nintendo Donkey Kong “Jumpman” menko, rectangular (Japan, 1981), unnumbered — © 1981 Nintendo Co., Ltd. printed on the front — CGC 8.5",
     "rawPriceUsd": "$65 – $100",
+    "rawMedian": "$75",
+    "rawSales": 14,
     "priceBasis": "raw",
     "image": "dk-jumpman-menko-1981-cgc.jpg",
     "extraImages": [
@@ -150,6 +156,8 @@
     "year": 2003,
     "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-001 ‘SpongeBob’ (Aquatic Amigos), First Edition",
     "rawPriceUsd": "$190 – $375",
+    "rawMedian": "$280",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "spongebob-2003-upper-deck-psa.jpg",
     "extraImages": [
@@ -194,6 +202,7 @@
     "character": "Sandy Cheeks",
     "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-002 — Aquatic Amigos, First Edition",
     "rawPriceUsd": "$20",
+    "rawMedian": "$20",
     "priceBasis": "raw",
     "image": "sandy-2003-upperdeck.jpg",
     "note": "",
@@ -223,6 +232,7 @@
     "character": "Gary the Snail",
     "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-003 — Aquatic Amigos, First Edition",
     "rawPriceUsd": "$20",
+    "rawMedian": "$20",
     "priceBasis": "raw",
     "image": "gary-2003-upperdeck.jpg",
     "note": "",
@@ -290,6 +300,8 @@
     "character": "Squidward Tentacles",
     "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-005 — Aquatic Amigos, First Edition",
     "rawPriceUsd": "$18 – $30",
+    "rawMedian": "$24",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "squidward-2003-upperdeck.jpg",
     "note": "",
@@ -321,6 +333,8 @@
     "character": "Plankton",
     "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-006 — Aquatic Amigos, First Edition",
     "rawPriceUsd": "$18 – $20",
+    "rawMedian": "$20",
+    "rawSales": 4,
     "priceBasis": "raw",
     "image": "plankton-2003-upperdeck.jpg",
     "note": "",
@@ -371,6 +385,8 @@
     "year": 1931,
     "setInfo": "W.D. & H.O. Wills ‘Cinema Stars’ 3rd Series #24 — ‘Walt Disney & “Mickey Mouse”’ (Britain) — PSA 7",
     "rawPriceUsd": "$225 – $1,399",
+    "rawMedian": "$285",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "mickey-wills-1931.jpg",
     "noCardReason": "",
@@ -395,6 +411,8 @@
     "year": 1965,
     "setInfo": "1965 Pepys Series by Castell Brothers Ltd., London — \"Winnie the Pooh\", 44 cards, card #1 \"Winnie the Pooh\"",
     "rawPriceUsd": "$35 – $90",
+    "rawMedian": "$56",
+    "rawMedianFromRange": true,
     "priceBasis": "set",
     "image": "pooh.jpg",
     "noCardReason": "",
@@ -413,6 +431,8 @@
     "year": 1977,
     "setInfo": "Topps Star Wars Series 1 (Blue Border), #1 of 66",
     "rawPriceUsd": "$150 – $200",
+    "rawMedian": "$190",
+    "rawSales": 9,
     "priceBasis": "raw",
     "image": "star-wars-1977-topps-psa.jpg",
     "extraImages": [
@@ -455,6 +475,8 @@
     "year": 1938,
     "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs trade cards (France) — shown: N° 60, asleep in the dwarfs’ beds",
     "rawPriceUsd": "$6 – $20",
+    "rawMedian": "$11",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "disneyprincess.jpg",
     "noCardReason": "",
@@ -491,6 +513,8 @@
     "year": 1990,
     "setInfo": "Mattel Barbie Series 1 / Deluxe First Edition Portfolio (No. 5533), 300 cards",
     "rawPriceUsd": "$25 – $120",
+    "rawMedian": "$55",
+    "rawMedianFromRange": true,
     "priceBasis": "set",
     "image": "barbie.jpg",
     "noCardReason": "",
@@ -509,6 +533,9 @@
     "year": 1966,
     "setInfo": "Donruss Marvel Super Heroes #12 — Iron Man run, cards 12–22",
     "rawPriceUsd": "$170 – $400",
+    "rawMedian": "$260",
+    "rawSales": 37,
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "mcu-1966-donruss-ironman-psa.jpg",
     "extraImages": [
@@ -555,6 +582,7 @@
     "year": 2001,
     "setInfo": "Wizards of the Coast Harry Potter TCG Base Set, #8/116 (Holo)",
     "rawPriceUsd": "$300",
+    "rawMedian": "$300",
     "priceBasis": "raw",
     "image": "harry-potter-2001-wotc-psa.jpg",
     "extraImages": [
@@ -597,6 +625,8 @@
     "year": 1976,
     "setInfo": "Sanrio Hello Kitty playing card deck (Japan, © 1976) — a playing deck, so the cards carry suits and ranks rather than a collector number",
     "rawPriceUsd": "$30 – $250",
+    "rawMedian": "$87",
+    "rawMedianFromRange": true,
     "priceBasis": "set",
     "image": "hellokitty.jpg",
     "noCardReason": "",
@@ -615,6 +645,8 @@
     "year": 2021,
     "setInfo": "Upper Deck Call of Duty League, first full trading card release — card number unestablished",
     "rawPriceUsd": "$1 – $7",
+    "rawMedian": "$3",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "callofduty.jpg",
     "noCardReason": "",
@@ -632,6 +664,8 @@
     "year": 1966,
     "setInfo": "Topps Batman \"Black Bat\" #1 \"The Batman\" — 55 cards, art by Norman Saunders",
     "rawPriceUsd": "$220 – $475",
+    "rawMedian": "$375",
+    "rawSales": 11,
     "priceBasis": "raw",
     "image": "batman-1966-topps-psa.jpg",
     "extraImages": [
@@ -673,6 +707,8 @@
     "year": 1966,
     "setInfo": "Donruss Marvel Super Heroes #34 (of 66)",
     "rawPriceUsd": "$1,500 – $3,350",
+    "rawMedian": "$2,500",
+    "rawSales": 25,
     "priceBasis": "raw",
     "image": "spiderman-1966-donruss-psa.jpg",
     "extraImages": [
@@ -715,6 +751,8 @@
     "year": 1985,
     "setInfo": "Hasbro / Milton Bradley Transformers Action Cards #1 ‘Optimus Prime’, 192 cards",
     "rawPriceUsd": "$100 – $210",
+    "rawMedian": "$145",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "transformers.jpg",
     "noCardReason": "",
@@ -733,6 +771,8 @@
     "year": 2002,
     "setInfo": "Bandai Naruto Card Game vol. 1 (巻ノ壱), released 13 December 2002 (Japan) — card 忍-1 / Ninja-1",
     "rawPriceUsd": "$100 – $300",
+    "rawMedian": "$175",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "naruto.jpg",
     "noCardReason": "",
@@ -769,6 +809,8 @@
     "year": 2023,
     "setInfo": "Topps Chrome Disney 100 #95 ‘Lightning McQueen’ (13 December 2023)",
     "rawPriceUsd": "$15 – $90",
+    "rawMedian": "$20",
+    "rawSales": 34,
     "priceBasis": "raw",
     "image": "cars-2025-topps-chrome-psa.jpg",
     "extraImages": [
@@ -848,6 +890,7 @@
     "character": "Speedy Gonzales",
     "setInfo": "Primrose Confectionery Bugs Bunny #2 'A Sharp Plectrum' (UK, 1964, 50 cards, Series B.B.1.)",
     "rawPriceUsd": "$42",
+    "rawMedian": "$42",
     "priceBasis": "raw",
     "image": "speedy-1964-primrose.jpg",
     "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date.",
@@ -906,6 +949,7 @@
     "character": "Yosemite Sam",
     "setInfo": "Primrose Confectionery Bugs Bunny #17 'Sam Cleans His Gun' (UK, 1964, 50 cards, Series B.B.1.)",
     "rawPriceUsd": "$28",
+    "rawMedian": "$28",
     "priceBasis": "raw",
     "image": "yosemitesam-1964-primrose.jpg",
     "note": "Sellers advertise #19 and #24 as the Yosemite Sam rookie, and one lists #24 as 'Yosemite Sam RC'. #17 is earlier and he is alone on it. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date.",
@@ -936,6 +980,7 @@
     "character": "Foghorn Leghorn",
     "setInfo": "Primrose Confectionery Bugs Bunny #8 'Time For Some Sleep' (UK, 1964, 50 cards, Series B.B.1.)",
     "rawPriceUsd": "$9.45",
+    "rawMedian": "$9",
     "priceBasis": "raw",
     "image": "foghorn-1964-primrose.jpg",
     "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date.",
@@ -966,6 +1011,7 @@
     "character": "Pepé Le Pew",
     "setInfo": "Primrose Confectionery Bugs Bunny #31 'Morning Exercise' (UK, 1964, 50 cards, Series B.B.1.)",
     "rawPriceUsd": "$28",
+    "rawMedian": "$28",
     "priceBasis": "raw",
     "image": "pepe-le-pew-1964-primrose-psa.jpg",
     "extraImages": [
@@ -996,6 +1042,8 @@
     "year": 1995,
     "setInfo": "SkyBox Toy Story #1, 90-card base set — shown: #31 ‘Woody’, PSA 9",
     "rawPriceUsd": "$15 – $60",
+    "rawMedian": "$30",
+    "rawMedianFromRange": true,
     "priceBasis": "set",
     "image": "toy-story-1995-skybox-psa.jpg",
     "extraImages": [
@@ -1051,6 +1099,7 @@
     "year": 2011,
     "setInfo": "Panini Dora the Explorer album stickers (Nickelodeon licensed) — sticker number unestablished",
     "rawPriceUsd": "Under $1",
+    "rawMedian": "$1",
     "priceBasis": "raw",
     "image": "dora.jpg",
     "noCardReason": "",
@@ -1069,6 +1118,8 @@
     "year": 1980,
     "setInfo": "Fleer Pac-Man sticker #1 ‘Waka! Waka! Waka!’ — the no-eyes first printing",
     "rawPriceUsd": "$130 – $425",
+    "rawMedian": "$220",
+    "rawSales": 32,
     "priceBasis": "raw",
     "image": "pacman.jpg",
     "noCardReason": "",
@@ -1087,6 +1138,7 @@
     "year": 2016,
     "setInfo": "Panini Paw Patrol album stickers — sticker #1 (Spin Master / Nickelodeon)",
     "rawPriceUsd": "Under $1",
+    "rawMedian": "$1",
     "priceBasis": "raw",
     "image": "pawpatrol.jpg",
     "noCardReason": "",
@@ -1104,6 +1156,8 @@
     "year": 1991,
     "setInfo": "Tuff Stuff Peanuts preview set, 33 cards (1991) — card number unestablished",
     "rawPriceUsd": "$10 – $40",
+    "rawMedian": "$20",
+    "rawMedianFromRange": true,
     "priceBasis": "set",
     "image": "peanuts.jpg",
     "noCardReason": "",
@@ -1121,6 +1175,8 @@
     "year": 1966,
     "setInfo": "Donruss Marvel Super Heroes — no dedicated Avengers set; shown: #1 'I Love These Class Parties!'",
     "rawPriceUsd": "$120 – $400",
+    "rawMedian": "$210",
+    "rawSales": 28,
     "priceBasis": "raw",
     "image": "avengers-1966-donruss-psa.jpg",
     "extraImages": [
@@ -1180,6 +1236,8 @@
     "year": 1978,
     "setInfo": "Amada Space Invaders mini menko, 'Mini Menko Pull Pack' (Japan) — menko carry no card numbers",
     "rawPriceUsd": "$49 – $135",
+    "rawMedian": "$90",
+    "rawSales": 4,
     "priceBasis": "set",
     "image": "space-invaders-1978-amada.jpg",
     "noCardReason": "",
@@ -1197,6 +1255,8 @@
     "year": 2006,
     "setInfo": "Upper Deck World of Warcraft TCG: Heroes of Azeroth 267/361 ‘Warchief Thrall’ (Epic), 361 cards",
     "rawPriceUsd": "$3 – $10",
+    "rawMedian": "$5",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "warcraft-2006-upper-deck-cgc.jpg",
     "extraImages": [
@@ -1238,6 +1298,8 @@
     "year": 1967,
     "setInfo": "Leaf Star Trek, 72 cards — recalled over licensing, distributed only in Ohio and Illinois — card number unestablished for the copy shown",
     "rawPriceUsd": "$10 – $25",
+    "rawMedian": "$16",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "startrek.jpg",
     "noCardReason": "",
@@ -1255,6 +1317,8 @@
     "year": 1988,
     "setInfo": "Bandai Dragon Ball Carddass Set 1 (November 1988) No. 1 孫悟空 — prism",
     "rawPriceUsd": "$190 – $930",
+    "rawMedian": "$420",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "dragonball.jpg",
     "noCardReason": "",
@@ -1290,6 +1354,8 @@
     "year": 1992,
     "setInfo": "Bandai Street Fighter II Carddass (Japan), #27 Chun-Li vs Chun-Li prism",
     "rawPriceUsd": "$11 – $60",
+    "rawMedian": "$26",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "streetfighter.jpg",
     "noCardReason": "",
@@ -1308,6 +1374,8 @@
     "year": 2020,
     "setInfo": "Bandai 鬼滅の刃ウエハース series 1, released 24 February 2020 (Japan) — 26 cards; Tanjiro & Nezuko visual card — card number unestablished",
     "rawPriceUsd": "$1 – $9",
+    "rawMedian": "$3",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "demonslayer.jpg",
     "noCardReason": "",
@@ -1326,6 +1394,8 @@
     "year": 1993,
     "setInfo": "Topps Jurassic Park #16, 88-card base set",
     "rawPriceUsd": "$20 – $60",
+    "rawMedian": "$35",
+    "rawMedianFromRange": true,
     "priceBasis": "set",
     "image": "jurassic-park-1993-topps-psa.jpg",
     "extraImages": [
@@ -1415,6 +1485,7 @@
     "year": 1964,
     "setInfo": "Somportex James Bond Film Scenes #1 'Sean Connery as James Bond 007 in Goldfinger' (UK, 1964, 60 cards)",
     "rawPriceUsd": "$200",
+    "rawMedian": "$200",
     "priceBasis": "raw",
     "image": "james-bond-1965-philadelphia-psa.jpg",
     "extraImages": [
@@ -1453,6 +1524,8 @@
     "year": 2012,
     "setInfo": "E-Max / Rovio Angry Birds TCG #001 Red",
     "rawPriceUsd": "$1.50",
+    "rawMedian": "$2",
+    "rawSales": 1,
     "priceBasis": "raw",
     "image": "angrybirds.jpg",
     "noCardReason": "",
@@ -1489,6 +1562,8 @@
     "year": 2019,
     "setInfo": "Panini Fortnite Series 1 #235 ‘Skull Trooper’ (base) — shown: the Crystal Shard parallel of #235",
     "rawPriceUsd": "$35 – $210",
+    "rawMedian": "$120",
+    "rawSales": 16,
     "priceBasis": "raw",
     "image": "fortnite.jpg",
     "noCardReason": "",
@@ -1506,6 +1581,8 @@
     "year": 1975,
     "setInfo": "Himitsu Sentai Gorenger menko cards (Japan, mid-1970s) — menko are unnumbered",
     "rawPriceUsd": "$10 – $150",
+    "rawMedian": "$39",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "powerrangers.jpg",
     "noCardReason": "",
@@ -1523,6 +1600,8 @@
     "year": 1995,
     "setInfo": "Iron Crown Middle-earth CCG: The Wizards — Limited release, December 1995 — MECCG prints no collector numbers; its cards are identified by name",
     "rawPriceUsd": "$2 – $6",
+    "rawMedian": "$3",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "middleearth.jpg",
     "noCardReason": "",
@@ -1584,6 +1663,7 @@
     "year": 1940,
     "setInfo": "Gum, Inc. Superman (R145) #1 — the set's first card, 72 cards",
     "rawPriceUsd": "$1,500",
+    "rawMedian": "$1,500",
     "priceBasis": "raw",
     "image": "superman-1940-gum-inc-psa.jpg",
     "extraImages": [
@@ -1628,6 +1708,7 @@
     "year": 2019,
     "setInfo": "Cryptozoic CZX Super Heroes & Super-Villains #25 ‘Superman Stands Trial’",
     "rawPriceUsd": "$10",
+    "rawMedian": "$10",
     "priceBasis": "raw",
     "image": "dceu.jpg",
     "noCardReason": "",
@@ -1652,6 +1733,7 @@
     "year": 1993,
     "setInfo": "Limited Edition Alpha, 295 cards — Alpha prints no collector numbers; its cards are identified by name",
     "rawPriceUsd": "About $47,000",
+    "rawMedian": "$47,000",
     "priceBasis": "raw",
     "image": "magic-1993-alpha-psa.jpg",
     "extraImages": [
@@ -1675,6 +1757,8 @@
     "year": 2022,
     "setInfo": "Bandai One Piece Card Game OP-01 Romance Dawn #OP01-001 ロロノア・ゾロ Leader (Japan, 22 July 2022)",
     "rawPriceUsd": "$4 – $11",
+    "rawMedian": "$6",
+    "rawSales": 34,
     "priceBasis": "raw",
     "image": "onepiece-op01-001.jpg",
     "note": "The photograph is the Japanese base card, which is the first printing. PSA catalogues the Japanese and English Romance Dawn sets separately, and the population read for this set so far is the English one, so no population figure is shown here yet.",
@@ -1693,6 +1777,7 @@
     "year": 2023,
     "setInfo": "Ravensburger Disney Lorcana: The First Chapter #1/204 ‘Ariel, On Human Legs’ (2023)",
     "rawPriceUsd": "$1",
+    "rawMedian": "$1",
     "priceBasis": "raw",
     "image": "lorcana-tfc-001.jpg",
     "note": "Lorcana ran promotional cards around its 2023 launch, and a promo handed out before the set went on sale would be the earlier card. None has been dated earlier than The First Chapter here, so #1 of the set stands."
@@ -1710,6 +1795,8 @@
     "year": 1999,
     "setInfo": "Bandai Digital Monster Card Game (Japan, June 1999) — shown: the 2000 English Digi-Battle Series 1 #BO-01, PSA 10",
     "rawPriceUsd": "$13 – $40",
+    "rawMedian": "$23",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "digimon-1999-bandai-psa.jpg",
     "extraImages": [
@@ -1733,6 +1820,8 @@
     "year": 1995,
     "setInfo": "Decipher Star Wars Customizable Card Game, Premiere set — the Premiere set prints no collector numbers; its cards are identified by name",
     "rawPriceUsd": "$20 – $40",
+    "rawMedian": "$28",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "star-wars-ccg-1995-decipher-psa.jpg",
     "extraImages": [
@@ -1756,6 +1845,8 @@
     "year": 2019,
     "setInfo": "Legend Story Studios Welcome to Rathe (Alpha) — WTR041 Cold Foil",
     "rawPriceUsd": "$7 – $9",
+    "rawMedian": "$8",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "fleshandblood.jpg",
     "note": ""
@@ -1773,6 +1864,8 @@
     "year": 2025,
     "setInfo": "Bandai Gundam Card Game GD01 Newtype Rising — GD01-001 RX-78-2",
     "rawPriceUsd": "$18 – $375",
+    "rawMedian": "$30",
+    "rawSales": 15,
     "priceBasis": "raw",
     "image": "gundam.jpg",
     "note": ""
@@ -1790,6 +1883,8 @@
     "year": 2025,
     "setInfo": "Riot Games / UVS Games — Riftbound: Origins #OGN-001/298 灼焰飞龙 ‘Blazing Scorcher’ (Simplified Chinese, China, 1 August 2025)",
     "rawPriceUsd": "$1 – $2",
+    "rawMedian": "$1",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "riftbound-ogn-001.jpg",
     "note": "The Chinese printing is the first, which is why it is the card shown. PSA has no population report for the Chinese set.",
@@ -1808,6 +1903,8 @@
     "year": 2025,
     "setInfo": "Riot Games / UVS Games — Riftbound: Origins #OGN-034/298 Tryndamere (2025)",
     "rawPriceUsd": "$2.50 – $25",
+    "rawMedian": "$5",
+    "rawSales": 8,
     "priceBasis": "raw",
     "image": "riftbound.jpg",
     "note": "",
@@ -1826,6 +1923,8 @@
     "year": 2025,
     "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x The Last of Us Part I #SLD 2197 ‘Ellie, Brick Master’ (2025)",
     "rawPriceUsd": "$2 – $5",
+    "rawMedian": "$3",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "tlou-ellie-sld2197.jpg",
     "note": "Dark Horse issued an American Dreams promo trading card in 2013, which would be earlier. No copy of it could be found for sale at any price, and the 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters. Recorded in TLOU-UNCHARTED-CARDS.md rather than indexed on a guess.",
@@ -1844,6 +1943,8 @@
     "year": 2025,
     "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x The Last of Us Part I #SLD 2198 ‘Joel, Resolute Survivor’ (2025)",
     "rawPriceUsd": "$3 – $4.50",
+    "rawMedian": "$4",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "tlou-joel-sld2198.jpg",
     "note": "Dark Horse issued an American Dreams promo trading card in 2013, which would be earlier. No copy of it could be found for sale at any price, and the 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters. Recorded in TLOU-UNCHARTED-CARDS.md rather than indexed on a guess.",
@@ -1862,6 +1963,8 @@
     "year": 2025,
     "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x The Last of Us Part II #SLD 2202 ‘Abby, Merciless Soldier’ (2025)",
     "rawPriceUsd": "$2 – $2.80",
+    "rawMedian": "$2",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "tlou-abby-sld2202.jpg",
     "note": "Dark Horse issued an American Dreams promo trading card in 2013, which would be earlier. No copy of it could be found for sale at any price, and the 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters. Recorded in TLOU-UNCHARTED-CARDS.md rather than indexed on a guess.",
@@ -1880,6 +1983,8 @@
     "year": 2001,
     "setInfo": "Decipher The Lord of the Rings TCG: The Fellowship of the Ring #1R1 ‘The One Ring, Isildur’s Bane’ (2001)",
     "rawPriceUsd": "$15 – $22",
+    "rawMedian": "$18",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "lotr-1r1.jpg",
     "note": "Aragorn used to hold this slot at 1R89. His own first card is Iron Crown’s 1995 Middle-earth CCG, which has its own entry here, so moving this one to the set’s first card costs the collection nothing.",
@@ -1898,6 +2003,8 @@
     "year": 2002,
     "setInfo": "Wizards of the Coast / Takara DM-01 Base Set (Japan) — 8/110 ボルシャック・ドラゴン, 110 cards",
     "rawPriceUsd": "$10 – $30",
+    "rawMedian": "$20",
+    "rawSales": 10,
     "priceBasis": "raw",
     "image": "duelmasters.jpg",
     "note": "Still unresolved: whether this is the right card for the tab. DM-01 numbers its cards, and where a set does that this collection shows its #1 — Lorcana’s Ariel, One Piece’s Zoro, Gundam’s RX-78-2. Bolshack Dragon is 8/110 and is here because it is the card the set is known by, which is the judgement this collection reserves for sets that print no numbers at all. What 1/110 is has not been established."
@@ -1915,6 +2022,8 @@
     "year": 2008,
     "setInfo": "Bushiroad Weiss Schwarz, launched March 2008 — first trial decks (Little Busters! / D.C. II) — trial deck cards run LB/W02-001 onward; which one this is was not established",
     "rawPriceUsd": "$4.50 – $35",
+    "rawMedian": "$20",
+    "rawSales": 4,
     "priceBasis": "raw",
     "image": "weissschwarz.jpg",
     "note": ""
@@ -1932,6 +2041,7 @@
     "year": 2011,
     "setInfo": "Bushiroad Cardfight!! Vanguard Trial Deck 1 #TD01/001 紅蓮の蝶 ブリジッド ‘Crimson Butterfly, Brigitte’ (Japan, 2011)",
     "rawPriceUsd": "$17",
+    "rawMedian": "$17",
     "priceBasis": "asking",
     "image": "vanguard-td01-001.jpg",
     "note": "The entry previously named Trial Deck 2, TD02/001 Dragonic Overlord, while showing a photograph of a different card again (BT01/S04 SP). Both are now replaced by the card the rule actually points at."
@@ -1949,6 +2059,8 @@
     "year": 2023,
     "setInfo": "Bandai Union Arena (24 March 2023) — Hunter x Hunter promo — the promo carries no number this collection could confirm",
     "rawPriceUsd": "$4 – $80",
+    "rawMedian": "$17",
+    "rawSales": 38,
     "priceBasis": "raw",
     "image": "unionarena.jpg",
     "note": ""
@@ -1966,6 +2078,8 @@
     "year": 2024,
     "setInfo": "Fantasy Flight Games Star Wars: Unlimited — Spark of Rebellion #001/252 ‘Director Krennic, Aspiring to Authority’ (2024)",
     "rawPriceUsd": "$1 – $1.60",
+    "rawMedian": "$1",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "swu-sor-001.jpg",
     "note": ""
@@ -1983,6 +2097,8 @@
     "year": 2023,
     "setInfo": "Curiosa — Alpha set (2023), Foil Unique — sold and catalogued by name rather than by number",
     "rawPriceUsd": "$8 – $17",
+    "rawMedian": "$15",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "sorcery.jpg",
     "note": ""
@@ -2000,6 +2116,8 @@
     "year": 1981,
     "setInfo": "Amada / Nintendo Donkey Kong “Jumpman” menko, rectangular (Japan, 1981), unnumbered — © 1981 Nintendo Co., Ltd. printed on the front — CGC 8.5",
     "rawPriceUsd": "$65 – $100",
+    "rawMedian": "$75",
+    "rawSales": 14,
     "priceBasis": "raw",
     "image": "dk-jumpman-menko-1981-cgc.jpg",
     "extraImages": [
@@ -2023,6 +2141,8 @@
     "year": 1989,
     "setInfo": "Topps Nintendo Game Pack #12 ‘Win with Link’",
     "rawPriceUsd": "$7 – $18",
+    "rawMedian": "$9",
+    "rawSales": 38,
     "priceBasis": "raw",
     "image": "link-1989-topps-nintendo-psa.jpg",
     "extraImages": [
@@ -2062,6 +2182,8 @@
     "year": 1991,
     "setInfo": "Bandai Carddass Super Mario World (Japan) — shown: card #11, 助っ人ヨッシーの登場だ!",
     "rawPriceUsd": "$70 – $160",
+    "rawMedian": "$105",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "yoshi.jpg",
     "note": ""
@@ -2113,6 +2235,8 @@
     "year": 1993,
     "setInfo": "Topps Sonic the Hedgehog sticker #1",
     "rawPriceUsd": "$25 – $100",
+    "rawMedian": "$60",
+    "rawSales": 5,
     "priceBasis": "raw",
     "image": "sonic.jpg",
     "note": ""
@@ -2130,6 +2254,8 @@
     "year": 1977,
     "setInfo": "Topps Star Wars Series 1 (Blue Border) #7 ‘The Villainous Darth Vader’, 66 cards",
     "rawPriceUsd": "$25 – $45",
+    "rawMedian": "$40",
+    "rawSales": 17,
     "priceBasis": "raw",
     "image": "darth-vader-1977-topps-psa.jpg",
     "extraImages": [
@@ -2171,6 +2297,8 @@
     "year": 1977,
     "setInfo": "Topps Star Wars Series 1 (Blue Border) #5 ‘Princess Leia Organa’, 66 cards",
     "rawPriceUsd": "$17 – $30",
+    "rawMedian": "$25",
+    "rawSales": 18,
     "priceBasis": "raw",
     "image": "princess-leia-1977-topps-psa.jpg",
     "extraImages": [
@@ -2212,6 +2340,8 @@
     "year": 1977,
     "setInfo": "Topps Star Wars Series 1 (Blue Border) #4 ‘Space Pirate Han Solo’, 66 cards",
     "rawPriceUsd": "$10 – $30",
+    "rawMedian": "$17",
+    "rawSales": 28,
     "priceBasis": "raw",
     "image": "han-solo-1977-topps-psa.jpg",
     "extraImages": [
@@ -2253,6 +2383,9 @@
     "year": 1966,
     "setInfo": "Donruss Marvel Super Heroes #45 — Hulk run, cards 45–55; shown: 'Write Your Own Caption', PSA 4",
     "rawPriceUsd": "$200 – $375",
+    "rawMedian": "$275",
+    "rawSales": 29,
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "hulk-1966-donruss-psa.jpg",
     "extraImages": [
@@ -2294,6 +2427,9 @@
     "year": 1966,
     "setInfo": "Donruss Marvel Super Heroes #56 — Thor run, cards 56–66; shown: 'She's Always Hiding The Soap!', PSA 3",
     "rawPriceUsd": "$130 – $290",
+    "rawMedian": "$195",
+    "rawSales": 36,
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "thor-1966-donruss-psa.jpg",
     "extraImages": [
@@ -2334,6 +2470,8 @@
     "year": 1966,
     "setInfo": "Topps Batman 'Black Bat' #2 'Robin – Boy Wonder' — 55 cards, art by Norman Saunders",
     "rawPriceUsd": "$35 – $100",
+    "rawMedian": "$75",
+    "rawSales": 20,
     "priceBasis": "raw",
     "image": "robin-1966-topps-psa.jpg",
     "extraImages": [
@@ -2375,6 +2513,8 @@
     "year": 1966,
     "setInfo": "Topps Batman 'Black Bat' #9 'Face of the Joker' — Joker cards #9, #10 and #13",
     "rawPriceUsd": "$50 – $130",
+    "rawMedian": "$85",
+    "rawSales": 33,
     "priceBasis": "raw",
     "image": "joker-1966-topps-psa.jpg",
     "extraImages": [
@@ -2416,6 +2556,8 @@
     "year": 1966,
     "setInfo": "Topps Batman 'Black Bat' #25 'The Cat Woman'",
     "rawPriceUsd": "$10 – $25",
+    "rawMedian": "$15",
+    "rawSales": 39,
     "priceBasis": "raw",
     "image": "catwoman-1966-topps-psa.jpg",
     "extraImages": [
@@ -2460,6 +2602,8 @@
     "year": 1966,
     "setInfo": "Topps Batman 'Black Bat' #36 'The Riddler' — Riddler cards #36, #37 and #45; shown in PSA 10",
     "rawPriceUsd": "$20 – $80",
+    "rawMedian": "$45",
+    "rawSales": 35,
     "priceBasis": "raw",
     "image": "riddler-1966-topps-psa.jpg",
     "extraImages": [
@@ -2505,6 +2649,8 @@
     "year": 1977,
     "setInfo": "Topps Star Wars Series 1 (Blue Border) #6 ‘Ben (Obi-Wan) Kenobi’, 66 cards",
     "rawPriceUsd": "$4 – $16",
+    "rawMedian": "$11",
+    "rawSales": 20,
     "priceBasis": "raw",
     "image": "obi-wan-1977-topps-psa.jpg",
     "extraImages": [
@@ -2546,6 +2692,9 @@
     "year": 1966,
     "setInfo": "Donruss Marvel Super Heroes #23 'But Halloween Is Next Week!' — Daredevil run, cards 23–33",
     "rawPriceUsd": "$70 – $180",
+    "rawMedian": "$110",
+    "rawSales": 32,
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "daredevil-1966-donruss-psa.jpg",
     "extraImages": [
@@ -2586,6 +2735,8 @@
     "year": 1990,
     "setInfo": "Topps The Simpsons sticker #1 'Bartman — Avenger of Evil'",
     "rawPriceUsd": "$115 – $200",
+    "rawMedian": "$140",
+    "rawSales": 52,
     "priceBasis": "raw",
     "image": "bart-simpson-1990-topps-psa.jpg",
     "extraImages": [
@@ -2609,6 +2760,8 @@
     "year": 1990,
     "setInfo": "Topps The Simpsons #5 'No More Television -- For All Eternity!'",
     "rawPriceUsd": "$11 – $20",
+    "rawMedian": "$15",
+    "rawSales": 38,
     "priceBasis": "raw",
     "image": "homer.jpg",
     "note": "",
@@ -2639,6 +2792,8 @@
     "year": 1967,
     "setInfo": "Leaf Star Trek #1 'No Time For Escape'",
     "rawPriceUsd": "$10 – $20",
+    "rawMedian": "$10",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "spock.jpg",
     "note": "",
@@ -2690,6 +2845,8 @@
     "year": 1966,
     "setInfo": "Topps Batman 'Black Bat' — Penguin on cards #16, #23 and #24; shown: #24 'Penguin Captured', PSA 7",
     "rawPriceUsd": "$6 – $12",
+    "rawMedian": "$9",
+    "rawSales": 25,
     "priceBasis": "raw",
     "image": "penguin.jpg",
     "note": "#16 ‘The Penguin’s Trap’ may not show the Penguin at all — one auction photograph shows Batman alone — in which case his first appearance is #19 ‘Fiery Encounter’.",
@@ -2724,6 +2881,7 @@
     "year": 1964,
     "setInfo": "Primrose Confectionery Bugs Bunny #9 'I'm Not Stock Size' (UK, 1964, 50 cards, Series B.B.1.)",
     "rawPriceUsd": "$70",
+    "rawMedian": "$70",
     "priceBasis": "raw",
     "image": "daffy-1964-primrose.jpg",
     "note": "The market calls #18 'Easy At This Range' his rookie and prices it as one. #9 is earlier and shows him alone. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date.",
@@ -2754,6 +2912,8 @@
     "year": 1984,
     "setInfo": "Leaf Marvel Super Heroes Secret Wars sticker #74 ‘Wolverine’",
     "rawPriceUsd": "$16 – $22",
+    "rawMedian": "$19",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "wolverine-1984-secret-wars-74.jpg",
     "note": ""
@@ -2771,6 +2931,8 @@
     "year": 1992,
     "setInfo": "SkyBox Garfield Premier Edition #1 — 100 base cards, plus tattoos and holograms",
     "rawPriceUsd": "$1 – $5",
+    "rawMedian": "$2",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "garfield.jpg",
     "note": ""
@@ -2788,6 +2950,8 @@
     "year": 1981,
     "setInfo": "Topps Raiders of the Lost Ark #2 'Indiana Jones — Freelance Adventurer', PSA 6",
     "rawPriceUsd": "$2 – $35",
+    "rawMedian": "$8",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "indiana-jones-1981-topps-psa.jpg",
     "extraImages": [
@@ -2811,6 +2975,8 @@
     "year": 1982,
     "setInfo": "Topps E.T. the Extra-Terrestrial #3 'Stranded!'",
     "rawPriceUsd": "$2 – $3",
+    "rawMedian": "$3",
+    "rawSales": 15,
     "priceBasis": "raw",
     "image": "et.jpg",
     "note": "#3 is the earliest base card confirmed to show E.T. himself. #1 and #2 could not be found to check, so one of them may show him first."
@@ -2828,6 +2994,8 @@
     "year": 1979,
     "setInfo": "Topps Alien #9 'Warrant Officer Ripley'",
     "rawPriceUsd": "$8 – $13",
+    "rawMedian": "$10",
+    "rawSales": 9,
     "priceBasis": "raw",
     "image": "ripley-1979-topps-psa.jpg",
     "extraImages": [
@@ -2851,6 +3019,8 @@
     "year": 1991,
     "setInfo": "Impel Terminator 2: Judgment Day #34 'Terminator' — 140 cards, PSA 7",
     "rawPriceUsd": "$1 – $6",
+    "rawMedian": "$2",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "terminator-1991-impel-psa.jpg",
     "extraImages": [
@@ -2874,6 +3044,8 @@
     "year": 1988,
     "setInfo": "Topps Fright Flicks #1 'Title Card - Freddy Kreuger'",
     "rawPriceUsd": "$9 – $15",
+    "rawMedian": "$10",
+    "rawSales": 14,
     "priceBasis": "raw",
     "image": "freddy.jpg",
     "note": ""
@@ -2891,6 +3063,8 @@
     "year": 1967,
     "setInfo": "Leaf Star Trek #2 'Attempted Mutiny'",
     "rawPriceUsd": "$55 – $120",
+    "rawMedian": "$85",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "kirk.jpg",
     "extraImages": [
@@ -2930,6 +3104,8 @@
     "year": 1990,
     "setInfo": "Topps RoboCop 2 — 88 cards and 11 stickers; shown: #15 'A Blow Against Evil'",
     "rawPriceUsd": "$1 – $4",
+    "rawMedian": "$2",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "robocop.jpg",
     "note": ""
@@ -2941,6 +3117,8 @@
     "year": 1979,
     "setInfo": "Topps Rocky II #1 ‘Meet \"Rocky\"’",
     "rawPriceUsd": "$90 – $140",
+    "rawMedian": "$100",
+    "rawSales": 37,
     "priceBasis": "raw",
     "image": "rocky.jpg",
     "noCardReason": "",
@@ -2958,6 +3136,8 @@
     "year": 1990,
     "setInfo": "Upper Deck Comic Ball #3 — Road Runner, one of the nine Looney Tunes All Stars cards",
     "rawPriceUsd": "$2 – $15",
+    "rawMedian": "$5",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "roadrunner.jpg",
     "noCardReason": "",
@@ -2975,6 +3155,8 @@
     "year": 1964,
     "setInfo": "Primrose Confectionery Bugs Bunny #47 'A Fast Getaway' (UK, 1964, 50 cards, Series B.B.1.)",
     "rawPriceUsd": "$30 – $42",
+    "rawMedian": "$36",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "wilee-1964-primrose.jpg",
     "noCardReason": "",
@@ -3035,6 +3217,7 @@
     "year": 1964,
     "setInfo": "Primrose Confectionery Bugs Bunny #32 'Wrong Colour, Cicero' (UK, 1964, 50 cards, Series B.B.1.)",
     "rawPriceUsd": "$2.60",
+    "rawMedian": "$3",
     "priceBasis": "raw",
     "image": "porky-1964-primrose.jpg",
     "noCardReason": "",
@@ -3095,6 +3278,8 @@
     "year": 1990,
     "setInfo": "Upper Deck Comic Ball #9 — Tasmanian Devil, one of the nine Looney Tunes All Stars cards",
     "rawPriceUsd": "$2 – $15",
+    "rawMedian": "$5",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "taz.jpg",
     "noCardReason": "",
@@ -3112,6 +3297,8 @@
     "year": 1990,
     "setInfo": "Topps The Simpsons #3 'I'm Lisa Simpson — I'm Above Domestic Cleaning!', PSA 6",
     "rawPriceUsd": "$1 – $2.50",
+    "rawMedian": "$2",
+    "rawSales": 11,
     "priceBasis": "raw",
     "image": "lisa-simpson-1990-topps-psa.jpg",
     "extraImages": [
@@ -3149,6 +3336,8 @@
     "year": 2001,
     "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #9 ‘Hermione Granger’ (Premium Holo)",
     "rawPriceUsd": "$80 – $110",
+    "rawMedian": "$90",
+    "rawSales": 4,
     "priceBasis": "raw",
     "image": "hermione.jpg",
     "noCardReason": "",
@@ -3181,6 +3370,8 @@
     "year": 2001,
     "setInfo": "Wizards of the Coast Harry Potter TCG Base Set, #17/116 (Holo) — Character • Wizard • Gryffindor • Unique",
     "rawPriceUsd": "$15 – $45",
+    "rawMedian": "$26",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "ron.jpg",
     "noCardReason": "",
@@ -3212,6 +3403,8 @@
     "year": 2001,
     "setInfo": "Wizards of the Coast Harry Potter TCG Base Set, #16/116 — Character • Wizard • Slytherin • Unique",
     "rawPriceUsd": "$10 – $30",
+    "rawMedian": "$17",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "snape.jpg",
     "noCardReason": "",
@@ -3243,6 +3436,8 @@
     "year": 1995,
     "setInfo": "SkyBox Toy Story #5 'The Arrival of Buzz Lightyear.'",
     "rawPriceUsd": "$1 – $2",
+    "rawMedian": "$2",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "buzz-lightyear-1995-skybox-psa.jpg",
     "extraImages": [
@@ -3278,6 +3473,8 @@
     "year": 1989,
     "setInfo": "Topps Nintendo Game Pack — Super Mario Bros. sticker card #23 (Bowser, Bullet Bill, Cheep Cheep)",
     "rawPriceUsd": "$10 – $30",
+    "rawMedian": "$17",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "bowser.jpg",
     "noCardReason": "",
@@ -3310,6 +3507,8 @@
     "year": 1989,
     "setInfo": "Bandai Dragon Ball Carddass Hondan Part 3, #90 ベジータ — prism/holo",
     "rawPriceUsd": "$60 – $200",
+    "rawMedian": "$110",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "vegeta.jpg",
     "noCardReason": "",
@@ -3327,6 +3526,8 @@
     "year": 1980,
     "setInfo": "Topps The Empire Strikes Back Series 1, Star File #9 — Yoda",
     "rawPriceUsd": "$8 – $30",
+    "rawMedian": "$16",
+    "rawSales": 29,
     "priceBasis": "raw",
     "image": "yoda-1980-topps-psa.jpg",
     "extraImages": [
@@ -3372,6 +3573,8 @@
     "year": 1980,
     "setInfo": "Topps The Empire Strikes Back Series 1, Star File #11 — Boba Fett, PSA 9",
     "rawPriceUsd": "$11 – $30",
+    "rawMedian": "$20",
+    "rawSales": 33,
     "priceBasis": "raw",
     "image": "boba-fett-1980-topps-psa.jpg",
     "extraImages": [
@@ -3417,6 +3620,8 @@
     "year": 1980,
     "setInfo": "Topps The Empire Strikes Back Series 1, Star File #8 — Lando Calrissian",
     "rawPriceUsd": "$10 – $40",
+    "rawMedian": "$20",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "lando.jpg",
     "noCardReason": "",
@@ -3450,6 +3655,8 @@
     "year": 1993,
     "setInfo": "SkyBox Disney's Aladdin #6 'Genie'",
     "rawPriceUsd": "$2 – $3",
+    "rawMedian": "$2",
+    "rawSales": 4,
     "priceBasis": "raw",
     "image": "genie.jpg",
     "noCardReason": "",
@@ -3467,6 +3674,8 @@
     "year": 1992,
     "setInfo": "Pro Set Disney's Beauty and the Beast #19 'Belle's Dreams'",
     "rawPriceUsd": "$1 – $5",
+    "rawMedian": "$2",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "belle.jpg",
     "noCardReason": "",
@@ -3484,6 +3693,8 @@
     "year": 2001,
     "setInfo": "Dart FlipCards Shrek #1 — the set's title card, 72-card base set",
     "rawPriceUsd": "$13 – $16",
+    "rawMedian": "$15",
+    "rawSales": 4,
     "priceBasis": "raw",
     "image": "shrek.jpg",
     "noCardReason": "",
@@ -3501,6 +3712,8 @@
     "year": 2001,
     "setInfo": "Dart FlipCards Shrek #3 — 72-card base set",
     "rawPriceUsd": "$2 – $6",
+    "rawMedian": "$3",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "donkey.jpg",
     "noCardReason": "",
@@ -3518,6 +3731,8 @@
     "year": 2001,
     "setInfo": "Dart FlipCards Shrek #4 'Princess Fiona'",
     "rawPriceUsd": "$10",
+    "rawMedian": "$10",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "fiona.jpg",
     "noCardReason": "",
@@ -3535,6 +3750,7 @@
     "year": 1978,
     "setInfo": "Samlarsaker The Muppet Show #10 ‘Kermit’ (Sweden) — © H·A·I 1978",
     "rawPriceUsd": "$300",
+    "rawMedian": "$300",
     "priceBasis": "raw",
     "image": "kermit.jpg",
     "noCardReason": "",
@@ -3629,6 +3845,8 @@
     "year": 1967,
     "setInfo": "Philadelphia Gum Marvel Super Hero Stickers #1 'I Must Get That Roof Fixed!' (55 stickers)",
     "rawPriceUsd": "$155 – $515",
+    "rawMedian": "$285",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "human-torch-1967-phila.jpg",
     "noCardReason": "",
@@ -3660,6 +3878,8 @@
     "year": 1975,
     "setInfo": "Topps Comic Book Heroes sticker 'Hawkeye — Annie Oakley I Ain't!'",
     "rawPriceUsd": "$30 – $80",
+    "rawMedian": "$49",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "hawkeye.jpg",
     "noCardReason": "",
@@ -3677,6 +3897,8 @@
     "year": 1967,
     "setInfo": "Philadelphia Gum Marvel Super Hero Stickers #14 'I'm The Only Wash-And-Wear Hero In Town!' (55 stickers)",
     "rawPriceUsd": "$67 – $150",
+    "rawMedian": "$100",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "namor-1967-phila.jpg",
     "noCardReason": "",
@@ -3707,6 +3929,8 @@
     "year": 1955,
     "setInfo": "Japanese menko card, Toho Godzilla — 1950s, attributed to the Godzilla Raids Again era; menko carry no printed date",
     "rawPriceUsd": "$40 – $150",
+    "rawMedian": "$77",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "godzilla.jpg",
     "noCardReason": "",
@@ -3724,6 +3948,8 @@
     "year": 1975,
     "setInfo": "Topps Comic Book Heroes sticker 'The Falcon — You Bet Your Bird!'",
     "rawPriceUsd": "$30 – $70",
+    "rawMedian": "$46",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "falcon.jpg",
     "noCardReason": "",
@@ -3741,6 +3967,7 @@
     "year": 1967,
     "setInfo": "Philadelphia Gum Marvel Super Hero Stickers #6 'But—I Thought YOU Took The Garbage Out!' (55 stickers)",
     "rawPriceUsd": "$412",
+    "rawMedian": "$410",
     "priceBasis": "raw",
     "image": "ff-1967-phila-6.jpg",
     "noCardReason": "",
@@ -3787,6 +4014,8 @@
     "year": 1963,
     "setInfo": "Primrose Confectionery The Flintstones #1 'Today's Breakfast' (UK, 1963, 50 cards)",
     "rawPriceUsd": "$20 – $26",
+    "rawMedian": "$23",
+    "rawSales": 4,
     "priceBasis": "raw",
     "image": "fred-1963-primrose-1.jpg",
     "noCardReason": "",
@@ -3816,6 +4045,8 @@
     "year": 1963,
     "setInfo": "Primrose Confectionery The Flintstones #2 'How Do You Open This Thing?' (UK, 1963, 50 cards)",
     "rawPriceUsd": "$9 – $20",
+    "rawMedian": "$13",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "barney-1963-primrose.jpg",
     "noCardReason": "",
@@ -3843,6 +4074,8 @@
     "year": 1963,
     "setInfo": "Primrose Confectionery The Flintstones #3 'What Kind Of A Soup Is This?' (UK, 1963, 50 cards)",
     "rawPriceUsd": "$13 – $17",
+    "rawMedian": "$15",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "wilma-1963-primrose.jpg",
     "noCardReason": "",
@@ -3871,6 +4104,8 @@
     "year": 1963,
     "setInfo": "Primrose Confectionery The Flintstones #3 'What Kind Of A Soup Is This?' (UK, 1963, 50 cards)",
     "rawPriceUsd": "$13 – $17",
+    "rawMedian": "$15",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "dino-1963-primrose.jpg",
     "noCardReason": "",
@@ -3899,6 +4134,8 @@
     "year": 1963,
     "setInfo": "Primrose Confectionery The Flintstones #4 'The Drier's A Little Too Warm, Betty' (UK, 1963, 50 cards)",
     "rawPriceUsd": "$2.60 – $6",
+    "rawMedian": "$4",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "betty-rubble-1963-primrose-psa.jpg",
     "extraImages": [
@@ -3935,6 +4172,8 @@
     "setInfo": "SkyBox Disney's Aladdin #3 'Jasmine'",
     "image": "jasmine.jpg",
     "rawPriceUsd": "$2.50 – $4",
+    "rawMedian": "$4",
+    "rawSales": 4,
     "priceBasis": "raw",
     "noCardReason": "",
     "mediaRank": null,
@@ -3957,6 +4196,8 @@
     "year": 1999,
     "setInfo": "Bandai Carddass Hyper Battle First Stage #C01 ルフィ \"未来の海賊王\" — PSA 8",
     "rawPriceUsd": "$625 – $2,450",
+    "rawMedian": "$1,300",
+    "rawSales": 15,
     "priceBasis": "raw",
     "image": "luffy-1999-carddass-psa.jpg",
     "extraImages": [
@@ -3998,6 +4239,8 @@
     "year": 1999,
     "setInfo": "Bandai Carddass Hyper Battle First Stage #C06 ゾロ — shown: #C07 ‘鬼斬り’, PSA 9",
     "rawPriceUsd": "$85 – $190",
+    "rawMedian": "$120",
+    "rawSales": 37,
     "priceBasis": "raw",
     "image": "zoro-1999-carddass-psa.jpg",
     "extraImages": [
@@ -4037,6 +4280,8 @@
     "year": 1999,
     "setInfo": "Bandai Carddass Hyper Battle First Stage #C09 ナミ \"小悪魔\" — PSA 10",
     "rawPriceUsd": "$75 – $200",
+    "rawMedian": "$110",
+    "rawSales": 27,
     "priceBasis": "raw",
     "image": "nami-1999-carddass-psa.jpg",
     "extraImages": [
@@ -4074,6 +4319,8 @@
     "year": 1999,
     "setInfo": "Bandai Carddass Hyper Battle First Stage #C12 ウソップ \"鉛星\" — PSA 10",
     "rawPriceUsd": "$35 – $280",
+    "rawMedian": "$60",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "usopp-1999-carddass-psa.jpg",
     "extraImages": [
@@ -4111,6 +4358,8 @@
     "year": 2000,
     "setInfo": "Bandai Carddass Second Stage #S13 サンジ (January 2000)",
     "rawPriceUsd": "$20 – $70",
+    "rawMedian": "$45",
+    "rawSales": 10,
     "priceBasis": "raw",
     "image": "sanji-2000-carddass.jpg",
     "note": ""
@@ -4128,6 +4377,8 @@
     "year": 1988,
     "setInfo": "Bandai Dragon Ball Carddass Part 1 (November 1988) — #21 クリリン, attack 60 / defence 30",
     "rawPriceUsd": "$30 – $90",
+    "rawMedian": "$52",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "krillin-1988-carddass.jpg",
     "note": ""
@@ -4145,6 +4396,8 @@
     "year": 1988,
     "setInfo": "Bandai Dragon Ball Carddass Part 1 (November 1988) — #28 ブルマ",
     "rawPriceUsd": "$40 – $120",
+    "rawMedian": "$69",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "bulma-1988-carddass.jpg",
     "note": ""
@@ -4162,6 +4415,8 @@
     "year": 1988,
     "setInfo": "Bandai Dragon Ball Carddass Part 1 (November 1988) — #5 亀仙人, prism, attack 350 / defence 0",
     "rawPriceUsd": "$120 – $350",
+    "rawMedian": "$205",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "roshi-1988-carddass.jpg",
     "note": ""
@@ -4179,6 +4434,8 @@
     "year": 1989,
     "setInfo": "Bandai Dragon Ball Carddass Part 2 (1989) — #72 マジュニア (Ma Junior), BP300",
     "rawPriceUsd": "$25 – $80",
+    "rawMedian": "$45",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "piccolo-1989-carddass.jpg",
     "note": ""
@@ -4196,6 +4453,8 @@
     "year": 1989,
     "setInfo": "Bandai Dragon Ball Carddass Part 3 (1989) — #112 孫悟飯, PSA 8",
     "rawPriceUsd": "$110",
+    "rawMedian": "$110",
+    "rawSales": 1,
     "priceBasis": "raw",
     "image": "gohan-1989-carddass-psa.jpg",
     "extraImages": [
@@ -4219,6 +4478,8 @@
     "year": 2002,
     "setInfo": "Bandai Naruto Card Game (2002) — 忍-2 うちはサスケ, 3/1",
     "rawPriceUsd": "$40 – $150",
+    "rawMedian": "$77",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "sasuke-2002-bandai.jpg",
     "note": ""
@@ -4236,6 +4497,8 @@
     "year": 2002,
     "setInfo": "Bandai Naruto Card Game (2002) — 忍-21 春野サクラ, 0/1",
     "rawPriceUsd": "$25 – $80",
+    "rawMedian": "$45",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "sakura-2002-bandai.jpg",
     "note": ""
@@ -4253,6 +4516,8 @@
     "year": 1967,
     "setInfo": "Philadelphia Gum Marvel Super Hero Stickers #24 'All I Get Is Nag, Nag, Nag!' (55 stickers)",
     "rawPriceUsd": "$113 – $456",
+    "rawMedian": "$1,600",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "doctor-strange-1967-phila-psa.jpg",
     "extraImages": [
@@ -4284,6 +4549,8 @@
     "year": 1966,
     "setInfo": "Donruss Marvel Super Heroes #61 'I Get 8 Shaves From Each Blade Koo-Coo!' — Thor run, cards 56–66",
     "rawPriceUsd": "$55 – $95",
+    "rawMedian": "$72",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "loki-1966-donruss.jpg",
     "noCardReason": "",
@@ -4318,6 +4585,8 @@
     "year": 1976,
     "setInfo": "Topps Marvel Super Heroes Stickers — die-cut sticker, 'Oh Boy! I Win The Kewpie Doll!', labelled THE PUNISHER",
     "rawPriceUsd": "$103 – $180",
+    "rawMedian": "$135",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "punisher-1976-topps-psa.jpg",
     "extraImages": [
@@ -4367,6 +4636,8 @@
     "year": 1984,
     "setInfo": "Leaf Marvel Super Heroes Secret Wars sticker #60 (180 stickers)",
     "rawPriceUsd": "$65 – $128",
+    "rawMedian": "$91",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "magneto-1984-leaf.jpg",
     "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. Still unresolved: a 1980 Reyauca set from Venezuela carries Marvel stickers that are earlier than this card, and sellers list them as rookies. I could not establish whether Reyauca was an officially licensed issue, and our second test requires that, so it is not used here."
@@ -4401,6 +4672,8 @@
     "year": 1987,
     "setInfo": "Comic Images Marvel Universe Series 1 #67 (90 cards)",
     "rawPriceUsd": "$17 – $30",
+    "rawMedian": "$23",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "silver-surfer-1987-ci.jpg",
     "note": ""
@@ -4418,6 +4691,8 @@
     "year": 1987,
     "setInfo": "Comic Images Marvel Universe Series 1 #65 (90 cards)",
     "rawPriceUsd": "$5 – $10",
+    "rawMedian": "$6",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "professor-x-1987-ci.jpg",
     "note": ""
@@ -4435,6 +4710,8 @@
     "year": 1987,
     "setInfo": "Comic Images Marvel Universe Series 1 #78 (90 cards)",
     "rawPriceUsd": "$2 – $6",
+    "rawMedian": "$5",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "nick-fury-1987-ci.jpg",
     "note": ""
@@ -4452,6 +4729,8 @@
     "year": 1987,
     "setInfo": "Comic Images Marvel Universe Series 1 #87 (90 cards)",
     "rawPriceUsd": "$20 – $28",
+    "rawMedian": "$21",
+    "rawSales": 5,
     "priceBasis": "raw",
     "image": "black-panther-1987-ci.jpg",
     "note": "Still unresolved: a 1980 Reyauca set from Venezuela carries Marvel stickers that are earlier than this card, and sellers list them as rookies. I could not establish whether Reyauca was an officially licensed issue, and our second test requires that, so it is not used here."
@@ -4469,6 +4748,8 @@
     "year": 1975,
     "setInfo": "Topps Comic Book Heroes sticker \"Ghost Rider — Peter Fonda Look Out!\", PSA 10",
     "rawPriceUsd": "$80 – $220",
+    "rawMedian": "$140",
+    "rawSales": 48,
     "priceBasis": "raw",
     "image": "ghost-rider-1975-topps-psa.jpg",
     "extraImages": [
@@ -4496,6 +4777,8 @@
     "year": 1975,
     "setInfo": "Topps Comic Book Heroes sticker \"Black Widow — I'm Natasha Fly Me To Miami!\"",
     "rawPriceUsd": "$10 – $16",
+    "rawMedian": "$14",
+    "rawSales": 16,
     "priceBasis": "raw",
     "image": "black-widow-1975-topps-psa.jpg",
     "extraImages": [
@@ -4523,6 +4806,8 @@
     "year": 1975,
     "setInfo": "Topps Comic Book Heroes sticker \"Dr. Octopus — I'm Just A Well Armed Crook!\", PSA 8",
     "rawPriceUsd": "$9 – $16",
+    "rawMedian": "$12",
+    "rawSales": 24,
     "priceBasis": "raw",
     "image": "doc-ock-1975-topps-psa.jpg",
     "extraImages": [
@@ -4546,6 +4831,8 @@
     "year": 1975,
     "setInfo": "Topps Comic Book Heroes sticker \"Luke Cage — I Was A 98 LB. Weakling!\"",
     "rawPriceUsd": "$50 – $150",
+    "rawMedian": "$87",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "luke-cage-1975-topps.jpg",
     "note": "This character also has a sticker in the 1976 set; the caption here should be re-checked against the photograph, as Doom’s was."
@@ -4563,6 +4850,8 @@
     "year": 1975,
     "setInfo": "Topps Comic Book Heroes sticker \"Iron Fist — Kung Fooey\", PSA 8",
     "rawPriceUsd": "$7 – $11",
+    "rawMedian": "$10",
+    "rawSales": 20,
     "priceBasis": "raw",
     "image": "iron-fist-1975-topps-psa.jpg",
     "extraImages": [
@@ -4586,6 +4875,8 @@
     "year": 1975,
     "setInfo": "Topps Comic Book Heroes sticker \"Shang-Li, Kung Fu — All Aspirin Is Not Alike!\" — his name misprinted",
     "rawPriceUsd": "$30 – $90",
+    "rawMedian": "$52",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "shang-chi-1975-topps.jpg",
     "note": ""
@@ -4603,6 +4894,8 @@
     "year": 1993,
     "setInfo": "SkyBox Disney's Aladdin #2 — character portrait on the gold panel",
     "rawPriceUsd": "$2 – $10",
+    "rawMedian": "$4",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "aladdin-1993-skybox.jpg",
     "note": "Card #1 of the SkyBox set is the title header — the Aladdin logo on its own, with no character on it — so the portrait run that starts at #2 is where he first appears."
@@ -4620,6 +4913,8 @@
     "year": 1993,
     "setInfo": "SkyBox Disney's Aladdin #5 — character portrait on the gold panel",
     "rawPriceUsd": "$2 – $10",
+    "rawMedian": "$4",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "jafar-1993-skybox.jpg",
     "note": ""
@@ -4637,6 +4932,8 @@
     "year": 1994,
     "setInfo": "SkyBox The Lion King Series 1 #28 \"Mufasa catches Simba\"",
     "rawPriceUsd": "$1 – $8",
+    "rawMedian": "$3",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "mufasa-1994-skybox.jpg",
     "note": "#28 is not Mufasa's lowest card in the set - #26 'Mufasa Plunges into the Gorge' precedes it and #6 or #7 may be lower still. Settling it needs the card images."
@@ -4654,6 +4951,8 @@
     "year": 1994,
     "setInfo": "SkyBox The Lion King Series 1 #70 \"Scar\" — named card",
     "rawPriceUsd": "$2 – $10",
+    "rawMedian": "$4",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "scar-1994-skybox.jpg",
     "note": "#70 is not Scar's lowest card - #23 'Scar Sings of His Plan' and #36 precede it, and #6 may be lower. Settling it needs the card images."
@@ -4705,6 +5004,8 @@
     "year": 1994,
     "setInfo": "SkyBox The Lion King Series 1 #69 \"Nala\" — named card",
     "rawPriceUsd": "$1 – $8",
+    "rawMedian": "$3",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "nala-1994-skybox.jpg",
     "note": "#69 is not Nala's lowest card - #46 ‘It's Nala!’ precedes it and the cub run at #9-#19 is probably lower. Settling it needs the card images."
@@ -4722,6 +5023,8 @@
     "year": 1994,
     "setInfo": "SkyBox The Lion King Series 1 #5 'Rafiki Lifts Simba for All to See'",
     "rawPriceUsd": "$1.32 – $1.99",
+    "rawMedian": "$2",
+    "rawSales": 5,
     "priceBasis": "raw",
     "image": "rafiki-1994-skybox.jpg",
     "note": ""
@@ -4739,6 +5042,8 @@
     "year": 1994,
     "setInfo": "SkyBox The Lion King Series 1 #73 \"Timon\" — named card",
     "rawPriceUsd": "$2 – $10",
+    "rawMedian": "$4",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "timon-1994-skybox.jpg",
     "note": "#73 is almost certainly not Timon's lowest card - the Hakuna Matata introduction sits at #38-#39. Settling it needs the card images."
@@ -4756,6 +5061,8 @@
     "year": 1994,
     "setInfo": "SkyBox The Lion King Series 1 #74 \"Pumbaa\" — named card",
     "rawPriceUsd": "$2 – $10",
+    "rawMedian": "$4",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "pumbaa-1994-skybox.jpg",
     "note": "#74 is almost certainly not Pumbaa's lowest card - he is introduced around #38-#42. Settling it needs the card images."
@@ -4773,6 +5080,8 @@
     "year": 1976,
     "setInfo": "Topps Marvel Super Heroes sticker \"Ice Man — I'll Never Eat Another Frozen Dinner!\"",
     "rawPriceUsd": "$25 – $70",
+    "rawMedian": "$42",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "iceman-1976-topps.jpg",
     "note": "",
@@ -4806,6 +5115,7 @@
     "year": 1967,
     "setInfo": "Philadelphia Gum Marvel Super Hero Stickers #6 'But—I Thought YOU Took The Garbage Out!' (55 stickers)",
     "rawPriceUsd": "$412",
+    "rawMedian": "$410",
     "priceBasis": "raw",
     "image": "ff-1967-phila-6.jpg",
     "note": "Mr. Fantastic and the Invisible Girl share this card — they are the only two figures on it, so both entries point at the same sticker. Still unresolved: the set has no published checklist, and several of its 55 numbers could not be checked.",
@@ -4835,6 +5145,8 @@
     "year": 1976,
     "setInfo": "Topps Marvel Super Heroes sticker \"Red Skull — What Makes You Think I'm Angry?\"",
     "rawPriceUsd": "$10 – $25",
+    "rawMedian": "$16",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "red-skull-1976-topps-psa.jpg",
     "extraImages": [
@@ -4874,6 +5186,8 @@
     "year": 2002,
     "setInfo": "Bandai Naruto Card Game 忍-11 はたけカカシ — 上忍 (Jonin), 写輪眼 (Sharingan), cost 4",
     "rawPriceUsd": "$20 – $70",
+    "rawMedian": "$37",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "kakashi-2002-bandai.jpg",
     "note": ""
@@ -4908,6 +5222,8 @@
     "year": 2001,
     "setInfo": "Takara / Hudson Soft Beyblade CCG #047 青龍光臨 (\"The Azure Dragon Descends\")",
     "rawPriceUsd": "$8 – $30",
+    "rawMedian": "$15",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "tyson-2001-beyblade-ccg.jpg",
     "note": ""
@@ -4925,6 +5241,8 @@
     "year": 2001,
     "setInfo": "Takara / Hudson Soft Beyblade CCG #120 フレイムシュート (\"Flame Shoot\")",
     "rawPriceUsd": "$8 – $30",
+    "rawMedian": "$15",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "kai-2001-beyblade-ccg.jpg",
     "note": ""
@@ -4942,6 +5260,8 @@
     "year": 2001,
     "setInfo": "Takara / Hudson Soft Beyblade CCG #122 シールドシュート (\"Shield Shoot\")",
     "rawPriceUsd": "$8 – $30",
+    "rawMedian": "$15",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "max-2001-beyblade-ccg.jpg",
     "note": ""
@@ -4959,6 +5279,8 @@
     "year": 2006,
     "setInfo": "Upper Deck QuickStrike \"Aang\" chamber card — illustrated by Vuduberi Studios, ©2005",
     "rawPriceUsd": "$5 – $25",
+    "rawMedian": "$11",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "aang-2006-upperdeck.jpg",
     "note": "The set is numbered AME001–235 and this entry names no card. Aang has six chamber cards plus a much lower-numbered ally card, AME119. The claim that QuickStrike was used first for Shaman King is also backwards — Avatar came first."
@@ -4976,6 +5298,8 @@
     "year": 2006,
     "setInfo": "Upper Deck QuickStrike \"Katara\" chamber card — illustrated by Vuduberi Studios, ©2005",
     "rawPriceUsd": "$5 – $25",
+    "rawMedian": "$11",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "katara-2006-upperdeck.jpg",
     "note": "The set is numbered AME001–235 and this entry names no card. Katara has six chamber cards plus a much lower-numbered ally card, AME121. The claim that QuickStrike was used first for Shaman King is also backwards — Avatar came first."
@@ -4993,6 +5317,8 @@
     "year": 2006,
     "setInfo": "Upper Deck QuickStrike \"Prince Zuko\" chamber card — illustrated by Vuduberi Studios, ©2005",
     "rawPriceUsd": "$6 – $30",
+    "rawMedian": "$13",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "zuko-2006-upperdeck.jpg",
     "note": "The set is numbered AME001–235 and this entry names no card. Prince Zuko has six chamber cards plus a much lower-numbered ally card, AME129. The claim that QuickStrike was used first for Shaman King is also backwards — Avatar came first."
@@ -5010,6 +5336,8 @@
     "year": 2006,
     "setInfo": "Upper Deck QuickStrike \"Uncle Iroh\" chamber card — illustrated by Vuduberi Studios, ©2005",
     "rawPriceUsd": "$6 – $30",
+    "rawMedian": "$13",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "iroh-2006-upperdeck.jpg",
     "note": "The set is numbered AME001–235 and this entry names no card. Uncle Iroh has six chamber cards plus a much lower-numbered ally card, AME130. The claim that QuickStrike was used first for Shaman King is also backwards — Avatar came first."
@@ -5027,6 +5355,8 @@
     "year": 1983,
     "setInfo": "Amada / Nintendo Mario Bros. round menko (Japan), unnumbered — © 1983 Nintendo Co., Ltd. printed on the front",
     "rawPriceUsd": "$33 – $50",
+    "rawMedian": "$41",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "luigi-menko-1983.jpg",
     "note": "The card prints © 1983 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing. Amada reissued the same designs in 1985 and those reprints are routinely sold as 1983. What is not in doubt is that it is a Mario Bros. arcade-era Japanese issue and so predates the 1989 Carddass card."
@@ -5044,6 +5374,8 @@
     "year": 1989,
     "setInfo": "Bandai Carddass Super Mario Bros. 3 #42 ピーチ姫 — 195 points, World 8, PSA 9",
     "rawPriceUsd": "$40 – $50",
+    "rawMedian": "$45",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "peach-1989-carddass-psa.jpg",
     "extraImages": [
@@ -5067,6 +5399,8 @@
     "year": 1992,
     "setInfo": "Nintendo Power Super Power Club #1 ‘Kirby's Dream Land’ (United States)",
     "rawPriceUsd": "$5 – $20",
+    "rawMedian": "$6",
+    "rawSales": 12,
     "priceBasis": "raw",
     "image": "kirby.jpg",
     "note": "This entry previously carried a note saying no Carddass Kirby set could be found to exist. That was wrong — it does, dated 1993, with #1 'Vegetable Valley' and #3 'Butter Building'. It is simply a year later than the Nintendo Power card."
@@ -5084,6 +5418,8 @@
     "year": 1993,
     "setInfo": "Amurol Nintendo Game Boy tip card #5 of 14 — Metroid II: Return of Samus, TM & © 1991 Nintendo",
     "rawPriceUsd": "$5 – $20",
+    "rawMedian": "$10",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "samus-1993-amurol.jpg",
     "note": "The Amurol set is 14 cards, not 54 — two per game across seven games. #5 Metroid II is correct."
@@ -5101,6 +5437,8 @@
     "year": 1999,
     "setInfo": "Bandai Carddass The Legend of Zelda: Ocarina of Time #07 \"Princess Zelda\" — silver-bordered portrait",
     "rawPriceUsd": "$10 – $40",
+    "rawMedian": "$20",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "zelda-1999-carddass.jpg",
     "note": ""
@@ -5135,6 +5473,8 @@
     "year": 1993,
     "setInfo": "Topps Sonic the Hedgehog sticker #1 ‘Sonic / Tails’",
     "rawPriceUsd": "$25 – $100",
+    "rawMedian": "$60",
+    "rawSales": 5,
     "priceBasis": "raw",
     "image": "tails-1993-topps.jpg",
     "note": ""
@@ -5152,6 +5492,8 @@
     "year": 2001,
     "setInfo": "Takara / Hudson Soft Beyblade CCG #SP-002 ドラグーンストーム — full-foil holo, attack 4000 / defence 2000",
     "rawPriceUsd": "$15 – $60",
+    "rawMedian": "$30",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "dragoon-2001-beyblade-ccg.jpg",
     "note": ""
@@ -5169,6 +5511,8 @@
     "year": 2001,
     "setInfo": "Takara / Hudson Soft Beyblade CCG #007 フロスティックドランザー — holo, attack 4000 / defence 2000",
     "rawPriceUsd": "$10 – $45",
+    "rawMedian": "$21",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "dranzer-2001-beyblade-ccg.jpg",
     "note": ""
@@ -5186,6 +5530,8 @@
     "year": 2001,
     "setInfo": "Takara / Hudson Soft Beyblade CCG #012 デスドライガー — gold foil, attack 3000 / defence 4000",
     "rawPriceUsd": "$10 – $45",
+    "rawMedian": "$21",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "driger-2001-beyblade-ccg.jpg",
     "note": ""
@@ -5203,6 +5549,8 @@
     "year": 2001,
     "setInfo": "Takara / Hudson Soft Beyblade CCG #182 フォートレスディフェンス — full-art bit-beast portrait",
     "rawPriceUsd": "$10 – $45",
+    "rawMedian": "$21",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "draciel-2001-beyblade-ccg.jpg",
     "note": "#182 is a special-move card from the December 2001 booster; #016 メタルドラシエル precedes it by four months."
@@ -5220,6 +5568,8 @@
     "year": 1938,
     "setInfo": "1938 Castell Brothers \"Shuffled Symphonies\" #1, \"Donald Duck\" (red- and blue-backed twin packs)",
     "rawPriceUsd": "$35 – $50",
+    "rawMedian": "$40",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "donald-duck-shuffled.jpg",
     "note": ""
@@ -5237,6 +5587,8 @@
     "year": 1989,
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #4 ‘Leonardo’",
     "rawPriceUsd": "$2 – $4",
+    "rawMedian": "$3",
+    "rawSales": 21,
     "priceBasis": "raw",
     "image": "leonardo-1989-topps-psa.jpg",
     "extraImages": [
@@ -5276,6 +5628,8 @@
     "year": 1989,
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #1 ‘Raphael’",
     "rawPriceUsd": "$3.25 – $13",
+    "rawMedian": "$8",
+    "rawSales": 4,
     "priceBasis": "raw",
     "image": "raphael-1989-topps.jpg",
     "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here.",
@@ -5309,6 +5663,8 @@
     "year": 1989,
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #2 ‘Michaelangelo’ — PSA 9",
     "rawPriceUsd": "$2 – $5",
+    "rawMedian": "$3",
+    "rawSales": 19,
     "priceBasis": "raw",
     "image": "michelangelo-1989-topps.jpg",
     "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here.",
@@ -5342,6 +5698,8 @@
     "year": 1989,
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #3 ‘Donatello’ — PSA 9",
     "rawPriceUsd": "$2.50 – $5",
+    "rawMedian": "$4",
+    "rawSales": 28,
     "priceBasis": "raw",
     "image": "donatello-1989-topps-psa.jpg",
     "extraImages": [
@@ -5382,6 +5740,8 @@
     "year": 1989,
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #5 ‘The Shredder’ — PSA 9",
     "rawPriceUsd": "$2 – $5",
+    "rawMedian": "$4",
+    "rawSales": 18,
     "priceBasis": "raw",
     "image": "shredder-1989-topps-psa.jpg",
     "extraImages": [
@@ -5432,6 +5792,8 @@
     "year": 2016,
     "setInfo": "PlayStation Collectible Cards, Series 2 #045",
     "rawPriceUsd": "$8 – $20",
+    "rawMedian": "$13",
+    "rawMedianFromRange": true,
     "priceBasis": "asking",
     "image": "horizon-aloy.jpg",
     "noCardReason": "",
@@ -5449,6 +5811,8 @@
     "year": 2017,
     "setInfo": "PlayStation Collectible Cards, Series 3 #089",
     "rawPriceUsd": "$8 – $20",
+    "rawMedian": "$13",
+    "rawMedianFromRange": true,
     "priceBasis": "asking",
     "image": "detroit-connor.jpg",
     "noCardReason": "",
@@ -5466,6 +5830,8 @@
     "year": 1985,
     "setInfo": "1985 Hasbro Transformers Action Cards #97",
     "rawPriceUsd": "$95 – $425",
+    "rawMedian": "$220",
+    "rawSales": 19,
     "priceBasis": "raw",
     "image": "transformers-1985-megatron-psa.jpg",
     "extraImages": [
@@ -5489,6 +5855,7 @@
     "year": 2012,
     "setInfo": "2012 PlayStation All-Stars Battle Royale playing cards (GameStop Italia pre-order exclusive) — a playing deck, so the cards carry suits and ranks; which one Drake appears on is unestablished",
     "rawPriceUsd": "About $49",
+    "rawMedian": "$49",
     "priceBasis": "asking",
     "image": "nathan-drake.jpg",
     "noCardReason": "",
@@ -5540,6 +5907,7 @@
     "year": 2012,
     "setInfo": "2012 PlayStation All-Stars Battle Royale playing cards (GameStop Italia pre-order exclusive) — a playing deck, so the cards carry suits and ranks; which one Sly appears on is unestablished",
     "rawPriceUsd": "About $49",
+    "rawMedian": "$49",
     "priceBasis": "asking",
     "image": "sly-cooper.jpg",
     "noCardReason": "",
@@ -5557,6 +5925,8 @@
     "year": 1985,
     "setInfo": "1985 Hasbro Transformers Action Cards #28 (blue background)",
     "rawPriceUsd": "$35 – $140",
+    "rawMedian": "$50",
+    "rawSales": 19,
     "priceBasis": "raw",
     "image": "transformers-1985-bumblebee-psa.jpg",
     "extraImages": [
@@ -5580,6 +5950,8 @@
     "year": 1986,
     "setInfo": "1986 Hasbro / Milton Bradley G.I. Joe Action Cards #8",
     "rawPriceUsd": "$130 – $200",
+    "rawMedian": "$170",
+    "rawSales": 14,
     "priceBasis": "raw",
     "image": "gijoe-1986-snakeeyes-psa.jpg",
     "extraImages": [
@@ -5603,6 +5975,8 @@
     "year": 1994,
     "setInfo": "1994 Classic Mortal Kombat (First Series) #7, Character Profile",
     "rawPriceUsd": "$9 – $13",
+    "rawMedian": "$11",
+    "rawSales": 4,
     "priceBasis": "raw",
     "image": "scorpion.jpg",
     "noCardReason": "",
@@ -5620,6 +5994,8 @@
     "year": 1935,
     "setInfo": "Gum, Inc. Mickey Mouse (R89) #7 ‘Bad Stew Mickey! / Stew Bad Minnie!’",
     "rawPriceUsd": "$160 – $170",
+    "rawMedian": "$170",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "minnie-mouse.jpg",
     "noCardReason": "",
@@ -5637,6 +6013,8 @@
     "year": 2012,
     "setInfo": "2012 NECA The Hunger Games #2",
     "rawPriceUsd": "$2 – $3",
+    "rawMedian": "$3",
+    "rawSales": 12,
     "priceBasis": "raw",
     "image": "hungergames-2012-katniss-psa.jpg",
     "extraImages": [
@@ -5660,6 +6038,8 @@
     "year": 2001,
     "setInfo": "2001 Topps Monsters, Inc. promo #P1 (Mike Wazowski & Sulley)",
     "rawPriceUsd": "$5 – $15",
+    "rawMedian": "$9",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "sulley.jpg",
     "noCardReason": "",
@@ -5694,6 +6074,8 @@
     "year": 2007,
     "setInfo": "2007 Topps Halo #1",
     "rawPriceUsd": "$30 – $90",
+    "rawMedian": "$45",
+    "rawSales": 9,
     "priceBasis": "raw",
     "image": "master-chief.jpg",
     "noCardReason": "",
@@ -5734,6 +6116,8 @@
     "year": 1996,
     "setInfo": "1996 Bandai Carddass Masters Neon Genesis Evangelion, Volume 1 #04 (first edition)",
     "rawPriceUsd": "$2 – $10",
+    "rawMedian": "$4",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "evangelion-1996-rei-psa.jpg",
     "extraImages": [
@@ -5791,6 +6175,8 @@
     "year": 1988,
     "setInfo": "1988 Topps Fright Flicks sticker #10",
     "rawPriceUsd": "$2.50 – $5",
+    "rawMedian": "$4",
+    "rawSales": 12,
     "priceBasis": "raw",
     "image": "slimer.jpg",
     "noCardReason": "",
@@ -5808,6 +6194,8 @@
     "year": 1974,
     "setInfo": "1974 Wonder Bread Hanna-Barbera Magic Trick Cards #23 \"The Flip-Flop Dime\" (Daphne & Scooby)",
     "rawPriceUsd": "$15 – $16",
+    "rawMedian": "$15",
+    "rawSales": 3,
     "priceBasis": "raw",
     "image": "scoobydoo-1974-scooby-psa.jpg",
     "extraImages": [
@@ -5835,6 +6223,8 @@
     "year": 1984,
     "setInfo": "Topps Masters of the Universe #1 'Welcome to Eternia!'",
     "rawPriceUsd": "$12 – $60",
+    "rawMedian": "$18",
+    "rawSales": 8,
     "priceBasis": "raw",
     "image": "he-man.jpg",
     "noCardReason": "",
@@ -5852,6 +6242,8 @@
     "year": 2015,
     "setInfo": "2015 Just Toys Intl. / J!NX Minecraft Collectible Sticker-Cards (unnumbered)",
     "rawPriceUsd": "$180 – $375",
+    "rawMedian": "$240",
+    "rawSales": 21,
     "priceBasis": "raw",
     "image": "steve.jpg",
     "noCardReason": "",
@@ -5869,6 +6261,8 @@
     "year": 1985,
     "setInfo": "1985 Panini Back to the Future sticker #9",
     "rawPriceUsd": "$3 – $10",
+    "rawMedian": "$5",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "bttf-1985-marty-psa.jpg",
     "extraImages": [
@@ -5909,6 +6303,8 @@
     "year": 1964,
     "setInfo": "Donruss The Addams Family #1 'Gomez'",
     "rawPriceUsd": "$25 – $30",
+    "rawMedian": "$25",
+    "rawSales": 4,
     "priceBasis": "raw",
     "image": "gomez-addams.jpg",
     "noCardReason": "",
@@ -5926,6 +6322,8 @@
     "year": 1985,
     "setInfo": "1985 Topps Garbage Pail Kids Original Series 1 #8a",
     "rawPriceUsd": "$70 – $130",
+    "rawMedian": "$100",
+    "rawSales": 30,
     "priceBasis": "raw",
     "image": "gpk-1985-adambomb-psa.jpg",
     "extraImages": [
@@ -5949,6 +6347,8 @@
     "year": 1992,
     "setInfo": "1992 Comic Images / Starlog Fangoria #51 \"The Horror of Sequels\"",
     "rawPriceUsd": "$4 – $10",
+    "rawMedian": "$6",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "michael-myers.jpg",
     "noCardReason": "",
@@ -5966,6 +6366,8 @@
     "year": 1992,
     "setInfo": "1992 Comic Images / Starlog Fangoria, Chromium chase #6C \"Jason\"",
     "rawPriceUsd": "$15 – $30",
+    "rawMedian": "$21",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "jason-voorhees.jpg",
     "noCardReason": "",
@@ -5983,6 +6385,8 @@
     "year": 1987,
     "setInfo": "1987 Konami Famicom collector card, packed with Metal Gear (KDS-ME) — a single card, unnumbered",
     "rawPriceUsd": "$15 – $60",
+    "rawMedian": "$30",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "solid-snake.jpg",
     "noCardReason": "",
@@ -6000,6 +6404,8 @@
     "year": 2021,
     "setInfo": "2021 MIRA HQ Holographic Access Card, 1 of 12, packed with Among Us: Crewmate Edition",
     "rawPriceUsd": "$8 – $25",
+    "rawMedian": "$14",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "among-us-crewmate.jpg",
     "noCardReason": "",
@@ -6034,6 +6440,8 @@
     "year": 2021,
     "setInfo": "2021 Bandai Candy 呪術廻戦ウエハース (Jujutsu Kaisen Wafer) series 1 — card number unestablished",
     "rawPriceUsd": "$4 – $17",
+    "rawMedian": "$8",
+    "rawSales": 31,
     "priceBasis": "raw",
     "image": "satoru-gojo.jpg",
     "noCardReason": "",
@@ -6051,6 +6459,8 @@
     "year": 2022,
     "setInfo": "2022 Ensky SPY×FAMILY クリアカードコレクションガム #02 (July 2022)",
     "rawPriceUsd": "$2 – $6",
+    "rawMedian": "$3",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "anya-forger.jpg",
     "noCardReason": "",
@@ -6068,6 +6478,8 @@
     "year": 1965,
     "setInfo": "Cadet Sweets \"Dr Who and the Daleks\", 50 sweet-cigarette cards, #42 \"Dr. Who Orders…\"",
     "rawPriceUsd": "$7 – $35",
+    "rawMedian": "$16",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "dalek.jpg",
     "noCardReason": "",
@@ -6085,6 +6497,8 @@
     "year": 1995,
     "setInfo": "1995 Merlin Wallace & Gromit album stickers #106",
     "rawPriceUsd": "Under $1 – $3",
+    "rawMedian": "$2",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "wallacegromit-1995-wallace-psa.jpg",
     "extraImages": [
@@ -6125,6 +6539,8 @@
     "year": 2012,
     "setInfo": "2012 Rittenhouse Game of Thrones Season One #66",
     "rawPriceUsd": "$60 – $130",
+    "rawMedian": "$120",
+    "rawSales": 7,
     "priceBasis": "raw",
     "image": "got-2012-daenerys-psa.jpg",
     "extraImages": [
@@ -6148,6 +6564,8 @@
     "year": 2004,
     "setInfo": "Video Futur Cards No. 239, \"Pirates des Caraïbes – La Malédiction du Black Pearl\"",
     "rawPriceUsd": "$1 – $8",
+    "rawMedian": "$3",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "jack-sparrow.jpg",
     "noCardReason": "",
@@ -6165,6 +6583,8 @@
     "year": 1985,
     "setInfo": "1985 Panini Care Bears sticker collection, 216 stickers — sticker number unestablished",
     "rawPriceUsd": "$1 – $4",
+    "rawMedian": "$2",
+    "rawMedianFromRange": true,
     "priceBasis": "set",
     "image": "tenderheart-bear.jpg",
     "noCardReason": "",
@@ -6182,6 +6602,8 @@
     "year": 1933,
     "setInfo": "1933 Orbit Gum \"Popeye Comics\" #18, issued with Tattoo Gum",
     "rawPriceUsd": "$16 – $40",
+    "rawMedian": "$25",
+    "rawSales": 17,
     "priceBasis": "raw",
     "image": "popeye.jpg",
     "noCardReason": "",
@@ -6216,6 +6638,7 @@
     "year": 1961,
     "setInfo": "1961 Barratt & Co. \"T.V.'s Huckleberry Hound and Friends\" #3, \"Artist Yogi\"",
     "rawPriceUsd": "About $55",
+    "rawMedian": "$55",
     "priceBasis": "raw",
     "image": "yogi-bear.jpg",
     "noCardReason": "",
@@ -6233,6 +6656,7 @@
     "year": 1972,
     "setInfo": "1972 Editorial Fher (Bilbao) \"La Pantera Rosa y el Inspector\" sticker collection",
     "rawPriceUsd": "Under $1",
+    "rawMedian": "$1",
     "priceBasis": "raw",
     "image": "pink-panther.jpg",
     "noCardReason": "",
@@ -6250,6 +6674,8 @@
     "year": 1966,
     "setInfo": "Topps Comic Book Foldees #33 ‘Beautiful Wonder Woman’ — numbered on the card itself, 33 of 44",
     "rawPriceUsd": "$140 – $270",
+    "rawMedian": "$230",
+    "rawSales": 5,
     "priceBasis": "raw",
     "image": "wonder-woman.jpg",
     "noCardReason": "",
@@ -6267,6 +6693,8 @@
     "year": 1966,
     "setInfo": "1966 Topps Comic Book Foldees #40, \"The Aquaman / Beautiful Starlet / Ugly Monster\"",
     "rawPriceUsd": "$15 – $20",
+    "rawMedian": "$17",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "aquaman.jpg",
     "noCardReason": "",
@@ -6284,6 +6712,8 @@
     "year": 1966,
     "setInfo": "Topps Comic Book Foldees #1 'Speedy Flash / Western Explorer / Evil Devil'",
     "rawPriceUsd": "$25",
+    "rawMedian": "$25",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "the-flash.jpg",
     "noCardReason": "",
@@ -6301,6 +6731,8 @@
     "year": 1966,
     "setInfo": "1966 Topps Comic Book Foldees #8, \"Powerful Green Lantern / Scary Frankenstein / Beautiful Bathing Beauty\"",
     "rawPriceUsd": "$15 – $20",
+    "rawMedian": "$17",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "green-lantern.jpg",
     "noCardReason": "",
@@ -6318,6 +6750,8 @@
     "year": 1977,
     "setInfo": "1977 Topps Star Wars Series 1 (blue) #44, \"Han and Chewie shoot it out!\"",
     "rawPriceUsd": "$2.50 – $6",
+    "rawMedian": "$5",
+    "rawSales": 31,
     "priceBasis": "raw",
     "image": "chewbacca-1977-topps-psa.jpg",
     "extraImages": [
@@ -6358,6 +6792,8 @@
     "year": 1977,
     "setInfo": "Topps Star Wars Series 1 #2 'See-Threepio and Artoo-Detoo'",
     "rawPriceUsd": "$3 – $7",
+    "rawMedian": "$5",
+    "rawSales": 27,
     "priceBasis": "raw",
     "image": "r2-d2.jpg",
     "noCardReason": "",
@@ -6393,6 +6829,8 @@
     "year": 1977,
     "setInfo": "Topps Star Wars Series 1 #2 'See-Threepio and Artoo-Detoo'",
     "rawPriceUsd": "$3 – $7",
+    "rawMedian": "$5",
+    "rawSales": 27,
     "priceBasis": "raw",
     "image": "c-3po.jpg",
     "noCardReason": "",
@@ -6428,6 +6866,8 @@
     "year": 1993,
     "setInfo": "1993 Topps Batman: The Animated Series #36, \"Harley Quinn\"",
     "rawPriceUsd": "$17 – $50",
+    "rawMedian": "$30",
+    "rawSales": 20,
     "priceBasis": "raw",
     "image": "harley-quinn.jpg",
     "noCardReason": "",
@@ -6445,6 +6885,8 @@
     "year": 1988,
     "setInfo": "1988 Comic Images \"World of Spider-Man\" sticker #50",
     "rawPriceUsd": "$225 – $400",
+    "rawMedian": "$300",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "venom.jpg",
     "noCardReason": "",
@@ -6462,6 +6904,8 @@
     "year": 1938,
     "setInfo": "1938 Castell Brothers \"Shuffled Symphonies\", \"Goofy\" (red- and blue-backed twin packs)",
     "rawPriceUsd": "$25 – $150",
+    "rawMedian": "$61",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "goofy.jpg",
     "noCardReason": "",
@@ -6577,7 +7021,9 @@
     "year": 1999,
     "setInfo": "Topps Star Wars Episode I Widevision #1 — the set's title card",
     "image": "sw-anakin.jpg",
-    "rawPriceUsd": "$2 – $4"
+    "rawPriceUsd": "$2 – $4",
+    "rawMedian": "$4",
+    "rawSales": 5
   },
   {
     "franchise": "Star Wars",
@@ -6594,7 +7040,8 @@
     "year": 1999,
     "setInfo": "Topps Star Wars Episode I Widevision #3 'The Guardians of Peace'",
     "image": "sw-quigon.jpg",
-    "rawPriceUsd": "$4"
+    "rawPriceUsd": "$4",
+    "rawMedian": "$4"
   },
   {
     "franchise": "Star Wars",
@@ -6611,7 +7058,8 @@
     "year": 1999,
     "setInfo": "Topps Star Wars Episode I #21 'The Dark Lord Called Maul'",
     "image": "sw-maul.jpg",
-    "rawPriceUsd": "$1 – $4"
+    "rawPriceUsd": "$1 – $4",
+    "rawMedian": "$2"
   },
   {
     "franchise": "Star Wars",
@@ -6628,7 +7076,8 @@
     "year": 1999,
     "setInfo": "Topps Star Wars Episode I #04 'Queen Amidala'",
     "image": "sw-padme.jpg",
-    "rawPriceUsd": "$70"
+    "rawPriceUsd": "$70",
+    "rawMedian": "$70"
   },
   {
     "franchise": "Star Wars",
@@ -6645,7 +7094,9 @@
     "year": 1983,
     "setInfo": "Topps Star Wars Return of the Jedi #14 'Jabba the Hutt' — PSA 6",
     "image": "sw-jabba.jpg",
-    "rawPriceUsd": "$1.75 – $4"
+    "rawPriceUsd": "$1.75 – $4",
+    "rawMedian": "$2",
+    "rawSales": 11
   },
   {
     "franchise": "Star Wars",
@@ -6662,7 +7113,9 @@
     "year": 1983,
     "setInfo": "Topps Star Wars Return of the Jedi #57 'The Emperor'",
     "image": "sw-palpatine.jpg",
-    "rawPriceUsd": "$2 – $4"
+    "rawPriceUsd": "$2 – $4",
+    "rawMedian": "$3",
+    "rawSales": 12
   },
   {
     "franchise": "Star Wars",
@@ -6679,7 +7132,9 @@
     "year": 2015,
     "setInfo": "Topps Star Wars The Force Awakens Series 1 #3 ‘Rey’",
     "image": "sw-rey.jpg",
-    "rawPriceUsd": "$3 – $8"
+    "rawPriceUsd": "$3 – $8",
+    "rawMedian": "$4",
+    "rawSales": 3
   },
   {
     "franchise": "Star Wars",
@@ -6696,7 +7151,9 @@
     "year": 2015,
     "setInfo": "Topps Star Wars The Force Awakens Series 1 #1 ‘Kylo Ren’",
     "image": "sw-kylo.jpg",
-    "rawPriceUsd": "$4.28 – $4.99"
+    "rawPriceUsd": "$4.28 – $4.99",
+    "rawMedian": "$5",
+    "rawSales": 5
   },
   {
     "noCardReason": "",
@@ -6714,6 +7171,8 @@
     "setInfo": "Donruss Marvel Super Heroes #39 ‘I Made a Before and After Commercial’",
     "image": "peter-parker.jpg",
     "rawPriceUsd": "$47 – $85",
+    "rawMedian": "$57",
+    "rawSales": 11,
     "psaPop": {
       "cardNo": "39",
       "total": 249,
@@ -6748,7 +7207,9 @@
     "year": 1986,
     "setInfo": "Comic Images Marvel Universe Series 1 sticker #28 — the black costume",
     "image": "spiderman-black-suit.jpg",
-    "rawPriceUsd": "$50 – $100"
+    "rawPriceUsd": "$50 – $100",
+    "rawMedian": "$90",
+    "rawSales": 15
   },
   {
     "noCardReason": "",
@@ -6791,6 +7252,7 @@
     "character": "Fozzie Bear",
     "setInfo": "Samlarsaker The Muppet Show #2 'Fozzie' (Sweden) — © H·A·I 1978",
     "rawPriceUsd": "$6",
+    "rawMedian": "$6",
     "priceBasis": "raw",
     "image": "fozzie-bear-1978-hai-psa.jpg",
     "extraImages": [
@@ -6826,6 +7288,8 @@
     "character": "Gonzo",
     "setInfo": "Samlarsaker The Muppet Show #12 'Gonzo' (Sweden) — © H·A·I 1978",
     "rawPriceUsd": "$6 – $13",
+    "rawMedian": "$9",
+    "rawSales": 2,
     "priceBasis": "raw",
     "image": "gonzo-1978-hai.jpg",
     "note": "The market treats #29 as the Gonzo card and prices it higher. #12 is earlier and the card prints his name. Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
@@ -6853,6 +7317,7 @@
     "character": "Animal",
     "setInfo": "Samlarsaker The Muppet Show #22 'Animal' (Sweden) — © H·A·I 1978",
     "rawPriceUsd": "$10",
+    "rawMedian": "$10",
     "priceBasis": "raw",
     "image": "animal-1978-hai.jpg",
     "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
@@ -6910,6 +7375,8 @@
     "character": "Swedish Chef",
     "setInfo": "Samlarsaker The Muppet Show #51 'Swedish Chef + Kermit' (Sweden) — © H·A·I 1978",
     "rawPriceUsd": "$8 – $18",
+    "rawMedian": "$12",
+    "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "swedish-chef-1978-hai.jpg",
     "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
@@ -6992,7 +7459,9 @@
     "character": "Kid Flash",
     "image": "dc-kidflash.jpg",
     "setInfo": "Topps Comic Book Foldees #4 ‘Youthful Kid Flash’",
-    "rawPriceUsd": "$18 – $26"
+    "rawPriceUsd": "$18 – $26",
+    "rawMedian": "$21",
+    "rawSales": 8
   },
   {
     "franchise": "DC",
@@ -7009,7 +7478,9 @@
     "character": "The Atom",
     "image": "dc-atom.jpg",
     "setInfo": "Topps Comic Book Foldees #9 ‘Atom the Tiny Superhero’ — PSA 8",
-    "rawPriceUsd": "$15 – $35"
+    "rawPriceUsd": "$15 – $35",
+    "rawMedian": "$22",
+    "rawSales": 6
   },
   {
     "franchise": "DC",
@@ -7026,7 +7497,9 @@
     "character": "Krypto",
     "image": "dc-krypto.jpg",
     "setInfo": "Topps Comic Book Foldees #11 ‘Super Krypto’",
-    "rawPriceUsd": "$26 – $75"
+    "rawPriceUsd": "$26 – $75",
+    "rawMedian": "$31",
+    "rawSales": 6
   },
   {
     "franchise": "DC",
@@ -7043,7 +7516,9 @@
     "character": "Supergirl",
     "image": "dc-supergirl.jpg",
     "setInfo": "Topps Comic Book Foldees #13 ‘High-Flying Supergirl’ — PSA 6",
-    "rawPriceUsd": "$14 – $70"
+    "rawPriceUsd": "$14 – $70",
+    "rawMedian": "$27",
+    "rawSales": 3
   },
   {
     "franchise": "DC",
@@ -7060,7 +7535,9 @@
     "character": "Hawkgirl",
     "image": "dc-hawkgirl.jpg",
     "setInfo": "Topps Comic Book Foldees #22 ‘High-Flying Hawkgirl’",
-    "rawPriceUsd": "$15 – $60"
+    "rawPriceUsd": "$15 – $60",
+    "rawMedian": "$35",
+    "rawSales": 3
   },
   {
     "franchise": "DC",
@@ -7077,7 +7554,9 @@
     "character": "Bizarro",
     "image": "dc-bizarro.jpg",
     "setInfo": "Topps Comic Book Foldees #28 ‘Ugly Bizarro’",
-    "rawPriceUsd": "$22 – $26"
+    "rawPriceUsd": "$22 – $26",
+    "rawMedian": "$24",
+    "rawSales": 7
   },
   {
     "franchise": "DC",
@@ -7094,7 +7573,9 @@
     "character": "Hawkman",
     "image": "dc-hawkman.jpg",
     "setInfo": "Topps Comic Book Foldees #32 ‘Winged Hawkman’",
-    "rawPriceUsd": "$7 – $35"
+    "rawPriceUsd": "$7 – $35",
+    "rawMedian": "$15",
+    "rawSales": 3
   },
   {
     "franchise": "DC",
@@ -7128,7 +7609,9 @@
     "character": "Green Arrow",
     "image": "dc-greenarrow.jpg",
     "setInfo": "Topps Comic Book Foldees #5 ‘Heroic Green Arrow’",
-    "rawPriceUsd": "$15 – $18"
+    "rawPriceUsd": "$15 – $18",
+    "rawMedian": "$17",
+    "rawSales": 4
   },
   {
     "franchise": "DC",
@@ -7145,7 +7628,9 @@
     "character": "Martian Manhunter",
     "image": "dc-manhunter.jpg",
     "setInfo": "Topps Comic Book Foldees #15 ‘Martian Man Hunter’",
-    "rawPriceUsd": "$20 – $25"
+    "rawPriceUsd": "$20 – $25",
+    "rawMedian": "$20",
+    "rawSales": 5
   },
   {
     "franchise": "Metal Men",
@@ -7162,7 +7647,8 @@
     "character": "Gold",
     "image": "dc-gold.jpg",
     "setInfo": "Topps Comic Book Foldees #19 ‘Gold, the Metalman’",
-    "rawPriceUsd": "$20 – $21"
+    "rawPriceUsd": "$20 – $21",
+    "rawMedian": "$21"
   },
   {
     "franchise": "Batman",
@@ -7179,7 +7665,8 @@
     "character": "Alfred Pennyworth",
     "image": "dc-alfred.jpg",
     "setInfo": "Topps Comic Book Foldees #20 ‘Alfred, Batman's Butler’ — PSA 9",
-    "rawPriceUsd": "$12.50 – $17"
+    "rawPriceUsd": "$12.50 – $17",
+    "rawMedian": "$15"
   },
   {
     "franchise": "DC",
@@ -7196,7 +7683,9 @@
     "character": "Blackhawk",
     "image": "dc-blackhawk.jpg",
     "setInfo": "Topps Comic Book Foldees #30 ‘Leader of the Blackhawks’",
-    "rawPriceUsd": "$11 – $19"
+    "rawPriceUsd": "$11 – $19",
+    "rawMedian": "$15",
+    "rawSales": 4
   },
   {
     "franchise": "DC",
@@ -7213,7 +7702,8 @@
     "character": "Metamorpho",
     "image": "dc-metamorpho.jpg",
     "setInfo": "Topps Comic Book Foldees #37 ‘Metamorpho’ — PSA 8",
-    "rawPriceUsd": "$15"
+    "rawPriceUsd": "$15",
+    "rawMedian": "$15"
   },
   {
     "franchise": "DC",
@@ -7230,7 +7720,9 @@
     "character": "The Spectre",
     "image": "dc-spectre.jpg",
     "setInfo": "Topps Comic Book Foldees #42 ‘Mysterious Spectre’ — PSA 7",
-    "rawPriceUsd": "$15 – $16"
+    "rawPriceUsd": "$15 – $16",
+    "rawMedian": "$16",
+    "rawSales": 4
   },
   {
     "id": "pauline-1981-menko",
@@ -7239,6 +7731,8 @@
     "year": 1981,
     "setInfo": "Amada / Nintendo Donkey Kong “Jumpman” menko, rectangular (Japan, 1981), unnumbered — © 1981 Nintendo Co., Ltd. printed on the front — CGC 8.5",
     "rawPriceUsd": "$65 – $100",
+    "rawMedian": "$75",
+    "rawSales": 14,
     "priceBasis": "raw",
     "image": "dk-jumpman-menko-1981-cgc.jpg",
     "extraImages": [
@@ -7268,6 +7762,7 @@
     "year": 1990,
     "setInfo": "Bandai Carddass Super Mario Land #7 ディジー姫 (Japan, 1990) — CGC Certified Authentic",
     "rawPriceUsd": "$150",
+    "rawMedian": "$150",
     "priceBasis": "asking",
     "image": "daisy-1990-carddass.jpg",
     "note": "Priced on an asking price, not on sales. No sold single of this card could be found: the searches fill with 2022 Panini stickers and figures, and the 1990 Carddass turns up only as the graded copy offered at $150. Treat the figure as what one seller wants rather than what one has fetched."
@@ -7366,6 +7861,7 @@
     "image": "pk-gengar.jpg",
     "setInfo": "Bandai Pokémon Carddass Part 2 #23 ゲンガー (Pokédex #94) — green prism, Japan — PSA 7",
     "rawPriceUsd": "$450",
+    "rawMedian": "$450",
     "released": "1996-10-01",
     "psaPop": {
       "cardNo": "94 (PSA’s numbering)",
@@ -7407,7 +7903,9 @@
       }
     ],
     "setInfo": "Bandai Yu-Gi-Oh! 1st Generation #14 ブラック・マジシャン (Japan) — PSA 8",
-    "rawPriceUsd": "$18 – $30"
+    "rawPriceUsd": "$18 – $30",
+    "rawMedian": "$21",
+    "rawSales": 6
   },
   {
     "franchise": "Yu-Gi-Oh!",
@@ -7424,7 +7922,8 @@
     "year": 1998,
     "image": "yg-exodia.jpg",
     "setInfo": "Bandai Yu-Gi-Oh! 1st Generation #38 封印されしエクゾディア (Japan)",
-    "rawPriceUsd": "$27 – $54"
+    "rawPriceUsd": "$27 – $54",
+    "rawMedian": "$41"
   },
   {
     "franchise": "Yu-Gi-Oh!",
@@ -7447,7 +7946,9 @@
       }
     ],
     "setInfo": "Konami Premium Pack 4 #P4-01 ブラック・マジシャン・ガール (Japan) — Ultra Rare, PSA 9",
-    "rawPriceUsd": "$5.50 – $11.50"
+    "rawPriceUsd": "$5.50 – $11.50",
+    "rawMedian": "$8",
+    "rawSales": 11
   },
   {
     "franchise": "Yu-Gi-Oh!",
@@ -7471,6 +7972,8 @@
     ],
     "setInfo": "Konami Yu-Gi-Oh! promo #G4-01 オシリスの天空竜 — Duel Monsters 4, Game Boy Color (Japan) — PSA 9",
     "rawPriceUsd": "$24 – $85",
+    "rawMedian": "$50",
+    "rawSales": 9,
     "psaPop": {
       "cardNo": "1",
       "total": 2117,
@@ -7516,6 +8019,8 @@
     ],
     "setInfo": "Konami Yu-Gi-Oh! promo #G4-02 オベリスクの巨神兵 — Duel Monsters 4, Game Boy Color (Japan) — PSA 10",
     "rawPriceUsd": "$45 – $68",
+    "rawMedian": "$61",
+    "rawSales": 9,
     "psaPop": {
       "cardNo": "2",
       "total": 1810,
@@ -7557,6 +8062,8 @@
     ],
     "setInfo": "Konami Yu-Gi-Oh! promo #G4-03 ラーの翼神竜 — Duel Monsters 4, Game Boy Color (Japan) — PSA 4",
     "rawPriceUsd": "$14 – $80",
+    "rawMedian": "$31",
+    "rawSales": 12,
     "psaPop": {
       "cardNo": "3",
       "total": 2186,
@@ -7602,6 +8109,7 @@
     ],
     "setInfo": "Bandai Pokémon Carddass Part 2 #76 ミュウ (Pokédex #151) — prism, Japan — PSA 10",
     "rawPriceUsd": "$229 – $250",
+    "rawMedian": "$240",
     "released": "1996-10-01",
     "psaPop": {
       "cardNo": "151 (PSA’s numbering)",
@@ -7637,7 +8145,9 @@
     "year": 2000,
     "image": "pk-lugia.jpg",
     "setInfo": "Media Factory Pokémon Neo Genesis No.249 ルギア — holo, Japan",
-    "rawPriceUsd": "$175 – $268"
+    "rawPriceUsd": "$175 – $268",
+    "rawMedian": "$230",
+    "rawSales": 14
   },
   {
     "franchise": "Pokémon",
@@ -7654,7 +8164,9 @@
     "year": 2000,
     "image": "pk-hooh.jpg",
     "setInfo": "Media Factory Pokémon Neo Revelation No.250 ホウオウ — holo, Japan",
-    "rawPriceUsd": "$89 – $150"
+    "rawPriceUsd": "$89 – $150",
+    "rawMedian": "$125",
+    "rawSales": 14
   },
   {
     "franchise": "Pokémon",
@@ -7671,7 +8183,9 @@
     "year": 2003,
     "image": "pk-rayquaza.jpg",
     "setInfo": "Pokémon Card Game ADV Expansion Pack Vol.3 ‘Rulers of the Heavens’ 047/054 レックウザex — 1st Edition holo, Japan",
-    "rawPriceUsd": "$130 – $441"
+    "rawPriceUsd": "$130 – $441",
+    "rawMedian": "$195",
+    "rawSales": 11
   },
   {
     "franchise": "South Park",
@@ -7695,6 +8209,7 @@
     ],
     "setInfo": "Comic Images South Park, 1998 — 70-card base set #1, the title card — PSA 8",
     "rawPriceUsd": "$7 – $125",
+    "rawMedian": "$35",
     "psaPop": {
       "cardNo": "1",
       "total": 48,
@@ -7726,6 +8241,8 @@
     "image": "sp-cartman.jpg",
     "setInfo": "Comic Images South Park, 1998 — 70-card base set #2 ‘Eric Cartman’",
     "rawPriceUsd": "$134 – $230",
+    "rawMedian": "$170",
+    "rawSales": 7,
     "psaPop": {
       "cardNo": "2",
       "total": 110,
@@ -7757,6 +8274,8 @@
     "image": "sp-stan.jpg",
     "setInfo": "Comic Images South Park, 1998 — 70-card base set #3 ‘Stan Marsh’",
     "rawPriceUsd": "$13 – $38",
+    "rawMedian": "$23",
+    "rawSales": 6,
     "psaPop": {
       "cardNo": "3",
       "total": 46,
@@ -7788,6 +8307,8 @@
     "image": "sp-kyle.jpg",
     "setInfo": "Comic Images South Park, 1998 — 70-card base set #4 ‘Kyle Broslofski’ — the set misspells his name",
     "rawPriceUsd": "$20 – $26",
+    "rawMedian": "$25",
+    "rawSales": 8,
     "psaPop": {
       "cardNo": "4",
       "total": 54,
@@ -7818,6 +8339,8 @@
     "image": "sp-kenny.jpg",
     "setInfo": "Comic Images South Park, 1998 — 70-card base set #5 ‘Kenny McCormick’",
     "rawPriceUsd": "$25 – $75",
+    "rawMedian": "$57",
+    "rawSales": 11,
     "psaPop": {
       "cardNo": "5",
       "total": 52,

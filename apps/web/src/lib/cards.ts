@@ -121,6 +121,17 @@ export interface Card {
   /** What rawPriceUsd is a price for. Most are ungraded singles. */
   priceBasis: PriceBasis
   /**
+   * The one price the list shows: the median of ungraded sold copies, in
+   * whatever condition they sold in (lightly played counts; it is not a mint
+   * price). rawPriceUsd stays as the spread behind it, shown when the card is
+   * opened. Where the price notes give no median, it is the midpoint of the
+   * spread (rawMedianFromRange), until the card is re-priced.
+   */
+  rawMedian?: string
+  /** How many sold copies rawMedian rests on, where the notes say. */
+  rawSales?: number
+  rawMedianFromRange?: boolean
+  /**
    * Filename in public/cards. Empty when this franchise never had a trading
    * card.
    *
@@ -203,6 +214,7 @@ export const cards = raw as Card[]
  * an asking price, and the sort does not try to reconcile them.
  */
 function priceFigure(card: Card): number | null {
+  if (card.rawMedian) return Number(card.rawMedian.replace(/[^\d.]/g, ''))
   const figures = card.rawPriceUsd.match(/\$[\d,]+(?:\.\d+)?/g)
   if (!figures) return null
   const numbers = figures.map((f) => Number(f.slice(1).replace(/,/g, '')))
@@ -693,7 +705,9 @@ export const LIST_PATHS: { path: string; tab: Tab; view: View }[] = TAB_IDS.flat
 export function listPrice(card: Card): string | null {
   if (card.priceBasis === 'graded' || card.priceBasis === 'sealed') return null
   if (!card.rawPriceUsd || card.rawPriceUsd === '—') return null
-  return card.rawPriceUsd
+  // One figure, not a spread: the spread said "it depends on condition" in
+  // the one slot a reader uses to ask what a card is worth.
+  return card.rawMedian ?? card.rawPriceUsd
 }
 
 /** PSA first, then BGS, then SGC, then CGC. Anything else sorts after. */

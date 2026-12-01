@@ -4,9 +4,7 @@ import {
   cards,
   cardImages,
   CERT_LOOKUP,
-  sortedGradedPrices,
   compareChronologically,
-  PRICE_BASIS_LABEL,
   type Card,
   buyQuery,
   isJapaneseIssue,
@@ -20,6 +18,7 @@ import { getCardDisplay } from '../lib/cardDisplay'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { getUniverse } from '../lib/universes'
 import { retryImage } from '../lib/retryImage'
+import { PriceLadder } from './PriceLadder'
 
 export interface CardDetailProps {
   /**
@@ -172,15 +171,10 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
             )}
 
             <h2 className="field-label">{card.image ? 'Estimated value' : 'Collectibility'}</h2>
-            {/* The headline figure first, then the prose that qualifies it. */}
-            {card.priceBasis !== 'none' && (
-              <div className="price-headline">
-                {PRICE_BASIS_LABEL[card.priceBasis] && (
-                  <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
-                )}
-                {card.rawPriceUsd}
-              </div>
-            )}
+            {/* One row per grade: the median ungraded sale the list quotes,
+                then each grade from the top. The prose that qualifies it
+                follows. */}
+            <PriceLadder card={card} graded={card.gradedPrices} />
             <div className="value-badge">{card.estimatedValue}</div>
 
             {/* Graded sales and the certified copy in the photograph. Only a
@@ -193,38 +187,16 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                 asked yet, in more numbers than the headline itself. Open it and
                 it is all still here, in the same order. Native <details>, so it
                 works without JavaScript and a keyboard opens it with Enter. */}
-            {(card.gradedPrices!.length > 0 || card.exampleCert || card.psaPop) && (
+            {(card.exampleCert || card.psaPop) && (
               <details className="graded-detail">
                 <summary>
-                  <h2 className="field-label">Graded</h2>
+                  <h2 className="field-label">Population and the copy shown</h2>
                   <span className="graded-summary-note">
                     {card.psaPop
                       ? `PSA pop ${card.psaPop.total.toLocaleString()}`
-                      : card.gradedPrices!.length > 0
-                        ? card.gradedPrices!.length === 1
-                          ? '1 grade'
-                          : `${card.gradedPrices!.length} grades`
-                        : 'the copy shown'}
+                      : 'the copy shown'}
                   </span>
                 </summary>
-                {card.gradedPrices!.length > 0 && (
-                  <dl className="graded-ladder">
-                    {sortedGradedPrices(card.gradedPrices!).map((g) => (
-                      <div className="graded-row" key={g.grade}>
-                        <dt translate="no">{g.grade}</dt>
-                        <dd>
-                          {g.price}
-                          {/* One sale is an anecdote, five are a price. Say which. */}
-                          {g.sales !== undefined && (
-                            <span className="graded-n">
-                              {g.sales === 1 ? '1 sale' : `${g.sales} sales`}
-                            </span>
-                          )}
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                )}
                 {/* What PSA has actually certified. It is not how many exist —
                     most copies of most cards were never sent in — so the line
                     says "graded", and carries the date, because these counts
