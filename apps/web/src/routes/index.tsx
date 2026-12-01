@@ -1007,6 +1007,17 @@ export function HomePage() {
     })
   }, [inTab, search, universe, sort, isPokemon, gen, region, dexType])
 
+  /* Said only when a filter has actually narrowed the list; the tab pill
+     already gives the full count. Empty otherwise, in a slot that stays. */
+  const countText =
+    filtered.length !== inTab.length ? (
+      <>
+        {/* Dropped on a phone, where the slot beside Sort is narrow. */}
+        <span className="rc-word">Showing </span>
+        {filtered.length} of {inTab.length}
+      </>
+    ) : null
+
   /**
    * Go to another list, or another view of this one.
    *
@@ -1131,6 +1142,14 @@ export function HomePage() {
             you are on is defined in one line instead. */}
         <p className="tab-caption">{TAB_BLURBS[tab]}</p>
         <div className="tabs-row-end">
+        {/* The filter count on wide windows: in the free run of the list
+            row, left of Random, taking no space in the flow. The controls
+            row has no room to spare on Pokemon, where three filters stand
+            in for Universe. Only one of the two copies is ever displayed,
+            so a reader hears it once. */}
+        <div className="result-count result-count-tabs" role="status">
+          {countText}
+        </div>
         {/* Sits beside the view toggle rather than inside it: the toggle is a
             two-state control and this is an action, so it gets its own box. */}
         <button type="button" className="random-btn" onClick={openRandom}>
@@ -1234,10 +1253,19 @@ export function HomePage() {
             aria-expanded={showFilters}
             onClick={() => setShowFilters((open) => !open)}
           >
-            {showFilters ? 'Hide filters' : 'Filters'}
-            {/* A dot, so a reader who has collapsed the drawer can still see
-                that something inside it is doing work. */}
-            {!showFilters && filtersChanged && <span className="filters-dot" aria-hidden="true" />}
+            {/* Both labels are laid out in one cell and only the current one
+                is visible, so the button is always as wide as "Hide filters".
+                Swapping the text resized it under the thumb that pressed it,
+                by 30px, and the pill beside it moved by as much. */}
+            <span className="filters-toggle-label">
+              <span className={showFilters ? undefined : 'is-off'}>Hide filters</span>
+              <span className={showFilters ? 'is-off' : undefined}>
+                Filters
+                {/* A dot, so a reader who has collapsed the drawer can still
+                    see that something inside it is doing work. */}
+                {!showFilters && filtersChanged && <span className="filters-dot" aria-hidden="true" />}
+              </span>
+            </span>
             {!showFilters && filtersChanged && <span className="sr-only"> (filters applied)</span>}
           </button>
 
@@ -1321,11 +1349,17 @@ export function HomePage() {
               only when a filter has actually narrowed it, and says so. It is
               also width-reserved, because it used to be wider than the idle
               text and shunted the whole grid down on the first keystroke. */}
-          {filtered.length !== inTab.length && (
-            <div className="result-count" role="status">
-              Showing {filtered.length} of {inTab.length}
-            </div>
-          )}
+          {/* Always in the DOM now, empty until a filter narrows the list.
+              Appearing used to cost a row: on Pokemon at 1280px the controls
+              already fill one line, so the first keystroke wrapped the count
+              onto a second and dropped the grid 34px, and on a phone it took
+              130px from the Sort pill beside it. A slot that is always there
+              is a slot nothing has to make room for, and a status region
+              that exists before it changes is one a screen reader announces.
+              Wide windows show the copy in the list row instead (below). */}
+          <div className="result-count result-count-controls" role="status">
+            {countText}
+          </div>
         </div>
       </div>
 

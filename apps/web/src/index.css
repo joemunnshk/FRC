@@ -15,6 +15,102 @@
    cards, landscape promos, boxed sets.
    --------------------------------------------------------------------------- */
 
+/* Metric-matched stand-ins for the three web faces, so the swap moves nothing.
+
+   Google Fonts serves all three with font-display: swap, so on a first visit
+   the page paints in a local face and repaints when the real one lands. The
+   local faces are a different size: Inter is about 6% wider than Arial and
+   taller in the line, Instrument Serif is about 17% narrower than Times, and
+   Space Mono's line box is 30% taller than Courier's. On the home page that
+   made the hero 25px taller after the swap and pushed the toolbar and the
+   whole grid down with it.
+
+   Each fallback below is a local face scaled to the web face: size-adjust is
+   the ratio of their advance widths, and the ascent and descent overrides
+   are the web face's own vertical metrics (divided by size-adjust, which
+   scales them again), measured in the browser against the loaded fonts.
+   They sit second in each stack, so they only ever stand in during the swap.
+   Arial, Times New Roman and Courier New ship with macOS and Windows; where
+   none of them exists the src fails, the face is skipped and the stack falls
+   through to the system face exactly as before. */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('ArialMT');
+  font-weight: 100 500;
+  size-adjust: 106.5%;
+  ascent-override: 91.1%;
+  descent-override: 22.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT');
+  font-weight: 600 900;
+  /* Matched on the semibold names in the tiles, which is most of the bold
+     text on the site: at the 102% that suits lowercase, four names on the
+     Universe list wrapped to a second line during the swap. */
+  size-adjust: 100.7%;
+  ascent-override: 96.3%;
+  descent-override: 23.8%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Instrument Serif Fallback';
+  src: local('Times New Roman'), local('TimesNewRomanPSMT');
+  font-style: normal;
+  size-adjust: 82.7%;
+  ascent-override: 119.7%;
+  descent-override: 37.5%;
+  line-gap-override: 0%;
+}
+
+/* Instrument Serif's figures are wide for its letters, so one scale cannot
+   fit both: at the letters' 82.7% a hero year came out 29px narrower and
+   the rule beside it slid along when the real face landed. Digits get their
+   own scale; the vertical metrics are the same web-face values. */
+@font-face {
+  font-family: 'Instrument Serif Fallback';
+  src: local('Times New Roman'), local('TimesNewRomanPSMT');
+  font-style: normal;
+  unicode-range: U+0030-0039;
+  size-adjust: 72.8%;
+  ascent-override: 136%;
+  descent-override: 42.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Instrument Serif Fallback';
+  src: local('Times New Roman Italic'), local('TimesNewRomanPS-ItalicMT');
+  font-style: italic;
+  size-adjust: 86.3%;
+  ascent-override: 114.7%;
+  descent-override: 35.9%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Space Mono Fallback';
+  src: local('Courier New'), local('CourierNewPSMT');
+  font-weight: 100 500;
+  size-adjust: 102%;
+  ascent-override: 109.8%;
+  descent-override: 35.3%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Space Mono Fallback';
+  src: local('Courier New Bold'), local('CourierNewPS-BoldMT');
+  font-weight: 600 900;
+  size-adjust: 102%;
+  ascent-override: 109.8%;
+  descent-override: 35.3%;
+  line-gap-override: 0%;
+}
+
 /* The signature ramp. Declared once; used on the masthead rule. */
 :root {
   --brand-ramp: linear-gradient(
@@ -55,9 +151,20 @@
 
   /* Perfectly Nineties and PP Supply Mono are licensed Pangram Pangram faces.
      These are the free stand-ins that collectorcrypt.com itself also loads. */
-  --display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
-  --sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --display: 'Instrument Serif', 'Instrument Serif Fallback', Georgia, 'Times New Roman', serif;
+  --sans: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
+  --mono: 'Space Mono', 'Space Mono Fallback', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* The width of a "0" in Inter and in Instrument Serif, as a fraction of
+     the font size: what 1ch resolves to once the web face has loaded. Prose
+     measures used to be set in ch, and ch is taken from whichever face is
+     rendering, so during the font swap every measure was 6% (Inter) or 10%
+     (Instrument Serif) narrower, the paragraphs wrapped differently and the
+     page below them moved when the real face arrived. These are the same
+     widths, pinned to the font size instead. Space Mono's fallback already
+     has the same "0", so mono measures stay in ch. */
+  --ch-sans: 0.6309em;
+  --ch-display: 0.46em;
 
   --ease: 150ms cubic-bezier(0.4, 0, 0.2, 1);
 
@@ -384,7 +491,7 @@ main:focus {
    line so it breaks into two tidy lines rather than one long ribbon. */
 .subtitle {
   margin: 0;
-  max-width: 46ch;
+  max-width: calc(46 * var(--ch-sans));
   font-size: 0.95rem;
   line-height: 1.5;
   color: var(--ink-soft);
@@ -698,7 +805,7 @@ main:focus {
 .result-count {
   margin-left: auto;
   /* Reserved so appearing and disappearing never reflows the control row. */
-  min-width: 14ch;
+  min-width: calc(14 * var(--ch-sans));
   text-align: right;
   font-family: var(--mono);
   font-size: 0.7rem;
@@ -751,24 +858,17 @@ main:focus {
   background: var(--bg-page);
   box-shadow: 0 0 0 1px var(--border);
   transition: background var(--ease), box-shadow var(--ease);
-  /* The gallery renders 289 tiles into one grid, 2,624 DOM nodes over a
-     24,000px document. Rather than virtualise and give up native find-in-page
-     and Cmd-click, let the browser skip rendering tiles that are off screen.
-     contain-intrinsic-size is the tile's real height, so the scrollbar stays
-     honest for skipped tiles instead of jumping as they come into view. */
-  content-visibility: auto;
-  /* Height only, and deliberately split across the two properties.
-     contain-intrinsic-size with a single value applies it to BOTH axes, so
-     every off-screen tile was telling the grid it was 420px WIDE. Grid
-     columns size to their content, so on a 390px phone the two columns came
-     out 420px each: 840px of grid in a 390px window, which is why the page
-     scrolled sideways before it scrolled down. The width comes from the
-     column; only the height needs a guess. */
-  contain-intrinsic-width: none;
-  contain-intrinsic-height: auto 420px;
+  /* The gallery renders 289 tiles into one grid (1,025 on Pokemon), so the
+     browser is still allowed to skip the off-screen ones; that now happens
+     on .tile-thumb below rather than here. Skipping the whole tile meant
+     guessing its height with contain-intrinsic-size, and the guess was
+     wrong: 420px against a real 495px on a 1280px window, so every row grew
+     75px as it came into view, the document grew by 3,100px over a scroll
+     through Rookies, and a restored scroll position landed rows away from
+     where the reader left. */
   /* A grid item will not shrink below its content's min-content width unless
-     it is told it may. Without this, one long unbroken set name does the same
-     damage the line above used to. */
+     it is told it may. Without this, one long unbroken set name widens its
+     column and pushes the grid off the side of a phone. */
   min-width: 0;
 }
 
@@ -823,6 +923,14 @@ main:focus {
    would otherwise overflow its box and break the row's alignment. */
 .card-tile .tile-thumb {
   position: relative;
+  /* Off-screen thumbnails are skipped here instead of whole tiles. While
+     skipped the box is sized as if empty, and an empty box with a definite
+     width still takes its height from aspect-ratio, so the reservation is
+     exact at every column width and nothing moves when it is rendered. No
+     contain-intrinsic-size, on purpose: any guess would be the bug again.
+     The containment this adds is paint and layout, which overflow: hidden
+     and position: relative below already imply for this box. */
+  content-visibility: auto;
   /* 5:7, the proportion of a trading card, matching the image canvas. A
      portrait card now fills the tile instead of floating in it, which is what
      lets the padding below come down to almost nothing. */
@@ -1069,7 +1177,7 @@ main:focus {
 
 .detail-info .field-value {
   margin-top: 0.6rem;
-  max-width: 65ch;
+  max-width: calc(65 * var(--ch-sans));
   color: var(--ink-soft);
   line-height: 1.7;
 }
@@ -1134,7 +1242,7 @@ main:focus {
 
 .no-card-note {
   margin-top: 1.5rem;
-  max-width: 65ch;
+  max-width: calc(65 * var(--ch-sans));
   padding: 1rem 1.25rem;
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -1147,7 +1255,7 @@ main:focus {
 .fact-list {
   margin: 0.7rem 0 0;
   padding-left: 1.1rem;
-  max-width: 65ch;
+  max-width: calc(65 * var(--ch-sans));
   color: var(--ink-soft);
   line-height: 1.7;
 }
@@ -1293,7 +1401,7 @@ main:focus {
     font-size: 0.82rem;
     line-height: 1.45;
     text-align: center;
-    max-width: 34ch;
+    max-width: calc(34 * var(--ch-sans));
   }
 
   /* Pinned, the tabs and both dropdowns ate half a phone screen. */
@@ -2142,7 +2250,7 @@ main:focus {
    reserves for catalogue furniture, at about 80 characters a line. The card
    pages already set prose at 65ch in --ink-soft; this now matches them. */
 .method-page {
-  max-width: 65ch;
+  max-width: calc(65 * var(--ch-sans));
   margin: 0 auto;
   padding: 1.75rem 1.5rem 2rem;
 }
@@ -3122,7 +3230,7 @@ html.has-overlay body {
 
 .contribute-sent p {
   margin: 0;
-  max-width: 55ch;
+  max-width: calc(55 * var(--ch-sans));
   color: var(--ink-soft);
   line-height: 1.7;
 }
@@ -3175,7 +3283,7 @@ html.has-overlay body {
   margin: 1.2rem 0 0;
   padding-top: 1.1rem;
   border-top: 1px solid var(--border);
-  max-width: 55ch;
+  max-width: calc(55 * var(--ch-sans));
   color: var(--ink-faint);
   font-size: 0.86rem;
   line-height: 1.6;
@@ -3291,6 +3399,22 @@ html.has-overlay body {
   color: var(--ink-faint);
   font-size: 0.82rem;
   line-height: 1.45;
+}
+
+/* The captions share one grid cell (see CardPhotos): the ghosts give the
+   cell its height and are never seen; the live caption is drawn over them. */
+.photo-caption-cell {
+  display: grid;
+  margin-top: 0.55rem;
+}
+
+.photo-caption-cell > .photo-caption {
+  grid-area: 1 / 1;
+  margin: 0;
+}
+
+.photo-caption-ghost {
+  visibility: hidden;
 }
 
 .photo-count {
@@ -3470,7 +3594,7 @@ html.has-peek .to-top {
 
 .egg-what {
   margin: 0.3rem 0 0;
-  max-width: 55ch;
+  max-width: calc(55 * var(--ch-sans));
   color: var(--ink-soft);
   line-height: 1.6;
 }
@@ -3515,7 +3639,7 @@ html.has-peek .to-top {
 
 .legal-page p,
 .legal-page li {
-  max-width: 68ch;
+  max-width: calc(68 * var(--ch-sans));
   color: var(--ink-soft);
   line-height: 1.75;
 }
@@ -4245,7 +4369,7 @@ html.has-peek .to-top {
 
 .mast-desc {
   margin: 0.7rem 0 0;
-  max-width: 52ch;
+  max-width: calc(52 * var(--ch-sans));
   text-align: center;
   color: var(--ink-soft);
   font-size: 0.98rem;
@@ -4298,7 +4422,7 @@ html.has-peek .to-top {
   .mast-desc {
     margin-top: 0.45rem;
     font-size: 0.86rem;
-    max-width: 34ch;
+    max-width: calc(34 * var(--ch-sans));
   }
 
   .mast-bar {
@@ -4720,7 +4844,7 @@ html.has-peek .to-top {
 .hero-title {
   grid-area: title;
   margin: 0;
-  max-width: 16ch;
+  max-width: calc(16 * var(--ch-display));
   font-family: var(--display);
   font-weight: 400;
   font-size: clamp(2rem, 8.2vw, 3.9rem);
@@ -4836,7 +4960,7 @@ html.has-peek .to-top {
 
 .hero-story {
   margin: 0.4rem auto 0;
-  max-width: 40ch;
+  max-width: calc(40 * var(--ch-sans));
   color: var(--ink-soft);
   font-size: 0.95rem;
   line-height: 1.55;
@@ -4966,7 +5090,7 @@ html.has-peek .to-top {
 
   .hero-story {
     margin-left: 0;
-    max-width: 48ch;
+    max-width: calc(48 * var(--ch-sans));
     font-size: 1rem;
   }
 
@@ -5005,4 +5129,130 @@ html.has-peek .to-top {
   box-shadow: none;
   padding: 0;
   outline: 0;
+}
+
+/* ---------------------------------------------------------------------------
+   The filter count, in a slot that never has to be made.
+
+   It used to be rendered only while a filter was narrowing the list, so the
+   first keystroke inserted it into the controls row: on Pokemon at 1280px,
+   where the three Pokédex filters already fill that row, it wrapped onto a
+   line of its own and dropped the whole grid 34px; on a phone it took 130px
+   from the Sort pill. Both copies are now always in the DOM and only their
+   text changes (see the gallery route), so their boxes never come or go.
+   --------------------------------------------------------------------------- */
+
+/* Wide windows: in the list row, left of Random. Absolutely placed, so it
+   takes no room in that row. From 1280px the run between the Pokémon pill
+   and Random is wide enough for the longest copy, "Showing 1024 of 1025",
+   with room to spare for the short counts a search usually leaves. */
+.result-count-tabs {
+  display: none;
+}
+
+@media (min-width: 1280px) {
+  .tabs-row-end {
+    position: relative;
+  }
+
+  .toolbar .result-count-tabs {
+    display: block;
+    position: absolute;
+    top: 50%;
+    right: calc(100% + 0.75rem);
+    min-width: 0;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  .toolbar .result-count-controls {
+    display: none;
+  }
+}
+
+/* Between a phone and a wide window it stays at the end of the controls
+   row, reserving the width of its longest copy rather than 14 characters of
+   it. Where that does not fit on the row it takes a line of its own, but it
+   takes it all the time, not on the first keystroke. */
+@media (min-width: 641px) and (max-width: 1279px) {
+  .toolbar .result-count-controls {
+    min-width: 11.25em;
+  }
+}
+
+/* Phone: the count shares the Sort pill's row, in a slot as wide as its
+   longest copy, "Showing 1024 of 1025". Sort was the whole row and lost
+   130px the moment a filter applied; it now has the rest of the row all the
+   time, which still fits "Oldest first" and "Pokédex order". Sort moves to
+   the end of the dropdowns so the count can sit beside it; Universe, or the
+   Pokédex filters, stay where they were. With the drawer closed the count
+   falls in beside the Filters button instead, which is the button's doing. */
+@media (max-width: 640px) {
+  /* A 10rem basis is too wide to fit beside Universe, so Sort always opens
+     the row the count sits on, and then grows into what the count leaves. */
+  .toolbar .controls .pill-select.w-sort {
+    order: 2;
+    flex: 1 1 10rem;
+  }
+
+  .toolbar .result-count-controls {
+    order: 3;
+    flex: 0 0 auto;
+    min-width: 11.25em;
+    margin-left: 0;
+  }
+}
+
+/* Wherever the count sits in the flow, the empty slot is as tall as the
+   controls beside it. An empty div is 0px tall, so the first character of
+   copy would otherwise still have added a line to a row of its own. */
+@media (max-width: 1279px) {
+  .toolbar .result-count-controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: var(--ctl-h, 2.25rem);
+  }
+}
+
+/* Both labels of the Filters button share one cell and only the current one
+   is visible, so the button is the width of "Hide filters" in either state
+   and does not resize under the thumb that pressed it. */
+.filters-toggle-label {
+  display: grid;
+}
+
+.filters-toggle-label > span {
+  grid-area: 1 / 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.filters-toggle-label > .is-off {
+  visibility: hidden;
+}
+
+/* The peek panel lies over the page instead of narrowing it. Insetting the
+   body by the panel's width reflowed everything on open and close: the grid
+   went from five columns to four and the toolbar wrapped 44px taller, a
+   layout shift of 0.78 on every roll from a closed panel. The panel was
+   already a translucent, blurred sheet made to sit over the grid; now it
+   does, and the page under it never moves. */
+html.has-peek body {
+  padding-right: 0;
+}
+
+/* On a phone the count is just "12 of 1025": "Showing" cost the Sort pill
+   enough room to cut "Pokédex order" short. The slot reserves the longest
+   short copy, "1024 of 1025". */
+@media (max-width: 640px) {
+  .toolbar .result-count-controls {
+    min-width: 7em;
+  }
+
+  .rc-word {
+    display: none;
+  }
 }

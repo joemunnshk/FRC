@@ -472,14 +472,30 @@ function CardPhotos({ card }: { card: Card }) {
               →
             </button>
           </div>
-          {/* role="status" so the caption is announced on change rather than
-              silently replaced under a reader. */}
-          <p className="photo-caption" role="status">
-            <span className="photo-count">
-              {show + 1}/{photos.length}
-            </span>{' '}
-            {photo.caption}
-          </p>
+          {/* Every caption is laid out in the same cell and only the current
+              one is shown, so the cell is as tall as this card's longest
+              caption and the page under it never moves as you step through.
+              A fixed two-line reserve was not enough: the Mickey Mouse
+              entry's second caption runs to three lines and pushed the text
+              under the photograph down 42px. */}
+          <div className="photo-caption-cell">
+            {photos.map((p, i) => (
+              <p key={p.file} className="photo-caption photo-caption-ghost" aria-hidden="true">
+                <span className="photo-count">
+                  {i + 1}/{photos.length}
+                </span>{' '}
+                {p.caption}
+              </p>
+            ))}
+            {/* role="status" so the caption is announced on change rather
+                than silently replaced under a reader. */}
+            <p className="photo-caption" role="status">
+              <span className="photo-count">
+                {show + 1}/{photos.length}
+              </span>{' '}
+              {photo.caption}
+            </p>
+          </div>
         </>
       )}
     </div>

@@ -318,7 +318,13 @@ function TallyForm({
         data-tally-src={tallyEmbedUrl({ card, entry, kind, page })}
         loading="lazy"
         width="100%"
-        height="600"
+        /* The height Tally's script sets once the form has loaded, measured
+           at 375px and at 1280px wide (it is 1555 at both). Starting at 600
+           meant the form grew by 955px a moment after the page settled and
+           shoved the note and the footer down the page. Starting at the
+           height it will be means the script's resize changes nothing. If
+           the script never runs, the form scrolls inside this box as before. */
+        height="1555"
         frameBorder={0}
         marginHeight={0}
         marginWidth={0}
