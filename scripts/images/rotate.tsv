@@ -30,3 +30,68 @@ dc-blackhawk.jpg	-90
 # photographed with the slab on its side, so the label ran top to bottom.
 # The slab stands up; the card lies in it the way PSA holds it.
 superman-1940-no1.jpg	-90
+
+# Landscape cards, turned upright so they fill the 5:7 tile (Joe, 1 December
+# 2026), a quarter turn clockwise: the way PSA holds a landscape card in its
+# slab, top edge to the right. Found by node scripts/audit.js. Slabs
+# photographed on their side turn whichever way puts the label at the top
+# (-90 below). Not here, though flagged by shape: Star Trek and Fortnite
+# (upright slabs on a wide background), the Gorenger strip of four portrait
+# cards, the round Luigi menko and Padme (an upright card lying at an angle).
+disneyprincess.jpg	90
+anpanman.jpg	90
+callofduty.jpg	90
+transformers.jpg	90
+elmer-1964-primrose.jpg	90
+lionking.jpg	90
+dragonball.jpg	90
+demonslayer.jpg	90
+dceu.jpg	90
+yoshi.jpg	90
+sonic.jpg	90
+hansolo.jpg	-90
+homer.jpg	-90
+spock.jpg	90
+robotnik.jpg	90
+penguin.jpg	90
+robocop.jpg	90
+roadrunner.jpg	90
+wilee-1964-primrose.jpg	90
+taz.jpg	90
+hermione.jpg	-90
+ron.jpg	90
+snape.jpg	90
+bowser.jpg	90
+belle.jpg	90
+fiona.jpg	90
+hawkeye.jpg	90
+ff-1967-phila-6.jpg	90
+krillin-1988-carddass.jpg	90
+bulma-1988-carddass.jpg	90
+roshi-1988-carddass.jpg	90
+piccolo-1989-carddass.jpg	90
+magneto-1984-leaf.jpg	90
+storm-1984-leaf.jpg	90
+shang-chi-1975-topps.jpg	90
+mufasa-1994-skybox.jpg	90
+scar-1994-skybox.jpg	90
+nala-1994-skybox.jpg	90
+rafiki-1994-skybox.jpg	90
+timon-1994-skybox.jpg	90
+pumbaa-1994-skybox.jpg	90
+tails-1993-topps.jpg	90
+bumblebee.jpg	-90
+minnie-mouse.jpg	90
+sulley.jpg	90
+mr-incredible.jpg	90
+pink-panther.jpg	90
+chewbacca.jpg	-90
+sw-anakin.jpg	90
+sw-quigon.jpg	90
+sw-maul.jpg	90
+sw-jabba.jpg	-90
+papa-smurf-1982-panini.jpg	90
+smurfette.jpg	90
+sp-cartman.jpg	90
+sp-kyle.jpg	-90
+sp-kenny.jpg	90

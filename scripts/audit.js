@@ -307,12 +307,13 @@ Object.entries(seen).forEach(([k, v]) => {
   if (v.length > 1) add('A. same character and year twice', `${k} — ${v.join(', ')}`)
 })
 
-// A card's main photograph has to read as a portrait card in a 5:7 tile.
-// A landscape card centred on the canvas floats as a thin strip, and turning
-// it upright puts the artwork on its side; both have been rejected. A graded
-// slab is always portrait with its label upright, so a landscape card's main
-// photograph should be its slab, with the raw card as a supporting photo.
-// Measured on the content, not the file: every file is padded to 800x1120.
+// A card's main photograph has to fill the 5:7 tile. A landscape card
+// centred on the canvas floats as a thin strip in a grid of portrait cards,
+// so landscape cards are turned upright (Joe, 1 December 2026): add the file
+// to scripts/images/rotate.tsv, 90 for a raw card, whichever way puts the
+// label on top for a slab, and run reprocess.sh on it. Measured on the
+// content, not the file: every file is padded to 800x1120. A photo that is
+// wide only because of its background wants a crop in crops.tsv instead.
 {
   const { execFileSync } = require('child_process')
   const inspect = require('path').join(__dirname, 'images', 'inspect')
@@ -325,7 +326,7 @@ Object.entries(seen).forEach(([k, v]) => {
       const m = line.match(/^(\S+)\t.*box=(\d+)x(\d+)/)
       if (!m || +m[2] <= +m[3] * 1.02) continue
       for (const c of primaries.filter((x) => x.image === m[1]))
-        add('landscape main photo (use a slab photo first)', `${c.id}  ${m[2]}x${m[3]}`)
+        add('landscape main photo (turn upright in rotate.tsv, or crop)', `${c.id}  ${m[2]}x${m[3]}`)
     }
   }
 }
