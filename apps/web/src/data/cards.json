@@ -2892,15 +2892,11 @@
     "setInfo": "Leaf Star Trek #2 'Attempted Mutiny'",
     "rawPriceUsd": "$55 – $120",
     "priceBasis": "raw",
-    "image": "kirk-1967-leaf-psa.jpg",
+    "image": "kirk.jpg",
     "extraImages": [
       {
         "file": "kirk-1967-leaf-psa-ref.jpg",
         "caption": "PSA's own reference scan of the card, out of its holder."
-      },
-      {
-        "file": "kirk-1967-leaf-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
       }
     ],
     "note": "The signed PSA/DNA copy recorded here earlier is no longer the best available: this is an unsigned PSA NM-MT 8 of the same card, cert 02092679, with nothing across the picture.",
