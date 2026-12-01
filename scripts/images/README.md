@@ -77,3 +77,42 @@ Fill ratios, for reference: the median card occupies about 85% of its frame and
 none is below 55%. Where a card looks small it is almost always a narrow card at
 full height, which is correct and cannot be improved without cropping into the
 card itself.
+
+## Slab photos from PSA and CGC
+
+A graded card's best photograph is the grader's own scan of its slab: PSA
+and CGC both photograph the slabs they grade, front and back, at 1,400 to
+3,500 pixels wide. Every entry whose photo is a slab should use it. The
+entry's `exampleCert` in card-details.json names the slab.
+
+1. **Collect the photo URLs** (needs a browser). psacard.com and
+   cgccards.com are behind Cloudflare's bot check; a script cannot read the
+   cert pages and must not try to get past the check. Open a cert page in
+   Chrome and run `slab-urls.js` in that tab with the certs filled in. On
+   PSA it reads the whole list from one tab; on CGC, open each cert page and
+   run it with an empty list. Keep to about one cert every 5 seconds;
+   Cloudflare challenges after ~15 quick requests, and the snippet stops
+   when it sees a challenge. `slab-todo.txt` lists the certs not done yet.
+   PSA's API (`api.psacard.com/publicapi`, key in `.psa-token`) would do
+   this without a browser, but the key currently answers "limited to
+   approved customers".
+2. **Download and install**: `./slab-photos.sh <urls-file>`. The images
+   live on PSA's CloudFront and CGC's S3, which are open. The script saves
+   the originals as `<id>-psa.jpg` / `<id>-psa-back.jpg` (or `-cgc`), makes
+   the front the main photo, adds the back as the second photo, and runs
+   them through `reprocess.sh`. It edits only those entries' lines in
+   cards.json.
+3. **Check**: a contact sheet with `./grid`, then `node scripts/audit.js`.
+   Delete the photos it lists as orphans from `apps/web/public/cards` (the
+   originals stay in `.image-originals`). Build.
+
+URL shapes, for reference. PSA: the cert page lists
+`d1htnxwo4o0jhw.cloudfront.net/cert/<internal id>/<hash>.jpg`, front first;
+the full-size file is the one with no `small/`, `medium/` or `large/` folder.
+PSA only photographs slabs graded in roughly the last five years. CGC:
+`ccg-imaging-<line>-production.s3.amazonaws.com/<uuid>/<prefix><cert>_OBV.jpg`
+(front) and `_REV.jpg` (back); drop the `@500x834` suffix and the `TN_` prefix
+for full size. The uuid is not derivable from the cert, so the page is needed.
+
+A slab photo whose entry has no `exampleCert` needs the cert read off the
+label first, then recorded in card-details.json.

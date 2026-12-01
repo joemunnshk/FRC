@@ -40,7 +40,13 @@
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #10 ‘T.M.N.T.’ — PSA 8",
     "rawPriceUsd": "$4 – $15",
     "priceBasis": "raw",
-    "image": "tmnt.jpg",
+    "image": "tmnt-1989-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "tmnt-1989-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 20,
     "revenueBillions": 17.4,
@@ -135,7 +141,13 @@
     "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-001 ‘SpongeBob’ (Aquatic Amigos), First Edition",
     "rawPriceUsd": "$190 – $375",
     "priceBasis": "raw",
-    "image": "spongebob.jpg",
+    "image": "spongebob-2003-upper-deck-psa.jpg",
+    "extraImages": [
+      {
+        "file": "spongebob-2003-upper-deck-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 21,
     "revenueBillions": 16.6,
@@ -232,7 +244,13 @@
     "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-004 — Aquatic Amigos, First Edition",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "patrick-2003-upperdeck.jpg",
+    "image": "patrick-star-2003-upperdeck-psa.jpg",
+    "extraImages": [
+      {
+        "file": "patrick-star-2003-upperdeck-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "Still unresolved: raw sales of AA-004 are too scattered to price. One sold at $0.99, which is out of line with every other card in the opening six.",
     "psaPop": {
       "cardNo": "4",
@@ -386,7 +404,13 @@
     "setInfo": "Topps Star Wars Series 1 (Blue Border), #1 of 66",
     "rawPriceUsd": "$150 – $200",
     "priceBasis": "raw",
-    "image": "starwars.jpg",
+    "image": "star-wars-1977-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "star-wars-1977-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 4,
     "revenueBillions": 46.7,
@@ -512,7 +536,13 @@
     "setInfo": "Wizards of the Coast Harry Potter TCG Base Set, #8/116 (Holo)",
     "rawPriceUsd": "$300",
     "priceBasis": "raw",
-    "image": "harrypotter.jpg",
+    "image": "harry-potter-2001-wotc-psa.jpg",
+    "extraImages": [
+      {
+        "file": "harry-potter-2001-wotc-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 9,
     "revenueBillions": 34.7,
@@ -583,7 +613,13 @@
     "setInfo": "Topps Batman \"Black Bat\" #1 \"The Batman\" — 55 cards, art by Norman Saunders",
     "rawPriceUsd": "$220 – $475",
     "priceBasis": "raw",
-    "image": "batman.jpg",
+    "image": "batman-1966-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "batman-1966-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 12,
     "revenueBillions": 29.9,
@@ -618,7 +654,13 @@
     "setInfo": "Donruss Marvel Super Heroes #34 (of 66)",
     "rawPriceUsd": "$1,500 – $3,350",
     "priceBasis": "raw",
-    "image": "spiderman.jpg",
+    "image": "spiderman-1966-donruss-psa.jpg",
+    "extraImages": [
+      {
+        "file": "spiderman-1966-donruss-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 13,
     "revenueBillions": 26.8,
@@ -708,7 +750,13 @@
     "setInfo": "Topps Chrome Disney 100 #95 ‘Lightning McQueen’ (13 December 2023)",
     "rawPriceUsd": "$15 – $90",
     "priceBasis": "raw",
-    "image": "mcqueen-2023-disney100-95.jpg",
+    "image": "cars-2025-topps-chrome-psa.jpg",
+    "extraImages": [
+      {
+        "file": "cars-2025-topps-chrome-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 17,
     "revenueBillions": 21.5,
@@ -899,7 +947,13 @@
     "setInfo": "Primrose Confectionery Bugs Bunny #31 'Morning Exercise' (UK, 1964, 50 cards, Series B.B.1.)",
     "rawPriceUsd": "$28",
     "priceBasis": "raw",
-    "image": "pepe-1964-primrose.jpg",
+    "image": "pepe-le-pew-1964-primrose-psa.jpg",
+    "extraImages": [
+      {
+        "file": "pepe-le-pew-1964-primrose-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date.",
     "psaPop": {
       "cardNo": "31",
@@ -923,7 +977,13 @@
     "setInfo": "SkyBox Toy Story #1, 90-card base set — shown: #31 ‘Woody’, PSA 9",
     "rawPriceUsd": "$15 – $60",
     "priceBasis": "set",
-    "image": "toystory.jpg",
+    "image": "toy-story-1995-skybox-psa.jpg",
+    "extraImages": [
+      {
+        "file": "toy-story-1995-skybox-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 22,
     "revenueBillions": 16,
@@ -1042,7 +1102,13 @@
     "setInfo": "Donruss Marvel Super Heroes — no dedicated Avengers set; shown: #1 'I Love These Class Parties!'",
     "rawPriceUsd": "$120 – $400",
     "priceBasis": "raw",
-    "image": "captain-america-1966-donruss-1.jpg",
+    "image": "avengers-1966-donruss-psa.jpg",
+    "extraImages": [
+      {
+        "file": "avengers-1966-donruss-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 28,
     "revenueBillions": 14.3,
@@ -1112,7 +1178,13 @@
     "setInfo": "Upper Deck World of Warcraft TCG: Heroes of Azeroth 267/361 ‘Warchief Thrall’ (Epic), 361 cards",
     "rawPriceUsd": "$3 – $10",
     "priceBasis": "raw",
-    "image": "warcraft.jpg",
+    "image": "warcraft-2006-upper-deck-cgc.jpg",
+    "extraImages": [
+      {
+        "file": "warcraft-2006-upper-deck-cgc-back.jpg",
+        "caption": "The back, in the same CGC holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 31,
     "revenueBillions": 12.4,
@@ -1235,7 +1307,13 @@
     "setInfo": "Topps Jurassic Park #16, 88-card base set",
     "rawPriceUsd": "$20 – $60",
     "priceBasis": "set",
-    "image": "jurassicpark.jpg",
+    "image": "jurassic-park-1993-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "jurassic-park-1993-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 37,
     "revenueBillions": 10.1,
@@ -1318,7 +1396,13 @@
     "setInfo": "Somportex James Bond Film Scenes #1 'Sean Connery as James Bond 007 in Goldfinger' (UK, 1964, 60 cards)",
     "rawPriceUsd": "$200",
     "priceBasis": "raw",
-    "image": "bond-1964-somportex-1.jpg",
+    "image": "james-bond-1965-philadelphia-psa.jpg",
+    "extraImages": [
+      {
+        "file": "james-bond-1965-philadelphia-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 41,
     "revenueBillions": 9.75,

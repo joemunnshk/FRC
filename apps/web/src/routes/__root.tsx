@@ -169,7 +169,7 @@ function RootLayout() {
             <span className="mast-wordmark">Fictional Rookie Cards</span>
           </Link>
           <p className="mast-desc" ref={descRef}>
-            An FRC is the first trading card ever printed for a fictional character.
+            An FRC is the first licensed trading card ever printed for a fictional character.
           </p>
           {/* The bar: the strip of the header that stays on screen. */}
           <div className="mast-bar">
