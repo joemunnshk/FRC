@@ -116,3 +116,24 @@ for full size. The uuid is not derivable from the cert, so the page is needed.
 
 A slab photo whose entry has no `exampleCert` needs the cert read off the
 label first, then recorded in card-details.json.
+
+### Finding a newer slab when the cert on file has no photo
+
+PSA only photographs slabs graded in roughly the last five years (certs
+below about 60 million never have photos; above about 70 million nearly
+always do). For an old slab, or a raw card, find a recently graded copy:
+
+1. Open the old cert's page (`/cert/<cert>/psa`): it links the card's spec,
+   `/spec/psa/<specId>`. Or search `/auctionprices/search?q=...`.
+2. In a psacard.com tab signed in to a PSA account, call
+   `/api/psa/trpc/researchJourney.getSalesBySpecId?batch=1&input=` with
+   `{"0": base64(JSON {"json": {specId, grade: "10", gradingType: "ALL",
+   qualifiers: "NON_QUALIFIERS", pageSize: 5, timeRange: 0, cursor: 1,
+   direction: "forward"}})}`. Each graded sale carries its `certNumber`.
+   Walk grades from 10 down (highest grade preferred), newest certs first,
+   and take the first cert whose page has photos.
+3. The spec page also holds PSA's reference scan of the raw card
+   (`d1htnxwo4o0jhw.cloudfront.net/spec/<specId>/<hash>.jpg`). It goes in
+   as the entry's second photo, before the slab's back.
+4. Update the entry's `exampleCert` (grade and cert), and any grade named in
+   its set line, then run `slab-photos.sh` as above.

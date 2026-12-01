@@ -2,7 +2,11 @@
 #
 # Done: 76 entries now use the grader's own scan (73 PSA, 3 CGC).
 #
-# No photo at PSA (slabs graded before PSA began photographing them):
+# Newer slabs found 2 Dec 2026 for 15 of the 16 old certs below, via PSA's
+# sales data (getSalesBySpecId carries certNumber); each also has PSA's
+# reference scan as its second photo. Still none: doctorwho-1965-dalek.
+#
+# Were: no photo at PSA (slabs graded before PSA began photographing them):
 # 28976740 23058012 22159653 03628433 16119457 15004156 02092679 178975106
 # 66147061 81513675 40792473 66120930 56486086 43508377 61095435 66119864
 #

@@ -81,7 +81,17 @@
     "setInfo": "Bandai 1st Generation, released September 1998 (Japan) — 42 cards, Blue-Eyes White Dragon #9",
     "rawPriceUsd": "$30 – $75",
     "priceBasis": "raw",
-    "image": "yugioh.jpg",
+    "image": "yugioh-bandai-1998-psa.jpg",
+    "extraImages": [
+      {
+        "file": "yugioh-bandai-1998-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "yugioh-bandai-1998-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -500,7 +510,17 @@
     "setInfo": "Donruss Marvel Super Heroes #12 — Iron Man run, cards 12–22",
     "rawPriceUsd": "$170 – $400",
     "priceBasis": "raw",
-    "image": "mcu.jpg",
+    "image": "mcu-1966-donruss-ironman-psa.jpg",
+    "extraImages": [
+      {
+        "file": "mcu-1966-donruss-ironman-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "mcu-1966-donruss-ironman-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 8,
     "revenueBillions": 35.2,
@@ -1521,7 +1541,17 @@
     "setInfo": "Topps Marvel Super Heroes Stickers — die-cut sticker, “I'm a Sight for Sore Eyes!”",
     "rawPriceUsd": "$30 – $350",
     "priceBasis": "graded",
-    "image": "xmen.jpg",
+    "image": "xmen-1976-topps-cyclops-psa.jpg",
+    "extraImages": [
+      {
+        "file": "xmen-1976-topps-cyclops-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "xmen-1976-topps-cyclops-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 48,
     "revenueBillions": 8.35,
@@ -1555,7 +1585,17 @@
     "setInfo": "Gum, Inc. Superman (R145) #1 — the set's first card, 72 cards",
     "rawPriceUsd": "$1,500",
     "priceBasis": "raw",
-    "image": "superman-1940-no1.jpg",
+    "image": "superman-1940-gum-inc-psa.jpg",
+    "extraImages": [
+      {
+        "file": "superman-1940-gum-inc-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "superman-1940-gum-inc-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 49,
     "revenueBillions": 8.2,
@@ -2377,7 +2417,17 @@
     "setInfo": "Topps Batman 'Black Bat' #25 'The Cat Woman'",
     "rawPriceUsd": "$10 – $25",
     "priceBasis": "raw",
-    "image": "catwoman.jpg",
+    "image": "catwoman-1966-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "catwoman-1966-topps-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "catwoman-1966-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "25",
@@ -2408,10 +2458,20 @@
     "franchise": "Batman",
     "character": "The Riddler",
     "year": 1966,
-    "setInfo": "Topps Batman 'Black Bat' #36 'The Riddler' — Riddler cards #36, #37 and #45; shown in PSA 8.5",
+    "setInfo": "Topps Batman 'Black Bat' #36 'The Riddler' — Riddler cards #36, #37 and #45; shown in PSA 10",
     "rawPriceUsd": "$20 – $80",
     "priceBasis": "raw",
-    "image": "riddler.jpg",
+    "image": "riddler-1966-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "riddler-1966-topps-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "riddler-1966-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "“appeared just twice in twenty years” is wrong — the Riddler returned in Batman #171 (1965) and #179 (1966), before the television series.",
     "psaPop": {
       "cardNo": "36",
@@ -2832,7 +2892,17 @@
     "setInfo": "Leaf Star Trek #2 'Attempted Mutiny'",
     "rawPriceUsd": "$55 – $120",
     "priceBasis": "raw",
-    "image": "kirk.jpg",
+    "image": "kirk-1967-leaf-psa.jpg",
+    "extraImages": [
+      {
+        "file": "kirk-1967-leaf-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "kirk-1967-leaf-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "The signed PSA/DNA copy recorded here earlier is no longer the best available: this is an unsigned PSA NM-MT 8 of the same card, cert 02092679, with nothing across the picture.",
     "psaPop": {
       "cardNo": "2",
@@ -3262,7 +3332,17 @@
     "setInfo": "Topps The Empire Strikes Back Series 1, Star File #9 — Yoda",
     "rawPriceUsd": "$8 – $30",
     "priceBasis": "raw",
-    "image": "yoda.jpg",
+    "image": "yoda-1980-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "yoda-1980-topps-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "yoda-1980-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -3294,10 +3374,20 @@
     "franchise": "Star Wars",
     "character": "Boba Fett",
     "year": 1980,
-    "setInfo": "Topps The Empire Strikes Back Series 1, Star File #11 — Boba Fett, PSA 5",
+    "setInfo": "Topps The Empire Strikes Back Series 1, Star File #11 — Boba Fett, PSA 9",
     "rawPriceUsd": "$11 – $30",
     "priceBasis": "raw",
-    "image": "bobafett.jpg",
+    "image": "boba-fett-1980-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "boba-fett-1980-topps-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "boba-fett-1980-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -4233,7 +4323,17 @@
     "setInfo": "Topps Marvel Super Heroes Stickers — die-cut sticker, 'Oh Boy! I Win The Kewpie Doll!', labelled THE PUNISHER",
     "rawPriceUsd": "$103 – $180",
     "priceBasis": "raw",
-    "image": "punisher-1976-topps.jpg",
+    "image": "punisher-1976-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "punisher-1976-topps-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "punisher-1976-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -4371,10 +4471,20 @@
     "id": "ghost-rider-1975-topps",
     "character": "Ghost Rider",
     "year": 1975,
-    "setInfo": "Topps Comic Book Heroes sticker \"Ghost Rider — Peter Fonda Look Out!\", PSA 9",
+    "setInfo": "Topps Comic Book Heroes sticker \"Ghost Rider — Peter Fonda Look Out!\", PSA 10",
     "rawPriceUsd": "$80 – $220",
     "priceBasis": "raw",
-    "image": "ghost-rider-1975-topps.jpg",
+    "image": "ghost-rider-1975-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "ghost-rider-1975-topps-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "ghost-rider-1975-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": ""
   },
   {
@@ -4391,7 +4501,17 @@
     "setInfo": "Topps Comic Book Heroes sticker \"Black Widow — I'm Natasha Fly Me To Miami!\"",
     "rawPriceUsd": "$10 – $16",
     "priceBasis": "raw",
-    "image": "black-widow-1975-psa7.jpg",
+    "image": "black-widow-1975-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "black-widow-1975-topps-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "black-widow-1975-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": ""
   },
   {
@@ -5693,7 +5813,17 @@
     "setInfo": "1974 Wonder Bread Hanna-Barbera Magic Trick Cards #23 \"The Flip-Flop Dime\" (Daphne & Scooby)",
     "rawPriceUsd": "$15 – $16",
     "priceBasis": "raw",
-    "image": "scooby-doo.jpg",
+    "image": "scoobydoo-1974-scooby-psa.jpg",
+    "extraImages": [
+      {
+        "file": "scoobydoo-1974-scooby-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "scoobydoo-1974-scooby-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -7377,8 +7507,18 @@
     "id": "obelisk-2000-g4",
     "character": "Obelisk the Tormentor",
     "year": 2000,
-    "image": "yg-obelisk.jpg",
-    "setInfo": "Konami Yu-Gi-Oh! promo #G4-02 オベリスクの巨神兵 — Duel Monsters 4, Game Boy Color (Japan) — PSA 6",
+    "image": "obelisk-2000-g4-psa.jpg",
+    "extraImages": [
+      {
+        "file": "obelisk-2000-g4-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "obelisk-2000-g4-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
+    "setInfo": "Konami Yu-Gi-Oh! promo #G4-02 オベリスクの巨神兵 — Duel Monsters 4, Game Boy Color (Japan) — PSA 10",
     "rawPriceUsd": "$45 – $68",
     "psaPop": {
       "cardNo": "2",
@@ -7453,8 +7593,18 @@
     "id": "mew-1996-carddass",
     "character": "Mew",
     "year": 1996,
-    "image": "pk-mew.jpg",
-    "setInfo": "Bandai Pokémon Carddass Part 2 #76 ミュウ (Pokédex #151) — prism, Japan — PSA 8",
+    "image": "mew-1996-carddass-psa.jpg",
+    "extraImages": [
+      {
+        "file": "mew-1996-carddass-psa-ref.jpg",
+        "caption": "PSA's own reference scan of the card, out of its holder."
+      },
+      {
+        "file": "mew-1996-carddass-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
+    "setInfo": "Bandai Pokémon Carddass Part 2 #76 ミュウ (Pokédex #151) — prism, Japan — PSA 10",
     "rawPriceUsd": "$229 – $250",
     "released": "1996-10-01",
     "psaPop": {
