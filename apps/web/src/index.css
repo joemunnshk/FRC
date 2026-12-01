@@ -4008,297 +4008,6 @@ html.has-peek .to-top {
   }
 }
 
-/* ===========================================================================
-   The hero
-
-   Six first cards, one at a time, in the order they were printed. The card
-   is the product shot on the right; the year is set large in the display
-   face with the catalogue's hairline running from it to the edge. No
-   eyebrow over the heading, no stat row, no gradient: the card and the one
-   surprising fact about it are the whole pitch.
-   =========================================================================== */
-
-.hero {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: clamp(2rem, 4vw, 3.5rem) 1.5rem clamp(1.75rem, 3vw, 2.75rem);
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-  gap: clamp(2rem, 5vw, 4.5rem);
-  align-items: center;
-}
-
-.hero-title {
-  margin: 0;
-  max-width: 16ch;
-  font-family: var(--display);
-  font-weight: 400;
-  font-size: clamp(2.3rem, 4.6vw, 3.9rem);
-  line-height: 1.02;
-  letter-spacing: -0.025em;
-  text-wrap: balance;
-  color: var(--ink);
-}
-
-.hero-lede {
-  margin: 1rem 0 0;
-  max-width: 46ch;
-  color: var(--ink-soft);
-  font-size: 1.02rem;
-  line-height: 1.6;
-}
-
-.hero-specimen {
-  margin-top: clamp(1.75rem, 3vw, 2.5rem);
-  /* Reserved so a two-line story and a three-line one do not move the
-     picker underneath them as the cards change. */
-  min-height: 11.5rem;
-}
-
-/* The year, and a hairline from it to the edge of the column. */
-.hero-year {
-  margin: 0;
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  font-family: var(--display);
-  font-size: clamp(3.2rem, 6vw, 5.2rem);
-  line-height: 0.9;
-  letter-spacing: -0.03em;
-  color: var(--accent);
-}
-
-.hero-year::after {
-  content: '';
-  flex: 1;
-  height: 1px;
-  background: var(--border);
-  transform: translateY(0.12em);
-}
-
-.hero-name {
-  margin: 0.85rem 0 0;
-  font-family: var(--sans);
-  font-size: 1.15rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-}
-
-.hero-name a {
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.hero-name a:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-  text-decoration-thickness: 1px;
-}
-
-.hero-story {
-  margin: 0.4rem 0 0;
-  max-width: 48ch;
-  color: var(--ink-soft);
-  line-height: 1.55;
-}
-
-.hero-set {
-  margin: 0.55rem 0 0;
-  color: var(--ink-faint);
-  font-family: var(--mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.02em;
-}
-
-/* The picker: the six cards themselves, small, as a hand. */
-.hero-picker {
-  margin-top: 1.5rem;
-  display: flex;
-  gap: 0.6rem;
-}
-
-.hero-pick {
-  padding: 0;
-  border: 0;
-  border-radius: 5px;
-  background: none;
-  cursor: pointer;
-  opacity: 0.5;
-  transform: translateY(0);
-  transition:
-    opacity 200ms ease,
-    transform 260ms cubic-bezier(0.32, 0.72, 0, 1);
-}
-
-.hero-pick img {
-  display: block;
-  width: 48px;
-  height: 67px;
-  object-fit: contain;
-  border-radius: 4px;
-}
-
-.hero-pick:hover {
-  opacity: 0.85;
-}
-
-/* The chosen one rises, the way you would lift a card out of a hand. */
-.hero-pick.on {
-  opacity: 1;
-  transform: translateY(-5px);
-}
-
-.hero-pick:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-.hero-card {
-  display: block;
-  justify-self: center;
-  width: min(100%, 360px);
-}
-
-.hero-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 5 / 7;
-  object-fit: contain;
-  /* A real layer: the card sits on the page. */
-  filter: drop-shadow(0 22px 40px rgba(0, 0, 0, 0.55));
-}
-
-/* The one moment of motion: the change from one card to the next. It does
-   not run on first paint. */
-@keyframes hero-in {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-}
-
-.hero-specimen.is-moving,
-.hero-card img.is-moving {
-  animation: hero-in 420ms cubic-bezier(0.2, 0.7, 0, 1);
-}
-
-@media (max-width: 860px) {
-  .hero {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .hero-card {
-    grid-row: 2;
-    width: min(62%, 260px);
-  }
-
-  .hero-specimen {
-    min-height: 0;
-  }
-}
-
-@media (max-width: 640px) {
-  .hero {
-    padding: 1.5rem 1.1rem 1.25rem;
-  }
-
-  .hero-picker {
-    gap: 0.45rem;
-  }
-
-  .hero-pick img {
-    width: 40px;
-    height: 56px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-specimen.is-moving,
-  .hero-card img.is-moving {
-    animation: none;
-  }
-
-  .hero-pick,
-  .hero-pick.on {
-    transition: opacity 200ms ease;
-    transform: none;
-  }
-}
-
-/* The hero on a phone.
-
-   Stacked, it ran 896px on a 812px screen: a full screen and more of
-   introduction before the first card of the collection. Here the card sits
-   beside its own year and story as one specimen row, which is how the
-   catalogue lays out everything else, and the whole hero fits in about
-   two thirds of the screen. .hero-text dissolves so its children can be
-   placed on the hero's grid directly. */
-@media (max-width: 640px) {
-  .hero {
-    grid-template-columns: 108px minmax(0, 1fr);
-    grid-template-areas:
-      'title title'
-      'lede  lede'
-      'card  spec'
-      'pick  pick';
-    column-gap: 1rem;
-    row-gap: 0;
-    align-items: start;
-  }
-
-  .hero-text {
-    display: contents;
-  }
-
-  .hero-title {
-    grid-area: title;
-    font-size: 2.15rem;
-  }
-
-  .hero-lede {
-    grid-area: lede;
-    font-size: 0.95rem;
-  }
-
-  .hero-card {
-    grid-area: card;
-    grid-row: auto;
-    width: 100%;
-    margin-top: 1.4rem;
-  }
-
-  .hero-card img {
-    filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.55));
-  }
-
-  .hero-specimen {
-    grid-area: spec;
-    margin-top: 1.4rem;
-    min-height: 9.5rem;
-  }
-
-  .hero-year {
-    font-size: 2.6rem;
-    gap: 0.6rem;
-  }
-
-  .hero-name {
-    margin-top: 0.5rem;
-    font-size: 1.02rem;
-  }
-
-  .hero-story {
-    font-size: 0.9rem;
-  }
-
-  .hero-picker {
-    grid-area: pick;
-    margin-top: 1.1rem;
-  }
-}
-
 /* ---------------------------------------------------------------------------
    Nothing in the controls or the checklist changes width between lists.
 
@@ -4639,23 +4348,6 @@ html.has-peek .to-top {
   display: inline-block;
 }
 
-/* The hero lost its lede, so the headline sits straight on the specimen.
-   The gap that used to separate three blocks now separates two. */
-.hero-specimen {
-  margin-top: clamp(1.25rem, 2.2vw, 1.9rem);
-}
-
-.hero {
-  padding-top: clamp(1.5rem, 3vw, 2.5rem);
-}
-
-@media (max-width: 640px) {
-  .hero-card,
-  .hero-specimen {
-    margin-top: 1.1rem;
-  }
-}
-
 /* ---------------------------------------------------------------------------
    What each list is: a tooltip on the pill
 
@@ -4835,4 +4527,482 @@ html.has-peek .to-top {
   .mast-bar .fix-short {
     display: inline;
   }
+}
+
+/* ---------------------------------------------------------------------------
+   The empty card: a Pokémon whose card is named but not photographed
+
+   Its artwork, centred in the card's frame and in black and white, on every
+   surface that shows one: a full card tile, a Pokédex tile, the peek panel
+   and the card page. Colour is kept for cards that exist in the photograph;
+   a grey figure reads at once as "the card is not here yet". The tile's
+   5:7 box is reserved before the artwork loads, so nothing moves when it
+   arrives.
+   --------------------------------------------------------------------------- */
+
+.card-tile .tile-thumb:has(> .dex-art) {
+  display: grid;
+  place-items: center;
+}
+
+.card-tile .dex-art,
+.dex-peek-art img,
+.dex-card-art .dex-art {
+  filter: grayscale(1) contrast(0.95) brightness(0.92) drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45));
+  aspect-ratio: 1;
+}
+
+.dex-card-art {
+  aspect-ratio: 5 / 7;
+  background: var(--bg-subtle);
+  justify-content: center;
+}
+
+.dex-card-art .dex-art {
+  width: 62%;
+  height: auto;
+}
+
+.dex-card-art .dex-uncarded {
+  bottom: 1.1rem;
+  font-size: 0.85rem;
+}
+
+.detail-layout .dex-card-art {
+  position: relative;
+  background: var(--bg-subtle);
+}
+
+/* ---------------------------------------------------------------------------
+   Back to top, redrawn
+
+   It was a mono caption in faint ink with a text-glyph arrow, padded out to
+   a pill: hard to read and, on a phone, a small target. Now it is the
+   site's sans at a real weight, a drawn arrow the size of the text, and
+   tight padding, so the button is mostly what it says. On a phone it is a
+   52px round button: the arrow alone, big enough to hit with a thumb.
+   --------------------------------------------------------------------------- */
+
+.to-top {
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0 1.05rem 0 0.85rem;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  text-transform: none;
+}
+
+.to-top-arrow {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: none;
+}
+
+.to-top:hover {
+  border-color: var(--ink-soft);
+}
+
+@media (max-width: 640px) {
+  .to-top {
+    width: 3.25rem;
+    height: 3.25rem;
+    min-height: 0;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .to-top-arrow {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   The header's movement, on the compositor
+
+   The same movement the layout effect used to paint frame by frame, as a
+   scroll-driven animation: the logo travels and shrinks into the bar, the
+   definition fades in the first part of the slide and, on a phone, the
+   rule link gives way as the logo arrives. The distances are measured in
+   JavaScript and handed over as unitless custom properties on the header.
+   Promoted to its own layer so a scaling wordmark is not re-rasterised on
+   every frame.
+   --------------------------------------------------------------------------- */
+
+.mast-logo {
+  will-change: transform;
+}
+
+@supports (animation-timeline: scroll()) {
+  .site-header.is-driven .mast-logo {
+    animation: mast-logo linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px calc(var(--travel, 150) * 1px);
+  }
+
+  .site-header.is-driven .mast-desc {
+    animation: mast-desc linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px calc(var(--travel, 150) * 1px / 2.6);
+  }
+
+  @media (max-width: 640px) {
+    .site-header.is-driven .mast-bar .rule-link {
+      animation: mast-fade linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px calc(var(--travel, 150) * 1px / 1.7);
+    }
+  }
+}
+
+@keyframes mast-logo {
+  from {
+    transform: none;
+  }
+  to {
+    transform: translate(calc(var(--mx, 0) * 1px), calc(var(--my, 0) * 1px)) scale(var(--mk, 1));
+  }
+}
+
+@keyframes mast-desc {
+  to {
+    opacity: 0;
+    transform: translateY(-3.85px);
+    visibility: hidden;
+  }
+}
+
+@keyframes mast-fade {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* ===========================================================================
+   The hero
+
+   Six first cards, one at a time, in the order they were printed: the
+   headline, the card, its year and the one surprising fact about it, and
+   the six as a hand to pick from.
+
+   Phone first. On a narrow screen it is one centred column in reading
+   order, headline, card, specimen, picker, with the year set between two
+   hairlines. From 861px it opens into two columns, the text on the left
+   with the year's hairline running to the column edge, and the card as the
+   product shot on the right, centred against the text.
+
+   Every slide is in the page at once. The six photographs share one frame
+   and the six specimens one grid cell, so a change is a crossfade between
+   things already laid out: nothing around the hero can move, and the cell
+   is as tall as the tallest story whichever is showing.
+   =========================================================================== */
+
+.hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1.1rem 1.75rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    'title'
+    'card'
+    'stage'
+    'pick';
+  row-gap: 1.35rem;
+  justify-items: center;
+  text-align: center;
+}
+
+.hero-title {
+  grid-area: title;
+  margin: 0;
+  max-width: 16ch;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(2rem, 8.2vw, 3.9rem);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+/* The frame the six photographs share. */
+.hero-card {
+  grid-area: card;
+  display: grid;
+  width: min(46vw, 210px);
+  aspect-ratio: 5 / 7;
+}
+
+.hero-card img {
+  grid-area: 1 / 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* A real layer: the card sits on the page. */
+  filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.55));
+  opacity: 0;
+  transform: scale(0.96);
+  transition:
+    opacity 560ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 760ms cubic-bezier(0.2, 0.7, 0, 1);
+}
+
+.hero-card img.is-on {
+  opacity: 1;
+  transform: none;
+}
+
+/* The cell the six specimens share. */
+.hero-stage {
+  grid-area: stage;
+  display: grid;
+  width: 100%;
+  max-width: 34rem;
+}
+
+.hero-specimen {
+  grid-area: 1 / 1;
+  opacity: 0;
+  transform: translateY(10px);
+  visibility: hidden;
+  /* Leaving: fade, then drop out of the accessibility tree and hit testing
+     once it is invisible. */
+  transition:
+    opacity 320ms cubic-bezier(0.4, 0, 1, 1),
+    transform 320ms cubic-bezier(0.4, 0, 1, 1),
+    visibility 0s linear 320ms;
+}
+
+.hero-specimen.is-on {
+  opacity: 1;
+  transform: none;
+  visibility: visible;
+  /* Arriving: a beat after the outgoing one starts to leave, so the two
+     texts are never legible on top of each other. */
+  transition:
+    opacity 480ms cubic-bezier(0.2, 0.7, 0, 1) 160ms,
+    transform 600ms cubic-bezier(0.2, 0.7, 0, 1) 160ms,
+    visibility 0s linear 0s;
+}
+
+/* The year, between two hairlines on a phone, with one running to the
+   column's edge on a wide screen. */
+.hero-year {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-family: var(--display);
+  font-size: clamp(2.6rem, 10vw, 5.2rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+.hero-year::before,
+.hero-year::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+  transform: translateY(0.12em);
+}
+
+.hero-name {
+  margin: 0.6rem 0 0;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.hero-name a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.hero-name a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+.hero-story {
+  margin: 0.4rem auto 0;
+  max-width: 40ch;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.hero-set {
+  margin: 0.5rem 0 0;
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+}
+
+/* The picker: the six cards themselves, small, as a hand. */
+.hero-picker {
+  grid-area: pick;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  padding-top: 5px;
+}
+
+.hero-pick {
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: none;
+  cursor: pointer;
+  opacity: 0.5;
+  transform: translateY(0);
+  transition:
+    opacity 200ms ease,
+    transform 260ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.hero-pick img {
+  display: block;
+  width: 40px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+@media (hover: hover) {
+  .hero-pick:hover {
+    opacity: 0.85;
+  }
+}
+
+/* The chosen one rises, the way you would lift a card out of a hand. */
+.hero-pick.on {
+  opacity: 1;
+  transform: translateY(-5px);
+}
+
+.hero-pick:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (min-width: 641px) {
+  .hero-card {
+    width: min(40vw, 250px);
+  }
+
+  .hero-pick img {
+    width: 48px;
+    height: 67px;
+  }
+
+  .hero-picker {
+    gap: 0.6rem;
+  }
+}
+
+@media (min-width: 861px) {
+  .hero {
+    padding: clamp(1.5rem, 3vw, 2.5rem) 1.5rem clamp(1.75rem, 3vw, 2.75rem);
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto auto 1fr;
+    grid-template-areas:
+      '.     card'
+      'title card'
+      'stage card'
+      'pick  card'
+      '.     card';
+    column-gap: clamp(2rem, 5vw, 4.5rem);
+    row-gap: 0;
+    justify-items: start;
+    text-align: left;
+  }
+
+  .hero-title {
+    font-size: clamp(2.3rem, 4.6vw, 3.9rem);
+  }
+
+  .hero-card {
+    justify-self: center;
+    align-self: center;
+    width: min(100%, 360px);
+  }
+
+  .hero-card img {
+    filter: drop-shadow(0 22px 40px rgba(0, 0, 0, 0.55));
+  }
+
+  .hero-stage {
+    max-width: none;
+    margin-top: clamp(1.25rem, 2.2vw, 1.9rem);
+  }
+
+  .hero-year {
+    justify-content: flex-start;
+    gap: 1rem;
+    font-size: clamp(3.2rem, 6vw, 5.2rem);
+  }
+
+  .hero-year::before {
+    display: none;
+  }
+
+  .hero-name {
+    margin-top: 0.85rem;
+    font-size: 1.15rem;
+  }
+
+  .hero-story {
+    margin-left: 0;
+    max-width: 48ch;
+    font-size: 1rem;
+  }
+
+  .hero-set {
+    font-size: 0.74rem;
+  }
+
+  .hero-picker {
+    justify-content: flex-start;
+    margin-top: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-card img,
+  .hero-specimen,
+  .hero-specimen.is-on {
+    transform: none;
+    transition-property: opacity, visibility;
+    transition-duration: 200ms, 0s;
+    transition-delay: 0s;
+  }
+
+  .hero-pick,
+  .hero-pick.on {
+    transition: opacity 200ms ease;
+    transform: none;
+  }
+}
+
+/* The card page frames its photographs; the artwork is not a photograph. */
+.detail-layout .dex-card-art .dex-art {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  outline: 0;
 }

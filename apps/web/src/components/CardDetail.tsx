@@ -12,6 +12,8 @@ import {
   isJapaneseIssue,
   EBAY_SEARCH,
   MERCARI_SEARCH,
+  pokemonList,
+  dexArt,
 } from '../lib/cards'
 import type { CardDetail as CardDetailData } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
@@ -68,6 +70,8 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [prev, next, navigate])
 
+  const dexEntry = card.image ? undefined : pokemonList.find((p) => p.id === card.id && p.dex)
+
   return (
     <div className="detail-page">
       <Link to="/" className="back-link" viewTransition>
@@ -81,6 +85,15 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
             it is the only explanation there is. */}
         {card.image ? (
           <CardPhotos card={card} />
+        ) : dexEntry ? (
+          /* A Pokémon whose first card is named but not yet photographed:
+             its official artwork in black and white, the same placeholder
+             as its tile, rather than a question mark that says nothing is
+             known. */
+          <div className="no-card-art dex-card-art">
+            <img className="dex-art" src={dexArt(dexEntry)!} alt="" width={240} height={240} />
+            <span className="dex-uncarded">Photograph still to come</span>
+          </div>
         ) : (
           <div className="no-card-art">
             <span className="no-card-mark">?</span>

@@ -700,6 +700,7 @@ export function HomePage() {
      On a phone the toolbar is not sticky and the media query sets it back
      to zero. */
   const toolbarRef = useRef<HTMLDivElement>(null)
+  const toolbarAnchor = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const el = toolbarRef.current
     if (!el || typeof ResizeObserver === 'undefined') return
@@ -787,12 +788,16 @@ export function HomePage() {
        ticket per entry in that list, and deliberately blind to the search
        box and the filters: Random is for finding something you were not
        looking for, so narrowing it to what you typed would defeat it. */
-    const pool = cardsInTab(tab)
+    /* On a phone a roll opens the card's own page rather than the side
+       panel, and a Pokémon with no first card identified has no page: drawing
+       one led to a 404. There, the draw is from the entries that have one. */
+    const wide = window.matchMedia('(min-width: 1024px)').matches
+    const pool = wide ? cardsInTab(tab) : cardsInTab(tab).filter((c) => !c.virtual)
     let card = pool[Math.floor(Math.random() * pool.length)]
     if (open && pool.length > 1) {
       while (card.id === open) card = pool[Math.floor(Math.random() * pool.length)]
     }
-    if (!window.matchMedia('(min-width: 1024px)').matches) {
+    if (!wide) {
       navigate({ to: '/cards/$cardId', params: { cardId: card.id } })
       return
     }
@@ -1021,11 +1026,21 @@ export function HomePage() {
   function switchTab(next: Tab) {
     // A deliberate press, so it goes on the history stack and back undoes it.
     goTo(next, view, { sort: DEFAULT_SORT[next] })
-    // Switching list changes what is under the toolbar, so go back to the top.
-    // Smooth-scrolling a 24,000px document is exactly the motion that triggers
-    // vestibular symptoms, so honour the system setting and jump instead.
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
+    /* The page stays where it is. It used to scroll to the very top, which on
+       a phone meant back past the hero, away from the tabs just pressed.
+       Only if the reader is already down inside a list does it come back, to
+       the start of the new one, with the toolbar still pinned under the
+       header and the pressed tab still under their finger. Instantly: the
+       content underneath has changed anyway, and a smooth scroll over a long
+       list is the motion that triggers vestibular symptoms. */
+    const anchor = toolbarAnchor.current
+    if (anchor) {
+      const header = Number.parseFloat(
+        getComputedStyle(document.documentElement).getPropertyValue('--hc'),
+      ) || 0
+      const listTop = anchor.getBoundingClientRect().top + window.scrollY - header
+      if (window.scrollY > listTop) window.scrollTo({ top: listTop, behavior: 'auto' })
+    }
   }
 
   function resetFilters() {
@@ -1064,6 +1079,9 @@ export function HomePage() {
           as a gallery. On the other lists and in the checklist a reader is
           already working, and a hero above the controls is in the way. */}
       {showHero && <Hero />}
+      {/* Where the toolbar sits in the page before it sticks. Switching list
+          scrolls back to here, and no further. */}
+      <div ref={toolbarAnchor} aria-hidden="true" />
       <div className="toolbar" ref={toolbarRef}>
         {/* These were role="tablist" / role="tab" / aria-selected, but the
             pattern was only half built: no tabpanel, no aria-controls, no

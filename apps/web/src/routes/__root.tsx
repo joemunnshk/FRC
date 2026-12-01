@@ -73,6 +73,18 @@ function RootLayout() {
     const desc = descRef.current
     if (!head || !logo || !desc) return
 
+    /* Where the browser can, the movement is a CSS scroll-driven animation:
+       it runs on the compositor, in the same frame as the scroll itself. The
+       JavaScript version below paints in a requestAnimationFrame after the
+       scroll event, and on a phone, where scrolling happens off the main
+       thread, that put the logo a frame behind the page on every frame,
+       which read as a stutter. JavaScript now only measures, and hands the
+       numbers to the stylesheet as custom properties. The rAF painter stays
+       for browsers without scroll-driven animations. */
+    const driven = typeof CSS !== 'undefined' && CSS.supports('animation-timeline: scroll()')
+    head.classList.toggle('is-driven', driven)
+    const link = head.querySelector<HTMLElement>('.mast-bar .rule-link')
+
     let geometry = { travel: 1, dx: 0, dy: 0, k: 1 }
     const measure = () => {
       const styles = getComputedStyle(head)
@@ -92,7 +104,11 @@ function RootLayout() {
         dx: Number.parseFloat(getComputedStyle(inner).paddingLeft) - logo.offsetLeft,
         dy: expanded - compact + (compact - logo.offsetHeight * k) / 2 - logo.offsetTop,
       }
-      paint()
+      head.style.setProperty('--travel', String(geometry.travel))
+      head.style.setProperty('--mx', geometry.dx.toFixed(2))
+      head.style.setProperty('--my', geometry.dy.toFixed(2))
+      head.style.setProperty('--mk', geometry.k.toFixed(4))
+      if (!driven) paint()
     }
 
     let queued = false
@@ -110,17 +126,15 @@ function RootLayout() {
       // On a phone the bar is too narrow for the arriving logo and the link
       // side by side, so the link gives way as the logo comes in, at the same
       // rate. It is in the footer of every page as well.
-      const link = head.querySelector<HTMLElement>('.mast-bar .rule-link')
       if (link) {
         const narrow = window.innerWidth <= 640
         const lf = narrow ? Math.max(0, 1 - p * 1.7) : 1
         link.style.opacity = String(lf)
         link.style.visibility = lf === 0 ? 'hidden' : ''
       }
-      head.classList.toggle('is-compact', p >= 1)
     }
     const onScroll = () => {
-      if (queued) return
+      if (driven || queued) return
       queued = true
       requestAnimationFrame(paint)
     }
@@ -170,7 +184,7 @@ function RootLayout() {
                 activeProps={{ 'aria-current': 'page' }}
               >
                 <span className="fix-long">Send a correction</span>
-                <span className="fix-short">Correction</span>
+                <span className="fix-short">Report error</span>
               </Link>
             )}
           </div>
@@ -260,8 +274,11 @@ function BackToTop() {
         document.getElementById('main')?.focus()
       }}
     >
-      <span aria-hidden="true">↑</span>
-      <span className="to-top-label">Top</span>
+      <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor"
+              strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+      <span className="to-top-label">Back to top</span>
     </button>
   )
 }

@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router'
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { cards } from '../lib/cards'
 
 /**
@@ -15,9 +15,10 @@ import { cards } from '../lib/cards'
  * Every line below is taken from the entry it points at. None of it is
  * written for the hero and true only here.
  *
- * Motion is one moment, the change from one card to the next. It rotates on
- * its own every few seconds, stops for good the moment a reader picks one,
- * pauses while the pointer or focus is inside it or the tab is hidden, and
+ * Motion is one moment, the change from one card to the next: a crossfade
+ * between two cards already laid out in the same place. It rotates on its
+ * own every few seconds, stops for good the moment a reader picks one,
+ * pauses while a mouse or focus is inside it or the tab is hidden, and
  * never moves at all under prefers-reduced-motion.
  */
 const SLIDES = [
@@ -56,43 +57,58 @@ const SLIDES = [
 /** How long each card stays before the next, when nobody has touched it. */
 const DWELL_MS = 6500
 
+/** The longest a change waits for its picture to decode before going anyway. */
+const DECODE_CAP_MS = 600
+
 export function Hero() {
   const slides = SLIDES.map((s) => ({ ...s, card: cards.find((c) => c.id === s.id)! })).filter(
     (s) => s.card,
   )
   const [at, setAt] = useState(0)
-  /* Whether anything has changed yet. The first card is on screen when the
-     page arrives and must not animate in: an entrance on first paint is a
-     delay dressed up as polish. */
-  const [moved, setMoved] = useState(false)
   /* Once a reader picks a card, the rotation is theirs to drive. Starting it
      again behind their back would take away the one they chose. */
   const [chosen, setChosen] = useState(false)
   const [paused, setPaused] = useState(false)
   const root = useRef<HTMLElement>(null)
+  const imgs = useRef<(HTMLImageElement | null)[]>([])
+  const pending = useRef(0)
+  const atRef = useRef(0)
+  atRef.current = at
+
+  /* Every slide is in the page at once, stacked in the same place: six
+     specimens in one grid cell and six photographs in one frame. Changing
+     card is a crossfade between two that are already laid out, so it can
+     never move anything around it, and the cell is always as tall as the
+     tallest story, so the picker never shifts. The old version swapped in a
+     new <img> on every change and animated it before its pixels had
+     arrived: the fade ran on an empty box and the card simply popped in
+     after it, which read as no animation at all. Now the change waits for
+     the incoming picture to be decoded (capped, so a slow line delays it by
+     at most a fraction of a second) and only then fades. */
+  const show = useCallback(async (i: number) => {
+    const token = ++pending.current
+    const img = imgs.current[i]
+    if (img && !img.complete) img.loading = 'eager'
+    if (img) {
+      await Promise.race([
+        img.decode().catch(() => undefined),
+        new Promise((r) => window.setTimeout(r, DECODE_CAP_MS)),
+      ])
+    }
+    if (token === pending.current) setAt(i)
+  }, [])
 
   useEffect(() => {
     if (chosen || paused) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const timer = window.setInterval(() => {
       if (document.hidden) return
-      setMoved(true)
-      setAt((i) => (i + 1) % slides.length)
+      void show((atRef.current + 1) % slides.length)
     }, DWELL_MS)
     return () => window.clearInterval(timer)
-  }, [chosen, paused, slides.length])
+  }, [chosen, paused, slides.length, show])
 
-  /* The next photograph is fetched while this one is being read, so the
-     change is one frame rather than a blank card waiting on the network. */
-  useEffect(() => {
-    const next = slides[(at + 1) % slides.length]?.card
-    if (!next?.image) return
-    const img = new Image()
-    img.src = `${import.meta.env.BASE_URL}cards/${next.image}`
-  }, [at, slides])
-
-  const slide = slides[at]
-  const card = slide.card
+  const card = slides[at].card
   const base = import.meta.env.BASE_URL
 
   return (
@@ -100,61 +116,20 @@ export function Hero() {
       ref={root}
       className="hero"
       aria-labelledby="hero-title"
-      onPointerEnter={() => setPaused(true)}
-      onPointerLeave={() => setPaused(false)}
+      /* Hover pauses the rotation for a mouse only. A finger has no hover:
+         on a phone pointerenter fires on the first touch and pointerleave
+         never comes, so the rotation stopped for good the moment anyone
+         scrolled past it with their thumb on the hero. */
+      onPointerEnter={(e) => e.pointerType === 'mouse' && setPaused(true)}
+      onPointerLeave={(e) => e.pointerType === 'mouse' && setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={(e) => {
         if (!root.current?.contains(e.relatedTarget as Node)) setPaused(false)
       }}
     >
-      <div className="hero-text">
-        <h1 id="hero-title" className="hero-title">
-          The first card ever printed, for every character.
-        </h1>
-
-        <div className={`hero-specimen${moved ? ' is-moving' : ''}`} key={moved ? slide.id : undefined}>
-          {/* The recurring device of the whole catalogue: a year, and a
-              hairline running from it to the edge. */}
-          <p className="hero-year" aria-hidden="true">
-            <span className="tabular">{card.year}</span>
-          </p>
-          <h2 className="hero-name">
-            <Link to="/cards/$cardId" params={{ cardId: card.id }}>
-              {card.character}
-            </Link>
-          </h2>
-          <p className="hero-story">{slide.story}</p>
-          <p className="hero-set">{slide.set}</p>
-        </div>
-
-        <div className="hero-picker" role="group" aria-label="Six first cards">
-          {slides.map((s, i) => (
-            <button
-              key={s.id}
-              type="button"
-              className={`hero-pick${i === at ? ' on' : ''}`}
-              aria-pressed={i === at}
-              aria-label={`${s.card.character}, ${s.card.year}`}
-              onClick={() => {
-                setChosen(true)
-                if (i !== at) {
-                  setMoved(true)
-                  setAt(i)
-                }
-              }}
-            >
-              <img
-                src={`${base}cards/thumbs/${s.card.image.replace(/\.jpg$/, '.webp')}`}
-                alt=""
-                width={48}
-                height={67}
-                loading="lazy"
-                decoding="async"
-              />
-            </button>
-          ))}
-        </div>
-      </div>
+      <h1 id="hero-title" className="hero-title">
+        The first card ever printed, for every character.
+      </h1>
 
       <Link
         to="/cards/$cardId"
@@ -163,20 +138,74 @@ export function Hero() {
         aria-label={`${card.character}'s first card, ${card.year}`}
         tabIndex={-1}
       >
-        <img
-          key={card.id}
-          className={moved ? 'is-moving' : undefined}
-          src={`${base}cards/${card.image}`}
-          alt=""
-          width={800}
-          height={1120}
-          /* The largest thing on the front page, so the browser is told to
-             fetch it first. Only the first card is; the rest are prefetched
-             one ahead. */
-          fetchPriority={at === 0 ? 'high' : 'auto'}
-          decoding="async"
-        />
+        {slides.map((s, i) => (
+          <img
+            key={s.id}
+            ref={(el) => {
+              imgs.current[i] = el
+            }}
+            className={i === at ? 'is-on' : undefined}
+            src={`${base}cards/${s.card.image}`}
+            alt=""
+            width={800}
+            height={1120}
+            /* The first is the largest thing on the front page, so it is
+               fetched first. The rest wait their turn behind it. */
+            fetchPriority={i === 0 ? 'high' : 'low'}
+            loading={i === 0 ? 'eager' : 'lazy'}
+            decoding="async"
+          />
+        ))}
       </Link>
+
+      <div className="hero-stage">
+        {slides.map((s, i) => (
+          <div
+            key={s.id}
+            className={`hero-specimen${i === at ? ' is-on' : ''}`}
+            aria-hidden={i === at ? undefined : true}
+            inert={i === at ? undefined : true}
+          >
+            {/* The recurring device of the whole catalogue: a year, and a
+                hairline running from it to the edge. */}
+            <p className="hero-year" aria-hidden="true">
+              <span className="tabular">{s.card.year}</span>
+            </p>
+            <h2 className="hero-name">
+              <Link to="/cards/$cardId" params={{ cardId: s.card.id }}>
+                {s.card.character}
+              </Link>
+            </h2>
+            <p className="hero-story">{s.story}</p>
+            <p className="hero-set">{s.set}</p>
+          </div>
+        ))}
+      </div>
+
+      <div className="hero-picker" role="group" aria-label="Six first cards">
+        {slides.map((s, i) => (
+          <button
+            key={s.id}
+            type="button"
+            className={`hero-pick${i === at ? ' on' : ''}`}
+            aria-pressed={i === at}
+            aria-label={`${s.card.character}, ${s.card.year}`}
+            onClick={() => {
+              setChosen(true)
+              if (i !== at) void show(i)
+            }}
+          >
+            <img
+              src={`${base}cards/thumbs/${s.card.image.replace(/\.jpg$/, '.webp')}`}
+              alt=""
+              width={48}
+              height={67}
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+        ))}
+      </div>
     </section>
   )
 }
