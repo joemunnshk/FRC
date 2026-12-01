@@ -23,7 +23,9 @@
   "file": "Patrick_Star_character.png"
  },
  "squidward-2003-upperdeck": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/Squidward_Tentacles",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Squidward_Tentacles.svg"
  },
  "plankton-2003-upperdeck": {
   "source": "wikipedia",
@@ -209,7 +211,9 @@
   "file": "GokumangaToriyama.png"
  },
  "street-fighter-1992-carddass": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/Chun-Li",
+  "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Chun-Li.png"
  },
  "demon-slayer-cards": {
   "source": "wikipedia",
@@ -242,7 +246,9 @@
   "file": "Fleming007impression.jpg"
  },
  "angry-birds-cards": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://angrybirds.fandom.com/wiki/Red",
+  "image": "https://static.wikia.nocookie.net/angrybirds/images/7/7c/RedSVG.svg/revision/latest/scale-to-width-down/800"
  },
  "thomas-1992-banpresto": {
   "source": "wikipedia",
@@ -250,7 +256,9 @@
   "file": "Thomas_the_Tank_Engine_1946.webp"
  },
  "fortnite-2019-panini": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://fortnite.fandom.com/wiki/Skull_Trooper",
+  "image": "https://static.wikia.nocookie.net/fortnite/images/7/79/Skull_Trooper_%28v34.10%29_-_Outfit_-_Fortnite.png/revision/latest"
  },
  "middle-earth-1995-meccg": {
   "source": "wikipedia",
@@ -288,7 +296,9 @@
   "file": "Ariel_disney.png"
  },
  "digimon-1999-bandai": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://digimon.fandom.com/wiki/MetalGreymon_%28Vaccine%29",
+  "image": "https://static.wikia.nocookie.net/digimon/images/c/c4/MetalGreymon_%28Vaccine%29_b.jpg/revision/latest"
  },
  "star-wars-ccg-1995-decipher": {
   "source": "wikipedia",
@@ -301,10 +311,14 @@
   "file": "RX-78-2_Gundam_illustration.gif"
  },
  "riftbound-2025-origins": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://leagueoflegends.fandom.com/wiki/Smolder/LoL",
+  "image": "https://static.wikia.nocookie.net/leagueoflegends/images/0/04/Smolder_Render.png/revision/latest"
  },
  "tryndamere-2025-riftbound": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://leagueoflegends.fandom.com/wiki/Tryndamere/LoL",
+  "image": "https://static.wikia.nocookie.net/leagueoflegends/images/4/4e/Tryndamere_Render.png/revision/latest"
  },
  "ellie-2025-secret-lair": {
   "source": "wikipedia",
@@ -327,7 +341,9 @@
   "file": "One_Ring_Blender_Render.png"
  },
  "duel-masters-2002": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://duelmasters.fandom.com/wiki/Bolshack_Dragon",
+  "image": "https://static.wikia.nocookie.net/duelmasters/images/c/cd/Bolshack_Dragon.jpg/revision/latest"
  },
  "weiss-schwarz-2007": {
   "source": "wikipedia",
@@ -335,7 +351,9 @@
   "file": "Little_Busters!_game_cover.jpg"
  },
  "cardfight-vanguard-2011": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://cardfight.fandom.com/wiki/Crimson_Butterfly%2C_Brigitte",
+  "image": "https://static.wikia.nocookie.net/cardfight/images/1/17/TD01-001EN.jpg/revision/latest"
  },
  "union-arena-2023": {
   "source": "wikipedia",
@@ -348,7 +366,9 @@
   "file": "Ben_Mendelsohn_as_Orson_Krennic-Rogue_One_(2016).jpg"
  },
  "sorcery-contested-realm-2023": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://curiosa.io/cards/donnybrook_inn",
+  "image": "https://d27a44hjr9gen3.cloudfront.net/cards/001-donnybrook_inn-b-s.png"
  },
  "donkey-kong-1982-topps": {
   "source": "wikipedia",
@@ -851,7 +871,9 @@
   "file": "Scar_lion_king.png"
  },
  "anna-2014-topps": {
-  "source": "card"
+  "source": "supplied",
+  "page": null,
+  "image": "https://upload.wikimedia.org/wikipedia/en/8/8a/Anna_Frozen.png"
  },
  "olaf-2014-topps": {
   "source": "wikipedia",
@@ -864,10 +886,14 @@
   "file": "Nala_from_The_Lion_King.png"
  },
  "rafiki-1994-skybox": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://lionking.fandom.com/wiki/Rafiki",
+  "image": "https://static.wikia.nocookie.net/lionking/images/a/ac/Updated_Fiki.png/revision/latest"
  },
  "timon-1994-skybox": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/Timon_and_Pumbaa",
+  "image": "https://upload.wikimedia.org/wikipedia/en/0/01/Timon_%28The_Lion_King%29.png"
  },
  "iceman-1976-topps": {
   "source": "wikipedia",
@@ -895,13 +921,19 @@
   "file": "Tony_Tony_Chopper.jpg"
  },
  "tyson-2001-beyblade-ccg": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://beyblade.fandom.com/wiki/Tyson_Granger",
+  "image": "https://static.wikia.nocookie.net/beyblade/images/7/75/TysonSeason1.jpg/revision/latest"
  },
  "kai-2001-beyblade-ccg": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://beyblade.fandom.com/wiki/Kai_Hiwatari",
+  "image": "https://static.wikia.nocookie.net/beyblade/images/0/05/KaiHiwatari%282000%29.jpg/revision/latest"
  },
  "max-2001-beyblade-ccg": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://beyblade.fandom.com/wiki/Max_Tate",
+  "image": "https://static.wikia.nocookie.net/beyblade/images/1/10/MaxSeason1.jpg/revision/latest"
  },
  "aang-2006-upperdeck": {
   "source": "wikipedia",
@@ -919,7 +951,9 @@
   "file": "Prince_Zuko.jpg"
  },
  "iroh-2006-upperdeck": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://avatar.fandom.com/wiki/Iroh",
+  "image": "https://static.wikia.nocookie.net/avatar/images/c/c1/Iroh_smiling.png/revision/latest"
  },
  "luigi-1989-carddass": {
   "source": "wikipedia",
@@ -957,13 +991,17 @@
   "file": "Miles_\"Tails\"_Prower_Sonic_and_All-Stars_Racing_Transformed.png"
  },
  "dragoon-2001-beyblade-ccg": {
-  "source": "card"
+  "source": "supplied",
+  "page": null,
+  "image": null
  },
  "dranzer-2001-beyblade-ccg": {
   "source": "card"
  },
  "driger-2001-beyblade-ccg": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://beyblade.fandom.com/wiki/Driger",
+  "image": "https://static.wikia.nocookie.net/beyblade/images/2/27/Driger096.jpg/revision/latest"
  },
  "draciel-2001-beyblade-ccg": {
   "source": "card"
@@ -999,13 +1037,19 @@
   "file": "Shredder_TMNT.webp"
  },
  "fortnite-2018-psx": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://fortnite.fandom.com/wiki/Battle_Bus",
+  "image": "https://static.wikia.nocookie.net/fortnite/images/d/d7/Battle_Bus_-_Vehicle_-_Fortnite.png/revision/latest"
  },
  "horizon-2016-psx": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/Aloy",
+  "image": "https://upload.wikimedia.org/wikipedia/en/b/b0/Aloy_%28Horizon_Zero_Dawn%29.png"
  },
  "detroit-2017-psx": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://detroit-become-human.fandom.com/wiki/Connor",
+  "image": "https://static.wikia.nocookie.net/detroit-become-human/images/5/51/Connor_JP_site.png/revision/latest"
  },
  "transformers-1985-megatron": {
   "source": "wikipedia",
@@ -1422,22 +1466,34 @@
   "file": "Princess_Daisy_by_Shigehisa_Nakaue.png"
  },
  "exodia-1998-bandai": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://yugioh.fandom.com/wiki/Exodia_the_Forbidden_One",
+  "image": "https://static.wikia.nocookie.net/yugioh/images/a/a7/ExodiatheForbiddenOne-TN23-EN-QCScR-LE.png/revision/latest"
  },
  "dark-magician-girl-2001": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://yugioh.fandom.com/wiki/Dark_Magician_Girl",
+  "image": "https://static.wikia.nocookie.net/yugioh/images/3/3e/DarkMagicianGirl-BLGG-EN-ScR-1E.png/revision/latest"
  },
  "slifer-2000-g4": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://yugioh.fandom.com/wiki/Slifer_the_Sky_Dragon",
+  "image": "https://static.wikia.nocookie.net/yugioh/images/f/f2/SlifertheSkyDragon-SBC1-EN-ScR-1E.png/revision/latest"
  },
  "obelisk-2000-g4": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://yugioh.fandom.com/wiki/Obelisk_the_Tormentor",
+  "image": "https://static.wikia.nocookie.net/yugioh/images/e/ef/ObelisktheTormentor-KICO-EN-UR-1E.png/revision/latest"
  },
  "ra-2000-g4": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://yugioh.fandom.com/wiki/The_Winged_Dragon_of_Ra",
+  "image": "https://static.wikia.nocookie.net/yugioh/images/f/f5/TheWingedDragonofRa-KICO-EN-UR-1E.png/revision/latest"
  },
  "south-park-1998-comic-images-1": {
-  "source": "card"
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/South_Park",
+  "image": "https://upload.wikimedia.org/wikipedia/en/5/59/South_Park.png"
  },
  "cartman-1998-comic-images": {
   "source": "wikipedia",
@@ -1463,5 +1519,75 @@
   "source": "wikipedia",
   "article": "Digital Monster",
   "file": "Digimon_Mini.jpg"
+ },
+ "avengers-1966-donruss": {
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/Captain_America",
+  "image": "https://upload.wikimedia.org/wikipedia/en/f/f4/Captain_America.png"
+ },
+ "kid-flash-1966-foldees": {
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/Kid_Flash",
+  "image": "https://upload.wikimedia.org/wikipedia/en/c/c1/Kid_Flash_%28Wally_West_circa_1961%29.png"
+ },
+ "digimon-1998-carddass-agumon": {
+  "source": "supplied",
+  "page": "https://digimon.fandom.com/wiki/Agumon",
+  "image": "https://static.wikia.nocookie.net/digimon/images/6/68/Agumon_b.jpg/revision/latest"
+ },
+ "sub-mariner-1967-phila": {
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/Namor",
+  "image": "https://upload.wikimedia.org/wikipedia/en/f/f2/Namor_the_Sub-Mariner.png"
+ },
+ "gold-1966-foldees": {
+  "source": "supplied",
+  "page": "https://dc.fandom.com/wiki/Gold_%28New_Earth%29",
+  "image": "https://static.wikia.nocookie.net/marvel_dc/images/9/9e/Gold_001.jpg/revision/latest"
+ },
+ "monstersinc-2001-sulley": {
+  "source": "supplied",
+  "page": "https://pixar.fandom.com/wiki/James_P._Sullivan",
+  "image": "https://static.wikia.nocookie.net/pixar/images/e/e7/SulleyMAW.png/revision/latest"
+ },
+ "power-rangers-1970s-gorenger": {
+  "source": "supplied",
+  "page": "https://powerrangers.fandom.com/wiki/Tsuyoshi_Kaijo",
+  "image": "https://static.wikia.nocookie.net/powerrangers/images/2/27/Akarenger_Profile.png/revision/latest"
+ },
+ "amy-rose-1994-panini": {
+  "source": "supplied",
+  "page": "https://sonic.fandom.com/wiki/Amy_Rose",
+  "image": "https://static.wikia.nocookie.net/sonic/images/1/12/SRCAmy.png/revision/latest"
+ },
+ "gary-2003-upperdeck": {
+  "source": "supplied",
+  "page": "https://spongebob.fandom.com/wiki/Gary_the_Snail",
+  "image": "https://static.wikia.nocookie.net/spongebob/images/9/96/300px-SpongeBob_SquarePants_Gary_the_Snail_Transparent_PNG.png/revision/latest"
+ },
+ "pumbaa-1994-skybox": {
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/Timon_and_Pumbaa",
+  "image": "https://upload.wikimedia.org/wikipedia/en/9/91/Pumbaa.png"
+ },
+ "sully-2012-bandai": {
+  "source": "supplied",
+  "page": "https://uncharted.fandom.com/wiki/Victor_Sullivan",
+  "image": "https://static.wikia.nocookie.net/uncharted/images/0/09/Victor_Sullivan_from_A_Thief%27s_End.png/revision/latest"
+ },
+ "wallacegromit-1995-wallace": {
+  "source": "supplied",
+  "page": "https://en.wikipedia.org/wiki/List_of_Wallace_&_Gromit_characters#Wallace",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/WallaceCrop2024.jpg"
+ },
+ "yugioh-bandai-1998": {
+  "source": "supplied",
+  "page": "https://yugioh.fandom.com/wiki/Blue-Eyes_White_Dragon",
+  "image": "https://static.wikia.nocookie.net/yugioh/images/4/42/BlueEyesWhiteDragon-LOB-EN-UR-UE.png/revision/latest"
+ },
+ "dark-magician-1998-bandai": {
+  "source": "supplied",
+  "page": "https://yugioh.fandom.com/wiki/Dark_Magician",
+  "image": "https://static.wikia.nocookie.net/yugioh/images/9/98/DarkMagician-LOB-EN-UR-UE.png/revision/latest"
  }
 }
