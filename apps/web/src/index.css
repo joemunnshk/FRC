@@ -5256,3 +5256,16 @@ html.has-peek body {
     display: none;
   }
 }
+
+/* On a phone the first row of cards starts close under the controls: the
+   toolbar's own bottom padding and the grid's top margin added 21px of
+   empty band above the tiles' own inner padding. */
+@media (max-width: 640px) {
+  .toolbar .controls {
+    padding-bottom: 0.5rem;
+  }
+
+  .card-grid {
+    margin-top: 0;
+  }
+}
