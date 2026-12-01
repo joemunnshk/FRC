@@ -1613,7 +1613,13 @@
     "setInfo": "Limited Edition Alpha, 295 cards — Alpha prints no collector numbers; its cards are identified by name",
     "rawPriceUsd": "About $47,000",
     "priceBasis": "raw",
-    "image": "magic.jpg",
+    "image": "magic-1993-alpha-psa.jpg",
+    "extraImages": [
+      {
+        "file": "magic-1993-alpha-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": ""
   },
   {
@@ -1665,7 +1671,13 @@
     "setInfo": "Bandai Digital Monster Card Game (Japan, June 1999) — shown: the 2000 English Digi-Battle Series 1 #BO-01, PSA 10",
     "rawPriceUsd": "$13 – $40",
     "priceBasis": "raw",
-    "image": "digimon.jpg",
+    "image": "digimon-1999-bandai-psa.jpg",
+    "extraImages": [
+      {
+        "file": "digimon-1999-bandai-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "The photograph is the 2000 English Digi-Battle card, not the 1999 Japanese set this entry indexes, and no verified image of a 1999 Japanese MetalGreymon could be found. Sellers list Japanese MetalGreymon cards as Bo-80, Bo-115 and Bo-143, which cannot be reconciled from any source reachable here, so no substitute has been made. Indexed as the first card of the Digimon card *game*: Bandai’s Carddass Digital Monster gachapon cards came first, and are indexed separately."
   },
   {
@@ -1682,7 +1694,13 @@
     "setInfo": "Decipher Star Wars Customizable Card Game, Premiere set — the Premiere set prints no collector numbers; its cards are identified by name",
     "rawPriceUsd": "$20 – $40",
     "priceBasis": "raw",
-    "image": "starwarsccg.jpg",
+    "image": "star-wars-ccg-1995-decipher-psa.jpg",
+    "extraImages": [
+      {
+        "file": "star-wars-ccg-1995-decipher-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "This may not be the first Star Wars card game - a Droids/Ewoks game from Heraclio Fournier is dated June 1986."
   },
   {
@@ -1966,7 +1984,13 @@
     "setInfo": "Topps Nintendo Game Pack #12 ‘Win with Link’",
     "rawPriceUsd": "$7 – $18",
     "priceBasis": "raw",
-    "image": "link.jpg",
+    "image": "link-1989-topps-nintendo-psa.jpg",
+    "extraImages": [
+      {
+        "file": "link-1989-topps-nintendo-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "12",
@@ -2067,7 +2091,13 @@
     "setInfo": "Topps Star Wars Series 1 (Blue Border) #7 ‘The Villainous Darth Vader’, 66 cards",
     "rawPriceUsd": "$25 – $45",
     "priceBasis": "raw",
-    "image": "vader-1977-topps-7.jpg",
+    "image": "darth-vader-1977-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "darth-vader-1977-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "7",
@@ -2102,7 +2132,13 @@
     "setInfo": "Topps Star Wars Series 1 (Blue Border) #5 ‘Princess Leia Organa’, 66 cards",
     "rawPriceUsd": "$17 – $30",
     "priceBasis": "raw",
-    "image": "princessleia.jpg",
+    "image": "princess-leia-1977-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "princess-leia-1977-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "5",
@@ -2137,7 +2173,13 @@
     "setInfo": "Topps Star Wars Series 1 (Blue Border) #4 ‘Space Pirate Han Solo’, 66 cards",
     "rawPriceUsd": "$10 – $30",
     "priceBasis": "raw",
-    "image": "hansolo.jpg",
+    "image": "han-solo-1977-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "han-solo-1977-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "4",
@@ -2172,7 +2214,13 @@
     "setInfo": "Donruss Marvel Super Heroes #45 — Hulk run, cards 45–55; shown: 'Write Your Own Caption', PSA 4",
     "rawPriceUsd": "$200 – $375",
     "priceBasis": "raw",
-    "image": "hulk.jpg",
+    "image": "hulk-1966-donruss-psa.jpg",
+    "extraImages": [
+      {
+        "file": "hulk-1966-donruss-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "45",
@@ -2207,7 +2255,13 @@
     "setInfo": "Donruss Marvel Super Heroes #56 — Thor run, cards 56–66; shown: 'She's Always Hiding The Soap!', PSA 3",
     "rawPriceUsd": "$130 – $290",
     "priceBasis": "raw",
-    "image": "thor.jpg",
+    "image": "thor-1966-donruss-psa.jpg",
+    "extraImages": [
+      {
+        "file": "thor-1966-donruss-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "56",
@@ -2241,7 +2295,13 @@
     "setInfo": "Topps Batman 'Black Bat' #2 'Robin – Boy Wonder' — 55 cards, art by Norman Saunders",
     "rawPriceUsd": "$35 – $100",
     "priceBasis": "raw",
-    "image": "robin.jpg",
+    "image": "robin-1966-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "robin-1966-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "“appears on six cards” is badly understated — Robin is on sixteen or more of the first thirty-six alone.",
     "psaPop": {
       "cardNo": "2",
@@ -2276,7 +2336,13 @@
     "setInfo": "Topps Batman 'Black Bat' #9 'Face of the Joker' — Joker cards #9, #10 and #13",
     "rawPriceUsd": "$50 – $130",
     "priceBasis": "raw",
-    "image": "joker.jpg",
+    "image": "joker-1966-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "joker-1966-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "9",
@@ -2380,7 +2446,13 @@
     "setInfo": "Topps Star Wars Series 1 (Blue Border) #6 ‘Ben (Obi-Wan) Kenobi’, 66 cards",
     "rawPriceUsd": "$4 – $16",
     "priceBasis": "raw",
-    "image": "obiwan.jpg",
+    "image": "obi-wan-1977-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "obi-wan-1977-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "6",
@@ -2415,7 +2487,13 @@
     "setInfo": "Donruss Marvel Super Heroes #23 'But Halloween Is Next Week!' — Daredevil run, cards 23–33",
     "rawPriceUsd": "$70 – $180",
     "priceBasis": "raw",
-    "image": "daredevil-1966-donruss-23.jpg",
+    "image": "daredevil-1966-donruss-psa.jpg",
+    "extraImages": [
+      {
+        "file": "daredevil-1966-donruss-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "23",
@@ -2449,7 +2527,13 @@
     "setInfo": "Topps The Simpsons sticker #1 'Bartman — Avenger of Evil'",
     "rawPriceUsd": "$115 – $200",
     "priceBasis": "raw",
-    "image": "bartman-1990-topps-sticker-1.jpg",
+    "image": "bart-simpson-1990-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "bart-simpson-1990-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": ""
   },
   {
@@ -2645,7 +2729,13 @@
     "setInfo": "Topps Raiders of the Lost Ark #2 'Indiana Jones — Freelance Adventurer', PSA 6",
     "rawPriceUsd": "$2 – $35",
     "priceBasis": "raw",
-    "image": "indianajones.jpg",
+    "image": "indiana-jones-1981-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "indiana-jones-1981-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "The temple-lintel border description does not match the card, and whether title card #1 shows Indy is unresolved."
   },
   {
@@ -2679,7 +2769,13 @@
     "setInfo": "Topps Alien #9 'Warrant Officer Ripley'",
     "rawPriceUsd": "$8 – $13",
     "priceBasis": "raw",
-    "image": "ripley.jpg",
+    "image": "ripley-1979-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "ripley-1979-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": ""
   },
   {
@@ -2696,7 +2792,13 @@
     "setInfo": "Impel Terminator 2: Judgment Day #34 'Terminator' — 140 cards, PSA 7",
     "rawPriceUsd": "$1 – $6",
     "priceBasis": "raw",
-    "image": "terminator.jpg",
+    "image": "terminator-1991-impel-psa.jpg",
+    "extraImages": [
+      {
+        "file": "terminator-1991-impel-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "#34 carries the caption ‘Terminator’ but cards #1, #7, #8 and #9 precede it in the same 140-card set, and #1 ‘The Cyborg Returns’ is the likely first."
   },
   {
@@ -2945,7 +3047,13 @@
     "setInfo": "Topps The Simpsons #3 'I'm Lisa Simpson — I'm Above Domestic Cleaning!', PSA 6",
     "rawPriceUsd": "$1 – $2.50",
     "priceBasis": "raw",
-    "image": "lisa.jpg",
+    "image": "lisa-simpson-1990-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "lisa-simpson-1990-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -3070,7 +3178,13 @@
     "setInfo": "SkyBox Toy Story #5 'The Arrival of Buzz Lightyear.'",
     "rawPriceUsd": "$1 – $2",
     "priceBasis": "raw",
-    "image": "buzz.jpg",
+    "image": "buzz-lightyear-1995-skybox-psa.jpg",
+    "extraImages": [
+      {
+        "file": "buzz-lightyear-1995-skybox-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -3367,7 +3481,13 @@
     "setInfo": "Philadelphia Gum Marvel Super Hero Stickers #7 'It's Clobberin' Time' (55 stickers)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "thing-1967-phila.jpg",
+    "image": "the-thing-1967-phila-psa.jpg",
+    "extraImages": [
+      {
+        "file": "the-thing-1967-phila-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -3401,7 +3521,13 @@
     "setInfo": "Topps Comic Book Heroes sticker 'Dr. Doom — I'm Dressed to Kill!' (1975)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "doom-1975-dressed-to-kill.jpg",
+    "image": "doctor-doom-1975-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "doctor-doom-1975-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -3688,7 +3814,13 @@
     "setInfo": "Primrose Confectionery The Flintstones #4 'The Drier's A Little Too Warm, Betty' (UK, 1963, 50 cards)",
     "rawPriceUsd": "$2.60 – $6",
     "priceBasis": "raw",
-    "image": "betty-1963-primrose.jpg",
+    "image": "betty-rubble-1963-primrose-psa.jpg",
+    "extraImages": [
+      {
+        "file": "betty-rubble-1963-primrose-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -3740,7 +3872,13 @@
     "setInfo": "Bandai Carddass Hyper Battle First Stage #C01 ルフィ \"未来の海賊王\" — PSA 8",
     "rawPriceUsd": "$625 – $2,450",
     "priceBasis": "raw",
-    "image": "luffy-1999-carddass.jpg",
+    "image": "luffy-1999-carddass-psa.jpg",
+    "extraImages": [
+      {
+        "file": "luffy-1999-carddass-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "1",
@@ -3775,7 +3913,13 @@
     "setInfo": "Bandai Carddass Hyper Battle First Stage #C06 ゾロ — shown: #C07 ‘鬼斬り’, PSA 9",
     "rawPriceUsd": "$85 – $190",
     "priceBasis": "raw",
-    "image": "zoro-1999-carddass.jpg",
+    "image": "zoro-1999-carddass-psa.jpg",
+    "extraImages": [
+      {
+        "file": "zoro-1999-carddass-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "6",
@@ -3808,7 +3952,13 @@
     "setInfo": "Bandai Carddass Hyper Battle First Stage #C09 ナミ \"小悪魔\" — PSA 10",
     "rawPriceUsd": "$75 – $200",
     "priceBasis": "raw",
-    "image": "nami-1999-carddass.jpg",
+    "image": "nami-1999-carddass-psa.jpg",
+    "extraImages": [
+      {
+        "file": "nami-1999-carddass-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "9",
@@ -3839,7 +3989,13 @@
     "setInfo": "Bandai Carddass Hyper Battle First Stage #C12 ウソップ \"鉛星\" — PSA 10",
     "rawPriceUsd": "$35 – $280",
     "priceBasis": "raw",
-    "image": "usopp-1999-carddass.jpg",
+    "image": "usopp-1999-carddass-psa.jpg",
+    "extraImages": [
+      {
+        "file": "usopp-1999-carddass-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "12",
@@ -3955,7 +4111,13 @@
     "setInfo": "Bandai Dragon Ball Carddass Part 3 (1989) — #112 孫悟飯, PSA 8",
     "rawPriceUsd": "$110",
     "priceBasis": "raw",
-    "image": "gohan-1989-carddass.jpg",
+    "image": "gohan-1989-carddass-psa.jpg",
+    "extraImages": [
+      {
+        "file": "gohan-1989-carddass-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": ""
   },
   {
@@ -4006,7 +4168,13 @@
     "setInfo": "Philadelphia Gum Marvel Super Hero Stickers #24 'All I Get Is Nag, Nag, Nag!' (55 stickers)",
     "rawPriceUsd": "$113 – $456",
     "priceBasis": "raw",
-    "image": "dr-strange-1967-phila.jpg",
+    "image": "doctor-strange-1967-phila-psa.jpg",
+    "extraImages": [
+      {
+        "file": "doctor-strange-1967-phila-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "Still unresolved: 1967 Philadelphia is earlier than the 1975 Topps sticker this entry used to name, but the set's own checklist is not published anywhere I could find, so the numbers here come from graded labels rather than a list. Several numbers in the 55 could not be checked.",
     "psaPop": {
       "cardNo": "24",
@@ -4240,7 +4408,13 @@
     "setInfo": "Topps Comic Book Heroes sticker \"Dr. Octopus — I'm Just A Well Armed Crook!\", PSA 8",
     "rawPriceUsd": "$9 – $16",
     "priceBasis": "raw",
-    "image": "doc-ock-1975-topps.jpg",
+    "image": "doc-ock-1975-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "doc-ock-1975-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "“Spider-Man’s oldest enemy” is wrong — Doc Ock debuts in Amazing Spider-Man #3, and #1 and #2 introduce earlier foes."
   },
   {
@@ -4274,7 +4448,13 @@
     "setInfo": "Topps Comic Book Heroes sticker \"Iron Fist — Kung Fooey\", PSA 8",
     "rawPriceUsd": "$7 – $11",
     "priceBasis": "raw",
-    "image": "iron-fist-1975-topps.jpg",
+    "image": "iron-fist-1975-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "iron-fist-1975-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "The “shortest caption in the run” claim is contradicted by the set’s own “Spider-Man-2 — Bug Off!”."
   },
   {
@@ -4540,7 +4720,13 @@
     "setInfo": "Topps Marvel Super Heroes sticker \"Red Skull — What Makes You Think I'm Angry?\"",
     "rawPriceUsd": "$10 – $25",
     "priceBasis": "raw",
-    "image": "red-skull-1976-psa9.jpg",
+    "image": "red-skull-1976-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "red-skull-1976-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "",
     "psaPop": {
       "cardNo": "—",
@@ -4743,7 +4929,13 @@
     "setInfo": "Bandai Carddass Super Mario Bros. 3 #42 ピーチ姫 — 195 points, World 8, PSA 9",
     "rawPriceUsd": "$40 – $50",
     "priceBasis": "raw",
-    "image": "peach-1989-carddass.jpg",
+    "image": "peach-1989-carddass-psa.jpg",
+    "extraImages": [
+      {
+        "file": "peach-1989-carddass-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "Her solo card may be #6 rather than the #42 named here - PSA is reported to catalogue it that way, and she also appears on #5. The slab photographed is genuinely #42, so settling this needs the set checklist."
   },
   {
@@ -4930,7 +5122,13 @@
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #4 ‘Leonardo’",
     "rawPriceUsd": "$2 – $4",
     "priceBasis": "raw",
-    "image": "leonardo-1989-topps.jpg",
+    "image": "leonardo-1989-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "leonardo-1989-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here.",
     "psaPop": {
       "cardNo": "4",
@@ -5029,7 +5227,13 @@
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #3 ‘Donatello’ — PSA 9",
     "rawPriceUsd": "$2.50 – $5",
     "priceBasis": "raw",
-    "image": "donatello-1989-topps.jpg",
+    "image": "donatello-1989-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "donatello-1989-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "Sticker #3 is confirmed by the slab, but the set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede it. The same question applies to the other three Turtles.",
     "psaPop": {
       "cardNo": "3",
@@ -5063,7 +5267,13 @@
     "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #5 ‘The Shredder’ — PSA 9",
     "rawPriceUsd": "$2 – $5",
     "priceBasis": "raw",
-    "image": "shredder-1989-topps.jpg",
+    "image": "shredder-1989-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "shredder-1989-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "The set's story cards #1-#20 show the Turtles and Shredder, so a lower-numbered base card may precede the sticker named here.",
     "psaPop": {
       "cardNo": "5",
@@ -5141,7 +5351,13 @@
     "setInfo": "1985 Hasbro Transformers Action Cards #97",
     "rawPriceUsd": "$95 – $425",
     "priceBasis": "raw",
-    "image": "megatron.jpg",
+    "image": "transformers-1985-megatron-psa.jpg",
+    "extraImages": [
+      {
+        "file": "transformers-1985-megatron-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5226,7 +5442,13 @@
     "setInfo": "1985 Hasbro Transformers Action Cards #28 (blue background)",
     "rawPriceUsd": "$35 – $140",
     "priceBasis": "raw",
-    "image": "bumblebee.jpg",
+    "image": "transformers-1985-bumblebee-psa.jpg",
+    "extraImages": [
+      {
+        "file": "transformers-1985-bumblebee-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5243,7 +5465,13 @@
     "setInfo": "1986 Hasbro / Milton Bradley G.I. Joe Action Cards #8",
     "rawPriceUsd": "$130 – $200",
     "priceBasis": "raw",
-    "image": "snake-eyes.jpg",
+    "image": "gijoe-1986-snakeeyes-psa.jpg",
+    "extraImages": [
+      {
+        "file": "gijoe-1986-snakeeyes-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5294,7 +5522,13 @@
     "setInfo": "2012 NECA The Hunger Games #2",
     "rawPriceUsd": "$2 – $3",
     "priceBasis": "raw",
-    "image": "katniss.jpg",
+    "image": "hungergames-2012-katniss-psa.jpg",
+    "extraImages": [
+      {
+        "file": "hungergames-2012-katniss-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5362,7 +5596,13 @@
     "setInfo": "1997 Bandai Carddass Masters Final Fantasy VII #1 (prism foil)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "cloud-strife.jpg",
+    "image": "finalfantasy-1997-cloud-psa.jpg",
+    "extraImages": [
+      {
+        "file": "finalfantasy-1997-cloud-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5379,7 +5619,13 @@
     "setInfo": "1996 Bandai Carddass Masters Neon Genesis Evangelion, Volume 1 #04 (first edition)",
     "rawPriceUsd": "$2 – $10",
     "priceBasis": "raw",
-    "image": "rei-ayanami.jpg",
+    "image": "evangelion-1996-rei-psa.jpg",
+    "extraImages": [
+      {
+        "file": "evangelion-1996-rei-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5498,7 +5744,13 @@
     "setInfo": "1985 Panini Back to the Future sticker #9",
     "rawPriceUsd": "$3 – $10",
     "priceBasis": "raw",
-    "image": "marty-mcfly.jpg",
+    "image": "bttf-1985-marty-psa.jpg",
+    "extraImages": [
+      {
+        "file": "bttf-1985-marty-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5549,7 +5801,13 @@
     "setInfo": "1985 Topps Garbage Pail Kids Original Series 1 #8a",
     "rawPriceUsd": "$70 – $130",
     "priceBasis": "raw",
-    "image": "adam-bomb.jpg",
+    "image": "gpk-1985-adambomb-psa.jpg",
+    "extraImages": [
+      {
+        "file": "gpk-1985-adambomb-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5702,7 +5960,13 @@
     "setInfo": "1995 Merlin Wallace & Gromit album stickers #106",
     "rawPriceUsd": "Under $1 – $3",
     "priceBasis": "raw",
-    "image": "wallace.jpg",
+    "image": "wallacegromit-1995-wallace-psa.jpg",
+    "extraImages": [
+      {
+        "file": "wallacegromit-1995-wallace-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5736,7 +6000,13 @@
     "setInfo": "2012 Rittenhouse Game of Thrones Season One #66",
     "rawPriceUsd": "$60 – $130",
     "priceBasis": "raw",
-    "image": "daenerys.jpg",
+    "image": "got-2012-daenerys-psa.jpg",
+    "extraImages": [
+      {
+        "file": "got-2012-daenerys-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5923,7 +6193,13 @@
     "setInfo": "1977 Topps Star Wars Series 1 (blue) #44, \"Han and Chewie shoot it out!\"",
     "rawPriceUsd": "$2.50 – $6",
     "priceBasis": "raw",
-    "image": "chewbacca.jpg",
+    "image": "chewbacca-1977-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "chewbacca-1977-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -6078,7 +6354,13 @@
     "setInfo": "Gum, Inc. Superman (R145) #12 'Superman's Arch Enemy'",
     "rawPriceUsd": "$799 – $1,600",
     "priceBasis": "graded",
-    "image": "lex-luthor.jpg",
+    "image": "lex-luthor-1940-gum-inc-psa.jpg",
+    "extraImages": [
+      {
+        "file": "lex-luthor-1940-gum-inc-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -6384,7 +6666,13 @@
     "setInfo": "Samlarsaker The Muppet Show #2 'Fozzie' (Sweden) — © H·A·I 1978",
     "rawPriceUsd": "$6",
     "priceBasis": "raw",
-    "image": "fozzie-1978-hai.jpg",
+    "image": "fozzie-bear-1978-hai-psa.jpg",
+    "extraImages": [
+      {
+        "file": "fozzie-bear-1978-hai-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
     "psaPop": {
       "cardNo": "2",
@@ -6871,7 +7159,13 @@
     "priceBasis": "none",
     "id": "charizard-1996-base",
     "character": "Charizard",
-    "image": "charizard-1996-base.jpg",
+    "image": "charizard-1996-base-psa.jpg",
+    "extraImages": [
+      {
+        "file": "charizard-1996-base-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "setInfo": "Bandai Pokémon Carddass Part 1 #6 (Pokédex #6), Japan, 21–30 September 1996 — shown: the Media Factory Japanese Base Set No.006 リザードン, 20 October 1996",
     "rawPriceUsd": "—",
     "released": "1996-09-21",
@@ -6979,7 +7273,13 @@
     "id": "dark-magician-1998-bandai",
     "character": "Dark Magician",
     "year": 1998,
-    "image": "yg-darkmagician.jpg",
+    "image": "dark-magician-1998-bandai-psa.jpg",
+    "extraImages": [
+      {
+        "file": "dark-magician-1998-bandai-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "setInfo": "Bandai Yu-Gi-Oh! 1st Generation #14 ブラック・マジシャン (Japan) — PSA 8",
     "rawPriceUsd": "$18 – $30"
   },
@@ -7013,7 +7313,13 @@
     "id": "dark-magician-girl-2001",
     "character": "Dark Magician Girl",
     "year": 2001,
-    "image": "yg-dmg.jpg",
+    "image": "dark-magician-girl-2001-psa.jpg",
+    "extraImages": [
+      {
+        "file": "dark-magician-girl-2001-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "setInfo": "Konami Premium Pack 4 #P4-01 ブラック・マジシャン・ガール (Japan) — Ultra Rare, PSA 9",
     "rawPriceUsd": "$5.50 – $11.50"
   },
@@ -7030,7 +7336,13 @@
     "id": "slifer-2000-g4",
     "character": "Slifer the Sky Dragon",
     "year": 2000,
-    "image": "yg-slifer.jpg",
+    "image": "slifer-2000-g4-psa.jpg",
+    "extraImages": [
+      {
+        "file": "slifer-2000-g4-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "setInfo": "Konami Yu-Gi-Oh! promo #G4-01 オシリスの天空竜 — Duel Monsters 4, Game Boy Color (Japan) — PSA 9",
     "rawPriceUsd": "$24 – $85",
     "psaPop": {
@@ -7100,7 +7412,13 @@
     "id": "ra-2000-g4",
     "character": "The Winged Dragon of Ra",
     "year": 2000,
-    "image": "yg-ra.jpg",
+    "image": "ra-2000-g4-psa.jpg",
+    "extraImages": [
+      {
+        "file": "ra-2000-g4-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "setInfo": "Konami Yu-Gi-Oh! promo #G4-03 ラーの翼神竜 — Duel Monsters 4, Game Boy Color (Japan) — PSA 4",
     "rawPriceUsd": "$14 – $80",
     "psaPop": {
@@ -7222,7 +7540,13 @@
     "priceBasis": "raw",
     "id": "south-park-1998-comic-images-1",
     "character": "South Park",
-    "image": "sp-first.jpg",
+    "image": "south-park-1998-comic-images-1-psa.jpg",
+    "extraImages": [
+      {
+        "file": "south-park-1998-comic-images-1-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
     "setInfo": "Comic Images South Park, 1998 — 70-card base set #1, the title card — PSA 8",
     "rawPriceUsd": "$7 – $125",
     "psaPop": {

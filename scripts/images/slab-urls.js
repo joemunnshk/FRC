@@ -35,7 +35,7 @@ if (!CERTS.length && !psa) {
 }
 for (const cert of CERTS) {
   const html = await (await fetch(psa ? `/cert/${cert}/psa` : `/certlookup/${cert}/`)).text()
-  if (/Just a moment|challenge-platform/.test(html)) { out.push(`# stopped at ${cert}: Cloudflare challenge`); break }
+  if (/<title>Just a moment/i.test(html)) { out.push(`# stopped at ${cert}: Cloudflare challenge`); break }
   const urls = psa
     ? [...new Set(html.match(/https:\/\/d1htnxwo4o0jhw\.cloudfront\.net\/cert\/\d+\/[A-Za-z0-9_-]+\.(?:jpg|jpeg|png)/g) || [])]
     : cgcUrls(html)
