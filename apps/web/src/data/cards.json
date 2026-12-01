@@ -7,7 +7,7 @@
     "setInfo": "CoroCoro Comic promo Pikachu, Marketing Variation, No.025 (Japan), CGC 8.5",
     "rawPriceUsd": "$3,300,000",
     "priceBasis": "graded",
-    "image": "pikachu-marketing.jpg",
+    "image": "pikachu-marketing-cgc.jpg",
     "noCardReason": "",
     "mediaRank": 1,
     "revenueBillions": 130.7,
@@ -19,7 +19,7 @@
     "note": "The Marketing Variation carries no printed date, no printer’s mark and no document. The CardBound documentary puts it at around 10 September 1996, worked backwards from publisher lead times rather than read off anything, and Bulbapedia records Pokémon cards reaching CoroCoro earlier still. So it is the first Pikachu, but it is not the first dated one: Bandai’s Carddass Part 1 #21 Pikachu was in vending machines on 21–30 September 1996, and that date is printed in CoroCoro. The standard CoroCoro copy followed on 15 October 1996.",
     "extraImages": [
       {
-        "file": "pikachu-marketing-back.jpg",
+        "file": "pikachu-marketing-cgc-back.jpg",
         "caption": "The back, in the same CGC holder. The label reads The Card Bound Collection."
       },
       {
@@ -111,7 +111,13 @@
     "setInfo": "Amada / Nintendo Donkey Kong “Jumpman” menko, rectangular (Japan, 1981), unnumbered — © 1981 Nintendo Co., Ltd. printed on the front — CGC 8.5",
     "rawPriceUsd": "$65 – $100",
     "priceBasis": "raw",
-    "image": "dk-jumpman-menko-1981.jpg",
+    "image": "dk-jumpman-menko-1981-cgc.jpg",
+    "extraImages": [
+      {
+        "file": "dk-jumpman-menko-1981-cgc-back.jpg",
+        "caption": "The back, in the same CGC holder, printed with baseball plays for the menko game."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": 42,
     "revenueBillions": 9.74,
@@ -1853,7 +1859,13 @@
     "setInfo": "Amada / Nintendo Donkey Kong “Jumpman” menko, rectangular (Japan, 1981), unnumbered — © 1981 Nintendo Co., Ltd. printed on the front — CGC 8.5",
     "rawPriceUsd": "$65 – $100",
     "priceBasis": "raw",
-    "image": "dk-jumpman-menko-1981.jpg",
+    "image": "dk-jumpman-menko-1981-cgc.jpg",
+    "extraImages": [
+      {
+        "file": "dk-jumpman-menko-1981-cgc-back.jpg",
+        "caption": "The back, in the same CGC holder, printed with baseball plays for the menko game."
+      }
+    ],
     "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. This entry used to show a round disc; it now shows the graded rectangular card, CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing."
   },
   {
@@ -6730,7 +6742,13 @@
     "setInfo": "Amada / Nintendo Donkey Kong “Jumpman” menko, rectangular (Japan, 1981), unnumbered — © 1981 Nintendo Co., Ltd. printed on the front — CGC 8.5",
     "rawPriceUsd": "$65 – $100",
     "priceBasis": "raw",
-    "image": "dk-jumpman-menko-1981.jpg",
+    "image": "dk-jumpman-menko-1981-cgc.jpg",
+    "extraImages": [
+      {
+        "file": "dk-jumpman-menko-1981-cgc-back.jpg",
+        "caption": "The back, in the same CGC holder, printed with baseball plays for the menko game."
+      }
+    ],
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
