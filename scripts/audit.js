@@ -307,6 +307,29 @@ Object.entries(seen).forEach(([k, v]) => {
   if (v.length > 1) add('A. same character and year twice', `${k} — ${v.join(', ')}`)
 })
 
+// A card's main photograph has to read as a portrait card in a 5:7 tile.
+// A landscape card centred on the canvas floats as a thin strip, and turning
+// it upright puts the artwork on its side; both have been rejected. A graded
+// slab is always portrait with its label upright, so a landscape card's main
+// photograph should be its slab, with the raw card as a supporting photo.
+// Measured on the content, not the file: every file is padded to 800x1120.
+{
+  const { execFileSync } = require('child_process')
+  const inspect = require('path').join(__dirname, 'images', 'inspect')
+  if (fs.existsSync(inspect)) {
+    const primaries = cards.filter((c) => c.image && onDisk.has(c.image))
+    const out = execFileSync(inspect, primaries.map((c) => ROOT + '/public/cards/' + c.image), {
+      encoding: 'utf8', maxBuffer: 1 << 24,
+    })
+    for (const line of out.split('\n')) {
+      const m = line.match(/^(\S+)\t.*box=(\d+)x(\d+)/)
+      if (!m || +m[2] <= +m[3] * 1.02) continue
+      for (const c of primaries.filter((x) => x.image === m[1]))
+        add('landscape main photo (use a slab photo first)', `${c.id}  ${m[2]}x${m[3]}`)
+    }
+  }
+}
+
 // ---- report ----
 let total = 0
 for (const k of Object.keys(F).sort()) {
