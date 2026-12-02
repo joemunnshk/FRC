@@ -103,7 +103,7 @@
       "tcg",
       "rookies"
     ],
-    "note": "4 April 1998 is the Toei anime premiere, not the card release, which was September 1998. Bandai’s was the first of three generations, not the last, and the game used neither dice nor Life Points.",
+    "note": "",
     "psaPop": {
       "cardNo": "9",
       "total": 1100,
@@ -367,7 +367,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "mr-krabs-2003-upperdeck.jpg",
-    "note": "Still unresolved, and likely to move: this set runs past AA-101, and most of its numbers never appear in listings with a character attached. AA-063 is simply the lowest card I could find Mr. Krabs drawn on — cards AA-007 to AA-062 could not all be checked. It is also an effect card rather than a character card, which is a weaker thing to index than the other five SpongeBob entries. PSA lists this card as “Boosted Influence” rather than under Mr. Krabs’s name, so the number is confirmed but the subject is not: it may be an action card carrying his artwork.",
+    "note": "",
     "psaPop": {
       "cardNo": "63",
       "total": 1,
@@ -414,7 +414,7 @@
     "rawMedian": "$56",
     "rawMedianFromRange": true,
     "priceBasis": "set",
-    "image": "pooh.jpg",
+    "image": "winnie-the-pooh-1965-card-library-audit.jpg",
     "noCardReason": "",
     "mediaRank": 3,
     "revenueBillions": 50.2,
@@ -782,7 +782,7 @@
       "tcg",
       "rookies"
     ],
-    "note": ""
+    "note": "A Shueisha ‘Weekly Jump illust. collection’ card showing Naruto with Kakashi, reported as No. 14 of the Jump Festa 2001 set (December 2000), may come before 忍-1. Its number and date have not been confirmed."
   },
   {
     "id": "dfo-2007-sigongsa",
@@ -805,19 +805,11 @@
     "id": "cars-2025-topps-chrome",
     "franchise": "Cars",
     "character": "Lightning McQueen",
-    "year": 2023,
-    "setInfo": "Topps Chrome Disney 100 #95 ‘Lightning McQueen’ (13 December 2023)",
-    "rawPriceUsd": "$15 – $90",
-    "rawMedian": "$20",
-    "rawSales": 34,
-    "priceBasis": "raw",
-    "image": "cars-2025-topps-chrome-psa.jpg",
-    "extraImages": [
-      {
-        "file": "cars-2025-topps-chrome-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
+    "year": 2006,
+    "setInfo": "Disney/Pixar Cars promotional card #1 'Lightning McQueen' (2006, 9 cards); shown: Topps Chrome Disney 100 #95 (2023)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cars-2025-topps-chrome-audit.jpg",
     "noCardReason": "",
     "mediaRank": 17,
     "revenueBillions": 21.5,
@@ -825,7 +817,7 @@
       "media",
       "rookies"
     ],
-    "note": ""
+    "note": "No photograph of the 2006 card has been obtained yet. Who issued the 2006 promotional set and how it was given out has not been established, and Panini's 2006 Cars sticker album, which may be as early, has not been checked."
   },
   {
     "id": "candy-crush-2016-top-trumps",
@@ -860,7 +852,7 @@
       "media",
       "rookies"
     ],
-    "note": "Our own rule flags this: the set is called Bugs Bunny and he is on #3, not #1. The card back settles it — #1 is 'Don't Burst It' (Sylvester and Tweety) and #2 is 'A Sharp Plectrum' (Speedy), both photographed and read. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date.",
+    "note": "Our own rule flags this: the set is called Bugs Bunny and he is on #3, not #1. The card back settles it: #1 is 'Don't Burst It' (Sylvester and Tweety) and #2 is 'A Sharp Plectrum' (Speedy), both photographed and read. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Still unresolved: Post cereal printed Looney Tunes postcards on its box backs around the time of The Bugs Bunny Show, which may predate this set; their date, and whether cut-out box backs count as cards, have not been confirmed.",
     "psaPop": {
       "cardNo": "3",
       "total": 27,
@@ -1019,7 +1011,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date.",
+    "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. An audit also points to Post Cereals' 'Bugs Bunny Fun Post Cards', cut-out postcards printed on cereal box backs around the time of The Bugs Bunny Show. Whether one shows Pepé, when they were issued and whether a box-back postcard counts as a card are all unsettled.",
     "psaPop": {
       "cardNo": "31",
       "total": 12,
@@ -1078,10 +1070,10 @@
     "franchise": "The Lion King",
     "character": "Simba",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #5 'Rafiki Lifts Simba for All to See'",
+    "setInfo": "SkyBox The Lion King Series 1 #1 ‘The Lion King’ (poster card)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "lionking.jpg",
+    "image": "lion-king-1994-skybox-audit.jpg",
     "noCardReason": "",
     "mediaRank": 23,
     "revenueBillions": 15.9,
@@ -1134,7 +1126,7 @@
     "id": "paw-patrol-2015-panini",
     "franchise": "Paw Patrol",
     "character": "Marshall",
-    "year": 2016,
+    "year": 2015,
     "setInfo": "Panini Paw Patrol album stickers — sticker #1 (Spin Master / Nickelodeon)",
     "rawPriceUsd": "Under $1",
     "rawMedian": "$1",
@@ -1146,14 +1138,14 @@
     "categories": [
       "media"
     ],
-    "note": "The 2015 date came from a catalogue category rather than a release date; the set is 2016, and Marshall is not confirmed as sticker #1. Under"
+    "note": "Whether the Marshall sticker shown is #1 is not confirmed. LastSticker's checklist puts #1 to #4 under ‘Join the Team!’ and Marshall's own stickers at #14 to #22."
   },
   {
     "id": "peanuts-1991-prosport",
     "franchise": "Peanuts",
     "character": "Charlie Brown & Snoopy",
     "year": 1991,
-    "setInfo": "Tuff Stuff Peanuts preview set, 33 cards (1991) — card number unestablished",
+    "setInfo": "Tuff Stuff Peanuts Preview Set, 33 cards (1991): Snoopy #2, Charlie Brown #4",
     "rawPriceUsd": "$10 – $40",
     "rawMedian": "$20",
     "rawMedianFromRange": true,
@@ -1165,7 +1157,7 @@
     "categories": [
       "media"
     ],
-    "note": "The publisher is Tuff Stuff, not ProSport Specialties (who made the 1992 Peanuts Classics); it marks the strip’s 41st year, not its 40th; and Snoopy is #2 with Charlie Brown #4."
+    "note": ""
   },
   {
     "id": "avengers-1966-donruss",
@@ -1278,17 +1270,17 @@
     "franchise": "Despicable Me",
     "character": "Minions",
     "year": 2015,
-    "setInfo": "Topps Minions Trading Card Game (UK/Europe), 2015 — card number unestablished; shown: a 2017 Topps Despicable Me 3 card",
+    "setInfo": "Topps Minions Trading Card Game (UK/Europe), 2015, #1 (Shiny)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "despicableme.jpg",
+    "image": "despicable-me-2017-topps-audit.jpg",
     "noCardReason": "",
     "mediaRank": 32,
     "revenueBillions": 12.3,
     "categories": [
       "media"
     ],
-    "note": "The photograph is the 2017 Despicable Me 3 card, not the 2015 Minions release this entry indexes. The 2015 products are a Topps trading card game sold in the UK and Europe and a Bulls-i-Toy retail set, and listings could not be told apart with confidence - a 54-card 2015 Minions set turns up with no maker on the card - so no substitute has been made."
+    "note": "Card #1 is identified from LastSticker's scan of the set (image 1 of set 2039); the set's checklist page could not be opened to confirm the card's printed name."
   },
   {
     "id": "star-trek-1967-leaf",
@@ -1313,13 +1305,11 @@
     "id": "dragon-ball-1988-carddass",
     "franchise": "Dragon Ball",
     "character": "Son Goku",
-    "year": 1988,
-    "setInfo": "Bandai Dragon Ball Carddass Set 1 (November 1988) No. 1 孫悟空 — prism",
-    "rawPriceUsd": "$410 – $705",
-    "rawMedian": "$515",
-    "rawSales": 8,
-    "priceBasis": "raw",
-    "image": "dragonball.jpg",
+    "year": 1987,
+    "setInfo": "Shueisha Dragon Ball telephone card ‘1987 集英社特製’ (Japan, 1987; dealer code SJ111-0214)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dragon-ball-1988-carddass-audit.jpg",
     "noCardReason": "",
     "mediaRank": 34,
     "revenueBillions": 10.7,
@@ -1327,7 +1317,7 @@
       "media",
       "rookies"
     ],
-    "note": "Still unresolved, and this is probably not Goku’s first card. Telephone cards now count, and a licensed Weekly Shōnen Jump card marked “1987 集英社特製” — a Shueisha special, Goku on the front, Toriyama credited — predates this Carddass by about a year. It is not an obscure object: Mandarake buys it at ¥25,000, a Yahoo auction took 68 bids and closed at ¥28,550, and a telephone-card shop lists it at ¥60,000 under its own code SJ111-0214. What is missing is the month, whether an earlier 1986 Dragon Ball card exists, and a photograph. Until those are settled the entry stays on the card that can be seen, dated and priced — and says plainly what is likely to displace it."
+    "note": "The month of issue is not known, and whether an earlier 1986 Dragon Ball card exists has not been checked. The only photograph found is a small dealer image."
   },
   {
     "id": "dbz-ccg-2000-saiyan-saga",
@@ -1458,13 +1448,13 @@
       "media",
       "rookies"
     ],
-    "note": "No 2003 San-X trading card set could be documented anywhere reachable. The earliest verified Rilakkuma cards are a Bandai Card Wafer release, so both the year and the set named here are in doubt."
+    "note": "No 2003 San-X trading card set could be documented anywhere reachable. The earliest dated Rilakkuma card product found is Bandai's リラックマ カードウエハース, 30 metallic plastic cards released on 29 June 2026, but San-X's Sanx Universe card collection began in October 2025 and may include him. Both the year and the set named here are in doubt."
   },
   {
     "id": "monster-strike-wafer-cards",
     "franchise": "Monster Strike",
     "character": "Monster Strike",
-    "year": 2014,
+    "year": 2016,
     "setInfo": "Japanese Monster Strike wafer cards and TCG (mid-2010s onward) — shown: Card Game vol. 1 #0007-SR, Walpurgis",
     "rawPriceUsd": "—",
     "priceBasis": "none",
@@ -1716,7 +1706,7 @@
     "categories": [
       "media"
     ],
-    "note": "Whether #25 is the DCEU's first card at all is open. Cryptozoic issued Batman v Superman promo cards around the film's 2016 release, and promos count under this collection's own rule; none could be dated or numbered from a reachable source, so the 2019 base card stands until one can be."
+    "note": "Not the DCEU's first card. Warner Bros. issued Batman v Superman promo cards from 2015, starting with an unnumbered set of three (Batman, Superman, Wonder Woman) at New York Comic Con, and promos count under this collection's rule. Which promo came first cannot be settled because none of them is numbered, and no photograph has been obtained, so the 2019 card stays shown until then."
   },
   {
     "mediaRank": null,
@@ -1779,7 +1769,7 @@
     "rawMedian": "$1",
     "priceBasis": "raw",
     "image": "lorcana-tfc-001.jpg",
-    "note": "Lorcana ran promotional cards around its 2023 launch, and a promo handed out before the set went on sale would be the earlier card. None has been dated earlier than The First Chapter here, so #1 of the set stands."
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -1792,19 +1782,11 @@
     "franchise": "Digimon",
     "character": "MetalGreymon",
     "year": 1999,
-    "setInfo": "Bandai Digital Monster Card Game (Japan, June 1999) — shown: the 2000 English Digi-Battle Series 1 #BO-01, PSA 10",
-    "rawPriceUsd": "$9.55 – $17",
-    "rawMedian": "$13",
-    "rawSales": 40,
-    "priceBasis": "raw",
-    "image": "digimon-1999-bandai-psa.jpg",
-    "extraImages": [
-      {
-        "file": "digimon-1999-bandai-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "The photograph is the 2000 English Digi-Battle card, not the 1999 Japanese set this entry indexes, and no verified image of a 1999 Japanese MetalGreymon could be found. Sellers list Japanese MetalGreymon cards as Bo-80, Bo-115 and Bo-143, which cannot be reconciled from any source reachable here, so no substitute has been made. Indexed as the first card of the Digimon card *game*: Bandai’s Carddass Digital Monster gachapon cards came first, and are indexed separately."
+    "setInfo": "Bandai Digital Monster Card Game Booster 1 #Bo-1 メタルグレイモン (Japan, June 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-1999-bandai-audit.jpg",
+    "note": "Wikimon dates Starter Version 1 (60 cards) to the same month, June 1999, as Booster 1, and does not say which came first, so a starter-deck card could precede Bo-1. Indexed as the first card of the Digimon card *game*: Bandai’s Carddass Digital Monster gachapon cards came first, and are indexed separately."
   },
   {
     "mediaRank": null,
@@ -1829,7 +1811,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "This may not be the first Star Wars card game - a Droids/Ewoks game from Heraclio Fournier is dated June 1986."
+    "note": "A 1986 'Ewoks-Droids' children's card deck by Heraclio Fournier of Spain does exist. It is a playing-card game rather than a collectible card game, and its licence has not been confirmed, so it is not counted here. Whether it should be is still open."
   },
   {
     "mediaRank": null,
@@ -2006,7 +1988,7 @@
     "rawSales": 10,
     "priceBasis": "raw",
     "image": "duelmasters.jpg",
-    "note": "Still unresolved: whether this is the right card for the tab. DM-01 numbers its cards, and where a set does that this collection shows its #1 — Lorcana’s Ariel, One Piece’s Zoro, Gundam’s RX-78-2. Bolshack Dragon is 8/110 and is here because it is the card the set is known by, which is the judgement this collection reserves for sets that print no numbers at all. What 1/110 is has not been established."
+    "note": "1/110 in the Japanese DM-01 is Gran Gure, Space Guardian, a Light very rare; Bolshack Dragon is 8/110. DM-01 numbers its cards, so this collection's convention points to 1/110. Bolshack Dragon stays here because it is the card the set is known by, and whether the tab should switch to Gran Gure is still to be decided. In the 2004 English Base Set the numbering differs."
   },
   {
     "mediaRank": null,
@@ -2138,35 +2120,11 @@
     "franchise": "The Legend of Zelda",
     "character": "Link",
     "year": 1989,
-    "setInfo": "Topps Nintendo Game Pack #12 ‘Win with Link’",
-    "rawPriceUsd": "$7 – $18",
-    "rawMedian": "$9",
-    "rawSales": 38,
-    "priceBasis": "raw",
-    "image": "link-1989-topps-nintendo-psa.jpg",
-    "extraImages": [
-      {
-        "file": "link-1989-topps-nintendo-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "",
-    "psaPop": {
-      "cardNo": "12",
-      "total": 193,
-      "byGrade": {
-        "3": 2,
-        "4": 3,
-        "5": 12,
-        "6": 16,
-        "7": 16,
-        "8": 32,
-        "9": 71,
-        "10": 41
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-nintendo-game-tip-stickers/78509"
-    }
+    "setInfo": "Topps Nintendo Game Pack tip sticker #5 ‘The Legend of Zelda’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "link-1989-topps-nintendo-audit.jpg",
+    "note": ""
   },
   {
     "noCardReason": "",
@@ -2477,7 +2435,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "“appears on six cards” is badly understated — Robin is on sixteen or more of the first thirty-six alone.",
+    "note": "",
     "psaPop": {
       "cardNo": "2",
       "total": 1007,
@@ -2613,7 +2571,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "“appeared just twice in twenty years” is wrong — the Riddler returned in Batman #171 (1965) and #179 (1966), before the television series.",
+    "note": "",
     "psaPop": {
       "cardNo": "36",
       "total": 680,
@@ -2822,11 +2780,11 @@
     "franchise": "Sonic the Hedgehog",
     "character": "Doctor Robotnik",
     "year": 1993,
-    "setInfo": "Topps Sonic the Hedgehog ‘Flick It’ sticker #18 ‘Beat Robotnik’",
+    "setInfo": "Topps Sonic the Hedgehog sticker #2 (Tails, Sonic and Robotnik)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "robotnik.jpg",
-    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out."
+    "image": "",
+    "note": "Sticker #2 is placed by Trader Cracks' checklist, which lists both #2 and #3 as Tails, Sonic and Robotnik; its front has not been seen here, and one seller has sold 'Sonic Sneakers!' as #2. Sticker #8, which shows him small in the Egg Mobile behind Sonic, is confirmed by its printed tab number, so #8 is the fallback if #2 turns out not to show him."
   },
   {
     "noCardReason": "",
@@ -2839,30 +2797,11 @@
     "franchise": "Batman",
     "character": "The Penguin",
     "year": 1966,
-    "setInfo": "Topps Batman 'Black Bat' — Penguin on cards #16, #23 and #24; shown: #24 'Penguin Captured', PSA 7",
-    "rawPriceUsd": "$6 – $12",
-    "rawMedian": "$9",
-    "rawSales": 25,
-    "priceBasis": "raw",
-    "image": "penguin.jpg",
-    "note": "#16 ‘The Penguin’s Trap’ may not show the Penguin at all — one auction photograph shows Batman alone — in which case his first appearance is #19 ‘Fiery Encounter’.",
-    "psaPop": {
-      "cardNo": "16",
-      "total": 302,
-      "byGrade": {
-        "1": 6,
-        "2": 4,
-        "3": 22,
-        "4": 40,
-        "5": 45,
-        "6": 52,
-        "7": 79,
-        "8": 46,
-        "9": 8
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
-    }
+    "setInfo": "Topps Batman 'Black Bat' #19 'Fiery Encounter'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "penguin-1966-topps-audit.jpg",
+    "note": ""
   },
   {
     "noCardReason": "",
@@ -2880,7 +2819,7 @@
     "rawMedian": "$70",
     "priceBasis": "raw",
     "image": "daffy-1964-primrose.jpg",
-    "note": "The market calls #18 'Easy At This Range' his rookie and prices it as one. #9 is earlier and shows him alone. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date.",
+    "note": "The market calls #18 'Easy At This Range' his rookie and prices it as one. #9 is earlier and shows him alone. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Still unresolved: Post cereal printed Looney Tunes postcards on its box backs around the time of The Bugs Bunny Show, which may predate this set; their date, and whether cut-out box backs count as cards, have not been confirmed.",
     "psaPop": {
       "cardNo": "9",
       "total": 11,
@@ -2956,7 +2895,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "The temple-lintel border description does not match the card, and whether title card #1 shows Indy is unresolved."
+    "note": "Whether title card #1 shows Indy is unresolved. The audit says it does, citing a TCDB scan that could not be opened to check."
   },
   {
     "noCardReason": "",
@@ -2969,13 +2908,11 @@
     "franchise": "E.T. the Extra-Terrestrial",
     "character": "E.T.",
     "year": 1982,
-    "setInfo": "Topps E.T. the Extra-Terrestrial #3 'Stranded!'",
-    "rawPriceUsd": "$2 – $3",
-    "rawMedian": "$3",
-    "rawSales": 15,
-    "priceBasis": "raw",
-    "image": "et.jpg",
-    "note": "#3 is the earliest base card confirmed to show E.T. himself. #1 and #2 could not be found to check, so one of them may show him first."
+    "setInfo": "Topps E.T. the Extra-Terrestrial #1 Title Card",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "et-1982-topps-audit.jpg",
+    "note": ""
   },
   {
     "noCardReason": "",
@@ -3129,20 +3066,18 @@
     "id": "road-runner-1990-comic-ball",
     "franchise": "Looney Tunes",
     "character": "Road Runner",
-    "year": 1990,
-    "setInfo": "Upper Deck Comic Ball #3 — Road Runner, one of the nine Looney Tunes All Stars cards",
-    "rawPriceUsd": "$2 – $15",
-    "rawMedian": "$5",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "roadrunner.jpg",
+    "year": 1974,
+    "setInfo": "Wonder Bread DC Heroes/Warner Bros, unnumbered 'Road Runner' card, one of 19 Warner Bros characters",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: the 1964 Primrose Bugs Bunny set predates this card by 26 years and every other Looney Tunes entry here has moved to it, but no Road Runner could be found on any of its 50 cards. One seller advertises #47 as 'Wile E Coyote Roadrunner'; the photograph shows Elmer Fudd driving, not the Road Runner. Cards #34, #36, #37, #42 and #43 remain unidentified. "
+    "note": "This set prints no numbers, so the card is named by character. Two earlier leads remain open. The 1964 Primrose Bugs Bunny set predates it by ten years, but no Road Runner could be found on any of its 50 cards; one seller advertises #47 as 'Wile E Coyote Roadrunner', but the photograph shows Elmer Fudd driving, and cards #34, #36, #37, #42 and #43 remain unidentified. An audit also points to Post Cereals' 'Bugs Bunny Fun Post Cards', cut-out postcards on cereal box backs, but whether one shows the Road Runner, when they were issued and whether they count as cards could not be checked."
   },
   {
     "id": "wile-e-coyote-1964-primrose",
@@ -3222,7 +3157,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The market treats #41 'A Dusty Spring Clean' as the Porky rookie and prices it accordingly. #32 is earlier and shows him plainly. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date.",
+    "note": "The market treats #41 'A Dusty Spring Clean' as the Porky rookie and prices it accordingly. #32 is earlier and shows him plainly. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. An audit also points to Post Cereals' 'Bugs Bunny Fun Post Cards', cut-out postcards printed on cereal box backs around the time of The Bugs Bunny Show. Whether one shows Porky, when they were issued and whether a box-back postcard counts as a card are all unsettled.",
     "psaPop": {
       "cardNo": "32",
       "total": 8,
@@ -3271,20 +3206,18 @@
     "id": "tasmanian-devil-1990-comic-ball",
     "franchise": "Looney Tunes",
     "character": "Tasmanian Devil",
-    "year": 1990,
-    "setInfo": "Upper Deck Comic Ball #9 — Tasmanian Devil, one of the nine Looney Tunes All Stars cards",
-    "rawPriceUsd": "$2 – $15",
-    "rawMedian": "$5",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "taz.jpg",
+    "year": 1974,
+    "setInfo": "Wonder Bread DC Heroes / Warner Bros. 'Tasmanian Devil' (1974), unnumbered, 30 cards",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: the 1964 Primrose Bugs Bunny set is 26 years earlier and holds the first card of most of this cast, but no Taz could be found on it. He had appeared in only a handful of shorts by 1964, so he may genuinely not be in the set — five of its cards (#34, #36, #37, #42, #43) could not be identified either way. "
+    "note": "Still unresolved: the 1964 Primrose Bugs Bunny set is ten years earlier and holds the first card of most of this cast, but no Taz could be found on it. Five of its cards (#34, #36, #37, #42, #43) could not be identified either way. The caption on the Wonder Bread card has not been seen."
   },
   {
     "id": "lisa-simpson-1990-topps",
@@ -3466,35 +3399,18 @@
     "id": "bowser-1989-topps",
     "franchise": "Super Mario",
     "character": "Bowser",
-    "year": 1989,
-    "setInfo": "Topps Nintendo Game Pack — Super Mario Bros. sticker card #23 (Bowser, Bullet Bill, Cheep Cheep)",
-    "rawPriceUsd": "$10 – $30",
-    "rawMedian": "$17",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "bowser.jpg",
+    "year": 1985,
+    "setInfo": "Amada / Nintendo Super Mario Bros. menko, rectangular (Japan, 1985), unnumbered: Bowser holding Peach, © 1985 Nintendo Co., Ltd. printed on the front",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bowser-1989-topps-audit.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "",
-    "psaPop": {
-      "cardNo": "23",
-      "total": 189,
-      "byGrade": {
-        "4": 1,
-        "5": 13,
-        "6": 15,
-        "7": 11,
-        "8": 34,
-        "9": 80,
-        "10": 35
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-nintendo-game-tip-stickers/78509"
-    }
+    "note": "Menko are unnumbered, and Bowser is on two of the 1985 menko, this one and one where he throws hammers at Mario; neither comes first by number. He is blue on both, which one collector reads as a possible Blue Bowser rather than Bowser himself; Nintendo's early art switched his colour between blue and green."
   },
   {
     "id": "vegeta-1989-carddass",
@@ -3626,7 +3542,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Card #8 is correct, but the fun fact claiming Lando returned 39 years later in The Rise of Skywalker overlooks Return of the Jedi in 1983.",
+    "note": "",
     "psaPop": {
       "cardNo": "8",
       "total": 259,
@@ -3680,7 +3596,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "#19 'Belle's Dreams' is probably not her lowest card - #5 'A Peculiar Mademoiselle' and #6 'Books and Big Dreams' sit at her introduction. Settling it needs the card images."
+    "note": "#19 'Belle's Dreams' is not her lowest card. #5 'A Peculiar Mademoiselle' shows her walking through the village with a book. Card #1 'Love's Magic Tale' is the film's poster art, Belle and the Beast dancing in silhouette; whether that counts as showing her decides between #1 and #5."
   },
   {
     "id": "shrek-2001-dart",
@@ -3744,32 +3660,17 @@
     "franchise": "The Muppets",
     "character": "Kermit the Frog",
     "year": 1978,
-    "setInfo": "Samlarsaker The Muppet Show #10 ‘Kermit’ (Sweden) — © H·A·I 1978",
-    "rawPriceUsd": "$300",
-    "rawMedian": "$300",
-    "priceBasis": "raw",
-    "image": "kermit.jpg",
+    "setInfo": "Samlarsaker The Muppet Show #6 ‘Miss Piggy + Kermit + Fozzie’ (Sweden) — © H·A·I 1978",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kermit-1978-hai-audit.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Sellers list a #9 ‘Kermit’ and a #6 carrying Miss Piggy, Kermit and Fozzie together. Neither could be found to look at, so this entry stands on the lowest card in the set that has actually been seen. If #6 is what those listings say it is, it is the first card for all three of them.",
-    "psaPop": {
-      "cardNo": "10",
-      "total": 16,
-      "byGrade": {
-        "3": 1,
-        "4": 4,
-        "5": 2,
-        "6": 2,
-        "8": 3,
-        "9": 4
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
-    }
+    "note": "Cards #1, #3, #4 and #5 are scene cards (‘Vets Hospital’, ‘Manah-Manah’, ‘Dr. Bob’, ‘The Jug Band’) that could not be looked at, so whether Kermit is on any of them is open."
   },
   {
     "id": "the-thing-1967-phila",
@@ -3851,7 +3752,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: 1967 Philadelphia is earlier than the 1975 Topps sticker this entry used to name, but the set's own checklist is not published anywhere I could find, so the numbers here come from graded labels rather than a list. Several numbers in the 55 could not be checked.",
+    "note": "",
     "psaPop": {
       "cardNo": "1",
       "total": 23,
@@ -3903,7 +3804,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: 1967 Philadelphia is earlier than the 1975 Topps sticker this entry used to name, but the set's own checklist is not published anywhere I could find, so the numbers here come from graded labels rather than a list. Several numbers in the 55 could not be checked.",
+    "note": "",
     "psaPop": {
       "cardNo": "14",
       "total": 12,
@@ -3954,7 +3855,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The Black Panther flight-harness fun fact is wrong — that is Captain America #170, February 1974, about four and a half years after his 1969 debut."
+    "note": ""
   },
   {
     "id": "mr-fantastic-1967-phila",
@@ -4007,158 +3908,86 @@
     "id": "fred-flintstone-monty-gum",
     "franchise": "The Flintstones",
     "character": "Fred Flintstone",
-    "year": 1963,
-    "setInfo": "Primrose Confectionery The Flintstones #1 'Today's Breakfast' (UK, 1963, 50 cards)",
-    "rawPriceUsd": "$20 – $26",
-    "rawMedian": "$23",
-    "rawSales": 4,
-    "priceBasis": "raw",
-    "image": "fred-1963-primrose-1.jpg",
+    "year": 1962,
+    "setInfo": "Dynamic Toy The Flintstones Jumbo Trading Cards #36 'Fred' (USA, 1962, 35 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fred-flintstone-monty-gum-audit.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
-    "psaPop": {
-      "cardNo": "1",
-      "total": 9,
-      "byGrade": {
-        "6": 3,
-        "7": 3,
-        "8": 2,
-        "9": 1
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
-    }
+    "note": "The 1962 date follows The Dinosaur Fan and PSA; the card itself prints no year. Primrose's UK Flintstones set, which this entry used to name, is slabbed 1963 by PSA but listed as 1962 by KSA and some dealers, so if Primrose is 1962 the two sets share a year and the order between them is open."
   },
   {
     "id": "barney-rubble-1963-primrose",
     "franchise": "The Flintstones",
     "character": "Barney Rubble",
-    "year": 1963,
-    "setInfo": "Primrose Confectionery The Flintstones #2 'How Do You Open This Thing?' (UK, 1963, 50 cards)",
-    "rawPriceUsd": "$9 – $20",
-    "rawMedian": "$13",
-    "rawSales": 3,
-    "priceBasis": "raw",
-    "image": "barney-1963-primrose.jpg",
+    "year": 1962,
+    "setInfo": "Dynamic Toy Co. The Flintstones Jumbo Trading Cards #38 'Barney' (US, 1962, 35 cards numbered 36 to 70)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "barney-rubble-1963-primrose-audit.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The figure is not named in the caption. Dealers who run the full 50-card checklist title #2 as Barney, and he is the only male character besides Fred in the set — Fred has #1 to himself. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
-    "psaPop": {
-      "cardNo": "2",
-      "total": 9,
-      "byGrade": {
-        "8": 3,
-        "9": 6
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
-    }
+    "note": "The set is numbered 36 to 70, and why it starts at 36 has not been established. Some dealers also date the Primrose set to 1962; if it is, which of the two came first is not settled."
   },
   {
     "id": "wilma-flintstone-1963-primrose",
     "franchise": "The Flintstones",
     "character": "Wilma Flintstone",
-    "year": 1963,
-    "setInfo": "Primrose Confectionery The Flintstones #3 'What Kind Of A Soup Is This?' (UK, 1963, 50 cards)",
-    "rawPriceUsd": "$13 – $17",
-    "rawMedian": "$15",
-    "rawSales": 2,
-    "priceBasis": "raw",
-    "image": "wilma-1963-primrose.jpg",
+    "year": 1962,
+    "setInfo": "Dynamic Toy Co. The Flintstones Jumbo Trading Cards #37 'Wilma' (US, 1962, 35 cards numbered 36 to 70)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wilma-flintstone-1963-primrose-audit.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The caption does not name her, and Primrose coloured her blonde, so the identification rests on the setting — Fred's own kitchen, with Dino — and on her design rather than on anything printed. A stricter reading would move her to #4, the beauty salon card, where she is the figure under the drier. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
-    "psaPop": {
-      "cardNo": "3",
-      "total": 13,
-      "byGrade": {
-        "6": 2,
-        "8": 4,
-        "9": 7
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
-    }
+    "note": "Dynamic Toy printed no date and no licensor's name on the card, only 'Copyrighted' on the back, so 1962 follows The Dinosaur Fan's catalogue. Primrose's Flintstones set, which this entry used to name, is slabbed 1963 by PSA but listed as 1962 by KSA and several dealers; if both are 1962, which came first is not settled. Why the numbering starts at 36 is also unexplained."
   },
   {
     "id": "dino-1963-primrose",
     "franchise": "The Flintstones",
     "character": "Dino",
-    "year": 1963,
-    "setInfo": "Primrose Confectionery The Flintstones #3 'What Kind Of A Soup Is This?' (UK, 1963, 50 cards)",
-    "rawPriceUsd": "$13 – $17",
-    "rawMedian": "$15",
-    "rawSales": 2,
-    "priceBasis": "raw",
-    "image": "dino-1963-primrose.jpg",
+    "year": 1962,
+    "setInfo": "Dynamic Toy Co. The Flintstones Jumbo Trading Cards #40 'Dino' (US, 1962, 35 cards numbered 36 to 70)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dino-1963-primrose-audit.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The market disagrees with this one. Sellers list #13 'Who Made This Kennel?' as the Dino card and price it accordingly; #3 is ten cards earlier and shows him plainly, so the rule takes #3. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
-    "psaPop": {
-      "cardNo": "3",
-      "total": 13,
-      "byGrade": {
-        "6": 2,
-        "8": 4,
-        "9": 7
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
-    }
+    "note": "The set is numbered 36 to 70, and why it starts at 36 has not been established. If a lower-numbered run exists, it could hold an earlier Dino."
   },
   {
     "id": "betty-rubble-1963-primrose",
     "franchise": "The Flintstones",
     "character": "Betty Rubble",
-    "year": 1963,
-    "setInfo": "Primrose Confectionery The Flintstones #4 'The Drier's A Little Too Warm, Betty' (UK, 1963, 50 cards)",
-    "rawPriceUsd": "$2.60 – $6",
-    "rawMedian": "$4",
-    "rawSales": 2,
-    "priceBasis": "raw",
-    "image": "betty-rubble-1963-primrose-psa.jpg",
-    "extraImages": [
-      {
-        "file": "betty-rubble-1963-primrose-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
+    "year": 1962,
+    "setInfo": "Dynamic Toy Co. The Flintstones Jumbo Trading Cards #39 'Betty' (US, 1962, 35 cards numbered 36 to 70)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "betty-rubble-1963-primrose-audit.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Card #5, 'What's The Bill Like, Barney?', also shows a dark-haired woman who is almost certainly Betty, but #4 is earlier and names her outright. Still unresolved: the set's year. PSA slabs it 1963, KSA and several dealers slab or list the same cards as 1962, and one seller dates a #1 to 1970. Primrose printed no date on the card, so 1963 here follows PSA as the most-used label, not anything on the card itself.",
-    "psaPop": {
-      "cardNo": "4",
-      "total": 9,
-      "byGrade": {
-        "6": 1,
-        "7": 1,
-        "8": 1,
-        "9": 6
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1963/primrose-confectionery-flintstones/44173"
-    }
+    "note": "The set is numbered 36 to 70, and why it starts at 36 has not been established. Some dealers also date the Primrose set to 1962; if it is, which of the two came first is not settled."
   },
   {
     "id": "jasmine-1993-skybox",
@@ -4166,7 +3995,7 @@
     "character": "Princess Jasmine",
     "year": 1993,
     "setInfo": "SkyBox Disney's Aladdin #3 'Jasmine'",
-    "image": "jasmine.jpg",
+    "image": "jasmine-1993-skybox-audit.jpg",
     "rawPriceUsd": "$2.50 – $4",
     "rawMedian": "$4",
     "rawSales": 4,
@@ -4354,10 +4183,8 @@
     "year": 2000,
     "setInfo": "Bandai Carddass Second Stage #S13 サンジ (January 2000)",
     "rawPriceUsd": "$20 – $70",
-    "rawMedian": "$45",
-    "rawSales": 10,
     "priceBasis": "raw",
-    "image": "sanji-2000-carddass.jpg",
+    "image": "sanji-2000-carddass-audit.jpg",
     "note": ""
   },
   {
@@ -4491,12 +4318,10 @@
     "id": "sakura-2002-bandai",
     "character": "Sakura Haruno",
     "year": 2002,
-    "setInfo": "Bandai Naruto Card Game (2002) — 忍-21 春野サクラ, 0/1",
-    "rawPriceUsd": "$25 – $80",
-    "rawMedian": "$45",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "sakura-2002-bandai.jpg",
+    "setInfo": "Bandai Naruto Card Game (2002), 忍-3 春野サクラ, 1/1",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sakura-2002-bandai-audit.jpg",
     "note": ""
   },
   {
@@ -4636,7 +4461,7 @@
     "rawSales": 20,
     "priceBasis": "raw",
     "image": "magneto-1984-leaf.jpg",
-    "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. Still unresolved: a 1980 Reyauca set from Venezuela carries Marvel stickers that are earlier than this card, and sellers list them as rookies. I could not establish whether Reyauca was an officially licensed issue, and our second test requires that, so it is not used here."
+    "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. Still unresolved: the 1980 Marvel Super Heroes sticker set from Venezuela was printed under licence from Marvel via Agencia Reyauca, so it qualifies. Its first 100 stickers do not include Magneto; the rest of its checklist could not be seen. If he is in it, that sticker is his first card."
   },
   {
     "id": "storm-1984-leaf",
@@ -4665,14 +4490,12 @@
     "revenueBillions": null,
     "franchise": "Marvel",
     "character": "Silver Surfer",
-    "year": 1987,
-    "setInfo": "Comic Images Marvel Universe Series 1 #67 (90 cards)",
-    "rawPriceUsd": "$12 – $25",
-    "rawMedian": "$18",
-    "rawSales": 38,
-    "priceBasis": "raw",
-    "image": "silver-surfer-1987-ci.jpg",
-    "note": ""
+    "year": 1976,
+    "setInfo": "Topps Marvel Super Heroes Stickers 'Silver Surfer', 'You'll take a shine to me!' (unnumbered, 40 characters)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "note": "The 1976 stickers are unnumbered, so the sticker is named by character. The 1966 Donruss Marvel Super Heroes set has not been re-checked for him."
   },
   {
     "id": "professor-x-1987-ci",
@@ -4684,14 +4507,12 @@
     "revenueBillions": null,
     "franchise": "X-Men",
     "character": "Professor X",
-    "year": 1987,
-    "setInfo": "Comic Images Marvel Universe Series 1 #65 (90 cards)",
-    "rawPriceUsd": "$5 – $10",
-    "rawMedian": "$6",
-    "rawSales": 3,
-    "priceBasis": "raw",
-    "image": "professor-x-1987-ci.jpg",
-    "note": ""
+    "year": 1984,
+    "setInfo": "Leaf Marvel Super Heroes Secret Wars stickers #63, Professor X (top half; #64 is the bottom half)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "note": "The front of #63 has not been seen here. The checklist splits Professor X across #63 (top) and #64 (bottom), so #63 is taken as the first."
   },
   {
     "id": "nick-fury-1987-ci",
@@ -4703,13 +4524,11 @@
     "revenueBillions": null,
     "franchise": "Marvel",
     "character": "Nick Fury",
-    "year": 1987,
-    "setInfo": "Comic Images Marvel Universe Series 1 #78 (90 cards)",
-    "rawPriceUsd": "$2 – $6",
-    "rawMedian": "$5",
-    "rawSales": 3,
-    "priceBasis": "raw",
-    "image": "nick-fury-1987-ci.jpg",
+    "year": 1976,
+    "setInfo": "Topps Marvel Super Heroes Stickers (unnumbered) ‘Sgt. Fury’, ‘War makes me fighting mad!’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
     "note": ""
   },
   {
@@ -4722,14 +4541,12 @@
     "revenueBillions": null,
     "franchise": "Marvel",
     "character": "Black Panther",
-    "year": 1987,
-    "setInfo": "Comic Images Marvel Universe Series 1 #87 (90 cards)",
-    "rawPriceUsd": "$20 – $28",
-    "rawMedian": "$21",
-    "rawSales": 5,
-    "priceBasis": "raw",
-    "image": "black-panther-1987-ci.jpg",
-    "note": "Still unresolved: a 1980 Reyauca set from Venezuela carries Marvel stickers that are earlier than this card, and sellers list them as rookies. I could not establish whether Reyauca was an officially licensed issue, and our second test requires that, so it is not used here."
+    "year": 1980,
+    "setInfo": "Agencia Reyauca Marvel Super Heroes sticker #34 'Black Panther' (Venezuela, 1980)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "note": "No photograph of the 1980 Reyauca sticker has been obtained yet. This entry used to name the 1987 Comic Images Marvel Universe card #87."
   },
   {
     "mediaRank": null,
@@ -4812,7 +4629,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "“Spider-Man’s oldest enemy” is wrong — Doc Ock debuts in Amazing Spider-Man #3, and #1 and #2 introduce earlier foes."
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -4831,7 +4648,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "luke-cage-1975-topps.jpg",
-    "note": "This character also has a sticker in the 1976 set; the caption here should be re-checked against the photograph, as Doom’s was."
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -4856,7 +4673,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "The “shortest caption in the run” claim is contradicted by the set’s own “Spider-Man-2 — Bug Off!”."
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -4894,7 +4711,7 @@
     "rawSales": 5,
     "priceBasis": "raw",
     "image": "aladdin-1993-skybox.jpg",
-    "note": "Card #1 of the SkyBox set is the title header — the Aladdin logo on its own, with no character on it — so the portrait run that starts at #2 is where he first appears."
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -4926,13 +4743,11 @@
     "franchise": "The Lion King",
     "character": "Mufasa",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #28 \"Mufasa catches Simba\"",
-    "rawPriceUsd": "$1 – $8",
-    "rawMedian": "$3",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "mufasa-1994-skybox.jpg",
-    "note": "#28 is not Mufasa's lowest card in the set - #26 'Mufasa Plunges into the Gorge' precedes it and #6 or #7 may be lower still. Settling it needs the card images."
+    "setInfo": "SkyBox The Lion King Series 1 #4 ‘The Ceremony Is About to Begin’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mufasa-1994-skybox-audit.jpg",
+    "note": "Card #1, ‘A Tale of Courage, Adventure and Humor’, is reported to use the film's poster art, which may show Mufasa's face in the clouds. If a clear copy shows him, #1 is his first card."
   },
   {
     "mediaRank": null,
@@ -4945,13 +4760,11 @@
     "franchise": "The Lion King",
     "character": "Scar",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #70 \"Scar\" — named card",
-    "rawPriceUsd": "$2 – $10",
-    "rawMedian": "$4",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "scar-1994-skybox.jpg",
-    "note": "#70 is not Scar's lowest card - #23 'Scar Sings of His Plan' and #36 precede it, and #6 may be lower. Settling it needs the card images."
+    "setInfo": "SkyBox The Lion King Series 1 #6 \"Don't turn your back on me!\"",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scar-1994-skybox-audit.jpg",
+    "note": "#6 is the lowest card seen to show Scar. #1 'A tale of courage, adventure and humor' and #2 to #5, the opening ceremony cards, have not been seen, so a lower appearance is not ruled out."
   },
   {
     "mediaRank": null,
@@ -4985,7 +4798,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "olaf-2014-topps.jpg",
-    "note": "The photograph is a base card of this number, bought in from a seller’s listing rather than from a copy in hand. The series was open when this went in and is now settled: Anna’s #1, which a seller listing explicitly as Activity Cards sold, carries the same design — a points number top left, a card number bottom right, the same ornate border. It replaces a photograph that was plainly the wrong card."
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -4998,13 +4811,11 @@
     "franchise": "The Lion King",
     "character": "Nala",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #69 \"Nala\" — named card",
-    "rawPriceUsd": "$1 – $8",
-    "rawMedian": "$3",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "nala-1994-skybox.jpg",
-    "note": "#69 is not Nala's lowest card - #46 ‘It's Nala!’ precedes it and the cub run at #9-#19 is probably lower. Settling it needs the card images."
+    "setInfo": "SkyBox The Lion King Series 1 #10 ‘I just can't wait to be king.’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nala-1994-skybox-audit.jpg",
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -5017,12 +4828,10 @@
     "franchise": "The Lion King",
     "character": "Rafiki",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #5 'Rafiki Lifts Simba for All to See'",
-    "rawPriceUsd": "$1.32 – $1.99",
-    "rawMedian": "$2",
-    "rawSales": 5,
-    "priceBasis": "raw",
-    "image": "rafiki-1994-skybox.jpg",
+    "setInfo": "SkyBox The Lion King Series 1 #4 'The Ceremony Is About to Begin'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rafiki-1994-skybox-audit.jpg",
     "note": ""
   },
   {
@@ -5036,13 +4845,11 @@
     "franchise": "The Lion King",
     "character": "Timon",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #73 \"Timon\" — named card",
-    "rawPriceUsd": "$2 – $10",
-    "rawMedian": "$4",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "timon-1994-skybox.jpg",
-    "note": "#73 is almost certainly not Timon's lowest card - the Hakuna Matata introduction sits at #38-#39. Settling it needs the card images."
+    "setInfo": "SkyBox The Lion King Series 1 #38 \"Jeez, it's a lion!\"",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "timon-1994-skybox-audit.jpg",
+    "note": "#38 is the lowest card seen to show Timon. #37 'Buzzards fly overhead' is the scene just before he and Pumbaa find Simba and has not been seen, and the opening card #1 has not been checked either."
   },
   {
     "mediaRank": null,
@@ -5055,13 +4862,11 @@
     "franchise": "The Lion King",
     "character": "Pumbaa",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #74 \"Pumbaa\" — named card",
-    "rawPriceUsd": "$2 – $10",
-    "rawMedian": "$4",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "pumbaa-1994-skybox.jpg",
-    "note": "#74 is almost certainly not Pumbaa's lowest card - he is introduced around #38-#42. Settling it needs the card images."
+    "setInfo": "SkyBox The Lion King Series 1 #38 \"Jeez, it's a lion!\"",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pumbaa-1994-skybox-audit.jpg",
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -5114,7 +4919,7 @@
     "rawMedian": "$410",
     "priceBasis": "raw",
     "image": "ff-1967-phila-6.jpg",
-    "note": "Mr. Fantastic and the Invisible Girl share this card — they are the only two figures on it, so both entries point at the same sticker. Still unresolved: the set has no published checklist, and several of its 55 numbers could not be checked.",
+    "note": "Mr. Fantastic and the Invisible Girl share this card: they are the only two figures on it, so both entries point at the same sticker.",
     "psaPop": {
       "cardNo": "6",
       "total": 18,
@@ -5186,7 +4991,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "kakashi-2002-bandai.jpg",
-    "note": ""
+    "note": "Shueisha gave out a 'Weekly Jump illust. collection' card, No. 14, at Jump Festa 2001 in December 2000. It shows Kakashi with Naruto, two years before this card. Whether a publisher's event giveaway counts as a licensed issue has not been decided; Naruto's own entry does not use it either."
   },
   {
     "mediaRank": null,
@@ -5241,7 +5046,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "kai-2001-beyblade-ccg.jpg",
-    "note": ""
+    "note": "An outside audit names Ver. 1.0 #052 'Fire Arrow' as an earlier card showing Kai. It could not be checked here."
   },
   {
     "mediaRank": null,
@@ -5260,7 +5065,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "max-2001-beyblade-ccg.jpg",
-    "note": ""
+    "note": "An outside audit names Ver. 1.0 #063 'Max Defense' as an earlier card showing Max with Draciel. It could not be checked here."
   },
   {
     "mediaRank": null,
@@ -5279,7 +5084,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "aang-2006-upperdeck.jpg",
-    "note": "The set is numbered AME001–235 and this entry names no card. Aang has six chamber cards plus a much lower-numbered ally card, AME119. The claim that QuickStrike was used first for Shaman King is also backwards — Avatar came first."
+    "note": "The set is numbered AME001–235 and this entry names no card. Aang has six chamber cards plus a much lower-numbered ally card, AME119, which could not be checked against a checklist that opens. Sources also disagree on which game used QuickStrike first: Upper Deck's January 2006 press release calls Avatar the first game on the engine, while Wikipedia calls it the second, after Shaman King."
   },
   {
     "mediaRank": null,
@@ -5298,7 +5103,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "katara-2006-upperdeck.jpg",
-    "note": "The set is numbered AME001–235 and this entry names no card. Katara has six chamber cards plus a much lower-numbered ally card, AME121. The claim that QuickStrike was used first for Shaman King is also backwards — Avatar came first."
+    "note": "The set is numbered AME001–235 and this entry names no card. Katara has six chamber cards plus a much lower-numbered ally card, AME121, which could not be looked at here."
   },
   {
     "mediaRank": null,
@@ -5317,7 +5122,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "zuko-2006-upperdeck.jpg",
-    "note": "The set is numbered AME001–235 and this entry names no card. Prince Zuko has six chamber cards plus a much lower-numbered ally card, AME129. The claim that QuickStrike was used first for Shaman King is also backwards — Avatar came first."
+    "note": "The set is numbered AME001–235 and this entry names no card. Prince Zuko has six chamber cards plus a much lower-numbered ally card, AME129."
   },
   {
     "mediaRank": null,
@@ -5336,7 +5141,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "iroh-2006-upperdeck.jpg",
-    "note": "The set is numbered AME001–235 and this entry names no card. Uncle Iroh has six chamber cards plus a much lower-numbered ally card, AME130. The claim that QuickStrike was used first for Shaman King is also backwards — Avatar came first."
+    "note": "The set is numbered AME001–235 and this entry names no card. Uncle Iroh has six chamber cards plus a much lower-numbered ally card, AME130, which has not been checked."
   },
   {
     "mediaRank": null,
@@ -5367,20 +5172,12 @@
     "noCardReason": "",
     "id": "peach-1989-carddass",
     "character": "Princess Peach",
-    "year": 1989,
-    "setInfo": "Bandai Carddass Super Mario Bros. 3 #42 ピーチ姫 — 195 points, World 8, PSA 9",
-    "rawPriceUsd": "$40 – $50",
-    "rawMedian": "$45",
-    "rawSales": 2,
-    "priceBasis": "raw",
-    "image": "peach-1989-carddass-psa.jpg",
-    "extraImages": [
-      {
-        "file": "peach-1989-carddass-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "Her solo card may be #6 rather than the #42 named here - PSA is reported to catalogue it that way, and she also appears on #5. The slab photographed is genuinely #42, so settling this needs the set checklist."
+    "year": 1985,
+    "setInfo": "Amada Super Mario Bros. round menko (Japan, unnumbered), Mario with Princess Peach, © 1985 Nintendo",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "peach-1989-carddass-audit.jpg",
+    "note": "The menko are unnumbered: each carries its own long serial rather than a checklist number. Peach is on at least two designs, Mario with Peach and Mario facing Bowser with Peach beside them, and a larger winner menko shows Bowser holding her, so which one stands as her first card is a choice."
   },
   {
     "mediaRank": null,
@@ -5411,14 +5208,12 @@
     "noCardReason": "",
     "id": "samus-1993-amurol",
     "character": "Samus Aran",
-    "year": 1993,
-    "setInfo": "Amurol Nintendo Game Boy tip card #5 of 14 — Metroid II: Return of Samus, TM & © 1991 Nintendo",
-    "rawPriceUsd": "$5.17 – $10",
-    "rawMedian": "$8.37",
-    "rawSales": 14,
-    "priceBasis": "raw",
-    "image": "samus-1993-amurol.jpg",
-    "note": "The Amurol set is 14 cards, not 54 — two per game across seven games. #5 Metroid II is correct."
+    "year": 1989,
+    "setInfo": "O-Pee-Chee Nintendo Game Packs 2nd Series (Canada), 'Samus' sticker with Metroid logo",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "note": "Which card is first is unsettled: the scratch-off cards are numbered only within each game, and the collector's checklist says the sticker numbering starts at #34, so the 'Samus' sticker's printed number is not confirmed. The year, 1989, comes from a collector's checklist rather than a printed date."
   },
   {
     "mediaRank": null,
@@ -5431,13 +5226,11 @@
     "id": "zelda-1999-carddass",
     "character": "Princess Zelda",
     "year": 1999,
-    "setInfo": "Bandai Carddass The Legend of Zelda: Ocarina of Time #07 \"Princess Zelda\" — silver-bordered portrait",
-    "rawPriceUsd": "$9.78 – $24",
-    "rawMedian": "$14",
-    "rawSales": 4,
-    "priceBasis": "raw",
-    "image": "zelda-1999-carddass.jpg",
-    "note": ""
+    "setInfo": "Bandai Carddass The Legend of Zelda: Ocarina of Time #03 \"Link & Zelda\", prism holo",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zelda-1999-carddass-audit.jpg",
+    "note": "Card #01 'Prologue' is reported to show her among its characters, which would make it her first card; no scan of it has been checked."
   },
   {
     "mediaRank": null,
@@ -5454,7 +5247,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "megaman-1992-carddass.jpg",
-    "note": "Bandai ran several Rockman Carddass series, each numbered from 1, so ‘No.1’ is not unique across the line. This is the lowest-numbered card seen that shows Rockman, from the 1992 series; an earlier series with its own No.1 cannot be ruled out."
+    "note": "The 1992 series is Bandai's first Rockman Carddass series: listings title it ロックマン カードダス 1弾 (1992年). Japanese Rockman cards from outside Carddass, such as menko, from before 1992 have not been ruled out."
   },
   {
     "mediaRank": null,
@@ -5581,35 +5374,11 @@
     "id": "leonardo-1989-topps",
     "character": "Leonardo",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #4 ‘Leonardo’",
-    "rawPriceUsd": "$2 – $4",
-    "rawMedian": "$3",
-    "rawSales": 21,
-    "priceBasis": "raw",
-    "image": "leonardo-1989-topps-psa.jpg",
-    "extraImages": [
-      {
-        "file": "leonardo-1989-topps-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here.",
-    "psaPop": {
-      "cardNo": "4",
-      "total": 269,
-      "byGrade": {
-        "3": 2,
-        "4": 6,
-        "5": 12,
-        "6": 25,
-        "7": 16,
-        "8": 68,
-        "9": 106,
-        "10": 34
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
-    }
+    "setInfo": "Topps Teenage Mutant Ninja Turtles #1 ‘The Epic Begins’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "leonardo-1989-topps-audit.jpg",
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -5628,7 +5397,7 @@
     "rawSales": 4,
     "priceBasis": "raw",
     "image": "raphael-1989-topps.jpg",
-    "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here.",
+    "note": "Base card #1, the set's opening card, also shows Raphael with the other three turtles, so he is number 1 in both the base run and the sticker run. The method has no tie-break for two cards with the same number in one set; sticker #1 is kept here.",
     "psaPop": {
       "cardNo": "1",
       "total": 215,
@@ -5657,29 +5426,11 @@
     "id": "michelangelo-1989-topps",
     "character": "Michelangelo",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #2 ‘Michaelangelo’ — PSA 9",
-    "rawPriceUsd": "$2 – $5",
-    "rawMedian": "$3",
-    "rawSales": 19,
-    "priceBasis": "raw",
-    "image": "michelangelo-1989-topps.jpg",
-    "note": "The set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede the card named here.",
-    "psaPop": {
-      "cardNo": "2",
-      "total": 234,
-      "byGrade": {
-        "3": 2,
-        "4": 5,
-        "5": 15,
-        "6": 24,
-        "7": 29,
-        "8": 56,
-        "9": 72,
-        "10": 31
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
-    }
+    "setInfo": "Topps Teenage Mutant Ninja Turtles #1 ‘The Epic Begins’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "michelangelo-1989-topps-audit.jpg",
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -5692,36 +5443,11 @@
     "id": "donatello-1989-topps",
     "character": "Donatello",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #3 ‘Donatello’ — PSA 9",
-    "rawPriceUsd": "$2.50 – $5",
-    "rawMedian": "$4",
-    "rawSales": 28,
-    "priceBasis": "raw",
-    "image": "donatello-1989-topps-psa.jpg",
-    "extraImages": [
-      {
-        "file": "donatello-1989-topps-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "Sticker #3 is confirmed by the slab, but the set’s story cards #1-#20 show the Turtles, so a lower-numbered base card may precede it. The same question applies to the other three Turtles.",
-    "psaPop": {
-      "cardNo": "3",
-      "total": 236,
-      "byGrade": {
-        "2": 1,
-        "3": 3,
-        "4": 6,
-        "5": 9,
-        "6": 26,
-        "7": 23,
-        "8": 64,
-        "9": 78,
-        "10": 26
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
-    }
+    "setInfo": "Topps Teenage Mutant Ninja Turtles #1 ‘The Epic Begins’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "donatello-1989-topps-audit.jpg",
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -5849,18 +5575,17 @@
     "franchise": "Uncharted",
     "character": "Nathan Drake",
     "year": 2012,
-    "setInfo": "2012 PlayStation All-Stars Battle Royale playing cards (GameStop Italia pre-order exclusive) — a playing deck, so the cards carry suits and ranks; which one Drake appears on is unestablished",
-    "rawPriceUsd": "About $49",
-    "rawMedian": "$49",
-    "priceBasis": "asking",
-    "image": "nathan-drake.jpg",
+    "setInfo": "Bandai Uncharted: The Board Game (June 2012), Nathan Drake character card; its number, if it has one, is not established",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved, and it may be the wrong card. Bandai’s Uncharted board game reached shops on 8 June 2012, five months before this deck, and it deals character cards naming Nathan Drake; a “Nathan Drake & Victor Sullivan” pre-order promo of the same year adds two more. Either would beat this deck. What is not established is which Drake card came first in 2012, or whether the base game’s character cards include him at all rather than only the promo — no reachable source prints the list. Until one does, the entry stays on the card that can be seen and priced, and says out loud what might displace it."
+    "note": "Still open: whether Drake's first card is the board game's own character card or the 'Nathan Drake & Victor Sullivan' pre-order promo of the same year, and what either is numbered. No photograph of the character card has been found yet. This entry used to show the later GameStop Italia playing-card deck."
   },
   {
     "id": "chloe-2012-bandai",
@@ -5988,19 +5713,17 @@
     "franchise": "Disney",
     "character": "Minnie Mouse",
     "year": 1935,
-    "setInfo": "Gum, Inc. Mickey Mouse (R89) #7 ‘Bad Stew Mickey! / Stew Bad Minnie!’",
-    "rawPriceUsd": "$160 – $170",
-    "rawMedian": "$170",
-    "rawSales": 2,
-    "priceBasis": "raw",
-    "image": "minnie-mouse.jpg",
+    "setInfo": "Gum, Inc. Mickey Mouse (R89) #5 ‘Looks Funny When She Knits, Doesn’t She? / Suppose She’s a Knit-Wit?’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "disney-1935-minnie-audit.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Cards #1, #2 and #3 have been looked at and none of them has Minnie on it — #1 and #3 are Mickey with Pluto, #2 is Mickey and Pluto in the rain. #4, #5 and #6 could not be found to check, so one of them may picture her before #7 does. She is also on #67, which is the card the market knows."
+    "note": "Cards #1, #2 and #3 show Mickey with Pluto. #4 has not been checked here, so it may picture her before #5 does. She is also on #7, the first card to print her name, and on #67, which is the card the market knows."
   },
   {
     "id": "hungergames-2012-katniss",
@@ -6044,7 +5767,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The other P1 promo is a Sulley solo card, and the reasoning given for preferring the promo is unsourced."
+    "note": "Both P1 promos exist: one shows Sulley alone, in portrait, the other Mike and Sulley, in landscape. They share the number P1, so naming the landscape one is a choice rather than a finding, and that base #9 shows two other monsters has not been checked against a scan."
   },
   {
     "id": "findingnemo-2003-nemo",
@@ -6061,7 +5784,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Card #01 of the Artbox set is Marlin, Nemo's father, so Nemo's own first card is #02. #01 has been checked rather than assumed."
+    "note": ""
   },
   {
     "id": "halo-2007-masterchief",
@@ -6128,14 +5851,14 @@
     "categories": [
       "rookies"
     ],
-    "note": "Rei being #04 is unverified, and the box art implies #01–#05 are title cards. The reprint fun fact also states the opposite of its source."
+    "note": "The reprint fun fact states the opposite of its source."
   },
   {
     "id": "animalcrossing-2002-tomnook",
     "franchise": "Animal Crossing",
     "character": "Tom Nook",
     "year": 2002,
-    "setInfo": "Nintendo Dōbutsu no Mori+ Card-e #1-004 たぬきち (Japan, February 2002)",
+    "setInfo": "Nintendo Dōbutsu no Mori+ Card-e #1-004 たぬきち (Japan, February 2002); shown: Animal Crossing-e Series 1 #004 Tom Nook (North America, from October 2002)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "tom-nook.jpg",
@@ -6236,7 +5959,7 @@
     "franchise": "Minecraft",
     "character": "Steve",
     "year": 2015,
-    "setInfo": "2015 Just Toys Intl. / J!NX Minecraft Collectible Sticker-Cards (unnumbered)",
+    "setInfo": "2015 UCC Distributing Minecraft Trading Card Sticker Pack (unnumbered)",
     "rawPriceUsd": "$180 – $375",
     "rawMedian": "$240",
     "rawSales": 21,
@@ -6334,7 +6057,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The a/b fun fact is backwards - #8b Blasted Billy is the same John Pound art under a different name, and the a/b convention ran from Series 1."
+    "note": ""
   },
   {
     "id": "halloween-1992-myers",
@@ -6471,7 +6194,7 @@
     "id": "doctorwho-1965-dalek",
     "franchise": "Doctor Who",
     "character": "Dalek",
-    "year": 1965,
+    "year": 1964,
     "setInfo": "Cadet Sweets \"Dr Who and the Daleks\", 50 sweet-cigarette cards, #42 \"Dr. Who Orders…\"",
     "rawPriceUsd": "$7 – $35",
     "rawMedian": "$16",
@@ -6484,7 +6207,7 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "PSA labels the set 1965, including the copy pictured. 1964 follows the collecting write-ups and the TARDIS wiki; no month of issue has been found."
   },
   {
     "id": "wallacegromit-1995-wallace",
@@ -6596,19 +6319,17 @@
     "franchise": "Popeye",
     "character": "Popeye",
     "year": 1933,
-    "setInfo": "1933 Orbit Gum \"Popeye Comics\" #18, issued with Tattoo Gum",
-    "rawPriceUsd": "$16 – $40",
-    "rawMedian": "$25",
-    "rawSales": 17,
-    "priceBasis": "raw",
-    "image": "popeye.jpg",
+    "setInfo": "1933 Orbit Gum \"Popeye Comics\" #2 'Popeye Comic and How to Draw', issued with Tattoo Gum",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Orbit issued thirty folder cards and Popeye is the subject of the series, so a lower-numbered card almost certainly shows him too. None below #18 could be found to check."
+    "note": "#1 'Popeye Comic and Compass Points' is the only lower number. The checklist records no characters on its front, and no scan of it could be found, so whether it shows Popeye is unchecked."
   },
   {
     "id": "woody-1953-carnation",
@@ -6668,19 +6389,17 @@
     "franchise": "Wonder Woman",
     "character": "Wonder Woman",
     "year": 1966,
-    "setInfo": "Topps Comic Book Foldees #33 ‘Beautiful Wonder Woman’ — numbered on the card itself, 33 of 44",
-    "rawPriceUsd": "$140 – $270",
-    "rawMedian": "$230",
-    "rawSales": 5,
-    "priceBasis": "raw",
-    "image": "wonder-woman.jpg",
+    "setInfo": "Topps Comic Book Foldees #12 ‘Wonder Woman the Amazon / Wanda the Witch / Babe Ruth the Slugger’, numbered on the card itself, 12 of 44",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "This entry named #12 for months, following listings that pair Wonder Woman with Babe Ruth. That card is the 1968 A&BC reissue sold in Britain, which renumbered the set. The 1966 Topps card prints its own number — No. 33 — on the front panel."
+    "note": "This entry named #33 'Beautiful Wonder Woman' and treated the #12 Babe Ruth card as a 1968 A&BC renumbering. #12 is itself a 1966 Topps card, printed 'No. 12 in a series of 44'. Still open: no photograph of #12 folded to its Wonder Woman panel has been found for this page."
   },
   {
     "id": "aquaman-1966-foldees",
@@ -6699,7 +6418,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Foldees give each hero one or two cards scattered through the 44, not a numbered run — Aquaman's only card is #40. The low numbers belong to other characters."
+    "note": ""
   },
   {
     "id": "theflash-1966-foldees",
@@ -6737,7 +6456,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Green Lantern has two cards in the set, #8 and #10. #8 is the lower. The small portrait circles on every card's flaps include a Green Lantern head, but a flap portrait is set decoration rather than a card about him."
+    "note": ""
   },
   {
     "id": "chewbacca-1977-topps",
@@ -7047,12 +6766,12 @@
     "categories": [
       "rookies"
     ],
-    "note": "Topps issued two Star Wars Episode I products in 1999 — the Widevision series and a standard-size base set — and which reached shops first could not be established, so a lower-numbered card of this character may exist in the other one.",
+    "note": "",
     "priceBasis": "raw",
     "id": "darth-maul-1999-topps",
     "character": "Darth Maul",
     "year": 1999,
-    "setInfo": "Topps Star Wars Episode I #21 'The Dark Lord Called Maul'",
+    "setInfo": "Topps Widevision Star Wars: Episode I #21 'The Dark Lord Called Maul'",
     "image": "sw-maul.jpg",
     "rawPriceUsd": "$1 – $4",
     "rawMedian": "$2"
@@ -7065,12 +6784,12 @@
     "categories": [
       "rookies"
     ],
-    "note": "Topps issued two Star Wars Episode I products in 1999 — the Widevision series and a standard-size base set — and which reached shops first could not be established, so a lower-numbered card of this character may exist in the other one.",
+    "note": "Bluebird's gold cards and Topps' Episode I Widevision series both came out in 1999, and which reached shops first has not been established, so a Widevision card of her may come first.",
     "priceBasis": "raw",
     "id": "padme-1999-topps",
     "character": "Padmé Amidala",
     "year": 1999,
-    "setInfo": "Topps Star Wars Episode I #04 'Queen Amidala'",
+    "setInfo": "Bluebird Star Wars Episode I gold card #04 ‘Queen Amidala’ (New Zealand)",
     "image": "sw-padme.jpg",
     "rawPriceUsd": "$70",
     "rawMedian": "$70"
@@ -7084,15 +6803,13 @@
       "rookies"
     ],
     "note": "",
-    "priceBasis": "raw",
+    "priceBasis": "none",
     "id": "jabba-1983-topps",
     "character": "Jabba the Hutt",
     "year": 1983,
-    "setInfo": "Topps Star Wars Return of the Jedi #14 'Jabba the Hutt' — PSA 6",
-    "image": "sw-jabba.jpg",
-    "rawPriceUsd": "$1.75 – $4",
-    "rawMedian": "$2",
-    "rawSales": 11
+    "setInfo": "Topps Star Wars Return of the Jedi #13 'Court of Evil'",
+    "image": "jabba-1983-topps-audit.jpg",
+    "rawPriceUsd": "—"
   },
   {
     "franchise": "Star Wars",
@@ -7121,16 +6838,14 @@
     "categories": [
       "rookies"
     ],
-    "note": "Topps' Journey to The Force Awakens shipped earlier in 2015, ahead of the film, and has Rey on #85, #98 and #105. Its lowest Rey card could not be established, so an earlier one may exist in that set.",
-    "priceBasis": "raw",
+    "note": "#84 is the first Journey card whose title names her. Cards #81 to #83, the Force Awakens stills just before it, were not checked for her in the background.",
+    "priceBasis": "none",
     "id": "rey-2015-topps",
     "character": "Rey",
     "year": 2015,
-    "setInfo": "Topps Star Wars The Force Awakens Series 1 #3 ‘Rey’",
-    "image": "sw-rey.jpg",
-    "rawPriceUsd": "$3 – $8",
-    "rawMedian": "$4",
-    "rawSales": 3
+    "setInfo": "Topps Star Wars Journey to The Force Awakens #84 'Rey pilots her speeder'",
+    "image": "",
+    "rawPriceUsd": "—"
   },
   {
     "franchise": "Star Wars",
@@ -7140,16 +6855,14 @@
     "categories": [
       "rookies"
     ],
-    "note": "Topps' Journey to The Force Awakens shipped earlier in 2015 and carries Kylo Ren inserts; whether it has a lower-numbered base card of him could not be established.",
-    "priceBasis": "raw",
+    "note": "",
+    "priceBasis": "none",
     "id": "kylo-ren-2015-topps",
     "character": "Kylo Ren",
     "year": 2015,
-    "setInfo": "Topps Star Wars The Force Awakens Series 1 #1 ‘Kylo Ren’",
-    "image": "sw-kylo.jpg",
-    "rawPriceUsd": "$4.28 – $4.99",
-    "rawMedian": "$5",
-    "rawSales": 5
+    "setInfo": "Topps Star Wars Journey to The Force Awakens #87 ‘Kylo Ren, dark warrior’",
+    "image": "kylo-ren-2015-topps-audit.jpg",
+    "rawPriceUsd": "—"
   },
   {
     "noCardReason": "",
@@ -7214,26 +6927,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "Sellers list a #9 ‘Kermit’ and a #6 carrying Miss Piggy, Kermit and Fozzie together. Neither could be found to look at, so this entry stands on the lowest card in the set that has actually been seen. If #6 is what those listings say it is, it is the first card for all three of them.",
+    "note": "",
     "priceBasis": "none",
     "id": "miss-piggy-1978-hai",
     "franchise": "The Muppets",
     "character": "Miss Piggy",
     "year": 1978,
-    "setInfo": "Samlarsaker The Muppet Show #8 ‘Miss Piggy’ (Sweden) — © H·A·I 1978",
-    "image": "miss-piggy.jpg",
-    "rawPriceUsd": "—",
-    "psaPop": {
-      "cardNo": "8",
-      "total": 4,
-      "byGrade": {
-        "2": 1,
-        "7": 2,
-        "8": 1
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
-    }
+    "setInfo": "Samlarsaker The Muppet Show #1 ‘Vets Hospital’ (Sweden), © H·A·I 1978",
+    "image": "miss-piggy-1978-hai-audit.jpg",
+    "rawPriceUsd": "—"
   },
   {
     "id": "fozzie-bear-1978-hai",
@@ -7697,7 +7399,7 @@
     "id": "metamorpho-1966-foldees",
     "character": "Metamorpho",
     "image": "dc-metamorpho.jpg",
-    "setInfo": "Topps Comic Book Foldees #37 ‘Metamorpho’ — PSA 8",
+    "setInfo": "Topps Comic Book Foldees #37 ‘Metamorpho the Element Man’, PSA 8",
     "rawPriceUsd": "$15",
     "rawMedian": "$15"
   },
@@ -7929,7 +7631,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "",
+    "note": "Premium Pack 4 was first available at Jump Festa on 23–24 December 2000 and went on sale on 18 January 2001. Yugipedia marks P4-01 as a reprint: Dark Magician Girl was first printed in the OCG on a Yu-Gi-Oh! Duel Monsters III tournament prize card, Street Duel Legend of Power, released on 27 August 2000. Whether a tournament prize card counts as a licensed issue for this list has not been decided.",
     "priceBasis": "raw",
     "id": "dark-magician-girl-2001",
     "character": "Dark Magician Girl",
@@ -8134,7 +7836,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Sellers date the Japanese Neo Genesis set to both 1999 and 2000 and graders are no more consistent. The year here follows the majority of listings; treat it as approximate.",
+    "note": "",
     "priceBasis": "raw",
     "id": "lugia-2000-neo",
     "character": "Lugia",
