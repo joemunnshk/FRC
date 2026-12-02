@@ -501,7 +501,7 @@ export const TAB_IDS: Tab[] = ['rookies', 'universe', 'tcg', 'pokemon']
 export const TAB_LABELS: Record<Tab, string> = {
   pokemon: 'Pokémon',
   rookies: 'Rookies',
-  universe: 'Universe Firsts',
+  universe: 'Franchise Firsts',
   tcg: 'Trading Card Games',
 }
 
@@ -518,7 +518,7 @@ export const TAB_LABELS: Record<Tab, string> = {
  */
 export const TAB_BLURBS: Record<Tab, string> = {
   rookies: 'The first card ever printed for each character, one entry per character.',
-  universe: 'The single earliest card in each universe. Disney has one, Marvel has one.',
+  universe: 'The single earliest card in each franchise. Disney has one, Marvel has one.',
   tcg: 'The first card of each trading card game, from the game itself rather than its characters.',
   pokemon: 'All 1,025 Pokémon in Pokédex order, with the first card for each one that has been found.',
 }
@@ -526,7 +526,7 @@ export const TAB_BLURBS: Record<Tab, string> = {
 export const TAB_LABELS_SHORT: Record<Tab, string> = {
   pokemon: 'Pokémon',
   rookies: 'Rookies',
-  universe: 'Universe Firsts',
+  universe: 'Franchise Firsts',
   tcg: 'TCGs',
 }
 
@@ -658,8 +658,21 @@ export function cardImages(card: Card): { file: string; caption: string }[] {
 export type View = 'gallery' | 'checklist'
 
 /** The path for a list and a view. */
+/**
+ * The address each list goes by. The Universe Firsts list was renamed
+ * Franchise Firsts, address included; inside the code it is still the
+ * `universe` tab. /universe keeps working: the router reads it, and the
+ * host 301s it to /franchise (public/_redirects).
+ */
+const TAB_SLUG: Record<Tab, string> = {
+  rookies: 'rookies',
+  universe: 'franchise',
+  tcg: 'tcg',
+  pokemon: 'pokemon',
+}
+
 export function listPath(tab: Tab, view: View): string {
-  const list = tab === 'rookies' ? '' : `/${tab}`
+  const list = tab === 'rookies' ? '' : `/${TAB_SLUG[tab]}`
   return `${list}${view === 'checklist' ? '/checklist' : ''}` || '/'
 }
 
@@ -678,8 +691,8 @@ export function listFromPath(path: string): { tab: Tab; view: View } | null {
   if (head.length === 0) return { tab: 'rookies', view }
   if (head.length > 1) return null
 
-  const name = head[0] === 'rookies' ? 'rookies' : head[0]
-  const tab = TAB_IDS.find((t) => t === name)
+  const name = head[0] === 'universe' ? 'franchise' : head[0]
+  const tab = TAB_IDS.find((t) => TAB_SLUG[t] === name)
   return tab ? { tab, view } : null
 }
 

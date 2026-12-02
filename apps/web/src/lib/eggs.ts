@@ -121,9 +121,9 @@ export const EGGS: Egg[] = [
     keys: ['first', 'firsts'],
     cls: 'egg-first',
     ms: 2800,
-    say: 'Every first card of its universe, stamped.',
+    say: 'Every first card of its franchise, stamped.',
     name: 'First',
-    what: 'Stamps every card that is the first of its universe.',
+    what: 'Stamps every card that is the first of its franchise.',
   },
   { keys: ['shiny', 'holo', 'prism'], cls: 'egg-shiny', ms: 2600, name: 'Shiny', what: 'Holo.' },
   {

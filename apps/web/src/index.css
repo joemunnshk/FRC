@@ -5449,3 +5449,76 @@ html.has-peek body {
 .peek-section .pl-raw .pl-price {
   font-size: 1.1rem;
 }
+
+/* The lifetime revenue after a franchise's rank: supporting, not the figure. */
+.peek-sub {
+  color: var(--ink-faint);
+}
+
+/* ---------------------------------------------------------------------------
+   Rotating the card on its own page
+
+   The 5:7 frame moved from the <img> to .photo-stage, so the frame stays put
+   and only the picture turns inside it. The turn keeps counting up rather
+   than wrapping at four, so every click spins the same way.
+   --------------------------------------------------------------------------- */
+
+.photo-stage {
+  position: relative;
+  aspect-ratio: 5 / 7;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  padding: 1rem;
+  background: var(--bg-surface);
+  overflow: hidden;
+}
+
+.detail-layout .card-photos .photo-stage img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: none;
+  object-fit: contain;
+  transition: transform 320ms cubic-bezier(0.2, 0.7, 0, 1);
+}
+
+.photo-rotate {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.6rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--border-control);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg-surface) 85%, transparent);
+  color: var(--ink-soft);
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 150ms ease, color 150ms ease;
+}
+
+.photo-rotate:hover,
+.photo-rotate:focus-visible {
+  opacity: 1;
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .detail-layout .card-photos .photo-stage img {
+    transition: none;
+  }
+}
+
+/* "Licensed" made the one-line definition longer than its measure, so on a
+   wide screen it broke onto two lines. Room for it on one again. */
+@media (min-width: 641px) {
+  .mast-desc {
+    max-width: calc(62 * var(--ch-sans));
+  }
+}

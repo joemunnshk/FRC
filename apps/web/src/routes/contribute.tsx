@@ -92,7 +92,7 @@ function ContributePage() {
         <Link to="/" className="back-link">
           ← Back to all cards
         </Link>
-        <h1>Send a correction</h1>
+        <h1>Send correction/suggestion</h1>
         <p className="method-lede">Not open yet. Check back.</p>
       </div>
     )
@@ -104,7 +104,7 @@ function ContributePage() {
         ← Back to all cards
       </Link>
 
-      <h1>Send a correction</h1>
+      <h1>Send correction/suggestion</h1>
 
       <p className="method-lede">
         Every entry here is sourced, and plenty of them are sourced thinly. Dozens carry a note
@@ -328,7 +328,7 @@ function TallyForm({
         frameBorder={0}
         marginHeight={0}
         marginWidth={0}
-        title="Send a correction"
+        title="Send correction/suggestion"
       />
       {/* The embed cannot be styled from here, so the one thing the page can
           still promise is said outside it. */}

@@ -264,9 +264,9 @@ writeFileSync(join(dist, '404.html'), home)
    the same one before. */
 const LISTS = [
   {
-    path: '/universe',
-    title: 'Universe firsts | Fictional Rookie Cards',
-    desc: 'The single earliest trading card in each universe. One card for Disney, one for Marvel, one for Star Wars, dated and sourced.',
+    path: '/franchise',
+    title: 'Franchise firsts | Fictional Rookie Cards',
+    desc: 'The single earliest trading card in each franchise. One card for Disney, one for Marvel, one for Star Wars, dated and sourced.',
   },
   {
     path: '/tcg',
@@ -368,18 +368,18 @@ const submissionsOpen = [/TALLY_FORM_ID\s*:\s*string\s*=\s*'([^']*)'/, /SUBMIT_E
 
 if (submissionsOpen) {
   const contributeDesc =
-    'Send a correction, a missing card, or a photograph. Evidence required: a link, a scan, or the card in your hand.'
+    'Send a correction or a suggestion: a fix, a missing card, or a photograph. Evidence required: a link, a scan, or the card in your hand.'
   const contributeHead = [
-    '<title>Send a correction | Fictional Rookie Cards</title>',
+    '<title>Send correction/suggestion | Fictional Rookie Cards</title>',
     `<meta name="description" content="${esc(contributeDesc)}" />`,
     `<link rel="canonical" href="${SITE}/contribute/" />`,
     '<meta property="og:type" content="website" />',
-    '<meta property="og:title" content="Send a correction | Fictional Rookie Cards" />',
+    '<meta property="og:title" content="Send correction/suggestion | Fictional Rookie Cards" />',
     `<meta property="og:description" content="${esc(contributeDesc)}" />`,
     `<meta property="og:url" content="${SITE}/contribute/" />`,
     `<meta property="og:image" content="${SITE}/og.jpg" />`,
     '<meta name="twitter:card" content="summary_large_image" />',
-    '<meta name="twitter:title" content="Send a correction | Fictional Rookie Cards" />',
+    '<meta name="twitter:title" content="Send correction/suggestion | Fictional Rookie Cards" />',
     `<meta name="twitter:description" content="${esc(contributeDesc)}" />`,
   ].join('\n    ')
   mkdirSync(join(dist, 'contribute'), { recursive: true })
@@ -422,7 +422,7 @@ const urls = [
   `  <url><loc>${SITE}/method/</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
   // The lists. Checklist views are the same cards in a table, so they are
   // left out rather than offered to a crawler as separate pages.
-  `  <url><loc>${SITE}/universe/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
+  `  <url><loc>${SITE}/franchise/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/tcg/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/pokemon/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/eggs/</loc><lastmod>${today}</lastmod><priority>0.4</priority></url>`,

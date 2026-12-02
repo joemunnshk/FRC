@@ -16,7 +16,7 @@ const SITE = 'Fictional Rookie Cards'
 
 export const HOME_TITLE = `${SITE} | The first card for every character`
 export const METHOD_TITLE = `Definition of a rookie card | ${SITE}`
-export const CONTRIBUTE_TITLE = `Send a correction | ${SITE}`
+export const CONTRIBUTE_TITLE = `Send correction/suggestion | ${SITE}`
 export const EGGS_TITLE = `What is hidden in here | ${SITE}`
 export const TERMS_TITLE = `Terms of use | ${SITE}`
 export const PRIVACY_TITLE = `Privacy policy | ${SITE}`

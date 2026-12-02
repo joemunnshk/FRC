@@ -183,8 +183,8 @@ function RootLayout() {
                 className="fix-link"
                 activeProps={{ 'aria-current': 'page' }}
               >
-                <span className="fix-long">Send a correction</span>
-                <span className="fix-short">Report error</span>
+                <span className="fix-long">Send correction/suggestion</span>
+                <span className="fix-short">Suggest edit</span>
               </Link>
             )}
           </div>
@@ -223,7 +223,7 @@ function RootLayout() {
         </Link>
         {SUBMISSIONS_OPEN && (
           <Link to="/contribute" className="foot-link">
-            Send a correction
+            Send correction/suggestion
           </Link>
         )}
         {/* The one collection total. The toolbar used to print a second,

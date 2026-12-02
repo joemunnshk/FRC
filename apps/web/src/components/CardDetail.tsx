@@ -124,7 +124,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                   search={{ card: card.id, kind: 'correction' }}
                   className="fix-link"
                 >
-                  Send a correction
+                  Send correction/suggestion
                 </Link>
               )}
             </div>
@@ -392,9 +392,20 @@ function CardPhotos({ card }: { card: Card }) {
   const many = photos.length > 1
   const step = (by: number) => setAt((i) => (i + by + photos.length) % photos.length)
 
+  /* Quarter turns, for reading a card printed sideways, a slab label, or the
+     back. Each photograph starts upright: a turn belongs to the picture it was
+     made on, not to the next one. */
+  const [turn, setTurn] = useState(0)
+  useEffect(() => setTurn(0), [card.id, show])
+
   return (
     <div className={`card-photos${many ? ' has-more' : ''}`}>
+      {/* The frame stays still and the card turns inside it. A sideways card
+          is scaled to the frame's width so none of it is cut off. Transform
+          only, so nothing around it moves. */}
+      <div className="photo-stage">
       <img
+        style={turn ? { transform: `rotate(${turn * 90}deg)${turn % 2 ? ' scale(0.714)' : ''}` } : undefined}
         /* Every card file is 800x1120. A supporting photograph keeps the
            shape it was shot at and is letterboxed into the same frame by
            object-fit, so the box never changes size between pictures. */
@@ -408,6 +419,19 @@ function CardPhotos({ card }: { card: Card }) {
         fetchPriority={show === 0 ? 'high' : 'auto'}
         decoding="async"
       />
+        <button
+          type="button"
+          className="photo-rotate"
+          onClick={() => setTurn((t) => t + 1)}
+          aria-label="Rotate the card a quarter turn"
+          title="Rotate"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M20 11a8 8 0 1 0-2.34 5.66" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <path d="M20 4v7h-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
+      </div>
 
       {many && (
         <>

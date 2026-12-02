@@ -161,7 +161,7 @@ function PeekPanel({
     <aside className="peek" aria-label={`${card.character}, summary`}>
       <header className="peek-bar">
         {dismiss('top')}
-        {first && <span className="peek-badge">Universe first</span>}
+        {first && <span className="peek-badge">Franchise first</span>}
       </header>
 
       <div className="peek-stage">
@@ -251,10 +251,21 @@ card.dex ? (
               <dd>{pop.toLocaleString()}</dd>
             </div>
           )}
+          {/* The franchise's place on Wikipedia's list of the highest-grossing
+              media franchises, with the lifetime revenue that puts it there.
+              "Franchise rank" alone read as a rank within this site. */}
           {card.mediaRank !== null && (
             <div>
-              <dt>Franchise rank</dt>
-              <dd>#{card.mediaRank}</dd>
+              <dt>Highest-grossing franchises</dt>
+              <dd>
+                #{card.mediaRank} of all time
+                {card.revenueBillions !== null && (
+                  <span className="peek-sub">
+                    {' '}
+                    · ${card.revenueBillions >= 10 ? Math.round(card.revenueBillions) : card.revenueBillions.toFixed(1)}bn
+                  </span>
+                )}
+              </dd>
             </div>
           )}
           <div>
@@ -262,7 +273,7 @@ card.dex ? (
             <dd className="peek-lists">
               {[
                 ...card.categories.map((c) => CATEGORY_LABELS_SHORT[c]),
-                ...(first ? ['Universe firsts'] : []),
+                ...(first ? ['Franchise firsts'] : []),
               ].join(' · ') || '—'}
             </dd>
           </div>
@@ -1427,7 +1438,7 @@ export function HomePage() {
             </>
           ) : (
             <label className="control pill-select w-universe">
-              <span className="pill-label">Universe</span>
+              <span className="pill-label">Franchise</span>
               <select value={universe} onChange={(e) => update({ universe: e.target.value })}>
                 <option value="All">All ({inTab.length})</option>
                 {universes.map(([name, count]) => (
@@ -1518,7 +1529,7 @@ export function HomePage() {
               <tr>
                 <th className="col-year">{isPokemon ? 'No.' : 'Year'}</th>
                 <th>Character</th>
-                <th>{isPokemon ? 'Type' : 'Universe'}</th>
+                <th>{isPokemon ? 'Type' : 'Franchise'}</th>
                 {/* Revenue belongs to a ranked media franchise, and only some
                     universes have one, so the column would be mostly dashes.
                     The figure is still on the card's own page. */}
