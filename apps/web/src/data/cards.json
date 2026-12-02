@@ -5078,13 +5078,11 @@
     "franchise": "Avatar: The Last Airbender",
     "character": "Aang",
     "year": 2006,
-    "setInfo": "Upper Deck QuickStrike \"Aang\" chamber card — illustrated by Vuduberi Studios, ©2005",
-    "rawPriceUsd": "$5 – $25",
-    "rawMedian": "$11",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "aang-2006-upperdeck.jpg",
-    "note": "The set is numbered AME001–235 and this entry names no card. Aang has six chamber cards plus a much lower-numbered ally card, AME119, which could not be checked against a checklist that opens. Sources also disagree on which game used QuickStrike first: Upper Deck's January 2006 press release calls Avatar the first game on the engine, while Wikipedia calls it the second, after Shaman King."
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME005 \"Burning Lash\", strike card, illustrated by Vuduberi Studios, ©2005",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aang-2006-upperdeck-v2.jpg",
+    "note": "No card numbered below AME005 shows Aang: AME001 and AME002 show Commander Zhao, AME003 and AME004 show Zuko. His own ally card is AME119 and his first chamber card AME176."
   },
   {
     "mediaRank": null,
@@ -5097,13 +5095,11 @@
     "franchise": "Avatar: The Last Airbender",
     "character": "Katara",
     "year": 2006,
-    "setInfo": "Upper Deck QuickStrike \"Katara\" chamber card — illustrated by Vuduberi Studios, ©2005",
-    "rawPriceUsd": "$5 – $25",
-    "rawMedian": "$11",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "katara-2006-upperdeck.jpg",
-    "note": "The set is numbered AME001–235 and this entry names no card. Katara has six chamber cards plus a much lower-numbered ally card, AME121, which could not be looked at here."
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME043 \"Creeping Crystal\", strike card, illustrated by Vuduberi Studios, ©2005",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "katara-2006-upperdeck-v2.jpg",
+    "note": "Katara shares the card with Sokka. No lower-numbered card was found showing her; the water-tribe figure on AME025 to AME027 and AME039 is Kinto, the game's own villain, whom AME025's flavour text names. Her ally card is AME121."
   },
   {
     "mediaRank": null,
@@ -5116,13 +5112,11 @@
     "franchise": "Avatar: The Last Airbender",
     "character": "Prince Zuko",
     "year": 2006,
-    "setInfo": "Upper Deck QuickStrike \"Prince Zuko\" chamber card — illustrated by Vuduberi Studios, ©2005",
-    "rawPriceUsd": "$6 – $30",
-    "rawMedian": "$13",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "zuko-2006-upperdeck.jpg",
-    "note": "The set is numbered AME001–235 and this entry names no card. Prince Zuko has six chamber cards plus a much lower-numbered ally card, AME129."
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME003 \"Burning Blade\", strike card, illustrated by Vuduberi Studios, ©2005",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zuko-2006-upperdeck-v2.jpg",
+    "note": "AME001 Blazing Axe Kick and AME002 Boiling Point both show Commander Zhao (topknot and sideburns), so AME003 is the first card with Zuko. His ally card is AME129 and his chamber cards run from AME206."
   },
   {
     "mediaRank": null,
@@ -5135,13 +5129,11 @@
     "franchise": "Avatar: The Last Airbender",
     "character": "Uncle Iroh",
     "year": 2006,
-    "setInfo": "Upper Deck QuickStrike \"Uncle Iroh\" chamber card — illustrated by Vuduberi Studios, ©2005",
-    "rawPriceUsd": "$6 – $30",
-    "rawMedian": "$13",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "iroh-2006-upperdeck.jpg",
-    "note": "The set is numbered AME001–235 and this entry names no card. Uncle Iroh has six chamber cards plus a much lower-numbered ally card, AME130, which has not been checked."
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME022 \"Breath of the Dragon\", strike card, illustrated by Vuduberi Studios, ©2005",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "iroh-2006-upperdeck-v2.jpg",
+    "note": "AME016 Searing Cage shows a firebender from behind who could not be identified, and the firebender in the middle of AME007 is also unclear. If either is Iroh, this entry is wrong. His ally card is AME130."
   },
   {
     "id": "korra-2016-fye-tin",
@@ -5178,6 +5170,108 @@
     "priceBasis": "raw",
     "image": "",
     "note": "Still unresolved: card number, printer and copyright line. One copy sold on eBay for $74.99 (listing 407297251000); a card lot including it sold for $89.99 on 13 November 2026 (840121168765). The price needs more sales behind it."
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "id": "sokka-2006-upperdeck",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Sokka",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME007 \"Eye of Ozai\", strike card, illustrated by Vuduberi Studios, ©2005",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sokka-2006-upperdeck-v2.jpg",
+    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167, and the DVD promo APR002 Sokka's Mettle is later than the set."
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "id": "appa-2006-upperdeck",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Appa",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME096 \"Run the Blockade\", advantage card, illustrated by Vuduberi Studios, ©2005",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "appa-2006-upperdeck-v2.jpg",
+    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa."
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "id": "momo-2006-upperdeck",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Momo",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME049 \"Mischievous Downpour\", strike card, illustrated by Vuduberi Studios, ©2005",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "momo-2006-upperdeck-v2.jpg",
+    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. If that is not enough to count, the next card showing him clearly is AME117 Sustenance, and his ally card is AME123."
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "id": "suki-2006-upperdeck",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Suki",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME071 \"Kyoshi Backhand\", strike card, illustrated by Vuduberi Studios, ©2005",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "suki-2006-upperdeck-v2.jpg",
+    "note": "No card in the set names Suki. AME071 to AME074 show Kyoshi Warriors, who all wear the same uniform and face paint, so this entry rests on reading the warrior as Suki. If that is not accepted, her first named card is #10 in the 2021 Topps Avatar set, and any earlier Topps on-demand Avatar cards would need checking."
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "id": "toph-2006-upperdeck",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Toph",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Burger King promo #ABK001 \"Toph, earthbender\", ally card, illustrated by Dan Panosian, ©2006",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "toph-2006-upperdeck-v2.jpg",
+    "note": "Toph is not in Master of Elements, which was finished in 2005 before she reached the show. ABK001 is the first card of the Burger King run. No earlier licensed card was found."
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "id": "azula-2006-upperdeck",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Princess Azula",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Burger King promo #ABK002 \"Princess Azula, firebender\", ally card, illustrated by Dan Panosian, ©2006",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "azula-2006-upperdeck-v2.jpg",
+    "note": "Azula is not in Master of Elements. ABK001 shows Toph alone, so ABK002 is Azula's first card. No earlier licensed card was found."
   },
   {
     "mediaRank": null,
