@@ -1,0 +1,30 @@
+name: Correction check
+
+# Every change made from a reader's submission lands on a correction/* branch
+# and reaches main only through a pull request. This runs the validator on it
+# where the AI that made the change cannot reach: one card, plain text, links
+# only to sources the collection already cites. See CORRECTIONS.md.
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  check:
+    if: startsWith(github.head_ref, 'correction/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate the change
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          CARD="$(echo "$HEAD_REF" | cut -d/ -f2)"
+          node scripts/corrections/validate-change.mjs --card "$CARD" --base "origin/${{ github.base_ref }}"

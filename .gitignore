@@ -14,3 +14,6 @@ scripts/images/grid
 .impeccable/critique/
 .impeccable/live/
 .psa-token
+
+# Correction submissions: personal data (names, emails), never committed
+.corrections/
