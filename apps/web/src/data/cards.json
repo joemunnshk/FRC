@@ -367,7 +367,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "mr-krabs-2003-upperdeck.jpg",
-    "note": "",
+    "note": "AA-063 is the lowest-numbered card found with Mr. Krabs in the artwork, but not every lower number in the 101-card Aquatic Amigos set has been checked. It is an effect card, 'Boosted Influence', rather than a character card.",
     "psaPop": {
       "cardNo": "63",
       "total": 1,
@@ -806,7 +806,7 @@
     "franchise": "Cars",
     "character": "Lightning McQueen",
     "year": 2006,
-    "setInfo": "Disney/Pixar Cars promotional card #1 'Lightning McQueen' (2006, 9 cards); shown: Topps Chrome Disney 100 #95 (2023)",
+    "setInfo": "Disney/Pixar Cars promotional card #1 'Lightning McQueen' (2006, 9 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "cars-2025-topps-chrome-audit.jpg",
@@ -817,7 +817,7 @@
       "media",
       "rookies"
     ],
-    "note": "No photograph of the 2006 card has been obtained yet. Who issued the 2006 promotional set and how it was given out has not been established, and Panini's 2006 Cars sticker album, which may be as early, has not been checked."
+    "note": "Who issued the 2006 nine-card set and how it was given out has not been established; a Sports Illustrated for Kids card sheet is one candidate. Panini's 2006 Cars sticker album, which may be as early, has not been checked."
   },
   {
     "id": "candy-crush-2016-top-trumps",
@@ -1070,7 +1070,7 @@
     "franchise": "The Lion King",
     "character": "Simba",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #1 ‘The Lion King’ (poster card)",
+    "setInfo": "SkyBox The Lion King Series 1 #1 ‘A tale of courage, adventure and humor’ (poster card)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "lion-king-1994-skybox-audit.jpg",
@@ -1454,7 +1454,7 @@
     "id": "monster-strike-wafer-cards",
     "franchise": "Monster Strike",
     "character": "Monster Strike",
-    "year": 2016,
+    "year": 2015,
     "setInfo": "Japanese Monster Strike wafer cards and TCG (mid-2010s onward) — shown: Card Game vol. 1 #0007-SR, Walpurgis",
     "rawPriceUsd": "—",
     "priceBasis": "none",
@@ -2780,11 +2780,11 @@
     "franchise": "Sonic the Hedgehog",
     "character": "Doctor Robotnik",
     "year": 1993,
-    "setInfo": "Topps Sonic the Hedgehog sticker #2 (Tails, Sonic and Robotnik)",
+    "setInfo": "Topps Sonic the Hedgehog ‘Flick It’ sticker #18 ‘Beat Robotnik’",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "note": "Sticker #2 is placed by Trader Cracks' checklist, which lists both #2 and #3 as Tails, Sonic and Robotnik; its front has not been seen here, and one seller has sold 'Sonic Sneakers!' as #2. Sticker #8, which shows him small in the Egg Mobile behind Sonic, is confirmed by its printed tab number, so #8 is the fallback if #2 turns out not to show him."
+    "image": "robotnik.jpg",
+    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out."
   },
   {
     "noCardReason": "",
@@ -3410,7 +3410,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Menko are unnumbered, and Bowser is on two of the 1985 menko, this one and one where he throws hammers at Mario; neither comes first by number. He is blue on both, which one collector reads as a possible Blue Bowser rather than Bowser himself; Nintendo's early art switched his colour between blue and green."
+    "note": "Menko are unnumbered, and Bowser is on two of the 1985 rectangular menko, this one and one where he throws hammers at Mario; neither comes first by number. He is blue on both, which one collector reads as a possible Blue Bowser rather than Bowser himself. The same collector notes that the 1985 mini menko show him green on some and blue on others."
   },
   {
     "id": "vegeta-1989-carddass",
@@ -3970,7 +3970,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The set is numbered 36 to 70, and why it starts at 36 has not been established. If a lower-numbered run exists, it could hold an earlier Dino."
+    "note": "The set is numbered 36 to 70, and why it starts at 36 has not been established. If a lower-numbered run exists, it could hold an earlier Dino. PSA dates the Primrose set this entry used to name to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled."
   },
   {
     "id": "betty-rubble-1963-primrose",
@@ -4866,7 +4866,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "pumbaa-1994-skybox-audit.jpg",
-    "note": ""
+    "note": "#38 is the lowest card seen to show Pumbaa. #37 'Buzzards fly overhead' is the scene just before he and Timon find Simba and has not been seen, and the opening card #1 has not been checked either."
   },
   {
     "mediaRank": null,
@@ -5959,7 +5959,7 @@
     "franchise": "Minecraft",
     "character": "Steve",
     "year": 2015,
-    "setInfo": "2015 UCC Distributing Minecraft Trading Card Sticker Pack (unnumbered)",
+    "setInfo": "2015 J!NX Minecraft Collectible Sticker-Cards, distributed by UCC Distributing (unnumbered)",
     "rawPriceUsd": "$180 – $375",
     "rawMedian": "$240",
     "rawSales": 21,
