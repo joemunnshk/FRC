@@ -37,43 +37,18 @@
     "franchise": "Teenage Mutant Ninja Turtles",
     "character": "Leonardo, Michelangelo, Donatello & Raphael",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #10 ‘T.M.N.T.’ — PSA 8",
-    "rawPriceUsd": "$4 – $15",
-    "rawMedian": "$6",
-    "rawSales": 8,
-    "priceBasis": "raw",
-    "image": "tmnt-1989-topps-psa.jpg",
-    "extraImages": [
-      {
-        "file": "tmnt-1989-topps-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
+    "setInfo": "Topps Teenage Mutant Ninja Turtles (1989) #1 'The Epic Begins'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tmnt-1989-topps-ra.jpg",
     "noCardReason": "",
     "mediaRank": 20,
     "revenueBillions": 17.4,
     "categories": [
       "media"
     ],
-    "note": "The set's story cards #1-#20 show the Turtles, so a lower-numbered base card may show all four together before sticker #10 does. None of those twenty could be checked.",
-    "psaPop": {
-      "cardNo": "10",
-      "total": 346,
-      "byGrade": {
-        "1": 1,
-        "2": 1,
-        "3": 2,
-        "4": 11,
-        "5": 19,
-        "6": 37,
-        "7": 30,
-        "8": 80,
-        "9": 131,
-        "10": 34
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
-    }
+    "note": "Sticker #10 'T.M.N.T.' was named here before, as the only card showing all four turtles together. Base card #1, the first card of the set's 88-card story run, already shows all four side by side, so it is the first.",
+    "extraImages": []
   },
   {
     "id": "yugioh-bandai-1998",
@@ -492,8 +467,8 @@
     "id": "anpanman-1991-carddass",
     "franchise": "Anpanman",
     "character": "Anpanman",
-    "year": 1991,
-    "setInfo": "Banpresto Anpanman てれびでんわ (TV Telephone) hologram card No.2 (Japan, 1991)",
+    "year": 1990,
+    "setInfo": "Banpresto Anpanman てれびでんわ hologram cards (Japan, © 1990), card number unestablished",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "anpanman.jpg",
@@ -504,7 +479,7 @@
       "media",
       "rookies"
     ],
-    "note": "This entry named No.7 for months, for no better reason than that No.7 was the card there was a photograph of. No.1 exists and almost certainly carries the same Anpanman panel, but no copy of it could be found to confirm, so the entry stands on No.2 — the lowest card in the series actually seen."
+    "note": "Banpresto ran てれびでんわ Anpanman cards as separate yearly series, each numbered from 1. The 1990 series is the earliest found: every card shows Anpanman on the telephone in its lower-left corner, and the backs print BANPRESTO 1990. The 1991 series, with Anpanman and Jam Ojisan in inset panels, came next. No.1 of the 1990 series has not been seen, so the card number is open. Banpresto 'POWER' game cards that one seller dates to 1989 may be earlier still; no date has been confirmed on them."
   },
   {
     "id": "barbie-1990-mattel",
@@ -767,13 +742,11 @@
     "id": "naruto-2002-bandai",
     "franchise": "Naruto",
     "character": "Naruto Uzumaki",
-    "year": 2002,
-    "setInfo": "Bandai Naruto Card Game vol. 1 (巻ノ壱), released 13 December 2002 (Japan) — card 忍-1 / Ninja-1",
-    "rawPriceUsd": "$100 – $300",
-    "rawMedian": "$175",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "naruto.jpg",
+    "year": 2000,
+    "setInfo": "Shueisha Weekly Jump Illust. Collection, Jump Festa 2001 (Japan, December 2000) — No.14 Naruto, with Kakashi",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "naruto-2002-bandai-ra.jpg",
     "noCardReason": "",
     "mediaRank": 15,
     "revenueBillions": 22.8,
@@ -782,24 +755,24 @@
       "tcg",
       "rookies"
     ],
-    "note": "A Shueisha ‘Weekly Jump illust. collection’ card showing Naruto with Kakashi, reported as No. 14 of the Jump Festa 2001 set (December 2000), may come before 忍-1. Its number and date have not been confirmed."
+    "note": "A giveaway card from Shueisha at Jump Festa 2001, which was held in December 2000, two years before Bandai's first Naruto card game set. PSA labels it 2000 Weekly Jump Festa Illustration Collection #14. Bandai's Naruto Card Game vol. 1 card 忍-1 (13 December 2002) was named here before and is the first Naruto game card."
   },
   {
     "id": "dfo-2007-sigongsa",
     "franchise": "Dungeon Fighter Online",
     "character": "Dungeon Fighter Online (game)",
     "year": 2007,
-    "setInfo": "던전앤파이터 TCG “ACT1. 대화재” (Act 1: The Great Fire), Neople / Sigongsa, 21 November 2007 — 123 cards in four kinds (skill, effect, equipment, level-up); which card is #1 is unestablished",
+    "setInfo": "던전앤파이터 TCG “ACT1. 대화재” (Act 1: The Great Fire), Neople / Sigongsa, 21 November 2007 — #001/123 대화재 (효과), “The Great Fire”, effect card",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy of the set has been obtained.",
+    "image": "dfo-2007-sigongsa-ra.jpg",
+    "noCardReason": "",
     "mediaRank": 16,
     "revenueBillions": 22,
     "categories": [
       "media"
     ],
-    "note": "Still unresolved: which card the set numbers first, and what it looks like. The 123-card figure and the release date are well reported in Korean games press, but no checklist of the set could be found, so this entry names the set rather than a card inside it."
+    "note": "Card 001 of 123 is the set's title card, the effect card 대화재 (The Great Fire), illustrated by Jung Yongsik. The number is read off a sample scan of the card; the only scans found are small, watermarked samples."
   },
   {
     "id": "cars-2025-topps-chrome",
@@ -834,7 +807,7 @@
     "categories": [
       "media"
     ],
-    "note": "Still unresolved: the full character list and whether a plain “Candy Crush” Top Trumps pack exists alongside the Soda Saga one. A collectibles database lists a 2016 Top Trumps Candy Crush, and retail listings for EAN 5036905026925 call it Soda Saga; they may be the same product under two names."
+    "note": "Listings that call this deck 'Top Trumps Candy Crush' carry the same barcode, EAN 5036905026925, as those calling it 'Candy Crush Soda Saga', so they are one product under two names; no separate plain Candy Crush pack has been found. Still unresolved: the full character list of the deck."
   },
   {
     "id": "bugs-bunny-1964-primrose",
@@ -1087,12 +1060,11 @@
     "id": "dora-panini-stickers",
     "franchise": "Dora the Explorer",
     "character": "Dora",
-    "year": 2011,
-    "setInfo": "Panini Dora the Explorer album stickers (Nickelodeon licensed) — sticker number unestablished",
-    "rawPriceUsd": "Under $1",
-    "rawMedian": "$1",
-    "priceBasis": "raw",
-    "image": "dora.jpg",
+    "year": 2004,
+    "setInfo": "Panini Dora la Exploradora / Dora l'Exploratrice album stickers (Nickelodeon licensed, 2004, 192 stickers) #2, silver foil",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dora-panini-stickers-ra.jpg",
     "noCardReason": "",
     "mediaRank": 24,
     "revenueBillions": 15.8,
@@ -1100,7 +1072,7 @@
       "media",
       "rookies"
     ],
-    "note": "The photograph is a sealed sticker packet, not the sticker itself — the only image held for this entry. The sticker’s own number in the album is also unestablished."
+    "note": "Sticker #1 of the album is the title logo and does not show her, so #2 is the first that does. The 2004 date comes from the LastSticker checklist and has not been confirmed from a second source. Panini returned to Dora with further albums in 2006, 2011, 2012 and 2014."
   },
   {
     "id": "pacman-1980-fleer",
@@ -1138,7 +1110,7 @@
     "categories": [
       "media"
     ],
-    "note": "Whether the Marshall sticker shown is #1 is not confirmed. LastSticker's checklist puts #1 to #4 under ‘Join the Team!’ and Marshall's own stickers at #14 to #22."
+    "note": "Sticker #1 is the first piece of a four-sticker 'Join the Team!' puzzle picture, and Marshall is its main figure, leaping in his fire helmet with Skye beside him. His own run of stickers is #14 to #22."
   },
   {
     "id": "peanuts-1991-prosport",
@@ -1157,7 +1129,7 @@
     "categories": [
       "media"
     ],
-    "note": ""
+    "note": "Pictured is card #24, Joe Cool 'Cool at School', from the same set; Snoopy's own card is #2 and Charlie Brown's is #4."
   },
   {
     "id": "avengers-1966-donruss",
@@ -1324,17 +1296,17 @@
     "franchise": "Dragon Ball",
     "character": "Orange Standing Fist Punch",
     "year": 2000,
-    "setInfo": "Score Entertainment Dragon Ball Z Collectible Card Game, Saiyan Saga (2000) — #1 of the first set, Limited run numbered 1–246",
+    "setInfo": "Score Entertainment Dragon Ball Z Collectible Card Game, Saiyan Saga (2000) — #1 'Orange Standing Fist Punch', the first card of the first set",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy has been obtained.",
+    "image": "dbz-ccg-2000-saiyan-saga-ra.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "tcg"
     ],
-    "note": "Still unresolved: whether card #1 carries a fighter in its artwork, and a photograph of it. Two checklists agree it is “Orange Standing Fist Punch”, but neither shows the card. The set’s total is also disputed — Limited runs to 246 and one fan list runs to 250."
+    "note": "PriceCharting's checklist numbers the set to 250, but dealers sell Limited singles as 1 to 246, so whether cards 247 to 250 were in the first printing is not settled. It does not affect card #1."
   },
   {
     "id": "street-fighter-1992-carddass",
@@ -1531,10 +1503,10 @@
     "franchise": "Thomas & Friends",
     "character": "Thomas the Tank Engine",
     "year": 1992,
-    "setInfo": "Banpresto Thomas the Tank Engine prism cards (Japan), © Britt Allcroft 1992 — card number unestablished",
+    "setInfo": "Banpresto Thomas the Tank Engine cards (Japan, 1992), illustrated by Owen Bell — card number unestablished",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "thomas.jpg",
+    "image": "",
     "noCardReason": "",
     "mediaRank": 44,
     "revenueBillions": 9.12,
@@ -1542,7 +1514,7 @@
       "media",
       "rookies"
     ],
-    "note": "The Banpresto prism set is absent from the Thomas wiki’s own Banpresto page, and the earliest documented Thomas cards are a 1998 ERTL release — so the set named here may not exist. The photograph shows seven prism cards laid out together rather than a single card, and none of them is identifiably Thomas."
+    "note": "The 1992 Banpresto set is documented on the Thomas wiki's Banpresto gallery as '1992 cards illustrated by Owen Bell', and Thomas is among the cards shown there. His card number is not established. The photograph here shows a different product, seven photographic prism cards printed © Britt Allcroft (Thomas) Limited 1992, none of them Thomas and none marked as Banpresto."
   },
   {
     "id": "fortnite-2019-panini",
@@ -1849,7 +1821,7 @@
     "rawSales": 15,
     "priceBasis": "raw",
     "image": "gundam.jpg",
-    "note": ""
+    "note": "Shown is the standard GD01-001 (rarity LR). Newtype Rising also has two LR+ parallels of this card with different art, the bazooka and shield version and the leaping red-shield version, and a further version came in the 1st Anniversary Set."
   },
   {
     "mediaRank": null,
@@ -1908,7 +1880,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "tlou-ellie-sld2197.jpg",
-    "note": "Dark Horse issued an American Dreams promo trading card in 2013, which would be earlier. No copy of it could be found for sale at any price, and the 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters. Recorded in TLOU-UNCHARTED-CARDS.md rather than indexed on a guess.",
+    "note": "Two possible earlier cards are unconfirmed. A 2013 Dark Horse promo card for the American Dreams comic has been reported, but no copy, photograph or listing of it could be found. The PlayStation Experience 2014 playing-card deck gives each game a rank and each character a suit, so it may include Ellie, but its Last of Us cards have not been seen. The 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters.",
     "released": "2025-10-27"
   },
   {
@@ -1948,7 +1920,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "tlou-abby-sld2202.jpg",
-    "note": "Dark Horse issued an American Dreams promo trading card in 2013, which would be earlier. No copy of it could be found for sale at any price, and the 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters. Recorded in TLOU-UNCHARTED-CARDS.md rather than indexed on a guess.",
+    "note": "Abby first appeared in The Last of Us Part II in 2020, and this is the first trading card of her that could be found. The 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters, so it is not counted.",
     "released": "2025-10-27"
   },
   {
@@ -2038,13 +2010,13 @@
     "franchise": "Union Arena",
     "character": "Gon Freecss",
     "year": 2023,
-    "setInfo": "Bandai Union Arena (24 March 2023) — Hunter x Hunter promo — the promo carries no number this collection could confirm",
+    "setInfo": "Bandai Union Arena, HUNTER×HUNTER Vol.2 promo UAPR/HTR-2-075 Gon Freecss (PR, not for sale)",
     "rawPriceUsd": "$4 – $80",
     "rawMedian": "$17",
     "rawSales": 38,
     "priceBasis": "raw",
     "image": "unionarena.jpg",
-    "note": ""
+    "note": "The game launched in Japan on 24 March 2023, but the promo shown carries the HTR-2 prefix of the later HUNTER×HUNTER Vol.2 period, so it is not a launch-year card."
   },
   {
     "mediaRank": null,
@@ -2137,13 +2109,11 @@
     "franchise": "Super Mario",
     "character": "Yoshi",
     "year": 1991,
-    "setInfo": "Bandai Carddass Super Mario World (Japan) — shown: card #11, 助っ人ヨッシーの登場だ!",
-    "rawPriceUsd": "$70 – $160",
-    "rawMedian": "$105",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "yoshi.jpg",
-    "note": ""
+    "setInfo": "Bandai Carddass Super Mario World (Japan) #1 ヨッシーは敵を食べちゃうんだ! (prism)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yoshi-1991-carddass-ra.jpg",
+    "note": "Landscape card; needs a rotate.tsv entry."
   },
   {
     "id": "wario-1994-super-power-club",
@@ -2160,7 +2130,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved, in two directions. The card’s year: the set ran from Nintendo Power volume 41 in October 1992 to volume 67 in December 1994 and the cards carry no date, so 1994 is read off the game it is for rather than off the card. And whether it is first at all: a 1992 Japanese Wario telephone card was seen once in earlier research and could not be found again. Telephone cards count here now, and Wario debuted on 21 October 1992, so anything Japanese from that November or December would beat this."
+    "note": "The card's year is now settled: its back gives Wario Land's release as March 1994, and the series ended with Nintendo Power volume 67 in December 1994. Card #39, Super Mario Land 2, names Wario in its text but its artwork does not show him. Still unresolved: a Nagasakiya telephone card for the Super Famicom game Mario & Wario (released in Japan on 27 August 1993) shows Wario, and if it was issued with the game in 1993 it is his first card. It carries no date, and none has been found for it."
   },
   {
     "id": "waluigi-2003-mario-party-e",
@@ -2883,19 +2853,11 @@
     "franchise": "Indiana Jones",
     "character": "Indiana Jones",
     "year": 1981,
-    "setInfo": "Topps Raiders of the Lost Ark #2 'Indiana Jones — Freelance Adventurer', PSA 6",
-    "rawPriceUsd": "$18 – $38",
-    "rawMedian": "$26",
-    "rawSales": 40,
-    "priceBasis": "raw",
-    "image": "indiana-jones-1981-topps-psa.jpg",
-    "extraImages": [
-      {
-        "file": "indiana-jones-1981-topps-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "Whether title card #1 shows Indy is unresolved. The audit says it does, citing a TCDB scan that could not be opened to check."
+    "setInfo": "Topps Raiders of the Lost Ark #1 Title Card (Indy in the fedora)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "indiana-jones-1981-topps-ra.jpg",
+    "note": "Card #1 is the set's title card, and its photograph is of Indy, so it is his card here rather than #2 'Indiana Jones, Freelance Adventurer', which was named before."
   },
   {
     "noCardReason": "",
@@ -2950,19 +2912,12 @@
     "franchise": "Terminator",
     "character": "The Terminator",
     "year": 1991,
-    "setInfo": "Impel Terminator 2: Judgment Day #34 'Terminator' — 140 cards, PSA 7",
-    "rawPriceUsd": "$0.82 – $1.87",
-    "rawMedian": "$1.49",
-    "rawSales": 6,
-    "priceBasis": "raw",
-    "image": "terminator-1991-impel-psa.jpg",
-    "extraImages": [
-      {
-        "file": "terminator-1991-impel-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "#34 carries the caption ‘Terminator’ but cards #1, #7, #8 and #9 precede it in the same 140-card set, and #1 ‘The Cyborg Returns’ is the likely first."
+    "setInfo": "Impel Terminator 2: Judgment Day #2 'Terminator 2 Judgment Day' (140 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "terminator-1991-impel-ra.jpg",
+    "note": "#2 is the film's poster image, Schwarzenegger's face half stripped to the metal skull. #1 'The Cyborg Returns' shows a bare T-800 endoskeleton and could be read as him too. #34, captioned 'Terminator', is the first card to carry his name alone.",
+    "extraImages": []
   },
   {
     "noCardReason": "",
@@ -3217,7 +3172,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: the 1964 Primrose Bugs Bunny set is ten years earlier and holds the first card of most of this cast, but no Taz could be found on it. Five of its cards (#34, #36, #37, #42, #43) could not be identified either way. The caption on the Wonder Bread card has not been seen."
+    "note": "Still unresolved: the 1964 Primrose Bugs Bunny set is ten years earlier and holds the first card of most of this cast, but no Taz could be found on it, and TCDB's Tasmanian Devil page lists no Primrose card. Of the cards not yet seen, TCDB lists #34 'Like My New Car?', #37 'An After Carrots Nap' and #42 'Stocking Up For Winter' as Bugs Bunny cards, and #43 is titled 'Hold On Bugs!'. #36 is still unidentified. The caption on the Wonder Bread card has not been seen."
   },
   {
     "id": "lisa-simpson-1990-topps",
@@ -3584,19 +3539,17 @@
     "franchise": "Beauty and the Beast",
     "character": "Belle",
     "year": 1992,
-    "setInfo": "Pro Set Disney's Beauty and the Beast #19 'Belle's Dreams'",
-    "rawPriceUsd": "$1 – $5",
-    "rawMedian": "$2",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "belle.jpg",
+    "setInfo": "Pro Set Disney's Beauty and the Beast #1 'Love's Magic Tale'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "belle-1992-pro-set-ra.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "#19 'Belle's Dreams' is not her lowest card. #5 'A Peculiar Mademoiselle' shows her walking through the village with a book. Card #1 'Love's Magic Tale' is the film's poster art, Belle and the Beast dancing in silhouette; whether that counts as showing her decides between #1 and #5."
+    "note": "Card #1 is the film's poster art: Belle and the Beast dancing in the ballroom, lit from behind so they read largely in silhouette. It counts on the same rule as E.T.'s Topps #1, where he is a silhouette in the bicycle basket. #5 'A Peculiar Mademoiselle', Belle walking through the village with a book, is the first card to show her clearly; #19 'Belle's Dreams', which this entry used to name, comes later still."
   },
   {
     "id": "shrek-2001-dart",
@@ -3873,7 +3826,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Mr. Fantastic and the Invisible Girl share this card — they are the only two figures on it, so both entries point at the same sticker. Still unresolved: the set has no published checklist, and several of its 55 numbers could not be checked.",
+    "note": "Mr. Fantastic and the Invisible Girl share this card. They are the only two figures on it, so both entries point at the same sticker. The set runs to 55 stickers, and #1 to #5 show the Human Torch, Daredevil, Thor and the Hulk, so #6 is the first to show either of them.",
     "psaPop": {
       "cardNo": "6",
       "total": 18,
@@ -4347,7 +4300,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "Still unresolved: 1967 Philadelphia is earlier than the 1975 Topps sticker this entry used to name, but the set's own checklist is not published anywhere I could find, so the numbers here come from graded labels rather than a list. Several numbers in the 55 could not be checked.",
+    "note": "#24 is labelled DR. STRANGE on the front. The full 55-sticker checklist is published on the Trading Card Database, but it gives captions only, not characters. Scans of #1 to #10 (except #3), #12, #14 and #17 show other heroes and #13 is Thor; #3, #11, #15, #16 and #18 to #23 have not been seen, so a lower Strange is unlikely but not ruled out.",
     "psaPop": {
       "cardNo": "24",
       "total": 33,
@@ -4478,7 +4431,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "storm-1984-leaf.jpg",
-    "note": "Indexed on #71 rather than the more commonly listed #72 because #72 shows only her legs. Still unresolved: a 1980 Reyauca set from Venezuela carries Marvel stickers that are earlier than this card, and sellers list them as rookies. I could not establish whether Reyauca was an officially licensed issue, and our second test requires that, so it is not used here."
+    "note": "Indexed on #71 rather than the more commonly listed #72 because #72 shows only her legs. Still unresolved: a 1980 Marvel Super Heroes sticker set from Venezuela, printed under licence from Marvel via Agencia Reyauca, is earlier than this card and includes Phoenix, Cyclops, Banshee and Colossus. No Storm has been found in the parts of its checklist that could be read, but about seventy numbers could not be checked, so whether she is in it is not yet known."
   },
   {
     "id": "silver-surfer-1987-ci",
@@ -4984,14 +4937,12 @@
     "id": "kakashi-2002-bandai",
     "franchise": "Naruto",
     "character": "Kakashi Hatake",
-    "year": 2002,
-    "setInfo": "Bandai Naruto Card Game 忍-11 はたけカカシ — 上忍 (Jonin), 写輪眼 (Sharingan), cost 4",
-    "rawPriceUsd": "$20 – $70",
-    "rawMedian": "$37",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "kakashi-2002-bandai.jpg",
-    "note": "Shueisha gave out a 'Weekly Jump illust. collection' card, No. 14, at Jump Festa 2001 in December 2000. It shows Kakashi with Naruto, two years before this card. Whether a publisher's event giveaway counts as a licensed issue has not been decided; Naruto's own entry does not use it either."
+    "year": 2000,
+    "setInfo": "Shueisha 'Weekly Jump illust. collection', Jump Festa 2001 Special, No. 14 (Japan, December 2000), Naruto and Kakashi",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kakashi-2002-bandai-ra.jpg",
+    "note": "Given away by Shueisha, Naruto's publisher, to visitors at Jump Festa 2001, held on 23 and 24 December 2000. The number, No. 14, is printed on the back and is taken from Slab-Z's description; the back has not been seen here. The Bandai Naruto Card Game 忍-11, December 2002, was named here before."
   },
   {
     "mediaRank": null,
@@ -5004,10 +4955,10 @@
     "franchise": "One Piece",
     "character": "Tony Tony Chopper",
     "year": 2001,
-    "setInfo": "Bandai One Piece Carddass C-J09 チョッパー (Akamaru Jump, Spring 2001) — shown: C435",
+    "setInfo": "Bandai One Piece Carddass Hyper Battle C-J09 チョッパー 'Meii' (名医, 'Great Doctor'), promo with Akamaru Jump, Spring 2001",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "chopper-2001-carddass.jpg",
+    "image": "chopper-2001-carddass-ra.jpg",
     "note": ""
   },
   {
@@ -5021,12 +4972,10 @@
     "franchise": "Beyblade",
     "character": "Tyson Granger",
     "year": 2001,
-    "setInfo": "Takara / Hudson Soft Beyblade CCG #047 青龍光臨 (\"The Azure Dragon Descends\")",
-    "rawPriceUsd": "$8 – $30",
-    "rawMedian": "$15",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "tyson-2001-beyblade-ccg.jpg",
+    "setInfo": "Takara / Hudson Soft Beyblade CCG Ver. 1.0 #046 ストームアタック (\"Storm Attack\")",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tyson-2001-beyblade-ccg-ra.jpg",
     "note": ""
   },
   {
@@ -5040,13 +4989,11 @@
     "franchise": "Beyblade",
     "character": "Kai Hiwatari",
     "year": 2001,
-    "setInfo": "Takara / Hudson Soft Beyblade CCG #120 フレイムシュート (\"Flame Shoot\")",
-    "rawPriceUsd": "$8 – $30",
-    "rawMedian": "$15",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "kai-2001-beyblade-ccg.jpg",
-    "note": "An outside audit names Ver. 1.0 #052 'Fire Arrow' as an earlier card showing Kai. It could not be checked here."
+    "setInfo": "Takara / Hudson Soft Beyblade CCG Ver.1.0 #052 ファイヤーアロー (\"Fire Arrow\")",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kai-2001-beyblade-ccg-ra.jpg",
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -5059,13 +5006,11 @@
     "franchise": "Beyblade",
     "character": "Max Tate",
     "year": 2001,
-    "setInfo": "Takara / Hudson Soft Beyblade CCG #122 シールドシュート (\"Shield Shoot\")",
-    "rawPriceUsd": "$8 – $30",
-    "rawMedian": "$15",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "max-2001-beyblade-ccg.jpg",
-    "note": "An outside audit names Ver. 1.0 #063 'Max Defense' as an earlier card showing Max with Draciel. It could not be checked here."
+    "setInfo": "Takara / Hudson Soft Beyblade CCG Ver. 1.0 #062 ウェーブゲート (\"Wave Gate\")",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "max-2001-beyblade-ccg-ra.jpg",
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -5326,7 +5271,7 @@
     "rawSales": 12,
     "priceBasis": "raw",
     "image": "kirby.jpg",
-    "note": "This entry previously carried a note saying no Carddass Kirby set could be found to exist. That was wrong — it does, dated 1993, with #1 'Vegetable Valley' and #3 'Butter Building'. It is simply a year later than the Nintendo Power card."
+    "note": "An earlier note said no Bandai Carddass Kirby set could be found. It exists: PSA grades it as '1993 Carddass Kirby's Dream Land', with cards drawn from Kirby's Adventure, which came out in Japan in March 1993. That makes it a year later than this Nintendo Power card."
   },
   {
     "mediaRank": null,
@@ -5409,13 +5354,11 @@
     "franchise": "Beyblade",
     "character": "Dragoon",
     "year": 2001,
-    "setInfo": "Takara / Hudson Soft Beyblade CCG #SP-002 ドラグーンストーム — full-foil holo, attack 4000 / defence 2000",
-    "rawPriceUsd": "$15 – $60",
-    "rawMedian": "$30",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "dragoon-2001-beyblade-ccg.jpg",
-    "note": ""
+    "setInfo": "Takara / Hudson Soft Beyblade CCG Ver.1.0 #001 ドラグーンストーム (Dragoon Storm), attack 4000 / defence 2000",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dragoon-2001-beyblade-ccg-ra.jpg",
+    "note": "Indexed on base card #001 rather than the SP-002 full-foil printing of the same Beyblade, which sits in the same Ver.1.0 release under a higher, separate SP number. A promo, PR-001 Dragoon Storm, also exists; when it was issued relative to Ver.1.0 has not been established."
   },
   {
     "mediaRank": null,
@@ -5428,13 +5371,11 @@
     "franchise": "Beyblade",
     "character": "Dranzer",
     "year": 2001,
-    "setInfo": "Takara / Hudson Soft Beyblade CCG #007 フロスティックドランザー — holo, attack 4000 / defence 2000",
-    "rawPriceUsd": "$10 – $45",
-    "rawMedian": "$21",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "dranzer-2001-beyblade-ccg.jpg",
-    "note": ""
+    "setInfo": "Takara / Hudson Soft Beyblade CCG #006 ドランザースパイラル (Dranzer Spiral), Ver.1.0, attack 3000 / defence 4000",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dranzer-2001-beyblade-ccg-ra.jpg",
+    "note": "#006 is the first Dranzer card in the numbered run: the Ver.1.0 Beyblade tops are grouped by bit-beast, Dragoon from #001 and Dranzer from #006, with Frostic Dranzer at #007 and Dranzer (Auto Change Balancer) at #009. #004 and #005 have not been seen and are taken to be Dragoon tops. A holo Dranzer Spiral was also printed as SSP-003."
   },
   {
     "mediaRank": null,
@@ -5466,13 +5407,11 @@
     "franchise": "Beyblade",
     "character": "Draciel",
     "year": 2001,
-    "setInfo": "Takara / Hudson Soft Beyblade CCG #182 フォートレスディフェンス — full-art bit-beast portrait",
-    "rawPriceUsd": "$10 – $45",
-    "rawMedian": "$21",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "draciel-2001-beyblade-ccg.jpg",
-    "note": "#182 is a special-move card from the December 2001 booster; #016 メタルドラシエル precedes it by four months."
+    "setInfo": "Takara / Hudson Soft Beyblade Character Card Game Ver. 1.0 #013 ドラシエルシールド (\"Draciel Shield\"), Draciel on the bit chip",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "draciel-2001-beyblade-ccg-ra.jpg",
+    "note": "#013 is the first of the Draciel top cards (#013 to #016, including #016 メタルドラシエル), each showing the turtle bit-beast on the chip medallion. The full-art move card #182 フォートレスディフェンス came later, in the December 2001 booster. The number 013 is taken from a dealer listing; the only scan seen is too small to read it."
   },
   {
     "mediaRank": null,
@@ -5739,17 +5678,17 @@
     "franchise": "Uncharted",
     "character": "Victor Sullivan",
     "year": 2012,
-    "setInfo": "Bandai “Uncharted: The Board Game” — “Nathan Drake & Victor Sullivan” promo character cards (2012), a pre-order bonus rather than a card found in the retail box; unnumbered",
+    "setInfo": "Bandai “Uncharted: The Board Game” (June 2012) — Victor Sullivan character card, one of eight numbered CH-001 to CH-008; his number not yet confirmed",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy of the promo has been obtained.",
+    "noCardReason": "A card exists; this entry has no photograph because no picture of the card has been found.",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: the exact date within 2012, and whether the promo predates or follows the 8 June retail release. A pre-order bonus normally ships with the game at the latest. Also unresolved is whether the base game’s own character cards include Sullivan, which would make the promo an alternate rather than his first."
+    "note": "The game's rulebook names Victor Sullivan among the character cards in the retail box, so that card, not the pre-order promo, is taken as his first. His exact number within CH-001 to CH-008 has not been confirmed. A second Sullivan card went out as a pre-order bonus with a Nathan Drake card; its date within 2012 is not known."
   },
   {
     "id": "sly-cooper-2012-gamestop-italia",
@@ -6244,7 +6183,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The “seventeenth” claim is an artifact of one blogger’s alphabetical list, not a release position. No sold records found; sibling Konami cards trade at"
+    "note": "The card came in the box of the Famicom Metal Gear in December 1987. A collector's list of the Konami cards puts Metal Gear seventeenth of twenty, but that list is roughly alphabetical, so the position says nothing about release order. No sold record for this card has been found."
   },
   {
     "id": "amongus-2021-crewmate",
@@ -6379,7 +6318,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The year is unresolved, and 1976 is the earliest one the card itself allows rather than a date read off a box. The World of Playing Cards, which catalogues the game, dates it 1974. That cannot be right: the cards are photographs of the FilmFair stop-motion puppet and the box carries the BBC tv logo, and the puppet was not on television until the series began on 5 January 1976, with production completed the year before. So the game is 1975 at the absolute earliest and 1976 on the broadcast. A dated box or a catalogue entry would settle it."
+    "note": "The year is unresolved, and 1976 is the earliest one the card itself allows rather than a date read off a box. The World of Playing Cards, which catalogues the game, dates it 1974. That cannot be right: the cards are photographs of the FilmFair stop-motion puppet and the box carries the BBC tv logo, and the puppet was not on television until the series began on 5 January 1976, with production completed the year before. The box and rules print no date, and the other games in Whitman's same Hong Kong-made series that do carry one are all from 1978. So the game is 1975 at the absolute earliest and 1976 on the broadcast. A dated box or a catalogue entry would settle it."
   },
   {
     "id": "got-2012-daenerys",
@@ -6459,7 +6398,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "#1 'Popeye Comic and Compass Points' is the only lower number. The checklist records no characters on its front, and no scan of it could be found, so whether it shows Popeye is unchecked."
+    "note": "#1 'Popeye Comic and Compass Points' is the only lower number, and no photograph of its front could be found, so whether it shows Popeye is unchecked. The checklist records no characters for it, but that proves nothing: it records none for #8 'Sailor Knots' either, and #8 shows Popeye and Olive Oyl."
   },
   {
     "id": "woody-1953-carnation",
@@ -6821,7 +6760,7 @@
     "franchise": "Sonic the Hedgehog",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "shadow-2004-sonic-x-ra.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -6829,16 +6768,16 @@
     ],
     "id": "shadow-2004-sonic-x",
     "character": "Shadow the Hedgehog",
-    "year": 2004,
-    "setInfo": "Score Entertainment Sonic X trading cards (USA) — card number unestablished",
-    "noCardReason": "A card exists; this entry has no photograph because neither the exact release nor the card number is settled.",
-    "note": "No price, because neither the card nor its year is settled. The Sonic X set is dated 2004 by one source and 2005 or 2006 by others, and no checklist naming Shadow’s card number was reachable."
+    "year": 2006,
+    "setInfo": "Score Entertainment Sonic X Card Game (USA, 2006), starter-deck exclusive 'Shadow The Hedgehog' — unnumbered",
+    "noCardReason": "",
+    "note": "Shadow is not in the numbered Sonic X game of 2005 (cards 001 to 110) or the 2004 Score photo-card set. His first cards are three unnumbered starter-deck exclusives printed ©2006 Score: Shadow The Hedgehog, Shadow Smirking and Shadow Awakened. With no numbers to go by, this entry names the one titled for him."
   },
   {
     "franchise": "Sonic the Hedgehog",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "amy-rose-1994-panini-ra.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -6847,9 +6786,9 @@
     "id": "amy-rose-1994-panini",
     "character": "Amy Rose",
     "year": 1994,
-    "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994, 228 stickers) — card number unestablished",
-    "noCardReason": "A card probably exists; this entry has no photograph because the sticker has not been identified.",
-    "note": "No price, because no card is established. The 61–70 range comes from a search snippet rather than a checklist that could be opened and read, so it is recorded here as a lead rather than a fact."
+    "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994, 228 stickers) #61",
+    "noCardReason": "",
+    "note": "No price, because no sold single of #61 could be found. Stickers 1 to 60 were all checked against LastSticker's scans and none shows her; #61 is the first. LastSticker dates the album 1996, but Sonic Retro gives 1994 and records it as a free gift with Sonic the Comic No. 34, so 1994 is kept."
   },
   {
     "franchise": "Star Wars",
@@ -6859,7 +6798,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Topps issued two Star Wars Episode I products in 1999 — the Widevision series and a standard-size base set — and which reached shops first could not be established, so a lower-numbered card of this character may exist in the other one.",
+    "note": "Topps' only Episode I cards in 1999 were the two Widevision series, and this is #1 of the first. Other licensed Episode I cards appeared the same year outside the US, including BlueBird in New Zealand and Ikon in Australia, and none could be dated against the Topps release, so an earlier card in one of those cannot be ruled out.",
     "priceBasis": "raw",
     "id": "anakin-1999-topps",
     "character": "Anakin Skywalker",
@@ -6896,7 +6835,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "",
+    "note": "Other licensed 1999 cards show Maul too, among them Bluebird Chips' New Zealand set (#5 'Darth Maul', #20 'Sith Lord') and Lay's chip game cards in the US. No source found dates any of them, or this Topps set, to the month, so which came first is not settled.",
     "priceBasis": "raw",
     "id": "darth-maul-1999-topps",
     "character": "Darth Maul",
@@ -7038,7 +6977,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The set is Marvel Universe, not a Spider-Man set — stickers #1 to #27 belong to other characters, and the Spider-Man run starts at #28. The black suit is on #28 through #34. Collectors who do not count stickers as cards name the 1987 Comic Images Marvel Universe card series instead, where #66 is his black-suit card; this collection counts stickers, so it takes the 1986 one.",
+    "note": "The set is Marvel Universe, not a Spider-Man set: stickers #1 to #27 belong to other characters, and the Spider-Man run starts at #28. The black suit is on #28, #29 and #33; #30 to #32 show him in red and blue. Collectors who do not count stickers as cards name the 1987 Comic Images Marvel Universe card series instead, where #66 is his black-suit card; this collection counts stickers, so it takes the 1986 one. Still unresolved: Panini's Secret Wars sticker album, given away with Marvel UK's Secret Wars II weekly in October 1986, may also show the black suit, and whether it or this set came first in 1986 has not been checked.",
     "priceBasis": "raw",
     "id": "spiderman-black-suit-1986",
     "franchise": "Spider-Man",
@@ -7089,7 +7028,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
+    "note": "",
     "psaPop": {
       "cardNo": "2",
       "total": 7,
@@ -7120,7 +7059,7 @@
     "rawSales": 2,
     "priceBasis": "raw",
     "image": "gonzo-1978-hai.jpg",
-    "note": "The market treats #29 as the Gonzo card and prices it higher. #12 is earlier and the card prints his name. Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
+    "note": "The market treats #29 as the Gonzo card and prices it higher. #12 is earlier and the card prints his name. Cards #1 to #11 have been checked: the only possible earlier appearance is #9, the cast photograph under the show's logo, where a tiny figure sits inside the 'O' of 'SHOW', the spot where Gonzo appears in the show's opening. It is too small on the scans available to name him with confidence.",
     "psaPop": {
       "cardNo": "12",
       "total": 3,
@@ -7143,25 +7082,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "character": "Animal",
-    "setInfo": "Samlarsaker The Muppet Show #22 'Animal' (Sweden) — © H·A·I 1978",
-    "rawPriceUsd": "$10",
-    "rawMedian": "$10",
-    "priceBasis": "raw",
-    "image": "animal-1978-hai.jpg",
-    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
-    "psaPop": {
-      "cardNo": "22",
-      "total": 6,
-      "byGrade": {
-        "4": 1,
-        "5": 1,
-        "7": 1,
-        "8": 1,
-        "9": 2
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
-    }
+    "setInfo": "Samlarsaker The Muppet Show #9 'The Muppet Show' (Sweden), © H·A·I 1978",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "animal-1978-hai-ra.jpg",
+    "note": "#9 is a group card: Animal is in the back row of the cast photograph under the show logo. His first card of his own is #22 'Animal'. Cards #1 to #8 were checked and do not show him."
   },
   {
     "id": "scooter-1978-hai",
@@ -7174,21 +7099,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "character": "Scooter",
-    "setInfo": "Samlarsaker The Muppet Show #34 'Scooter + J. P. Grosse' (Sweden) — © H·A·I 1978",
+    "setInfo": "Samlarsaker The Muppet Show #9 'The Muppet Show' (Sweden), © H·A·I 1978",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "scooter-1978-hai.jpg",
-    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
-    "psaPop": {
-      "cardNo": "34",
-      "total": 4,
-      "byGrade": {
-        "8": 3,
-        "9": 1
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
-    }
+    "image": "scooter-1978-hai-ra.jpg",
+    "note": "#9 is a group card: Scooter is in the middle of the cast photograph, behind Kermit. The first card to name him is #34 'Scooter + J. P. Grosse'. Cards #1 to #8 were checked and do not show him."
   },
   {
     "id": "swedish-chef-1978-hai",
@@ -7207,7 +7122,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "swedish-chef-1978-hai.jpg",
-    "note": "Still unresolved: roughly half the 78 cards in this set never appear in listings with their numbers attached, so a lower appearance cannot be ruled out.",
+    "note": "TCDB's archived checklist names 71 of the 78 cards, and only #51 and #54 are titled for him. The group cards below #51 (#1, #3, #5, #9, #16, #20, #21 and #43) were checked and he is not in them. Cards #26, #33 and #38 have not been seen, so a lower appearance there cannot yet be ruled out.",
     "psaPop": {
       "cardNo": "51",
       "total": 10,
@@ -7236,7 +7151,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "papa-smurf-1982-panini.jpg",
-    "note": "Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series — 'Les 100 Schtroumpfs' — in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him. Until a checklist surfaces, this entry stays on the 1982 Panini album. Stickers #2 and #3 could not be checked either."
+    "note": "Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series, 'Les 100 Schtroumpfs', in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him. Until a checklist surfaces, this entry stays on the 1982 Panini album, where stickers #1 to #3 have been checked and do not show him."
   },
   {
     "noCardReason": "",
@@ -7487,12 +7402,12 @@
     "categories": [
       "rookies"
     ],
-    "note": "",
+    "note": "The photograph shows the Topps side of the card, with Hoppy the Kangaroo and Blackbeard on the flaps; Alfred is on the DC side, which is not pictured.",
     "priceBasis": "raw",
     "id": "alfred-1966-foldees",
     "character": "Alfred Pennyworth",
     "image": "dc-alfred.jpg",
-    "setInfo": "Topps Comic Book Foldees #20 ‘Alfred, Batman's Butler’ — PSA 9",
+    "setInfo": "Topps Comic Book Foldees #20 'Alfred the Butler / Blackbeard the Pirate / Hoppy the Kangaroo' (checklisted as 'Alfred the Bulter') — PSA 9",
     "rawPriceUsd": "$12.50 – $17",
     "rawMedian": "$15"
   },
@@ -7604,18 +7519,18 @@
     "categories": [
       "pokemon"
     ],
-    "note": "The first card is the Bandai Carddass one; the photograph is of the Base Set card that followed on 20 October 1996, because no photograph of the Carddass card has been obtained yet. This entry used to index the Base Set card and said a Bandai vending card might predate it. It does: Bulbapedia, citing CoroCoro’s October 1996 issue, dates Carddass Part 1 to 21–30 September and Part 2 to 1–10 October.",
+    "note": "Carddass Part 1 went into vending machines from 21 to 30 September 1996, per Bulbapedia citing CoroCoro's October 1996 issue, three to four weeks before the Japanese Base Set card No.006 of 20 October 1996 that this entry used to show. Each Carddass card came in a red and a green version; the copy photographed is the green.",
     "priceBasis": "none",
     "id": "charizard-1996-base",
     "character": "Charizard",
-    "image": "charizard-1996-base-psa.jpg",
+    "image": "charizard-1996-base-ra.jpg",
     "extraImages": [
       {
         "file": "charizard-1996-base-psa-back.jpg",
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "setInfo": "Bandai Pokémon Carddass Part 1 #6 (Pokédex #6), Japan, 21–30 September 1996 — shown: the Media Factory Japanese Base Set No.006 リザードン, 20 October 1996",
+    "setInfo": "Bandai Pokémon Carddass Part 1 #006 リザードン (Pokédex #6), prism, Japan, 21–30 September 1996",
     "rawPriceUsd": "—",
     "released": "1996-09-21",
     "psaPop": {
@@ -7646,32 +7561,14 @@
     "categories": [
       "pokemon"
     ],
-    "note": "The first card is the Bandai Carddass one; the photograph is of the Base Set card that followed on 20 October 1996, because no photograph of the Carddass card has been obtained yet. This entry used to index the Base Set card and said a Bandai vending card might predate it. It does: Bulbapedia, citing CoroCoro’s October 1996 issue, dates Carddass Part 1 to 21–30 September and Part 2 to 1–10 October.",
+    "note": "Carddass Part 2 went into vending machines from 1 to 10 October 1996, per Bulbapedia citing CoroCoro's October 1996 issue, ten days to three weeks before the Japanese Base Set card No.150 of 20 October 1996 that this entry used to show. Each Carddass card came in a red and a green version; the copy photographed is the green.",
     "priceBasis": "none",
     "id": "mewtwo-1996-base",
     "character": "Mewtwo",
-    "image": "mewtwo-1996-base.jpg",
-    "setInfo": "Bandai Pokémon Carddass Part 2 #75 (Pokédex #150), Japan, 1–10 October 1996 — shown: the Media Factory Japanese Base Set No.150 ミュウツー, 20 October 1996",
+    "image": "mewtwo-1996-base-ra.jpg",
+    "setInfo": "Bandai Pokémon Carddass Part 2 No.150 ミュウツー (#75 in the Part 2 list), prism, Japan, 1–10 October 1996",
     "rawPriceUsd": "—",
-    "released": "1996-10-01",
-    "psaPop": {
-      "cardNo": "150",
-      "total": 6005,
-      "byGrade": {
-        "1": 324,
-        "2": 75,
-        "3": 91,
-        "4": 186,
-        "5": 310,
-        "6": 480,
-        "7": 598,
-        "8": 1167,
-        "9": 1979,
-        "10": 795
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/1996/pokemon-japanese-basic/55428"
-    }
+    "released": "1996-10-01"
   },
   {
     "franchise": "Pokémon",
