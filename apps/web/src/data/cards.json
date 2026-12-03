@@ -1420,7 +1420,7 @@
       "media",
       "rookies"
     ],
-    "note": "No 2003 San-X trading card set could be documented anywhere reachable. The earliest dated Rilakkuma card product found is Bandai's リラックマ カードウエハース, 30 metallic plastic cards released on 29 June 2026, but San-X's Sanx Universe card collection began in October 2025 and may include him. Both the year and the set named here are in doubt."
+    "note": "No 2003 San-X trading card set could be documented anywhere reachable. San-X's own Sanx Universe あつめてカード collection does include him: Mercari listings show Rilakkuma cards in its second and third series (2026), and a Rilakkuma card numbered 21 whose code begins 25A, which points to the first series of October 2025, though no listing names its series outright. That is earlier than Bandai's リラックマ カードウエハース (29 June 2026). Both the year and the set named here are in doubt."
   },
   {
     "id": "monster-strike-wafer-cards",
@@ -5389,7 +5389,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "dranzer-2001-beyblade-ccg-ra.jpg",
-    "note": "#006 is the first Dranzer card in the numbered run: the Ver.1.0 Beyblade tops are grouped by bit-beast, Dragoon from #001 and Dranzer from #006, with Frostic Dranzer at #007 and Dranzer (Auto Change Balancer) at #009. #004 and #005 have not been seen and are taken to be Dragoon tops. A holo Dranzer Spiral was also printed as SSP-003."
+    "note": "#006 is the first Dranzer card in the numbered run. Suruga-ya's catalogue of the Ver.1.0 set shows the tops grouped by bit-beast: #001 to #005 are Dragoon (Dragoon Storm, Kids Dragoon, Dragoon Grip Attacker, Metal Dragoon Bearing Stinger, Ultimate Dragoon), #006 to #009 Dranzer (Dranzer Spiral, Frostic Dranzer, Night Dranzer, Dranzer Auto Change Balancer). A holo Dranzer Spiral was also printed as SSP-003."
   },
   {
     "mediaRank": null,
@@ -5402,13 +5402,11 @@
     "franchise": "Beyblade",
     "character": "Driger",
     "year": 2001,
-    "setInfo": "Takara / Hudson Soft Beyblade CCG #012 デスドライガー — gold foil, attack 3000 / defence 4000",
-    "rawPriceUsd": "$10 – $45",
-    "rawMedian": "$21",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "driger-2001-beyblade-ccg.jpg",
-    "note": ""
+    "setInfo": "Takara / Hudson Soft Beyblade CCG Ver.1.0 #010 ドライガーファング (Driger Fang), attack 4000 / defence 3000",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "driger-2001-beyblade-ccg-010.jpg",
+    "note": "#010 is the first Driger card. Suruga-ya's catalogue of the Ver.1.0 set gives the whole opening run: #001 to #005 are Dragoon tops, #006 to #009 Dranzer, #010 Driger Fang, #011 Driger Slash, #012 Death Driger and #013 onward Draciel. The site used to show #012 Death Driger, but that is the Shadow Driger toy, not Ray's own Beyblade."
   },
   {
     "mediaRank": null,
@@ -5424,8 +5422,8 @@
     "setInfo": "Takara / Hudson Soft Beyblade Character Card Game Ver. 1.0 #013 ドラシエルシールド (\"Draciel Shield\"), Draciel on the bit chip",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "draciel-2001-beyblade-ccg-ra.jpg",
-    "note": "#013 is the first of the Draciel top cards (#013 to #016, including #016 メタルドラシエル), each showing the turtle bit-beast on the chip medallion. The full-art move card #182 フォートレスディフェンス came later, in the December 2001 booster. The number 013 is taken from a dealer listing; the only scan seen is too small to read it."
+    "image": "draciel-2001-beyblade-ccg-013.jpg",
+    "note": "#013 is the first of the Draciel top cards (#013 Draciel Shield, #014 Draciel Metal Ball Defenser, #015 Kids Draciel, #016 Metal Draciel), each showing the turtle bit-beast on the chip medallion. Suruga-ya's scan shows the number 013 clearly. The full-art move card #182 フォートレスディフェンス came later: Suruga-ya dates it to December 2001, in the Ver.3.0 booster."
   },
   {
     "mediaRank": null,

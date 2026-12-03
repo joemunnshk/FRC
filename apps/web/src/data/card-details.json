@@ -1630,6 +1630,10 @@
       {
         "label": "Bandai Candy — リラックマ カードウエハース (June 2026)",
         "url": "https://bandai.co.jp/candy/products/2026/4570117933325000.html"
+      },
+      {
+        "label": "Mercari: Sanx Universe あつめてカード Rilakkuma No.21 (code 25A836801)",
+        "url": "https://jp.mercari.com/item/m15267068312"
       }
     ]
   },
@@ -6226,6 +6230,10 @@
     "exampleCert": null,
     "sources": [
       {
+        "label": "Suruga-ya: Beyblade C.C.G. Ver.1.0 #006 ドランザースパイラル",
+        "url": "https://www.suruga-ya.jp/product/detail/GL395682"
+      },
+      {
         "label": "Beyblade Wiki — Beyblade Trading Card Game",
         "url": "https://beyblade.fandom.com/wiki/Beyblade_Trading_Card_Game"
       },
@@ -6236,16 +6244,28 @@
     ]
   },
   "driger-2001-beyblade-ccg": {
-    "description": "The 2001 Takara / Hudson Soft Beyblade card game cards each Beyblade as its own card: the top rendered large, its parts diagrammed down the right edge, attack and defence along the bottom, and the bit-beast itself printed on the bit-chip medallion in the middle, the same chip that slots into the real toy. Driger is Ray's white tiger, and card 012 is the Death Driger build on solid gold foil: green star-shaped attack ring, right-spin gear, and the tiger on the purple chip below, scythe in hand. Defence 4000 against attack 3000 makes it the sturdiest of the four.",
+    "description": "Driger's first card is #010 Driger Fang, from the first release (Ver.1.0) of the 2001 Beyblade card game. It shows Ray's grey attack-ring top large, its parts diagrammed down the right edge, and the white tiger bit-beast on the round chip in the middle, labelled ドライガー. Attack 4000, defence 3000.",
     "funFacts": [
-      "The only one of the four with defence rated higher than attack",
-      "Printed on gold foil rather than the rainbow prism used for the others",
-      "The chip art arms the tiger with a scythe, which the toy's sticker reproduces exactly"
+      "Driger gets three cards in a row in Ver.1.0: #010 Driger Fang, #011 Driger Slash and #012 Death Driger",
+      "#012 Death Driger, which the site used to show, is the Shadow Driger toy rather than Ray's own top",
+      "Silver-foil and gold-foil holo versions of #010 were also printed"
     ],
-    "estimatedValue": "$12 to $45 raw",
+    "estimatedValue": "Not yet re-priced. Suruga-ya last sold a B-grade silver-foil holo copy for ¥340 (about $2).",
     "gradedPrices": [],
     "exampleCert": null,
     "sources": [
+      {
+        "label": "Suruga-ya: Beyblade C.C.G. Ver.1.0 #010 ドライガーファング",
+        "url": "https://www.suruga-ya.jp/product/detail/GL395684"
+      },
+      {
+        "label": "Suruga-ya: #011 Driger Slash",
+        "url": "https://www.suruga-ya.jp/product/detail/GL435209"
+      },
+      {
+        "label": "Suruga-ya: #012 Death Driger",
+        "url": "https://www.suruga-ya.jp/product/detail/GL435210"
+      },
       {
         "label": "Beyblade Wiki — Beyblade Trading Card Game",
         "url": "https://beyblade.fandom.com/wiki/Beyblade_Trading_Card_Game"
@@ -6263,10 +6283,18 @@
       "Attack 3000, defence 4000: the stats lean to defence, as the turtle always does",
       "The full-art bit-beast portrait at #182 came in the December 2001 booster"
     ],
-    "estimatedValue": "Not yet re-priced for this card.",
+    "estimatedValue": "Not yet re-priced. Suruga-ya last sold a copy for ¥380 (about $2.50).",
     "gradedPrices": [],
     "exampleCert": null,
     "sources": [
+      {
+        "label": "Suruga-ya: Beyblade C.C.G. Ver.1.0 #013 ドラシエルシールド",
+        "url": "https://www.suruga-ya.jp/product/detail/GL395686"
+      },
+      {
+        "label": "Suruga-ya: #182 フォートレスディフェンス (release December 2001)",
+        "url": "https://www.suruga-ya.jp/product/detail/GL435355"
+      },
       {
         "label": "Beyblade Wiki — Beyblade Trading Card Game",
         "url": "https://beyblade.fandom.com/wiki/Beyblade_Trading_Card_Game"
