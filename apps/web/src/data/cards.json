@@ -1540,19 +1540,27 @@
     "franchise": "Power Rangers",
     "character": "Akaranger",
     "year": 1975,
-    "setInfo": "Himitsu Sentai Gorenger menko cards (Japan, mid-1970s) — menko are unnumbered",
-    "rawPriceUsd": "$10 – $150",
-    "rawMedian": "$39",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "powerrangers.jpg",
+    "setInfo": "Amada 秘密戦隊ゴレンジャー photo menko, series 1 (Japan, 1975–77, 20 cards, unnumbered), Akaranger solo card printed © 石森プロ・NET・東映",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "power-rangers-1975-amada-akaranger.jpg",
     "noCardReason": "",
     "mediaRank": 46,
     "revenueBillions": 8.67,
     "categories": [
       "media"
     ],
-    "note": ""
+    "note": "Switched from the painted Gorenger menko shown before. Those may be unlicensed: a Yahoo! Auctions lot of them is titled \"Amada and unlicensed\". The Amada photo cards carry the official © Ishimori Pro / NET / Toei credit, and NET was renamed TV Asahi in April 1977, so they were printed during the original 1975–77 broadcast. One seller lists 20 of them as the complete first series and warns that 8 further look-alike cards are counterfeits. Not yet re-priced.",
+    "extraImages": [
+      {
+        "file": "power-rangers-1975-amada-first-series-lot.jpg",
+        "caption": "Ten of the Amada first-series photo cards, each printed © 石森プロ・NET・東映. Akaranger alone is top row, third from left. Yahoo! Auctions listing m1188782473."
+      },
+      {
+        "file": "powerrangers.jpg",
+        "caption": "The painted Gorenger menko this page showed before. Their maker is unknown and they may be unlicensed."
+      }
+    ]
   },
   {
     "id": "middle-earth-1995-meccg",
