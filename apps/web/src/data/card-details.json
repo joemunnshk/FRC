@@ -1024,7 +1024,7 @@
   "elmer-fudd-1964-primrose": {
     "description": "Bugs making off on a scooter while Elmer comes after him swinging a broom, captioned 'A quick getaway for Bugs'. A landscape card, shown the way round it was printed.",
     "funFacts": [
-      "Elmer has no numbered card at all in the 1990 Upper Deck Comic Ball set. He exists there only as an unnumbered hologram. This 1964 card is both earlier and properly numbered.",
+      "In the 1990 Upper Deck Comic Ball set Elmer has no player card of his own, but he does turn up in the numbered story panels, diving for a catch on #164 'Swide! Swide!'. This 1964 card is 26 years earlier.",
       "He is on more cards than almost anyone else here: #6, #14 'The Apple Picker', #22 'The Great Snow Fight', #23, #25, #26 'Blow, Man, Blow', #27 'Elmer Takes A Dip!', #47 and #48 'Elmer The Salesman'.",
       "Sellers call #26 his rookie and price it there. A PSA 8 of it sold at $237.50."
     ],
@@ -3600,15 +3600,23 @@
     ]
   },
   "road-runner-1990-comic-ball": {
-    "description": "Wonder Bread issued a 30-card set in 1974: 11 DC heroes and 19 Warner Bros characters, each on a solid-colour background with a mini-comic on the back, the Warner Bros cards with balloon captions. The Road Runner is one of the 19, and the set carries no card numbers. It comes sixteen years before Upper Deck's 1990 Comic Ball #3, the card this entry named before, which shows him at bat in a New York Yankees cap.",
+    "description": "Wile E. Coyote at full stretch over a yellow open-top car with Porky Pig at the wheel, captioned 'A fast getaway'. The Road Runner is the small purple bird with the yellow beak racing past behind the car. Before this card was found, the entry named the 1974 Wonder Bread DC Heroes/Warner Bros card, and before that Upper Deck's 1990 Comic Ball #3. A landscape card, shown upright here.",
     "funFacts": [
       "The Road Runner has no dialogue in any of his cartoons beyond \"beep beep\". He is one of the most recognisable characters in animation with almost no lines.",
       "Chuck Jones and Michael Maltese wrote a set of rules for the shorts, including that the Road Runner must never harm the Coyote. Every injury has to be self-inflicted."
     ],
-    "estimatedValue": "Not yet re-priced for this card.",
+    "estimatedValue": "Two sold singles of #47, at $29.95 and $42.11, giving $30 to $42. That sits right on the set's normal raw range. #49, the later Coyote card, sold at $3.27.",
     "gradedPrices": [],
     "exampleCert": null,
     "sources": [
+      {
+        "label": "eBay — Primrose Bugs Bunny 1964, seller's photographs of cards 1 to 50",
+        "url": "https://www.ebay.com/itm/307190675193"
+      },
+      {
+        "label": "PSA population — 1964 Primrose Confectionery Bugs Bunny",
+        "url": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
+      },
       {
         "label": "nslists — 1990 Upper Deck Comic Ball checklist",
         "url": "https://www.nslists.com/comball1.htm"
@@ -3632,7 +3640,7 @@
     ]
   },
   "wile-e-coyote-1964-primrose": {
-    "description": "Wile E. at full stretch chasing a yellow open-top car with Elmer Fudd at the wheel, captioned 'A fast getaway'. A landscape card, shown here the way round it was printed.",
+    "description": "Wile E. at full stretch chasing a yellow open-top car with Porky Pig at the wheel and the Road Runner racing past behind it, captioned 'A fast getaway'. A landscape card, shown here the way round it was printed.",
     "funFacts": [
       "Sellers list this card as 'Wile E Coyote Roadrunner'. There is no Road Runner on it. The car is being driven by Elmer Fudd. The photograph is on this page; judge it yourself.",
       "He appears again on #49 'Wrong Address, Coyote!', which some sellers call his rookie. #47 is earlier.",
@@ -3649,6 +3657,10 @@
       {
         "label": "Cartoon Research: Warner cartoon postcards",
         "url": "https://cartoonresearch.com/index.php/warner-cartoon-postcards/"
+      },
+      {
+        "label": "eBay — Primrose Bugs Bunny 1964, seller's photographs of cards 1 to 50",
+        "url": "https://www.ebay.com/itm/307190675193"
       }
     ]
   },
@@ -7647,6 +7659,10 @@
       {
         "label": "klebebildchen.net — Panini Care Bears, 1985, 216 stickers numbered 1 to 216",
         "url": "https://klebebildchen.net/serie/panini/care-bears"
+      },
+      {
+        "label": "LastSticker — Panini Care Bears checklist and scans",
+        "url": "https://www.laststicker.com/cards/panini_care_bears/"
       }
     ]
   },
@@ -8116,6 +8132,10 @@
       {
         "label": "Trader Cracks — 1993 Topps Sonic the Hedgehog checklist",
         "url": "https://www.tradercracks.com/1993-topps-sonic-the-hedgehog-trading-cards-checklist"
+      },
+      {
+        "label": "LastSticker — Panini Sonic sticker 97 (Dr Robotnik and Knuckles)",
+        "url": "https://www.laststicker.com/cards/panini_sonic/97/"
       }
     ]
   },

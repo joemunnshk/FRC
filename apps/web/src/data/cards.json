@@ -3021,18 +3021,32 @@
     "id": "road-runner-1990-comic-ball",
     "franchise": "Looney Tunes",
     "character": "Road Runner",
-    "year": 1974,
-    "setInfo": "Wonder Bread DC Heroes/Warner Bros, unnumbered 'Road Runner' card, one of 19 Warner Bros characters",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "",
+    "year": 1964,
+    "setInfo": "Primrose Confectionery Bugs Bunny #47 'A Fast Getaway' (UK, 1964, 50 cards, Series B.B.1.)",
+    "rawPriceUsd": "$30 – $42",
+    "priceBasis": "raw",
+    "image": "roadrunner-1964-primrose.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "This set prints no numbers, so the card is named by character. One earlier lead remains open. The 1964 Primrose Bugs Bunny set predates it by ten years, but no Road Runner could be found on any of its 50 cards; one seller advertises #47 as 'Wile E Coyote Roadrunner', but the photograph shows Elmer Fudd driving, and cards #34, #36, #37, #42 and #43 remain unidentified. Earlier than this card is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Road Runner, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here."
+    "note": "He is small on this card, a purple crested head and yellow beak streaking past behind the car while the Coyote leaps after him, but he is there, and it is the same card as the Wile E. Coyote entry. The other 49 cards in the set were all checked in a seller's photographs of the full run and none shows him. It is ten years earlier than the 1974 Wonder Bread card this entry named before. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964, which is used here. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Road Runner, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "rawMedian": "$36",
+    "rawSales": 2,
+    "psaPop": {
+      "cardNo": "47",
+      "total": 14,
+      "byGrade": {
+        "6": 1,
+        "8": 4,
+        "9": 6,
+        "10": 3
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
+    }
   },
   {
     "id": "wile-e-coyote-1964-primrose",
@@ -3051,7 +3065,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Cards #34, #36, #37, #42 and #43 of this set could not be identified from any listing or photograph, so a Coyote appearance below #47 cannot be ruled out. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Wile E. Coyote, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "Every card in the set below #47 has now been seen in a seller's photographs of the full run, and none shows the Coyote. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Wile E. Coyote, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
     "psaPop": {
       "cardNo": "47",
       "total": 14,
@@ -6381,7 +6395,7 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "The sticker in the photo is #15, a swing at a heart-printed ball in Tenderheart's own section (#12 to #17). He appears earlier, though: #7 shows him sitting on a rainbow, and a brown bear cut off at the edge of #4 may be him too. LastSticker has no scans of #1 to #3, so the lowest number is not yet settled."
   },
   {
     "id": "popeye-1933-orbit",
@@ -6752,9 +6766,9 @@
     "id": "knuckles-1994-panini",
     "character": "Knuckles the Echidna",
     "year": 1994,
-    "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994, 228 stickers) — card number unestablished",
-    "noCardReason": "A card almost certainly exists; this entry has no photograph because the specific sticker has not been identified.",
-    "note": "No price, because no card is established. The 1994 Panini album is the best-evidenced candidate but no reachable source names which of its 228 stickers is Knuckles. The checklist sites that would settle it — tcdb and laststicker — refuse automated access, and eBay’s Sonic sticker market is almost entirely modern vinyl rather than the 1994 issue."
+    "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994) #97",
+    "noCardReason": "The sticker is identified, but no photograph of a copy has been added yet.",
+    "note": "No price yet: loose 1994 Panini Sonic stickers rarely sell individually. #97 opens the album's 'Dr Robotnik and Knuckles' section and shows him beside Sonic on Angel Island, with Tails above. Stickers #1 to #96 were all checked on LastSticker's scans and none shows him."
   },
   {
     "franchise": "Sonic the Hedgehog",
@@ -6817,7 +6831,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Topps issued two Star Wars Episode I products in 1999 — the Widevision series and a standard-size base set — and which reached shops first could not be established, so a lower-numbered card of this character may exist in the other one.",
+    "note": "Topps' only Episode I cards in 1999 were the two Widevision series, and this is from the first. Other licensed Episode I cards appeared the same year outside the US, such as BlueBird in New Zealand, and none could be dated against the Topps release, so an earlier card in one of those cannot be ruled out.",
     "priceBasis": "raw",
     "id": "quigon-1999-topps",
     "character": "Qui-Gon Jinn",
@@ -6940,7 +6954,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Whether Peter Parker deserves an entry apart from Spider-Man is a fair question — they are one character. It is here because the hobby prices them apart: #39 is advertised as the first Peter Parker and sells accordingly.",
+    "note": "Whether Peter Parker deserves an entry apart from Spider-Man is a fair question — they are one character. It is here because the hobby prices them apart: #39 is advertised as the first Peter Parker and sells accordingly. Every Spider-Man card before #39 in the set (#34 to #38) shows him masked.",
     "priceBasis": "raw",
     "id": "peter-parker-1966-donruss",
     "franchise": "Spider-Man",
