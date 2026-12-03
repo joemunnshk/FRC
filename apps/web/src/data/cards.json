@@ -2829,7 +2829,13 @@
     "rawSales": 2,
     "priceBasis": "raw",
     "image": "wolverine-1984-secret-wars-74.jpg",
-    "note": ""
+    "note": "Not moved: Wolverine is in the 1980 Spanish Terrabusi Marvel set, four years before this sticker, but only as round disc #38, and round discs are not counted as cards here. Terrabusi's rectangular cards (#49 on) have not shown a Wolverine.",
+    "extraImages": [
+      {
+        "file": "wolverine-1980-terrabusi-disc-38.jpg",
+        "caption": "1980 Terrabusi (Spain) disc #38. The back reads Coleccion Superheroes … Terrabusi. Shown for reference; discs are not counted."
+      }
+    ]
   },
   {
     "noCardReason": "",
@@ -4448,12 +4454,18 @@
     "revenueBillions": null,
     "franchise": "X-Men",
     "character": "Storm",
-    "year": 1984,
-    "setInfo": "Leaf Marvel Super Heroes Secret Wars sticker #71 (180 stickers)",
+    "year": 1980,
+    "setInfo": "Terrabusi Marvel Comics Superheroes #56 ‘Tormenta’ (Spain, 1980), printed © 1980 Marvel Comics Group",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "storm-1984-leaf.jpg",
-    "note": "Indexed on #71 rather than the more commonly listed #72 because #72 shows only her legs. Still unresolved: a 1980 Marvel Super Heroes sticker set from Venezuela, printed under licence from Marvel via Agencia Reyauca, is earlier than this card and includes Phoenix, Cyclops, Banshee and Colossus. No Storm has been found in the parts of its checklist that could be read, but about seventy numbers could not be checked, so whether she is in it is not yet known."
+    "image": "storm-1980-terrabusi-56.jpg",
+    "note": "Moved from the 1984 Leaf Secret Wars sticker #71 to this 1980 Spanish card, four years earlier. Terrabusi's set mixes round discs (about #1–48) with small rectangular cards (#49 on). Storm is in both: disc #8 and card #56. The card is used here because it is card-shaped; no scan of the disc has been found. Still unresolved: a 1980 Venezuelan Marvel sticker set (Agencia Reyauca) is from the same year, and about seventy of its numbers could not be checked for Storm.",
+    "extraImages": [
+      {
+        "file": "storm-1984-leaf.jpg",
+        "caption": "The 1984 Leaf Secret Wars sticker #71 this page showed before."
+      }
+    ]
   },
   {
     "id": "silver-surfer-1987-ci",
