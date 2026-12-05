@@ -48,7 +48,8 @@
       "media"
     ],
     "note": "Sticker #10 'T.M.N.T.' was named here before, as the only card showing all four turtles together. Base card #1, the first card of the set's 88-card story run, already shows all four side by side, so it is the first.",
-    "extraImages": []
+    "extraImages": [],
+    "noteKind": "info"
   },
   {
     "id": "yugioh-bandai-1998",
@@ -716,7 +717,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1966/marvel-super-heroes/41488"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "transformers-1985-action-cards",
@@ -755,7 +757,8 @@
       "tcg",
       "rookies"
     ],
-    "note": "A giveaway card from Shueisha at Jump Festa 2001, which was held in December 2000, two years before Bandai's first Naruto card game set. PSA labels it 2000 Weekly Jump Festa Illustration Collection #14. Bandai's Naruto Card Game vol. 1 card 忍-1 (13 December 2002) was named here before and is the first Naruto game card."
+    "note": "A giveaway card from Shueisha at Jump Festa 2001, which was held in December 2000, two years before Bandai's first Naruto card game set. PSA labels it 2000 Weekly Jump Festa Illustration Collection #14. Bandai's Naruto Card Game vol. 1 card 忍-1 (13 December 2002) was named here before and is the first Naruto game card.",
+    "noteKind": "info"
   },
   {
     "id": "dfo-2007-sigongsa",
@@ -772,7 +775,8 @@
     "categories": [
       "media"
     ],
-    "note": "Card 001 of 123 is the set's title card, the effect card 대화재 (The Great Fire), illustrated by Jung Yongsik. The number is read off a sample scan of the card; the only scans found are small, watermarked samples."
+    "note": "Card 001 of 123 is the set's title card, the effect card 대화재 (The Great Fire), illustrated by Jung Yongsik. The number is read off a sample scan of the card; the only scans found are small, watermarked samples.",
+    "noteKind": "info"
   },
   {
     "id": "cars-2025-topps-chrome",
@@ -898,7 +902,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "yosemite-sam-1964-primrose",
@@ -984,7 +989,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. An audit also points to Post Cereals' 'Bugs Bunny Fun Post Cards', cut-out postcards printed on cereal box backs around the time of The Bugs Bunny Show. Whether one shows Pepé, when they were issued and whether a box-back postcard counts as a card are all unsettled. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Pepé Le Pew, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Pepé Le Pew, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
     "psaPop": {
       "cardNo": "31",
       "total": 12,
@@ -1110,7 +1115,8 @@
     "categories": [
       "media"
     ],
-    "note": "Sticker #1 is the first piece of a four-sticker 'Join the Team!' puzzle picture, and Marshall is its main figure, leaping in his fire helmet with Skye beside him. His own run of stickers is #14 to #22."
+    "note": "Sticker #1 is the first piece of a four-sticker 'Join the Team!' puzzle picture, and Marshall is its main figure, leaping in his fire helmet with Skye beside him. His own run of stickers is #14 to #22.",
+    "noteKind": "info"
   },
   {
     "id": "peanuts-1991-prosport",
@@ -1129,7 +1135,8 @@
     "categories": [
       "media"
     ],
-    "note": "Pictured is card #24, Joe Cool 'Cool at School', from the same set; Snoopy's own card is #2 and Charlie Brown's is #4."
+    "note": "Pictured is card #24, Joe Cool 'Cool at School', from the same set; Snoopy's own card is #2 and Charlie Brown's is #4.",
+    "noteKind": "info"
   },
   {
     "id": "avengers-1966-donruss",
@@ -1579,7 +1586,8 @@
     "categories": [
       "media"
     ],
-    "note": "Rivendell is a place, not a character, so this entry does not make the first-card claim the rest of the database makes — it belongs here as the Middle-earth CCG’s landmark card. It also names no card number."
+    "note": "Rivendell is a place, not a character, so this entry does not make the first-card claim the rest of the database makes — it belongs here as the Middle-earth CCG’s landmark card. It also names no card number.",
+    "noteKind": "info"
   },
   {
     "id": "xmen-1976-topps-cyclops",
@@ -1731,7 +1739,8 @@
     "priceBasis": "raw",
     "image": "onepiece-op01-001.jpg",
     "note": "The photograph is the Japanese base card, which is the first printing. PSA catalogues the Japanese and English Romance Dawn sets separately, and the population read for this set so far is the English one, so no population figure is shown here yet.",
-    "released": "2022-07-22"
+    "released": "2022-07-22",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -1829,7 +1838,8 @@
     "rawSales": 15,
     "priceBasis": "raw",
     "image": "gundam.jpg",
-    "note": "Shown is the standard GD01-001 (rarity LR). Newtype Rising also has two LR+ parallels of this card with different art, the bazooka and shield version and the leaping red-shield version, and a further version came in the 1st Anniversary Set."
+    "note": "Shown is the standard GD01-001 (rarity LR). Newtype Rising also has two LR+ parallels of this card with different art, the bazooka and shield version and the leaping red-shield version, and a further version came in the 1st Anniversary Set.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -1849,7 +1859,8 @@
     "priceBasis": "raw",
     "image": "riftbound-ogn-001.jpg",
     "note": "The Chinese printing is the first, which is why it is the card shown. PSA has no population report for the Chinese set.",
-    "released": "2025-08-01"
+    "released": "2025-08-01",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -1929,7 +1940,8 @@
     "priceBasis": "raw",
     "image": "tlou-abby-sld2202.jpg",
     "note": "Abby first appeared in The Last of Us Part II in 2020, and this is the first trading card of her that could be found. The 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters, so it is not counted.",
-    "released": "2025-10-27"
+    "released": "2025-10-27",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -1949,7 +1961,8 @@
     "priceBasis": "raw",
     "image": "lotr-1r1.jpg",
     "note": "Aragorn used to hold this slot at 1R89. His own first card is Iron Crown’s 1995 Middle-earth CCG, which has its own entry here, so moving this one to the set’s first card costs the collection nothing.",
-    "released": "2001-11-06"
+    "released": "2001-11-06",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -2005,7 +2018,8 @@
     "rawMedian": "$17",
     "priceBasis": "asking",
     "image": "vanguard-td01-001.jpg",
-    "note": "The entry previously named Trial Deck 2, TD02/001 Dragonic Overlord, while showing a photograph of a different card again (BT01/S04 SP). Both are now replaced by the card the rule actually points at."
+    "note": "The entry previously named Trial Deck 2, TD02/001 Dragonic Overlord, while showing a photograph of a different card again (BT01/S04 SP). Both are now replaced by the card the rule actually points at.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -2120,8 +2134,7 @@
     "setInfo": "Bandai Carddass Super Mario World (Japan) #1 ヨッシーは敵を食べちゃうんだ! (prism)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "yoshi-1991-carddass-ra.jpg",
-    "note": "Landscape card; needs a rotate.tsv entry."
+    "image": "yoshi-1991-carddass-ra.jpg"
   },
   {
     "id": "wario-1994-super-power-club",
@@ -2835,7 +2848,8 @@
         "file": "wolverine-1980-terrabusi-disc-38.jpg",
         "caption": "1980 Terrabusi (Spain) disc #38. The back reads Coleccion Superheroes … Terrabusi. Shown for reference; discs are not counted."
       }
-    ]
+    ],
+    "noteKind": "info"
   },
   {
     "noCardReason": "",
@@ -2871,7 +2885,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "indiana-jones-1981-topps-ra.jpg",
-    "note": "Card #1 is the set's title card, and its photograph is of Indy, so it is his card here rather than #2 'Indiana Jones, Freelance Adventurer', which was named before."
+    "note": "Card #1 is the set's title card, and its photograph is of Indy, so it is his card here rather than #2 'Indiana Jones, Freelance Adventurer', which was named before.",
+    "noteKind": "info"
   },
   {
     "noCardReason": "",
@@ -2931,7 +2946,8 @@
     "priceBasis": "none",
     "image": "terminator-1991-impel-ra.jpg",
     "note": "#2 is the film's poster image, Schwarzenegger's face half stripped to the metal skull. #1 'The Cyborg Returns' shows a bare T-800 endoskeleton and could be read as him too. #34, captioned 'Terminator', is the first card to carry his name alone.",
-    "extraImages": []
+    "extraImages": [],
+    "noteKind": "info"
   },
   {
     "noCardReason": "",
@@ -2991,7 +3007,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/star-trek/47064"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "noCardReason": "",
@@ -3140,7 +3157,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The market treats #41 'A Dusty Spring Clean' as the Porky rookie and prices it accordingly. #32 is earlier and shows him plainly. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. An audit also points to Post Cereals' 'Bugs Bunny Fun Post Cards', cut-out postcards printed on cereal box backs around the time of The Bugs Bunny Show. Whether one shows Porky, when they were issued and whether a box-back postcard counts as a card are all unsettled. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Porky Pig, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "The market treats #41 'A Dusty Spring Clean' as the Porky rookie and prices it accordingly. #32 is earlier and shows him plainly. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Porky Pig, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
     "psaPop": {
       "cardNo": "32",
       "total": 8,
@@ -3393,7 +3410,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Menko are unnumbered, and Bowser is on two of the 1985 rectangular menko, this one and one where he throws hammers at Mario; neither comes first by number. He is blue on both, which one collector reads as a possible Blue Bowser rather than Bowser himself. The same collector notes that the 1985 mini menko show him green on some and blue on others."
+    "note": "Menko are unnumbered, and Bowser is on two of the 1985 rectangular menko, this one and one where he throws hammers at Mario; neither comes first by number. He is blue on both, which one collector reads as a possible Blue Bowser rather than Bowser himself. The same collector notes that the 1985 mini menko show him green on some and blue on others.",
+    "noteKind": "info"
   },
   {
     "id": "vegeta-1989-carddass",
@@ -3596,7 +3614,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 — one of the six clear “animation cel” cards the box advertises — which is itself sold as a Shrek rookie at  to . Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first."
+    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 — one of the six clear “animation cel” cards the box advertises — which is itself sold as a Shrek rookie at  to . Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first.",
+    "noteKind": "info"
   },
   {
     "id": "donkey-2001-dart",
@@ -3866,7 +3885,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "sailor-moon-1992-carddass",
@@ -4378,7 +4398,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1966/marvel-super-heroes/41488"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "punisher-1976-topps",
@@ -4423,7 +4444,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "magneto-1984-leaf",
@@ -4768,7 +4790,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "anna-2014-topps.jpg",
-    "note": "The photograph carries a dealer’s watermark across the skirt, as a handful of entries here do. The listing it came from called the card Elsa; it is Anna, in the green coronation gown, with a 1 in the corner — which is also what settles the set. This card and the Elsa #5 and Olaf #14 photographs share a design: a points number top left, a card number bottom right, an ornate border. They are the same series."
+    "note": "The photograph carries a dealer’s watermark across the skirt, as a handful of entries here do. The listing it came from called the card Elsa; it is Anna, in the green coronation gown, with a 1 in the corner — which is also what settles the set. This card and the Elsa #5 and Olaf #14 photographs share a design: a points number top left, a card number bottom right, an ornate border. They are the same series.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -4918,7 +4941,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5061,7 +5085,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "aang-2006-upperdeck-v2.jpg",
-    "note": "No card numbered below AME005 shows Aang: AME001 and AME002 show Commander Zhao, AME003 and AME004 show Zuko. His own ally card is AME119 and his first chamber card AME176."
+    "note": "No card numbered below AME005 shows Aang: AME001 and AME002 show Commander Zhao, AME003 and AME004 show Zuko. His own ally card is AME119 and his first chamber card AME176.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5078,7 +5103,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "katara-2006-upperdeck-v2.jpg",
-    "note": "Katara shares the card with Sokka. No lower-numbered card was found showing her; the water-tribe figure on AME025 to AME027 and AME039 is Kinto, the game's own villain, whom AME025's flavour text names. Her ally card is AME121."
+    "note": "Katara shares the card with Sokka. No lower-numbered card was found showing her; the water-tribe figure on AME025 to AME027 and AME039 is Kinto, the game's own villain, whom AME025's flavour text names. Her ally card is AME121.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5095,7 +5121,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "zuko-2006-upperdeck-v2.jpg",
-    "note": "AME001 Blazing Axe Kick and AME002 Boiling Point both show Commander Zhao (topknot and sideburns), so AME003 is the first card with Zuko. His ally card is AME129 and his chamber cards run from AME206."
+    "note": "AME001 Blazing Axe Kick and AME002 Boiling Point both show Commander Zhao (topknot and sideburns), so AME003 is the first card with Zuko. His ally card is AME129 and his chamber cards run from AME206.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5165,7 +5192,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "sokka-2006-upperdeck-v2.jpg",
-    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167, and the DVD promo APR002 Sokka's Mettle is later than the set."
+    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167, and the DVD promo APR002 Sokka's Mettle is later than the set.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5182,7 +5210,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "appa-2006-upperdeck-v2.jpg",
-    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa."
+    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5233,7 +5262,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "toph-2006-upperdeck-v2.jpg",
-    "note": "Toph is not in Master of Elements, which was finished in 2005 before she reached the show. ABK001 is the first card of the Burger King run. No earlier licensed card was found."
+    "note": "Toph is not in Master of Elements, which was finished in 2005 before she reached the show. ABK001 is the first card of the Burger King run. No earlier licensed card was found.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5250,7 +5280,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "azula-2006-upperdeck-v2.jpg",
-    "note": "Azula is not in Master of Elements. ABK001 shows Toph alone, so ABK002 is Azula's first card. No earlier licensed card was found."
+    "note": "Azula is not in Master of Elements. ABK001 shows Toph alone, so ABK002 is Azula's first card. No earlier licensed card was found.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5286,7 +5317,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "peach-1989-carddass-audit.jpg",
-    "note": "The menko are unnumbered: each carries its own long serial rather than a checklist number. Peach is on at least two designs, Mario with Peach and Mario facing Bowser with Peach beside them, and a larger winner menko shows Bowser holding her, so which one stands as her first card is a choice."
+    "note": "The menko are unnumbered: each carries its own long serial rather than a checklist number. Peach is on at least two designs, Mario with Peach and Mario facing Bowser with Peach beside them, and a larger winner menko shows Bowser holding her, so which one stands as her first card is a choice.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5305,7 +5337,8 @@
     "rawSales": 12,
     "priceBasis": "raw",
     "image": "kirby.jpg",
-    "note": "An earlier note said no Bandai Carddass Kirby set could be found. It exists: PSA grades it as '1993 Carddass Kirby's Dream Land', with cards drawn from Kirby's Adventure, which came out in Japan in March 1993. That makes it a year later than this Nintendo Power card."
+    "note": "An earlier note said no Bandai Carddass Kirby set could be found. It exists: PSA grades it as '1993 Carddass Kirby's Dream Land', with cards drawn from Kirby's Adventure, which came out in Japan in March 1993. That makes it a year later than this Nintendo Power card.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5409,7 +5442,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "dranzer-2001-beyblade-ccg-ra.jpg",
-    "note": "#006 is the first Dranzer card in the numbered run. Suruga-ya's catalogue of the Ver.1.0 set shows the tops grouped by bit-beast: #001 to #005 are Dragoon (Dragoon Storm, Kids Dragoon, Dragoon Grip Attacker, Metal Dragoon Bearing Stinger, Ultimate Dragoon), #006 to #009 Dranzer (Dranzer Spiral, Frostic Dranzer, Night Dranzer, Dranzer Auto Change Balancer). A holo Dranzer Spiral was also printed as SSP-003."
+    "note": "#006 is the first Dranzer card in the numbered run. Suruga-ya's catalogue of the Ver.1.0 set shows the tops grouped by bit-beast: #001 to #005 are Dragoon (Dragoon Storm, Kids Dragoon, Dragoon Grip Attacker, Metal Dragoon Bearing Stinger, Ultimate Dragoon), #006 to #009 Dranzer (Dranzer Spiral, Frostic Dranzer, Night Dranzer, Dranzer Auto Change Balancer). A holo Dranzer Spiral was also printed as SSP-003.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5443,7 +5477,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "draciel-2001-beyblade-ccg-013.jpg",
-    "note": "#013 is the first of the Draciel top cards (#013 Draciel Shield, #014 Draciel Metal Ball Defenser, #015 Kids Draciel, #016 Metal Draciel), each showing the turtle bit-beast on the chip medallion. Suruga-ya's scan shows the number 013 clearly. The full-art move card #182 フォートレスディフェンス came later: Suruga-ya dates it to December 2001, in the Ver.3.0 booster."
+    "note": "#013 is the first of the Draciel top cards (#013 Draciel Shield, #014 Draciel Metal Ball Defenser, #015 Kids Draciel, #016 Metal Draciel), each showing the turtle bit-beast on the chip medallion. Suruga-ya's scan shows the number 013 clearly. The full-art move card #182 フォートレスディフェンス came later: Suruga-ya dates it to December 2001, in the Ver.3.0 booster.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5951,8 +5986,7 @@
     "revenueBillions": null,
     "categories": [
       "rookies"
-    ],
-    "note": "The reprint fun fact states the opposite of its source."
+    ]
   },
   {
     "id": "animalcrossing-2002-tomnook",
@@ -6034,7 +6068,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Three cards in the set are Scooby subjects but only #23 draws Scooby himself — #6 is Shaggy and Velma, #12 is Fred. Those two have been checked rather than assumed."
+    "note": "Three cards in the set are Scooby subjects but only #23 draws Scooby himself — #6 is Shaggy and Velma, #12 is Fred. Those two have been checked rather than assumed.",
+    "noteKind": "info"
   },
   {
     "id": "motu-1984-heman",
@@ -6234,7 +6269,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The January 2022 date applies to North America only — the European release of 14 December 2021 never moved."
+    "note": "The January 2022 date applies to North America only — the European release of 14 December 2021 never moved.",
+    "noteKind": "info"
   },
   {
     "id": "totoro-no-card",
@@ -6465,7 +6501,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Barratt's set is led by Huckleberry Hound, whose show Yogi was a segment of, so the first cards are Huckleberry's. #3 is the first that draws Yogi."
+    "note": "Barratt's set is led by Huckleberry Hound, whose show Yogi was a segment of, so the first cards are Huckleberry's. #3 is the first that draws Yogi.",
+    "noteKind": "info"
   },
   {
     "id": "pinkpanther-1972-fher",
@@ -6711,7 +6748,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Venom had taken proper form only months earlier, in Amazing Spider-Man #300, so Comic Images put him at the very end of its fifty-sticker set. He is on no lower sticker."
+    "note": "Venom had taken proper form only months earlier, in Amazing Spider-Man #300, so Comic Images put him at the very end of its fifty-sticker set. He is on no lower sticker.",
+    "noteKind": "info"
   },
   {
     "id": "goofy-1938-castell",
@@ -6803,7 +6841,8 @@
     "year": 2006,
     "setInfo": "Score Entertainment Sonic X Card Game (USA, 2006), starter-deck exclusive 'Shadow The Hedgehog' — unnumbered",
     "noCardReason": "",
-    "note": "Shadow is not in the numbered Sonic X game of 2005 (cards 001 to 110) or the 2004 Score photo-card set. His first cards are three unnumbered starter-deck exclusives printed ©2006 Score: Shadow The Hedgehog, Shadow Smirking and Shadow Awakened. With no numbers to go by, this entry names the one titled for him."
+    "note": "Shadow is not in the numbered Sonic X game of 2005 (cards 001 to 110) or the 2004 Score photo-card set. His first cards are three unnumbered starter-deck exclusives printed ©2006 Score: Shadow The Hedgehog, Shadow Smirking and Shadow Awakened. With no numbers to go by, this entry names the one titled for him.",
+    "noteKind": "info"
   },
   {
     "franchise": "Sonic the Hedgehog",
@@ -6820,7 +6859,8 @@
     "year": 1994,
     "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994, 228 stickers) #61",
     "noCardReason": "",
-    "note": "No price, because no sold single of #61 could be found. Stickers 1 to 60 were all checked against LastSticker's scans and none shows her; #61 is the first. LastSticker dates the album 1996, but Sonic Retro gives 1994 and records it as a free gift with Sonic the Comic No. 34, so 1994 is kept."
+    "note": "No price, because no sold single of #61 could be found. Stickers 1 to 60 were all checked against LastSticker's scans and none shows her; #61 is the first. LastSticker dates the album 1996, but Sonic Retro gives 1994 and records it as a free gift with Sonic the Comic No. 34, so 1994 is kept.",
+    "noteKind": "info"
   },
   {
     "franchise": "Star Wars",
@@ -7000,7 +7040,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1966/marvel-super-heroes/41488"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "noCardReason": "",
@@ -7118,7 +7159,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "animal-1978-hai-ra.jpg",
-    "note": "#9 is a group card: Animal is in the back row of the cast photograph under the show logo. His first card of his own is #22 'Animal'. Cards #1 to #8 were checked and do not show him."
+    "note": "#9 is a group card: Animal is in the back row of the cast photograph under the show logo. His first card of his own is #22 'Animal'. Cards #1 to #8 were checked and do not show him.",
+    "noteKind": "info"
   },
   {
     "id": "scooter-1978-hai",
@@ -7135,7 +7177,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "scooter-1978-hai-ra.jpg",
-    "note": "#9 is a group card: Scooter is in the middle of the cast photograph, behind Kermit. The first card to name him is #34 'Scooter + J. P. Grosse'. Cards #1 to #8 were checked and do not show him."
+    "note": "#9 is a group card: Scooter is in the middle of the cast photograph, behind Kermit. The first card to name him is #34 'Scooter + J. P. Grosse'. Cards #1 to #8 were checked and do not show him.",
+    "noteKind": "info"
   },
   {
     "id": "swedish-chef-1978-hai",
@@ -7209,7 +7252,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "This is a trivia game card, not a trading card issue, and whether it should count is arguable. It is licensed, it is a card, and graders do slab it — the autographed copies are in PSA holders — so it passes this collection's four tests. If an earlier Kellogg's card of him exists, this entry is wrong. The photograph was recorded in an audit as showing the back of the card. That was wrong: every listing of #592 found shows this same face, the Motto wordmark above the Tony line drawing with the number under it, so it is the front.",
+    "note": "This is a trivia game card, not a trading card issue, and whether it should count is arguable. It is licensed, it is a card, and graders do slab it — the autographed copies are in PSA holders — so it passes this collection's four tests. If an earlier Kellogg's card of him exists, this entry is wrong.",
     "priceBasis": "none",
     "id": "tony-the-tiger-1987-motto",
     "franchise": "Kellogg's",
@@ -7441,7 +7484,8 @@
     "image": "dc-alfred.jpg",
     "setInfo": "Topps Comic Book Foldees #20 'Alfred the Butler / Blackbeard the Pirate / Hoppy the Kangaroo' (checklisted as 'Alfred the Bulter') — PSA 9",
     "rawPriceUsd": "$12.50 – $17",
-    "rawMedian": "$15"
+    "rawMedian": "$15",
+    "noteKind": "info"
   },
   {
     "franchise": "DC",
@@ -7540,7 +7584,8 @@
     "rawMedian": "$150",
     "priceBasis": "asking",
     "image": "daisy-1990-carddass.jpg",
-    "note": "Priced on an asking price, not on sales. No sold single of this card could be found: the searches fill with 2022 Panini stickers and figures, and the 1990 Carddass turns up only as the graded copy offered at $150. Treat the figure as what one seller wants rather than what one has fetched."
+    "note": "Priced on an asking price, not on sales. No sold single of this card could be found: the searches fill with 2022 Panini stickers and figures, and the 1990 Carddass turns up only as the graded copy offered at $150. Treat the figure as what one seller wants rather than what one has fetched.",
+    "noteKind": "info"
   },
   {
     "franchise": "Pokémon",
@@ -7559,30 +7604,13 @@
     "extraImages": [
       {
         "file": "charizard-1996-base-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
+        "caption": "For comparison: the back of the Japanese Base Set No.006 from October 1996, the game card, in PSA 10. It is not the Carddass card above, whose back is a Pokédex page."
       }
     ],
     "setInfo": "Bandai Pokémon Carddass Part 1 #006 リザードン (Pokédex #6), prism, Japan, 21–30 September 1996",
     "rawPriceUsd": "—",
     "released": "1996-09-21",
-    "psaPop": {
-      "cardNo": "6",
-      "total": 23508,
-      "byGrade": {
-        "1": 2688,
-        "2": 1093,
-        "3": 1394,
-        "4": 1803,
-        "5": 2235,
-        "6": 2683,
-        "7": 2481,
-        "8": 3795,
-        "9": 4294,
-        "10": 1007
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/1996/pokemon-japanese-basic/55428"
-    }
+    "noteKind": "info"
   },
   {
     "franchise": "Pokémon",
@@ -7600,7 +7628,8 @@
     "image": "mewtwo-1996-base-ra.jpg",
     "setInfo": "Bandai Pokémon Carddass Part 2 No.150 ミュウツー (#75 in the Part 2 list), prism, Japan, 1–10 October 1996",
     "rawPriceUsd": "—",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "noteKind": "info"
   },
   {
     "franchise": "Pokémon",
@@ -7885,7 +7914,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1996/pokemon-japanese-bandai-carddass-vending/55389"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "franchise": "Pokémon",
@@ -8127,7 +8157,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Not the first Digimon card: Bandai’s not-for-sale No.00 premium card was given away ahead of this set to advertise it, and is indexed separately. This is the first card of Part 1 proper to show Agumon. The year is deduced — Wikimon dates Part 1 to 1997, but its own set table says Part 1 covers the Digital Monster Ver. 1–5 pets and the Pendulum Nature Spirits, and those shipped in August and October 1998. No photograph of card #4 has been obtained."
+    "note": "Not the first Digimon card: Bandai’s not-for-sale No.00 premium card was given away ahead of this set to advertise it, and is indexed separately. This is the first card of Part 1 proper to show Agumon. The year is deduced — Wikimon dates Part 1 to 1997, but its own set table says Part 1 covers the Digital Monster Ver. 1–5 pets and the Pendulum Nature Spirits, and those shipped in August and October 1998. No photograph of card #4 has been obtained.",
+    "noteKind": "info"
   },
   {
     "id": "digimon-1998-carddass-no00",

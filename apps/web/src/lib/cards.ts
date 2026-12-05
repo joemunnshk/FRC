@@ -185,6 +185,13 @@ export interface Card {
    * faith. Empty when nothing is outstanding.
    */
   note: string
+  /**
+   * 'info' when the note explains a choice that has been settled (why this
+   * number and not another, a card shared with someone else) rather than
+   * asking something. Those were all labelled "Still unresolved", which told
+   * a reader that a settled entry was in doubt. Absent means an open question.
+   */
+  noteKind?: 'info'
   /** PSA's population figures, where they have been read for this card. */
   psaPop?: PsaPop
   /**
@@ -836,6 +843,10 @@ export const pokemonList: Card[] = DEX.map((d) => {
     virtual: true,
   } satisfies Card
 })
+
+/** Whether the entry's note is an open question rather than an explanation. */
+export const hasOpenQuestion = (c: Pick<Card, 'note' | 'noteKind'>) =>
+  Boolean(c.note) && c.noteKind !== 'info'
 
 /** The official artwork for a Pokémon, or null for anything else. */
 export function dexArt(card: Card): string | null {

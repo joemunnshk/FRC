@@ -22,6 +22,22 @@ export const TERMS_TITLE = `Terms of use | ${SITE}`
 export const PRIVACY_TITLE = `Privacy policy | ${SITE}`
 export const NOT_FOUND_TITLE = `Page not found | ${SITE}`
 
+/* The four lists and their checklist views, as prerender.mjs names them.
+   Before this, every list said HOME_TITLE once the app took over, so a
+   bookmark of /pokemon was saved as the home page. */
+const LIST_TITLES: Record<string, string> = {
+  rookies: HOME_TITLE,
+  universe: `Franchise firsts | ${SITE}`,
+  tcg: `First cards of every trading card game | ${SITE}`,
+  pokemon: `Every Pokemon card first | ${SITE}`,
+}
+
+export function listTitle(tab: string, view: string) {
+  if (view !== 'checklist') return LIST_TITLES[tab] ?? HOME_TITLE
+  if (tab === 'rookies') return `Rookie cards checklist | ${SITE}`
+  return (LIST_TITLES[tab] ?? HOME_TITLE).replace(' | ', ' checklist | ')
+}
+
 export const cardTitle = (character: string, year: number | string) =>
   `${character} (${year}) | ${SITE}`
 

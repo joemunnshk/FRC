@@ -47,7 +47,10 @@ export function tallyEmbedUrl(params: Record<string, string | undefined>): strin
   const qs = new URLSearchParams({
     alignLeft: '1',
     hideTitle: '1',
-    transparentBackground: '1',
+    /* No transparentBackground. The form's own text is dark, set in Tally,
+       and seen through to this page's near-black it was close to invisible:
+       every question label was dark grey on black. On its own white panel it
+       reads. */
     dynamicHeight: '1',
   })
   for (const [key, value] of Object.entries(params)) {

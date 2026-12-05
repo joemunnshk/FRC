@@ -65,7 +65,11 @@ const { render } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.
  */
 async function page(url, head) {
   const html = await render(`${BASE}${url}`.replace(/\/{2,}/g, '/'))
+  // Every head here brings its own <title>. The shell's placeholder title,
+  // which sits under the marker, came along as well, so every page had two
+  // and a crawler could take the generic one.
   return shell
+    .replace(/\s*<title>[^<]*<\/title>/, '')
     .replace('<!--head-->', head)
     .replace('<div id="root"></div>', `<div id="root">${html}</div>`)
 }
@@ -290,20 +294,27 @@ for (const list of LISTS) {
   for (const view of ['', '/checklist']) {
     const url = `${list.path}${view}`
     const title = view ? list.title.replace(' | ', ' checklist | ') : list.title
-    const canonical = view ? url : (list.canonical ?? url)
+    // The checklist view had the gallery's description word for word; two
+    // pages with one description read to a search engine as a duplicate.
+    const desc = view ? `As a sortable checklist. ${list.desc}` : list.desc
+    // /rookies is the home page under another name, so its checklist is
+    // /checklist under another name: one canonical for the two.
+    const canonical = view
+      ? (list.canonical ? `${list.canonical === '/' ? '' : list.canonical}/checklist` : url)
+      : (list.canonical ?? url)
     const head = [
       `<title>${esc(title)}</title>`,
-      `<meta name="description" content="${esc(list.desc)}" />`,
+      `<meta name="description" content="${esc(desc)}" />`,
       `<link rel="canonical" href="${SITE}${canonical}${canonical === '/' ? '' : '/'}" />`,
       `<meta property="og:type" content="website" />`,
       `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
       `<meta property="og:title" content="${esc(title)}" />`,
-      `<meta property="og:description" content="${esc(list.desc)}" />`,
+      `<meta property="og:description" content="${esc(desc)}" />`,
       `<meta property="og:url" content="${SITE}${url}/" />`,
       `<meta property="og:image" content="${SITE}/og.jpg" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
       `<meta name="twitter:title" content="${esc(title)}" />`,
-      `<meta name="twitter:description" content="${esc(list.desc)}" />`,
+      `<meta name="twitter:description" content="${esc(desc)}" />`,
       `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
     ].join('\n    ')
     mkdirSync(join(dist, url.slice(1)), { recursive: true })
@@ -318,7 +329,7 @@ writeFileSync(
     '/checklist',
     [
       `<title>Rookie cards checklist | Fictional Rookie Cards</title>`,
-      `<meta name="description" content="${esc(homeDesc)}" />`,
+      `<meta name="description" content="${esc(`As a sortable checklist. ${homeDesc}`)}" />`,
       `<link rel="canonical" href="${SITE}/checklist/" />`,
     ].join('\n    '),
   ),

@@ -140,7 +140,9 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
 
           {card.note && (
             <aside className="card-note">
-              <span className="card-note-label">Still unresolved</span>
+              <span className="card-note-label">
+                {card.noteKind === 'info' ? 'Note' : 'Still unresolved'}
+              </span>
               <p>{card.note}</p>
             </aside>
           )}

@@ -5553,3 +5553,58 @@ html.has-peek body {
     max-width: calc(62 * var(--ch-sans));
   }
 }
+
+/* QC fixes, December 2026
+   --------------------------------------------------------------------------- */
+
+/* The count beside Sort is a flex box, and a flex item drops its own
+   trailing space, so it read "Showing9 of 302". */
+.result-count-controls .rc-word {
+  margin-right: 0.3em;
+}
+
+/* Touch targets. On a finger the photo dots were 8px and the text links in
+   the header, footer and back strip about 18px tall, under the 24px floor.
+   The hit area grows; nothing moves or changes how it looks. */
+@media (pointer: coarse) {
+  .site-foot .foot-link,
+  .back-link,
+  .rule-link {
+    position: relative;
+  }
+
+  .site-foot .foot-link::before,
+  .back-link::before,
+  .rule-link::before {
+    content: '';
+    position: absolute;
+    inset: -6px -4px;
+  }
+
+  /* Each dot becomes a 28px square with the same dot drawn in its middle,
+     so the row is no wider to the eye and every dot is easy to hit. */
+  .photo-dots {
+    gap: 0;
+  }
+
+  .photo-dot,
+  .photo-dot:hover {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 0;
+    background: radial-gradient(circle, var(--border-control) 0 4px, transparent 4.5px);
+  }
+
+  .photo-dot.on {
+    transform: none;
+    background: radial-gradient(circle, var(--ink) 0 5px, transparent 5.5px);
+  }
+}
+
+/* The Tally form sits on its own white panel (see tallyEmbedUrl), so the
+   panel gets the same rounding as the site's other surfaces. */
+.tally-wrap iframe {
+  display: block;
+  border-radius: 12px;
+  background: #fff;
+}

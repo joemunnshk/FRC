@@ -35,6 +35,7 @@ import {
   EBAY_SEARCH,
   MERCARI_SEARCH,
   isJapaneseIssue,
+  hasOpenQuestion,
   type Tab,
   type View,
   type Card,
@@ -48,7 +49,7 @@ import { retryImage } from '../lib/retryImage'
 import type { CardDetail as CardDetailData, FullCard } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
-import { HOME_TITLE, usePageTitle } from '../lib/pageTitle'
+import { listTitle, NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 
 /* Three absences, and saying the wrong one is a lie about the franchise.
    Knuckles has a 1994 Panini sticker named in his own set line; what he has
@@ -277,7 +278,7 @@ card.dex ? (
               ].join(' · ') || '—'}
             </dd>
           </div>
-          {card.note && (
+          {hasOpenQuestion(card) && (
             <div className="peek-fact-wide">
               <dt>Still unresolved</dt>
               <dd className="peek-open-question">This entry has an open question</dd>
@@ -663,7 +664,6 @@ export const Route = createFileRoute('/')({
 })
 
 export function HomePage() {
-  usePageTitle(HOME_TITLE)
   /* Not Route.useSearch(): this component is the page for four routes now
      (/, /$list, /$list/checklist and the legacy query-string form), and a
      route-bound hook throws on every match that is not its own. They all
@@ -690,6 +690,7 @@ export function HomePage() {
   const unknownList = fromPath === null
   const tab = fromPath?.tab ?? DEFAULT_TAB
   const view: View = fromPath?.view ?? 'gallery'
+  usePageTitle(unknownList ? NOT_FOUND_TITLE : listTitle(tab, view))
   const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
   const urlQuery = typeof params.q === 'string' ? params.q.slice(0, 100) : ''
   const requestedUniverse = typeof params.universe === 'string' ? params.universe : 'All'
@@ -1187,7 +1188,7 @@ export function HomePage() {
         <p className="not-found-code">404</p>
         <h1>No list by that name</h1>
         <p className="not-found-note">
-          The collection comes in four lists: rookies, universe firsts, trading card games and
+          The collection comes in four lists: rookies, franchise firsts, trading card games and
           Pokémon.
         </p>
         <Link to="/" className="not-found-link">
@@ -1532,8 +1533,12 @@ export function HomePage() {
             <thead>
               <tr>
                 <th className="col-year">{isPokemon ? 'No.' : 'Year'}</th>
-                <th>Character</th>
-                <th>{isPokemon ? 'Type' : 'Franchise'}</th>
+                {/* On Franchise firsts a row is named by its franchise, so the
+                    two columns swap: the header said Character over a column
+                    of Disney, DC and Marvel, beside a second Franchise column
+                    saying the same thing again. */}
+                <th>{tab === 'universe' ? 'Franchise' : 'Character'}</th>
+                <th>{isPokemon ? 'Type' : tab === 'universe' ? 'Character' : 'Franchise'}</th>
                 {/* Revenue belongs to a ranked media franchise, and only some
                     universes have one, so the column would be mostly dashes.
                     The figure is still on the card's own page. */}
@@ -1595,7 +1600,11 @@ export function HomePage() {
                     {/* Same column, same width: on the Pokémon list it is the
                         types, since every row would otherwise say Pokémon. */}
                     <td className="col-franchise">
-                      {isPokemon && card.dex ? card.dex.types.join(' / ') : getUniverse(card.franchise)}
+                      {isPokemon && card.dex
+                        ? card.dex.types.join(' / ')
+                        : tab === 'universe'
+                          ? card.character
+                          : getUniverse(card.franchise)}
                     </td>
                     {/* An identifier, not prose — see the card page. */}
                     <td className="col-set" translate="no">

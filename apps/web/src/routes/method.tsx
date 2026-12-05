@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { cards } from '../lib/cards'
+import { cards, hasOpenQuestion } from '../lib/cards'
 import { cardDetails } from '../lib/cardDetails'
 import RULES from '../data/method-rules.json'
 import { METHOD_TITLE, usePageTitle } from '../lib/pageTitle'
@@ -18,7 +18,7 @@ export const Route = createFileRoute('/method')({
  */
 function MethodPage() {
   usePageTitle(METHOD_TITLE)
-  const withNote = cards.filter((c) => c.note).length
+  const withNote = cards.filter(hasOpenQuestion).length
   const measured = cards.filter((c) => c.priceBasis === 'raw').length
   const noPrice = cards.filter((c) => c.priceBasis === 'none').length
   const thin = cards.filter((c) => /too (few|thin)/i.test(cardDetails[c.id].estimatedValue)).length
