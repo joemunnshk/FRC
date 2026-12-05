@@ -146,9 +146,51 @@ One sheet, four tabs:
 Names and dates for every Pokémon could be live in about 2 weeks of regular
 sessions. Photos and prices take longer and can follow in popularity order.
 
-## What Joe needs to decide before starting
+## Joe's decisions (5 December 2026)
 
-1. Are TCGdex scans acceptable as a fallback photo, or only photos of real copies?
-2. Do cameo appearances count (a Pokémon in the background of another card's art)?
-   Recommended: only if it's clearly visible, and always say so in the note.
-3. Should the Pokémon tab keep showing the Pokémon still without a card, or hide them until named?
+1. **TCGdex scans are acceptable** as the photo when no photo of a real copy
+   is to hand. Photos stop being the slow part: every candidate card comes
+   with a high-resolution scan (`https://assets.tcgdex.net/ja/<series>/<set>/<no>/high.webp`).
+   A photo of a real copy can still replace a scan later.
+2. **Cameos count** when the Pokémon is clearly visible in the artwork, and
+   the note always says it is a cameo.
+3. **Pokémon without a card stay visible** on the Pokémon tab.
+
+## The fast route (replaces the timings above)
+
+The slow version assumed looking things up a page at a time. It doesn't have
+to be done that way:
+
+- **Download the whole database once.** TCGdex's full card database is
+  open source (MIT licence) at github.com/tcgdex/cards-database, updated
+  daily. Cloned locally, finding the earliest card for all 1,025 Pokémon is a
+  script that runs in seconds, with no rate limits and no browsing.
+- **Bulbapedia in bulk.** Its MediaWiki API returns each Pokémon's card list
+  as text, so the second-source check is a script too, not reading pages.
+- **Scans come with the data**, so step 5 is a download-and-process loop.
+- **PSA population** is already scripted.
+
+What is left for people (or Claude with a browser) is only the review queue:
+the rows where the two sources disagree, plus Gen 2. That is the real work,
+probably 150 to 250 Pokémon.
+
+Revised timings:
+
+| Stage | Time |
+|---|---|
+| Steps 1–2 and scans for every Pokémon | 1 session |
+| Load the agreed rows (most of Gen 3–9) to the site | same session |
+| Review queue and Gen 2 | 3–5 sessions |
+| Prices | ongoing, most popular first |
+
+Ways to make the review queue faster still, outside Claude:
+
+- **Ask collectors.** Publish the review queue as a public Google Sheet and post
+  it to the Japanese-card communities (Elite Fourum, PokeBeach, r/PokemonTCG).
+  Gen 2 promos are exactly what those collectors know by heart. Their answers
+  come in through the existing correction form.
+- **Pay for an expert pass.** A Japanese-Pokémon specialist on Upwork could
+  check the Gen 2 list in a few days. It costs money, but it's quicker than research.
+- **Prices:** PriceCharting sells API access that covers Japanese sets. It
+  would price every card that has sales in one run, instead of searching
+  eBay card by card.
