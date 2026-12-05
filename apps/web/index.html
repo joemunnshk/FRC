@@ -3,7 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- viewport-fit=cover lets the page draw behind the Dynamic Island and
+         the home indicator; the stylesheet then pads with env(safe-area-*)
+         so nothing that matters sits under them. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <!-- Three faces, which is what DESIGN.md declares: Instrument Serif for
@@ -16,6 +19,12 @@
       rel="stylesheet"
     />
     <meta name="theme-color" content="#101010" />
+    <!-- Saved to the home screen, the status bar goes see-through over the
+         page's own dark header instead of a white strip. -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Rookie Cards" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <!-- The per-page head is written in here by scripts/prerender.mjs. A
          marker, rather than replacing the title element as it used to: that

@@ -257,6 +257,29 @@ body::before {
   min-height: 100svh;
   display: flex;
   flex-direction: column;
+  /* The page draws edge to edge (viewport-fit=cover), so it keeps itself
+     clear of the Dynamic Island or notch, in both orientations, and of the
+     home indicator. Every value is 0 on a screen without them. */
+  padding-top: var(--sat);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* The page's colour behind the status bar and Dynamic Island. The header
+   pins itself --sat below the top edge, and without this the grid would
+   scroll through that strip, under the clock. Fixed above everything but the
+   grain; pointer-events off so it never takes a tap. */
+#root::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--sat);
+  z-index: 31;
+  background: var(--bg-page);
+  pointer-events: none;
 }
 
 a {
@@ -4316,12 +4339,17 @@ html.has-peek .to-top {
   --hc: 60px;
   /* How tall the logo is once it reaches the bar. */
   --logo-compact: 28px;
-  --header-h: var(--hc);
+  /* The status bar and Dynamic Island on an iPhone; 0 everywhere else. */
+  --sat: env(safe-area-inset-top, 0px);
+  /* What the header leaves on screen once pinned: the bar, plus the strip
+     above it that it keeps clear of the Dynamic Island. */
+  --header-h: calc(var(--hc) + var(--sat));
 }
 
 #root .site-header.site-header {
   position: sticky;
-  top: calc(var(--hc) - var(--he));
+  /* Pins below the Dynamic Island rather than under it. */
+  top: calc(var(--hc) - var(--he) + var(--sat));
   height: var(--he);
   padding: 0;
   z-index: 30;
@@ -4398,6 +4426,9 @@ html.has-peek .to-top {
 /* The brand ramp sits on the bar's bottom edge, which is the header's. */
 #root .site-header.site-header::after {
   bottom: 0;
+  /* Still full bleed when #root is inset from a landscape notch. */
+  left: calc(-1 * env(safe-area-inset-left, 0px));
+  right: calc(-1 * env(safe-area-inset-right, 0px));
 }
 
 @media (max-width: 640px) {

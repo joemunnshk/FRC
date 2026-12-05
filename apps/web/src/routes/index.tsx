@@ -1155,9 +1155,13 @@ export function HomePage() {
        list is the motion that triggers vestibular symptoms. */
     const anchor = toolbarAnchor.current
     if (anchor) {
-      const header = Number.parseFloat(
-        getComputedStyle(document.documentElement).getPropertyValue('--hc'),
-      ) || 0
+      // The pinned bar, plus the strip it keeps clear of an iPhone's Dynamic
+      // Island (#root's top padding, which is 0 elsewhere).
+      const root = document.getElementById('root')
+      const header =
+        (Number.parseFloat(
+          getComputedStyle(document.documentElement).getPropertyValue('--hc'),
+        ) || 0) + (root ? Number.parseFloat(getComputedStyle(root).paddingTop) || 0 : 0)
       const listTop = anchor.getBoundingClientRect().top + window.scrollY - header
       if (window.scrollY > listTop) window.scrollTo({ top: listTop, behavior: 'auto' })
     }
