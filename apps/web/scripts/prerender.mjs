@@ -172,6 +172,11 @@ function head(c) {
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(desc)}" />`,
     `<link rel="canonical" href="${esc(url)}" />`,
+    /* The page fetches its own detail file before it can draw (see
+       src/lib/cardDetails.ts). Asked for here, it downloads alongside the
+       scripts instead of after them. crossorigin matches fetch()'s mode, or
+       the browser fetches it twice. */
+    `<link rel="preload" href="${BASE}/card-data/${esc(c.id)}.json" as="fetch" crossorigin="anonymous" />`,
     `<meta property="og:type" content="article" />`,
     `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
     `<meta property="og:title" content="${esc(title)}" />`,

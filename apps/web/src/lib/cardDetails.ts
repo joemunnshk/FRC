@@ -1,4 +1,3 @@
-import raw from '../data/card-details.json'
 import type { Card, ExampleCert, GradedPrice, Source } from './cards'
 
 /**
@@ -31,11 +30,57 @@ export interface CardDetail {
   sources: Source[]
 }
 
-export const cardDetails = raw as unknown as Record<string, CardDetail>
-
 /** A card with its detail folded back in, as a card's own page wants it. */
 export type FullCard = Card & CardDetail
 
-export function fullCard(card: Card): FullCard {
-  return { ...card, ...cardDetails[card.id] }
+/*
+ * One card's detail, fetched on its own.
+ *
+ * This used to be a static import of the whole of card-details.json, and
+ * whichever page imported it downloaded every card's prose to draw one:
+ * about 150KB compressed, most of a card page's weight on a phone. Each card
+ * now has its own file, public/card-data/<id>.json, written at build time by
+ * scripts/split-details.mjs.
+ *
+ * At build time, rendering pages under Node, there is no server to fetch
+ * from, so the server build reads the full file instead. import.meta.env.SSR
+ * is a constant, so that branch and the import inside it are dropped from
+ * the browser's bundle entirely.
+ */
+const cache = new Map<string, CardDetail>()
+const pending = new Map<string, Promise<CardDetail>>()
+
+export function cachedDetail(id: string): CardDetail | undefined {
+  return cache.get(id)
+}
+
+export function loadDetail(id: string): Promise<CardDetail> {
+  const hit = cache.get(id)
+  if (hit) return Promise.resolve(hit)
+  const inFlight = pending.get(id)
+  if (inFlight) return inFlight
+  const request = (async () => {
+    let detail: CardDetail
+    if (import.meta.env.SSR) {
+      const all = (await import('../data/card-details.json')).default as unknown as Record<
+        string,
+        CardDetail
+      >
+      detail = all[id]
+    } else {
+      const res = await fetch(`${import.meta.env.BASE_URL}card-data/${id}.json`)
+      if (!res.ok) throw new Error(`Card detail ${id}: HTTP ${res.status}`)
+      detail = (await res.json()) as CardDetail
+    }
+    cache.set(id, detail)
+    pending.delete(id)
+    return detail
+  })()
+  request.catch(() => pending.delete(id))
+  pending.set(id, request)
+  return request
+}
+
+export async function loadFullCard(card: Card): Promise<FullCard> {
+  return { ...card, ...(await loadDetail(card.id)) }
 }

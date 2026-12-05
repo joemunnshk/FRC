@@ -99,25 +99,36 @@ const NO_CARD_LABEL: Record<CardStatus, string> = {
  * set line in full rather than clamped to two lines, what it sells for, and
  * whether the entry has an open question — then a way in.
  */
-/* The prose chunk, once it has arrived. The panel prefetches it the moment
-   it opens, so by the second card it is always here and the panel draws its
-   description, shop links and sources in the same frame as everything else. */
-let detailsCache: Record<string, CardDetailData> | null = null
-
+/* One card's prose, fetched on its own (see lib/cardDetails). The panel asks
+   for it the moment it opens, so it usually arrives before anyone reads that
+   far, and every card already opened is cached for the rest of the visit. */
 function usePeekDetail(id: string | undefined): CardDetailData | undefined {
-  const [, setLoaded] = useState(detailsCache !== null)
+  const [detail, setDetail] = useState<CardDetailData | undefined>(undefined)
   useEffect(() => {
-    if (detailsCache) return
+    if (!id) {
+      setDetail(undefined)
+      return
+    }
     let live = true
-    void import('../lib/cardDetails').then((m) => {
-      detailsCache = m.cardDetails
-      if (live) setLoaded(true)
+    void import('../lib/cardDetails').then(async (m) => {
+      const hit = m.cachedDetail(id)
+      if (hit) {
+        if (live) setDetail(hit)
+        return
+      }
+      if (live) setDetail(undefined)
+      try {
+        const d = await m.loadDetail(id)
+        if (live) setDetail(d)
+      } catch {
+        /* The panel still has everything from cards.json; only the prose is missing. */
+      }
     })
     return () => {
       live = false
     }
-  }, [])
-  return id && detailsCache ? detailsCache[id] : undefined
+  }, [id])
+  return detail
 }
 
 function PeekPanel({
@@ -603,8 +614,9 @@ function withoutDefaults(s: GallerySearch): GallerySearch {
    Asked for here it goes out with the other chunks. Nothing is fetched on
    an ordinary visit, which is the whole reason the prose is a separate
    file. */
-if (typeof window !== 'undefined' && /[?&]card=/.test(window.location.search)) {
-  void import('../lib/cardDetails')
+if (typeof window !== 'undefined') {
+  const linked = new URLSearchParams(window.location.search).get('card')
+  if (linked) void import('../lib/cardDetails').then((m) => m.loadDetail(linked).catch(() => {}))
 }
 
 /**
@@ -950,7 +962,7 @@ export function HomePage() {
     /* The entry this panel is summarising is the one most likely to be
        opened next, and its prose is a separate 130KB chunk. Fetching it now
        means the overlay has nothing to wait for later. */
-    void import('../lib/cardDetails')
+    void import('../lib/cardDetails').then((m) => m.loadDetail(peek.id).catch(() => {}))
     document.documentElement.classList.add('has-peek')
     const onKey = (e: KeyboardEvent) => {
       // The overlay is on top, so Escape belongs to it first.
@@ -990,9 +1002,12 @@ export function HomePage() {
       return
     }
     let live = true
-    import('../lib/cardDetails').then(({ fullCard }) => {
-      if (live) setOpenCard(fullCard(card))
-    })
+    import('../lib/cardDetails')
+      .then(({ loadFullCard }) => loadFullCard(card))
+      .then((full) => {
+        if (live) setOpenCard(full)
+      })
+      .catch(() => {})
     return () => {
       live = false
     }

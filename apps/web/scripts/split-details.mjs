@@ -1,0 +1,35 @@
+// Splits card-details.json into one small file per card.
+//
+// The card page used to import the whole of card-details.json: every
+// description, fun fact and source list in the collection, about 150KB
+// compressed, to draw one card. On a phone that was most of the page's
+// download. Each page now fetches public/card-data/<id>.json, a few KB.
+//
+// The method page only needs three counts from the details, so they are
+// written to src/data/detail-stats.json rather than shipping the file to it.
+//
+// Both outputs are generated, not edited: card-details.json stays the one
+// place the prose lives. Runs before every dev and build (see package.json).
+import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs'
+import { join, dirname } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+const details = JSON.parse(readFileSync(join(root, 'src/data/card-details.json'), 'utf8'))
+const out = join(root, 'public/card-data')
+
+rmSync(out, { recursive: true, force: true })
+mkdirSync(out, { recursive: true })
+for (const [id, d] of Object.entries(details)) {
+  if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Unsafe card id for a file name: ${id}`)
+  writeFileSync(join(out, `${id}.json`), JSON.stringify(d))
+}
+
+const all = Object.values(details)
+const stats = {
+  thin: all.filter((d) => /too (few|thin)/i.test(d.estimatedValue ?? '')).length,
+  certs: all.filter((d) => d.exampleCert).length,
+  certNumbers: all.filter((d) => d.exampleCert?.cert).length,
+}
+writeFileSync(join(root, 'src/data/detail-stats.json'), JSON.stringify(stats, null, 2) + '\n')
+console.log(`card-data: ${all.length} files; stats ${JSON.stringify(stats)}`)

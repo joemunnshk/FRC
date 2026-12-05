@@ -8,13 +8,11 @@ export const Route = createFileRoute('/cards/$cardId')({
     const card = cards.find((c) => c.id === params.cardId)
     if (!card) throw notFound()
     /* Imported here rather than at the top of the file, and that is the whole
-       point of it. A static import makes card-details.json a dependency of
-       this route's chunk, and Vite then preloads it from index.html — so the
-       home page fetched 130KB of descriptions and source lists it never
-       draws. Asked for at the moment a card is opened, it is fetched when it
-       is wanted and not before. */
-    const { fullCard } = await import('../lib/cardDetails')
-    return fullCard(card)
+       point of it: the module is small, and it fetches only this card's own
+       detail file (public/card-data/<id>.json), never the whole collection's
+       prose. */
+    const { loadFullCard } = await import('../lib/cardDetails')
+    return loadFullCard(card)
   },
   component: CardDetailPage,
 })
