@@ -9,6 +9,7 @@ import {
   buyQuery,
   isJapaneseIssue,
   EBAY_SEARCH,
+  EBAY_DISCLOSURE,
   MERCARI_SEARCH,
   pokemonList,
   dexArt,
@@ -273,9 +274,9 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                 <p className="buy-row">
                   <a
                     className="buy-link"
-                    href={EBAY_SEARCH(buyQuery(card))}
+                    href={EBAY_SEARCH(buyQuery(card), 'frc-card')}
                     target="_blank"
-                    rel="noreferrer nofollow"
+                    rel="sponsored noreferrer nofollow"
                   >
                     Search eBay
                   </a>
@@ -290,6 +291,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                     </a>
                   )}
                 </p>
+                <p className="buy-disclosure">{EBAY_DISCLOSURE}</p>
               </>
             )}
 

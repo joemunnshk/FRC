@@ -2411,6 +2411,14 @@ main:focus {
   color: var(--accent);
 }
 
+/* Affiliate disclosure under every eBay button (EPN terms). Small, but at
+   full muted contrast so it reads as information, not fine print. */
+.buy-disclosure {
+  margin: 0.5rem 0 0;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
 /* Phone page padding, last in the file on purpose.
 
    .method-page and .detail-page declare their padding further up, and a media

@@ -33,6 +33,7 @@ import {
   matchesSearch,
   buyQuery,
   EBAY_SEARCH,
+  EBAY_DISCLOSURE,
   MERCARI_SEARCH,
   isJapaneseIssue,
   hasOpenQuestion,
@@ -323,7 +324,7 @@ card.dex ? (
           <section className="peek-section">
             <h3 className="field-label">Find one</h3>
             <p className="buy-row">
-              <a className="buy-link" href={EBAY_SEARCH(buyQuery(card))} target="_blank" rel="noreferrer nofollow">
+              <a className="buy-link" href={EBAY_SEARCH(buyQuery(card), 'frc-peek')} target="_blank" rel="sponsored noreferrer nofollow">
                 Search eBay
               </a>
               {isJapaneseIssue(card) && (
@@ -332,6 +333,7 @@ card.dex ? (
                 </a>
               )}
             </p>
+            <p className="buy-disclosure">{EBAY_DISCLOSURE}</p>
           </section>
         )}
 

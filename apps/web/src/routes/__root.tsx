@@ -1,7 +1,7 @@
 import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
 import { LogoMark } from '../components/Logo'
-import { cards } from '../lib/cards'
+import { cards, EBAY_DISCLOSURE } from '../lib/cards'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LEGAL_READY } from '../lib/legal'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
@@ -229,6 +229,9 @@ function RootLayout() {
         {/* The one collection total. The toolbar used to print a second,
             different number under the same word. */}
         <span>{cards.length} cards in all</span>
+        {/* Affiliate disclosure (eBay Partner Network terms, FTC guidance).
+            Also printed under every eBay button. */}
+        <span>{EBAY_DISCLOSURE}</span>
       </footer>
     </>
   )

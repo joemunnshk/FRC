@@ -632,8 +632,20 @@ export function isJapaneseIssue(card: Card): boolean {
   )
 }
 
-export const EBAY_SEARCH = (q: string) =>
-  `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(q)}`
+/**
+ * eBay Partner Network search link. A search rather than a listing: listings
+ * end within days, and EPN pays on anything bought in the tracking window, not
+ * just the linked item. campid is the FRC campaign; customid tells the reports
+ * which page earned it (one per surface, so a link posted on X gets its own).
+ * The disclosure that has to sit with these links is EBAY_DISCLOSURE below.
+ */
+const EPN_CAMPAIGN_ID = '5339272604'
+export const EBAY_SEARCH = (q: string, customid = 'frc') =>
+  `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(q)}` +
+  `&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=${EPN_CAMPAIGN_ID}` +
+  `&customid=${encodeURIComponent(customid)}&toolid=10001&mkevt=1`
+
+export const EBAY_DISCLOSURE = 'We may earn a commission from eBay links.'
 
 export const MERCARI_SEARCH = (q: string) =>
   `https://jp.mercari.com/search?keyword=${encodeURIComponent(q)}`
