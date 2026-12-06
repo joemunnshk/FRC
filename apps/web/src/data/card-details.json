@@ -29585,5 +29585,89 @@
         "url": "https://api.tcgdex.net/v2/ja/sets/SV1S/010"
       }
     ]
+  },
+  "whismur-2003-t-promotional-cards": {
+    "description": "Whismur’s first card is Imakuni?'s Whismur, number 022/T in Japan’s T promo series, released in Japan in March 2003. It was a promo card, given out before Whismur reached a booster set or deck (Undone Seal, 16 January 2004). Bulbapedia’s release notes for the card give the date. Bulbapedia’s full list of Whismur cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "funFacts": [
+      "Bulbapedia lists 15 different Whismur cards in all, as of December 2026",
+      "A Generation III Pokémon from the Hoenn region, number 293 in the National Pokédex"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Bulbapedia — Whismur (TCG), every Whismur card",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Whismur_(TCG)"
+      },
+      {
+        "label": "Bulbapedia — T Promotional cards",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/T_Promotional_cards_(TCG)"
+      },
+      {
+        "label": "Bulbapedia — Imakuni?'s Whismur (T Promo 22), release information",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Imakuni%3F's_Whismur_(T_Promo_22)"
+      },
+      {
+        "label": "Yahoo! Auctions Japan — sold listing e1252067960 (photograph)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/e1252067960"
+      }
+    ]
+  },
+  "loudred-2003-t-promotional-cards": {
+    "description": "Loudred’s first card is Imakuni?'s Loudred, number 023/T in Japan’s T promo series, released in Japan in March 2003. It was a promo card, given out before Loudred reached a booster set or deck (Undone Seal, 16 January 2004). Bulbapedia’s release notes for the card give the date. Bulbapedia’s full list of Loudred cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "funFacts": [
+      "Bulbapedia lists 12 different Loudred cards in all, as of December 2026",
+      "A Generation III Pokémon from the Hoenn region, number 294 in the National Pokédex"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Bulbapedia — Loudred (TCG), every Loudred card",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Loudred_(TCG)"
+      },
+      {
+        "label": "Bulbapedia — T Promotional cards",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/T_Promotional_cards_(TCG)"
+      },
+      {
+        "label": "Bulbapedia — Imakuni?'s Loudred (T Promo 23), release information",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Imakuni%3F's_Loudred_(T_Promo_23)"
+      },
+      {
+        "label": "Yahoo! Auctions Japan — sold listing 1252047576 (photograph)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/1252047576"
+      }
+    ]
+  },
+  "exploud-2003-t-promotional-cards": {
+    "description": "Exploud’s first card is Imakuni?'s Exploud ex, number 024/T in Japan’s T promo series, released in Japan in March 2003. It was a promo card, given out before Exploud reached a booster set or deck (Undone Seal, 16 January 2004). Bulbapedia’s release notes for the card give the date. Bulbapedia’s full list of Exploud cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "funFacts": [
+      "Bulbapedia lists 12 different Exploud cards in all, as of December 2026",
+      "A Generation III Pokémon from the Hoenn region, number 295 in the National Pokédex"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Bulbapedia — Exploud (TCG), every Exploud card",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Exploud_(TCG)"
+      },
+      {
+        "label": "Bulbapedia — T Promotional cards",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/T_Promotional_cards_(TCG)"
+      },
+      {
+        "label": "Bulbapedia — Imakuni?'s Exploud ex (T Promo 24), release information",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Imakuni%3F's_Exploud_ex_(T_Promo_24)"
+      },
+      {
+        "label": "Yahoo! Auctions Japan — sold listing w1252058182 (photograph)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/w1252058182"
+      }
+    ]
   }
 }

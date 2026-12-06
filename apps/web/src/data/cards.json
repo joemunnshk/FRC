@@ -22868,5 +22868,62 @@
     ],
     "note": "",
     "released": "2023-01-20"
+  },
+  {
+    "id": "whismur-2003-t-promotional-cards",
+    "franchise": "Pokémon",
+    "character": "Whismur",
+    "year": 2003,
+    "setInfo": "Pokémon Card Game promo 022/T Imakuni?'s Whismur (Japan, March 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-whismur-2003.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The card is Imakuni?’s Whismur, a Whismur owned by the comedian Imakuni?, and it came as an insert in volume 21 of Pokémon Card Trainers magazine. The first card of plain Whismur came three months later: 030/ADV-P, given away at 7-Eleven’s Pokémon Fair from 25 June 2003.",
+    "released": "2003-03-01",
+    "noteKind": "info"
+  },
+  {
+    "id": "loudred-2003-t-promotional-cards",
+    "franchise": "Pokémon",
+    "character": "Loudred",
+    "year": 2003,
+    "setInfo": "Pokémon Card Game promo 023/T Imakuni?'s Loudred (Japan, March 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-loudred-2003.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The card is Imakuni?’s Loudred, a Loudred owned by the comedian Imakuni?, and it came as an insert in volume 21 of Pokémon Card Trainers magazine. The first card of plain Loudred is Undone Seal 063/083 (16 January 2004).",
+    "released": "2003-03-01",
+    "noteKind": "info"
+  },
+  {
+    "id": "exploud-2003-t-promotional-cards",
+    "franchise": "Pokémon",
+    "character": "Exploud",
+    "year": 2003,
+    "setInfo": "Pokémon Card Game promo 024/T Imakuni?'s Exploud ex (Japan, March 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-exploud-2003.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The card is Imakuni?’s Exploud ex, an Exploud owned by the comedian Imakuni?, and it came as an insert in volume 21 of Pokémon Card Trainers magazine. The first card of plain Exploud is Undone Seal 064/083 (16 January 2004).",
+    "released": "2003-03-01",
+    "noteKind": "info"
   }
 ]
