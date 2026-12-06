@@ -43,7 +43,9 @@ for (const r0 of picks) {
     if (rs.verdict === 'pick-stands') r = { ...r0, confidence: 'high', promoChecked: true };
     // Joe, 6 Dec 2026: a promo out the same day as the set or deck doesn't beat it; mention it in the note
     if (rs.verdict === 'same-day-promo' && !rs.unresolved.length) r = { ...r0, confidence: 'high', sameDayPromo: rs };
-    if (rs.verdict === 'promo-first' && !rs.unresolved.length && promoSet(rs.num)) r = { ...r0, confidence: 'high', scan: null, promoFirst: rs, pick: { card: rs.promo, jpset: promoSet(rs.num), jpnum: rs.num, date: rs.date, kind: 'promo', month: !!rs.month } };
+    // rs.jpset / rs.kind let a resolution name a set the promo table doesn't know: an unnumbered
+    // L-P contest card, or a small set such as the Journey Partners Collection Sheets (kind 'set').
+    if (rs.verdict === 'promo-first' && !rs.unresolved.length && (rs.jpset || promoSet(rs.num))) r = { ...r0, confidence: 'high', scan: null, promoFirst: rs, pick: { card: rs.promo, jpset: rs.jpset || promoSet(rs.num), jpnum: rs.num, date: rs.date, kind: rs.kind || 'promo', month: !!rs.month, approx: !!rs.approx } };
   }
   // Extension of Joe's same-day rule (Claude's call, 6 Dec 2026, flagged in POKEMON-PROCESS.md):
   // a booster set beats a deck released the same day; the deck card goes in the note
