@@ -304,3 +304,15 @@ undated promos and unnumbered DP ties in the review queue; Gen II research.
   number comes after promo cards released on or after the set card's day
   (promo numbers are given out in order). 3 of them were same-day promos.
   69 rows remain, all needing a real date for a promo.
+
+## 6 December 2026 (afternoon): Gen V complete
+
+**On the site:** all 156 Gen V Pokémon, 143 with photographs. 857 Pokémon named in all.
+
+- **Journey Partners Collection Sheets** (18 September 2010) count as cards (Joe's ruling). The "sheet" is only the holder; inside are three standard-size holo cards, 001–009/009. These are the first cards of Snivy, Tepig, Oshawott, Munna, Pidove, Blitzle, Sandile and Klink.
+- **Design-contest prize cards count** (Joe's ruling). Illusion's Zorua and Illusion's Zoroark (L-P, about 27 July 2010) are the first cards of Zorua and Zoroark.
+- **Beginning Set dates fixed.** `jp-set-dates.json` had Beginning Set + and Beginning Set Pikachu Version on 29 October 2010. Bulbapedia gives 5 August 2011 and 18 November 2011. That bad date made 22 Pokémon look like same-day ties. The standard Beginning Set print (NNN/037) is first for all 22.
+- **Jumbo cards aren't counted.** They are oversize, like postcards (Claude's call, flagged to Joe). This keeps the set or deck for Victini, Reshiram, Zekrom and Keldeo.
+- **Rolycoly and Hatenna:** the 29 February 2020 date in the resolutions was the date Gym events were cancelled, not a release date. Rebellion Crash (6 March 2020) is first for both.
+- **Pokémon Franchise First is the CoroCoro Pikachu again.** It had no `released` date, so the tie-break fell to the printed number (No.025 against Carddass #1). It now has 1996-09-10 (estimated).
+- **`apply.mjs` changes:** a resolution can now carry `jpset`, `jpsetlink`, `kind`, `approx` and `note`.
