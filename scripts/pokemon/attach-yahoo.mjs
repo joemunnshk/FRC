@@ -16,7 +16,7 @@ for (const [i, ci] of Object.entries(choice)) {
   if (!c || c.image || !cand) { console.log('skip', i, id); continue; }
   const slug = c.character.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   let file = `pk-${slug}-${c.year}.jpg`; if (used.has(file)) file = `pk-${c.id}.jpg`;
-  execFileSync('cp', [`${A}/ya-img/${id}--${ci}.jpg`, `.image-originals/${file}`]);
+  execFileSync('cp', [`${A}/ya-img/${id}--${process.env.PFX || ""}${ci}.jpg`, `.image-originals/${file}`]);
   c.image = file; c.noCardReason = ''; used.add(file);
   const d = details[id];
   d.description = d.description.replace(/ The picture is [^.]*\./, '') + ' The photograph is of a copy sold on Yahoo! Auctions Japan.';
