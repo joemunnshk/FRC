@@ -19,9 +19,11 @@ for (const c of cards.filter((x) => x.categories.includes('pokemon') && !x.image
   const t = fs.readFileSync(file, 'utf8');
   const items = [...t.matchAll(/href="https:\/\/auctions\.yahoo\.co\.jp\/jp\/auction\/(\w+)"[^>]*>(?:(?!<\/a>).)*?<img[^>]*src="([^"]+)" alt="([^"]*)"/gs)]
     .map((m) => ({ id: m[1], img: m[2].replace('https://auc-pctr.c.yimg.jp/i/', 'https://').replace(/\?.*$/, ''), title: m[3].replace(/&amp;/g, '&') }));
-  const ok = items.filter((i) => i.title.includes(name) && /カードダス/.test(i.title) && new RegExp(`(No\\.?|NO\\.?|№|#|\\b)0*${no}(?!\\d)`).test(i.title) && !BAD.test(i.title) && /赤|緑|1996|MONSTERS COLLECTION|第[12]弾|パート[12１２]|Part ?[12]/i.test(i.title));
-  out[c.id] = { name: c.character, ja: name, num: n3, setInfo: c.setInfo, cands: ok.slice(0, 2) };
-  for (const [i, cd] of ok.slice(0, 2).entries()) { const f = `${A}/ya-img/${c.id}--${i}.jpg`; if (!fs.existsSync(f)) try { execFileSync('curl', ['-sf', '-m', '40', '-A', 'Mozilla/5.0', '-o', f, cd.img]); } catch {} }
+  const base = items.filter((i) => i.title.includes(name) && /カードダス/.test(i.title) && new RegExp(`(No\\.?|NO\\.?|№|#|\\b)0*${no}(?!\\d)`).test(i.title) && !BAD.test(i.title));
+  const strict = base.filter((i) => /赤|緑|1996|MONSTERS COLLECTION|第[12]弾|パート[12１２]|Part ?[12]/i.test(i.title));
+  const ok = [...strict, ...base.filter((i) => !strict.includes(i))];
+  out[c.id] = { name: c.character, ja: name, num: n3, setInfo: c.setInfo, cands: ok.slice(0, 6) };
+  for (const [i, cd] of ok.slice(0, 6).entries()) { const f = `${A}/ya-img/${c.id}--${i}.jpg`; if (!fs.existsSync(f)) try { execFileSync('curl', ['-sf', '-m', '40', '-A', 'Mozilla/5.0', '-o', f, cd.img]); } catch {} }
 }
 fs.writeFileSync(`${A}/yahoo-carddass.json`, JSON.stringify(out, null, 1));
 console.log('with candidates', Object.values(out).filter((x) => x.cands.length).length, 'of', Object.keys(out).length);
