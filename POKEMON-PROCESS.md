@@ -261,3 +261,31 @@ Bulbapedia's card release notes, and settled 40 queued rows.
 - About 100 Gen III–IX rows in the review queue: undated promos and
   unnumbered DP ties.
 - Gen II research.
+
+## Overnight, 6–7 December 2026
+
+**799 Pokémon named; 682 with a picture** (was 512).
+
+| Gen | Named | Picture |
+|---|---|---|
+| I | 151 | 103 |
+| II | 2 | 2 |
+| III | 113 | 66 |
+| IV | 88 | 77 |
+| V | 108 | 106 |
+| VI | 59 | 59 |
+| VII | 69 | 67 |
+| VIII | 91 | 85 |
+| IX | 118 | 117 |
+
+- Gen III: 72 photographs of real copies from Yahoo! Auctions Japan sold
+  listings (`yahoo-photos.mjs`, chosen by eye, weak ones dropped).
+- Gen I: 98 Carddass photographs, same route (`yahoo-carddass.mjs`). Each was
+  checked by eye for the 1996 "MONSTERS COLLECTION" front of the right
+  Pokémon. The later "POCKET MONSTERS" FILE-design cards, lots, slabs too
+  small to read and photos where the card fills too little of the frame were
+  left out (18 dropped after processing). 48 Gen I entries still need a photo.
+
+**Still to do:** the other 48 Gen I and about 47 Gen III photos (Suruga-ya
+has clean scans but sits behind a Cloudflare check that only Joe can pass);
+undated promos and unnumbered DP ties in the review queue; Gen II research.

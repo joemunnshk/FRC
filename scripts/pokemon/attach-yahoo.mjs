@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 const A = '.audit/pokemon';
-const m = JSON.parse(fs.readFileSync(`${A}/yahoo-matches.json`, 'utf8'));
+const m = JSON.parse(fs.readFileSync(`${A}/${process.env.MATCHES || 'yahoo-matches.json'}`, 'utf8'));
 const choice = JSON.parse(process.argv[2]);
 const keys = Object.keys(m).filter((k) => m[k].cands.length);
 const CJ = 'apps/web/src/data/cards.json', DJ = 'apps/web/src/data/card-details.json';
