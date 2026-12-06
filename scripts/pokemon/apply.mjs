@@ -33,7 +33,16 @@ function fetchScan(file, url) {
     return true;
   } catch { return false; } finally { try { fs.unlinkSync(tmp); } catch {} }
 }
-for (const r of picks) {
+const resol = fs.existsSync(`${A}/promo-resolutions.json`) ? JSON.parse(fs.readFileSync(`${A}/promo-resolutions.json`, 'utf8')) : {};
+const SKIP = new Set([837, 856]); // promo events cancelled; date unclear
+const promoSet = (num) => ({ 'DP-P': 'DP-P Promotional cards', 'XY-P': 'XY-P Promotional cards', 'SM-P': 'SM-P Promotional cards', 'S-P': 'S-P Promotional cards', 'BW-P': 'BW-P Promotional cards', 'SV-P': 'SV-P Promotional cards', 'DPt-P': 'DPt-P Promotional cards' }[num.split('/')[1]]);
+for (const r0 of picks) {
+  const rs = resol[r0.no];
+  let r = r0;
+  if (rs && !SKIP.has(r0.no) && r0.confidence === 'check-promo') {
+    if (rs.verdict === 'pick-stands') r = { ...r0, confidence: 'high', promoChecked: true };
+    if (rs.verdict === 'promo-first' && promoSet(rs.num)) r = { ...r0, confidence: 'high', scan: null, promoFirst: rs, pick: { card: rs.promo, jpset: promoSet(rs.num), jpnum: rs.num, date: rs.date, kind: 'promo' } };
+  }
   if (!gens.includes(r.gen) || !['high', 'check-deck'].includes(r.confidence) || !r.pick) continue;
   if (onSite.has(fold(r.name))) continue;
   const p = r.pick, year = +p.date.slice(0, 4);
@@ -43,14 +52,16 @@ for (const r of picks) {
   ids.add(id);
   const isDeck = p.kind === 'deck' || p.kind === 'other';
   const deckName = /\b(deck|set|box|kit|pack)\b/i.test(p.jpset) ? p.jpset : `${p.jpset} deck`;
-  const setPhrase = isDeck ? `the ${deckName}` : `the ‘${p.jpset}’ set`;
+  const isPromo = p.kind === 'promo';
+  const setPhrase = isPromo ? `Japan’s ${p.jpset.replace(' Promotional cards', '')} promo series` : isDeck ? `the ${deckName}` : `the ‘${p.jpset}’ set`;
   const ja = r.scan?.nameJa ? ` ${r.scan.nameJa}` : '';
-  const setInfo = `Pokémon Card Game ${isDeck ? deckName : '‘' + p.jpset + '’'}${p.jpnum ? ' ' + p.jpnum : ''} ${name}${ja} (Japan, ${longDate(p.date)})`;
+  const setInfo = `Pokémon Card Game ${isPromo ? 'promo' : isDeck ? deckName : '‘' + p.jpset + '’'}${p.jpnum ? ' ' + p.jpnum : ''} ${name}${ja} (Japan, ${longDate(p.date)})`;
   const bpCard = bp.find((x) => x.no === r.no).cards.find((c) => c.label === p.card);
   const en = bpCard?.releases.find((x) => x.enset);
   let image = r.scan ? `pk-${slug(r.name)}-${year}.jpg` : '';
   if (image && !dry && !fetchScan(image, r.scan.url)) image = '';
   let desc = `${r.name}’s first card is ${name}${p.jpnum ? `, number ${p.jpnum} in` : ' from'} ${setPhrase}, released in Japan on ${longDate(p.date)}.`;
+  if (r.promoFirst) desc += ` It was a promo card, given out before ${r.name} reached a booster set or deck (${r0.pick.jpset}, ${longDate(r0.pick.date)}). Bulbapedia’s release notes for the card give the date.`;
   if (isDeck) desc += ' It was first printed in a ready-to-play deck rather than a booster pack.';
   if (en) desc += ` The same card came out in English in ${en.enset}${en.ennum ? ` (${en.ennum})` : ''}.`;
   desc += ` Bulbapedia’s full list of ${r.name} cards has nothing earlier, promos included.`;
@@ -68,6 +79,7 @@ for (const r of picks) {
     { label: `Bulbapedia — ${r.name} (TCG), every ${r.name} card`, url: wiki(`${r.name} (TCG)`) },
     { label: `Bulbapedia — ${p.jpsetlink || p.jpset}`, url: wiki(`${p.jpsetlink || p.jpset} (TCG)`) },
   ];
+  if (r.promoFirst) sources.push({ label: `Bulbapedia — ${r.promoFirst.promo}, release information`, url: wiki(r.promoFirst.promo) });
   if (r.scan) sources.push({ label: 'TCGdex — card data and scan', url: `https://api.tcgdex.net/v2/ja/sets/${r.scan.set}/${r.scan.localId}` });
   const card = {
     id, franchise: 'Pokémon', character: r.name, year, setInfo, rawPriceUsd: '—', priceBasis: 'none', image,
