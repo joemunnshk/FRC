@@ -231,3 +231,33 @@ eBay, PSA scans). Then pull PSA population for everything named.
 **Claude's call, extending decision 4 (Joe can overrule):** when a booster set
 and a deck share a release day, the booster set card counts and the note names
 the deck card (51 entries, mostly 2003 ADV launch-day starter decks).
+
+## Status, end of 6 December 2026
+
+**799 of 1,025 Pokémon have a first card named; 512 have a picture.**
+
+| Gen | Named | Picture | Total |
+|---|---|---|---|
+| I | 151 | 5 | 151 |
+| II | 2 | 2 | 100 |
+| III | 113 | 1 | 135 |
+| IV | 88 | 75 | 107 |
+| V | 108 | 105 | 156 |
+| VI | 59 | 58 | 72 |
+| VII | 69 | 67 | 88 |
+| VIII | 91 | 82 | 96 |
+| IX | 118 | 117 | 120 |
+
+Pictures come from the Pokémon Card Game's own database (pokemon-card.com,
+2006 onward): `official-scans.mjs` matches on the card number, and
+`official-dp.mjs` matches unnumbered DP-era cards on name and set code. TCGdex
+scans cover the rest from 2016 on. `resolve-promos.mjs` dates promos from
+Bulbapedia's card release notes, and settled 40 queued rows.
+
+**Still to do:**
+- Gen III pictures (2003–05): no database has Japanese scans for that era, so
+  these need sold listings (Suruga-ya, Yahoo, eBay).
+- Gen I pictures: the Carddass cards.
+- About 100 Gen III–IX rows in the review queue: undated promos and
+  unnumbered DP ties.
+- Gen II research.
