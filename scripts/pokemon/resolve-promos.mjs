@@ -8,6 +8,10 @@ const picks = JSON.parse(fs.readFileSync(`${A}/picks.json`, 'utf8'));
 const M = { January:1, February:2, March:3, April:4, May:5, June:6, July:7, August:8, September:9, October:10, November:11, December:12 };
 const pad = (n) => String(n).padStart(2, '0');
 const datesIn = (s) => [...s.matchAll(/(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?!\d),?\s+(\d{4})/g)].map((m) => `${m[3]}-${pad(M[m[1]])}-${pad(m[2])}`);
+const ranges = (s) => [...s.matchAll(/(January|February|March|April|May|June|July|August|September|October|November|December)(?:\s+(\d{1,2})(?!\d))?,?\s+(\d{4})/g)].map((m) => {
+  const ym = `${m[3]}-${pad(M[m[1]])}`;
+  return m[2] ? { lo: `${ym}-${pad(m[2])}`, hi: `${ym}-${pad(m[2])}` } : { lo: `${ym}-01`, hi: `${ym}-31`, month: true };
+});
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const rows = picks.filter((r) => r.gen !== 'I' && r.gen !== 'II' && r.confidence === 'check-promo' && r.pick);
 const items = [];
@@ -40,7 +44,8 @@ for (const r of rows) {
   for (const it of mine) {
     const t = fs.readFileSync(`${C}/${encodeURIComponent(it.label)}.txt`, 'utf8');
     const ri = t.split(/==\s*Release information\s*==/)[1]?.split(/\n==[^=]/)[0] || '';
-    if (!ri || !it.num) { unresolved.push(it.label + ' ' + (it.num || '')); continue; }
+    if (!ri) { unresolved.push(it.label + ' ' + (it.num || '')); continue; }
+    it.num = it.num || '\u0000';
     const plain = ri.replace(/\{\{[^{}|]*\|[^{}|]*\|([^{}]*)\}\}/g, '$1').replace(/\{\{[^{}|]*\|([^{}]*)\}\}/g, '$1').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/''+/g, '');
     // the paragraph that names this promo number; its earliest full date is when the card first came out
     const setName = it.rest.replace(/\s+\S+\/\S+.*$/, '').replace(/\s*\(.*$/, '').trim();
@@ -48,7 +53,16 @@ for (const r of rows) {
     let sentences = paras.filter((s) => s.includes(it.num));
     if (!sentences.flatMap(datesIn).length) sentences = paras.flatMap((p) => p.split(/(?<=\.)\s+/)).filter((s) => s.includes(it.num) || (setName && s.includes(setName)) || /^In Japan/.test(s));
     const ds = sentences.flatMap(datesIn).sort();
-    if (!ds.length) { unresolved.push(it.label + ' ' + it.num); continue; }
+    if (!ds.length) {
+      // month-only: settle only when the whole month is clearly before or after the candidate's day
+      const rg = sentences.flatMap(ranges).filter((x) => x.month).sort((a, b) => a.lo.localeCompare(b.lo));
+      if (rg.length && rg[0].lo > r.pick.date) continue; // later: fine
+      if (rg.length && rg[0].hi < r.pick.date) {
+        if (!earliest || rg[0].lo < earliest.date) earliest = { date: rg[0].lo, month: true, promo: it.label, num: it.num, evidence: sentences.find((s) => ranges(s).some((x) => x.lo === rg[0].lo)).slice(0, 400) };
+        continue;
+      }
+      unresolved.push(it.label + ' ' + it.num); continue;
+    }
     if (!earliest || ds[0] < earliest.date) earliest = { date: ds[0], promo: it.label, num: it.num, evidence: sentences.find((s) => datesIn(s).includes(ds[0])).slice(0, 400) };
   }
   const day = r.pick.date;

@@ -15,7 +15,11 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (FRC research)' };
 async function get(url, file) {
   if (fs.existsSync(file)) return fs.readFileSync(file, 'utf8');
   await sleep(250);
-  const t = await (await fetch(url, { headers: UA })).text();
+  let t;
+  for (let a = 0; ; a++) {
+    try { t = await (await fetch(url, { headers: UA })).text(); break; }
+    catch (e) { if (a >= 4) throw e; await sleep(5000 * (a + 1)); }
+  }
   fs.writeFileSync(file, t); return t;
 }
 const targets = cards.filter((c) => c.categories.includes('pokemon') && !c.image && c.year >= 2006 && c.released);
