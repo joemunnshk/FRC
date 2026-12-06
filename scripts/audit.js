@@ -188,6 +188,7 @@ for (const c of cards) {
   const NAMES_A_CARD = [
     /#\s?[A-Za-z]{0,3}\d/,                   // #12, #P1, #BO-01
     /\b\d{1,3}\/\d{2,4}\b/,                  // 034/298
+    /\b\d{3}\/[A-Za-z]{1,4}(?:-P)?\b/,         // promo numbers: 030/S-P, 053/XY-P, 019/PLAY
     /\b\d+ of \d+\b/i,                      // 1 of 12
     /\bN(?:o|°)\.?\s?\d/i,                  // No. 5533, N° 60
     /\b[A-Z]{1,4}\d{2,3}(?:-\d+)?\b/,       // OP01-003, WTR041, 1R89, GD01-001
