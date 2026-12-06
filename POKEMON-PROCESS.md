@@ -292,7 +292,7 @@ undated promos and unnumbered DP ties in the review queue; Gen II research.
 
 ## 7 December 2026
 
-**818 named; 742 with a picture.**
+**818 named; 745 with a picture.**
 
 - 26 more Gen I Carddass photos, and 46 Carddass photos cropped so the card fills
   the tile (a light card on a darker surface is found automatically; each crop
