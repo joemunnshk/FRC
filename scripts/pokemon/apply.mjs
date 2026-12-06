@@ -45,6 +45,10 @@ for (const r0 of picks) {
     if (rs.verdict === 'same-day-promo' && !rs.unresolved.length) r = { ...r0, confidence: 'high', sameDayPromo: rs };
     if (rs.verdict === 'promo-first' && promoSet(rs.num)) r = { ...r0, confidence: 'high', scan: null, promoFirst: rs, pick: { card: rs.promo, jpset: promoSet(rs.num), jpnum: rs.num, date: rs.date, kind: 'promo' } };
   }
+  // Extension of Joe's same-day rule (Claude's call, 6 Dec 2026, flagged in POKEMON-PROCESS.md):
+  // a booster set beats a deck released the same day; the deck card goes in the note
+  if (r.confidence === 'check-tie' && r.pick && ['main', 'sub'].includes(r.pick.kind) && !r.maybeEarlier.length
+      && r.reasons.every((x) => x.startsWith('same-day deck and set'))) r = { ...r, confidence: 'high', sameDayDeck: true };
   if (!gens.includes(r.gen) || !['high', 'check-deck'].includes(r.confidence) || !r.pick) continue;
   if (onSite.has(fold(r.name))) continue;
   const p = r.pick, year = +p.date.slice(0, 4);
@@ -70,6 +74,7 @@ for (const r0 of picks) {
   if (image) desc += ' The picture is TCGdex’s scan of the card, not a photograph of a copy.';
   const twin = r.reasons.find((x) => x.startsWith('twin sets'));
   let note = twin && r.sameDay.length ? `Also printed the same day as ${r.sameDay.slice(0, 2).join('; ')}. The site counts the lowest-numbered card.` : '';
+  if (r.sameDayDeck) note = `${r.sameDay.slice(0, 2).join('; ')} came out in a deck the same day. When a booster set and a deck share a release day, the site counts the set card.`;
   if (r.sameDayPromo) note = `A promo, ${cardName(r.sameDayPromo.promo)} ${r.sameDayPromo.num}, came out the same day, ${longDate(r.sameDayPromo.date)}. When a promo and a set or deck card share a release day, the site counts the set or deck card.` + (note ? ' ' + note : '');
   const funFacts = [];
   if (r.scan?.illustrator) funFacts.push(`Illustrated by ${r.scan.illustrator}`);

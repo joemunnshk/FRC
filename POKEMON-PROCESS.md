@@ -227,3 +227,7 @@ eBay, PSA scans). Then pull PSA population for everything named.
 
 4. **A promo out the same day as a set or deck doesn't beat it.** The set or
    deck card counts and the note mentions the promo (22 entries so far).
+
+**Claude's call, extending decision 4 (Joe can overrule):** when a booster set
+and a deck share a release day, the booster set card counts and the note names
+the deck card (51 entries, mostly 2003 ADV launch-day starter decks).
