@@ -2641,8 +2641,11 @@ main:focus {
      over the thing it describes reads better when the thing is still faintly
      there — it is why the grid behind stays live at all. The solid fallback
      is first for anything that cannot blur. */
+  /* Opaque. It used to be 82% with a blur, back when the page narrowed to
+     make room; now the grid runs underneath (see the has-peek rule further
+     down), and card art showed through behind the panel's text, so the copy
+     looked as if it spilled into the grid. The blur stays for the edge. */
   background: var(--bg-surface);
-  background: color-mix(in srgb, var(--bg-surface) 82%, transparent);
   /* One filter function, deliberately. The CSS minifier joins a list of
      them without the space between — blur(26px)saturate(150%) — which is
      unparseable, so the browser drops the whole declaration and there is no
