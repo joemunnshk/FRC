@@ -35,7 +35,7 @@ function fetchScan(file, url) {
 }
 const resol = fs.existsSync(`${A}/promo-resolutions.json`) ? JSON.parse(fs.readFileSync(`${A}/promo-resolutions.json`, 'utf8')) : {};
 const SKIP = new Set([]); // 837 Rolycoly and 856 Hatenna resolved 6 Dec 2026: Gym Promo Pack 2 came after Rebellion Crash
-const HOLD = new Set([175, 239, 182, 163, 214, 167, 234, 195, 161, 212, 235, 218, 196, 237, 204, 238]);
+const HOLD = new Set([175, 239, 182]);
 const promoSet = (num) => ({ 'DP-P': 'DP-P Promotional cards', 'XY-P': 'XY-P Promotional cards', 'SM-P': 'SM-P Promotional cards', 'S-P': 'S-P Promotional cards', 'BW-P': 'BW-P Promotional cards', 'SV-P': 'SV-P Promotional cards', 'DPt-P': 'DPt-P Promotional cards', 'T': 'T Promotional cards' }[num.split('/')[1]]);
 for (const r0 of picks) {
   const rs = resol[r0.no];
