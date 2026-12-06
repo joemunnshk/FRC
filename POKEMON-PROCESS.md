@@ -194,3 +194,31 @@ Ways to make the review queue faster still, outside Claude:
 - **Prices:** PriceCharting sells API access that covers Japanese sets. It
   would price every card that has sales in one run, instead of searching
   eBay card by card.
+
+## Status after the fast route (6 December 2026)
+
+Done in one session, all scripted in `scripts/pokemon/`:
+
+1. `bulbapedia-fetch.mjs`: every Pokémon's full card list from Bulbapedia
+   (1,025 pages, 14,418 cards, 20 batched requests).
+2. `jp-set-dates.mjs` and `bp-set-fetch.mjs`: a release date for 514 of the 526
+   Japanese sets and decks those cards appear in.
+3. `promo-dates.mjs`: a date for each promo card from Bulbapedia's promo set
+   pages. Where a promo has no date, its number places it between dated neighbours.
+4. `pick.mjs`: the earliest Japanese card per Pokémon, with a confidence flag.
+   TCGdex never disagreed where it had the set.
+5. `apply.mjs`: loads accepted rows into the site.
+
+**On the site:** 543 Pokémon from Gen III–IX now name their first card, with
+date and sources. 110 of them (Sun & Moon onward) have TCGdex's scan as the
+photo. TCGdex has no scans for Japanese sets before 2016, so the other 433 are
+names only. Those pages stay out of Google until they get a picture.
+
+**Review queue** (Google Sheet "FRC Pokémon review queue"), 331 rows:
+- 189 where a promo may have come first
+- 83 same-day ties (a starter deck and a booster set on one day, or an
+  unnumbered DP-era set with two cards of the Pokémon)
+- 100 Gen 2, by hand as planned (59 of them look clean on paper)
+
+**Next:** work the queue. Find photos for the 433 pre-2016 cards (Suruga-ya,
+eBay, PSA scans). Then pull PSA population for everything named.
