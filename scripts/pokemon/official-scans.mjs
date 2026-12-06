@@ -32,8 +32,10 @@ for (const f of fs.readdirSync(C).filter((f) => f.startsWith('d-'))) {
 }
 for (const c of targets) {
   const d = dex.find((x) => fold(x.name) === fold(c.character));
-  const p = picks.find((x) => x.no === d.no)?.pick;
-  if (!p?.jpnum || !/^\d+\/\d+$/.test(p.jpnum.replace(/\s/g, ''))) continue;
+  // the number the site entry actually names (may differ from picks.json after review)
+  const want0 = (c.setInfo.match(/\b(\d{3}\/[A-Za-z0-9-]+)\b/) || [])[1];
+  if (!want0) continue;
+  const p = { jpnum: want0 };
   const name = ja[d.no]; if (!name) continue;
   const results = [];
   for (let page = 1; page < 6; page++) {
@@ -42,12 +44,12 @@ for (const c of targets) {
     results.push(...(j.cardList || []));
     if (page >= (j.maxPage || 1)) break;
   }
-  const want = p.jpnum.replace(/\s/g, '');
+  const want = p.jpnum;
   let hit = null;
   const total = want.split('/')[1];
   for (const r of results) {
     const ft = folderTotal[folderOf(r.cardThumbFile)];
-    if (ft && ft !== total) continue;
+    if (ft && ft !== total && !/[A-Za-z]/.test(total)) continue;
     const h = await get(`https://www.pokemon-card.com/card-search/details.php/card/${r.cardID}/regu/all`, `${C}/d-${r.cardID}.html`);
     const title = (h.match(/<h1 class="Heading1[^"]*">([^<]*)<\/h1>/) || [])[1] || '';
     const sub = ((h.match(/<div class="subtext[^"]*">([\s\S]*?)<\/div>/) || [])[1] || '').replace(/&nbsp;/g, '').replace(/<[^>]+>/g, '').replace(/\s/g, '');
@@ -55,7 +57,7 @@ for (const c of targets) {
     if (sub.includes('/')) folderTotal[folderOf(r.cardThumbFile)] = sub.split('/')[1];
     if (sub === want && title.includes(name)) { hit = { cardID: r.cardID, title, mark, num: sub, img: `https://www.pokemon-card.com${r.cardThumbFile}` }; break; }
   }
-  out[c.id] = { no: d.no, name: c.character, ja: name, want, set: p.jpset, hit, searched: results.length };
+  out[c.id] = { no: d.no, name: c.character, ja: name, want, hit, searched: results.length };
   if (++n % 20 === 0) { console.log(n, 'of', targets.length, 'hits', Object.values(out).filter((x) => x.hit).length); fs.writeFileSync(`${A}/official-matches.json`, JSON.stringify(out, null, 1)); }
 }
 fs.writeFileSync(`${A}/official-matches.json`, JSON.stringify(out, null, 1));

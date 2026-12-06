@@ -74,7 +74,8 @@ for (const r0 of picks) {
   if (image) desc += ' The picture is TCGdex’s scan of the card, not a photograph of a copy.';
   const twin = r.reasons.find((x) => x.startsWith('twin sets'));
   let note = twin && r.sameDay.length ? `Also printed the same day as ${r.sameDay.slice(0, 2).join('; ')}. The site counts the lowest-numbered card.` : '';
-  if (r.sameDayDeck) note = `${r.sameDay.slice(0, 2).join('; ')} came out in a deck the same day. When a booster set and a deck share a release day, the site counts the set card.`;
+  const sd = (r.sameDay[0] || '').match(/— (.+?) (\S+\/\S+)$/);
+  if (r.sameDayDeck) note = `Another ${r.name} card${sd ? `, ${sd[2]} in the ${sd[1]},` : ' in a deck'} came out the same day. When a booster set and a deck share a release day, the site counts the set card.`;
   if (r.sameDayPromo) note = `A promo, ${cardName(r.sameDayPromo.promo)} ${r.sameDayPromo.num}, came out the same day, ${longDate(r.sameDayPromo.date)}. When a promo and a set or deck card share a release day, the site counts the set or deck card.` + (note ? ' ' + note : '');
   const funFacts = [];
   if (r.scan?.illustrator) funFacts.push(`Illustrated by ${r.scan.illustrator}`);
