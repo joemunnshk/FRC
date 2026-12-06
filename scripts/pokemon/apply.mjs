@@ -51,6 +51,21 @@ for (const r0 of picks) {
   // a booster set beats a deck released the same day; the deck card goes in the note
   if (r.confidence === 'check-tie' && r.pick && ['main', 'sub'].includes(r.pick.kind) && !r.maybeEarlier.length
       && r.reasons.every((x) => x.startsWith('same-day deck and set'))) r = { ...r, confidence: 'high', sameDayDeck: true };
+  // The 'tie' with Beginning Set + and Beginning Set Pikachu Version was a bad date: Bulbapedia's
+  // Beginning Set page gives 29 Oct 2010 for the standard set, 5 Aug 2011 for Plus and 18 Nov 2011
+  // for the Pikachu version (fixed in jp-set-dates.json, 6 Dec 2026). The standard Beginning Set print
+  // is first; no tie, no note.
+  const LATER_BEGINNING = /— Beginning Set (\+|Pikachu Version) /;
+  if (r.confidence === 'check-tie' && r.pick && !r.maybeEarlier.length && r.sameDay.length
+      && r.reasons.every((x) => x.startsWith('same-day deck and set'))
+      && r.sameDay.every((x) => x.startsWith(r.pick.card + ' — '))) {
+    const all = [`${r.pick.card} — ${r.pick.jpset} ${r.pick.jpnum}`, ...r.sameDay];
+    const std = all.filter((x) => !LATER_BEGINNING.test(x) && / — Beginning Set \d{3}\/037$/.test(x));
+    if (std.length === 1 && all.length - 1 === all.filter((x) => LATER_BEGINNING.test(x)).length) {
+      const jpnum = std[0].match(/(\d{3}\/037)$/)[1];
+      r = { ...r, confidence: 'high', sameDay: [], pick: { ...r.pick, jpset: 'Beginning Set', jpnum, date: '2010-10-29', kind: 'deck' } };
+    }
+  }
   if (!gens.includes(r.gen) || !['high', 'check-deck'].includes(r.confidence) || !r.pick) continue;
   if (onSite.has(fold(r.name))) continue;
   const p = r.pick, year = +p.date.slice(0, 4);
