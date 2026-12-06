@@ -289,3 +289,18 @@ Bulbapedia's card release notes, and settled 40 queued rows.
 **Still to do:** the other 48 Gen I and about 47 Gen III photos (Suruga-ya
 has clean scans but sits behind a Cloudflare check that only Joe can pass);
 undated promos and unnumbered DP ties in the review queue; Gen II research.
+
+## 7 December 2026
+
+**818 named; 742 with a picture.**
+
+- 26 more Gen I Carddass photos, and 46 Carddass photos cropped so the card fills
+  the tile (a light card on a darker surface is found automatically; each crop
+  checked by eye). Gen I: 129 of 151 with a photo.
+- 10 more Gen III photos from a wider Yahoo! Auctions search.
+- 20 official card images for 2010–2019 starter-set, booster and promo cards that
+  the first matcher missed (`official-direct.mjs` opens every search result).
+- 19 review-queue rows settled: a possible earlier promo is ruled out when its
+  number comes after promo cards released on or after the set card's day
+  (promo numbers are given out in order). 3 of them were same-day promos.
+  69 rows remain, all needing a real date for a promo.
