@@ -1,0 +1,88 @@
+// Load accepted picks into cards.json + card-details.json, and download TCGdex scans.
+//   node scripts/pokemon/apply.mjs --gens III,IV [--dry]
+// Accepts confidence high and check-deck. Never touches a Pokémon already on the site.
+import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
+const A = '.audit/pokemon';
+const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
+const gens = (arg('--gens') || '').split(',').filter(Boolean);
+const dry = process.argv.includes('--dry');
+const picks = JSON.parse(fs.readFileSync(`${A}/picks.json`, 'utf8'));
+const bp = JSON.parse(fs.readFileSync(`${A}/bp-cards.json`, 'utf8'));
+const dexList = JSON.parse(fs.readFileSync('apps/web/src/data/pokedex.json', 'utf8'));
+const CJ = 'apps/web/src/data/cards.json', DJ = 'apps/web/src/data/card-details.json';
+const cards = JSON.parse(fs.readFileSync(CJ, 'utf8'));
+const details = JSON.parse(fs.readFileSync(DJ, 'utf8'));
+const fold = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const slug = (t) => fold(t).replace(/♀/g, '-f').replace(/♂/g, '-m').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const onSite = new Set(cards.filter((c) => c.categories.includes('pokemon')).map((c) => fold(c.character)));
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const longDate = (iso) => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
+const wiki = (t) => `https://bulbapedia.bulbagarden.net/wiki/${encodeURIComponent(t.replace(/ /g, '_')).replace(/%2F/g, '/')}`;
+const cardName = (label) => label.replace(/\s*\([^)]*\)\s*$/, '').trim();
+const ids = new Set(cards.map((c) => c.id));
+const added = [], imgs = [];
+fs.mkdirSync('.image-originals', { recursive: true });
+function fetchScan(file, url) {
+  const out = `.image-originals/${file}`;
+  if (fs.existsSync(out)) return true;
+  const tmp = `${process.env.TMPDIR || '/tmp'}/frc-${file}.webp`;
+  try {
+    execFileSync('curl', ['-sf', '-m', '60', '-o', tmp, url]);
+    execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '92', tmp, '--out', out], { stdio: 'ignore' });
+    return true;
+  } catch { return false; } finally { try { fs.unlinkSync(tmp); } catch {} }
+}
+for (const r of picks) {
+  if (!gens.includes(r.gen) || !['high', 'check-deck'].includes(r.confidence) || !r.pick) continue;
+  if (onSite.has(fold(r.name))) continue;
+  const p = r.pick, year = +p.date.slice(0, 4);
+  const name = cardName(p.card);
+  let id = `${slug(r.name)}-${year}-${slug(p.jpset).split('-').slice(0, 4).join('-')}`;
+  while (ids.has(id)) id += '-x';
+  ids.add(id);
+  const isDeck = p.kind === 'deck' || p.kind === 'other';
+  const deckName = /\b(deck|set|box|kit|pack)\b/i.test(p.jpset) ? p.jpset : `${p.jpset} deck`;
+  const setPhrase = isDeck ? `the ${deckName}` : `the ‘${p.jpset}’ set`;
+  const ja = r.scan?.nameJa ? ` ${r.scan.nameJa}` : '';
+  const setInfo = `Pokémon Card Game ${isDeck ? deckName : '‘' + p.jpset + '’'}${p.jpnum ? ' ' + p.jpnum : ''} ${name}${ja} (Japan, ${longDate(p.date)})`;
+  const bpCard = bp.find((x) => x.no === r.no).cards.find((c) => c.label === p.card);
+  const en = bpCard?.releases.find((x) => x.enset);
+  let image = r.scan ? `pk-${slug(r.name)}-${year}.jpg` : '';
+  if (image && !dry && !fetchScan(image, r.scan.url)) image = '';
+  let desc = `${r.name}’s first card is ${name}${p.jpnum ? `, number ${p.jpnum} in` : ' from'} ${setPhrase}, released in Japan on ${longDate(p.date)}.`;
+  if (isDeck) desc += ' It was first printed in a ready-to-play deck rather than a booster pack.';
+  if (en) desc += ` The same card came out in English in ${en.enset}${en.ennum ? ` (${en.ennum})` : ''}.`;
+  desc += ` Bulbapedia’s full list of ${r.name} cards has nothing earlier, promos included.`;
+  if (image) desc += ' The picture is TCGdex’s scan of the card, not a photograph of a copy.';
+  const twin = r.reasons.find((x) => x.startsWith('twin sets'));
+  const note = twin && r.sameDay.length ? `Also printed the same day as ${r.sameDay.slice(0, 2).join('; ')}. The site counts the lowest-numbered card.` : '';
+  const funFacts = [];
+  if (r.scan?.illustrator) funFacts.push(`Illustrated by ${r.scan.illustrator}`);
+  const nCards = bp.find((x) => x.no === r.no).cards.length;
+  if (nCards > 1) funFacts.push(`Bulbapedia lists ${nCards} different ${r.name} cards in all, as of December 2026`);
+  const dx = dexList.find((x) => x.no === r.no);
+  funFacts.push(`A Generation ${dx.gen} Pokémon from the ${dx.region} region, number ${String(r.no).padStart(3, '0')} in the National Pokédex`);
+  if (p.jprarity && funFacts.length < 3) funFacts.push(`Printed at ${p.jprarity} rarity in Japan`);
+  const sources = [
+    { label: `Bulbapedia — ${r.name} (TCG), every ${r.name} card`, url: wiki(`${r.name} (TCG)`) },
+    { label: `Bulbapedia — ${p.jpsetlink || p.jpset}`, url: wiki(`${p.jpsetlink || p.jpset} (TCG)`) },
+  ];
+  if (r.scan) sources.push({ label: 'TCGdex — card data and scan', url: `https://api.tcgdex.net/v2/ja/sets/${r.scan.set}/${r.scan.localId}` });
+  const card = {
+    id, franchise: 'Pokémon', character: r.name, year, setInfo, rawPriceUsd: '—', priceBasis: 'none', image,
+    noCardReason: image ? '' : 'A card exists; this entry has no photograph yet.',
+    mediaRank: null, revenueBillions: null, categories: ['pokemon'], note, ...(note ? { noteKind: 'info' } : {}), released: p.date,
+  };
+  cards.push(card);
+  details[id] = { description: desc, funFacts, estimatedValue: 'No sold data has been gathered for this card yet.', gradedPrices: [], exampleCert: null, sources };
+  added.push(`${r.no} ${r.name} → ${setInfo}`);
+  if (image) imgs.push(image);
+}
+console.log('adding', added.length, 'images', imgs.length);
+console.log(added.slice(0, 8).join('\n'));
+if (dry) process.exit(0);
+fs.writeFileSync(`${A}/apply-images.txt`, imgs.join('\n') + '\n');
+fs.writeFileSync(CJ, JSON.stringify(cards, null, 2) + '\n');
+fs.writeFileSync(DJ, JSON.stringify(details, null, 2) + '\n');
+console.log('written');
