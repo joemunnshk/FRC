@@ -14,13 +14,22 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const UA = { 'User-Agent': 'Mozilla/5.0 (FRC research)' };
 async function get(url, file) {
   if (fs.existsSync(file)) return fs.readFileSync(file, 'utf8');
-  await sleep(400);
+  await sleep(250);
   const t = await (await fetch(url, { headers: UA })).text();
   fs.writeFileSync(file, t); return t;
 }
 const targets = cards.filter((c) => c.categories.includes('pokemon') && !c.image && c.year >= 2006 && c.released);
 const out = {};
 let n = 0;
+// set folder -> card total ("037"), learnt from detail pages already cached
+const folderTotal = {};
+const folderOf = (thumb) => thumb.split('/')[5];
+for (const f of fs.readdirSync(C).filter((f) => f.startsWith('d-'))) {
+  const h = fs.readFileSync(`${C}/${f}`, 'utf8');
+  const sub = ((h.match(/<div class="subtext[^"]*">([\s\S]*?)<\/div>/) || [])[1] || '').replace(/&nbsp;/g, '').replace(/<[^>]+>/g, '').replace(/\s/g, '');
+  const img = (h.match(/card_images\/large\/([^/]+)\//) || [])[1];
+  if (img && sub.includes('/')) folderTotal[img] = sub.split('/')[1];
+}
 for (const c of targets) {
   const d = dex.find((x) => fold(x.name) === fold(c.character));
   const p = picks.find((x) => x.no === d.no)?.pick;
@@ -35,11 +44,15 @@ for (const c of targets) {
   }
   const want = p.jpnum.replace(/\s/g, '');
   let hit = null;
+  const total = want.split('/')[1];
   for (const r of results) {
+    const ft = folderTotal[folderOf(r.cardThumbFile)];
+    if (ft && ft !== total) continue;
     const h = await get(`https://www.pokemon-card.com/card-search/details.php/card/${r.cardID}/regu/all`, `${C}/d-${r.cardID}.html`);
     const title = (h.match(/<h1 class="Heading1[^"]*">([^<]*)<\/h1>/) || [])[1] || '';
     const sub = ((h.match(/<div class="subtext[^"]*">([\s\S]*?)<\/div>/) || [])[1] || '').replace(/&nbsp;/g, '').replace(/<[^>]+>/g, '').replace(/\s/g, '');
     const mark = (h.match(/regulation_logo_\d+\/([^.]+)\./) || [])[1] || '';
+    if (sub.includes('/')) folderTotal[folderOf(r.cardThumbFile)] = sub.split('/')[1];
     if (sub === want && title.includes(name)) { hit = { cardID: r.cardID, title, mark, num: sub, img: `https://www.pokemon-card.com${r.cardThumbFile}` }; break; }
   }
   out[c.id] = { no: d.no, name: c.character, ja: name, want, set: p.jpset, hit, searched: results.length };

@@ -222,3 +222,8 @@ names only. Those pages stay out of Google until they get a picture.
 
 **Next:** work the queue. Find photos for the 433 pre-2016 cards (Suruga-ya,
 eBay, PSA scans). Then pull PSA population for everything named.
+
+## Joe's decision (6 December 2026)
+
+4. **A promo out the same day as a set or deck doesn't beat it.** The set or
+   deck card counts and the note mentions the promo (22 entries so far).

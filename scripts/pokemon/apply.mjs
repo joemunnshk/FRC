@@ -41,6 +41,8 @@ for (const r0 of picks) {
   let r = r0;
   if (rs && !SKIP.has(r0.no) && r0.confidence === 'check-promo') {
     if (rs.verdict === 'pick-stands') r = { ...r0, confidence: 'high', promoChecked: true };
+    // Joe, 6 Dec 2026: a promo out the same day as the set or deck doesn't beat it; mention it in the note
+    if (rs.verdict === 'same-day-promo' && !rs.unresolved.length) r = { ...r0, confidence: 'high', sameDayPromo: rs };
     if (rs.verdict === 'promo-first' && promoSet(rs.num)) r = { ...r0, confidence: 'high', scan: null, promoFirst: rs, pick: { card: rs.promo, jpset: promoSet(rs.num), jpnum: rs.num, date: rs.date, kind: 'promo' } };
   }
   if (!gens.includes(r.gen) || !['high', 'check-deck'].includes(r.confidence) || !r.pick) continue;
@@ -67,7 +69,8 @@ for (const r0 of picks) {
   desc += ` Bulbapedia’s full list of ${r.name} cards has nothing earlier, promos included.`;
   if (image) desc += ' The picture is TCGdex’s scan of the card, not a photograph of a copy.';
   const twin = r.reasons.find((x) => x.startsWith('twin sets'));
-  const note = twin && r.sameDay.length ? `Also printed the same day as ${r.sameDay.slice(0, 2).join('; ')}. The site counts the lowest-numbered card.` : '';
+  let note = twin && r.sameDay.length ? `Also printed the same day as ${r.sameDay.slice(0, 2).join('; ')}. The site counts the lowest-numbered card.` : '';
+  if (r.sameDayPromo) note = `A promo, ${cardName(r.sameDayPromo.promo)} ${r.sameDayPromo.num}, came out the same day, ${longDate(r.sameDayPromo.date)}. When a promo and a set or deck card share a release day, the site counts the set or deck card.` + (note ? ' ' + note : '');
   const funFacts = [];
   if (r.scan?.illustrator) funFacts.push(`Illustrated by ${r.scan.illustrator}`);
   const nCards = bp.find((x) => x.no === r.no).cards.length;
