@@ -5619,3 +5619,36 @@ html.has-peek body {
   border-radius: 12px;
   background: #fff;
 }
+
+/* "Pokémon TCG only": a tickbox in the same pill shape as the selects. */
+.toolbar .pill-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: var(--ctl-h);
+  padding: 0 0.9rem 0 0.75rem;
+  border-radius: 999px;
+  background: var(--ctl-fill);
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--ink);
+  cursor: pointer;
+  user-select: none;
+  transition: background var(--ease);
+}
+.toolbar .pill-check:hover {
+  background: var(--ctl-fill-hover);
+}
+.toolbar .pill-check input {
+  margin: 0;
+  accent-color: #f7b70d;
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+}
+.toolbar .pill-check:focus-within {
+  box-shadow: 0 0 0 3px rgba(247, 183, 13, 0.16), inset 0 0 0 1px rgba(247, 183, 13, 0.55);
+}

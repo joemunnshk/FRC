@@ -3,7 +3,12 @@ import HEAD_IDS from '../data/heads.json'
 import POKEDEX from '../data/pokedex.json'
 import { getUniverse } from './universes'
 
-export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon'
+/**
+ * 'pokemon-tcg' holds a Pokémon's first Pokémon Card Game card when its first
+ * card of any kind is something else (a Bandai Carddass, say). Those entries
+ * appear only in the Pokémon list with "Pokémon TCG only" ticked.
+ */
+export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg'
 
 /** A reference backing up the claims in a card's entry. */
 export interface Source {
@@ -329,6 +334,8 @@ export const universeFirsts: Card[] = (() => {
   const best = new Map<string, Card>()
   for (const card of cards) {
     if (!cardExists(card)) continue
+    // A Pokémon's later game card, kept for the TCG-only list, is never a first.
+    if (card.categories.includes('pokemon-tcg')) continue
     const universe = getUniverse(card.franchise)
     const held = best.get(universe)
     if (!held) {
@@ -539,6 +546,7 @@ export const TAB_LABELS_SHORT: Record<Tab, string> = {
 
 export const CATEGORY_LABELS: Record<Category, string> = {
   pokemon: 'Pokémon',
+  'pokemon-tcg': 'Pokémon TCG',
   media: 'Top Grossing Media Franchises',
   tcg: 'Trading Card Games',
   rookies: 'Rookies',
@@ -550,6 +558,7 @@ export const CATEGORY_LABELS: Record<Category, string> = {
  */
 export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
   pokemon: 'Pokémon',
+  'pokemon-tcg': 'Pokémon TCG',
   media: 'Media',
   tcg: 'Card Games',
   rookies: 'Rookies',
@@ -834,26 +843,47 @@ const GEN_YEAR: Record<string, number> = {
 
 const fold2 = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 
+/** A Pokémon with no card on the list: its Pokédex entry and nothing more. */
+const dexOnly = (d: DexEntry): Card => ({
+  id: `pokedex-${String(d.no).padStart(4, '0')}`,
+  franchise: 'Pokémon',
+  character: d.name,
+  year: GEN_YEAR[d.gen] ?? 1996,
+  setInfo: 'No card identified yet',
+  rawPriceUsd: '—',
+  priceBasis: 'none',
+  image: '',
+  noCardReason: '',
+  mediaRank: null,
+  revenueBillions: null,
+  categories: ['pokemon'],
+  note: '',
+  dex: d,
+  virtual: true,
+})
+
 export const pokemonList: Card[] = DEX.map((d) => {
   const carded = cards.find((c) => c.categories.includes('pokemon') && fold2(c.character) === fold2(d.name))
-  if (carded) return { ...carded, dex: d }
-  return {
-    id: `pokedex-${String(d.no).padStart(4, '0')}`,
-    franchise: 'Pokémon',
-    character: d.name,
-    year: GEN_YEAR[d.gen] ?? 1996,
-    setInfo: 'No card identified yet',
-    rawPriceUsd: '—',
-    priceBasis: 'none',
-    image: '',
-    noCardReason: '',
-    mediaRank: null,
-    revenueBillions: null,
-    categories: ['pokemon'],
-    note: '',
-    dex: d,
-    virtual: true,
-  } satisfies Card
+  return carded ? { ...carded, dex: d } : dexOnly(d)
+})
+
+/**
+ * Whether a Pokémon entry is a Pokémon Card Game card. The rest are other
+ * licensed cards that came first: Bandai Carddass (1996 onward), Bandai's
+ * Anime Collection, and the like. setInfo names the maker first.
+ */
+export const isPokemonTcg = (c: Pick<Card, 'setInfo'>) => !/^(Bandai|Meiji|Topsun|Top Seika)\b/.test(c.setInfo)
+
+/**
+ * The Pokémon list with "Pokémon TCG only" ticked: each Pokémon's first game
+ * card. Where its first card of any kind is not a game card, the game card
+ * kept for this list stands in; a Pokémon with neither stays as its Pokédex
+ * entry, as in the full list.
+ */
+export const pokemonListTcg: Card[] = pokemonList.map((entry) => {
+  if (entry.virtual || isPokemonTcg(entry)) return entry
+  const game = cards.find((c) => c.categories.includes('pokemon-tcg') && fold2(c.character) === fold2(entry.character))
+  return game ? { ...game, dex: entry.dex } : dexOnly(entry.dex!)
 })
 
 /** Whether the entry's note is an open question rather than an explanation. */

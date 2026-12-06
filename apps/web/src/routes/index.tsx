@@ -9,6 +9,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   cards,
   cardsInTab,
+  pokemonListTcg,
   cardStatus,
   TAB_LABELS,
   TAB_LABELS_SHORT,
@@ -581,6 +582,8 @@ type GallerySearch = {
   gen?: string
   region?: string
   type?: string
+  /** Pokémon only: true shows each Pokémon's first Pokémon Card Game card. */
+  tcg?: true
 }
 
 /** A query string is user input: take a value only if it is one we issue. */
@@ -604,6 +607,7 @@ function withoutDefaults(s: GallerySearch): GallerySearch {
   if (s.gen) out.gen = s.gen
   if (s.region) out.region = s.region
   if (s.type) out.type = s.type
+  if (s.tcg) out.tcg = true
   if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
   if (s.view && s.view !== 'gallery') out.view = s.view
   if (s.card) out.card = s.card
@@ -661,6 +665,7 @@ export const gallerySearch = (search: Record<string, unknown>): GallerySearch =>
     gen: oneOf(search.gen, GENERATIONS),
     region: oneOf(search.region, REGIONS),
     type: oneOf(search.type, TYPES),
+    tcg: search.tcg === true || search.tcg === 'true' || search.tcg === '1' || search.tcg === 1 ? true : undefined,
     sort: oneOf(search.sort, SORT_KEYS),
     view: oneOf(search.view, VIEWS),
     /* The card being read without leaving the gallery. It is a search
@@ -712,6 +717,9 @@ export function HomePage() {
   const region = oneOf(params.region, REGIONS)
   const dexType = oneOf(params.type, TYPES)
   const isPokemon = tab === 'pokemon'
+  /* "Pokémon TCG only": game cards only. A Pokémon whose first card was a
+     Bandai Carddass shows its first game card instead (Joe, 6 Dec 2026). */
+  const tcgOnly = isPokemon && params.tcg === true
   const openCardId = typeof params.card === 'string' ? params.card : undefined
 
   /* A link made before the lists became paths. Resolve it to the path it
@@ -1032,7 +1040,7 @@ export function HomePage() {
     }
   }, [openCardId, closeCard])
 
-  const inTab = useMemo(() => cardsInTab(tab), [tab])
+  const inTab = useMemo(() => (tcgOnly ? pokemonListTcg : cardsInTab(tab)), [tab, tcgOnly])
 
   /**
    * How many cards sit behind each filter. These are three constants over a
@@ -1071,7 +1079,7 @@ export function HomePage() {
 
   /** Whether anything inside the collapsed drawer is actually doing work. */
   const filtersChanged =
-    universe !== 'All' || !!gen || !!region || !!dexType || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
+    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
 
   const filtered = useMemo(() => {
     // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
@@ -1193,6 +1201,7 @@ export function HomePage() {
       gen: undefined,
       region: undefined,
       type: undefined,
+      tcg: undefined,
       sort: DEFAULT_SORT[tab],
     })
   }
@@ -1456,6 +1465,14 @@ export function HomePage() {
                     </option>
                   ))}
                 </select>
+              </label>
+              <label className="control pill-check">
+                <input
+                  type="checkbox"
+                  checked={tcgOnly}
+                  onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
+                />
+                <span>Pokémon TCG only</span>
               </label>
             </>
           ) : (

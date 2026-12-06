@@ -299,9 +299,13 @@ const dupeRanks = [...new Set(ranks.filter((r, i) => ranks.indexOf(r) !== i))]
 if (dupeRanks.length) add('G. duplicate media ranks', dupeRanks.join(', '))
 for (let r = 1; r <= 50; r++) if (!ranks.includes(r)) add('G. missing media rank', String(r))
 
+// A Pokémon whose first card was a Bandai Carddass also has its first game
+// card, shown only with "Pokémon TCG only" ticked (Joe, 6 Dec 2026). The
+// two often share a year, so the game cards are counted on their own.
 const seen = {}
 cards.forEach((c) => {
-  const k = c.character.toLowerCase().trim() + ' | ' + c.year
+  const tcgAlt = (c.categories || []).includes('pokemon-tcg') ? ' | tcg' : ''
+  const k = c.character.toLowerCase().trim() + ' | ' + c.year + tcgAlt
   ;(seen[k] = seen[k] || []).push(c.id)
 })
 Object.entries(seen).forEach(([k, v]) => {

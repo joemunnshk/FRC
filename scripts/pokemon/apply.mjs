@@ -7,6 +7,10 @@ const A = '.audit/pokemon';
 const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const gens = (arg('--gens') || '').split(',').filter(Boolean);
 const dry = process.argv.includes('--dry');
+// --tcg-alt: for each Pokémon whose first card is not a game card (Bandai Carddass and the like),
+// add its first Pokémon Card Game card as a separate entry in category 'pokemon-tcg'. Those entries
+// show only when the Pokémon list's "Pokémon TCG only" box is ticked (Joe, 6 Dec 2026).
+const alt = process.argv.includes('--tcg-alt');
 const picks = JSON.parse(fs.readFileSync(`${A}/picks.json`, 'utf8'));
 const bp = JSON.parse(fs.readFileSync(`${A}/bp-cards.json`, 'utf8'));
 const dexList = JSON.parse(fs.readFileSync('apps/web/src/data/pokedex.json', 'utf8'));
@@ -21,6 +25,10 @@ const longDate = (iso, monthOnly) => { const [y, m, d] = iso.split('-').map(Numb
 const wiki = (t) => `https://bulbapedia.bulbagarden.net/wiki/${encodeURIComponent(t.replace(/ /g, '_')).replace(/%2F/g, '/')}`;
 const cardName = (label) => label.replace(/\s*\([^)]*\)\s*$/, '').trim();
 const ids = new Set(cards.map((c) => c.id));
+const NON_TCG = /^(Bandai|Meiji|Topsun|Top Seika)/;
+const nonTcgMain = new Map(cards.filter((c) => c.categories.includes('pokemon') && NON_TCG.test(c.setInfo)).map((c) => [fold(c.character), c]));
+const hasAlt = new Set(cards.filter((c) => c.categories.includes('pokemon-tcg')).map((c) => fold(c.character)));
+const cands = JSON.parse(fs.readFileSync(`${A}/candidates.json`, 'utf8'));
 const added = [], imgs = [];
 fs.mkdirSync('.image-originals', { recursive: true });
 function fetchScan(file, url) {
@@ -71,9 +79,15 @@ for (const r0 of picks) {
   }
   // Gen II Pokémon whose first card is a non-TCG card (Bandai Anime Collection, Pokémon Kids, Meiji):
   // entered by hand, not from the TCG pick (research 6 Dec 2026, POKEMON-PROCESS.md)
-  if (HOLD.has(r.no)) continue;
+  if (!alt && HOLD.has(r.no)) continue;
   if (!gens.includes(r.gen) || !['high', 'check-deck'].includes(r.confidence) || !r.pick) continue;
-  if (onSite.has(fold(r.name))) continue;
+  if (alt ? !nonTcgMain.has(fold(r.name)) || hasAlt.has(fold(r.name)) : onSite.has(fold(r.name))) continue;
+  // Gen I picks carry no scan; TCGdex has the Japanese original-series scans, so take the
+  // candidate's when it is the same release.
+  if (alt && !r.scan && !r.promoFirst) {
+    const cf = cands.find((x) => x.dex === r.no)?.first;
+    if (cf && cf.date === r.pick.date && cf.image) r = { ...r, scan: { url: cf.image.replace('/high.webp', '/high.webp'), set: cf.set, localId: cf.localId, illustrator: cf.illustrator } };
+  }
   const p = r.pick, year = +p.date.slice(0, 4);
   const name = cardName(p.card);
   let id = `${slug(r.name)}-${year}-${slug(p.jpset.replace(/^the /, '')).split('-').slice(0, 4).join('-')}`;
@@ -89,14 +103,15 @@ for (const r0 of picks) {
   const setInfo = isInsert ? `Pokémon Card Game promo ${name}${ja} (unnumbered), ${p.jpset.replace(/^the /, '')} (Japan, ${longDate(p.date, p.month)})` : `Pokémon Card Game ${isPromo ? 'promo' : isDeck ? deckName : '‘' + p.jpset + '’'}${p.jpnum ? ' ' + p.jpnum : ''} ${name}${ja} (Japan, ${p.approx ? 'about ' : ''}${longDate(p.date, p.month)})`;
   const bpCard = bp.find((x) => x.no === r.no).cards.find((c) => c.label === p.card);
   const en = bpCard?.releases.find((x) => x.enset && x.jpnum === p.jpnum) || bpCard?.releases.find((x) => x.enset);
-  let image = r.scan ? `pk-${slug(r.name)}-${year}.jpg` : '';
+  let image = r.scan ? `pk-${slug(r.name)}-${year}${alt ? '-tcg' : ''}.jpg` : '';
   if (image && !dry && !fetchScan(image, r.scan.url)) image = '';
-  let desc = `${r.name}’s first card is ${name}${p.jpnum ? `, number ${p.jpnum} in` : isInsert ? ', given away in' : ' from'} ${setPhrase}, released in Japan ${p.month ? 'in ' + longDate(p.date, true) : (p.approx ? 'around ' : 'on ') + longDate(p.date)}.`;
+  let desc = `${r.name}’s first ${alt ? 'Pokémon Card Game ' : ''}card is ${name}${p.jpnum ? `, number ${p.jpnum} in` : isInsert ? ', given away in' : ' from'} ${setPhrase}, released in Japan ${p.month ? 'in ' + longDate(p.date, true) : (p.approx ? 'around ' : 'on ') + longDate(p.date)}.`;
   if (r.promoFirst && p.kind === 'set') desc += ` It came out before ${r.name}’s first card in a booster set or deck (${r0.pick.jpset}, ${longDate(r0.pick.date)}).`;
   else if (r.promoFirst) desc += ` It was a promo card, given out before ${r.name} reached a booster set or deck (${r0.pick.jpset}, ${longDate(r0.pick.date)}). Bulbapedia’s release notes for the card give the date.`;
   if (isDeck) desc += ' It was first printed in a ready-to-play deck rather than a booster pack.';
   if (en) desc += ` The same card came out in English in ${en.enset}${en.ennum ? ` (${en.ennum})` : ''}.`;
   desc += ` Bulbapedia’s full list of ${r.name} cards has nothing earlier, promos included.`;
+  if (alt) desc += ` Its first card of any kind came earlier and is the main entry on this site: ${nonTcgMain.get(fold(r.name)).setInfo}.`;
   if (image) desc += ' The picture is TCGdex’s scan of the card, not a photograph of a copy.';
   const twin = r.reasons.find((x) => x.startsWith('twin sets'));
   let note = twin && r.sameDay.length ? `Also printed the same day as ${r.sameDay.slice(0, 2).join('; ')}. The site counts the lowest-numbered card.` : '';
@@ -120,7 +135,7 @@ for (const r0 of picks) {
   const card = {
     id, franchise: 'Pokémon', character: r.name, year, setInfo, rawPriceUsd: '—', priceBasis: 'none', image,
     noCardReason: image ? '' : 'A card exists; this entry has no photograph yet.',
-    mediaRank: null, revenueBillions: null, categories: ['pokemon'], note, ...(note && !rs?.open ? { noteKind: 'info' } : {}), released: p.date,
+    mediaRank: null, revenueBillions: null, categories: [alt ? 'pokemon-tcg' : 'pokemon'], note, ...(note && !rs?.open ? { noteKind: 'info' } : {}), released: p.date,
   };
   cards.push(card);
   details[id] = { description: desc, funFacts, estimatedValue: 'No sold data has been gathered for this card yet.', gradedPrices: [], exampleCert: null, sources };

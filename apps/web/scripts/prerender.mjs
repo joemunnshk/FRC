@@ -127,7 +127,7 @@ function describe(c) {
 }
 
 /** A Pokémon entry with a named first card but no photograph yet. */
-const isThinPokemon = (c) => (c.categories || []).includes('pokemon') && !c.image
+const isThinPokemon = (c) => (c.categories || []).some((k) => k === 'pokemon' || k === 'pokemon-tcg') && !c.image
 
 function head(c) {
   /* Character and year first: that is what the page is about and what gets
