@@ -339,7 +339,27 @@ How it works:
 - Attach with `MATCHES=tcg-alt-matches.json PFX=t node scripts/pokemon/attach-yahoo.mjs '{…}'`.
 - The file name falls back to `pk-<id>.jpg` because `pk-<name>-<year>.jpg` is usually taken by the Carddass photo.
 
-**Open for Joe:**
-- Lugia could move to the Anime Collection Part 6 MOVIE21/22 card (1999).
-- Should Pokémon Kids cards count? 13 Gen II Pokémon would move if they do.
-- Meiji 2000 cards may be earlier than the Awakening Legends dates.
+**Decided since:** Lugia moved to Anime Collection MOVIE21 (1999). Joe ruled that Pokémon Kids cards count.
+
+## 7 December 2026: Pokémon Kids and Meiji Get Cards
+
+**How to date a Kids card.** The year printed on the front is the copyright year. The back tells you the wave:
+- "カード全6種類": Series II (1), Sep 1999 (NO.152–157)
+- "カード全14種類": Series II (2), Dec 1999 (NO.152–165)
+- "カード全96種類": Series II (3) from Mar 2000 (its back lists figures 166–173), then New Series II (1) from May 2000 (figures 174–185)
+- "カード全99種類": Aug 2000
+- "カード全105種類": Nov/Dec 2000, and the 2001 reprints
+
+Months come from Bulbapedia and murasaki-labs.org. No source gives a day. Card numbers are Bandai's own and are not grouped by wave: Tyranitar NO.250 has a March 2000 back. Gen I Kids (Oct 1996) never beats Carddass Part 1 (Sep 1996).
+
+**Moved to Kids (23):** Hoothoot, Heracross, Spinarak, Stantler, Quagsire, Sentret (1999); Crobat, Magcargo, Unown, Tyranitar, Corsola, Blissey, Smeargle, Scizor, Yanma, Dunsparce, Ho-Oh, Espeon, Hitmontop, Pineco, Qwilfish, Raikou, Slugma (2000).
+- Smeargle and Scizor have figures in the March 2000 wave itself. Espeon, Hitmontop and Pineco have figures in the May 2000 wave. Their cards are dated by that, because the copies photographed so far have later backs.
+- `scripts/pokemon/kids-move.py moves.json` does a move. It makes the Kids entry and turns the old entry into `pokemon-tcg`. Name Kids photos `pk-<name>-kids.jpg`: `pk-<name>-2000.jpg` is already the game card.
+- Kept: Chikorita, Cyndaquil and Totodile. Their Kids cards are December 1999, the same month as the Premium File (10 Dec), and have no day.
+
+**Still open (notes on each entry):**
+- Kids backs not yet seen early enough: Politoed, Teddiursa, Houndoom, Tyrogue (99); Ursaring, Houndour, Larvitar, Pupitar, Igglybuff, Umbreon (105).
+- Kids cards not yet checked: Wobbuffet, Forretress, Misdreavus, Remoraid, Octillery, Delibird, Porygon2.
+- Meiji Get Cards in 2000: gold is April (cardcheckbox); silver is May (dream-hobby, western Japan) or August (cardcheckbox); blue metallic is October (dream-hobby) or November (cardcheckbox, Suruga-ya).
+  - Smoochum's silver card beats Awakening Legends either way, but no photo has been found. A Carddass MOVIE31 (June 2000, one source) competes with it.
+  - Suicune's blue metallic card is too close to call.
