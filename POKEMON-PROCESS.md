@@ -316,3 +316,30 @@ undated promos and unnumbered DP ties in the review queue; Gen II research.
 - **Rolycoly and Hatenna:** the 29 February 2020 date in the resolutions was the date Gym events were cancelled, not a release date. Rebellion Crash (6 March 2020) is first for both.
 - **Pokémon Franchise First is the CoroCoro Pikachu again.** It had no `released` date, so the tie-break fell to the printed number (No.025 against Carddass #1). It now has 1996-09-10 (estimated).
 - **`apply.mjs` changes:** a resolution can now carry `jpset`, `jpsetlink`, `kind`, `approx` and `note`.
+
+## 6 December 2026 (evening): Gen II and the "Pokémon TCG only" tickbox
+
+**Gen II is done.** 100 Pokémon have a first card. Lugia and Ho-Oh were already on the site; the other 98 are new.
+
+**The tickbox.** Joe asked for a "Pokémon TCG only" tickbox on the Pokémon list. It appears only on that list. When it is ticked:
+- Every Bandai, Meiji, Topsun and Top Seika card is hidden.
+- A Pokémon whose first card was one of those shows its first Pokémon Card Game card instead, even when that card came later.
+
+How it works:
+- The game cards are separate entries in the `pokemon-tcg` category. There are 153 of them: most of Gen I, plus Togepi, Elekid and Bellossom.
+- They appear only through `pokemonListTcg` in `lib/cards.ts`. Franchise Firsts skips them.
+- The URL is `/pokemon?tcg=true`.
+- To make them, run `node scripts/pokemon/apply.mjs --gens I,II --tcg-alt`.
+- Audit check A counts them separately from the main entries, because the two often share a year.
+- Until an entry has a photo, `isThinPokemon` keeps it out of the sitemap.
+
+**Photos for the game cards.** These come from Yahoo! Auctions Japan, because TCGdex has no Japanese scans of the original sets or neo.
+- Search with `scripts/pokemon/yahoo-tcg-alt.mjs`, which writes `.audit/pokemon/tcg-alt-matches.json`.
+- The six promo and neo cards were picked by hand; they are in `.audit/pokemon/tcg-alt-special.json`.
+- Attach with `MATCHES=tcg-alt-matches.json PFX=t node scripts/pokemon/attach-yahoo.mjs '{…}'`.
+- The file name falls back to `pk-<id>.jpg` because `pk-<name>-<year>.jpg` is usually taken by the Carddass photo.
+
+**Open for Joe:**
+- Lugia could move to the Anime Collection Part 6 MOVIE21/22 card (1999).
+- Should Pokémon Kids cards count? 13 Gen II Pokémon would move if they do.
+- Meiji 2000 cards may be earlier than the Awakening Legends dates.
