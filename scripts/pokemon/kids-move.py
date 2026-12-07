@@ -25,6 +25,10 @@ WAVES = {
                  back='its card backs list fourteen cards, NO.152 to NO.165 (“カード全14種類”)'),
     'p96': dict(label='Pokémon Kids Series II (3)', year=2000, when='March 2000',
                 back='its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000'),
+    'p96x': dict(label='Pokémon Kids Series II (3) or New Series II (1)', year=2000, when='March–May 2000',
+                 back='its card backs read “カード全96種類”, the 96-card pool sold with Series II (3) from March 2000 and New Series II (1) from May 2000'),
+    'may96': dict(label='Pokémon Kids New Series II (1)', year=2000, when='May 2000',
+                  back='that series’ card backs read “カード全96種類”, and its figures include this Pokémon, so its card was in the pool'),
     'p99': dict(label='Pokémon Kids New Series II (2)', year=2000, when='August 2000',
                 back='its card backs read “カード全99種類”'),
 }

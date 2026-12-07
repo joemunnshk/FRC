@@ -7956,12 +7956,30 @@
     "rawSales": 14
   },
   {
+    "id": "ho-oh-2000-pokemon-kids",
     "franchise": "Pokémon",
+    "character": "Ho-Oh",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3) or New Series II (1), Pokémon Kids card NO.244 ‘ホウオウ’ (Ho-Oh) (Japan, March–May 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-ho-oh-kids.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) from March 2000 and New Series II (1) from May 2000; only months are known, not days, and this card could be from either. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, the 96-card pool sold with Series II (3) from March 2000 and New Series II (1) from May 2000.",
+    "noteKind": "info"
+  },
+  {
+    "franchise": "Pokémon",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon-tcg"
     ],
     "note": "",
     "priceBasis": "raw",
@@ -24043,6 +24061,24 @@
     "released": "2000-02-04"
   },
   {
+    "id": "crobat-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Crobat",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3), Pokémon Kids card NO.201 ‘クロバット’ (Crobat) (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-crobat-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000.",
+    "noteKind": "info"
+  },
+  {
     "id": "crobat-2000-awakening-legends",
     "franchise": "Pokémon",
     "character": "Crobat",
@@ -24055,7 +24091,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
     "note": "",
     "released": "2000-11-23"
@@ -24149,8 +24185,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "An Igglybuff promo was given out at screenings of the third film from 8 July 2000, the day after this set. Still unresolved: Bandai’s Anime Collection Carddass Gold and Silver Part 3 (MOVIE33, Cleffa, Igglybuff and Smoochum) is reported as June 2000, a few weeks before this set, but only one source gives the month.",
-    "released": "2000-07-07"
+    "note": "An Igglybuff promo was given out at screenings of the third film from 8 July 2000, the day after this set. Still unresolved: Bandai’s Anime Collection Carddass Gold and Silver Part 3 (MOVIE33, Cleffa, Igglybuff and Smoochum) is reported as June 2000, a few weeks before this set, but only one source gives the month. Also, the copies of Bandai’s Pokémon Kids card NO.207 found so far carry the 105-card backs of late 2000 or 2001; an earlier printing, from the 96-card pool of March 2000, has not turned up. Meiji’s silver Get Card of Igglybuff, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may also be earlier.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "togetic-2000-gold-silver-to-a",
@@ -24330,8 +24367,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-07-07"
+    "note": "Still unresolved: Bandai’s Pokémon Kids card NO.192 is known from the 99-card pool of August 2000. It may also be in the 96-card pool of March 2000, which would make it earlier, but no copy with that back has turned up yet.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "hoppip-2000-gold-silver-to-a",
@@ -24444,6 +24482,24 @@
     "released": "2000-02-04"
   },
   {
+    "id": "yanma-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Yanma",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3) or New Series II (1), Pokémon Kids card NO.211 ‘ヤンヤンマ’ (Yanma) (Japan, March–May 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-yanma-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) from March 2000 and New Series II (1) from May 2000; only months are known, not days, and this card could be from either. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, the 96-card pool sold with Series II (3) from March 2000 and New Series II (1) from May 2000.",
+    "noteKind": "info"
+  },
+  {
     "id": "yanma-2000-crossing-the-ruins",
     "franchise": "Pokémon",
     "character": "Yanma",
@@ -24456,7 +24512,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
     "note": "",
     "released": "2000-07-07"
@@ -24494,7 +24550,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "An Umbreon promo in Premium File 2 followed on 8 July 2000, the day after this set.",
+    "note": "An Umbreon promo in Premium File 2 followed on 8 July 2000, the day after this set. Still unresolved: the copies of Bandai’s Pokémon Kids card NO.208 found so far carry the 105-card backs of late 2000 or 2001; an earlier printing, from the 96-card pool of March 2000, has not turned up. Meiji’s silver Get Card of Umbreon, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may also be earlier.",
     "noteKind": "info",
     "released": "2000-07-07"
   },
@@ -24549,9 +24605,27 @@
     "categories": [
       "pokemon"
     ],
-    "note": "A Misdreavus promo came later, in Pokémon Card Trainers vol. 9 (1 December 2000).",
+    "note": "A Misdreavus promo came later, in Pokémon Card Trainers vol. 9 (1 December 2000). Still unresolved: Bandai’s 96-card Pokémon Kids pool of March 2000 covered nearly every Gen II Pokémon, so a Pokémon Kids card of Misdreavus may be earlier; no single copy has been found to check its back.",
     "noteKind": "info",
     "released": "2000-11-23"
+  },
+  {
+    "id": "unown-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Unown",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3), Pokémon Kids card NO.187 ‘アンノーン’ (Unown) (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-unown-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000.",
+    "noteKind": "info"
   },
   {
     "id": "unown-2000-crossing-the-ruins",
@@ -24566,10 +24640,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
-    "note": "Crossing the Ruins... had six Unown cards (A, D, F, I, M and U), and Japanese cards of that era are unnumbered. The site takes Unown A, the lowest of them in the English printing (Neo Discovery 14/75). Unown E, N and O promos in Premium File 2 followed the next day, 8 July 2000. Still unresolved: Bandai’s Anime Collection Carddass Gold and Silver Part 3 (MOVIE23, Unown) is reported as June 2000, a few weeks before this set, but only one source gives the month.",
-    "released": "2000-07-07"
+    "note": "Crossing the Ruins... had six Unown cards (A, D, F, I, M and U), and Japanese cards of that era are unnumbered. The site takes Unown A, the lowest of them in the English printing (Neo Discovery 14/75). Unown E, N and O promos in Premium File 2 followed the next day, 8 July 2000.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "wobbuffet-2000-crossing-the-ruins",
@@ -24586,8 +24661,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-07-07"
+    "note": "Still unresolved: Bandai’s 96-card Pokémon Kids pool of March 2000 covered nearly every Gen II Pokémon, so a Pokémon Kids card of Wobbuffet may be earlier; no single copy has been found to check its back. Meiji’s silver Get Card of Wobbuffet, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may also be earlier.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "girafarig-2000-gold-silver-to-a",
@@ -24622,8 +24698,27 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-07-07"
+    "note": "Still unresolved: Bandai’s 96-card Pokémon Kids pool of March 2000 covered nearly every Gen II Pokémon, so a Pokémon Kids card of Forretress may be earlier; no single copy has been found to check its back.",
+    "released": "2000-07-07",
+    "noteKind": "info"
+  },
+  {
+    "id": "dunsparce-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Dunsparce",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3) or New Series II (1), Pokémon Kids card NO.241 ‘ノコッチ’ (Dunsparce) (Japan, March–May 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-dunsparce-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) from March 2000 and New Series II (1) from May 2000; only months are known, not days, and this card could be from either. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, the 96-card pool sold with Series II (3) from March 2000 and New Series II (1) from May 2000.",
+    "noteKind": "info"
   },
   {
     "id": "dunsparce-2000-crossing-the-ruins",
@@ -24638,11 +24733,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
     "note": "A Dunsparce promo came later, in Pokémon Card Information vol. 1 (January 2001).",
-    "noteKind": "info",
-    "released": "2000-07-07"
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "gligar-2000-gold-silver-to-a",
@@ -24718,6 +24813,24 @@
     "released": "2000-02-04"
   },
   {
+    "id": "qwilfish-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Qwilfish",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids New Series II (2), Pokémon Kids card NO.218 ‘ハリーセン’ (Qwilfish) (Japan, August 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-qwilfish-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids New Series II (2) in August 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全99種類”.",
+    "noteKind": "info"
+  },
+  {
     "id": "qwilfish-2000-awakening-legends",
     "franchise": "Pokémon",
     "character": "Qwilfish",
@@ -24730,7 +24843,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
     "note": "",
     "released": "2000-11-23"
@@ -24787,8 +24900,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Bandai’s Anime Collection Carddass Gold and Silver Part 3 (MOVIE16, Teddiursa and Flaaffy) is reported as June 2000, a few weeks before this set, but only one source gives the month.",
-    "released": "2000-07-07"
+    "note": "Still unresolved: Bandai’s Anime Collection Carddass Gold and Silver Part 3 (MOVIE16, Teddiursa and Flaaffy) is reported as June 2000, a few weeks before this set, but only one source gives the month. Also, Bandai’s Pokémon Kids card NO.231 is known from the 99-card pool of August 2000. It may also be in the 96-card pool of March 2000, which would make it earlier, but no copy with that back has turned up yet. Meiji’s silver Get Card of Teddiursa, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may also be earlier.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "ursaring-2000-crossing-the-ruins",
@@ -24805,8 +24919,27 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-07-07"
+    "note": "Still unresolved: the copies of Bandai’s Pokémon Kids card NO.198 found so far carry the 105-card backs of late 2000 or 2001; an earlier printing, from the 96-card pool of March 2000, has not turned up.",
+    "released": "2000-07-07",
+    "noteKind": "info"
+  },
+  {
+    "id": "magcargo-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Magcargo",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3), Pokémon Kids card NO.233 ‘マグカルゴ’ (Magcargo) (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-magcargo-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000.",
+    "noteKind": "info"
   },
   {
     "id": "magcargo-2000-awakening-legends",
@@ -24821,7 +24954,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
     "note": "",
     "released": "2000-11-23"
@@ -24863,6 +24996,24 @@
     "released": "2000-02-04"
   },
   {
+    "id": "corsola-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Corsola",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3), Pokémon Kids card NO.215 ‘サニーゴ’ (Corsola) (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-corsola-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000.",
+    "noteKind": "info"
+  },
+  {
     "id": "corsola-2000-crossing-the-ruins",
     "franchise": "Pokémon",
     "character": "Corsola",
@@ -24875,7 +25026,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
     "note": "",
     "released": "2000-07-07"
@@ -24895,8 +25046,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-11-23"
+    "note": "Still unresolved: Bandai’s 96-card Pokémon Kids pool of March 2000 covered nearly every Gen II Pokémon, so a Pokémon Kids card of Remoraid may be earlier; no single copy has been found to check its back.",
+    "released": "2000-11-23",
+    "noteKind": "info"
   },
   {
     "id": "octillery-2000-awakening-legends",
@@ -24913,8 +25065,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-11-23"
+    "note": "Still unresolved: Bandai’s 96-card Pokémon Kids pool of March 2000 covered nearly every Gen II Pokémon, so a Pokémon Kids card of Octillery may be earlier; no single copy has been found to check its back.",
+    "released": "2000-11-23",
+    "noteKind": "info"
   },
   {
     "id": "delibird-2000-awakening-legends",
@@ -24931,8 +25084,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-11-23"
+    "note": "Still unresolved: Bandai’s 96-card Pokémon Kids pool of March 2000 covered nearly every Gen II Pokémon, so a Pokémon Kids card of Delibird may be earlier; no single copy has been found to check its back.",
+    "released": "2000-11-23",
+    "noteKind": "info"
   },
   {
     "id": "mantine-2000-gold-silver-to-a",
@@ -24986,8 +25140,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Crossing the Ruins... had two Houndour cards, and Japanese cards of that era are unnumbered. The site takes the holo, the lower of the two in the English printing (Neo Discovery 5/75; the other is 39/75). Still unresolved: Bandai’s Anime Collection Carddass Gold and Silver Part 3 (MOVIE34, Houndour and Pikachu) is reported as June 2000, a few weeks before this set, but only one source gives the month.",
-    "released": "2000-07-07"
+    "note": "Crossing the Ruins... had two Houndour cards, and Japanese cards of that era are unnumbered. The site takes the holo, the lower of the two in the English printing (Neo Discovery 5/75; the other is 39/75). Still unresolved: Bandai’s Anime Collection Carddass Gold and Silver Part 3 (MOVIE34, Houndour and Pikachu) is reported as June 2000, a few weeks before this set, but only one source gives the month. Also, the copies of Bandai’s Pokémon Kids card NO.217 found so far carry the 105-card backs of late 2000 or 2001; an earlier printing, from the 96-card pool of March 2000, has not turned up.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "houndoom-2000-crossing-the-ruins",
@@ -25004,8 +25159,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-07-07"
+    "note": "Still unresolved: Bandai’s Pokémon Kids card NO.195 is known from the 99-card pool of August 2000. It may also be in the 96-card pool of March 2000, which would make it earlier, but no copy with that back has turned up yet.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "kingdra-2000-gold-silver-to-a",
@@ -25076,8 +25232,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-11-23"
+    "note": "Still unresolved: Bandai’s 96-card Pokémon Kids pool of March 2000 covered nearly every Gen II Pokémon, so a Pokémon Kids card of Porygon2 may be earlier; no single copy has been found to check its back.",
+    "released": "2000-11-23",
+    "noteKind": "info"
   },
   {
     "id": "tyrogue-2000-crossing-the-ruins",
@@ -25094,8 +25251,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-07-07"
+    "note": "Still unresolved: Bandai’s Pokémon Kids card NO.242 is known from the 99-card pool of August 2000. It may also be in the 96-card pool of March 2000, which would make it earlier, but no copy with that back has turned up yet.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "magby-2000-gold-silver-to-a",
@@ -25134,6 +25292,24 @@
     "released": "2000-02-04"
   },
   {
+    "id": "blissey-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Blissey",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3), Pokémon Kids card NO.171 ‘ハピナス’ (Blissey) (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-blissey-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000. Blissey’s figure, No.171, is one of the eight in Series II (3) itself. Meiji’s gold Get Card of Blissey, from a chocolate snack, is dated April 2000 at the earliest, so it comes later.",
+    "noteKind": "info"
+  },
+  {
     "id": "blissey-2000-awakening-legends",
     "franchise": "Pokémon",
     "character": "Blissey",
@@ -25146,10 +25322,28 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
     "note": "",
     "released": "2000-11-23"
+  },
+  {
+    "id": "raikou-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Raikou",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids New Series II (2), Pokémon Kids card NO.197 ‘ライコウ’ (Raikou) (Japan, August 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-raikou-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids New Series II (2) in August 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全99種類”.",
+    "noteKind": "info"
   },
   {
     "id": "raikou-2000-awakening-legends",
@@ -25164,11 +25358,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
     "note": "A Raikou promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card.",
-    "noteKind": "info",
-    "released": "2000-11-23"
+    "released": "2000-11-23",
+    "noteKind": "info"
   },
   {
     "id": "entei-2000-premium-file-2",
@@ -25204,7 +25398,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "A Suicune promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card.",
+    "note": "A Suicune promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card. Meiji’s Blue Metallic Get Card of Suicune is dated October 2000 by one source and November 2000 by another, too close to call. Bandai’s Pokémon Kids card NO.190 has so far turned up only with 2001 backs.",
     "noteKind": "info",
     "released": "2000-11-23"
   },
@@ -25223,8 +25417,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-07-07"
+    "note": "Still unresolved: the copies of Bandai’s Pokémon Kids card NO.223 found so far carry the 105-card backs of late 2000 or 2001; an earlier printing, from the 96-card pool of March 2000, has not turned up.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "pupitar-2000-crossing-the-ruins",
@@ -25241,8 +25436,27 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2000-07-07"
+    "note": "Still unresolved: the copies of Bandai’s Pokémon Kids card NO.203 found so far carry the 105-card backs of late 2000 or 2001; an earlier printing, from the 96-card pool of March 2000, has not turned up.",
+    "released": "2000-07-07",
+    "noteKind": "info"
+  },
+  {
+    "id": "tyranitar-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Tyranitar",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3), Pokémon Kids card NO.250 ‘バンギラス’ (Tyranitar) (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-tyranitar-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000.",
+    "noteKind": "info"
   },
   {
     "id": "tyranitar-2000-crossing-the-ruins",
@@ -25257,7 +25471,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
     "note": "",
     "released": "2000-07-07"
@@ -25426,6 +25640,24 @@
     "released": "2000-02-04"
   },
   {
+    "id": "espeon-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Espeon",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids New Series II (1), Pokémon Kids card NO.177 ‘エーフィ’ (Espeon) (Japan, May 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-espeon-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids New Series II (1) in May 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: that series’ card backs read “カード全96種類”, and its figures include this Pokémon, so its card was in the pool. The copies photographed so far carry later backs.",
+    "noteKind": "info"
+  },
+  {
     "id": "espeon-2000-crossing-the-ruins",
     "franchise": "Pokémon",
     "character": "Espeon",
@@ -25438,10 +25670,29 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "pokemon-tcg"
+    ],
+    "note": "An Espeon promo in Premium File 2 followed on 8 July 2000, the day after this set.",
+    "released": "2000-07-07",
+    "noteKind": "info"
+  },
+  {
+    "id": "pineco-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Pineco",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids New Series II (1), Pokémon Kids card NO.179 ‘クヌギダマ’ (Pineco) (Japan, May 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-pineco-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "An Espeon promo in Premium File 2 followed on 8 July 2000, the day after this set. Still unresolved: A Bandai Pokémon Kids card of Espeon came out in May 2000. Pokémon Kids cards come packed with Bandai’s finger puppets and are a little smaller than game cards; whether they count as cards on this site is still to be decided.",
-    "released": "2000-07-07"
+    "note": "Bandai sold Pokémon Kids New Series II (1) in May 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: that series’ card backs read “カード全96種類”, and its figures include this Pokémon, so its card was in the pool. The copies photographed so far carry later backs.",
+    "noteKind": "info"
   },
   {
     "id": "pineco-2000-crossing-the-ruins",
@@ -25456,10 +25707,28 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "pokemon-tcg"
+    ],
+    "note": "",
+    "released": "2000-07-07"
+  },
+  {
+    "id": "scizor-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Scizor",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3), Pokémon Kids card NO.169 ‘ハッサム’ (Scizor) (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-scizor-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: A Bandai Pokémon Kids card of Pineco came out in May 2000. Pokémon Kids cards come packed with Bandai’s finger puppets and are a little smaller than game cards; whether they count as cards on this site is still to be decided.",
-    "released": "2000-07-07"
+    "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000. Scizor’s figure, No.169, is one of the eight in Series II (3) itself, so its card was in that series’ pool; the copies photographed so far carry later backs.",
+    "noteKind": "info"
   },
   {
     "id": "scizor-2000-july-2000-issue-of",
@@ -25474,10 +25743,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
-    "note": "Wizards reprinted it in English as Black Star Promo 33. Still unresolved: A Bandai Pokémon Kids card of Scizor came out in March 2000. Pokémon Kids cards come packed with Bandai’s finger puppets and are a little smaller than game cards; whether they count as cards on this site is still to be decided.",
-    "released": "2000-06-15"
+    "note": "Wizards reprinted it in English as Black Star Promo 33.",
+    "released": "2000-06-15",
+    "noteKind": "info"
   },
   {
     "id": "heracross-1999-pokemon-kids",
@@ -25516,6 +25786,24 @@
     "released": "2000-02-04"
   },
   {
+    "id": "slugma-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Slugma",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids New Series II (2), Pokémon Kids card NO.221 ‘マグマッグ’ (Slugma) (Japan, August 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-slugma-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids New Series II (2) in August 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全99種類”.",
+    "noteKind": "info"
+  },
+  {
     "id": "slugma-2000-awakening-legends",
     "franchise": "Pokémon",
     "character": "Slugma",
@@ -25528,9 +25816,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
-    "note": "Still unresolved: A Bandai Pokémon Kids card of Slugma came out in August 2000. Pokémon Kids cards come packed with Bandai’s finger puppets and are a little smaller than game cards; whether they count as cards on this site is still to be decided.",
+    "note": "",
     "released": "2000-11-23"
   },
   {
@@ -25570,6 +25858,24 @@
     "released": "2000-02-04"
   },
   {
+    "id": "smeargle-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Smeargle",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids Series II (3), Pokémon Kids card NO.168 ‘ドーブル’ (Smeargle) (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-smeargle-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000. Smeargle’s figure, No.168, is one of the eight in Series II (3) itself, so its card was in that series’ pool; the copies photographed so far carry later backs.",
+    "noteKind": "info"
+  },
+  {
     "id": "smeargle-2000-volume-7-of-pokemon",
     "franchise": "Pokémon",
     "character": "Smeargle",
@@ -25582,10 +25888,29 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "pokemon-tcg"
+    ],
+    "note": "Wizards reprinted it in English as Black Star Promo 32.",
+    "released": "2000-07-01",
+    "noteKind": "info"
+  },
+  {
+    "id": "hitmontop-2000-pokemon-kids",
+    "franchise": "Pokémon",
+    "character": "Hitmontop",
+    "year": 2000,
+    "setInfo": "Bandai Pokémon Kids New Series II (1), Pokémon Kids card NO.178 ‘カポエラー’ (Hitmontop) (Japan, May 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-hitmontop-kids.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Wizards reprinted it in English as Black Star Promo 32. Still unresolved: A Bandai Pokémon Kids card of Smeargle came out in March 2000. Pokémon Kids cards come packed with Bandai’s finger puppets and are a little smaller than game cards; whether they count as cards on this site is still to be decided.",
-    "released": "2000-07-01"
+    "note": "Bandai sold Pokémon Kids New Series II (1) in May 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: that series’ card backs read “カード全96種類”, and its figures include this Pokémon, so its card was in the pool. The copies photographed so far carry later backs.",
+    "noteKind": "info"
   },
   {
     "id": "hitmontop-2000-crossing-the-ruins",
@@ -25600,10 +25925,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg"
     ],
-    "note": "A Hitmontop promo was given out at screenings of the third film from 8 July 2000, the day after this set. Still unresolved: A Bandai Pokémon Kids card of Hitmontop came out in May 2000. Pokémon Kids cards come packed with Bandai’s finger puppets and are a little smaller than game cards; whether they count as cards on this site is still to be decided.",
-    "released": "2000-07-07"
+    "note": "A Hitmontop promo was given out at screenings of the third film from 8 July 2000, the day after this set.",
+    "released": "2000-07-07",
+    "noteKind": "info"
   },
   {
     "id": "smoochum-2000-awakening-legends",
@@ -25620,8 +25946,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "A Smoochum promo came later, in the January 2001 CoroCoro (15 December 2000). Still unresolved: Bandai’s Anime Collection Carddass Gold and Silver Part 3 card MOVIE31 (Smoochum and Magby) is reported as June 2000, months before this set, but only one source gives the month.",
-    "released": "2000-11-23"
+    "note": "A Smoochum promo came later, in the January 2001 CoroCoro (15 December 2000). Still unresolved: Bandai’s Anime Collection Carddass Gold and Silver Part 3 card MOVIE31 (Smoochum and Magby) is reported as June 2000, months before this set, but only one source gives the month. Meiji’s silver Get Card of Smoochum, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it is earlier than this set either way; no photograph of it has been found. Bandai’s Pokémon Kids card NO.248 has so far turned up only with 2001 backs.",
+    "released": "2000-11-23",
+    "noteKind": "info"
   },
   {
     "id": "togepi-1998-carddass-anime-collection",
