@@ -194,6 +194,7 @@ for (const c of cards) {
     /\b[A-Z]{1,4}\d{2,3}(?:-\d+)?\b/,       // OP01-003, WTR041, 1R89, GD01-001
     /\b[A-Z]{1,4}-[A-Z]?\d{2,3}\b/,          // SP-002, C-J09, BO-01, DPT-83
     /[\u4e00-\u9fff]-\s?\d/,                // 忍-1
+    /\bMOVIE\s?\d{1,3}\b/,                  // Carddass Anime Collection MOVIE21
     /['"“”‘’][^'"“”‘’]{4,}['"“”‘’]/,         // identified by its printed caption
     /unnumbered|no trading card release|carry no printed date/i,
     /(card|sticker|promo) number (unestablished|could not)|number unestablished/i,

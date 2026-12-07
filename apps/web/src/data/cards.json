@@ -7919,12 +7919,30 @@
     "noteKind": "info"
   },
   {
+    "id": "lugia-1999-carddass-anime-collection",
     "franchise": "Pokémon",
+    "character": "Lugia",
+    "year": 1999,
+    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Part 6 (Orange Islands), MOVIE21 ‘ルギア’ (Lugia) (Japan, 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-lugia-1999.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "pokemon"
+    ],
+    "note": "MOVIE22, a prism of Lugia with Ash, Pikachu, Misty and Melody, is in the same part; MOVIE21 is the lower number. The month of Part 6 is not known; Lugia’s film, Revelation Lugia, opened in Japan on 17 July 1999. The first game card, Neo Genesis No.249, came out on 4 February 2000.",
+    "noteKind": "info"
+  },
+  {
+    "franchise": "Pokémon",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon-tcg"
     ],
     "note": "",
     "priceBasis": "raw",
