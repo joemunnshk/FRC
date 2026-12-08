@@ -101,7 +101,7 @@
     }
   },
   {
-    "id": "mario-1989-topps-nintendo",
+    "id": "mario-1981-amada-donkey-kong-menko",
     "franchise": "Super Mario",
     "character": "Mario",
     "year": 1981,
@@ -150,7 +150,7 @@
       "media",
       "rookies"
     ],
-    "note": "",
+    "note": "Still unresolved: the Trading Card Database checklist also has AA-000 ‘Super Size’, a limited-release foil numbered ahead of AA-001 and tagged to SpongeBob. If it was released with the set and shows him, it is the lower number. It has not been seen here.",
     "psaPop": {
       "cardNo": "1",
       "total": 125,
@@ -344,7 +344,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "mr-krabs-2003-upperdeck.jpg",
-    "note": "AA-063 is the lowest-numbered card found with Mr. Krabs in the artwork, but not every lower number in the 101-card Aquatic Amigos set has been checked. It is an effect card, 'Boosted Influence', rather than a character card.",
+    "note": "TCDB tags Mr. Krabs on exactly two Aquatic Amigos cards, AA-063 ‘Boosted Influence’ and AA-098 ‘Say What?!’, so AA-063 is his first. It is an effect card rather than a character card.",
     "psaPop": {
       "cardNo": "63",
       "total": 1,
@@ -353,7 +353,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "mickey-mouse-1935-gum-inc",
@@ -1416,8 +1417,8 @@
     "id": "rilakkuma-sanx-trading-cards",
     "franchise": "Rilakkuma",
     "character": "Rilakkuma",
-    "year": 2003,
-    "setInfo": "San-X Rilakkuma trading cards (Japan) — 20-card set with holo chase — card number unestablished",
+    "year": 2025,
+    "setInfo": "San-X Sanx Universe あつめてカード (Japan), #21 (code 25A…), first series, October 2025, series not confirmed",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "rilakkuma.jpg",
@@ -1428,7 +1429,7 @@
       "media",
       "rookies"
     ],
-    "note": "No 2003 San-X trading card set could be documented anywhere reachable. San-X's own Sanx Universe あつめてカード collection does include him: Mercari listings show Rilakkuma cards in its second and third series (2026), and a Rilakkuma card numbered 21 whose code begins 25A, which points to the first series of October 2025, though no listing names its series outright. That is earlier than Bandai's リラックマ カードウエハース (29 June 2026). Both the year and the set named here are in doubt."
+    "note": "Still unresolved: no 2003 San-X trading card set, the date this entry used to give, could be documented anywhere reachable. Mercari listings show Rilakkuma cards in the second and third series of San-X’s あつめてカード (2026), and a Rilakkuma card numbered 21 whose code begins 25A, which points to the first series of October 2025, though no listing names its series outright. Bandai’s リラックマ カードウエハース came later, on 29 June 2026."
   },
   {
     "id": "monster-strike-wafer-cards",
@@ -1839,8 +1840,7 @@
     "rawSales": 15,
     "priceBasis": "raw",
     "image": "gundam.jpg",
-    "note": "Shown is the standard GD01-001 (rarity LR). Newtype Rising also has two LR+ parallels of this card with different art, the bazooka and shield version and the leaping red-shield version, and a further version came in the 1st Anniversary Set.",
-    "noteKind": "info"
+    "note": "The photograph shows the GD01-G001 LR+ limited-box parallel, the leaping red-shield art, not the standard GD01-001 (LR), whose art has the Gundam in ruins with its bazooka and E.F.S.F. shield. A photograph of the standard card is still wanted. A further version came in the 1st Anniversary Set."
   },
   {
     "mediaRank": null,
@@ -2776,7 +2776,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "robotnik.jpg",
-    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out."
+    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out. The Trading Card Database gallery lists #2 and #3 as ‘Tails / Sonic / Robotnik’ in its numbering, which would put him far lower; those stickers have not been seen here to confirm it."
   },
   {
     "noCardReason": "",
@@ -5193,8 +5193,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "sokka-2006-upperdeck-v2.jpg",
-    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167, and the DVD promo APR002 Sokka's Mettle is later than the set.",
-    "noteKind": "info"
+    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167. APR002 Sokka's Mettle is the first card with his name in the title. Still unresolved: Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Sokka falling from Appa’s tail. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
   },
   {
     "mediaRank": null,
@@ -5211,8 +5210,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "appa-2006-upperdeck-v2.jpg",
-    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa.",
-    "noteKind": "info"
+    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa. Still unresolved: Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Appa. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
   },
   {
     "mediaRank": null,
@@ -5229,7 +5227,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "momo-2006-upperdeck-v2.jpg",
-    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. If that is not enough to count, the next card showing him clearly is AME117 Sustenance, and his ally card is AME123."
+    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. If that is not enough to count, the next card showing him clearly is AME117 Sustenance, and his ally card is AME123. Still unresolved: Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Momo clinging to Appa’s saddle. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
   },
   {
     "mediaRank": null,
@@ -5292,7 +5290,7 @@
     ],
     "franchise": "Super Mario",
     "noCardReason": "",
-    "id": "luigi-1989-carddass",
+    "id": "luigi-1983-amada-mario-bros-menko",
     "character": "Luigi",
     "year": 1983,
     "setInfo": "Amada / Nintendo Mario Bros. round menko (Japan), unnumbered — © 1983 Nintendo Co., Ltd. printed on the front",
@@ -5478,7 +5476,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "draciel-2001-beyblade-ccg-013.jpg",
-    "note": "#013 is the first of the Draciel top cards (#013 Draciel Shield, #014 Draciel Metal Ball Defenser, #015 Kids Draciel, #016 Metal Draciel), each showing the turtle bit-beast on the chip medallion. Suruga-ya's scan shows the number 013 clearly. The full-art move card #182 フォートレスディフェンス came later: Suruga-ya dates it to December 2001, in the Ver.3.0 booster.",
+    "note": "#013 is the first of the Draciel top cards (#013 Draciel Shield, #014 Draciel Metal Ball Defenser, #015 Kids Draciel, #016 Metal Draciel), each showing the turtle bit-beast on the chip medallion. Suruga-ya's scan shows the number 013 clearly. The full-art move card #182 フォートレスディフェンス came later: the card prints ‘Ver. 3.0’, and the Ver. 3.0 booster came out in 2002 (Suruga-ya’s listing says December 2001).",
     "noteKind": "info"
   },
   {
@@ -6096,7 +6094,7 @@
     "franchise": "Minecraft",
     "character": "Steve",
     "year": 2015,
-    "setInfo": "2015 J!NX Minecraft Collectible Sticker-Cards, distributed by UCC Distributing (unnumbered)",
+    "setInfo": "2015 UCC Distributing Minecraft Trading Card Sticker Pack (unnumbered, three stickers a pack)",
     "rawPriceUsd": "$180 – $375",
     "rawMedian": "$240",
     "rawSales": 21,
@@ -7236,7 +7234,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "#42 is the lowest sticker seen to show her, not the lowest proven. Stickers #1 to #41 are mostly unchecked, and Topps' US Smurf Supercards set is the same year and may run earlier.",
+    "note": "#42 is the lowest sticker seen to show her, not the lowest proven. Stickers #1 to #41 are mostly unchecked, and Topps' US Smurf Supercards set is the same year and may run earlier. Stickers #16 to #27 tell the story of how Smurfette was made, and fan-site scans show her, still dark-haired, in a wooden cart on #25 and #26. If those scans are of this album, #25 is her first sticker.",
     "priceBasis": "none",
     "id": "smurfette-1982-panini",
     "franchise": "The Smurfs",
@@ -21340,11 +21338,11 @@
     "released": "2023-04-14"
   },
   {
-    "id": "koraidon-2023-violet-ex",
+    "id": "koraidon-2023-scarlet-ex",
     "franchise": "Pokémon",
     "character": "Koraidon",
     "year": 2023,
-    "setInfo": "Pokémon Card Game ‘Violet ex’ 050/078 Koraidon ex (Japan, 20 January 2023)",
+    "setInfo": "Pokémon Card Game ‘Scarlet ex’ 050/078 Koraidon ex (Japan, 20 January 2023)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "pk-koraidon-2023.jpg",

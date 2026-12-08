@@ -44,7 +44,7 @@ const SLIDES = [
     set: 'Topps Star Wars Series 1, #1.',
   },
   {
-    id: 'mario-1989-topps-nintendo',
+    id: 'mario-1981-amada-donkey-kong-menko',
     story: 'He is not the subject of his own first card. He is Jumpman, mid-leap above the ape, on a menko made to be thrown at the floor.',
     set: 'Amada Donkey Kong menko. Japan.',
   },
