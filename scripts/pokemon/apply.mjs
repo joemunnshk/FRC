@@ -21,7 +21,8 @@ const fold = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const slug = (t) => fold(t).replace(/♀/g, '-f').replace(/♂/g, '-m').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const onSite = new Set(cards.filter((c) => c.categories.includes('pokemon')).map((c) => fold(c.character)));
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-const longDate = (iso, monthOnly) => { const [y, m, d] = iso.split('-').map(Number); return monthOnly ? `${MONTHS[m - 1]} ${y}` : `${d} ${MONTHS[m - 1]} ${y}`; };
+// monthOnly 'year': only the year is known (e.g. a 2003 Players Club kit)
+const longDate = (iso, monthOnly) => { const [y, m, d] = iso.split('-').map(Number); if (monthOnly === 'year') return String(y); return monthOnly ? `${MONTHS[m - 1]} ${y}` : `${d} ${MONTHS[m - 1]} ${y}`; };
 const wiki = (t) => `https://bulbapedia.bulbagarden.net/wiki/${encodeURIComponent(t.replace(/ /g, '_')).replace(/%2F/g, '/')}`;
 const cardName = (label) => label.replace(/\s*\([^)]*\)\s*$/, '').trim();
 const ids = new Set(cards.map((c) => c.id));
@@ -56,7 +57,7 @@ for (const r0 of picks) {
     if (rs.verdict === 'same-day-promo' && !rs.unresolved.length) r = { ...r0, confidence: 'high', sameDayPromo: rs };
     // rs.jpset / rs.kind let a resolution name a set the promo table doesn't know: an unnumbered
     // L-P contest card, or a small set such as the Journey Partners Collection Sheets (kind 'set').
-    if (rs.verdict === 'promo-first' && !rs.unresolved.length && (rs.jpset || promoSet(rs.num))) r = { ...r0, confidence: 'high', scan: null, promoFirst: rs, pick: { card: rs.promo, jpset: rs.jpset || promoSet(rs.num), jpnum: rs.num, date: rs.date, kind: rs.kind || 'promo', month: !!rs.month, approx: !!rs.approx, jpsetlink: rs.jpsetlink } };
+    if (rs.verdict === 'promo-first' && !rs.unresolved.length && (rs.jpset || promoSet(rs.num))) r = { ...r0, confidence: 'high', scan: null, promoFirst: rs, pick: { card: rs.promo, jpset: rs.jpset || promoSet(rs.num), jpnum: rs.num, date: rs.date, kind: rs.kind || 'promo', month: rs.month === 'year' ? 'year' : !!rs.month, approx: !!rs.approx, jpsetlink: rs.jpsetlink } };
   }
   // Extension of Joe's same-day rule (Claude's call, 6 Dec 2026, flagged in POKEMON-PROCESS.md):
   // a booster set beats a deck released the same day; the deck card goes in the note
@@ -105,7 +106,7 @@ for (const r0 of picks) {
   const en = bpCard?.releases.find((x) => x.enset && x.jpnum === p.jpnum) || bpCard?.releases.find((x) => x.enset);
   let image = r.scan ? `pk-${slug(r.name)}-${year}${alt ? '-tcg' : ''}.jpg` : '';
   if (image && !dry && !fetchScan(image, r.scan.url)) image = '';
-  let desc = `${r.name}’s first ${alt ? 'Pokémon Card Game ' : ''}card is ${name}${p.jpnum ? `, number ${p.jpnum} in` : isInsert ? ', given away in' : ' from'} ${setPhrase}, released in Japan ${p.month ? 'in ' + longDate(p.date, true) : (p.approx ? 'around ' : 'on ') + longDate(p.date)}.`;
+  let desc = `${r.name}’s first ${alt ? 'Pokémon Card Game ' : ''}card is ${name}${p.jpnum ? `, number ${p.jpnum} in` : isInsert ? ', given away in' : ' from'} ${setPhrase}, released in Japan ${p.month ? 'in ' + longDate(p.date, p.month === 'year' ? 'year' : true) : (p.approx ? 'around ' : 'on ') + longDate(p.date)}.`;
   if (r.promoFirst && p.kind === 'set') desc += ` It came out before ${r.name}’s first card in a booster set or deck (${r0.pick.jpset}, ${longDate(r0.pick.date)}).`;
   else if (r.promoFirst) desc += ` It was a promo card, given out before ${r.name} reached a booster set or deck (${r0.pick.jpset}, ${longDate(r0.pick.date)}). Bulbapedia’s release notes for the card give the date.`;
   if (isDeck) desc += ' It was first printed in a ready-to-play deck rather than a booster pack.';
