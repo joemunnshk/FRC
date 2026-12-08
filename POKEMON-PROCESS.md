@@ -363,3 +363,40 @@ Months come from Bulbapedia and murasaki-labs.org. No source gives a day. Card n
 - Meiji Get Cards in 2000: gold is April (cardcheckbox); silver is May (dream-hobby, western Japan) or August (cardcheckbox); blue metallic is October (dream-hobby) or November (cardcheckbox, Suruga-ya).
   - Smoochum's silver card beats Awakening Legends either way, but no photo has been found. A Carddass MOVIE31 (June 2000, one source) competes with it.
   - Suicune's blue metallic card is too close to call.
+
+## 7 December 2026 (evening): every Pokémon has an entry
+
+**All 1,025 Pokémon now have a first card on the site; 962 have a picture.**
+
+| Gen | Named | Picture |
+|---|---|---|
+| I | 151 | 129 |
+| II | 100 | 100 |
+| III | 135 | 97 |
+| IV | 107 | 104 |
+| V–IX | 532 | 532 |
+
+**The last 60 review-queue rows** were settled from each promo's Bulbapedia release notes
+(`.audit/pokemon/bpcard/`), written into `promo-resolutions.json` and loaded with `apply.mjs`:
+- 19 promos came first. Examples: Kecleon's movie card (7 July 2001, before Ruby and Sapphire), CoroCoro
+  inserts for Kyogre ex, Groudon ex, Jirachi and Armaldo ex, the 2003 Players Club Regis, Meiji
+  chocolate cards for Deoxys, Buizel, Chatot, Mantyke and Manaphy, and the Champions League Gimmighoul.
+- 21 promos came out the same day as the set card (Joe's rule: the set card counts, the note names the promo).
+- 9 ties inside unnumbered DP sets: the lowest English number counts.
+- "7 Illustrators" and "Online Illustration Exhibition" cards are exhibition art, never printed; they don't count.
+- 6 left open with "Still unresolved" notes: Plusle and Minun (Players Club EXP rewards), Latias and
+  Latios (the 002/J jumbo may have come with advance tickets), Heatran (visual book, same month), Darkrai (007/PPP).
+- `apply.mjs` now takes `month: 'year'` for a date known only to the year.
+
+**Pictures:** 40 official images (`official-direct.mjs`), 21 DP-era official images matched by HP and
+attack damage against the English card (two prints share a name in those sets), 22 Yahoo! Auctions photos.
+
+**Two data errors found and fixed:**
+- TCGdex files its Violet ex (SV1V) scans under the wrong numbers, so 10 entries showed the
+  pre-evolution (Pawmo showed Pawmi). They now use official images. Every other TCGdex scan on the
+  site was checked against TCGdex's Japanese card names and is right.
+- Bulbapedia sometimes gives the English number as the Japanese one: Poltchageist is 008/066, not 020/066.
+
+**Still to do:** 63 pictures (22 Gen I Carddass, 41 Gen III/IV cards from 2003–05). Yahoo searches by
+number have found nothing usable for these; Suruga-ya has clean scans but sits behind a Cloudflare check
+only Joe can pass.
