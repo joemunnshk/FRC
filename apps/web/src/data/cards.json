@@ -5159,7 +5159,7 @@
     "rawSales": 1,
     "priceBasis": "raw",
     "image": "",
-    "note": "Still unresolved: the year is provisional. The tin's own date is not established; 2016 is when the Complete Series came out on Blu-ray (13 December 2016). The lobby cards' numbering and printer have not been read off a card. The price rests on one sold listing (eBay, 15 September 2026)."
+    "note": "Still unresolved: the year is provisional. The tin's own date is not established; 2016 is when the Complete Series came out on DVD and Blu-ray (13 December 2016). The lobby cards' numbering and printer have not been read off a card. The price rests on one sold listing (eBay, 15 September 2026)."
   },
   {
     "id": "pavi-2026-nycc-promo",
@@ -20685,8 +20685,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2013-03-15"
+    "note": "A promo, Genesect 209/BW-P (the Plasma Blast 10/101 artwork), came with the April 2013 issue of CoroCoro Comic on 15 March 2013, the same day. When a promo and a set card share a release day, the site counts the set card.",
+    "released": "2013-03-15",
+    "noteKind": "info"
   },
   {
     "id": "honedge-2013-xy-beginning-set",
@@ -22303,7 +22304,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Another Lechonk card, 009/021 in the ex Starter Set Fuecoco & Ampharos ex, came out the same day. When a booster set and a deck share a release day, the site counts the set card.",
+    "note": "Lechonk also came out the same day, 20 January 2023, in three ex Starter Sets: Fuecoco & Ampharos ex (009/021), Quaxly & Mimikyu ex (009/023) and Sprigatito & Lucario ex (011/023, a different artwork). When a booster set and a deck share a release day, the site counts the set card.",
     "noteKind": "info",
     "released": "2023-01-20"
   },
@@ -22486,8 +22487,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
-    "released": "2016-12-09"
+    "note": "The same Cosmog card came out the same day, 9 December 2016, as 027/060 in Collection Sun and 022/059 in the Sun & Moon Starter Set. The site takes the lowest-numbered of the same-day printings, 026/060 in Collection Moon.",
+    "released": "2016-12-09",
+    "noteKind": "info"
   },
   {
     "id": "scorbunny-2019-v-starter-set-fire",
@@ -25240,8 +25242,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "A Suicune promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card. Meiji’s Blue Metallic Get Card of Suicune is dated October 2000 by one source and November 2000 by another, too close to call. Bandai’s Pokémon Kids card of Suicune came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001.",
-    "noteKind": "info",
+    "note": "A Suicune promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card. Still unresolved: Meiji’s Blue Metallic Get Card of Suicune is dated October 2000 by one source and November 2000 by another. Either date may be before this set, which would make the Meiji card Suicune’s first card. Bandai’s Pokémon Kids card of Suicune came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001.",
     "released": "2000-11-23"
   },
   {
@@ -25715,7 +25716,7 @@
     "categories": [
       "pokemon-tcg"
     ],
-    "note": "Wizards reprinted it in English as Black Star Promo 32.",
+    "note": "Wizards reprinted it in English as Black Star Promo 32, given out through the Pokémon League in March 2001.",
     "released": "2000-07-01",
     "noteKind": "info"
   },
@@ -25752,7 +25753,7 @@
     "categories": [
       "pokemon-tcg"
     ],
-    "note": "A Hitmontop promo was given out at screenings of the third film from 8 July 2000, the day after this set.",
+    "note": "A Hitmontop promo was given out at screenings of the third film from 8 July 2000, the day after this set. Wizards reissued that promo in English as Black Star Promo 37 in July 2001.",
     "released": "2000-07-07",
     "noteKind": "info"
   },
