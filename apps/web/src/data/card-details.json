@@ -2263,20 +2263,14 @@
     ]
   },
   "duel-masters-2002": {
-    "description": "Duel Masters is the game Wizards of the Coast built specifically for Japan. Launched in May 2002 with Takara, DM-01 simplified Magic's design into something faster and tied it to a manga and anime. It became one of the biggest card games in Japan, outselling Magic there for years, while barely registering in the West.",
+    "description": "Duel Masters is the game Wizards of the Coast built specifically for Japan. Launched in May 2002 with Takara, DM-01 simplified Magic's design into something faster and tied it to a manga and anime. It became one of the biggest card games in Japan, outselling Magic there for years, while barely registering in the West. Card 1/110 is Gran Gure, Space Guardian (天空の守護者グラン・ギューレ), a Light Guardian with 9000 power that can block but cannot attack players, illustrated by D-Suzuki. The picture is the card’s official image from Takara Tomy’s card database, not a photograph of a copy.",
     "funFacts": [
       "Designed by Magic's own publisher as a deliberately simpler game for the Japanese market",
       "Outsold Magic: The Gathering in Japan for much of the 2000s",
       "The English release was discontinued in 2006 while the Japanese game kept going"
     ],
-    "estimatedValue": "$1 to $400; early Japanese DM-01 rares carry the value Measured on this card: the middle half of ungraded sales falls between $10 and $30, median $20, from 10 sold singles, with the full range running Under $1 to $30. A PSA 9 has sold at $220.",
-    "gradedPrices": [
-      {
-        "grade": "PSA 9",
-        "price": "$220",
-        "sales": 1
-      }
-    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
     "exampleCert": null,
     "sources": [
       {
@@ -2286,6 +2280,10 @@
       {
         "label": "Duel Masters Asia — DM-01 archive",
         "url": "https://duelmastersasia.com/archive/dm01"
+      },
+      {
+        "label": "Takara Tomy — Duel Masters official card database, DM1 1/110",
+        "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm01-001"
       }
     ]
   },

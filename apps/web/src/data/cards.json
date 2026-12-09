@@ -1974,15 +1974,14 @@
     "noCardReason": "",
     "id": "duel-masters-2002",
     "franchise": "Duel Masters",
-    "character": "Bolshack Dragon",
+    "character": "Gran Gure, Space Guardian",
     "year": 2002,
-    "setInfo": "Wizards of the Coast / Takara DM-01 Base Set (Japan) — 8/110 ボルシャック・ドラゴン, 110 cards",
-    "rawPriceUsd": "$10 – $30",
-    "rawMedian": "$20",
-    "rawSales": 10,
-    "priceBasis": "raw",
-    "image": "duelmasters.jpg",
-    "note": "1/110 in the Japanese DM-01 is Gran Gure, Space Guardian, a Light very rare; Bolshack Dragon is 8/110. DM-01 numbers its cards, so this collection's convention points to 1/110. Bolshack Dragon stays here because it is the card the set is known by, and whether the tab should switch to Gran Gure is still to be decided. In the 2004 English Base Set the numbering differs."
+    "setInfo": "Wizards of the Coast / Takara DM-01 Base Set (Japan) — 1/110 天空の守護者グラン・ギューレ, 110 cards",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gran-gure-2002-dm01.jpg",
+    "note": "DM-01 went on sale as one set, so the first card is the lowest number, 1/110. Bolshack Dragon, the card the set is best known for and the one this entry used to show, is 8/110. In the 2004 English Base Set the numbering differs.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
