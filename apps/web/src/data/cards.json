@@ -2941,11 +2941,30 @@
     "franchise": "Terminator",
     "character": "The Terminator",
     "year": 1991,
+    "setInfo": "Impel Terminator 2: Judgment Day #1 'The Cyborg Returns' (140 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "terminator-1991-impel-1.jpg",
+    "note": "#1 shows the bare metal T-800 skeleton, with no human face. The first card with Arnold Schwarzenegger's face is #2, which has its own entry.",
+    "extraImages": [],
+    "noteKind": "info"
+  },
+  {
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "id": "terminator-model-101-1991-impel",
+    "franchise": "Terminator",
+    "character": "Model 101 (Arnold Schwarzenegger)",
+    "year": 1991,
     "setInfo": "Impel Terminator 2: Judgment Day #2 'Terminator 2 Judgment Day' (140 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "terminator-1991-impel-ra.jpg",
-    "note": "#2 is the film's poster image, Schwarzenegger's face half stripped to the metal skull. #1 'The Cyborg Returns' shows a bare T-800 endoskeleton and could be read as him too. #34, captioned 'Terminator', is the first card to carry his name alone.",
+    "note": "Card #1 'The Cyborg Returns' shows the bare metal skeleton and has its own entry, The Terminator. #2 is the first card with Schwarzenegger's face. #34 is captioned 'Terminator'.",
     "extraImages": [],
     "noteKind": "info"
   },
