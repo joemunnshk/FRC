@@ -56,7 +56,7 @@ const SLIDES = [
 ] as const
 
 /** How long each card stays before the next, when nobody has touched it. */
-const DWELL_MS = 6500
+const DWELL_MS = 3900
 
 /** The longest a change waits for its picture to decode before going anyway. */
 const DECODE_CAP_MS = 600

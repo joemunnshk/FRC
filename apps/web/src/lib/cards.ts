@@ -402,6 +402,9 @@ function withoutStickers(list: Card[]): Card[] {
   })
 }
 
+/** Whether a list has a photograph to show for this entry. */
+export const hasPicture = (card: Card): boolean => !card.virtual && !!card.image
+
 /** Whether this card is the first of its universe, for the card's own page. */
 export function isUniverseFirst(card: Card): boolean {
   return UNIVERSE_FIRST_IDS.has(card.id)
@@ -567,7 +570,7 @@ export const TAB_BLURBS: Record<Tab, string> = {
   rookies: 'The first card ever printed for each character, one entry per character.',
   universe: 'The single earliest card in each franchise. Disney has one, Marvel has one.',
   tcg: 'The first card of each trading card game, from the game itself rather than its characters.',
-  pokemon: 'All 1,025 Pokémon in Pokédex order, with the first card for each one that has been found.',
+  pokemon: 'The first card for each Pokémon, in Pokédex order. To see all 1,025, untick “Hide cards without pictures”.',
 }
 
 export const TAB_LABELS_SHORT: Record<Tab, string> = {

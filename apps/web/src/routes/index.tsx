@@ -9,6 +9,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   cards,
   cardsInTab,
+  hasPicture,
   pokemonListTcg,
   cardStatus,
   TAB_LABELS,
@@ -586,6 +587,8 @@ type GallerySearch = {
   tcg?: true
   /** Every list: true swaps each sticker for the first card that is not one. */
   cards?: true
+  /** Every list: true also shows entries with no photograph, hidden by default. */
+  nopics?: true
 }
 
 /** A tickbox in the query string. */
@@ -615,6 +618,7 @@ function withoutDefaults(s: GallerySearch): GallerySearch {
   if (s.type) out.type = s.type
   if (s.tcg) out.tcg = true
   if (s.cards) out.cards = true
+  if (s.nopics) out.nopics = true
   if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
   if (s.view && s.view !== 'gallery') out.view = s.view
   if (s.card) out.card = s.card
@@ -674,6 +678,7 @@ export const gallerySearch = (search: Record<string, unknown>): GallerySearch =>
     type: oneOf(search.type, TYPES),
     tcg: isOn(search.tcg),
     cards: isOn(search.cards),
+    nopics: isOn(search.nopics),
     sort: oneOf(search.sort, SORT_KEYS),
     view: oneOf(search.view, VIEWS),
     /* The card being read without leaving the gallery. It is a search
@@ -730,6 +735,9 @@ export function HomePage() {
   const tcgOnly = isPokemon && params.tcg === true
   /* "Hide stickers" (Joe, 9 Dec 2026). Pokémon TCG only already has none. */
   const cardsOnly = params.cards === true
+  /* Entries with no photograph are hidden until a reader asks for them
+     (Joe, 9 Dec 2026). Their pages and search-engine listings are unchanged. */
+  const picturesOnly = params.nopics !== true
   const openCardId = typeof params.card === 'string' ? params.card : undefined
 
   /* A link made before the lists became paths. Resolve it to the path it
@@ -934,7 +942,8 @@ export function HomePage() {
        panel, and a Pokémon with no first card identified has no page: drawing
        one led to a 404. There, the draw is from the entries that have one. */
     const wide = window.matchMedia('(min-width: 1024px)').matches
-    const list = cardsInTab(tab, cardsOnly)
+    const all = cardsInTab(tab, cardsOnly)
+    const list = picturesOnly ? all.filter(hasPicture) : all
     const pool = wide ? list : list.filter((c) => !c.virtual)
     let card = pool[Math.floor(Math.random() * pool.length)]
     if (open && pool.length > 1) {
@@ -959,7 +968,7 @@ export function HomePage() {
     peekedTile.current = null
     if (peek) setTrail((t) => [...t, peek].slice(-MAX_TRAIL))
     setPeek(card)
-  }, [peek, openCardId, navigate, tab, cardsOnly])
+  }, [peek, openCardId, navigate, tab, cardsOnly, picturesOnly])
 
   /** Back to the card the last roll replaced. Already decoded, so instant. */
   const goBack = useCallback(() => {
@@ -1051,10 +1060,16 @@ export function HomePage() {
     }
   }, [openCardId, closeCard])
 
-  const inTab = useMemo(
+  const everyInTab = useMemo(
     () => (tcgOnly ? pokemonListTcg : cardsInTab(tab, cardsOnly)),
     [tab, tcgOnly, cardsOnly],
   )
+  const inTab = useMemo(
+    () => (picturesOnly ? everyInTab.filter(hasPicture) : everyInTab),
+    [everyInTab, picturesOnly],
+  )
+  /* A list with no stickers in it has no use for the box that hides them. */
+  const hasStickers = useMemo(() => cardsInTab(tab).some((c) => c.sticker), [tab])
 
   /**
    * How many cards sit behind each filter. These are three constants over a
@@ -1064,8 +1079,13 @@ export function HomePage() {
    */
   const tabCounts = useMemo(
     () =>
-      Object.fromEntries(TABS.map((t) => [t, cardsInTab(t, cardsOnly).length])) as Record<Tab, number>,
-    [cardsOnly],
+      Object.fromEntries(
+        TABS.map((t) => {
+          const list = cardsInTab(t, cardsOnly)
+          return [t, picturesOnly ? list.filter(hasPicture).length : list.length]
+        }),
+      ) as Record<Tab, number>,
+    [cardsOnly, picturesOnly],
   )
 
   /** How many cards sit in each universe, so the dropdown can show its size. */
@@ -1093,12 +1113,12 @@ export function HomePage() {
 
   /** Whether anything inside the collapsed drawer is actually doing work. */
   const filtersChanged =
-    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
+    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || !picturesOnly || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
 
-  const filtered = useMemo(() => {
-    // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
-    const query = fold(search.trim())
-    const result = inTab.filter((card) => {
+  const matches = useCallback(
+    (card: Card) => {
+      // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
+      const query = fold(search.trim())
       const matchesQuery = query === '' || matchesSearch(card, query)
       /* The Pokémon list is all one universe, so its filters are the
          Pokédex's own: generation, region and type. A type matches either
@@ -1113,9 +1133,13 @@ export function HomePage() {
           (!dexType || d.types.includes(dexType))
         )
       }
-      const matchesUniverse = universe === 'All' || getUniverse(card.franchise) === universe
-      return matchesUniverse && matchesQuery
-    })
+      return matchesQuery && (universe === 'All' || getUniverse(card.franchise) === universe)
+    },
+    [search, universe, isPokemon, gen, region, dexType],
+  )
+
+  const filtered = useMemo(() => {
+    const result = inTab.filter(matches)
 
     return result.sort((a, b) => {
       if (sort === 'dex') return (a.dex?.no ?? 9999) - (b.dex?.no ?? 9999)
@@ -1154,7 +1178,11 @@ export function HomePage() {
       }
       return compareChronologically(a, b, sort === 'newest')
     })
-  }, [inTab, search, universe, sort, isPokemon, gen, region, dexType])
+  }, [inTab, matches, sort])
+
+  /* A search that only finds entries with no photograph says so, rather than
+     claiming the character is not here. */
+  const hiddenMatches = filtered.length === 0 && picturesOnly ? everyInTab.filter(matches).length : 0
 
   /* Said only when a filter has actually narrowed the list; the tab pill
      already gives the full count. Empty otherwise, in a slot that stays. */
@@ -1178,7 +1206,7 @@ export function HomePage() {
   function goTo(nextTab: Tab, nextView: View, keep?: GallerySearch) {
     navigate({
       to: listPath(nextTab, nextView),
-      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, ...keep }),
+      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, nopics: params.nopics, ...keep }),
       resetScroll: false,
     } as unknown as NavArgs)
   }
@@ -1217,6 +1245,7 @@ export function HomePage() {
       type: undefined,
       tcg: undefined,
       cards: undefined,
+      nopics: undefined,
       sort: DEFAULT_SORT[tab],
     })
   }
@@ -1481,14 +1510,6 @@ export function HomePage() {
                   ))}
                 </select>
               </label>
-              <label className="control pill-check">
-                <input
-                  type="checkbox"
-                  checked={tcgOnly}
-                  onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
-                />
-                <span>Pokémon TCG only</span>
-              </label>
             </>
           ) : (
             <label className="control pill-select w-universe">
@@ -1503,17 +1524,6 @@ export function HomePage() {
               </select>
             </label>
           )}
-
-          {/* On every list, not only Pokémon: stickers are graded and count as
-              firsts here, but some collectors want cardboard only. */}
-          <label className="control pill-check">
-            <input
-              type="checkbox"
-              checked={cardsOnly}
-              onChange={(e) => update({ cards: e.target.checked ? true : undefined })}
-            />
-            <span>Hide stickers</span>
-          </label>
 
           <label className="control pill-select w-sort">
             <span className="pill-label">Sort</span>
@@ -1531,6 +1541,41 @@ export function HomePage() {
               <option value="pop-low">Fewest PSA graded</option>
             </select>
           </label>
+
+          {/* The tickboxes, one above another at the end of the row, so the
+              dropdowns before them line up from list to list. */}
+          <div className="ticks">
+            {isPokemon && (
+              <label className="control tick">
+                <input
+                  type="checkbox"
+                  checked={tcgOnly}
+                  onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
+                />
+                <span>Pokémon TCG only</span>
+              </label>
+            )}
+            {/* Stickers are graded and count as firsts here, but some
+                collectors want cardboard only. */}
+            {hasStickers && (
+              <label className="control tick">
+                <input
+                  type="checkbox"
+                  checked={cardsOnly}
+                  onChange={(e) => update({ cards: e.target.checked ? true : undefined })}
+                />
+                <span>Hide stickers</span>
+              </label>
+            )}
+            <label className="control tick">
+              <input
+                type="checkbox"
+                checked={picturesOnly}
+                onChange={(e) => update({ nopics: e.target.checked ? undefined : true })}
+              />
+              <span>Hide cards without pictures</span>
+            </label>
+          </div>
 
           {/* Three counts used to sit on screen at once: this one, the active
               tab's own count two rows above, and the footer total — two of
@@ -1571,7 +1616,16 @@ export function HomePage() {
           the moment it was needed. It sits outside both views now. */}
       {filtered.length === 0 && (
         <div className="empty-state">
-          <p>No cards match your search.</p>
+          <p>
+            {hiddenMatches > 0
+              ? `${hiddenMatches === 1 ? '1 match has' : `${hiddenMatches} matches have`} no picture yet.`
+              : 'No cards match your search.'}
+          </p>
+          {hiddenMatches > 0 && (
+            <button className="reset-filters" onClick={() => update({ nopics: true })}>
+              Show cards without pictures
+            </button>
+          )}
           <button className="reset-filters" onClick={resetFilters}>
             Reset all filters
           </button>
