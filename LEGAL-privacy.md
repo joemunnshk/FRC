@@ -4,7 +4,7 @@
 
 _Last updated: [DATE]_
 
-This page says what Fictional Rookie Cards (FRC) does with information about you. The site itself collects nothing, the company hosting it keeps server logs the way every web host does, and the correction form collects only what you choose to type into it.
+This page says what Fictional Rookie Cards (FRC) does with information about you. The site counts page views without identifying anyone, the company hosting it keeps server logs the way every web host does, and the correction form collects only what you choose to type into it.
 
 ## Who is responsible
 
@@ -15,21 +15,26 @@ This page says what Fictional Rookie Cards (FRC) does with information about you
 - No accounts, no login, no profiles, no personalisation.
 - No payments. The site takes no money and handles no card details.
 - No advertising, no ad networks, no ad trackers.
-- No analytics. There is no Google Analytics, no Plausible, no Fathom, nothing of that kind installed at the time of writing. Page views are not counted.
 - No cookies set by the site.
 - No tracking pixels, no fingerprinting scripts, no embedded social media widgets.
 - No newsletter and no mailing list.
 - No data sold or shared with anyone for marketing, because there is no data to sell.
 
-If analytics or cookies are ever added, this page gets updated before the change goes live, and it will name the tool and say what the tool collects.
+## Counting visits
+
+The site uses Cloudflare Web Analytics, a script from Cloudflare that reports which pages are opened, the page a visitor came from, the country, the type of browser and device, and how fast pages load. Cloudflare says it uses no cookies or local storage for this and does not fingerprint visitors. [OWNER NAME OR HANDLE] sees totals, not people.
+
+The footer also shows a running total of page views. It is a single number kept in a Cloudflare database. Nothing about the visitor is stored with it.
+
+If cookies or another analytics tool are ever added, this page gets updated before the change goes live.
 
 ## Server logs at the host
 
-The site is static files served by GitHub Pages. When your browser asks for a page, GitHub's servers answer, and GitHub records technical information in the process. That normally includes your IP address, the time of the request, which file you asked for, your browser's user agent string, and the page you came from.
+The site is static files served by Cloudflare Pages. When your browser asks for a page, Cloudflare's servers answer, and Cloudflare records technical information in the process. That normally includes your IP address, the time of the request, which file you asked for, your browser's user agent string, and the page you came from.
 
-Those logs belong to GitHub, not to FRC. [OWNER NAME OR HANDLE] cannot see them, cannot search them, and gets no reports or dashboards from them. GitHub uses them to serve the site, keep it up and deal with abuse of its network. GitHub publishes its privacy statement on docs.github.com, which covers what it does with that data and how long it keeps it, and GitHub is the right party to ask about it.
+Those logs belong to Cloudflare, not to FRC. [OWNER NAME OR HANDLE] gets only traffic totals from Cloudflare, not the logs themselves. Cloudflare uses them to serve the site, keep it up and deal with abuse of its network. Cloudflare publishes its privacy policy on cloudflare.com, which covers what it does with that data and how long it keeps it, and Cloudflare is the right party to ask about it.
 
-There is no way to read the site without your request reaching GitHub, in the same way that there is no way to visit any website without its host seeing the connection.
+There is no way to read the site without your request reaching Cloudflare, in the same way that there is no way to visit any website without its host seeing the connection.
 
 ## Your browser's own storage
 
@@ -39,7 +44,7 @@ At the time of writing the site stores nothing in local storage at all.
 
 ## The correction form
 
-The form at [CORRECTION FORM URL] is hosted by Tally. When you open it you are on Tally's site rather than on GitHub Pages, so Tally's own terms and privacy notice apply to that visit alongside this page.
+The form at [CORRECTION FORM URL] is hosted by Tally. When you open it you are on Tally's site rather than on Cloudflare Pages, so Tally's own terms and privacy notice apply to that visit alongside this page.
 
 The form collects:
 
@@ -64,7 +69,7 @@ Copyright notices and counter-notices are an exception to the general rule about
 
 ## Children
 
-The site is a reference database about trading cards, and it is fine for anyone to read. It is not aimed at children. Reading it hands over no personal information at all, because the site collects none.
+The site is a reference database about trading cards, and it is fine for anyone to read. It is not aimed at children. Reading it needs no account and no personal details.
 
 The correction form is different, because it asks for an optional email address and accepts uploads. Do not use the form if you are under 13, or under 16 where the law in your country sets that age. If you are a parent or guardian and you think a child has sent something through the form, write to [CONTACT EMAIL] and it will be deleted.
 
@@ -75,7 +80,7 @@ The correction form is different, because it asks for an optional email address 
 - Published entries and published photographs stay up while the site is up. A reference site that deletes its own records is no use to anyone.
 - Form submissions stay in the Tally account and in the mailbox for as long as they are useful. That means until the correction is made or rejected, plus a period afterwards to keep a record of why an entry says what it says. Submissions that led nowhere get deleted after [RETENTION PERIOD]. Ask and yours gets deleted sooner.
 - Copyright notices, counter-notices and the replies to them are kept for [RETENTION PERIOD], because they are the record of what was asked for and what was done about it.
-- GitHub's server logs are kept on GitHub's schedule, which [OWNER NAME OR HANDLE] neither controls nor sees.
+- Cloudflare's server logs are kept on Cloudflare's schedule, which [OWNER NAME OR HANDLE] neither controls nor sees.
 
 ## Your rights
 
@@ -83,7 +88,7 @@ Wherever you live, you can write to [CONTACT EMAIL] and ask what the site holds 
 
 ### If you are in the EU, the UK or Switzerland
 
-[OWNER NAME OR HANDLE] is the data controller for the correction form and for email correspondence. GitHub and Tally handle data for their own purposes as well, so for the parts they collect themselves they are controllers in their own right.
+[OWNER NAME OR HANDLE] is the data controller for the correction form and for email correspondence. Cloudflare and Tally handle data for their own purposes as well, so for the parts they collect themselves they are controllers in their own right.
 
 The lawful basis for each kind of data:
 
@@ -105,7 +110,7 @@ There is no automated decision-making or profiling to object to. The site does n
 
 To use any of these rights, write to [CONTACT EMAIL]. The law allows a month to reply. One person reads the mailbox and the aim is days rather than weeks.
 
-Data leaving the EU and the UK: GitHub and Tally are the ones moving data across borders here, not FRC, and each relies on its own safeguards for that, such as standard contractual clauses. Their privacy notices set out the detail. [OWNER NAME OR HANDLE] reads the mailbox in [JURISDICTION].
+Data leaving the EU and the UK: Cloudflare and Tally are the ones moving data across borders here, not FRC, and each relies on its own safeguards for that, such as standard contractual clauses. Their privacy notices set out the detail. [OWNER NAME OR HANDLE] reads the mailbox in [JURISDICTION].
 
 Complaints: if you think your data has been mishandled, say so at [CONTACT EMAIL] first, because most of it is fixable the same day. You can also complain to a data protection authority. In the UK that is the Information Commissioner's Office. In the EU it is the authority for the country you live in.
 

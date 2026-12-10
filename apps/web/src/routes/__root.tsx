@@ -1,6 +1,7 @@
 import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
 import { LogoMark } from '../components/Logo'
+import { ViewCounter } from '../components/ViewCounter'
 import { cards, EBAY_DISCLOSURE } from '../lib/cards'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LEGAL_READY } from '../lib/legal'
@@ -41,6 +42,7 @@ function RootLayout() {
   const onMethod = useRouterState({
     select: (state) => state.location.pathname.replace(/\/$/, '').endsWith('/method'),
   })
+  const path = useRouterState({ select: (state) => state.location.pathname })
   /* On a card page the bar's correction link carries the card, so the form
      opens already knowing which entry is being questioned. */
   const cardId = useRouterState({
@@ -228,7 +230,8 @@ function RootLayout() {
         )}
         {/* The one collection total. The toolbar used to print a second,
             different number under the same word. */}
-        <span>{cards.length} cards in all</span>
+        <span className="foot-total">{cards.length} cards in all</span>
+        <ViewCounter path={path} />
         {/* Affiliate disclosure (eBay Partner Network terms, FTC guidance).
             Also printed under every eBay button. */}
         <span>{EBAY_DISCLOSURE}</span>

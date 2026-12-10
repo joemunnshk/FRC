@@ -1948,7 +1948,7 @@ main:focus {
 
   /* Three stacked lines is a lot of footer on a phone, and the total is
      already on the first tab pill at the top of the page. */
-  .site-foot > span:last-child {
+  .site-foot > .foot-total {
     display: none;
   }
 }
