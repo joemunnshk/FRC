@@ -5158,7 +5158,7 @@
     "rawSales": 1,
     "priceBasis": "raw",
     "image": "",
-    "note": "Still unresolved: the year is provisional. The tin's own date is not established; 2016 is when the Complete Series came out on DVD and Blu-ray (13 December 2016). The lobby cards' numbering and printer have not been read off a card. The price rests on one sold listing (eBay, 15 September 2026)."
+    "note": "Still unresolved: the year is provisional. The tin's own date is not established; 2016 is when the Complete Series came out on Blu-ray (13 December 2016). The lobby cards' numbering and printer have not been read off a card. The price rests on one sold listing (eBay, 15 September 2026)."
   },
   {
     "id": "pavi-2026-nycc-promo",
@@ -24140,7 +24140,7 @@
     "franchise": "Pokémon",
     "character": "Igglybuff",
     "year": 2000,
-    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE33 (Cleffa, Igglybuff and Smoochum), prism (Japan, June 2000)",
+    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE33 (Cleffa, Igglybuff and Smoochum) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
@@ -24150,8 +24150,25 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Meiji’s silver Get Card of Igglybuff, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. An Igglybuff promo was given out at screenings of the third film from 8 July 2000. Bandai’s Pokémon Kids card of Igglybuff came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000.",
-    "released": "2000-06-01"
+    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Igglybuff, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. An Igglybuff promo was given out at screenings of the third film from 8 July 2000. Bandai’s Pokémon Kids card of Igglybuff came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000."
+  },
+  {
+    "id": "igglybuff-2000-crossing-the-ruins",
+    "franchise": "Pokémon",
+    "character": "Igglybuff",
+    "year": 2000,
+    "setInfo": "Pokémon Card Game ‘Crossing the Ruins...’ Igglybuff (Japan, 7 July 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-igglybuff-2000.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon-tcg"
+    ],
+    "note": "",
+    "released": "2000-07-07"
   },
   {
     "id": "togetic-2000-gold-silver-to-a",
@@ -24561,7 +24578,7 @@
     "franchise": "Pokémon",
     "character": "Unown",
     "year": 2000,
-    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE23 (Unown), prism (Japan, June 2000)",
+    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE23 (Unown) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
@@ -24571,8 +24588,25 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Unown E, N and O promos in Premium File 2 came on 8 July 2000. Bandai’s Pokémon Kids card of Unown came later: it first appeared in New Pokémon Kids Series II (Part 2), August 2000.",
-    "released": "2000-06-01",
+    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Unown E, N and O promos in Premium File 2 came on 8 July 2000. Bandai’s Pokémon Kids card of Unown came later: it first appeared in New Pokémon Kids Series II (Part 2), August 2000."
+  },
+  {
+    "id": "unown-2000-crossing-the-ruins",
+    "franchise": "Pokémon",
+    "character": "Unown",
+    "year": 2000,
+    "setInfo": "Pokémon Card Game ‘Crossing the Ruins...’ Unown A (Japan, 7 July 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-unown-2000.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon-tcg"
+    ],
+    "note": "Crossing the Ruins... had six Unown cards (A, D, F, I, M and U), and Japanese cards of that era are unnumbered. The site takes Unown A, the lowest of them in the English printing (Neo Discovery 14/75).",
+    "released": "2000-07-07",
     "noteKind": "info"
   },
   {
@@ -24784,7 +24818,7 @@
     "franchise": "Pokémon",
     "character": "Teddiursa",
     "year": 2000,
-    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE16 (Teddiursa and Flaaffy), prism (Japan, June 2000)",
+    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE16 (Teddiursa and Flaaffy) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
@@ -24794,8 +24828,25 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Meiji’s silver Get Card of Teddiursa, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. Bandai’s Pokémon Kids card of Teddiursa came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001.",
-    "released": "2000-06-01"
+    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Teddiursa, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. Bandai’s Pokémon Kids card of Teddiursa came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001."
+  },
+  {
+    "id": "teddiursa-2000-crossing-the-ruins",
+    "franchise": "Pokémon",
+    "character": "Teddiursa",
+    "year": 2000,
+    "setInfo": "Pokémon Card Game ‘Crossing the Ruins...’ Teddiursa (Japan, 7 July 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-teddiursa-2000.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon-tcg"
+    ],
+    "note": "",
+    "released": "2000-07-07"
   },
   {
     "id": "ursaring-2000-crossing-the-ruins",
@@ -24989,7 +25040,7 @@
     "franchise": "Pokémon",
     "character": "Houndour",
     "year": 2000,
-    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE34 (Houndour and Pikachu), prism (Japan, June 2000)",
+    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE34 (Houndour and Pikachu) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
@@ -24999,8 +25050,25 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Bandai’s Pokémon Kids card of Houndour came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001.",
-    "released": "2000-06-01",
+    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Bandai’s Pokémon Kids card of Houndour came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001."
+  },
+  {
+    "id": "houndour-2000-crossing-the-ruins",
+    "franchise": "Pokémon",
+    "character": "Houndour",
+    "year": 2000,
+    "setInfo": "Pokémon Card Game ‘Crossing the Ruins...’ Houndour (Japan, 7 July 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-houndour-2000.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon-tcg"
+    ],
+    "note": "Crossing the Ruins... had two Houndour cards, and Japanese cards of that era are unnumbered. The site takes the holo, the lower of the two in the English printing (Neo Discovery 5/75; the other is 39/75).",
+    "released": "2000-07-07",
     "noteKind": "info"
   },
   {
@@ -25759,7 +25827,7 @@
     "franchise": "Pokémon",
     "character": "Smoochum",
     "year": 2000,
-    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE31 (Smoochum and Magby), prism (Japan, June 2000)",
+    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE31 (Smoochum and Magby) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
@@ -25769,8 +25837,25 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Meiji’s silver Get Card of Smoochum, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier; no photograph of it has been found. A Smoochum promo came later, in the January 2001 CoroCoro (15 December 2000). Bandai’s Pokémon Kids card of Smoochum came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001.",
-    "released": "2000-06-01"
+    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Smoochum, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier; no photograph of it has been found. A Smoochum promo came later, in the January 2001 CoroCoro (15 December 2000). Bandai’s Pokémon Kids card of Smoochum came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001."
+  },
+  {
+    "id": "smoochum-2000-awakening-legends",
+    "franchise": "Pokémon",
+    "character": "Smoochum",
+    "year": 2000,
+    "setInfo": "Pokémon Card Game ‘Awakening Legends’ Smoochum (Japan, 23 November 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pk-smoochum-2000.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon-tcg"
+    ],
+    "note": "",
+    "released": "2000-11-23"
   },
   {
     "id": "togepi-1998-carddass-anime-collection",
