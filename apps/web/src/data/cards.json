@@ -1042,18 +1042,12 @@
     "franchise": "Toy Story",
     "character": "Woody",
     "year": 1995,
-    "setInfo": "SkyBox Toy Story #1, 90-card base set — shown: #31 ‘Woody’, PSA 9",
+    "setInfo": "SkyBox Toy Story #1 ‘You’ve Got a Friend in Me’ (USA, 90-card base set)",
     "rawPriceUsd": "$15 – $60",
     "rawMedian": "$30",
     "rawMedianFromRange": true,
     "priceBasis": "set",
-    "image": "toy-story-1995-skybox-psa.jpg",
-    "extraImages": [
-      {
-        "file": "toy-story-1995-skybox-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
+    "image": "woody-1995-skybox-1.jpg",
     "noCardReason": "",
     "mediaRank": 22,
     "revenueBillions": 16,
@@ -2277,14 +2271,14 @@
     "setInfo": "Nintendo Power “Super Power Club” Power Challenge card #129, Wario Land: Super Mario Land 3 (United States) — 170 cards, issued six to a perforated sheet inside the magazine",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy has been obtained.",
+    "image": "wario-1994-super-power-club-129.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The card's year is now settled: its back gives Wario Land's release as March 1994, and the series ended with Nintendo Power volume 67 in December 1994. Card #39, Super Mario Land 2, names Wario in its text but its artwork does not show him. A Nagasakiya telephone card for the Super Famicom game Mario & Wario (released in Japan on 27 August 1993) shows Wario, and if it was issued with the game in 1993 it is his first card. It carries no date, and none has been found for it."
+    "note": "The card's back gives Wario Land's release as March 1994, and the series ended with Nintendo Power volume 67 in December 1994. Card #39, Super Mario Land 2, names Wario in its text but its artwork does not show him. A Nagasakiya telephone card for the Super Famicom game Mario & Wario (released in Japan on 27 August 1993) shows Wario, and if it was issued with the game in 1993 it is his first card. It carries no date, and none has been found for it."
   },
   {
     "id": "waluigi-2003-mario-party-e",
@@ -3445,14 +3439,14 @@
     "setInfo": "Wonder Bread DC Heroes / Warner Bros. 'Tasmanian Devil' (1974), unnumbered, 30 cards",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "tasmanian-devil-1974-wonder-bread.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The 1964 Primrose Bugs Bunny set is ten years earlier and holds the first card of most of this cast, but no Taz could be found on it, and TCDB's Tasmanian Devil page lists no Primrose card. Of the cards not yet seen, TCDB lists #34 'Like My New Car?', #37 'An After Carrots Nap' and #42 'Stocking Up For Winter' as Bugs Bunny cards, and #43 is titled 'Hold On Bugs!'. #36 is still unidentified. The caption on the Wonder Bread card has not been seen."
+    "note": "The 1964 Primrose Bugs Bunny set is ten years earlier and holds the first card of most of this cast, but no Taz could be found on it, and TCDB's Tasmanian Devil page lists no Primrose card. Of the cards not yet seen, TCDB lists #34 'Like My New Car?', #37 'An After Carrots Nap' and #42 'Stocking Up For Winter' as Bugs Bunny cards, and #43 is titled 'Hold On Bugs!'. #36 is still unidentified."
   },
   {
     "id": "lisa-simpson-1990-topps",
@@ -4919,7 +4913,7 @@
     "setInfo": "Topps Marvel Super Heroes Stickers 'Silver Surfer', 'You'll take a shine to me!' (unnumbered, 40 characters)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "silver-surfer-1976-topps-psa.jpg",
     "note": "The 1976 stickers are unnumbered, so the sticker is named by character. The 1966 Donruss Marvel Super Heroes set has not been re-checked for him. A 1975 Spanish album by Cropan lists him as piece #76. Those pieces are plastic rather than card, so they are not counted here.",
     "sticker": true,
     "cardInstead": "silver-surfer-1977-jotastar"
@@ -4972,7 +4966,7 @@
     "setInfo": "Topps Marvel Super Heroes Stickers (unnumbered) ‘Sgt. Fury’, ‘War makes me fighting mad!’",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "nick-fury-1976-topps-sticker.jpg",
     "note": "A 1975 Spanish album by Cropan lists him as piece #62. Those pieces are plastic rather than card, so they are not counted here.",
     "sticker": true,
     "cardInstead": "nick-fury-1980-terrabusi",
@@ -5992,8 +5986,8 @@
     "setInfo": "O-Pee-Chee Nintendo Game Packs Series 2 scratch-off card, Metroid Screen 1 of 9 (Canada, numbered within each game)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "samus-1989-opc-metroid-screen-1.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -7266,17 +7260,17 @@
     "franchise": "The Pink Panther",
     "character": "The Pink Panther",
     "year": 1976,
-    "setInfo": "Whitman The Pink Panther Card Game (USA, 45 cards)",
+    "setInfo": "Whitman The Pink Panther Card Game, Pink Panther card (USA, 1976, 45 cards, unnumbered)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pink-panther-1976-whitman-card.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "cards-only"
     ],
-    "note": "No picture of a single card was found, so the lowest card showing him is not known. A Dutch Pink Panther kwartet also exists with no date, and the pieces in other countries were not fully searched."
+    "note": "A Dutch Pink Panther kwartet also exists with no date, and card games in other countries were not fully searched."
   },
   {
     "id": "wonderwoman-1966-foldees",
@@ -7286,14 +7280,21 @@
     "setInfo": "Topps Comic Book Foldees #12 ‘Wonder Woman the Amazon / Wanda the Witch / Babe Ruth the Slugger’, numbered on the card itself, 12 of 44",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "wonder-woman-1966-foldees-12.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "#12 is a 1966 Topps card, printed 'No. 12 in a series of 44', and not a 1968 A&BC renumbering. No photograph of #12 folded to its Wonder Woman panel has been found for this page."
+    "note": "A European printing of #12 has the same number but German, French and Dutch instructions. Dealers date it to 1968. The American card shown reads ‘Refold to make 9 funny pictures’.",
+    "extraImages": [
+      {
+        "file": "wonder-woman-1966-foldees-12-open.jpg",
+        "caption": "The whole card opened out, with ‘No. 12 in a series of 44’ on the left panel."
+      }
+    ],
+    "noteKind": "info"
   },
   {
     "id": "aquaman-1966-foldees",
@@ -7798,7 +7799,7 @@
     "character": "Rey",
     "year": 2015,
     "setInfo": "Topps Star Wars Journey to The Force Awakens #84 'Rey pilots her speeder'",
-    "image": "",
+    "image": "rey-2015-journey-84.jpg",
     "rawPriceUsd": "—"
   },
   {
