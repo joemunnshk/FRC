@@ -8745,7 +8745,9 @@
     "setInfo": "Bandai Pokémon Carddass Part 1 No.006 リザードン, prism, Japan, 21–30 September 1996",
     "rawPriceUsd": "—",
     "released": "1996-09-21",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "charizard-1996-expansion-pack"
   },
   {
     "id": "mewtwo-1996-snack",
@@ -8785,7 +8787,9 @@
     "setInfo": "Bandai Pokémon Carddass Part 2 No.150 ミュウツー (#75 in the Part 2 list), prism, Japan, 1–10 October 1996",
     "rawPriceUsd": "—",
     "released": "1996-10-01",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "mewtwo-1996-expansion-pack"
   },
   {
     "id": "gengar-1996-snack",
@@ -8844,7 +8848,9 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1996/pokemon-japanese-bandai-carddass-vending/55389"
     },
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "gengar-1997-mystery-of-the-fossils"
   },
   {
     "franchise": "Yu-Gi-Oh!",
@@ -9113,7 +9119,9 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1996/pokemon-japanese-bandai-carddass-vending/55389"
     },
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "mew-1997-february-1997-issue-of"
   },
   {
     "id": "lugia-1999-carddass-anime-collection",
@@ -9131,7 +9139,9 @@
       "pokemon"
     ],
     "note": "MOVIE22, a prism of Lugia with Ash, Pikachu, Misty and Melody, is in the same part; MOVIE21 is the lower number. The month of Part 6 is not known; Lugia’s film, Revelation Lugia, opened in Japan on 17 July 1999. The first game card, Neo Genesis No.249, came out on 4 February 2000.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "lugia-2000-neo"
   },
   {
     "franchise": "Pokémon",
@@ -9486,7 +9496,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "bulbasaur-1996-expansion-pack"
   },
   {
     "id": "ivysaur-1996-snack",
@@ -9524,7 +9536,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "ivysaur-1996-expansion-pack"
   },
   {
     "id": "venusaur-1996-snack",
@@ -9563,7 +9577,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "venusaur-1996-expansion-pack"
   },
   {
     "id": "charmander-1996-club",
@@ -9602,7 +9618,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "charmander-1996-expansion-pack"
   },
   {
     "id": "charmeleon-1996-snack",
@@ -9640,7 +9658,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "charmeleon-1996-expansion-pack"
   },
   {
     "id": "squirtle-1996-club",
@@ -9679,7 +9699,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "squirtle-1996-expansion-pack"
   },
   {
     "id": "wartortle-1996-snack",
@@ -9717,7 +9739,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "wartortle-1996-expansion-pack"
   },
   {
     "id": "blastoise-1996-snack",
@@ -9756,7 +9780,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "blastoise-1996-expansion-pack"
   },
   {
     "id": "caterpie-1996-snack",
@@ -9795,7 +9821,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "caterpie-1996-expansion-pack"
   },
   {
     "id": "metapod-1996-snack",
@@ -9834,7 +9862,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "metapod-1996-expansion-pack"
   },
   {
     "id": "butterfree-1996-snack",
@@ -9873,7 +9903,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "butterfree-1997-pokemon-jungle"
   },
   {
     "id": "weedle-1996-snack",
@@ -9912,7 +9944,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "weedle-1996-expansion-pack"
   },
   {
     "id": "kakuna-1996-snack",
@@ -9951,7 +9985,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "kakuna-1996-expansion-pack"
   },
   {
     "id": "beedrill-1996-snack",
@@ -9990,7 +10026,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "beedrill-1996-expansion-pack"
   },
   {
     "id": "pidgey-1996-club",
@@ -10029,7 +10067,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "pidgey-1996-expansion-pack"
   },
   {
     "id": "pidgeotto-1996-snack",
@@ -10068,7 +10108,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "pidgeotto-1996-expansion-pack"
   },
   {
     "id": "pidgeot-1996-snack",
@@ -10107,7 +10149,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "pidgeot-1997-pokemon-jungle"
   },
   {
     "id": "rattata-1996-club",
@@ -10146,7 +10190,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "rattata-1996-expansion-pack"
   },
   {
     "id": "raticate-1996-snack",
@@ -10185,7 +10231,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "raticate-1996-expansion-pack"
   },
   {
     "id": "spearow-1996-snack",
@@ -10224,7 +10272,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "spearow-1997-pokemon-jungle"
   },
   {
     "id": "fearow-1996-snack",
@@ -10263,7 +10313,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "fearow-1997-pokemon-jungle"
   },
   {
     "id": "ekans-1996-snack",
@@ -10302,7 +10354,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "ekans-1997-mystery-of-the-fossils"
   },
   {
     "id": "arbok-1996-snack",
@@ -10341,7 +10395,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "arbok-1997-mystery-of-the-fossils"
   },
   {
     "id": "raichu-1996-snack",
@@ -10380,7 +10436,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "raichu-1996-expansion-pack"
   },
   {
     "id": "sandshrew-1996-snack",
@@ -10419,7 +10477,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "sandshrew-1996-expansion-pack"
   },
   {
     "id": "sandslash-1996-snack",
@@ -10458,7 +10518,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "sandslash-1997-mystery-of-the-fossils"
   },
   {
     "id": "nidoran-f-1996-club",
@@ -10497,7 +10559,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "nidoran-f-1997-pokemon-jungle"
   },
   {
     "id": "nidorina-1996-snack",
@@ -10536,7 +10600,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "nidorina-1997-pokemon-jungle"
   },
   {
     "id": "nidoqueen-1996-snack",
@@ -10575,7 +10641,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "nidoqueen-1997-pokemon-jungle"
   },
   {
     "id": "nidoran-m-1996-snack",
@@ -10614,7 +10682,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "nidoran-m-1996-expansion-pack"
   },
   {
     "id": "nidorino-1996-snack",
@@ -10653,7 +10723,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "nidorino-1996-expansion-pack"
   },
   {
     "id": "nidoking-1996-snack",
@@ -10692,7 +10764,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "nidoking-1996-expansion-pack"
   },
   {
     "id": "clefairy-1996-club",
@@ -10731,7 +10805,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "clefairy-1996-expansion-pack"
   },
   {
     "id": "clefable-1996-snack",
@@ -10770,7 +10846,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "clefable-1997-pokemon-jungle"
   },
   {
     "id": "vulpix-1996-snack",
@@ -10809,7 +10887,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "vulpix-1996-expansion-pack"
   },
   {
     "id": "ninetales-1996-snack",
@@ -10848,7 +10928,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "ninetales-1996-expansion-pack"
   },
   {
     "id": "jigglypuff-1996-club",
@@ -10887,7 +10969,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "jigglypuff-1996-november-1996-issue-of"
   },
   {
     "id": "wigglytuff-1996-snack",
@@ -10926,7 +11010,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "wigglytuff-1997-pokemon-jungle"
   },
   {
     "id": "zubat-1996-snack",
@@ -10965,7 +11051,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "zubat-1997-mystery-of-the-fossils"
   },
   {
     "id": "golbat-1996-snack",
@@ -11004,7 +11092,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "golbat-1997-mystery-of-the-fossils"
   },
   {
     "id": "oddish-1996-snack",
@@ -11043,7 +11133,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "oddish-1997-pokemon-jungle"
   },
   {
     "id": "gloom-1996-snack",
@@ -11082,7 +11174,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "gloom-1997-pokemon-jungle"
   },
   {
     "id": "vileplume-1996-snack",
@@ -11121,7 +11215,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "vileplume-1997-pokemon-jungle"
   },
   {
     "id": "paras-1996-snack",
@@ -11160,7 +11256,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "paras-1997-pokemon-jungle"
   },
   {
     "id": "parasect-1996-snack",
@@ -11199,7 +11297,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "parasect-1997-pokemon-jungle"
   },
   {
     "id": "venonat-1996-snack",
@@ -11238,7 +11338,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "venonat-1997-pokemon-jungle"
   },
   {
     "id": "venomoth-1996-snack",
@@ -11277,7 +11379,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "venomoth-1997-pokemon-jungle"
   },
   {
     "id": "diglett-1996-snack",
@@ -11316,7 +11420,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "diglett-1996-expansion-pack"
   },
   {
     "id": "dugtrio-1996-snack",
@@ -11355,7 +11461,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "dugtrio-1996-expansion-pack"
   },
   {
     "id": "meowth-1996-snack",
@@ -11394,7 +11502,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "meowth-1997-pokemon-jungle"
   },
   {
     "id": "persian-1996-snack",
@@ -11433,7 +11543,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "persian-1997-pokemon-jungle"
   },
   {
     "id": "psyduck-1996-snack",
@@ -11471,7 +11583,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "psyduck-1997-mystery-of-the-fossils"
   },
   {
     "id": "golduck-1996-snack",
@@ -11510,7 +11624,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "golduck-1997-mystery-of-the-fossils"
   },
   {
     "id": "mankey-1996-snack",
@@ -11549,7 +11665,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "mankey-1997-pokemon-jungle"
   },
   {
     "id": "primeape-1996-snack",
@@ -11588,7 +11706,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "primeape-1997-pokemon-jungle"
   },
   {
     "id": "growlithe-1996-snack",
@@ -11627,7 +11747,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "growlithe-1996-expansion-pack"
   },
   {
     "id": "arcanine-1996-snack",
@@ -11666,7 +11788,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "arcanine-1996-expansion-pack"
   },
   {
     "id": "poliwag-1996-snack",
@@ -11705,7 +11829,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "poliwag-1996-expansion-pack"
   },
   {
     "id": "poliwhirl-1996-snack",
@@ -11744,7 +11870,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "poliwhirl-1996-expansion-pack"
   },
   {
     "id": "poliwrath-1996-snack",
@@ -11783,7 +11911,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "poliwrath-1996-expansion-pack"
   },
   {
     "id": "abra-1996-snack",
@@ -11822,7 +11952,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "abra-1996-expansion-pack"
   },
   {
     "id": "kadabra-1996-snack",
@@ -11861,7 +11993,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "kadabra-1996-expansion-pack"
   },
   {
     "id": "alakazam-1996-snack",
@@ -11900,7 +12034,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "alakazam-1996-expansion-pack"
   },
   {
     "id": "machop-1996-snack",
@@ -11939,7 +12075,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "machop-1996-expansion-pack"
   },
   {
     "id": "machoke-1996-snack",
@@ -11978,7 +12116,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "machoke-1996-expansion-pack"
   },
   {
     "id": "machamp-1996-snack",
@@ -12017,7 +12157,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "machamp-1996-expansion-pack"
   },
   {
     "id": "bellsprout-1996-snack",
@@ -12056,7 +12198,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "bellsprout-1997-pokemon-jungle"
   },
   {
     "id": "weepinbell-1996-snack",
@@ -12095,7 +12239,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "weepinbell-1997-pokemon-jungle"
   },
   {
     "id": "victreebel-1996-snack",
@@ -12134,7 +12280,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "victreebel-1997-pokemon-jungle"
   },
   {
     "id": "tentacool-1996-snack",
@@ -12172,7 +12320,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "tentacool-1997-mystery-of-the-fossils"
   },
   {
     "id": "tentacruel-1996-snack",
@@ -12211,7 +12361,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "tentacruel-1997-mystery-of-the-fossils"
   },
   {
     "id": "geodude-1996-snack",
@@ -12250,7 +12402,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "geodude-1997-mystery-of-the-fossils"
   },
   {
     "id": "graveler-1996-snack",
@@ -12289,7 +12443,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "graveler-1997-mystery-of-the-fossils"
   },
   {
     "id": "golem-1996-snack",
@@ -12328,7 +12484,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "golem-1997-mystery-of-the-fossils"
   },
   {
     "id": "ponyta-1996-snack",
@@ -12367,7 +12525,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "ponyta-1996-expansion-pack"
   },
   {
     "id": "rapidash-1996-snack",
@@ -12406,7 +12566,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "rapidash-1997-pokemon-jungle"
   },
   {
     "id": "slowpoke-1996-snack",
@@ -12445,7 +12607,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "slowpoke-1997-red-green-black-playmats"
   },
   {
     "id": "slowbro-1996-snack",
@@ -12484,7 +12648,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "slowbro-1997-mystery-of-the-fossils"
   },
   {
     "id": "magnemite-1996-snack",
@@ -12523,7 +12689,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "magnemite-1996-expansion-pack"
   },
   {
     "id": "magneton-1996-snack",
@@ -12562,7 +12730,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "magneton-1996-expansion-pack"
   },
   {
     "id": "farfetchd-1996-snack",
@@ -12601,7 +12771,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "farfetch-d-1996-expansion-pack"
   },
   {
     "id": "doduo-1996-snack",
@@ -12640,7 +12812,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "doduo-1996-expansion-pack"
   },
   {
     "id": "dodrio-1996-snack",
@@ -12679,7 +12853,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "dodrio-1997-pokemon-jungle"
   },
   {
     "id": "seel-1996-snack",
@@ -12717,7 +12893,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "seel-1996-expansion-pack"
   },
   {
     "id": "dewgong-1996-snack",
@@ -12756,7 +12934,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "dewgong-1996-expansion-pack"
   },
   {
     "id": "grimer-1996-snack",
@@ -12794,7 +12974,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "grimer-1997-mystery-of-the-fossils"
   },
   {
     "id": "muk-1996-snack",
@@ -12833,7 +13015,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "muk-1997-mystery-of-the-fossils"
   },
   {
     "id": "shellder-1996-snack",
@@ -12872,7 +13056,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "shellder-1997-mystery-of-the-fossils"
   },
   {
     "id": "cloyster-1996-snack",
@@ -12911,7 +13097,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "cloyster-1997-mystery-of-the-fossils"
   },
   {
     "id": "gastly-1996-snack",
@@ -12950,7 +13138,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "gastly-1996-expansion-pack"
   },
   {
     "id": "haunter-1996-snack",
@@ -12989,7 +13179,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "haunter-1996-expansion-pack"
   },
   {
     "id": "onix-1996-snack",
@@ -13027,7 +13219,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "onix-1996-expansion-pack"
   },
   {
     "id": "drowzee-1996-snack",
@@ -13066,7 +13260,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "drowzee-1996-expansion-pack"
   },
   {
     "id": "hypno-1996-snack",
@@ -13105,7 +13301,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "hypno-1997-mystery-of-the-fossils"
   },
   {
     "id": "krabby-1996-snack",
@@ -13144,7 +13342,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "krabby-1997-mystery-of-the-fossils"
   },
   {
     "id": "kingler-1996-snack",
@@ -13183,7 +13383,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "kingler-1997-mystery-of-the-fossils"
   },
   {
     "id": "voltorb-1996-snack",
@@ -13222,7 +13424,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "voltorb-1996-expansion-pack"
   },
   {
     "id": "electrode-1996-snack",
@@ -13261,7 +13465,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "electrode-1996-expansion-pack"
   },
   {
     "id": "exeggcute-1996-snack",
@@ -13300,7 +13506,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "exeggcute-1997-pokemon-jungle"
   },
   {
     "id": "exeggutor-1996-snack",
@@ -13339,7 +13547,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "exeggutor-1997-pokemon-jungle"
   },
   {
     "id": "cubone-1996-snack",
@@ -13378,7 +13588,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "cubone-1997-pokemon-jungle"
   },
   {
     "id": "marowak-1996-snack",
@@ -13417,7 +13629,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "marowak-1997-pokemon-jungle"
   },
   {
     "id": "hitmonlee-1996-snack",
@@ -13456,7 +13670,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "hitmonlee-1997-mystery-of-the-fossils"
   },
   {
     "id": "hitmonchan-1996-snack",
@@ -13495,7 +13711,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "hitmonchan-1996-expansion-pack"
   },
   {
     "id": "lickitung-1996-snack",
@@ -13534,7 +13752,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "lickitung-1997-pokemon-jungle"
   },
   {
     "id": "koffing-1996-snack",
@@ -13573,7 +13793,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "koffing-1996-expansion-pack"
   },
   {
     "id": "weezing-1996-snack",
@@ -13612,7 +13834,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "weezing-1997-mystery-of-the-fossils"
   },
   {
     "id": "rhyhorn-1996-snack",
@@ -13651,7 +13875,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "rhyhorn-1997-pokemon-jungle"
   },
   {
     "id": "rhydon-1996-snack",
@@ -13690,7 +13916,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "rhydon-1997-pokemon-jungle"
   },
   {
     "id": "chansey-1996-snack",
@@ -13728,7 +13956,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "chansey-1996-expansion-pack"
   },
   {
     "id": "tangela-1996-snack",
@@ -13767,7 +13997,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "tangela-1996-expansion-pack"
   },
   {
     "id": "kangaskhan-1996-snack",
@@ -13806,7 +14038,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "kangaskhan-1997-pokemon-jungle"
   },
   {
     "id": "horsea-1996-snack",
@@ -13845,7 +14079,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "horsea-1997-mystery-of-the-fossils"
   },
   {
     "id": "seadra-1996-snack",
@@ -13884,7 +14120,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "seadra-1997-mystery-of-the-fossils"
   },
   {
     "id": "goldeen-1996-snack",
@@ -13922,7 +14160,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "goldeen-1997-pokemon-jungle"
   },
   {
     "id": "seaking-1996-snack",
@@ -13961,7 +14201,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "seaking-1997-pokemon-jungle"
   },
   {
     "id": "staryu-1996-snack",
@@ -14000,7 +14242,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "staryu-1996-expansion-pack"
   },
   {
     "id": "starmie-1996-snack",
@@ -14039,7 +14283,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "starmie-1996-expansion-pack"
   },
   {
     "id": "mr-mime-1996-snack",
@@ -14078,7 +14324,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "mr-mime-1997-pokemon-jungle"
   },
   {
     "id": "scyther-1996-snack",
@@ -14117,7 +14365,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "scyther-1997-pokemon-jungle"
   },
   {
     "id": "jynx-1996-snack",
@@ -14156,7 +14406,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "jynx-1996-expansion-pack"
   },
   {
     "id": "electabuzz-1996-snack",
@@ -14194,7 +14446,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "electabuzz-1996-expansion-pack"
   },
   {
     "id": "magmar-1996-snack",
@@ -14233,7 +14487,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "magmar-1996-expansion-pack"
   },
   {
     "id": "pinsir-1996-snack",
@@ -14272,7 +14528,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21"
+    "released": "1996-09-21",
+    "oddball": true,
+    "ordinaryInstead": "pinsir-1997-pokemon-jungle"
   },
   {
     "id": "tauros-1996-snack",
@@ -14311,7 +14569,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "tauros-1997-pokemon-jungle"
   },
   {
     "id": "magikarp-1996-snack",
@@ -14350,7 +14610,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "magikarp-1996-expansion-pack"
   },
   {
     "id": "gyarados-1996-snack",
@@ -14389,7 +14651,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "gyarados-1996-expansion-pack"
   },
   {
     "id": "lapras-1996-snack",
@@ -14428,7 +14692,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "lapras-1997-mystery-of-the-fossils"
   },
   {
     "id": "ditto-1996-snack",
@@ -14467,7 +14733,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "ditto-1997-mystery-of-the-fossils"
   },
   {
     "id": "eevee-1996-snack",
@@ -14505,7 +14773,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "eevee-1997-pokemon-jungle"
   },
   {
     "id": "vaporeon-1996-snack",
@@ -14544,7 +14814,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "vaporeon-1997-pokemon-jungle"
   },
   {
     "id": "jolteon-1996-snack",
@@ -14582,7 +14854,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "jolteon-1997-pokemon-jungle"
   },
   {
     "id": "flareon-1996-snack",
@@ -14620,7 +14894,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "flareon-1997-pokemon-jungle"
   },
   {
     "id": "porygon-1996-snack",
@@ -14658,7 +14934,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "porygon-1996-expansion-pack"
   },
   {
     "id": "omanyte-1996-snack",
@@ -14697,7 +14975,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "omanyte-1997-mystery-of-the-fossils"
   },
   {
     "id": "omastar-1996-snack",
@@ -14736,7 +15016,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "omastar-1997-mystery-of-the-fossils"
   },
   {
     "id": "kabuto-1996-snack",
@@ -14775,7 +15057,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "kabuto-1997-mystery-of-the-fossils"
   },
   {
     "id": "kabutops-1996-snack",
@@ -14813,7 +15097,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "kabutops-1997-mystery-of-the-fossils"
   },
   {
     "id": "aerodactyl-1996-snack",
@@ -14852,7 +15138,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "aerodactyl-1997-mystery-of-the-fossils"
   },
   {
     "id": "snorlax-1996-snack",
@@ -14891,7 +15179,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "snorlax-1997-pokemon-jungle"
   },
   {
     "id": "articuno-1996-snack",
@@ -14930,7 +15220,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "articuno-1997-mystery-of-the-fossils"
   },
   {
     "id": "zapdos-1996-snack",
@@ -14969,7 +15261,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "zapdos-1996-expansion-pack"
   },
   {
     "id": "moltres-1996-snack",
@@ -15008,7 +15302,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "moltres-1997-mystery-of-the-fossils"
   },
   {
     "id": "dratini-1996-snack",
@@ -15047,7 +15343,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "dratini-1996-expansion-pack"
   },
   {
     "id": "dragonair-1996-snack",
@@ -15085,7 +15383,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "dragonair-1996-expansion-pack"
   },
   {
     "id": "dragonite-1996-snack",
@@ -15124,7 +15424,9 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01"
+    "released": "1996-10-01",
+    "oddball": true,
+    "ordinaryInstead": "dragonite-1997-mystery-of-the-fossils"
   },
   {
     "id": "treecko-2003-adv-p-promotional-cards",
@@ -28420,7 +28722,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Igglybuff, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. An Igglybuff promo was given out at screenings of the third film from 8 July 2000. Bandai’s Pokémon Kids card of Igglybuff came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000."
+    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Igglybuff, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. An Igglybuff promo was given out at screenings of the third film from 8 July 2000. Bandai’s Pokémon Kids card of Igglybuff came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000.",
+    "oddball": true,
+    "ordinaryInstead": "igglybuff-2000-crossing-the-ruins"
   },
   {
     "id": "igglybuff-2000-crossing-the-ruins",
@@ -28942,7 +29246,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Only one source gives June 2000 as the month for this part. Unown E, N and O promos in Premium File 2 came on 8 July 2000. Bandai’s Pokémon Kids card of Unown came later: it first appeared in New Pokémon Kids Series II (Part 2), August 2000."
+    "note": "Only one source gives June 2000 as the month for this part. Unown E, N and O promos in Premium File 2 came on 8 July 2000. Bandai’s Pokémon Kids card of Unown came later: it first appeared in New Pokémon Kids Series II (Part 2), August 2000.",
+    "oddball": true,
+    "ordinaryInstead": "unown-2000-crossing-the-ruins"
   },
   {
     "id": "unown-2000-crossing-the-ruins",
@@ -29203,7 +29509,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Teddiursa, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. Bandai’s Pokémon Kids card of Teddiursa came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001."
+    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Teddiursa, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. Bandai’s Pokémon Kids card of Teddiursa came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001.",
+    "oddball": true,
+    "ordinaryInstead": "teddiursa-2000-crossing-the-ruins"
   },
   {
     "id": "teddiursa-2000-crossing-the-ruins",
@@ -29446,7 +29754,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Only one source gives June 2000 as the month for this part. Bandai’s Pokémon Kids card of Houndour came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001."
+    "note": "Only one source gives June 2000 as the month for this part. Bandai’s Pokémon Kids card of Houndour came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001.",
+    "oddball": true,
+    "ordinaryInstead": "houndour-2000-crossing-the-ruins"
   },
   {
     "id": "houndour-2000-crossing-the-ruins",
@@ -29651,7 +29961,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000. Blissey’s figure, No.171, is one of the eight in Series II (3) itself. Meiji’s gold Get Card of Blissey, from a chocolate snack, is dated April 2000 at the earliest, so it comes later.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "blissey-2000-awakening-legends"
   },
   {
     "id": "blissey-2000-awakening-legends",
@@ -29840,7 +30152,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids Series II (2) in December 1999; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs list fourteen cards, NO.152 to NO.165 (“カード全14種類”).",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "sentret-2000-gold-silver-to-a"
   },
   {
     "id": "sentret-2000-gold-silver-to-a",
@@ -29876,7 +30190,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids Series II (1) in September 1999; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs list six cards, NO.152 to NO.157 (“カード全6種類”).",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "hoothoot-2000-gold-silver-to-a"
   },
   {
     "id": "hoothoot-2000-gold-silver-to-a",
@@ -29912,7 +30228,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids Series II (2) in December 1999; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs list fourteen cards, NO.152 to NO.165 (“カード全14種類”).",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "spinarak-2000-gold-silver-to-a"
   },
   {
     "id": "spinarak-2000-gold-silver-to-a",
@@ -29948,7 +30266,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids Series II (2) in December 1999; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs list fourteen cards, NO.152 to NO.165 (“カード全14種類”).",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "quagsire-2000-gold-silver-to-a"
   },
   {
     "id": "quagsire-2000-gold-silver-to-a",
@@ -29984,7 +30304,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids New Series II (1) in May 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: that series’ card backs read “カード全96種類”, and its figures include this Pokémon, so its card was in the pool. The copies photographed so far carry later backs.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "espeon-2000-crossing-the-ruins"
   },
   {
     "id": "espeon-2000-crossing-the-ruins",
@@ -30021,7 +30343,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids New Series II (1) in May 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: that series’ card backs read “カード全96種類”, and its figures include this Pokémon, so its card was in the pool. The copies photographed so far carry later backs.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "pineco-2000-crossing-the-ruins"
   },
   {
     "id": "pineco-2000-crossing-the-ruins",
@@ -30057,7 +30381,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000. Scizor’s figure, No.169, is one of the eight in Series II (3) itself, so its card was in that series’ pool; the copies photographed so far carry later backs.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "scizor-2000-july-2000-issue-of"
   },
   {
     "id": "scizor-2000-july-2000-issue-of",
@@ -30094,7 +30420,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids Series II (2) in December 1999; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs list fourteen cards, NO.152 to NO.165 (“カード全14種類”).",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "heracross-2000-gold-silver-to-a"
   },
   {
     "id": "heracross-2000-gold-silver-to-a",
@@ -30130,7 +30458,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids New Series II (2) in August 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全99種類”.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "slugma-2000-awakening-legends"
   },
   {
     "id": "slugma-2000-awakening-legends",
@@ -30166,7 +30496,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids Series II (2) in December 1999; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs list fourteen cards, NO.152 to NO.165 (“カード全14種類”).",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "stantler-2000-gold-silver-to-a"
   },
   {
     "id": "stantler-2000-gold-silver-to-a",
@@ -30202,7 +30534,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids Series II (3) in March 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: its card backs read “カード全96種類”, a pool of 96 cards that carried on into New Series II (1) in May 2000. Smeargle’s figure, No.168, is one of the eight in Series II (3) itself, so its card was in that series’ pool; the copies photographed so far carry later backs.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "smeargle-2000-volume-7-of-pokemon"
   },
   {
     "id": "smeargle-2000-volume-7-of-pokemon",
@@ -30239,7 +30573,9 @@
       "pokemon"
     ],
     "note": "Bandai sold Pokémon Kids New Series II (1) in May 2000; only the month is known, not the day. The year printed on a Pokémon Kids card is the copyright year, so the date comes from the series: that series’ card backs read “カード全96種類”, and its figures include this Pokémon, so its card was in the pool. The copies photographed so far carry later backs.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "hitmontop-2000-crossing-the-ruins"
   },
   {
     "id": "hitmontop-2000-crossing-the-ruins",
@@ -30275,7 +30611,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Smoochum, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier; no photograph of it has been found. A Smoochum promo came later, in the January 2001 CoroCoro (15 December 2000). Bandai’s Pokémon Kids card of Smoochum came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001."
+    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Smoochum, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier; no photograph of it has been found. A Smoochum promo came later, in the January 2001 CoroCoro (15 December 2000). Bandai’s Pokémon Kids card of Smoochum came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001.",
+    "oddball": true,
+    "ordinaryInstead": "smoochum-2000-awakening-legends"
   },
   {
     "id": "smoochum-2000-awakening-legends",
@@ -30311,7 +30649,9 @@
       "pokemon"
     ],
     "note": "Togepi shares the card with Pikachu; the card is named for both. The first Pokémon Card Game card of Togepi came in the June 1999 CoroCoro Comic (15 May 1999), and Bulbapedia calls that the first game card of any Generation II Pokémon. Meiji also put Togepi on a 1998 chocolate card; its month is not known.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "togepi-1999-june-1999-issue-of"
   },
   {
     "id": "elekid-1999-carddass-anime-collection",
@@ -30329,7 +30669,9 @@
       "pokemon"
     ],
     "note": "Elekid shares the card with Pikachu, from the short film Pikachu’s Rescue Adventure. The month of Part 6 is not known; it came before Part 7, which was on sale in summer 1999. A Pokémon Kids card, No.153, followed in September 1999, and the first game card in February 2000.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "elekid-2000-gold-silver-to-a"
   },
   {
     "id": "bellossom-1999-carddass-anime-collection",
@@ -30347,7 +30689,9 @@
       "pokemon"
     ],
     "note": "Pikachu, Marill and other Pokémon are in the scene too; the card is named for Bellossom. The first Bellossom game card came in Gold, Silver, to a New World..., 4 February 2000. A Pokémon Kids card, No.155, came in September 1999.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "bellossom-2000-gold-silver-to-a"
   },
   {
     "id": "bulbasaur-1996-expansion-pack",

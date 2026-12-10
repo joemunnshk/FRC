@@ -817,6 +817,28 @@ export function HomePage() {
    */
   const [showFilters, setShowFilters] = useState(true)
 
+  /* On a phone the tickboxes are a dropdown beside Sort: stacked on the page
+     they pushed the cards down by a row each. */
+  const [showTicks, setShowTicks] = useState(false)
+  const ticksRef = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (!showTicks) return
+    const away = (e: PointerEvent) => {
+      if (!ticksRef.current?.contains(e.target as Node)) setShowTicks(false)
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      setShowTicks(false)
+      ticksRef.current?.querySelector('button')?.focus()
+    }
+    document.addEventListener('pointerdown', away)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', away)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [showTicks])
+
   // The URL changed from somewhere other than the box itself: back, forward,
   // a pasted link, or Reset all filters.
   useEffect(() => {
@@ -1136,6 +1158,7 @@ export function HomePage() {
       : 'All'
 
   /** Whether anything inside the collapsed drawer is actually doing work. */
+  const ticksChanged = tcgOnly || cardsOnly || noOddballs || !picturesOnly
   const filtersChanged =
     universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || !picturesOnly || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
 
@@ -1568,8 +1591,24 @@ export function HomePage() {
           </label>
 
           {/* The tickboxes, one above another at the end of the row, so the
-              dropdowns before them line up from list to list. */}
-          <div className="ticks">
+              dropdowns before them line up from list to list. On a phone the
+              button shows them as a dropdown. */}
+          <div className="ticks-wrap" ref={ticksRef}>
+          <button
+            type="button"
+            className="ticks-toggle"
+            aria-expanded={showTicks}
+            aria-controls="tick-options"
+            onClick={() => setShowTicks((open) => !open)}
+          >
+            Options
+            {ticksChanged && <span className="filters-dot" aria-hidden="true" />}
+            {ticksChanged && <span className="sr-only"> (changed)</span>}
+            <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
+              <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </button>
+          <div id="tick-options" className={`ticks${showTicks ? ' is-open' : ''}`}>
             {isPokemon && (
               <label className="control tick">
                 <input
@@ -1593,13 +1632,13 @@ export function HomePage() {
               </label>
             )}
             {hasOddballs && (
-              <label className="control tick" title="Menko are Japanese game cards on thick card">
+              <label className="control tick" title="Menko, phone cards, Carddass, playing cards, giveaways and the like">
                 <input
                   type="checkbox"
                   checked={noOddballs}
                   onChange={(e) => update({ odd: e.target.checked ? true : undefined })}
                 />
-                <span>Hide menko and phone cards</span>
+                <span>Hide oddballs</span>
               </label>
             )}
             <label className="control tick">
@@ -1610,6 +1649,7 @@ export function HomePage() {
               />
               <span>Hide cards without pictures</span>
             </label>
+          </div>
           </div>
 
           {/* Three counts used to sit on screen at once: this one, the active

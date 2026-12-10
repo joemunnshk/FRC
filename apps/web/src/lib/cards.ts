@@ -122,9 +122,9 @@ export interface Card {
   sticker?: true
   /** On a sticker: the id of the character's first card that is not one. */
   cardInstead?: string
-  /** The entry is a menko or a telephone card, which have their own box. */
+  /** Not a standard trading card (see Hidden), so "Hide oddballs" swaps it. */
   oddball?: true
-  /** On one of those: the id of the character's first ordinary card. */
+  /** On one of those: the id of the character's first ordinary card, if it has one. */
   ordinaryInstead?: string
   franchise: string
   character: string
@@ -380,8 +380,9 @@ const isStandIn = (c: Card) =>
 export const universeFirsts: Card[] = firstPerUniverse(cards.filter((c) => !isStandIn(c)))
 
 /**
- * What a reader has asked not to see. `oddballs` is menko and telephone cards:
- * licensed, graded and counted as firsts here, but not what every collector
+ * What a reader has asked not to see. `oddballs` is menko, telephone cards,
+ * Carddass and other vending-machine cards, playing cards and family card
+ * games, and giveaways: counted as firsts here, but not what every collector
  * means by a trading card.
  */
 export interface Hidden {
@@ -427,7 +428,7 @@ export function cardsInTab(tab: Tab, hide: Hidden = {}): Card[] {
   if (tab === 'universe') {
     return hide.stickers || hide.oddballs ? universeFirstsWithout(hide) : universeFirsts
   }
-  if (tab === 'pokemon') return hide.stickers ? pokemonListCardsOnly : pokemonList
+  if (tab === 'pokemon') return hide.stickers || hide.oddballs ? pokemonListWithout(hide) : pokemonList
   return swapHidden(
     cards.filter((c) => c.categories.includes(tab)),
     hide,
@@ -435,7 +436,7 @@ export function cardsInTab(tab: Tab, hide: Hidden = {}): Card[] {
 }
 
 /**
- * "Hide stickers" and "Hide menko and phone cards": each hidden entry gives
+ * "Hide stickers" and "Hide oddballs": each hidden entry gives
  * way to the same character's first card of another kind. A character never
  * leaves the list: with nothing to swap in, the entry stays (Joe, 9 Dec 2026).
  */
@@ -986,17 +987,26 @@ export const pokemonListTcg: Card[] = pokemonList.map((entry) => {
   return game ? { ...game, dex: entry.dex } : dexOnly(entry.dex!)
 })
 
-/** The Pokémon list with stickers hidden. Every Pokémon keeps its place. */
-export const pokemonListCardsOnly: Card[] = pokemonList.map((entry) => {
-  if (!entry.sticker) return entry
-  const instead = cards.find((c) => c.id === entry.cardInstead)
-  return instead ? { ...instead, dex: entry.dex } : dexOnly(entry.dex!)
-})
+const pokemonByHidden = new Map<string, Card[]>()
+
+/** The Pokémon list with kinds hidden. Every Pokémon keeps its place. */
+function pokemonListWithout(hide: Hidden): Card[] {
+  const key = `${!!hide.stickers}/${!!hide.oddballs}`
+  const held = pokemonByHidden.get(key)
+  if (held) return held
+  const list = pokemonList.map((entry) => {
+    if (entry.virtual || !isHidden(entry, hide)) return entry
+    const instead = standInFor(entry, hide)
+    return instead ? { ...instead, dex: entry.dex } : dexOnly(entry.dex!)
+  })
+  pokemonByHidden.set(key, list)
+  return list
+}
 
 /**
  * The other entries for the same character, for the entry's own page: a
- * sticker points at the first card that is not one, a menko or telephone card
- * at the first ordinary card, and each of those back at what it stands in for.
+ * sticker points at the first card that is not one, an oddball at the first
+ * ordinary card, and each of those back at what it stands in for.
  */
 export function cardPairs(card: Card): { label: string; card: Card }[] {
   const out: { label: string; card: Card }[] = []
@@ -1014,7 +1024,17 @@ export function cardPairs(card: Card): { label: string; card: Card }[] {
   }
   if (card.categories.includes('ordinary-only')) {
     const odd = cards.find((c) => c.ordinaryInstead === card.id)
-    add(/menko/i.test(odd?.setInfo ?? '') ? 'Earlier, a menko' : 'Earlier, a telephone card', odd)
+    const kind = odd?.setInfo ?? ''
+    add(
+      /menko/i.test(kind)
+        ? 'Earlier, a menko'
+        : /telephone card/i.test(kind)
+          ? 'Earlier, a telephone card'
+          : /carddass/i.test(kind)
+            ? 'Earlier, a Carddass vending-machine card'
+            : 'Earlier, an oddball',
+      odd,
+    )
   }
   return out
 }

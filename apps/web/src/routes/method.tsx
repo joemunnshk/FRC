@@ -69,10 +69,11 @@ function MethodPage() {
         stock, under licence, with the character on it.
       </p>
       <p>
-        Collectors often call cards like these oddballs, and not everyone counts them. Every list
-        that has them carries a box to hide menko (Japanese game cards on thick card) and telephone
-        cards, beside the one that hides stickers. Ticking either swaps in the character’s first
-        card of another kind, so nobody leaves the list.
+        Collectors often call cards like these oddballs, and not everyone counts them: menko
+        (Japanese game cards on thick card), telephone cards, Carddass and other vending-machine
+        cards, playing cards and family card games, and giveaways. “Hide oddballs” swaps each one
+        for the character’s first ordinary trading card, and “Hide stickers” does the same for
+        stickers. Where no such card has been found, the entry stays, so nobody leaves the list.
       </p>
       <p>
         The fourth test assumes a number, and plenty of sets never printed one. Magic’s 1993 Alpha
