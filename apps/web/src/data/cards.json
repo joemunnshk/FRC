@@ -6360,15 +6360,18 @@
     "id": "donald-duck-1938-castell",
     "franchise": "Disney",
     "character": "Donald Duck",
-    "year": 1938,
-    "setInfo": "1938 Castell Brothers \"Shuffled Symphonies\" #1, \"Donald Duck\" (red- and blue-backed twin packs)",
-    "rawPriceUsd": "$35 – $50",
-    "rawMedian": "$40",
-    "rawSales": 2,
-    "priceBasis": "raw",
-    "image": "donald-duck-shuffled.jpg",
-    "note": "",
-    "oddball": true
+    "year": 1936,
+    "setInfo": "Elah Premio Topolino #10 ‘Paolino’ (Italy, 1936, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "donald-duck-1936-elah-10.jpg",
+    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Donald Duck is also in Whitman’s Mickey Mouse Old Maid card game from the USA. A museum dates that game 1935 and some sellers say 1937. If 1935 is right, it came first.",
+    "extraImages": [
+      {
+        "file": "donald-duck-shuffled.jpg",
+        "caption": "Donald Duck in the 1938 Castell Brothers card game ‘Shuffled Symphonies’, from Britain."
+      }
+    ]
   },
   {
     "mediaRank": null,
@@ -6990,7 +6993,8 @@
     ],
     "note": "Three cards in the set are Scooby subjects but only #23 draws Scooby himself — #6 is Shaggy and Velma, #12 is Fred. Those two have been checked rather than assumed.",
     "noteKind": "info",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "scooby-doo-1994-cardz-46"
   },
   {
     "id": "motu-1984-heman",
@@ -7360,7 +7364,8 @@
       "cards-only"
     ],
     "note": "1996 is an estimate. The card prints 1989, but that is the copyright year of the characters: Wendolene first appeared in A Close Shave, shown on 24 December 1995. The picture is on the back of every card, and the fronts are ordinary suits. A second deck in the same style has a Christmas picture, and which came first is not known.",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "wallace-2026-iconic-cards"
   },
   {
     "id": "paddington-1976-whitman",
@@ -7800,21 +7805,24 @@
     "id": "goofy-1938-castell",
     "franchise": "Disney",
     "character": "Goofy",
-    "year": 1938,
-    "setInfo": "1938 Castell Brothers \"Shuffled Symphonies\", \"Goofy\" (red- and blue-backed twin packs)",
-    "rawPriceUsd": "$25 – $150",
-    "rawMedian": "$61",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "goofy.jpg",
+    "year": 1936,
+    "setInfo": "Elah Premio Topolino #11 ‘Goffo’ (Italy, 1936, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "goofy-1936-elah-11.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "",
-    "oddball": true
+    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Goofy is also in Whitman’s Mickey Mouse Old Maid card game from the USA. A museum dates that game 1935 and some sellers say 1937. If 1935 is right, it came first.",
+    "extraImages": [
+      {
+        "file": "goofy.jpg",
+        "caption": "Goofy in the 1938 Castell Brothers card game ‘Shuffled Symphonies’, from Britain."
+      }
+    ]
   },
   {
     "id": "lex-luthor-1940-gum-inc",
@@ -8368,7 +8376,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "papa-smurf-1982-panini.jpg",
-    "note": "Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series, 'Les 100 Schtroumpfs', in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him. Until a checklist surfaces, this entry stays on the 1982 Panini album, where stickers #1 to #3 have been checked and do not show him.",
+    "note": "Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series, 'Les 100 Schtroumpfs', in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him. Until a checklist surfaces, this entry stays on the 1982 Panini album, where stickers #1 to #3 have been checked and do not show him. A Swedish set marked © 1979, Smurfarna, is earlier. A checklist gives him #37 (‘Gammelsmurf’), but the card has not been seen.",
     "sticker": true,
     "cardInstead": "papa-smurf-1982-milton-bradley"
   },
@@ -8387,7 +8395,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Two undated quartet games may be earlier: ASS 'Die Schlümpfe' from Germany, where card A4 shows him, and a Dutch 'Smurfen Kwartetspel' by J. van Brunschot. Kwatta's Belgian chocolate cards from the 1960s or 1970s are another lead.",
+    "note": "Two undated quartet games may be earlier: ASS 'Die Schlümpfe' from Germany, where card A4 shows him, and a Dutch 'Smurfen Kwartetspel' by J. van Brunschot. Kwatta's Belgian chocolate cards from the 1960s or 1970s are another lead. A Swedish set marked © 1979, Smurfarna, is earlier. A checklist gives him #37 (‘Gammelsmurf’), but the card has not been seen.",
     "oddball": true
   },
   {
@@ -8397,7 +8405,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "#42 is the lowest sticker seen to show her, not the lowest proven. Stickers #1 to #41 are mostly unchecked, and Topps' US Smurf Supercards set is the same year and may run earlier. Stickers #16 to #27 tell the story of how Smurfette was made, and fan-site scans show her, still dark-haired, in a wooden cart on #25 and #26. If those scans are of this album, #25 is her first sticker.",
+    "note": "#42 is the lowest sticker seen to show her, not the lowest proven. Stickers #1 to #41 are mostly unchecked, and Topps' US Smurf Supercards set is the same year and may run earlier. Stickers #16 to #27 tell the story of how Smurfette was made, and fan-site scans show her, still dark-haired, in a wooden cart on #25 and #26. If those scans are of this album, #25 is her first sticker. A Swedish set marked © 1979, Smurfarna, is earlier and may include her as #27 or #48. Neither card has been seen.",
     "priceBasis": "none",
     "id": "smurfette-1982-panini",
     "franchise": "The Smurfs",
@@ -8424,7 +8432,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Card #10, 'Take a Smurf to Lunch!', was not seen and could show her. She also has unnumbered cards in the 1982 Milton Bradley Smurf Card Game, and which came out first is not known. Undated Dutch and German quartet games may be earlier than both."
+    "note": "Card #10, 'Take a Smurf to Lunch!', was not seen and could show her. She also has unnumbered cards in the 1982 Milton Bradley Smurf Card Game, and which came out first is not known. Undated Dutch and German quartet games may be earlier than both. A Swedish set marked © 1979, Smurfarna, is earlier and may include her as #27 or #48. Neither card has been seen."
   },
   {
     "noCardReason": "",
@@ -35448,5 +35456,39 @@
       "cards-only"
     ],
     "note": ""
+  },
+  {
+    "id": "scooby-doo-1994-cardz-46",
+    "franchise": "Scooby-Doo",
+    "character": "Scooby-Doo",
+    "year": 1994,
+    "setInfo": "Cardz Hanna-Barbera Classics #46 ‘Scooby-Doo, Where Are You?’ (USA, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scooby-doo-1994-cardz-46.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Cards below #46 were checked by title, not by picture."
+  },
+  {
+    "id": "wallace-2026-iconic-cards",
+    "franchise": "Wallace and Gromit",
+    "character": "Wallace",
+    "year": 2026,
+    "setInfo": "Iconic Cards Wallace & Gromit Premium Trading Cards, base card ‘Wallace’ (Ireland, 27 base cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wallace-2026-iconic-cards.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The card number has not been found. Cards Inc. made Wallace & Gromit ‘Sticards’ in 2005, which would be earlier if they count as cards. The picture is the publisher’s own."
   }
 ]
