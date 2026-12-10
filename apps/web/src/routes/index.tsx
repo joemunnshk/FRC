@@ -1,3 +1,4 @@
+import RULES from '../data/method-rules.json'
 import {
   createFileRoute,
   Link,
@@ -559,6 +560,55 @@ const SORT_KEYS: SortKey[] = [
   'pop-low',
   'dex',
 ]
+/** A tickbox with an (i) that explains it, in the definition page's words. */
+function TickRow({
+  id,
+  open,
+  onToggle,
+  children,
+}: {
+  id: string
+  open: boolean
+  onToggle: (id: string | null) => void
+  children: React.ReactNode
+}) {
+  const help = RULES.filters.find((f) => f.id === id)!
+  /* The text hangs from the row's right edge, unless the tickboxes have
+     wrapped to the left of the window and it would run off the screen. */
+  const [fromLeft, setFromLeft] = useState(false)
+  return (
+    <div className="tick-row">
+      {children}
+      <button
+        type="button"
+        className="tick-info"
+        aria-label={`About “${help.term}”`}
+        aria-expanded={open}
+        aria-controls={`tick-tip-${id}`}
+        onClick={(e) => {
+          const row = e.currentTarget.parentElement!.getBoundingClientRect()
+          setFromLeft(row.right < 330)
+          onToggle(open ? null : id)
+        }}
+      >
+        <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+          <circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" strokeWidth="1.3" />
+          <path d="M8 7.2v4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+          <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
+        </svg>
+      </button>
+      <div id={`tick-tip-${id}`} className={`tick-tip${fromLeft ? ' from-left' : ''}`} hidden={!open}>
+        {help.body}
+        {help.link && (
+          <Link to="/contribute" className="tick-tip-link">
+            {help.link}
+          </Link>
+        )}
+      </div>
+    </div>
+  )
+}
+
 const VIEWS: View[] = ['gallery', 'checklist']
 
 /** The tab the site opens on. Must be a member of TABS. */
@@ -763,6 +813,25 @@ export function HomePage() {
   const picturesOnly = params.nopics !== true
   const openCardId = typeof params.card === 'string' ? params.card : undefined
 
+  /* Phones have no checklist (Joe, 9 Dec 2026), so a link to one, or a window
+     narrowed to phone width, shows the same list as a gallery. */
+  useEffect(() => {
+    if (view !== 'checklist') return
+    const phone = window.matchMedia('(max-width: 640px)')
+    const toGallery = () => {
+      if (!phone.matches) return
+      navigate({
+        to: listPath(tab, 'gallery'),
+        search: (prev: GallerySearch) => prev,
+        replace: true,
+        resetScroll: false,
+      } as unknown as NavArgs)
+    }
+    toGallery()
+    phone.addEventListener('change', toGallery)
+    return () => phone.removeEventListener('change', toGallery)
+  }, [view, tab, navigate])
+
   /* A link made before the lists became paths. Resolve it to the path it
      means and replace the URL, so the old form never shows in the bar and
      never gets shared on again. */
@@ -804,18 +873,11 @@ export function HomePage() {
   const searchRef = useRef<HTMLInputElement>(null)
 
   /**
-   * On a phone the toolbar was the first screen: three tabs, a search box,
-   * two dropdowns and a view toggle came to 482px of an 844px window, so a
-   * first-time visitor met a control panel and one card.
-   *
-   * They open on the page, as they do on a desktop, and can be put away. A
-   * control nobody can see is a control nobody uses, and hiding universe and
-   * sort by default made them cost a tap to discover rather than none.
-   *
-   * The button is hidden above 640px, where there is room for all of it, and
-   * this class does nothing there.
+   * Phones only: the dropdowns and tickboxes stay put away until the Filters
+   * button opens them (Joe, 9 Dec 2026). Above 640px they always show, and
+   * this does nothing.
    */
-  const [showFilters, setShowFilters] = useState(true)
+  const [showFilters, setShowFilters] = useState(false)
 
   /* On a phone the tickboxes are a dropdown beside Sort: stacked on the page
      they pushed the cards down by a row each. */
@@ -838,6 +900,25 @@ export function HomePage() {
       document.removeEventListener('keydown', onKey)
     }
   }, [showTicks])
+
+  /* The explanation opened by the (i) beside a tickbox. It holds a link, so
+     it opens on a press and stays until the next one. */
+  const [tickTip, setTickTip] = useState<string | null>(null)
+  useEffect(() => {
+    if (!tickTip) return
+    const away = (e: PointerEvent) => {
+      if (!(e.target as Element).closest?.('.tick-info, .tick-tip')) setTickTip(null)
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setTickTip(null)
+    }
+    document.addEventListener('pointerdown', away)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', away)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [tickTip])
 
   // The URL changed from somewhere other than the box itself: back, forward,
   // a pasted link, or Reset all filters.
@@ -1160,7 +1241,7 @@ export function HomePage() {
   /** Whether anything inside the collapsed drawer is actually doing work. */
   const ticksChanged = tcgOnly || cardsOnly || noOddballs || !picturesOnly
   const filtersChanged =
-    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || !picturesOnly || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
+    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || !picturesOnly || sort !== DEFAULT_SORT[tab]
 
   const matches = useCallback(
     (card: Card) => {
@@ -1419,28 +1500,49 @@ export function HomePage() {
 
         {/* A segmented control. data-view drives the sliding thumb behind
             the two labels, so the selection moves rather than blinks. */}
-        <div className="view-toggle" role="group" aria-label="View" data-view={view}>
+        <div
+          className={`view-toggle${showFilters ? ' filters-open' : ''}`}
+          role="group"
+          aria-label="View"
+          data-view={view}
+        >
           <button
             type="button"
             className={view === 'gallery' ? 'on' : ''}
             aria-pressed={view === 'gallery'}
-            onClick={() => goTo(tab, 'gallery')}
+            onClick={() => {
+              setShowFilters(false)
+              if (view !== 'gallery') goTo(tab, 'gallery')
+            }}
           >
             Gallery
           </button>
           <button
             type="button"
-            className={view === 'checklist' ? 'on' : ''}
+            className={`checklist-btn${view === 'checklist' ? ' on' : ''}`}
             aria-pressed={view === 'checklist'}
             onClick={() => goTo(tab, 'checklist')}
           >
             Checklist
           </button>
+          {/* Phones have no checklist; this takes its place. */}
+          <button
+            type="button"
+            className="filters-btn"
+            aria-expanded={showFilters}
+            aria-controls="list-controls"
+            onClick={() => setShowFilters((open) => !open)}
+          >
+            Filters
+            {/* Says a filter is on while they are put away. */}
+            {!showFilters && filtersChanged && <span className="filters-dot" aria-hidden="true" />}
+            {!showFilters && filtersChanged && <span className="sr-only"> (filters applied)</span>}
+          </button>
         </div>
         </div>
         </div>
 
-        <div className={`controls${showFilters ? '' : ' is-collapsed'}`}>
+        <div id="list-controls" className={`controls${showFilters ? '' : ' is-collapsed'}`}>
           {/* Universe and Sort carry visible mono labels; search carried only
               a placeholder, which vanishes on the first keystroke and gave the
               control no accessible name at all. Same label as its neighbours
@@ -1494,28 +1596,6 @@ export function HomePage() {
               )}
             </span>
           </label>
-
-          <button
-            type="button"
-            className="filters-toggle"
-            aria-expanded={showFilters}
-            onClick={() => setShowFilters((open) => !open)}
-          >
-            {/* Both labels are laid out in one cell and only the current one
-                is visible, so the button is always as wide as "Hide filters".
-                Swapping the text resized it under the thumb that pressed it,
-                by 30px, and the pill beside it moved by as much. */}
-            <span className="filters-toggle-label">
-              <span className={showFilters ? undefined : 'is-off'}>Hide filters</span>
-              <span className={showFilters ? 'is-off' : undefined}>
-                Filters
-                {/* A dot, so a reader who has collapsed the drawer can still
-                    see that something inside it is doing work. */}
-                {!showFilters && filtersChanged && <span className="filters-dot" aria-hidden="true" />}
-              </span>
-            </span>
-            {!showFilters && filtersChanged && <span className="sr-only"> (filters applied)</span>}
-          </button>
 
           {/* The control filters by universe — Disney, Marvel — not by the
               franchise field, so the label says universe. */}
@@ -1610,45 +1690,53 @@ export function HomePage() {
           </button>
           <div id="tick-options" className={`ticks${showTicks ? ' is-open' : ''}`}>
             {isPokemon && (
-              <label className="control tick" title="Show each Pokémon’s first card from the trading card game">
-                <input
-                  type="checkbox"
-                  checked={tcgOnly}
-                  onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
-                />
-                <span>Pokémon TCG only</span>
-              </label>
+              <TickRow id="tcg" open={tickTip === 'tcg'} onToggle={setTickTip}>
+                <label className="control tick">
+                  <input
+                    type="checkbox"
+                    checked={tcgOnly}
+                    onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
+                  />
+                  <span>Pokémon TCG only</span>
+                </label>
+              </TickRow>
             )}
             {/* Stickers are graded and count as firsts here, but some
                 collectors want cardboard only. */}
             {hasStickers && (
-              <label className="control tick" title="Swap each sticker for the character’s first card that is not one">
-                <input
-                  type="checkbox"
-                  checked={cardsOnly}
-                  onChange={(e) => update({ cards: e.target.checked ? true : undefined })}
-                />
-                <span>Hide stickers</span>
-              </label>
+              <TickRow id="stickers" open={tickTip === 'stickers'} onToggle={setTickTip}>
+                <label className="control tick">
+                  <input
+                    type="checkbox"
+                    checked={cardsOnly}
+                    onChange={(e) => update({ cards: e.target.checked ? true : undefined })}
+                  />
+                  <span>Hide stickers</span>
+                </label>
+              </TickRow>
             )}
             {hasOddballs && (
-              <label className="control tick" title="Swap menko, phone cards, Carddass, playing cards, giveaways and the like for the character’s first standard card">
+              <TickRow id="oddballs" open={tickTip === 'oddballs'} onToggle={setTickTip}>
+                <label className="control tick">
+                  <input
+                    type="checkbox"
+                    checked={noOddballs}
+                    onChange={(e) => update({ odd: e.target.checked ? true : undefined })}
+                  />
+                  <span>Hide oddballs</span>
+                </label>
+              </TickRow>
+            )}
+            <TickRow id="pictures" open={tickTip === 'pictures'} onToggle={setTickTip}>
+              <label className="control tick">
                 <input
                   type="checkbox"
-                  checked={noOddballs}
-                  onChange={(e) => update({ odd: e.target.checked ? true : undefined })}
+                  checked={picturesOnly}
+                  onChange={(e) => update({ nopics: e.target.checked ? undefined : true })}
                 />
-                <span>Hide oddballs</span>
+                <span>Hide cards without pictures</span>
               </label>
-            )}
-            <label className="control tick" title="Untick to see entries with no photograph yet">
-              <input
-                type="checkbox"
-                checked={picturesOnly}
-                onChange={(e) => update({ nopics: e.target.checked ? undefined : true })}
-              />
-              <span>Hide cards without pictures</span>
-            </label>
+            </TickRow>
           </div>
           </div>
 

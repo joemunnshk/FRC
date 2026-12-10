@@ -21,26 +21,32 @@
   ],
   "filters": [
     {
+      "id": "stickers",
       "term": "Hide stickers",
       "body": "Swaps each sticker for the same character’s first card that is not a sticker."
     },
     {
+      "id": "oddballs",
       "term": "Hide oddballs",
-      "body": "Swaps each oddball (explained below) for the same character’s first standard trading card."
+      "body": "Swaps menko, phone cards, Carddass, playing cards, giveaways and other non-standard cards for the character’s first standard trading card. We’re open to feedback on what counts as an oddball.",
+      "link": "Tell us what you think"
     },
     {
+      "id": "tcg",
       "term": "Pokémon TCG only",
-      "body": "On the Pokémon list. Shows each Pokémon’s first card from the Pokémon Trading Card Game, the one people play. Without it you see the first card of any kind. For 182 of the 1,025 that is not a game card, but a card or sticker from another maker such as Bandai."
+      "body": "Shows each Pokémon’s first card from the Pokémon Trading Card Game, the one people play. Without it you see the first card of any kind. For 182 of the 1,025 that is not a game card, but a card or sticker from another maker such as Bandai."
     },
     {
+      "id": "pictures",
       "term": "Hide cards without pictures",
-      "body": "Already ticked when you arrive. Untick it to see entries that have no photograph yet."
+      "body": "Already ticked when you arrive. Untick it to see cards we have no photograph of yet. If you have one of them, or know where to find a photo, please send it in.",
+      "link": "Send a photo or suggestion"
     }
   ],
   "terms": [
     {
       "term": "Oddball",
-      "body": "A licensed card that is not a standard trading card. Here that means menko, telephone cards, Carddass, playing cards and family card games, giveaways, and cards cut out of a magazine. They count as rookie cards, but many collectors prefer a standard one, so you can hide them."
+      "body": "A licensed card that is not a standard trading card. Here that means menko, telephone cards, Carddass, playing cards and family card games, giveaways, and cards cut out of a magazine. They count as rookie cards, but many collectors prefer a standard one, so you can hide them. Where to draw the line is a judgement, and we’re open to feedback."
     },
     {
       "term": "Standard trading card",

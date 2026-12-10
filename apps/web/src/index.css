@@ -521,11 +521,6 @@ main:focus {
   text-wrap: pretty;
 }
 
-/* Phones only: above 640px every control fits on one row already. */
-.filters-toggle {
-  display: none;
-}
-
 /* The one claim the whole collection rests on, one click from every page. */
 .rule-link {
   font-family: var(--mono, ui-monospace, SFMono-Regular, Menlo, monospace);
@@ -1536,26 +1531,6 @@ main:focus {
      the gallery into a scroll marathon. */
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  /* Universe, sort and view collapse behind one button. */
-  .filters-toggle {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    /* Beside the search field, not under it. */
-    flex: 0 0 auto;
-    white-space: nowrap;
-    padding: 0.45rem 0.8rem;
-    font-family: var(--mono);
-    font-size: 0.66rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--ink-soft);
-    background: var(--bg-surface);
-    border: 1px solid var(--border-control);
-    border-radius: 999px;
-    cursor: pointer;
   }
 
   .filters-dot {
@@ -4106,19 +4081,6 @@ html.has-peek .to-top {
     font-size: 0.8rem;
   }
 
-  .toolbar .filters-toggle {
-    height: var(--ctl-h);
-    padding: 0 0.9rem;
-    border: 0;
-    background: var(--ctl-fill);
-    font-family: var(--sans);
-    font-size: 0.84rem;
-    font-weight: 500;
-    letter-spacing: normal;
-    text-transform: none;
-    color: var(--ink-soft);
-  }
-
   .toolbar .pill-select {
     flex: 1 1 calc(50% - 0.25rem);
   }
@@ -5277,25 +5239,6 @@ html.has-peek .to-top {
   }
 }
 
-/* Both labels of the Filters button share one cell and only the current one
-   is visible, so the button is the width of "Hide filters" in either state
-   and does not resize under the thumb that pressed it. */
-.filters-toggle-label {
-  display: grid;
-}
-
-.filters-toggle-label > span {
-  grid-area: 1 / 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-}
-
-.filters-toggle-label > .is-off {
-  visibility: hidden;
-}
-
 /* The peek panel lies over the page instead of narrowing it. Insetting the
    body by the panel's width reflowed everything on open and close: the grid
    went from five columns to four and the toolbar wrapped 44px taller, a
@@ -5680,8 +5623,8 @@ html.has-peek body {
    as the three Pokédex filters that stand in for it. */
 @media (min-width: 1200px) {
   .toolbar .search-control {
-    flex: 0 0 18rem;
-    max-width: 18rem;
+    flex: 0 0 16rem;
+    max-width: 16rem;
   }
 
   .toolbar .pill-select.w-dex {
@@ -5774,5 +5717,186 @@ html.has-peek body {
     min-height: 1rem;
     margin: -0.15rem 0 -0.35rem;
     line-height: 1rem;
+  }
+}
+
+/* Phones: lists, then search, then Random / Gallery / Filters, then whatever
+   Filters opens. The two rows are flattened so the search box can sit between
+   the lists and the buttons. */
+.toolbar .view-toggle .filters-btn {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.6rem 1.25rem 0.5rem;
+  }
+
+  .toolbar .tabs-row,
+  .toolbar .controls {
+    display: contents;
+  }
+
+  .toolbar .search-control {
+    order: 1;
+    flex: 1 1 100%;
+  }
+
+  .toolbar .tabs-row-end {
+    order: 2;
+    flex: 1 1 100%;
+  }
+
+  .toolbar .controls .pill-select {
+    order: 3;
+  }
+
+  /* A row to itself, so Sort and Options share the next one. */
+  .toolbar .controls .pill-select.w-universe {
+    flex-basis: 100%;
+  }
+
+  .toolbar .controls .pill-select.w-sort,
+  .toolbar .ticks-wrap {
+    order: 4;
+  }
+
+  /* Pokémon has three filters: Type shares its row with Options, which has
+     to stay at the right for its panel to fit, and Sort takes the next. */
+  .toolbar .controls:has(.w-dex) .pill-select.w-sort {
+    order: 5;
+    flex-basis: 100%;
+  }
+
+  .toolbar .result-count-controls {
+    order: 6;
+  }
+
+  .toolbar .view-toggle .checklist-btn {
+    display: none;
+  }
+
+  .toolbar .view-toggle .filters-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  .toolbar .view-toggle.filters-open::before {
+    transform: translateX(100%);
+  }
+
+  .toolbar .view-toggle.filters-open button.on {
+    color: var(--ink-soft);
+  }
+
+  .toolbar .view-toggle.filters-open .filters-btn {
+    color: var(--bg-page);
+  }
+}
+
+.term-list a {
+  color: var(--ink);
+  text-underline-offset: 0.2em;
+}
+
+/* The (i) beside each tickbox, and what it opens. */
+.tick-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.tick-info {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4rem;
+  height: 1.1rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-faint);
+  cursor: pointer;
+}
+
+.tick-info:hover,
+.tick-info[aria-expanded='true'] {
+  color: var(--ink);
+}
+
+.tick-tip {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  right: 0;
+  z-index: 30;
+  width: 19rem;
+  padding: 0.8rem 0.95rem;
+  border: 1px solid var(--border-control);
+  border-radius: 12px;
+  background: var(--bg-surface);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.tick-tip.from-left {
+  right: auto;
+  left: 0;
+}
+
+.tick-tip[hidden] {
+  display: none;
+}
+
+.tick-tip-link {
+  display: block;
+  width: fit-content;
+  margin-top: 0.5rem;
+  color: var(--ink);
+  text-underline-offset: 0.2em;
+}
+
+/* Inside the phone's Options panel the text opens under its own tickbox. */
+@media (max-width: 640px) {
+  .toolbar .ticks {
+    width: min(19rem, calc(100vw - 2.5rem));
+    padding-right: 0.35rem;
+  }
+
+  .tick-row {
+    flex-wrap: wrap;
+  }
+
+  .toolbar .tick-row .control.tick {
+    flex: 1 1 0;
+  }
+
+  .tick-info {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .tick-tip {
+    position: static;
+    flex: 1 1 100%;
+    width: auto;
+    margin: 0 0.65rem 0.6rem 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .tick-tip-link {
+    padding: 0.5rem 0;
+    margin-top: 0;
   }
 }

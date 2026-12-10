@@ -616,11 +616,10 @@
       }
     ],
     "noCardReason": "",
-    "mediaRank": 9,
-    "revenueBillions": 34.7,
+    "mediaRank": null,
+    "revenueBillions": null,
     "categories": [
-      "media",
-      "rookies"
+      "ordinary-only"
     ],
     "note": "",
     "psaPop": {
@@ -3638,7 +3637,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": "",
     "psaPop": {
@@ -3672,7 +3671,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": "",
     "psaPop": {
@@ -3705,7 +3704,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": "",
     "psaPop": {
@@ -8828,7 +8827,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Carddass Part 1 went into vending machines from 21 to 30 September 1996, per Bulbapedia citing CoroCoro's October 1996 issue, three to four weeks before the Japanese Base Set card No.006 of 20 October 1996. Each Carddass card came in a red and a green version; the copy photographed is the green. Bandai’s Pokémon Club sticker of late May 1996 is earlier.",
+    "note": "Carddass Part 1 went into vending machines from 21 to 30 September 1996, per Bulbapedia citing CoroCoro's October 1996 issue, three to four weeks before the Japanese Base Set card No.006 of 20 October 1996. Each Carddass card came in a red and a green version; the copy photographed is the green. Bandai’s Pokémon Club sticker of late May 1996 is earlier. The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "priceBasis": "none",
     "id": "charizard-1996-base",
     "character": "Charizard",
@@ -8876,7 +8875,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Carddass Part 2 went into vending machines from 1 to 10 October 1996, per Bulbapedia citing CoroCoro's October 1996 issue, ten days to three weeks before the Japanese Base Set card No.150 of 20 October 1996. Each Carddass card came in a red and a green version; the copy photographed is the green.",
+    "note": "Carddass Part 2 went into vending machines from 1 to 10 October 1996, per Bulbapedia citing CoroCoro's October 1996 issue, ten days to three weeks before the Japanese Base Set card No.150 of 20 October 1996. Each Carddass card came in a red and a green version; the copy photographed is the green. The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "priceBasis": "none",
     "id": "mewtwo-1996-base",
     "character": "Mewtwo",
@@ -8918,7 +8917,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Carddass Part 1 reached the machines on 21–30 September 1996 and opens with a title card at #0; Part 2, which this card is in, followed on 1–10 October. No copy of that title card could be found for sale, so it is recorded in TCG-FIRST-CARDS.md rather than indexed. Note that the two numberings differ: this is card 23 of Part 2, and 94 is Gengar’s Pokédex number, which is what PSA lists it under.",
+    "note": "Carddass Part 1 reached the machines on 21–30 September 1996 and opens with a title card at #0; Part 2, which this card is in, followed on 1–10 October. No copy of that title card could be found for sale, so it is recorded in TCG-FIRST-CARDS.md rather than indexed. Note that the two numberings differ: this is card 23 of Part 2, and 94 is Gengar’s Pokédex number, which is what PSA lists it under. The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "priceBasis": "raw",
     "id": "gengar-1996-carddass",
     "character": "Gengar",
@@ -9182,7 +9181,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Card 76 of Carddass Part 2, which reached vending machines on 1–10 October 1996. The 151 this card is usually listed under, PSA included, is Mew’s Pokédex number rather than its number in the set.",
+    "note": "Card 76 of Carddass Part 2, which reached vending machines on 1–10 October 1996. The 151 this card is usually listed under, PSA included, is Mew’s Pokédex number rather than its number in the set. The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "priceBasis": "raw",
     "id": "mew-1996-carddass",
     "character": "Mew",
@@ -9685,10 +9684,11 @@
     "categories": [
       "cards-only"
     ],
-    "note": "",
+    "note": "The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "released": "1996-09-21",
     "oddball": true,
-    "ordinaryInstead": "venusaur-1996-expansion-pack"
+    "ordinaryInstead": "venusaur-1996-expansion-pack",
+    "noteKind": "info"
   },
   {
     "id": "charmander-1996-club",
@@ -9888,10 +9888,11 @@
     "categories": [
       "cards-only"
     ],
-    "note": "",
+    "note": "The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "released": "1996-09-21",
     "oddball": true,
-    "ordinaryInstead": "blastoise-1996-expansion-pack"
+    "ordinaryInstead": "blastoise-1996-expansion-pack",
+    "noteKind": "info"
   },
   {
     "id": "caterpie-1996-snack",
@@ -12142,10 +12143,11 @@
     "categories": [
       "cards-only"
     ],
-    "note": "",
+    "note": "The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "released": "1996-09-21",
     "oddball": true,
-    "ordinaryInstead": "alakazam-1996-expansion-pack"
+    "ordinaryInstead": "alakazam-1996-expansion-pack",
+    "noteKind": "info"
   },
   {
     "id": "machop-1996-snack",
@@ -12265,10 +12267,11 @@
     "categories": [
       "cards-only"
     ],
-    "note": "",
+    "note": "The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "released": "1996-09-21",
     "oddball": true,
-    "ordinaryInstead": "machamp-1996-expansion-pack"
+    "ordinaryInstead": "machamp-1996-expansion-pack",
+    "noteKind": "info"
   },
   {
     "id": "bellsprout-1996-snack",
@@ -12592,10 +12595,11 @@
     "categories": [
       "cards-only"
     ],
-    "note": "",
+    "note": "The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "released": "1996-09-21",
     "oddball": true,
-    "ordinaryInstead": "golem-1997-mystery-of-the-fossils"
+    "ordinaryInstead": "golem-1997-mystery-of-the-fossils",
+    "noteKind": "info"
   },
   {
     "id": "ponyta-1996-snack",
@@ -15328,10 +15332,11 @@
     "categories": [
       "cards-only"
     ],
-    "note": "",
+    "note": "The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "released": "1996-10-01",
     "oddball": true,
-    "ordinaryInstead": "articuno-1997-mystery-of-the-fossils"
+    "ordinaryInstead": "articuno-1997-mystery-of-the-fossils",
+    "noteKind": "info"
   },
   {
     "id": "zapdos-1996-snack",
@@ -15369,10 +15374,11 @@
     "categories": [
       "cards-only"
     ],
-    "note": "",
+    "note": "The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "released": "1996-10-01",
     "oddball": true,
-    "ordinaryInstead": "zapdos-1996-expansion-pack"
+    "ordinaryInstead": "zapdos-1996-expansion-pack",
+    "noteKind": "info"
   },
   {
     "id": "moltres-1996-snack",
@@ -15410,10 +15416,11 @@
     "categories": [
       "cards-only"
     ],
-    "note": "",
+    "note": "The shiny front can be peeled off like a sticker, but Bandai sold it as a card, so it counts as one here.",
     "released": "1996-10-01",
     "oddball": true,
-    "ordinaryInstead": "moltres-1997-mystery-of-the-fossils"
+    "ordinaryInstead": "moltres-1997-mystery-of-the-fossils",
+    "noteKind": "info"
   },
   {
     "id": "dratini-1996-snack",
@@ -15545,8 +15552,8 @@
     "setInfo": "Pokémon Card Game promo 003/ADV-P Treecko, McDonald’s (Japan, 17 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-treecko-2003-adv-p-promotional-cards.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -15581,8 +15588,8 @@
     "setInfo": "Pokémon Card Game promo 004/ADV-P Torchic, McDonald’s (Japan, 17 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-torchic-2003-adv-p-promotional-cards.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -15617,8 +15624,8 @@
     "setInfo": "Pokémon Card Game promo 005/ADV-P Mudkip, McDonald’s (Japan, 17 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-mudkip-2003-adv-p-promotional-cards.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -15635,8 +15642,8 @@
     "setInfo": "Pokémon Card Game Mudkip Constructed Starter Deck 004/019 Marshtomp (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-marshtomp-2003-mudkip-constructed-starter-deck.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -15653,8 +15660,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 037/055 Zigzagoon (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-zigzagoon-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -15707,8 +15714,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 005/055 Silcoon (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-silcoon-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -15887,8 +15894,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 040/055 Swellow (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-swellow-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -15941,8 +15948,8 @@
     "setInfo": "Pokémon Card Game ‘Undone Seal’ 011/083 Surskit (Japan, 16 January 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-surskit-2004-undone-seal.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -15977,8 +15984,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 009/055 Shroomish (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-shroomish-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16067,8 +16074,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 006/054 Shedinja (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-shedinja-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16157,8 +16164,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 051/055 Aggron (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-aggron-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16175,8 +16182,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 035/054 Meditite (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-meditite-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16193,8 +16200,8 @@
     "setInfo": "Pokémon Card Game ‘Miracle of the Desert’ 004/053 Volbeat (Japan, 18 April 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-volbeat-2003-miracle-of-the-desert.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16247,8 +16254,8 @@
     "setInfo": "Pokémon Card Game ‘Undone Seal’ 013/083 Gulpin (Japan, 16 January 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-gulpin-2004-undone-seal.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16283,8 +16290,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 019/055 Carvanha (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-carvanha-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16301,8 +16308,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 020/055 Sharpedo (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-sharpedo-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16337,8 +16344,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 022/055 Wailord (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-wailord-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16355,8 +16362,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 012/055 Numel (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-numel-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16391,8 +16398,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 010/054 Torkoal (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-torkoal-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16409,8 +16416,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 029/054 Spoink (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-spoink-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16427,8 +16434,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 030/054 Grumpig (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-grumpig-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16445,8 +16452,8 @@
     "setInfo": "Pokémon Card Game ‘Undone Seal’ 065/083 Spinda (Japan, 16 January 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-spinda-2004-undone-seal.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16481,8 +16488,8 @@
     "setInfo": "Pokémon Card Game ‘Miracle of the Desert’ 006/053 Cacnea (Japan, 18 April 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-cacnea-2003-miracle-of-the-desert.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16517,8 +16524,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 042/054 Swablu (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-swablu-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16841,8 +16848,8 @@
     "setInfo": "Pokémon Card Game ‘Miracle of the Desert’ 031/053 Dusclops (Japan, 18 April 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-dusclops-2003-miracle-of-the-desert.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16859,8 +16866,8 @@
     "setInfo": "Pokémon Card Game Movie Commemoration VS Pack 003/019 Forina's Tropius (Japan, 19 July 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-tropius-2003-movie-commemoration-vs-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16895,8 +16902,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 020/054 Snorunt (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-snorunt-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16913,8 +16920,8 @@
     "setInfo": "Pokémon Card Game ‘Undone Seal’ 029/083 Glalie (Japan, 16 January 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-glalie-2004-undone-seal.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16967,8 +16974,8 @@
     "setInfo": "Pokémon Card Game Aqua Deck Kit 011/033 Team Aqua's Walrein (Japan, 24 October 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-walrein-2003-aqua-deck-kit.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -16985,8 +16992,8 @@
     "setInfo": "Pokémon Card Game ‘Undone Seal’ 033/083 Clamperl (Japan, 16 January 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-clamperl-2004-undone-seal.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -17759,8 +17766,8 @@
     "setInfo": "Pokémon Card Game Movie Commemoration VS Pack: Aura's Lucario 005/020 Rota's Bonsly (Japan, 16 July 2005)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-bonsly-2005-movie-commemoration-vs-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -18083,8 +18090,8 @@
     "setInfo": "Pokémon Card Game Movie Commemoration VS Pack: Aura's Lucario 009/020 Kidd's Weavile (Japan, 16 July 2005)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-weavile-2005-movie-commemoration-vs-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -18227,8 +18234,8 @@
     "setInfo": "Pokémon Card Game ‘Cry from the Mysterious’ Gliscor (Japan, 14 March 2008)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-gliscor-2008-cry-from-the-mysterious.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26063,8 +26070,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 003/055 Sceptile (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-sceptile-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26177,8 +26184,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 028/055 Kirlia (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-kirlia-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26215,8 +26222,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 005/054 Ninjask (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-ninjask-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26272,8 +26279,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 044/055 Skitty (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-skitty-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26310,8 +26317,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 049/055 Aron (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-aron-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26367,8 +26374,8 @@
     "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 024/055 Electrike (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-electrike-2003-adv-expansion-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26405,8 +26412,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 040/054 Vibrava (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-vibrava-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26481,8 +26488,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 044/054 Bagon (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-bagon-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26500,8 +26507,8 @@
     "setInfo": "Pokémon Card Game ‘Rulers of the Heavens’ 045/054 Shelgon (Japan, 25 June 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-shelgon-2003-rulers-of-the-heavens.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -26538,8 +26545,8 @@
     "setInfo": "Pokémon Card Game ‘Undone Seal’ 069/083 Beldum (Japan, 16 January 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-beldum-2004-undone-seal.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -27270,8 +27277,8 @@
     "setInfo": "Pokémon Card Game Movie Commemoration VS Pack: Aura's Lucario 003/020 Ilene's Mime Jr. (Japan, 16 July 2005)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-mime-jr-2005-movie-commemoration-vs-pack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -33706,8 +33713,8 @@
     "setInfo": "Pokémon Card Game promo 044/ADV-P Metang (Japan, 20 December 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-metang-2003-adv-p-promotional-cards.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -35489,5 +35496,104 @@
       "ordinary-only"
     ],
     "note": "The card number has not been found. Cards Inc. made Wallace & Gromit ‘Sticards’ in 2005, which would be earlier if they count as cards. The picture is the publisher’s own."
+  },
+  {
+    "id": "harry-potter-2000-mystery-at-hogwarts",
+    "franchise": "Wizarding World",
+    "character": "Harry Potter",
+    "year": 2000,
+    "setInfo": "Mattel Mystery at Hogwarts board game, ‘Harry Potter’ card, unnumbered (USA, 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "harry-potter-2000-mystery-at-hogwarts.jpg",
+    "noCardReason": "",
+    "mediaRank": 9,
+    "revenueBillions": 34.7,
+    "categories": [
+      "media",
+      "rookies"
+    ],
+    "note": "The cards have no numbers. The month the game came out is not known. The back prints © 2000 Warner Bros. A later version of the game has different cards. Harry is also on the Potions card in the same game.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "mystery-at-hogwarts-2000-back.jpg",
+        "caption": "The back, which is the same on every suspect card."
+      }
+    ],
+    "oddball": true,
+    "ordinaryInstead": "harry-potter-2001-wotc"
+  },
+  {
+    "id": "hermione-granger-2000-mystery-at-hogwarts",
+    "franchise": "Harry Potter",
+    "character": "Hermione Granger",
+    "year": 2000,
+    "setInfo": "Mattel Mystery at Hogwarts board game, ‘Hermione Granger’ card, unnumbered (USA, 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hermione-granger-2000-mystery-at-hogwarts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cards have no numbers. The month the game came out is not known. The back prints © 2000 Warner Bros. A later version of the game has different cards.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "mystery-at-hogwarts-2000-back.jpg",
+        "caption": "The back, which is the same on every suspect card."
+      }
+    ],
+    "oddball": true,
+    "ordinaryInstead": "hermione-granger-2001-wotc"
+  },
+  {
+    "id": "ron-weasley-2000-mystery-at-hogwarts",
+    "franchise": "Harry Potter",
+    "character": "Ron Weasley",
+    "year": 2000,
+    "setInfo": "Mattel Mystery at Hogwarts board game, ‘Ron Weasley’ card, unnumbered (USA, 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ron-weasley-2000-mystery-at-hogwarts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cards have no numbers. The month the game came out is not known. The back prints © 2000 Warner Bros. A later version of the game has different cards.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "mystery-at-hogwarts-2000-back.jpg",
+        "caption": "The back, which is the same on every suspect card."
+      }
+    ],
+    "oddball": true,
+    "ordinaryInstead": "ron-weasley-2001-wotc"
+  },
+  {
+    "id": "severus-snape-2000-mystery-at-hogwarts",
+    "franchise": "Harry Potter",
+    "character": "Severus Snape",
+    "year": 2000,
+    "setInfo": "Mattel Mystery at Hogwarts board game, ‘You Answered a Potions Question Correctly!’ card, unnumbered (USA, 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "severus-snape-2000-mystery-at-hogwarts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cards have no numbers. The month the game came out is not known. The backs of the suspect cards print © 2000 Warner Bros. A later version of the game has different cards. The card does not name Snape. He is identified as the teacher in a Potions lesson.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "severus-snape-2001-wotc"
   }
 ]

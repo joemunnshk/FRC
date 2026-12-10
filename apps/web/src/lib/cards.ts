@@ -631,7 +631,7 @@ export const TAB_BLURBS: Record<Tab, string> = {
   rookies: 'The first card ever printed for each character, one entry per character.',
   universe: 'The single earliest card in each franchise. Disney has one, Marvel has one.',
   tcg: 'The first card of each trading card game, from the game itself rather than its characters.',
-  pokemon: 'The first card for each Pokémon, in Pokédex order. To see all 1,025, untick “Hide cards without pictures”.',
+  pokemon: 'The first card for each of the 1,025 Pokémon, in Pokédex order.',
 }
 
 export const TAB_LABELS_SHORT: Record<Tab, string> = {

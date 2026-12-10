@@ -76,8 +76,8 @@ function MethodPage() {
 
       <h2 id="filters">What the filters do</h2>
       <p>
-        The tickboxes are above each list, under Options on a phone. A list only shows the ones it
-        needs. The sticker and oddball boxes swap a card, they do not remove the character. If no
+        The tickboxes are above each list. On a phone, tap Filters, then Options. A list only shows
+        the ones it needs. Tap the (i) beside a box for the same explanation. The sticker and oddball boxes swap a card, they do not remove the character. If no
         replacement has been found, the original card stays.
       </p>
       <Definitions items={RULES.filters} />
@@ -157,13 +157,21 @@ function MethodPage() {
   )
 }
 
-function Definitions({ items }: { items: { term: string; body: string }[] }) {
+function Definitions({ items }: { items: { term: string; body: string; link?: string }[] }) {
   return (
     <dl className="term-list">
       {items.map((item) => (
         <div key={item.term}>
           <dt>{item.term}</dt>
-          <dd>{item.body}</dd>
+          <dd>
+            {item.body}
+            {item.link && (
+              <>
+                {' '}
+                <Link to="/contribute">{item.link}</Link>.
+              </>
+            )}
+          </dd>
         </div>
       ))}
     </dl>
