@@ -339,6 +339,19 @@ card.dex ? (
           </section>
         )}
 
+        {detail?.credit && (
+          <section className="peek-section">
+            <h3 className="field-label">Credit</h3>
+            <p className="peek-prose">
+              {detail.credit.what}{' '}
+              <a href={detail.credit.url} target="_blank" rel="noreferrer">
+                {detail.credit.name}
+              </a>
+              , used with permission.
+            </p>
+          </section>
+        )}
+
         {detail?.sources && detail.sources.length > 0 && (
           <section className="peek-section">
             <h3 className="field-label">Sources</h3>

@@ -308,6 +308,19 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
               </>
             )}
 
+            {card.credit && (
+              <>
+                <h2 className="field-label">Credit</h2>
+                <p>
+                  {card.credit.what}{' '}
+                  <a href={card.credit.url} target="_blank" rel="noreferrer">
+                    {card.credit.name}
+                  </a>
+                  , used with permission.
+                </p>
+              </>
+            )}
+
             {card.sources && card.sources.length > 0 && (
               <>
                 <h2 className="field-label">Sources</h2>

@@ -237,9 +237,8 @@ Be aware this is a weaker dating than almost anything else here:
   **"Amada Space Invaders 1978 Mini Card 10 Yen Sale 50 Deadstock"** box in the
   same terms. That is corroboration of the product, and of one seller's belief
   about the year, but it is not a catalogue.
-- **No checklist exists**, so the card photographed cannot be numbered. The claim
-  that a specific **No. 1** is the first video game card is the collector site's,
-  not something verified here.
+- The site now shows **No. 1**, front and back, with the number and
+  '© Taito Corporation' printed on it. The entry uses that card and photo.
 
 Easy to reverse to the 1985 card if you would rather stand on a printed date.
 
@@ -253,9 +252,19 @@ second example exists, and **there are no graded examples at all** — he will n
 mail it. Our first test is that a grader would holder the thing. A unique,
 ungradeable phone card does not clear it.
 
-**Batman.** The site heads a page "Batman's 1st 1940's Title Card in English
-Discovered!" and dates it 1947–1949, but gives no issuer, no country, no set
-name, no card number and no evidence. There is nothing to index.
+**Batman (updated 9 December 2026).** batmanmenko.com now gives its evidence. The
+'Bat Man' menko is by Kagome and is dated 1947-1949 from its English title, card
+stock and printing. The site says these menko were made without DC's permission,
+so they fail our licence test. They are shown on the Batman, Robin and Joker
+pages, credited, and the 1966 Topps cards stay as the main entries.
+
+Be careful with its other dates. It uses a General MacArthur back to date cards to
+1945-1952, but one card it gives that back shows what looks like the 1966 TV
+Batmobile (a converted 1955 Lincoln Futura), so the back was probably still in
+use in 1966.
+
+The owner has given Joe permission to use photos and information with credit.
+Use the `credit` field in card-details.json.
 
 ## Open — needs a ruling
 

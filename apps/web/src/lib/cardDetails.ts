@@ -28,6 +28,8 @@ export interface CardDetail {
   exampleCert: ExampleCert | null
   /** References for this entry's claims. */
   sources: Source[]
+  /** A collector whose photographs or research the entry uses, with permission. */
+  credit?: { what: string; name: string; url: string }
 }
 
 /** A card with its detail folded back in, as a card's own page wants it. */

@@ -672,6 +672,14 @@
       {
         "file": "batman-1966-topps-psa-back.jpg",
         "caption": "The back, in the same PSA holder."
+      },
+      {
+        "file": "batman-menko-kagome.jpg",
+        "caption": "An earlier, unlicensed Japanese menko titled ‘Bat Man’. Photograph: batmanmenko.com."
+      },
+      {
+        "file": "batman-menko-kagome-back.jpg",
+        "caption": "The back of the menko, with Kagome’s six-pointed star. Photograph: batmanmenko.com."
       }
     ],
     "noCardReason": "",
@@ -681,7 +689,7 @@
       "media",
       "rookies"
     ],
-    "note": "",
+    "note": "Batman appeared on Japanese menko, thick cards made for a throwing game, that may be older than this card. batmanmenko.com dates one by the maker Kagome, titled ‘Bat Man’ in English, to 1947–1949, from its lettering, card stock and printing. No other source for that date has been found, though Kagome is known to have made menko in the late 1940s and 1950s. The same site says these cards were made without DC’s permission. This site lists first licensed cards, so the 1966 Topps card stays as the main entry.",
     "psaPop": {
       "cardNo": "1",
       "total": 1903,
@@ -1286,19 +1294,25 @@
     "franchise": "Space Invaders",
     "character": "Space Invaders",
     "year": 1978,
-    "setInfo": "Amada Space Invaders mini menko, 'Mini Menko Pull Pack' (Japan) — menko carry no card numbers",
+    "setInfo": "Amada Space Invaders Mini Card No. 1, first version (Japan, 10 yen a pack)",
     "rawPriceUsd": "$49 – $135",
     "rawMedian": "$90",
     "rawSales": 4,
     "priceBasis": "set",
-    "image": "space-invaders-1978-amada.jpg",
+    "image": "space-invaders-1978-amada-no1.jpg",
     "noCardReason": "",
     "mediaRank": 30,
     "revenueBillions": 13.9,
     "categories": [
       "media"
     ],
-    "note": "The date is weaker than most on this site. The card carries no printed year. The 1978 date rests on two things: the collector site mariomenko.com, which dates the set from its box stamp and the 10-yen pack price and argues card No. 1 is the first video game card ever printed, and separately a sold eBay listing from an unrelated seller describing an 'Amada Space Invaders 1978 Mini Card 10 Yen Sale 50 Deadstock' box in the same terms. Neither is a catalogue. No checklist for the set could be found, so the card photographed here cannot be given a number, and the claim that a specific No. 1 exists is the collector site's, not something this collection has verified. A Taito menko stamped © TAITO CORP. 1985 does have a printed date, but it is seven years later."
+    "note": "The card has no printed year. mariomenko.com dates the set to 1978 because the box is marked 10 yen a pack, and says most boxes of this kind rose to 20 yen from 1980, the price on the second version. A sold eBay listing from another seller also calls the 10-yen box 1978. No catalogue or dated advert has been found, so 1979 is possible.",
+    "extraImages": [
+      {
+        "file": "space-invaders-1978-amada-no1-back.jpg",
+        "caption": "The back: number 1, the 30-point invader and © Taito Corporation."
+      }
+    ]
   },
   {
     "id": "warcraft-2006-upper-deck",
@@ -2541,9 +2555,13 @@
       {
         "file": "robin-1966-topps-psa-back.jpg",
         "caption": "The back, in the same PSA holder."
+      },
+      {
+        "file": "robin-menko.jpg",
+        "caption": "An unlicensed Japanese menko of Robin, date unknown. Photograph: batmanmenko.com."
       }
     ],
-    "note": "",
+    "note": "A Japanese menko of Robin may be older than this card. batmanmenko.com dates it to 1950–1952 from the American general on its back. That is doubtful: the site reports a general on the back of another menko too, and its front shows a car that looks like the 1966 television Batmobile. The site also says the early menko were made without DC’s permission, so the licensed Topps card stays as the main entry.",
     "psaPop": {
       "cardNo": "2",
       "total": 1007,
@@ -2584,9 +2602,13 @@
       {
         "file": "joker-1966-topps-psa-back.jpg",
         "caption": "The back, in the same PSA holder."
+      },
+      {
+        "file": "joker-menko.jpg",
+        "caption": "An undated Japanese menko with the Joker, Batman and Robin. Photograph: batmanmenko.com."
       }
     ],
-    "note": "",
+    "note": "A Japanese menko showing the Joker may date from 1964 or 1965. Batman wears the oval chest badge introduced in 1964, so it is no earlier than that. batmanmenko.com, which owns the card, is still researching the date, and no licence for it is known.",
     "psaPop": {
       "cardNo": "9",
       "total": 639,

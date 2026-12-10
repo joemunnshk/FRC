@@ -133,6 +133,19 @@ function MethodPage() {
         photograph yet.
       </p>
 
+      <h2>Thanks</h2>
+      <p>
+        <a href="https://mariomenko.com/" target="_blank" rel="noreferrer">
+          mariomenko.com
+        </a>{' '}
+        and its sister site{' '}
+        <a href="https://batmanmenko.com/" target="_blank" rel="noreferrer">
+          batmanmenko.com
+        </a>{' '}
+        let us use their photographs and research on Japanese menko cards. Each card that uses them
+        says so on its page.
+      </p>
+
       <h2>Where it is still wrong</h2>
       <p>
         Probably in places nobody has checked. Every entry was re-checked against set checklists and

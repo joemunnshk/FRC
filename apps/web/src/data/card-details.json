@@ -679,11 +679,11 @@
     ]
   },
   "batman-1966-topps": {
-    "description": "Topps rushed out several Batman sets in 1966 to ride the Adam West television series, and the Black Bat #1 is recognised as the first mainstream trading card of the character. The artwork across the 1966 Batman releases was painted by Norman Saunders, the illustrator behind Mars Attacks, giving the cards their lurid pulp-comic look.",
+    "description": "Topps rushed out several Batman sets in 1966 to ride the Adam West television series, and the Black Bat #1 is recognised as the first mainstream, licensed trading card of the character. The artwork across the 1966 Batman releases was painted by Norman Saunders, the illustrator behind Mars Attacks, giving the cards their lurid pulp-comic look.",
     "funFacts": [
       "A Black Bat #1 has sold at auction for $45,000",
       "Painted by Norman Saunders, the same artist behind the notorious Mars Attacks set",
-      "Superman got cards in 1940, but Batman waited until the TV show: 26 years with no Batman card at all"
+      "Superman got licensed cards in 1940. Batman waited until the TV show, 26 years later"
     ],
     "estimatedValue": "Measured on card #1 alone, not on every card the character appears on. The middle half of ungraded sales falls between $220 and $475, median $375, from 11 sold singles, with the full range running $5 to $1749.99. Certified, it runs about $450 in PSA 1 up to about $2,807 in PSA 9.",
     "gradedPrices": [
@@ -720,6 +720,14 @@
     },
     "sources": [
       {
+        "label": "Sumo Fan Magazine: menko makers, including Kagome",
+        "url": "https://www.sumofanmag.com/content/Issue_38/Menko.pdf"
+      },
+      {
+        "label": "batmanmenko.com: the Kagome ‘Bat Man’ menko",
+        "url": "https://batmanmenko.com/holy-grail-batman-rookie"
+      },
+      {
         "label": "PSA — 1966 Topps Batman trading card sets",
         "url": "https://www.psacard.com/articles/articleview/6630/1966-topps-batman-trading-card-sets-black-bat-series-b"
       },
@@ -735,7 +743,12 @@
         "label": "Wikipedia — List of highest-grossing media franchises",
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Menko photographs and research by",
+      "name": "batmanmenko.com",
+      "url": "https://batmanmenko.com/"
+    }
   },
   "spiderman-1966-donruss": {
     "description": "The 1966 Donruss Marvel Super Heroes set was the first Marvel trading card release of any kind, and card #34 is Spider-Man's debut on cardboard, four years after he first appeared in Amazing Fantasy #15. The 66-card set is split into six 11-card character runs, with Spider-Man occupying #34 through #44, each showing a bright comic-panel illustration inside a white border.",
@@ -1323,17 +1336,20 @@
     ]
   },
   "space-invaders-1978-amada": {
-    "description": "A small black menko printed with the arcade screen itself: the SCORE(1) / HI-SCORE / SCORE(2) header, five rows of coloured invaders, the player's cannon and 'CREDIT 00' along the bottom. There is no character portrait. The card is a photograph of the game.",
+    "description": "Card No. 1 of the first Space Invaders set, made by Amada, the company that later made Mario’s first card. The front is the arcade screen: the scores along the top, three rows of invaders, the crumbling shelters and the player’s cannon. The back has the number 1, the invader worth 30 points and ‘© Taito Corporation’.\n\nSpace Invaders reached Japanese arcades in 1978. The cards came in packs at 10 yen, 50 packs to a box, and winning cards could be swapped for a small album. A second version followed at 20 yen a pack. It has larger invaders on the front and only writing on the back.",
     "funFacts": [
-      "If the 1978 date holds, this is the earliest card of any video game. The hobby's long-standing answer was the 1980 Fleer Pac-Man stickers, which are two years later and also in this collection.",
-      "The cards were sold in 'Mini Menko Pull Pack' boxes at 10 yen a pack, 50 packs to a box. A sold eBay listing describes a deadstock box in exactly those terms, independently of the collector site that first made the claim.",
-      "Amada also made Mario's 1981 menko, which is the card this collection indexes for Mario. The same company therefore holds the first card of both Space Invaders and Mario.",
-      "A second version followed in about 1980 in a different box at 20 yen a pack, with no invader sprite on the reverse. The two are easy to confuse."
+      "If the 1978 date holds, this is the earliest known card of any video game, two years before Fleer’s Pac-Man stickers",
+      "The collector behind mariomenko.com opened a complete box of 50 packs on camera at the 2026 Cincinnati Comic Expo",
+      "Amada also made the 1981 menko that is Mario’s first card"
     ],
-    "estimatedValue": "No single card of this set trades on its own with a reliable identity, so there is no per-card figure. What sells is lots and boxes: 35-card sets with the album have sold at $49.30, $83, $97 and $134.80, a box of mini cards at $270.99, and a deadstock 10-yen box at $320.59. Three-card lots have sold three times at $39.99, which works out around $13 a card.",
+    "estimatedValue": "No sales of No. 1 on its own have been gathered. Lots and boxes do sell: 35-card sets with the album have sold at $49.30, $83, $97 and $134.80, a box of mini cards at $270.99, and a deadstock 10-yen box at $320.59. Three-card lots have sold three times at $39.99, which works out around $13 a card.",
     "gradedPrices": [],
     "exampleCert": null,
     "sources": [
+      {
+        "label": "mariomenko.com: the first video game cards",
+        "url": "https://mariomenko.com/first-video-game-cards"
+      },
       {
         "label": "Wikipedia — Space Invaders, Taito, 1978",
         "url": "https://en.wikipedia.org/wiki/Space_Invaders"
@@ -1342,7 +1358,12 @@
         "label": "Jeff Allender's House of Checklists — the complete index of non-sports card sets, which carries no entry for this franchise",
         "url": "https://nslists.com/jaall.htm"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Photographs and research by",
+      "name": "mariomenko.com",
+      "url": "https://mariomenko.com/"
+    }
   },
   "warcraft-2006-upper-deck": {
     "description": "Upper Deck launched the World of Warcraft Trading Card Game on 25 October 2006 with Heroes of Azeroth, its first set. Its cleverest idea was the loot card: ultra-rare pulls carrying codes that unlocked real in-game items, like a hippogryph pet or a turtle mount, tying the cardboard directly to the world's biggest MMO. The game ran to 21 expansions before ending in 2013.",
@@ -2440,7 +2461,12 @@
         "label": "mariomenko.com — the 1981 Mario rookie card",
         "url": "https://www.mariomenko.com/1981-mario-rookie-card"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Research by",
+      "name": "mariomenko.com",
+      "url": "https://mariomenko.com/"
+    }
   },
   "link-1989-topps-nintendo": {
     "description": "Link reached cardboard in the same 1989 Topps Nintendo Game Pack that gave Mario his first Nintendo-branded card. Tip sticker #5, 'The Legend of Zelda', is his introduction in it: Link crouched with sword and shield against the set's flat yellow ground, the game's logo below him. The set covers six NES games across 60 scratch-off cards and 33 tip cards, with ten scratch-offs each for The Legend of Zelda and Zelda II: The Adventure of Link. Topps printed only three characters on the pack wrappers, Mario, Princess Toadstool and Link, so he was a headline name from the start rather than a supporting entry.",
@@ -2528,7 +2554,12 @@
         "label": "Photograph",
         "url": "https://auctions.afimg.jp/k1245423453/ya/image/k1245423453.1.jpg"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Research by",
+      "name": "mariomenko.com",
+      "url": "https://mariomenko.com/"
+    }
   },
   "darth-vader-1977-topps": {
     "description": "Vader's first card is #7 in the same blue-bordered Topps series that opens with Luke Skywalker, printed in June 1977 within weeks of the film reaching cinemas. The first eight cards of the set are a cast list: Luke, the droids, Han, Leia, Ben Kenobi, Vader, Tarkin. The most famous villain in cinema arrived on cardboard as card seven of sixty-six, before anyone knew what the character would become.",
@@ -2868,6 +2899,10 @@
     },
     "sources": [
       {
+        "label": "batmanmenko.com: Batman menko pictures",
+        "url": "https://batmanmenko.com/batman-menko-pics"
+      },
+      {
         "label": "Cardboard Connection — 1966 Topps Batman Black Bat checklist",
         "url": "https://www.cardboardconnection.com/1966-topps-batman-black-bat-trading-cards"
       },
@@ -2879,7 +2914,12 @@
         "label": "Full-set scans of 1966 Topps Batman Black Bat, card #21",
         "url": "https://photos.imageevent.com/supplex55/1966toppsbatman/icons/black%20bat%2021.jpeg"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Menko photograph and research by",
+      "name": "batmanmenko.com",
+      "url": "https://batmanmenko.com/"
+    }
   },
   "joker-1966-topps": {
     "description": "The Joker's first trading card is #9 of the 1966 Topps Black Bat set, and it is the best piece of art in it: a vast grinning Joker face hanging over a huddle of gangsters like a bad idea taking shape. He gets three cards in the set. Created in 1940 in the very first issue of Batman, he had gone 26 years without a card of his own, and the character is now routinely called the most famous villain in comics.",
@@ -2919,6 +2959,10 @@
     },
     "sources": [
       {
+        "label": "batmanmenko.com: Batman menko pictures",
+        "url": "https://batmanmenko.com/batman-menko-pics"
+      },
+      {
         "label": "Cardboard Connection — 1966 Topps Batman Black Bat checklist",
         "url": "https://www.cardboardconnection.com/1966-topps-batman-black-bat-trading-cards"
       },
@@ -2926,7 +2970,12 @@
         "label": "Trader Cracks — 1966 Topps Batman Black Bat checklist",
         "url": "https://www.tradercracks.com/1966-topps-batman-black-bat-trading-cards-checklist"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Menko photograph and research by",
+      "name": "batmanmenko.com",
+      "url": "https://batmanmenko.com/"
+    }
   },
   "catwoman-1966-topps": {
     "description": "Catwoman gets more cards than any other villain in the 1966 Topps Black Bat set: six of the 55, numbered #25 ‘The Cat Woman’ through #35 ‘Cat Woman Defeated’. Card #25 is where she enters it: Batman and Robin in the foreground watching her on a screen, her name on a black plate beneath, painted by Norman Saunders in the same register he had used for Mars Attacks.",
@@ -3949,7 +3998,12 @@
         "label": "Mario Menko — Bowser's Blue Brother",
         "url": "https://mariomenko.com/bowsers-blue-brother"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Research by",
+      "name": "mariomenko.com",
+      "url": "https://mariomenko.com/"
+    }
   },
   "vegeta-1989-carddass": {
     "description": "Card #90 from the third Carddass series, on the prism foil stock. Vegeta stands in Saiyan battle armour with his scouter on, over the caption \"the Vegeta who inherited the planet’s name is invincible?\" and a power reading of 18,000.",
@@ -6141,7 +6195,12 @@
         "label": "mariomenko.com: 1985 Mario menko set",
         "url": "https://mariomenko.com/1985-mario-menko-set"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Research by",
+      "name": "mariomenko.com",
+      "url": "https://mariomenko.com/"
+    }
   },
   "kirby-1993-carddass": {
     "description": "Kirby's first card came out of a magazine. Nintendo Power ran the Super Power Club as perforated cards bound into its issues, and #1 of the series is Kirby's Dream Land: the white puffball against the green of the first level, the Super Power Club wordmark in yellow across the foot. The Bandai Carddass set is real, but it is 1993, a year later.",
@@ -9186,7 +9245,12 @@
         "label": "mariomenko.com — the 1981 Mario rookie card",
         "url": "https://www.mariomenko.com/1981-mario-rookie-card"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Research by",
+      "name": "mariomenko.com",
+      "url": "https://mariomenko.com/"
+    }
   },
   "daisy-1990-carddass": {
     "description": "Daisy was invented to be rescued. Super Mario Land put her at the end of Sarasaland in 1989 as a one-off substitute for Peach, and Nintendo then left her alone for most of a decade before Mario Tennis made her a regular in 2000. Her first card comes from the Bandai Carddass set for that first game: #7, a pink-to-blue gradient, the crown and the yellow dress, with Japanese text calling her a little headstrong and cheerful.",
@@ -40020,7 +40084,12 @@
         "label": "mariomenko.com — the 1981 Mario rookie card",
         "url": "https://www.mariomenko.com/1981-mario-rookie-card"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Research by",
+      "name": "mariomenko.com",
+      "url": "https://mariomenko.com/"
+    }
   },
   "luigi-1983-amada-mario-bros-menko": {
     "description": "Luigi was invented for the 1983 Mario Bros. arcade machine as a second player in green, and Amada had him on a menko disc the same year: MARIO BROS. across the top, Mario in blue at the left, Luigi in green at the right, a Sidestepper crab flipped between them with a Fighter Fly above, and © 1983 Nintendo Co., Ltd. along the foot. The 1989 Carddass card comes six years later.",
