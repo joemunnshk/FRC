@@ -173,7 +173,7 @@
       "media",
       "rookies"
     ],
-    "note": "Still unresolved: the Trading Card Database checklist also has AA-000 ‘Super Size’, a limited-release foil numbered ahead of AA-001 and tagged to SpongeBob. If it was released with the set and shows him, it is the lower number. It has not been seen here.",
+    "note": "The Trading Card Database checklist also has AA-000 ‘Super Size’, a limited-release foil numbered ahead of AA-001 and tagged to SpongeBob. If it was released with the set and shows him, it is the lower number. It has not been seen here.",
     "psaPop": {
       "cardNo": "1",
       "total": 125,
@@ -271,7 +271,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "Still unresolved: raw sales of AA-004 are too scattered to price. One sold at $0.99, which is out of line with every other card in the opening six.",
+    "note": "Raw sales of AA-004 are too scattered to price. One sold at $0.99, which is out of line with every other card in the opening six.",
     "psaPop": {
       "cardNo": "4",
       "total": 63,
@@ -836,7 +836,7 @@
     "categories": [
       "media"
     ],
-    "note": "Listings that call this deck 'Top Trumps Candy Crush' carry the same barcode, EAN 5036905026925, as those calling it 'Candy Crush Soda Saga', so they are one product under two names; no separate plain Candy Crush pack has been found. Still unresolved: the full character list of the deck."
+    "note": "Listings that call this deck 'Top Trumps Candy Crush' carry the same barcode, EAN 5036905026925, as those calling it 'Candy Crush Soda Saga', so they are one product under two names; no separate plain Candy Crush pack has been found. The full character list of the deck."
   },
   {
     "id": "bugs-bunny-1964-primrose",
@@ -854,7 +854,7 @@
       "media",
       "rookies"
     ],
-    "note": "Our own rule flags this: the set is called Bugs Bunny and he is on #3, not #1. The card back settles it: #1 is 'Don't Burst It' (Sylvester and Tweety) and #2 is 'A Sharp Plectrum' (Speedy), both photographed and read. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Still unresolved: Post cereal printed Looney Tunes postcards on its box backs around the time of The Bugs Bunny Show, which may predate this set; their date, and whether cut-out box backs count as cards, have not been confirmed. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Bugs Bunny, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "Our own rule flags this: the set is called Bugs Bunny and he is on #3, not #1. The card back settles it: #1 is 'Don't Burst It' (Sylvester and Tweety) and #2 is 'A Sharp Plectrum' (Speedy), both photographed and read. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Post cereal printed Looney Tunes postcards on its box backs around the time of The Bugs Bunny Show, which may predate this set; their date, and whether cut-out box backs count as cards, have not been confirmed. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Bugs Bunny, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
     "psaPop": {
       "cardNo": "3",
       "total": 27,
@@ -1102,8 +1102,26 @@
       "media",
       "rookies"
     ],
-    "note": "Sticker #1 of the album is the title logo and does not show her, so #2 is the first that does. The 2004 date comes from the LastSticker checklist and has not been confirmed from a second source. Panini returned to Dora with further albums in 2006, 2011, 2012 and 2014.",
-    "sticker": true
+    "note": "Sticker #1 of the album is the title logo and does not show her, so #2 is the first that does. The 2004 date comes from the LastSticker checklist and has not been confirmed from a second source. Panini returned to Dora with further albums in 2006, 2011, 2012 and 2014. Sellers date a Mattel My First UNO game with Dora on its cards to 2002, which would be earlier.",
+    "sticker": true,
+    "cardInstead": "dora-2002-mattel-uno"
+  },
+  {
+    "id": "dora-2002-mattel-uno",
+    "franchise": "Dora the Explorer",
+    "character": "Dora",
+    "year": 2002,
+    "setInfo": "Mattel My First UNO Dora the Explorer, king-size game card (USA, unnumbered as a set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": 15.8,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The 2002 date comes from two seller listings, not from a printed line anyone has photographed clearly. The lowest card showing Dora in the 2002 printing is not known, because only boxes were seen and Mattel issued several versions with different pictures."
   },
   {
     "id": "pacman-1980-fleer",
@@ -1124,7 +1142,25 @@
       "rookies"
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "pac-man-1980-fleer-rub-off"
+  },
+  {
+    "id": "pac-man-1980-fleer-rub-off",
+    "franchise": "Pac-Man",
+    "character": "Pac-Man",
+    "year": 1980,
+    "setInfo": "Fleer Pac-Man Rub-Off Game card, unnumbered (USA, 28 different)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pac-man-1980-fleer-ruboff.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": 15.43,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "No Japanese Pac-Man menko from 1980 was found, but the search was thin. With no numbers on the cards, none of the 28 mazes can be called first."
   },
   {
     "id": "paw-patrol-2015-panini",
@@ -1144,7 +1180,25 @@
     ],
     "note": "Sticker #1 is the first piece of a four-sticker 'Join the Team!' puzzle picture, and Marshall is its main figure, leaping in his fire helmet with Skye beside him. His own run of stickers is #14 to #22.",
     "noteKind": "info",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "marshall-cardinal-jumbo"
+  },
+  {
+    "id": "marshall-cardinal-jumbo",
+    "franchise": "Paw Patrol",
+    "character": "Marshall",
+    "year": 2016,
+    "setInfo": "Cardinal Paw Patrol Jumbo Playing Cards, Ace of Clubs (USA, 2016, standard deck)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "marshall-2014-cardinal.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": 15.4,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The year. The World of Playing Cards lists the deck as 2016, but seller listings say 2014, which would make it earlier than his 2015 sticker. A dated box would settle it."
   },
   {
     "id": "peanuts-1991-prosport",
@@ -1437,7 +1491,7 @@
     "categories": [
       "media"
     ],
-    "note": "Still unresolved: which characters the deck prints, and on which cards. Listings show the box and the shrink wrap rather than the faces. The December 2026 Panini set will be the first numbered GTA trading cards, and when it ships it belongs in this collection beside this deck, not instead of it."
+    "note": "Which characters the deck prints, and on which cards. Listings show the box and the shrink wrap rather than the faces. The December 2026 Panini set will be the first numbered GTA trading cards, and when it ships it belongs in this collection beside this deck, not instead of it."
   },
   {
     "id": "rilakkuma-sanx-trading-cards",
@@ -1455,7 +1509,7 @@
       "media",
       "rookies"
     ],
-    "note": "Still unresolved: no 2003 San-X trading card set, the date this entry used to give, could be documented anywhere reachable. Mercari listings show Rilakkuma cards in the second and third series of San-X’s あつめてカード (2026), and a Rilakkuma card numbered 21 whose code begins 25A, which points to the first series of October 2025, though no listing names its series outright. Bandai’s リラックマ カードウエハース came later, on 29 June 2026."
+    "note": "No 2003 San-X trading card set, the date this entry used to give, could be documented anywhere reachable. Mercari listings show Rilakkuma cards in the second and third series of San-X’s あつめてカード (2026), and a Rilakkuma card numbered 21 whose code begins 25A, which points to the first series of October 2025, though no listing names its series outright. Bandai’s リラックマ カードウエハース came later, on 29 June 2026."
   },
   {
     "id": "monster-strike-wafer-cards",
@@ -2165,7 +2219,25 @@
     "priceBasis": "none",
     "image": "link-1989-topps-nintendo-audit.jpg",
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "link-1989-topps-scratch-off"
+  },
+  {
+    "id": "link-1989-topps-scratch-off",
+    "franchise": "The Legend of Zelda",
+    "character": "Link",
+    "year": 1989,
+    "setInfo": "Topps Nintendo Game Packs scratch-off card, The Legend of Zelda Screen 1 of 10 (USA, 60 scratch-off cards, numbered within each game)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "link-1989-topps-scratch.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Zelda II: The Adventure of Link has its own Screen 1 in the same packs, so two cards share the lowest number. The first game is used here. No Japanese Zelda menko or card from 1986 to 1988 was found, but the search was thin."
   },
   {
     "noCardReason": "",
@@ -2198,7 +2270,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The card's year is now settled: its back gives Wario Land's release as March 1994, and the series ended with Nintendo Power volume 67 in December 1994. Card #39, Super Mario Land 2, names Wario in its text but its artwork does not show him. Still unresolved: a Nagasakiya telephone card for the Super Famicom game Mario & Wario (released in Japan on 27 August 1993) shows Wario, and if it was issued with the game in 1993 it is his first card. It carries no date, and none has been found for it."
+    "note": "The card's year is now settled: its back gives Wario Land's release as March 1994, and the series ended with Nintendo Power volume 67 in December 1994. Card #39, Super Mario Land 2, names Wario in its text but its artwork does not show him. A Nagasakiya telephone card for the Super Famicom game Mario & Wario (released in Japan on 27 August 1993) shows Wario, and if it was issued with the game in 1993 it is his first card. It carries no date, and none has been found for it."
   },
   {
     "id": "waluigi-2003-mario-party-e",
@@ -2215,7 +2287,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: whether anything between his debut in Mario Tennis in 2000 and this card exists in Japan. Nothing from those three years could be found, and the entries this collection used to carry for him were a 2017 amiibo card and a 2022 Panini sticker — both fourteen years and more too late."
+    "note": "Whether anything between his debut in Mario Tennis in 2000 and this card exists in Japan. Nothing from those three years could be found, and the entries this collection used to carry for him were a 2017 amiibo card and a 2022 Panini sticker — both fourteen years and more too late."
   },
   {
     "noCardReason": "",
@@ -2227,15 +2299,12 @@
     "id": "sonic-1993-topps",
     "franchise": "Sonic the Hedgehog",
     "character": "Sonic the Hedgehog",
-    "year": 1993,
-    "setInfo": "Topps Sonic the Hedgehog sticker #1",
-    "rawPriceUsd": "$25 – $100",
-    "rawMedian": "$60",
-    "rawSales": 5,
-    "priceBasis": "raw",
-    "image": "sonic.jpg",
-    "note": "",
-    "sticker": true
+    "year": 1992,
+    "setInfo": "Sega Mega Drive 'Sonic the Hedgehog' telephone card, unnumbered (Japan, yellow background)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sonic-1992-sega-phonecard.jpg",
+    "note": "Moved from the 1993 Topps sticker #1. PSA and CGC label this card 1991 and Beckett 1992; the date used here is that of the console bundle it came in, which rests on one collector site. A white Sega card printed 1991 and marked not for sale may be earlier. Only one copy is known, and it is ungraded, so it is not used here."
   },
   {
     "noCardReason": "",
@@ -2739,7 +2808,25 @@
       }
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "bart-simpson-1990-topps-base"
+  },
+  {
+    "id": "bart-simpson-1990-topps-base",
+    "franchise": "The Simpsons",
+    "character": "Bart Simpson",
+    "year": 1990,
+    "setInfo": "Topps The Simpsons #4 \"I'm Bart Seemp-Seau, Famous Underwater Explorer!\" (USA, 88 cards and 22 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bart-simpson-1990-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "noCardReason": "",
@@ -2824,8 +2911,26 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "robotnik.jpg",
-    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out. The Trading Card Database gallery lists #2 and #3 as ‘Tails / Sonic / Robotnik’ in its numbering, which would put him far lower; those stickers have not been seen here to confirm it.",
-    "sticker": true
+    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out. The Trading Card Database gallery lists #2 and #3 as ‘Tails / Sonic / Robotnik’ in its numbering, which would put him far lower; those stickers have not been seen here to confirm it. Foil Prism card #2 in the same packs shows him too, but only his hands, nose and moustache, with his head cut off by the edge.",
+    "sticker": true,
+    "cardInstead": "robotnik-1993-topps-prism"
+  },
+  {
+    "id": "robotnik-1993-topps-prism",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Doctor Robotnik",
+    "year": 1993,
+    "setInfo": "Topps Sonic the Hedgehog Prism #2 of 6 (USA, foil chase card)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sonic-prism-2-1993-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Japanese telephone cards from 1992 or 1993 showing Robotnik were not ruled out."
   },
   {
     "noCardReason": "",
@@ -2860,7 +2965,7 @@
     "rawMedian": "$70",
     "priceBasis": "raw",
     "image": "daffy-1964-primrose.jpg",
-    "note": "The market calls #18 'Easy At This Range' his rookie and prices it as one. #9 is earlier and shows him alone. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Still unresolved: Post cereal printed Looney Tunes postcards on its box backs around the time of The Bugs Bunny Show, which may predate this set; their date, and whether cut-out box backs count as cards, have not been confirmed. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Daffy Duck, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "The market calls #18 'Easy At This Range' his rookie and prices it as one. #9 is earlier and shows him alone. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Post cereal printed Looney Tunes postcards on its box backs around the time of The Bugs Bunny Show, which may predate this set; their date, and whether cut-out box backs count as cards, have not been confirmed. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Daffy Duck, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
     "psaPop": {
       "cardNo": "9",
       "total": 11,
@@ -3055,7 +3160,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: Topps also made a 44-piece Terminator 2 set in 1991, with the T-1000 at #5. Which set came out first is not known."
+    "note": "Topps also made a 44-piece Terminator 2 set in 1991, with the T-1000 at #5. Which set came out first is not known."
   },
   {
     "noCardReason": "",
@@ -3325,7 +3430,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: the 1964 Primrose Bugs Bunny set is ten years earlier and holds the first card of most of this cast, but no Taz could be found on it, and TCDB's Tasmanian Devil page lists no Primrose card. Of the cards not yet seen, TCDB lists #34 'Like My New Car?', #37 'An After Carrots Nap' and #42 'Stocking Up For Winter' as Bugs Bunny cards, and #43 is titled 'Hold On Bugs!'. #36 is still unidentified. The caption on the Wonder Bread card has not been seen."
+    "note": "The 1964 Primrose Bugs Bunny set is ten years earlier and holds the first card of most of this cast, but no Taz could be found on it, and TCDB's Tasmanian Devil page lists no Primrose card. Of the cards not yet seen, TCDB lists #34 'Like My New Car?', #37 'An After Carrots Nap' and #42 'Stocking Up For Winter' as Bugs Bunny cards, and #43 is titled 'Hold On Bugs!'. #36 is still unidentified. The caption on the Wonder Bread card has not been seen."
   },
   {
     "id": "lisa-simpson-1990-topps",
@@ -3838,7 +3943,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the nine cards have no numbers. The Thing's head is also in the tiny corner box on the top left card and his arm is on the middle left card; the centre card is used because he fills it."
+    "note": "The nine cards have no numbers. The Thing's head is also in the tiny corner box on the top left card and his arm is on the middle left card; the centre card is used because he fills it."
   },
   {
     "id": "doctor-doom-1975-topps",
@@ -3880,7 +3985,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the nine cards have no numbers. Parts of his cloak and armour run onto the neighbouring cards; the bottom centre card is used because it has his face."
+    "note": "The nine cards have no numbers. Parts of his cloak and armour run onto the neighbouring cards; the bottom centre card is used because it has his face."
   },
   {
     "id": "human-torch-1967-phila",
@@ -3962,7 +4067,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977."
+    "note": "The German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977."
   },
   {
     "id": "sub-mariner-1967-phila",
@@ -4013,7 +4118,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: one of the nine puzzle cards in the 1975 Topps Comic Book Heroes packs shows the back of his head at its edge. He is cut off and not named, so it is not counted here. The 1977 date comes from collectors; no exact release date was found."
+    "note": "One of the nine puzzle cards in the 1975 Topps Comic Book Heroes packs shows the back of his head at its edge. He is cut off and not named, so it is not counted here. The 1977 date comes from collectors; no exact release date was found."
   },
   {
     "id": "godzilla-1950s-menko",
@@ -4070,7 +4175,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977."
+    "note": "The German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977."
   },
   {
     "id": "mr-fantastic-1967-phila",
@@ -4120,7 +4225,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the nine cards have no numbers. His head is also in the tiny corner box on the middle left card; the bottom centre card is used because he is in its main artwork."
+    "note": "The nine cards have no numbers. His head is also in the tiny corner box on the middle left card; the bottom centre card is used because he is in its main artwork."
   },
   {
     "id": "sailor-moon-1992-carddass",
@@ -4619,7 +4724,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards."
+    "note": "The pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards."
   },
   {
     "id": "loki-1966-donruss",
@@ -4721,7 +4826,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the fronts of some lower-numbered cards in this set have not been seen."
+    "note": "The fronts of some lower-numbered cards in this set have not been seen."
   },
   {
     "id": "magneto-1984-leaf",
@@ -4740,7 +4845,7 @@
     "rawSales": 20,
     "priceBasis": "raw",
     "image": "magneto-1984-leaf.jpg",
-    "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. Still unresolved: the 1980 Marvel Super Heroes sticker set from Venezuela was printed under licence from Marvel via Agencia Reyauca, so it qualifies. Its first 100 stickers do not include Magneto; the rest of its checklist could not be seen. If he is in it, that sticker is his first card. A 1975 Spanish album by Cropan lists him as piece #24. Those pieces are plastic rather than card, so they are not counted here.",
+    "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. The 1980 Marvel Super Heroes sticker set from Venezuela was printed under licence from Marvel via Agencia Reyauca, so it qualifies. Its first 100 stickers do not include Magneto; the rest of its checklist could not be seen. If he is in it, that sticker is his first card. A 1975 Spanish album by Cropan lists him as piece #24. Those pieces are plastic rather than card, so they are not counted here.",
     "sticker": true,
     "cardInstead": "magneto-1984-ftcc"
   },
@@ -4759,7 +4864,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: whether this card or the Leaf Secret Wars sticker came out first in 1984."
+    "note": "Whether this card or the Leaf Secret Wars sticker came out first in 1984."
   },
   {
     "id": "storm-1984-leaf",
@@ -4776,7 +4881,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "storm-1980-terrabusi-56.jpg",
-    "note": "Moved from the 1984 Leaf Secret Wars sticker #71 to this 1980 Argentine card, four years earlier. Terrabusi's set mixes round discs (about #1–48) with small rectangular cards (#49 on). Storm is in both: disc #8 and card #56. The card is used here because it is card-shaped; no scan of the disc has been found. Still unresolved: a 1980 Venezuelan Marvel sticker set (Agencia Reyauca) is from the same year, and about seventy of its numbers could not be checked for Storm.",
+    "note": "Moved from the 1984 Leaf Secret Wars sticker #71 to this 1980 Argentine card, four years earlier. Terrabusi's set mixes round discs (about #1–48) with small rectangular cards (#49 on). Storm is in both: disc #8 and card #56. The card is used here because it is card-shaped; no scan of the disc has been found. A 1980 Venezuelan Marvel sticker set (Agencia Reyauca) is from the same year, and about seventy of its numbers could not be checked for Storm.",
     "extraImages": [
       {
         "file": "storm-1984-leaf.jpg",
@@ -4835,7 +4940,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "professor-x-1982-swop-sensation.jpg",
-    "note": "Moved from the 1984 Leaf Secret Wars sticker #63. Still unresolved: these are printed on card with text on the back, but they were made to go in an album, and one database calls them stickers. The copy shown is mounted in an album. A 1975 Spanish album by Cropan lists him as piece #17. Those pieces are plastic rather than card, so they are not counted here."
+    "note": "Moved from the 1984 Leaf Secret Wars sticker #63. These are printed on card with text on the back, but they were made to go in an album, and one database calls them stickers. The copy shown is mounted in an album. A 1975 Spanish album by Cropan lists him as piece #17. Those pieces are plastic rather than card, so they are not counted here."
   },
   {
     "id": "nick-fury-1987-ci",
@@ -4889,7 +4994,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "black-panther-1977-top-trumps-psa.jpg",
-    "note": "Moved from a 1980 Venezuelan sticker, Agencia Reyauca #34. Still unresolved: F.X. Schmid's German quartet, also copyright 1977, has him on card 4C, 'Der Schwarze Panther'. Which game came out first in 1977 is not known. A 1975 Spanish album by Cropan lists him as piece #56. Those pieces are plastic rather than card, so they are not counted here."
+    "note": "Moved from a 1980 Venezuelan sticker, Agencia Reyauca #34. F.X. Schmid's German quartet, also copyright 1977, has him on card 4C, 'Der Schwarze Panther'. Which game came out first in 1977 is not known. A 1975 Spanish album by Cropan lists him as piece #56. Those pieces are plastic rather than card, so they are not counted here."
   },
   {
     "mediaRank": null,
@@ -4937,7 +5042,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: he is also in the 1977 British Jotastar Super Heroes game, and which came out first is not known."
+    "note": "He is also in the 1977 British Jotastar Super Heroes game, and which came out first is not known."
   },
   {
     "mediaRank": null,
@@ -5029,7 +5134,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards."
+    "note": "The pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards."
   },
   {
     "mediaRank": null,
@@ -5067,7 +5172,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
+    "note": "The set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
   },
   {
     "mediaRank": null,
@@ -5111,7 +5216,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
+    "note": "The set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
   },
   {
     "mediaRank": null,
@@ -5149,7 +5254,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
+    "note": "The set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
   },
   {
     "mediaRank": null,
@@ -5379,7 +5484,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the German 7C has not been seen. Its place and picture are taken from the Davbar edition, whose cards match the German ones that have been seen."
+    "note": "The German 7C has not been seen. Its place and picture are taken from the Davbar edition, whose cards match the German ones that have been seen."
   },
   {
     "mediaRank": null,
@@ -5429,7 +5534,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: the nine cards have no numbers. Her head is also in the tiny corner box on the middle left card; the bottom centre card is used because she is in its main artwork."
+    "note": "The nine cards have no numbers. Her head is also in the tiny corner box on the middle left card; the bottom centre card is used because she is in its main artwork."
   },
   {
     "mediaRank": null,
@@ -5489,7 +5594,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Still unresolved: F.X. Schmid's German quartet, also copyright 1977, has him on card 3B. Which game came out first in 1977 is not known."
+    "note": "F.X. Schmid's German quartet, also copyright 1977, has him on card 3B. Which game came out first in 1977 is not known."
   },
   {
     "mediaRank": null,
@@ -5664,7 +5769,7 @@
     "rawSales": 1,
     "priceBasis": "raw",
     "image": "",
-    "note": "Still unresolved: the year is provisional. The tin's own date is not established; 2016 is when the Complete Series came out on Blu-ray (13 December 2016). The lobby cards' numbering and printer have not been read off a card. The price rests on one sold listing (eBay, 15 September 2026)."
+    "note": "The year is provisional. The tin's own date is not established; 2016 is when the Complete Series came out on Blu-ray (13 December 2016). The lobby cards' numbering and printer have not been read off a card. The price rests on one sold listing (eBay, 15 September 2026)."
   },
   {
     "id": "pavi-2026-nycc-promo",
@@ -5681,7 +5786,7 @@
     "rawPriceUsd": "$75",
     "priceBasis": "raw",
     "image": "",
-    "note": "Still unresolved: card number, printer and copyright line. One copy sold on eBay for $74.99 (listing 407297251000); a card lot including it sold for $89.99 on 13 November 2026 (840121168765). The price needs more sales behind it."
+    "note": "Card number, printer and copyright line. One copy sold on eBay for $74.99 (listing 407297251000); a card lot including it sold for $89.99 on 13 November 2026 (840121168765). The price needs more sales behind it."
   },
   {
     "mediaRank": null,
@@ -5698,7 +5803,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "sokka-2006-upperdeck-v2.jpg",
-    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167. APR002 Sokka's Mettle is the first card with his name in the title. Still unresolved: Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Sokka falling from Appa’s tail. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
+    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167. APR002 Sokka's Mettle is the first card with his name in the title. Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Sokka falling from Appa’s tail. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
   },
   {
     "mediaRank": null,
@@ -5715,7 +5820,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "appa-2006-upperdeck-v2.jpg",
-    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa. Still unresolved: Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Appa. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
+    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa. Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Appa. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
   },
   {
     "mediaRank": null,
@@ -5732,7 +5837,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "momo-2006-upperdeck-v2.jpg",
-    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. If that is not enough to count, the next card showing him clearly is AME117 Sustenance, and his ally card is AME123. Still unresolved: Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Momo clinging to Appa’s saddle. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
+    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. If that is not enough to count, the next card showing him clearly is AME117 Sustenance, and his ally card is AME123. Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Momo clinging to Appa’s saddle. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
   },
   {
     "mediaRank": null,
@@ -5860,7 +5965,25 @@
     "priceBasis": "none",
     "image": "",
     "note": "Which card is first is unsettled: the scratch-off cards are numbered only within each game, and the collector's checklist says the sticker numbering starts at #34, so the 'Samus' sticker's printed number is not confirmed. The year, 1989, comes from a collector's checklist rather than a printed date.",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "samus-1989-o-pee-chee-scratch-off"
+  },
+  {
+    "id": "samus-1989-o-pee-chee-scratch-off",
+    "franchise": "Metroid",
+    "character": "Samus Aran",
+    "year": 1989,
+    "setInfo": "O-Pee-Chee Nintendo Game Packs Series 2 scratch-off card, Metroid Screen 1 of 9 (Canada, numbered within each game)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -5914,7 +6037,25 @@
     "priceBasis": "raw",
     "image": "tails-1993-topps.jpg",
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "tails-1993-topps-prism"
+  },
+  {
+    "id": "tails-1993-topps-prism",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Tails",
+    "year": 1993,
+    "setInfo": "Topps Sonic the Hedgehog Prism #2 of 6 (USA, foil chase card)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sonic-prism-2-1993-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Japanese telephone cards from late 1992 or 1993 showing Tails were not ruled out. Sonic the Hedgehog 2 came out in November 1992."
   },
   {
     "mediaRank": null,
@@ -6056,7 +6197,25 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
     },
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "raphael-1989-topps-base"
+  },
+  {
+    "id": "raphael-1989-topps-base",
+    "franchise": "Teenage Mutant Ninja Turtles",
+    "character": "Raphael",
+    "year": 1989,
+    "setInfo": "Topps Teenage Mutant Ninja Turtles #1 ‘The Epic Begins’ (USA, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "raphael-1989-topps-base.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -6115,7 +6274,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "The set's story cards #1-#20 show the Turtles and Shredder, so a lower-numbered base card may precede the sticker named here.",
+    "note": "Base cards #1 to #5 were checked and he is on none of them. He is on base card #6, seen from behind.",
     "psaPop": {
       "cardNo": "5",
       "total": 213,
@@ -6131,7 +6290,26 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
     },
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "shredder-1989-topps-base",
+    "noteKind": "info"
+  },
+  {
+    "id": "shredder-1989-topps-base",
+    "franchise": "Teenage Mutant Ninja Turtles",
+    "character": "The Shredder",
+    "year": 1989,
+    "setInfo": "Topps Teenage Mutant Ninja Turtles #6 'Monitoring the Turtles' (USA, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shredder-1989-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "id": "fortnite-2018-psx",
@@ -6246,7 +6424,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: the full character list. The Uncharted Wiki names Nathan Drake, Chloe Frazer and Zoran Lazarevic as examples of the character cards, which is what puts her here, but no reachable source prints the complete list or shows the card. A photograph of the character cards from one box would settle both this entry and Victor Sullivan’s."
+    "note": "The full character list. The Uncharted Wiki names Nathan Drake, Chloe Frazer and Zoran Lazarevic as examples of the character cards, which is what puts her here, but no reachable source prints the complete list or shows the card. A photograph of the character cards from one box would settle both this entry and Victor Sullivan’s."
   },
   {
     "id": "sully-2012-bandai",
@@ -6535,20 +6713,17 @@
     "franchise": "Ghostbusters",
     "character": "Slimer",
     "year": 1988,
-    "setInfo": "1988 Topps Fright Flicks sticker #10",
-    "rawPriceUsd": "$2.50 – $5",
-    "rawMedian": "$4",
-    "rawSales": 12,
-    "priceBasis": "raw",
-    "image": "slimer.jpg",
+    "setInfo": "Topps Fright Flicks #5 'I Visit My Dentist Once a Year ... Unfortunately, He Died!' (USA, 90 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "slimer-1988-topps.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "",
-    "sticker": true
+    "note": "Moved from sticker #10 in the same set, because #5 is the lower number. Waddingtons made a Real Ghostbusters card game in the UK that has Slimer on its box. Sellers date it anywhere from 1986 to 1989. If it came before 1988 and he is on a card, it would be his first."
   },
   {
     "id": "scoobydoo-1974-scooby",
@@ -6617,7 +6792,25 @@
       "rookies"
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "steve-2017-mattel-uno"
+  },
+  {
+    "id": "steve-2017-mattel-uno",
+    "franchise": "Minecraft",
+    "character": "Steve",
+    "year": 2017,
+    "setInfo": "Mattel UNO Minecraft, Wild card (USA, 112 cards, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "steve-2017-uno.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The year. Geeky Hobbies gives 2017, while another search result gave 2016. Paladone's Minecraft playing cards show Steve too and their first year was not established."
   },
   {
     "id": "bttf-1985-marty",
@@ -6643,7 +6836,25 @@
       "rookies"
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "marty-mcfly-1989-topps"
+  },
+  {
+    "id": "marty-mcfly-1989-topps",
+    "franchise": "Back to the Future",
+    "character": "Marty McFly",
+    "year": 1989,
+    "setInfo": "Topps Back to the Future Part II #2 'Onward, to the Future!' (USA, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "marty-mcfly-1989-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Kellogg's put eight numbered Back to the Future cards in cereal boxes in 1985, probably only in Canada. They would almost certainly be earlier, but no picture or card list could be found to show which ones have Marty."
   },
   {
     "id": "calvinandhobbes-no-card",
@@ -6948,21 +7159,18 @@
     "id": "carebears-1985-tenderheart",
     "franchise": "Care Bears",
     "character": "Tenderheart Bear",
-    "year": 1985,
-    "setInfo": "1985 Panini Care Bears sticker collection, 216 stickers — sticker number unestablished",
-    "rawPriceUsd": "$1 – $4",
-    "rawMedian": "$2",
-    "rawMedianFromRange": true,
-    "priceBasis": "set",
-    "image": "tenderheart-bear.jpg",
+    "year": 1983,
+    "setInfo": "Parker Brothers Care Bears card game 'Which Bears Where?', Tenderheart Bear card (USA, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tenderheart-1983-parker.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The sticker in the photo is #15, a swing at a heart-printed ball in Tenderheart's own section (#12 to #17). He appears earlier, though: #7 shows him sitting on a rainbow, and a brown bear cut off at the edge of #4 may be him too. LastSticker has no scans of #1 to #3, so the lowest number is not yet settled.",
-    "sticker": true
+    "note": "Moved from a 1985 Panini sticker, because this card is printed © 1983. The name of the game is inferred from its six bears, which match a seller’s listing. Parker Brothers sold at least two other Care Bears card games in 1983, 'Spell BEAR!' and 'How Many Bears?'. Which came first is not known."
   },
   {
     "id": "popeye-1933-orbit",
@@ -7034,7 +7242,25 @@
       "rookies"
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "pink-panther-1976-whitman"
+  },
+  {
+    "id": "pink-panther-1976-whitman",
+    "franchise": "The Pink Panther",
+    "character": "The Pink Panther",
+    "year": 1976,
+    "setInfo": "Whitman The Pink Panther Card Game (USA, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "No picture of a single card was found, so the lowest card showing him is not known. A Dutch Pink Panther kwartet also exists with no date, and the pieces in other countries were not fully searched."
   },
   {
     "id": "wonderwoman-1966-foldees",
@@ -7358,7 +7584,25 @@
     "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994) #97",
     "noCardReason": "The sticker is identified, but no photograph of a copy has been added yet.",
     "note": "No price yet: loose 1994 Panini Sonic stickers rarely sell individually. #97 opens the album's 'Dr Robotnik and Knuckles' section and shows him beside Sonic on Angel Island, with Tails above. Stickers #1 to #96 were all checked on LastSticker's scans and none shows him.",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "knuckles-1996-sega-phone-card"
+  },
+  {
+    "id": "knuckles-1996-sega-phone-card",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Knuckles the Echidna",
+    "year": 1996,
+    "setInfo": "Sega 'Sonic the Fighters' telephone card, unnumbered (Japan)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "knuckles-amy-1996-sega.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "A Waddingtons Sonic card game sold in the UK and listed as 1994 seems to show Knuckles on its box. Its cards were not seen. Amurol also sold Sonic & Knuckles gum boxes with game tips, and their contents were not seen."
   },
   {
     "franchise": "Sonic the Hedgehog",
@@ -7395,7 +7639,25 @@
     "noCardReason": "",
     "note": "No price, because no sold single of #61 could be found. Stickers 1 to 60 were all checked against LastSticker's scans and none shows her; #61 is the first. LastSticker dates the album 1996, but Sonic Retro gives 1994 and records it as a free gift with Sonic the Comic No. 34, so 1994 is kept.",
     "noteKind": "info",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "amy-rose-1996-sega-phone-card"
+  },
+  {
+    "id": "amy-rose-1996-sega-phone-card",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Amy Rose",
+    "year": 1996,
+    "setInfo": "Sega 'Sonic the Fighters' telephone card, unnumbered (Japan)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "knuckles-amy-1996-sega.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Japanese telephone cards and card games from 1993 to 1995 were searched for without success, but the search was not complete. Amy first appeared in 1993."
   },
   {
     "franchise": "Star Wars",
@@ -7585,7 +7847,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The set is Marvel Universe, not a Spider-Man set: stickers #1 to #27 belong to other characters, and the Spider-Man run starts at #28. The black suit is on #28, #29 and #33; #30 to #32 show him in red and blue. Collectors who do not count stickers as cards name the 1987 Comic Images Marvel Universe card series instead, where #66 is his black-suit card; this collection counts stickers, so it takes the 1986 one. Still unresolved: Panini's Secret Wars sticker album, given away with Marvel UK's Secret Wars II weekly in October 1986, may also show the black suit, and whether it or this set came first in 1986 has not been checked.",
+    "note": "The set is Marvel Universe, not a Spider-Man set: stickers #1 to #27 belong to other characters, and the Spider-Man run starts at #28. The black suit is on #28, #29 and #33; #30 to #32 show him in red and blue. Collectors who do not count stickers as cards name the 1987 Comic Images Marvel Universe card series instead, where #66 is his black-suit card; this collection counts stickers, so it takes the 1986 one. Panini's Secret Wars sticker album, given away with Marvel UK's Secret Wars II weekly in October 1986, may also show the black suit, and whether it or this set came first in 1986 has not been checked.",
     "priceBasis": "raw",
     "id": "spiderman-black-suit-1986",
     "franchise": "Spider-Man",
@@ -7781,7 +8043,25 @@
     "priceBasis": "none",
     "image": "papa-smurf-1982-panini.jpg",
     "note": "Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series, 'Les 100 Schtroumpfs', in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him. Until a checklist surfaces, this entry stays on the 1982 Panini album, where stickers #1 to #3 have been checked and do not show him.",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "papa-smurf-1982-milton-bradley"
+  },
+  {
+    "id": "papa-smurf-1982-milton-bradley",
+    "franchise": "The Smurfs",
+    "character": "Papa Smurf",
+    "year": 1982,
+    "setInfo": "Milton Bradley The Smurf Card Game, Papa Smurf card (USA and Canada, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "papa-smurf-1982-mb.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Two undated quartet games may be earlier: ASS 'Die Schlümpfe' from Germany, where card A4 shows him, and a Dutch 'Smurfen Kwartetspel' by J. van Brunschot. Kwatta's Belgian chocolate cards from the 1960s or 1970s are another lead."
   },
   {
     "noCardReason": "",
@@ -7799,7 +8079,25 @@
     "setInfo": "Panini The Smurfs album sticker #42 (Italy), 180 stickers",
     "image": "smurfette.jpg",
     "rawPriceUsd": "—",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "smurfette-1982-topps"
+  },
+  {
+    "id": "smurfette-1982-topps",
+    "franchise": "The Smurfs",
+    "character": "Smurfette",
+    "year": 1982,
+    "setInfo": "Topps Smurf Supercards #12 'I Love Smurfing!' (USA, 56 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "smurfette-1982-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Card #10, 'Take a Smurf to Lunch!', was not seen and could show her. She also has unnumbered cards in the 1982 Milton Bradley Smurf Card Game, and which came out first is not known. Undated Dutch and German quartet games may be earlier than both."
   },
   {
     "noCardReason": "",
@@ -8454,7 +8752,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Mew is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. Card 76 of Carddass Part 2, which reached vending machines on 1–10 October 1996. The 151 this card is usually listed under, PSA included, is Mew’s Pokédex number rather than its number in the set.",
+    "note": "Mew is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. Card 76 of Carddass Part 2, which reached vending machines on 1–10 October 1996. The 151 this card is usually listed under, PSA included, is Mew’s Pokédex number rather than its number in the set.",
     "priceBasis": "raw",
     "id": "mew-1996-carddass",
     "character": "Mew",
@@ -8881,7 +9179,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Ivysaur is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "Ivysaur is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-09-21"
   },
   {
@@ -8956,7 +9254,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Charmeleon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "Charmeleon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-09-21"
   },
   {
@@ -9013,7 +9311,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Wartortle is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "Wartortle is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-09-21"
   },
   {
@@ -9928,7 +10226,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Psyduck is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "Psyduck is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-09-21"
   },
   {
@@ -10504,7 +10802,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Seel is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "Seel is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -10972,7 +11270,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Chansey is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "Chansey is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -11332,7 +11630,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Eevee is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "Eevee is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -11404,7 +11702,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Porygon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "Porygon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -11476,7 +11774,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Kabutops is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "Kabutops is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -24917,7 +25215,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Igglybuff, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. An Igglybuff promo was given out at screenings of the third film from 8 July 2000. Bandai’s Pokémon Kids card of Igglybuff came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000."
+    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Igglybuff, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. An Igglybuff promo was given out at screenings of the third film from 8 July 2000. Bandai’s Pokémon Kids card of Igglybuff came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000."
   },
   {
     "id": "igglybuff-2000-crossing-the-ruins",
@@ -25102,7 +25400,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Marill reached Japanese cards before its game came out (Pokémon Gold and Silver, November 1999). Wizards reprinted it in English as Black Star Promo 29. Still unresolved: Bandai’s Anime Collection Carddass card No.217, Marill, is in Part 6, released in 1999; its month is not yet known, so it may be earlier than this card.",
+    "note": "Marill reached Japanese cards before its game came out (Pokémon Gold and Silver, November 1999). Wizards reprinted it in English as Black Star Promo 29. Bandai’s Anime Collection Carddass card No.217, Marill, is in Part 6, released in 1999; its month is not yet known, so it may be earlier than this card.",
     "released": "1999-06-15"
   },
   {
@@ -25402,7 +25700,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "The Japanese Southern Islands cards are unnumbered; the English release (2001) numbered Slowking 14/18. Hama-chan’s Slowking, a CoroCoro promo, followed a month later (15 August 1999). Still unresolved: Bandai’s Anime Collection Carddass cards MOVIE35 and MOVIE42 show Slowking with Lugia (1999). If MOVIE35 came out in Part 6 rather than Part 7, it may be earlier than this card.",
+    "note": "The Japanese Southern Islands cards are unnumbered; the English release (2001) numbered Slowking 14/18. Hama-chan’s Slowking, a CoroCoro promo, followed a month later (15 August 1999). Bandai’s Anime Collection Carddass cards MOVIE35 and MOVIE42 show Slowking with Lugia (1999). If MOVIE35 came out in Part 6 rather than Part 7, it may be earlier than this card.",
     "released": "1999-07-17"
   },
   {
@@ -25439,7 +25737,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Unown E, N and O promos in Premium File 2 came on 8 July 2000. Bandai’s Pokémon Kids card of Unown came later: it first appeared in New Pokémon Kids Series II (Part 2), August 2000."
+    "note": "Only one source gives June 2000 as the month for this part. Unown E, N and O promos in Premium File 2 came on 8 July 2000. Bandai’s Pokémon Kids card of Unown came later: it first appeared in New Pokémon Kids Series II (Part 2), August 2000."
   },
   {
     "id": "unown-2000-crossing-the-ruins",
@@ -25700,7 +25998,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Teddiursa, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. Bandai’s Pokémon Kids card of Teddiursa came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001."
+    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Teddiursa, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. Bandai’s Pokémon Kids card of Teddiursa came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001."
   },
   {
     "id": "teddiursa-2000-crossing-the-ruins",
@@ -25943,7 +26241,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Bandai’s Pokémon Kids card of Houndour came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001."
+    "note": "Only one source gives June 2000 as the month for this part. Bandai’s Pokémon Kids card of Houndour came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001."
   },
   {
     "id": "houndour-2000-crossing-the-ruins",
@@ -26242,7 +26540,7 @@
       "pokemon-tcg",
       "cards-only"
     ],
-    "note": "A Suicune promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card. Still unresolved: Meiji’s Blue Metallic Get Card of Suicune is dated October 2000 by one source and November 2000 by another. Either date may be before this set, which would make the Meiji card Suicune’s first card. Bandai’s Pokémon Kids card of Suicune came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001.",
+    "note": "A Suicune promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card. Meiji’s Blue Metallic Get Card of Suicune is dated October 2000 by one source and November 2000 by another. Either date may be before this set, which would make the Meiji card Suicune’s first card. Bandai’s Pokémon Kids card of Suicune came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001.",
     "released": "2000-11-23"
   },
   {
@@ -26772,7 +27070,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Smoochum, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier; no photograph of it has been found. A Smoochum promo came later, in the January 2001 CoroCoro (15 December 2000). Bandai’s Pokémon Kids card of Smoochum came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001."
+    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Smoochum, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier; no photograph of it has been found. A Smoochum promo came later, in the January 2001 CoroCoro (15 December 2000). Bandai’s Pokémon Kids card of Smoochum came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001."
   },
   {
     "id": "smoochum-2000-awakening-legends",
@@ -29658,7 +29956,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Plusle 004/PLAY was a Pokémon Players Club reward for 3,000 EXP points in the club’s first seasons (from 2003). When the first copies went out is not known, so it may be earlier than this card.",
+    "note": "Plusle 004/PLAY was a Pokémon Players Club reward for 3,000 EXP points in the club’s first seasons (from 2003). When the first copies went out is not known, so it may be earlier than this card.",
     "released": "2003-06-25"
   },
   {
@@ -29676,7 +29974,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Minun 005/PLAY was a Pokémon Players Club reward for 3,000 EXP points in the club’s first seasons (from 2003). When the first copies went out is not known, so it may be earlier than this card.",
+    "note": "Minun 005/PLAY was a Pokémon Players Club reward for 3,000 EXP points in the club’s first seasons (from 2003). When the first copies went out is not known, so it may be earlier than this card.",
     "released": "2003-06-25"
   },
   {
@@ -29827,7 +30125,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: a jumbo card, Latias and Latios 002/J, was given with cinema tickets for the fifth movie. If it came with advance tickets, it came out before this card, which went on sale when the film opened on 13 July 2002.",
+    "note": "A jumbo card, Latias and Latios 002/J, was given with cinema tickets for the fifth movie. If it came with advance tickets, it came out before this card, which went on sale when the film opened on 13 July 2002.",
     "released": "2002-07-13"
   },
   {
@@ -29845,7 +30143,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: a jumbo card, Latias and Latios 002/J, was given with cinema tickets for the fifth movie. If it came with advance tickets, it came out before this card, which went on sale when the film opened on 13 July 2002.",
+    "note": "A jumbo card, Latias and Latios 002/J, was given with cinema tickets for the fifth movie. If it came with advance tickets, it came out before this card, which went on sale when the film opened on 13 July 2002.",
     "released": "2002-07-13"
   },
   {
@@ -30186,7 +30484,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Heatran LV.X 092/DP-P came with an official visual book published in March 2008, the same month as this card. Its exact day is not known.",
+    "note": "Heatran LV.X 092/DP-P came with an official visual book published in March 2008, the same month as this card. Its exact day is not known.",
     "released": "2008-03-14"
   },
   {
@@ -30223,7 +30521,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Still unresolved: Darkrai 007/PPP was a Pokémon Players Club reward for EXP points, dated May 2007 by some sellers. That date is unconfirmed; if right, it came before this card.",
+    "note": "Darkrai 007/PPP was a Pokémon Players Club reward for EXP points, dated May 2007 by some sellers. That date is unconfirmed; if right, it came before this card.",
     "released": "2007-07-05"
   },
   {
