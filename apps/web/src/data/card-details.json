@@ -1150,31 +1150,6 @@
       }
     ]
   },
-  "dora-panini-stickers": {
-    "description": "Dora never got a collectible trading card set, but she is not entirely absent from cardboard. Panini's first Dora sticker album came out in 2004, a 192-sticker book sold in supermarket packs, and its opening stickers are silver foils introducing the cast: #1 is the title logo, #2 is Dora herself, arms up and Backpack on, followed by Boots, Map and Backpack. Panini came back to her with further albums in 2006, 2011, 2012 and 2014. These are stickers rather than numbered trading cards, the nearest equivalent the franchise has.",
-    "funFacts": [
-      "Her first sticker is a foil, one of the shiny specials that open the album",
-      "Sold in supermarkets across Europe and Latin America rather than hobby shops",
-      "Pre-school franchises rarely get true card sets. The audience is too young to chase a checklist"
-    ],
-    "estimatedValue": "Not yet re-priced for this card.",
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "LastSticker — Panini Dora la Exploradora (2004), archived",
-        "url": "https://web.archive.org/web/20160306025338/http://www.laststicker.com/cards/panini_dora_la_exploradora_1/"
-      },
-      {
-        "label": "Coleka — Panini Dora the Explorer 2011 stickers",
-        "url": "https://www.coleka.com/en/stickers/panini-stickers/2010-to-2014/dora-the-explorer-2011/sticker-n-93_i218563"
-      },
-      {
-        "label": "Wikipedia — List of highest-grossing media franchises",
-        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
-      }
-    ]
-  },
   "pacman-1980-fleer": {
     "description": "Fleer put Pac-Man on cardboard in 1980, the same year the arcade cabinet arrived. It is one of the earliest video game trading card sets ever produced. Card #1 is the set's own introduction of him: the yellow wedge mid-chomp against black, three pellets ahead of him, ‘WAKA! WAKA! WAKA!’ in the balloon above. The first printing draws him with no eyes at all, the way the arcade screen did. A later run added them, and the no-eyes version is the one collectors chase. The 54-sticker run came with a separate rub-off game series, and packs shipped with three stickers, three rub-offs and a stick of gum.",
     "funFacts": [
@@ -41500,23 +41475,31 @@
     ]
   },
   "dora-2002-mattel-uno": {
-    "description": "Mattel put Dora into its My First UNO line of large cards for young children. Sellers date the game to 2002, two years before her first Panini album. Dora and her friends are pictured on the cards, and a later box shows her on a yellow 7.",
-    "funFacts": [],
+    "description": "Dora's first card comes from a version of UNO made for young children. Sababa Toys sold it in the United States under licence from Mattel and Nickelodeon, with large cards that are easy for small hands to hold. Dora has the yellow 1 to herself, arms up and Backpack on. Panini's first Dora sticker album followed in 2004.",
+    "funFacts": [
+      "Mattel sold its own box of the game in English, Spanish and French, also marked © 2002",
+      "The deck is shared with her friends, so only some of the numbers show Dora",
+      "Panini made further Dora sticker albums in 2006, 2011, 2012 and 2014"
+    ],
     "estimatedValue": "No sold data has been gathered for this card yet.",
     "gradedPrices": [],
     "exampleCert": null,
     "sources": [
       {
-        "label": "eBay listing title, seen in search: My First UNO Dora The Explorer 2002",
-        "url": "https://www.ebay.de/itm/226885193433"
+        "label": "eBay listing, 2002 Sababa Toys pack (photographs of the card and the copyright lines)",
+        "url": "https://www.ebay.com/itm/255992031623"
       },
       {
-        "label": "eBay listing title, seen in search: Dora My First Uno King Size, 2002",
-        "url": "https://www.ebay.de/itm/224633829830"
+        "label": "eBay listing, Mattel box marked © 2002",
+        "url": "https://www.ebay.com/itm/257887841375"
       },
       {
-        "label": "Entertainment Earth, a later printing of the game",
-        "url": "https://www.entertainmentearth.com/product/dora-the-explorer-my-first-uno-card-game/mtr2825"
+        "label": "LastSticker — Panini Dora la Exploradora (2004), archived",
+        "url": "https://web.archive.org/web/20160306025338/http://www.laststicker.com/cards/panini_dora_la_exploradora_1/"
+      },
+      {
+        "label": "Wikipedia — List of highest-grossing media franchises",
+        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
       }
     ]
   },
@@ -45239,6 +45222,30 @@
       {
         "label": "Yahoo! Auctions Japan, sold listing (photograph)",
         "url": "https://auctions.yahoo.co.jp/jp/auction/l1247067469"
+      }
+    ]
+  },
+  "wallace-1996-mini-playing-cards": {
+    "description": "A miniature deck of playing cards, about 6 by 4 cm, sold in a small box. Every card has the same picture on its back: Wallace waving, with his arm around Wendolene Ramsbottom, the wool shop owner from A Close Shave.",
+    "funFacts": [
+      "Sellers often date the deck to 1989 from the line on the card, six years before Wendolene existed",
+      "Gromit is in the title but not in the picture"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "eBay listing (photographs of the cards and box)",
+        "url": "https://www.ebay.com/itm/127941329497"
+      },
+      {
+        "label": "eBay listing, the Christmas deck",
+        "url": "https://www.ebay.com/itm/880159944530"
+      },
+      {
+        "label": "Wikipedia — A Close Shave, BBC Two, 24 December 1995",
+        "url": "https://en.wikipedia.org/wiki/A_Close_Shave"
       }
     ]
   }

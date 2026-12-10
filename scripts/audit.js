@@ -264,6 +264,13 @@ cards.forEach((c) => {
     if (!c.sticker) add('A. cardInstead on an entry that is not a sticker', c.id)
     if (!to || to.sticker) add('A. cardInstead leads nowhere or to a sticker', c.id)
   }
+  // "Hide stickers" swaps the character's card in. With no card, or a card with
+  // no photograph, the character would drop out of the list instead.
+  if (c.sticker && !c.dex && !c.categories.includes('pokemon')) {
+    const to = cards.find((x) => x.id === c.cardInstead)
+    if (!to) add('A. sticker with no card to show instead', c.id)
+    else if (c.image && !to.image) add('A. sticker whose card has no photograph', `${c.id} — ${to.id}`)
+  }
   if (c.categories.includes('cards-only') && !cards.some((x) => x.cardInstead === c.id)) {
     add('A. stand-in card no sticker points to', c.id)
   }

@@ -1089,14 +1089,14 @@
     "note": ""
   },
   {
-    "id": "dora-panini-stickers",
+    "id": "dora-2002-mattel-uno",
     "franchise": "Dora the Explorer",
     "character": "Dora",
-    "year": 2004,
-    "setInfo": "Panini Dora la Exploradora / Dora l'Exploratrice album stickers (Nickelodeon licensed, 2004, 192 stickers) #2, silver foil",
+    "year": 2002,
+    "setInfo": "Sababa Toys / Mattel My First UNO with Dora the Explorer, yellow 1 (USA, king-size game card, © 2002)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "dora-panini-stickers-ra.jpg",
+    "image": "dora-2002-uno-yellow-1.jpg",
     "noCardReason": "",
     "mediaRank": 24,
     "revenueBillions": 15.8,
@@ -1104,26 +1104,14 @@
       "media",
       "rookies"
     ],
-    "note": "Sticker #1 of the album is the title logo and does not show her, so #2 is the first that does. The 2004 date comes from the LastSticker checklist and has not been confirmed from a second source. Panini returned to Dora with further albums in 2006, 2011, 2012 and 2014. Sellers date a Mattel My First UNO game with Dora on its cards to 2002, which would be earlier.",
-    "sticker": true,
-    "cardInstead": "dora-2002-mattel-uno"
-  },
-  {
-    "id": "dora-2002-mattel-uno",
-    "franchise": "Dora the Explorer",
-    "character": "Dora",
-    "year": 2002,
-    "setInfo": "Mattel My First UNO Dora the Explorer, king-size game card (USA, unnumbered as a set)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
-    "mediaRank": null,
-    "revenueBillions": 15.8,
-    "categories": [
-      "cards-only"
-    ],
-    "note": "The 2002 date comes from two seller listings, not from a printed line anyone has photographed clearly. The lowest card showing Dora in the 2002 printing is not known, because only boxes were seen and Mattel issued several versions with different pictures."
+    "note": "The photo is the card as pictured on the back of the 2002 pack. The pack prints © 2002 for Viacom, Mattel and Sababa Toys. UNO cards are numbered by colour, so a 1 in another colour may show her too. Her first sticker is Panini #2, from 2004.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "dora-panini-stickers-ra.jpg",
+        "caption": "Her first sticker: Panini #2, silver foil, 2004."
+      }
+    ]
   },
   {
     "id": "pacman-1980-fleer",
@@ -5487,14 +5475,14 @@
     "setInfo": "F.X. Schmid Monster und Superhelden quartet No. 62522 card 7C (Germany, 32 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "iceman-1977-davbar-7c.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "cards-only"
     ],
-    "note": "The German 7C has not been seen. Its place and picture are taken from the Davbar edition, whose cards match the German ones that have been seen."
+    "note": "The photo is the same card in the South African edition by Davbar, © 1977, where he is called 'Frost Man'. The German 7C has not been seen, but the German cards that have been seen match the Davbar ones."
   },
   {
     "mediaRank": null,
@@ -7102,7 +7090,25 @@
       "rookies"
     ],
     "note": "The published checklist is useless for this: all 180 entries are titled only ‘Sticker 1’, ‘Sticker 2’ and so on, so no lower number can be ruled in or out by name. #106 is the lowest sticker seen that shows Wallace.",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "wallace-1996-mini-playing-cards"
+  },
+  {
+    "id": "wallace-1996-mini-playing-cards",
+    "franchise": "Wallace and Gromit",
+    "character": "Wallace",
+    "year": 1996,
+    "setInfo": "Wallace & Gromit miniature playing cards, card back with Wallace and Wendolene (made in Hong Kong, licensed by BBC Worldwide, undated)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wallace-1996-mini-playing-card.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "1996 is an estimate. The card prints 1989, but that is the copyright year of the characters: Wendolene first appeared in A Close Shave, shown on 24 December 1995. The picture is on the back of every card, and the fronts are ordinary suits. A second deck in the same style has a Christmas picture, and which came first is not known."
   },
   {
     "id": "paddington-1976-whitman",
