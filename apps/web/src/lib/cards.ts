@@ -831,7 +831,9 @@ export function headSrc(card: Card): string | null {
   // A Pokémon's official artwork is the most recognisable picture of it
   // there is, so it is the headshot, carded or not.
   if (card.dex) return dexArt(card)
-  return HEADS.has(card.id) ? `${import.meta.env.BASE_URL}cards/heads/${card.id}.webp` : null
+  // A sticker and the card that stands in for it are the same character.
+  const id = HEADS.has(card.id) ? card.id : stickerPair(card)?.card.id
+  return id && HEADS.has(id) ? `${import.meta.env.BASE_URL}cards/heads/${id}.webp` : null
 }
 
 

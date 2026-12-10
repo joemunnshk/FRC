@@ -1860,6 +1860,10 @@
       {
         "label": "Wikipedia — List of highest-grossing media franchises",
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
+      },
+      {
+        "label": "First Ever Marvel — 1975 Cropan album (Spain)",
+        "url": "https://firstevermarvel.com/sets/cropan-1975"
       }
     ]
   },
@@ -3281,20 +3285,20 @@
     ]
   },
   "wolverine-1986-comic-images": {
-    "description": "Wolverine in the brown and tan costume, claws out, lunging across an orange blast. It is one panel of a multi-sticker scene, which is why the stickers around it are all sold as “Wolverine”. The description below is of the copy photographed. Wolverine arrived in comics in 1974 but missed the Marvel card sets of the 1970s: he is not in the 1966 Donruss run, and the 1976 Topps Marvel stickers took only Cyclops, Ice Man and the Angel from the X-Men. The earliest Wolverine card this collection has found is this one, sticker #74 in Leaf's 1984 Marvel Super Heroes Secret Wars set.",
+    "description": "Wolverine’s first card that is not a sticker. Wolverine stands with his hands on his hips in the yellow and blue costume. It is a small rectangular card from a set sold in Argentina with an album, and the backs advertise Terrabusi biscuits. The side margin reads © 1980 Marvel Comics Group.",
     "funFacts": [
-      "Ten years passed between his first comic appearance, in The Incredible Hulk #180 (October 1974), and his first card",
+      "Six years passed between his first comic appearance, in The Incredible Hulk #180 (October 1974), and this card",
       "He is absent from the 1966 Donruss set and the 1976 Topps Marvel stickers entirely",
-      "The Comic Images Marvel Universe sticker #10 that this entry once named is printed \"TM & © 1986 MARVEL\", two years after this one"
+      "The set mixes round discs (#1 to #48) with rectangular cards, and he is on one of each"
     ],
-    "estimatedValue": "Wolverine reached cardboard on the 1984 Leaf Secret Wars stickers, two years before the 1986 Comic Images set this entry used to name. The exact sticker is #74: sellers label #73 through #76 “Wolverine” because they form one scene, but #73 is Colossus, and a graded slab settles it: SGC’s own label reads “#74 WOLVERINE”. Measured on #74: just two sold singles, at $12.83 and $25, which is where the $16 to $22 band comes from. Two sales are too thin to lean on.",
+    "estimatedValue": "Not yet priced. No sold single of #86 has been found. The 1984 Leaf sticker #74 that this entry used to name sold twice ungraded, at $12.83 and $25.",
     "gradedPrices": [],
-    "exampleCert": {
-      "grader": "SGC",
-      "grade": "7",
-      "cert": "6607713"
-    },
+    "exampleCert": null,
     "sources": [
+      {
+        "label": "Colecciones Marvel — the 1980 Terrabusi set, with scans",
+        "url": "https://coleccionesmarvel.blogspot.com/2016/12/paquete-de-figuritas-superheroes-1981.html"
+      },
       {
         "label": "Trader Cracks — Comic Images Marvel Universe checklist",
         "url": "https://www.tradercracks.com/1987-comic-images-marvel-universe-checklist-and-trading-cards-details"
@@ -4257,6 +4261,10 @@
       {
         "label": "Wikipedia — Marvel Comics",
         "url": "https://en.wikipedia.org/wiki/Marvel_Comics"
+      },
+      {
+        "label": "Jeff Allender's House of Checklists — Marvel Super Heroes Stickers (Philadelphia Gum, 1967)",
+        "url": "https://nslists.com/mrvstkph.htm"
       }
     ]
   },
@@ -4297,16 +4305,48 @@
     ]
   },
   "human-torch-1967-phila": {
-    "description": "The Human Torch in flame, bursting up through a rooftop, captioned 'I must get that roof fixed!' and labelled 'the HUMAN TORCH'. Card #1 of the set, read off a PSA holder, cert 156018435.",
+    "description": "Johnny Storm, the Human Torch, sits tangled in webbing beside Spider-Man and says ‘Next time I'll fly the kite!’. He is not in flame. It is card 34 in the 1966 Donruss Marvel Super Heroes set, the first of the eleven Spider-Man cards.",
     "funFacts": [
-      "He has the first sticker in the set, ahead of the Thing at #7 and Sub-Mariner at #14.",
-      "This set was printed by Philadelphia Gum in 1967, eight years before the Topps Comic Book Heroes stickers this entry used to name. Topps reused some of the same gags later; the Thing's 'It's Clobberin' Time' appears in both.",
-      "He also appears at #2, #9, #16 and #55 in the set, which sell for a fraction of #1."
+      "He shares his first card with Spider-Man, whose first card this is too",
+      "His first card on his own came a year later, as sticker #1 of Philadelphia Gum’s 1967 set"
     ],
-    "estimatedValue": "Seven sold raw singles of #1, from $78 to $760. The middle half sits at $155 to $515, a wide band for a card this scarce, driven mostly by cut and centring, since these were sold as stickers and most were cut unevenly. CGC copies at 3.5 and 4.0 brought $495 and $475.",
-    "gradedPrices": [],
-    "exampleCert": null,
+    "estimatedValue": "These are sales of the card as Spider-Man’s first. Measured on card #34 alone. Spider-Man's run in the set carries on to #44, and those later cards sell for a fraction of the first. The middle half of ungraded sales falls between $1,500 and $3,350, from 25 sold listings, with a median of $2,500. Certified, PSA 3 copies run about $1,575 and PSA 6 about $5,350; the ladder is noisy because few examples trade in any one grade. This is the most valuable card in the 1966 Donruss set and one of the most valuable fictional rookie cards of any kind.",
+    "gradedPrices": [
+      {
+        "grade": "PSA 3",
+        "price": "$1,575",
+        "sales": 4
+      },
+      {
+        "grade": "PSA 4",
+        "price": "$2,155",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 5",
+        "price": "$4,975",
+        "sales": 3
+      },
+      {
+        "grade": "PSA 6",
+        "price": "$5,350",
+        "sales": 2
+      }
+    ],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "3",
+      "cert": "153447860"
+    },
     "sources": [
+      {
+        "label": "First Ever Marvel — 1966 Donruss (card #34 shows Spider-Man and the Human Torch)",
+        "url": "https://firstevermarvel.com/sets/donruss-1966.html"
+      },
+      {
+        "label": "Cardboard Connection — 1966 Donruss Marvel Super Heroes",
+        "url": "https://www.cardboardconnection.com/1966-donruss-marvel-super-heroes-trading-cards"
+      },
       {
         "label": "Wikipedia — Marvel Comics",
         "url": "https://en.wikipedia.org/wiki/Marvel_Comics"
@@ -4417,7 +4457,7 @@
   "mr-fantastic-1967-phila": {
     "description": "Reed Richards and Sue Storm in their blue uniforms, Sue with a hand to her mouth, captioned 'BUT—I THOUGHT YOU TOOK THE GARBAGE OUT!' with a 6 printed in the top-right corner.",
     "funFacts": [
-      "This is the Fantastic Four's earliest card. The 1966 Donruss set that holds Spider-Man, Thor, the Hulk, Daredevil, Iron Man and Captain America has no Fantastic Four cards at all. It runs those six characters in eleven-card blocks and the FF are not among them.",
+      "Johnny Storm was on a card a year earlier, beside Spider-Man on #34 of the 1966 Donruss set. That set has no run of its own for the Fantastic Four",
       "The Thing is not on #6, which is why he sits at #7 rather than sharing this card.",
       "The team turns up again at #51, 'We're that new singing group — him, her and it', with the Thing added."
     ],
@@ -5046,6 +5086,10 @@
       {
         "label": "Trading Card Database, 1967 Philadelphia Marvel Stickers checklist (Wayback copy)",
         "url": "https://web.archive.org/web/20231224205950/https://www.tcdb.com/Checklist.cfm/sid/100424"
+      },
+      {
+        "label": "Jeff Allender's House of Checklists — Marvel Super Heroes Stickers (Philadelphia Gum, 1967)",
+        "url": "https://nslists.com/mrvstkph.htm"
       }
     ]
   },
@@ -5104,6 +5148,10 @@
       {
         "label": "Wikipedia — Marvel Comics",
         "url": "https://en.wikipedia.org/wiki/Marvel_Comics"
+      },
+      {
+        "label": "First Ever Marvel — 1975 Cropan album (Spain)",
+        "url": "https://firstevermarvel.com/sets/cropan-1975"
       }
     ]
   },
@@ -5125,6 +5173,10 @@
       {
         "label": "Trading Card Database — 1980 Marvel Super Heroes (Venezuela)",
         "url": "https://www.tcdb.com/ViewSet.cfm/sid/168832/1980-Marvel-Super-Heroes-(Venezuela)"
+      },
+      {
+        "label": "First Ever Marvel — 1975 Cropan album (Spain)",
+        "url": "https://firstevermarvel.com/sets/cropan-1975"
       }
     ]
   },
@@ -5132,7 +5184,7 @@
     "description": "Storm in full figure, white hair and black costume against a pink and blue sky, captioned with her Spanish name, Tormenta. The side margin reads © 1980 Marvel Comics Group.",
     "funFacts": [
       "Terrabusi's 1980 set mixes round discs and rectangular cards. Storm appears in both, as disc #8 and card #56",
-      "The cards use the Spanish names: Tormenta for Storm, Coloso for Colossus, Ciclope for Cyclops",
+      "The cards use the Spanish names: Tormenta for Storm, Coloso for Colossus, Ciclope for Cyclops. The packet says the set was printed in Spain, but it was sold in Argentina",
       "Storm was created in 1975 for Giant-Size X-Men #1, so this card came five years after her debut",
       "The 1984 Leaf Secret Wars stickers split most characters across two or three numbers that join into one picture; Storm's #72 shows only her legs"
     ],
@@ -5180,19 +5232,31 @@
       {
         "label": "Trader Cracks — 1987 Comic Images Marvel Universe checklist",
         "url": "https://www.tradercracks.com/1987-comic-images-marvel-universe-checklist-and-trading-cards-details"
+      },
+      {
+        "label": "First Ever Marvel — 1975 Cropan album (Spain)",
+        "url": "https://firstevermarvel.com/sets/cropan-1975"
       }
     ]
   },
   "professor-x-1987-ci": {
-    "description": "Leaf's 1984 Marvel Super Heroes Secret Wars set is 180 small stickers, about 1¼ by 1¾ inches, many of them pieces of a larger picture. Professor X is split across two: #63 is the top half and #64 the bottom. That is three years before Comic Images' 1987 Marvel Universe #65, the card this entry named before, where he stands in a long red coat holding a lit cigarette against a green background, with an 'X-MEN' banner across the corner, drawn on his feet rather than in the wheelchair.",
+    "description": "A card from a South African set of Marvel and DC characters sold in packets in 1982. Professor X sits in his wheelchair with a green blanket over his legs. The back has a description of the character.",
     "funFacts": [
-      "Like Magneto, he waited twenty-one years for a card. Both debuted in X-Men #1 in 1963, and Magneto is three stickers earlier in the same set, at #60 to #62.",
-      "His 1987 Comic Images card, #65, is from the set that holds the first black-suit Spider-Man (#66)."
+      "Nineteen years passed between his first comic, X-Men #1 in 1963, and this card",
+      "The album told children their spare 'swopcards' could be used as discount vouchers for posters, T-shirts and other goods."
     ],
-    "estimatedValue": "Not yet re-priced for this card.",
+    "estimatedValue": "Not yet priced.",
     "gradedPrices": [],
     "exampleCert": null,
     "sources": [
+      {
+        "label": "South African Comic Books: The Superheroes Swop Sensation",
+        "url": "http://southafricancomicbooks.blogspot.com/2011/04/superheroes-swop-sensation.html"
+      },
+      {
+        "label": "FirstEverMarvel: 1982 Swop Sensations",
+        "url": "https://firstevermarvel.com/sets/swop-sensations-1982"
+      },
       {
         "label": "Wikipedia — X-Men",
         "url": "https://en.wikipedia.org/wiki/X-Men"
@@ -5200,6 +5264,10 @@
       {
         "label": "House of Checklists — 1984 Leaf Marvel Super Heroes Secret Wars stickers",
         "url": "https://nslists.com/mrvsupsw.htm"
+      },
+      {
+        "label": "First Ever Marvel — 1975 Cropan album (Spain)",
+        "url": "https://firstevermarvel.com/sets/cropan-1975"
       }
     ]
   },
@@ -5233,31 +5301,54 @@
       {
         "label": "Trading Card Database: 1987 Comic Images Marvel Universe I",
         "url": "https://www.tcdb.com/Checklist.cfm/sid/143064/1987-Comic-Images-Marvel-Universe-I"
+      },
+      {
+        "label": "First Ever Marvel — 1975 Cropan album (Spain)",
+        "url": "https://firstevermarvel.com/sets/cropan-1975"
       }
     ]
   },
   "black-panther-1987-ci": {
-    "description": "Black Panther's first card is sticker 34 in the 1980 Marvel Super Heroes album from Venezuela, printed under licence from Marvel through Agencia Reyauca. The stickers were not the peel-off kind: they were glued into a collector's book, have blank backs, and carry their numbers on the front.\n\nThe photograph is of the card this entry used to name, Comic Images Marvel Universe Series 1 #87 from 1987: T'Challa mid-leap in the black costume, claws out, against a pale exploding background, with a banner reading 'BLACK PANTHER — Solo'.",
+    "description": "A card from a British Marvel game played in the style of Top Trumps. The Black Panther leaps with both arms spread, above scores of 6 for physical strength, 5 for special powers and 4 for weapons. The text names him as T'Challa, King of Wakanda.",
     "funFacts": [
-      "He first appeared in Fantastic Four #52 in 1966; this sticker came fourteen years later.",
-      "The Reyauca set used original artwork that was reused a few years later by the US edition of Secret Wars.",
-      "Many surviving Reyauca stickers stuck to the melted wax in their packs, which Trading Card Database puts down to Venezuela's tropical weather."
+      "He first appeared in Fantastic Four #52 in 1966, eleven years before this card",
+      "The following year he was #13 in Milton Bradley's Marvel card game in the USA."
     ],
-    "estimatedValue": "Not yet re-priced for this card.",
+    "estimatedValue": "Not yet priced.",
     "gradedPrices": [],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "5",
+      "cert": "156018476"
+    },
     "sources": [
       {
-        "label": "Wikipedia — Marvel Comics",
-        "url": "https://en.wikipedia.org/wiki/Marvel_Comics"
+        "label": "Top Trumps Wiki: Super Heroes",
+        "url": "https://toptrumps.fandom.com/wiki/Super_Heroes"
+      },
+      {
+        "label": "Desperate Living: The Marvel Super Heroes Top Trumps of 1977",
+        "url": "https://desperate-living.com/2024/02/02/the-marvel-super-heroes-top-trumps-of-1977/"
+      },
+      {
+        "label": "FirstEverMarvel: 1977 Top Trumps",
+        "url": "https://firstevermarvel.com/sets/top-trumps-1977"
+      },
+      {
+        "label": "Herr Rau: Mein Marvel-Quartett (scans of the German cards)",
+        "url": "https://www.herr-rau.de/wordpress/2010/08/mein-marvel-quartett.htm"
+      },
+      {
+        "label": "eBay — listing 327482613846 (photograph)",
+        "url": "https://www.ebay.com/itm/327482613846"
       },
       {
         "label": "Trading Card Database — 1980 Marvel Super Heroes (Venezuela)",
         "url": "https://www.tcdb.com/ViewSet.cfm/sid/168832/1980-Marvel-Super-Heroes-Venezuela"
       },
       {
-        "label": "Trading Card Database — 1987 Comic Images Marvel Universe I checklist",
-        "url": "https://www.tcdb.com/Checklist.cfm/sid/143064/1987-Comic-Images-Marvel-Universe-I"
+        "label": "First Ever Marvel — 1975 Cropan album (Spain)",
+        "url": "https://firstevermarvel.com/sets/cropan-1975"
       }
     ]
   },
@@ -5724,6 +5815,10 @@
       {
         "label": "Marvel Collectible Cards Wiki — Marvel Super Heroes Stickers 1976",
         "url": "https://marvel-collectible-cards.fandom.com/wiki/Marvel_Super_Heroes_Stickers_-_Topps_-_1976"
+      },
+      {
+        "label": "First Ever Marvel — 1975 Cropan album (Spain)",
+        "url": "https://firstevermarvel.com/sets/cropan-1975"
       }
     ]
   },
@@ -40493,6 +40588,612 @@
       {
         "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
         "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
+      }
+    ]
+  },
+  "the-thing-1975-topps-puzzle": {
+    "description": "One of nine cardboard puzzle cards packed with the 1975 Topps Comic Book Heroes stickers. The fronts join to make the cover of Fantastic Four #100 and the back is the sticker checklist. The centre card shows the Thing's back and shoulders under a pile of villains.",
+    "funFacts": [
+      "The copyright line on the assembled puzzle reads 1974 Marvel Comics Group, though the stickers were issued in 1975.",
+      "The back of each puzzle card is a checklist of the stickers"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "nslists: 1975 Topps Comic Book Heroes",
+        "url": "https://nslists.com/comhero.htm"
+      },
+      {
+        "label": "Colecciones Marvel: all nine puzzle cards and the checklist back",
+        "url": "https://coleccionesmarvel.blogspot.com/2022/11/envoltorios-chicles-y-tarjetas-topps.html"
+      },
+      {
+        "label": "Tom Brevoort: the 1975 puzzle cards",
+        "url": "https://tombrevoort.com/wp-content/uploads/2024/10/1975-topps-marvel-puzzle-cards.jpg"
+      }
+    ]
+  },
+  "sub-mariner-1977-jotastar": {
+    "description": "Namor, the Sub-Mariner, runs straight at the viewer with a small wing at his ankle, above scores of 7 for physical strength, 5 for special powers and 4 for weapons. It is from a 1977 British game that plays like Top Trumps.",
+    "funFacts": [
+      "PSA grades the set as 1977 Marvel Superheroes Top Trumps Card Game",
+      "The cards carry no numbers, so each is identified by its character"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Top Trumps Wiki — Super Heroes",
+        "url": "https://toptrumps.fandom.com/wiki/Super_Heroes"
+      },
+      {
+        "label": "Glenn’s Antiques — the pack",
+        "url": "https://www.glennsantiques.co.uk/shop/p/03/029/12"
+      },
+      {
+        "label": "nslists — 1975 Topps Comic Book Heroes",
+        "url": "https://nslists.com/comhero.htm"
+      },
+      {
+        "label": "eBay — listing 147720101664 (photograph)",
+        "url": "https://www.ebay.com/itm/147720101664"
+      }
+    ]
+  },
+  "mr-fantastic-1975-topps-puzzle": {
+    "description": "One of nine cardboard puzzle cards packed with the 1975 Topps Comic Book Heroes stickers. The fronts join to make the cover of Fantastic Four #100 and the back is the sticker checklist. The bottom centre card shows Mr. Fantastic stretching across the scene, with the Invisible Girl and Doctor Doom.",
+    "funFacts": [
+      "The copyright line on the assembled puzzle reads 1974 Marvel Comics Group, though the stickers were issued in 1975.",
+      "The back of each puzzle card is a checklist of the stickers"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "nslists: 1975 Topps Comic Book Heroes",
+        "url": "https://nslists.com/comhero.htm"
+      },
+      {
+        "label": "Colecciones Marvel: all nine puzzle cards and the checklist back",
+        "url": "https://coleccionesmarvel.blogspot.com/2022/11/envoltorios-chicles-y-tarjetas-topps.html"
+      },
+      {
+        "label": "Tom Brevoort: the 1975 puzzle cards",
+        "url": "https://tombrevoort.com/wp-content/uploads/2024/10/1975-topps-marvel-puzzle-cards.jpg"
+      }
+    ]
+  },
+  "invisible-girl-1975-topps-puzzle": {
+    "description": "One of nine cardboard puzzle cards packed with the 1975 Topps Comic Book Heroes stickers. The fronts join to make the cover of Fantastic Four #100 and the back is the sticker checklist. The bottom centre card shows the Invisible Girl in the foreground, with Mr. Fantastic and Doctor Doom behind her.",
+    "funFacts": [
+      "The copyright line on the assembled puzzle reads 1974 Marvel Comics Group, though the stickers were issued in 1975.",
+      "The back of each puzzle card is a checklist of the stickers"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "nslists: 1975 Topps Comic Book Heroes",
+        "url": "https://nslists.com/comhero.htm"
+      },
+      {
+        "label": "Colecciones Marvel: all nine puzzle cards and the checklist back",
+        "url": "https://coleccionesmarvel.blogspot.com/2022/11/envoltorios-chicles-y-tarjetas-topps.html"
+      },
+      {
+        "label": "Tom Brevoort: the 1975 puzzle cards",
+        "url": "https://tombrevoort.com/wp-content/uploads/2024/10/1975-topps-marvel-puzzle-cards.jpg"
+      }
+    ]
+  },
+  "doctor-strange-1977-jotastar": {
+    "description": "A card from a 1977 British game that plays like Top Trumps. It shows Doctor Strange in his red cloak with flame at his hand. Below the picture are scores for physical strength, special powers and weapons.",
+    "funFacts": [
+      "PSA grades the set as 1977 Marvel Superheroes Top Trumps Card Game",
+      "The cards carry no numbers, so each is identified by its character"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Top Trumps wiki: Super Heroes (Jotastar, 1977)",
+        "url": "https://toptrumps.fandom.com/wiki/Super_Heroes"
+      },
+      {
+        "label": "Glenn's Antiques: photographed 1977 pack",
+        "url": "https://www.glennsantiques.co.uk/shop/p/03/029/12"
+      },
+      {
+        "label": "First Ever Marvel: card scan",
+        "url": "https://firstevermarvel.com/images/cards/1977-top-trumps/doctor_strange.jpg"
+      }
+    ]
+  },
+  "doctor-doom-1975-topps-puzzle": {
+    "description": "One of nine cardboard puzzle cards packed with the 1975 Topps Comic Book Heroes stickers. The fronts join to make the cover of Fantastic Four #100 and the back is the sticker checklist. The bottom centre card shows Doctor Doom's masked face and green cloak, with Mr. Fantastic and the Invisible Girl.",
+    "funFacts": [
+      "The copyright line on the assembled puzzle reads 1974 Marvel Comics Group, though the stickers were issued in 1975.",
+      "The back of each puzzle card is a checklist of the stickers"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "nslists: 1975 Topps Comic Book Heroes",
+        "url": "https://nslists.com/comhero.htm"
+      },
+      {
+        "label": "Colecciones Marvel: all nine puzzle cards and the checklist back",
+        "url": "https://coleccionesmarvel.blogspot.com/2022/11/envoltorios-chicles-y-tarjetas-topps.html"
+      },
+      {
+        "label": "Tom Brevoort: the 1975 puzzle cards",
+        "url": "https://tombrevoort.com/wp-content/uploads/2024/10/1975-topps-marvel-puzzle-cards.jpg"
+      }
+    ]
+  },
+  "hawkeye-1977-fx-schmid": {
+    "description": "A card from a 1977 West German quartet game, made up of eight groups of four. It shows Hawkeye in his purple costume drawing his bow.",
+    "funFacts": [
+      "The deck has 32 cards, in eight groups of four",
+      "An English-language edition of the same deck was sold in South Africa"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Herr Rau: Mein Marvel-Quartett",
+        "url": "https://www.herr-rau.de/wordpress/2010/08/mein-marvel-quartett.htm"
+      },
+      {
+        "label": "Quartettblog: FX Schmid, dated 1977",
+        "url": "https://quartettblog.wordpress.com/page/5/"
+      },
+      {
+        "label": "South African Comic Books: the English-language edition",
+        "url": "http://southafricancomicbooks.blogspot.com/2013/09/monsters-and-superheroes-quartette-top.html"
+      }
+    ]
+  },
+  "falcon-1977-fx-schmid": {
+    "description": "A card from a 1977 West German quartet game, made up of eight groups of four. It shows the Falcon in flight with his red wings spread.",
+    "funFacts": [
+      "The deck has 32 cards, in eight groups of four",
+      "An English-language edition of the same deck was sold in South Africa"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Herr Rau: Mein Marvel-Quartett",
+        "url": "https://www.herr-rau.de/wordpress/2010/08/mein-marvel-quartett.htm"
+      },
+      {
+        "label": "Quartettblog: FX Schmid, dated 1977",
+        "url": "https://quartettblog.wordpress.com/page/5/"
+      },
+      {
+        "label": "South African Comic Books: the English-language edition",
+        "url": "http://southafricancomicbooks.blogspot.com/2013/09/monsters-and-superheroes-quartette-top.html"
+      }
+    ]
+  },
+  "ghost-rider-1977-fx-schmid": {
+    "description": "A card from a 1977 West German quartet game, made up of eight groups of four. It shows Ghost Rider on his motorcycle, with scores for strength, tricks, mind and weapons below.",
+    "funFacts": [
+      "The deck has 32 cards, in eight groups of four",
+      "An English-language edition of the same deck was sold in South Africa"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Herr Rau: Mein Marvel-Quartett",
+        "url": "https://www.herr-rau.de/wordpress/2010/08/mein-marvel-quartett.htm"
+      },
+      {
+        "label": "Quartettblog: FX Schmid, dated 1977",
+        "url": "https://quartettblog.wordpress.com/page/5/"
+      },
+      {
+        "label": "South African Comic Books: the English-language edition",
+        "url": "http://southafricancomicbooks.blogspot.com/2013/09/monsters-and-superheroes-quartette-top.html"
+      },
+      {
+        "label": "Photograph",
+        "url": "https://www.herr-rau.de/wordpress/archiv/Marvel-Quartett5-6-1024x758.jpg"
+      }
+    ]
+  },
+  "black-widow-1977-fx-schmid": {
+    "description": "A card from a 1977 West German quartet game, made up of eight groups of four. It shows Black Widow in her dark blue costume, firing from her wrist.",
+    "funFacts": [
+      "The deck has 32 cards, in eight groups of four",
+      "An English-language edition of the same deck was sold in South Africa"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Herr Rau: Mein Marvel-Quartett",
+        "url": "https://www.herr-rau.de/wordpress/2010/08/mein-marvel-quartett.htm"
+      },
+      {
+        "label": "Quartettblog: FX Schmid, dated 1977",
+        "url": "https://quartettblog.wordpress.com/page/5/"
+      },
+      {
+        "label": "South African Comic Books: the English-language edition",
+        "url": "http://southafricancomicbooks.blogspot.com/2013/09/monsters-and-superheroes-quartette-top.html"
+      },
+      {
+        "label": "Photograph",
+        "url": "https://www.herr-rau.de/wordpress/archiv/Marvel-Quartett5-6-1024x758.jpg"
+      }
+    ]
+  },
+  "doctor-octopus-1977-jotastar": {
+    "description": "A card from a 1977 British game that plays like Top Trumps. It shows Doctor Octopus in a green costume with his metal arms coiled around him. Below the picture are scores for physical strength, special powers and weapons.",
+    "funFacts": [
+      "PSA grades the set as 1977 Marvel Superheroes Top Trumps Card Game",
+      "The cards carry no numbers, so each is identified by its character"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Top Trumps wiki: Super Heroes (Jotastar, 1977)",
+        "url": "https://toptrumps.fandom.com/wiki/Super_Heroes"
+      },
+      {
+        "label": "Glenn's Antiques: photographed 1977 pack",
+        "url": "https://www.glennsantiques.co.uk/shop/p/03/029/12"
+      },
+      {
+        "label": "First Ever Marvel: card scan",
+        "url": "https://firstevermarvel.com/images/cards/1977-top-trumps/doctor_octopus.jpg"
+      }
+    ]
+  },
+  "luke-cage-1980-terrabusi": {
+    "description": "A small rectangular card from a 1980 Argentine set sold with an album. It shows Luke Cage, captioned Power Man, leaping in front of a wire fence. The original backs advertise Terrabusi biscuits.",
+    "funFacts": [
+      "The packet says the set was printed in Spain, although it was sold in Argentina.",
+      "The set mixes round discs (#1 to #48), rectangular cards (#49 to #230) and peel-off stickers (#231 to #260)"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Colecciones Marvel: original 1980 packet, cards and backs",
+        "url": "https://coleccionesmarvel.blogspot.com/2016/12/paquete-de-figuritas-superheroes-1981.html"
+      },
+      {
+        "label": "Colecciones Marvel: the 1985/86 reissue",
+        "url": "https://coleccionesmarvel.blogspot.com/2022/09/sobre-de-figuritas-del-album.html"
+      }
+    ]
+  },
+  "iron-fist-1980-terrabusi": {
+    "description": "A small rectangular card from a 1980 Argentine set sold with an album. It shows Iron Fist in his green costume and yellow mask with one fist glowing. The original backs advertise Terrabusi biscuits.",
+    "funFacts": [
+      "The packet says the set was printed in Spain, although it was sold in Argentina.",
+      "The set mixes round discs (#1 to #48), rectangular cards (#49 to #230) and peel-off stickers (#231 to #260)"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Colecciones Marvel: original 1980 packet, cards and backs",
+        "url": "https://coleccionesmarvel.blogspot.com/2016/12/paquete-de-figuritas-superheroes-1981.html"
+      },
+      {
+        "label": "Colecciones Marvel: the 1985/86 reissue",
+        "url": "https://coleccionesmarvel.blogspot.com/2022/09/sobre-de-figuritas-del-album.html"
+      }
+    ]
+  },
+  "shang-chi-1980-terrabusi": {
+    "description": "A small rectangular card from a 1980 Argentine set sold with an album. It shows Shang-Chi in a red outfit, captioned only Kung Fu. The original backs advertise Terrabusi biscuits.",
+    "funFacts": [
+      "The packet says the set was printed in Spain, although it was sold in Argentina.",
+      "The set mixes round discs (#1 to #48), rectangular cards (#49 to #230) and peel-off stickers (#231 to #260)"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Colecciones Marvel: original 1980 packet, cards and backs",
+        "url": "https://coleccionesmarvel.blogspot.com/2016/12/paquete-de-figuritas-superheroes-1981.html"
+      },
+      {
+        "label": "Colecciones Marvel: the 1985/86 reissue",
+        "url": "https://coleccionesmarvel.blogspot.com/2022/09/sobre-de-figuritas-del-album.html"
+      }
+    ]
+  },
+  "cyclops-1980-terrabusi": {
+    "description": "A rectangular cardboard card from the Argentine Terrabusi superheroes set. Cyclops runs towards the viewer in his dark blue costume with yellow gloves, boots and visor. The name is printed as 'Ciclope' and the card carries a 1980 Marvel copyright line.",
+    "funFacts": [
+      "The set mixes three formats: round discs (#1 to #48), rectangular cardboard cards (#49 to #230) and peel-off stickers (#231 to #260).",
+      "It was sold in Argentina by the biscuit maker Terrabusi and printed in Spain."
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Colecciones Marvel: scans of the 1980 Terrabusi set",
+        "url": "http://coleccionesmarvel.blogspot.com/2016/12/paquete-de-figuritas-superheroes-1981.html"
+      }
+    ]
+  },
+  "punisher-1987-comic-images": {
+    "description": "The Punisher stands against a white background dotted with bullet holes, gun in hand. It is card #68 in the first Comic Images Marvel Universe trading card set, which has 90 cards.",
+    "funFacts": [
+      "Each pack held four cards and one earlier Comic Images Marvel sticker."
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "9",
+      "cert": "159280520"
+    },
+    "sources": [
+      {
+        "label": "Trader Cracks: 1987 Comic Images Marvel Universe checklist",
+        "url": "https://www.tradercracks.com/1987-comic-images-marvel-universe-checklist-and-trading-cards-details"
+      },
+      {
+        "label": "FirstEverMarvel: 1987 Comic Images Marvel Universe",
+        "url": "https://firstevermarvel.com/sets/comic-images-universe-1987"
+      },
+      {
+        "label": "Photograph",
+        "url": "https://www.ebay.com/itm/327448500597"
+      }
+    ]
+  },
+  "silver-surfer-1977-jotastar": {
+    "description": "The Silver Surfer rides his board in front of a pale red disc, above scores of 9 for physical strength, 10 for special powers and 5 for weapon. It is from a 1977 British Marvel game played in the style of Top Trumps. The cards carry no numbers.",
+    "funFacts": [
+      "The following year he was #15 in Milton Bradley's Marvel card game in the USA.",
+      "PSA grades the set as 1977 Marvel Superheroes Top Trumps Card Game"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Top Trumps Wiki: Super Heroes",
+        "url": "https://toptrumps.fandom.com/wiki/Super_Heroes"
+      },
+      {
+        "label": "Desperate Living: The Marvel Super Heroes Top Trumps of 1977",
+        "url": "https://desperate-living.com/2024/02/02/the-marvel-super-heroes-top-trumps-of-1977/"
+      },
+      {
+        "label": "FirstEverMarvel: 1977 Top Trumps",
+        "url": "https://firstevermarvel.com/sets/top-trumps-1977"
+      },
+      {
+        "label": "Snake and Boris: 1978 Milton Bradley Marvel card game",
+        "url": "https://snakeandboris.blogspot.com/2015/06/marvel-comics-super-heroes-card-game.html"
+      },
+      {
+        "label": "Photograph",
+        "url": "https://www.ebay.com/itm/840152611322"
+      }
+    ]
+  },
+  "nick-fury-1980-terrabusi": {
+    "description": "A rectangular cardboard card from the Argentine Terrabusi superheroes set. Nick Fury runs forward in a dark blue uniform and eyepatch, holding a cigarette. His name is printed as one word, 'Nickfuria', and the card carries a 1980 Marvel copyright line.",
+    "funFacts": [
+      "The set mixes three formats: round discs (#1 to #48), rectangular cardboard cards (#49 to #230) and peel-off stickers (#231 to #260).",
+      "It was sold in Argentina by the biscuit maker Terrabusi and printed in Spain."
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Colecciones Marvel: scans of the 1980 Terrabusi set",
+        "url": "http://coleccionesmarvel.blogspot.com/2016/12/paquete-de-figuritas-superheroes-1981.html"
+      }
+    ]
+  },
+  "iceman-1977-fx-schmid": {
+    "description": "A card from a German Marvel quartet game. The deck has eight groups of four, and Iceman is the third card in group 7. The English-language South African edition calls him 'Frost Man' and shows him in ice form, firing ice from one hand.",
+    "funFacts": [
+      "The South African edition by Davbar seems to have been translated from the German: it names the Green Goblin 'Green Satan', after 'Der Grüne Satan'.",
+      "The deck has 32 cards, in eight groups of four"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Herr Rau: Mein Marvel-Quartett (scans of the German cards)",
+        "url": "https://www.herr-rau.de/wordpress/2010/08/mein-marvel-quartett.htm"
+      },
+      {
+        "label": "South African Comic Books: Monsters and Superheroes Quartette",
+        "url": "http://southafricancomicbooks.blogspot.com/2013/09/monsters-and-superheroes-quartette-top.html"
+      },
+      {
+        "label": "FirstEverMarvel: 1977 F.X. Schmid",
+        "url": "https://firstevermarvel.com/sets/fx-schmid-1977"
+      }
+    ]
+  },
+  "red-skull-1977-jotastar": {
+    "description": "A card from a British Marvel game played in the style of Top Trumps. The Red Skull lunges forward in a dark green suit, above scores of 5 for physical strength, 4 for special powers and 7 for weapons. The cards carry no numbers.",
+    "funFacts": [
+      "PSA grades the set as 1977 Marvel Superheroes Top Trumps Card Game",
+      "The cards carry no numbers, so each is identified by its character"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Top Trumps Wiki: Super Heroes",
+        "url": "https://toptrumps.fandom.com/wiki/Super_Heroes"
+      },
+      {
+        "label": "Desperate Living: The Marvel Super Heroes Top Trumps of 1977",
+        "url": "https://desperate-living.com/2024/02/02/the-marvel-super-heroes-top-trumps-of-1977/"
+      },
+      {
+        "label": "FirstEverMarvel: 1977 Top Trumps",
+        "url": "https://firstevermarvel.com/sets/top-trumps-1977"
+      },
+      {
+        "label": "Herr Rau: Mein Marvel-Quartett (scans of the German cards)",
+        "url": "https://www.herr-rau.de/wordpress/2010/08/mein-marvel-quartett.htm"
+      },
+      {
+        "label": "Photograph",
+        "url": "https://firstevermarvel.com/images/cards/1977-top-trumps/red_skull.jpg"
+      }
+    ]
+  },
+  "magneto-1984-ftcc": {
+    "description": "A trading card that reproduces the cover of The X-Men #1 from 1963. Magneto is at the lower left, holding off the X-Men as Cyclops fires at him. The back gives notes on the issue.",
+    "funFacts": [
+      "The same comic was Magneto's first appearance, so the card shows his debut."
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Trader Cracks: 1984 FTCC First Issue Covers checklist",
+        "url": "https://www.tradercracks.com/1984-ftcc-marvel-superheroes-first-issue-covers-trading-cards-checklist"
+      },
+      {
+        "label": "FirstEverMarvel: 1984 FTCC",
+        "url": "https://firstevermarvel.com/sets/ftcc-1984"
+      },
+      {
+        "label": "Photograph",
+        "url": "https://firstevermarvel.com/images/cards/ftcc-1984/5%20-%20magneto.jpg"
+      }
+    ]
+  },
+  "venom-1989-comic-images": {
+    "description": "A trading card from the first Comic Images set of Todd McFarlane's Spider-Man art. It shows Venom's head close up, with white eyes and an open, toothy grin. The number and name are printed in the frame below the picture.",
+    "funFacts": [
+      "The backs of the cards fit together to make two black and white posters."
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "SpiderFan: 1989 Comic Images McFarlane I",
+        "url": "https://spiderfan.org/title/cards/1989_mcfarlane1.html"
+      },
+      {
+        "label": "FirstEverMarvel: 1989 McFarlane",
+        "url": "https://firstevermarvel.com/sets/comic-images-mcfarlane-1989"
+      },
+      {
+        "label": "Photograph",
+        "url": "https://firstevermarvel.com/images/cards/comic-images-mcfarlane-1989/3.jpg"
+      }
+    ]
+  },
+  "spiderman-black-suit-1987-comic-images": {
+    "description": "Spider-Man in the black costume, swinging low over a city street. It is card #66 in the first Comic Images Marvel Universe trading card set, which has 90 cards.",
+    "funFacts": [
+      "Each pack held four cards and one earlier Comic Images Marvel sticker.",
+      "The set has two Spider-Man cards. Sellers describe the other, #58, as the red and blue suit"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "9",
+      "cert": "73763886"
+    },
+    "sources": [
+      {
+        "label": "Trader Cracks: 1987 Comic Images Marvel Universe checklist",
+        "url": "https://www.tradercracks.com/1987-comic-images-marvel-universe-checklist-and-trading-cards-details"
+      },
+      {
+        "label": "FirstEverMarvel: 1987 Comic Images Marvel Universe",
+        "url": "https://firstevermarvel.com/sets/comic-images-universe-1987"
+      },
+      {
+        "label": "Photograph",
+        "url": "https://www.ebay.com/itm/178555961741"
+      }
+    ]
+  },
+  "wolverine-1979-ping-pong": {
+    "description": "Wolverine’s first card is a small strip found in packs of Ping Pong bubble gum in Brazil in 1979. He runs in the yellow and blue costume under his name, spelled ‘Volverine’. The stickers were made to be glued into an album that had a short text on each character.",
+    "funFacts": [
+      "Marvel and DC share the set: Superman, Wonder Woman, Batman and Robin are #33 to #36",
+      "A Brazilian collector’s history says many of the characters had not yet appeared in comics published in Brazil",
+      "Five years passed between his first comic appearance, in The Incredible Hulk #180 (October 1974), and this sticker"
+    ],
+    "estimatedValue": "Not yet priced.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Super Heróis BR — the Ping Pong set, with list and scans (Portuguese)",
+        "url": "https://superheroisbr.blogspot.com/2010/03/41-ping-pong.html"
+      },
+      {
+        "label": "Coleções Ping Pong Ploc — all 36 stickers (Portuguese)",
+        "url": "https://colecoes-ping-pong-ploc.blogspot.com/2016/05/super-herois-ping-pong.html"
+      },
+      {
+        "label": "First Ever Marvel — 1979 Ping Pong",
+        "url": "https://firstevermarvel.com/sets/ping-pong-1979"
+      }
+    ]
+  },
+  "t-1000-1991-impel": {
+    "description": "The T-1000 is the villain of Terminator 2, a machine made of liquid metal that can copy anyone it touches. Robert Patrick plays him in his police uniform disguise, and that is how card #10 of Impel’s 140-card set shows him. Cards #1 to #9 were checked and he is on none of them.",
+    "funFacts": [
+      "The nine cards before him go to the Terminator, the future war and the film’s director, James Cameron",
+      "He carries on to the end of the set’s story: #124 is ‘The T-1000 Meets a Fiery Fate’"
+    ],
+    "estimatedValue": "No sold price for #10 has been checked yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "TCDB — 1991 Impel Terminator 2 checklist",
+        "url": "https://www.tcdb.com/Checklist.cfm/sid/78551/1991-Impel-Terminator-2:-Judgment-Day"
+      },
+      {
+        "label": "TCDB — 1991 Topps Terminator 2 checklist",
+        "url": "https://www.tcdb.com/Checklist.cfm/sid/83838/1991-Topps-Terminator-2-Judgment-Day"
+      },
+      {
+        "label": "eBay — listing 358501784120 (photograph)",
+        "url": "https://www.ebay.com/itm/358501784120"
       }
     ]
   }

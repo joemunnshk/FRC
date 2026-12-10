@@ -53,7 +53,8 @@
         "caption": "Two standard copies side by side, from an Elite Fourum comparison thread. Both carry the Ken Sugimori credit."
       }
     ],
-    "released": "1996-09-10"
+    "released": "1996-09-10",
+    "noteKind": "info"
   },
   {
     "id": "tmnt-1989-topps",
@@ -1642,7 +1643,7 @@
       "media",
       "rookies"
     ],
-    "note": "",
+    "note": "A 1975 Spanish album by Cropan lists him as piece #21. Those pieces are plastic rather than card, so they are not counted here.",
     "psaPop": {
       "cardNo": "—",
       "total": 101,
@@ -1659,7 +1660,26 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
     },
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "cyclops-1980-terrabusi",
+    "noteKind": "info"
+  },
+  {
+    "id": "cyclops-1980-terrabusi",
+    "franchise": "X-Men",
+    "character": "Cyclops",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #72 'Ciclope' (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cyclops-1980-terrabusi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": 8.35,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "id": "superman-1940-gum-inc",
@@ -2856,31 +2876,52 @@
     }
   },
   {
+    "id": "wolverine-1979-ping-pong",
+    "franchise": "Marvel",
+    "character": "Wolverine",
+    "year": 1979,
+    "setInfo": "Ping Pong Super-Heróis gum sticker #27 ‘Volverine’ (Brazil, 1979, 36 stickers), printed © 1979 Marvel Comics Group",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wolverine-1979-ping-pong-27.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
+    "note": "One database lists this as #26, but the number printed on the sticker is 27; #26 is Nova. A larger Brazilian reissue from the 1980s has some different numbers.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "wolverine-1986-comic-images"
+  },
+  {
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
     "id": "wolverine-1986-comic-images",
     "franchise": "Marvel",
     "character": "Wolverine",
-    "year": 1984,
-    "setInfo": "Leaf Marvel Super Heroes Secret Wars sticker #74 ‘Wolverine’",
-    "rawPriceUsd": "$16 – $22",
-    "rawMedian": "$19",
-    "rawSales": 2,
-    "priceBasis": "raw",
-    "image": "wolverine-1984-secret-wars-74.jpg",
-    "note": "Not moved: Wolverine is in the 1980 Spanish Terrabusi Marvel set, four years before this sticker, but only as round disc #38, and round discs are not counted as cards here. Terrabusi's rectangular cards (#49 on) have not shown a Wolverine.",
+    "year": 1980,
+    "setInfo": "Terrabusi Superhéroes #86 ‘Wolverine’ (Argentina, 1980), printed © 1980 Marvel Comics Group",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wolverine-1980-terrabusi-86.jpg",
+    "note": "He is also round disc #38 in the same 1980 set, but round discs are not counted as cards here. This page used to show the 1984 Leaf Secret Wars sticker #74.",
     "extraImages": [
       {
         "file": "wolverine-1980-terrabusi-disc-38.jpg",
-        "caption": "1980 Terrabusi (Spain) disc #38. The back reads Coleccion Superheroes … Terrabusi. Shown for reference; discs are not counted."
+        "caption": "Disc #38 from the same set. Shown for reference; discs are not counted."
+      },
+      {
+        "file": "wolverine-1984-secret-wars-74.jpg",
+        "caption": "The 1984 Leaf Secret Wars sticker #74 this page showed before."
       }
     ],
-    "noteKind": "info",
-    "sticker": true
+    "noteKind": "info"
   },
   {
     "noCardReason": "",
@@ -2998,6 +3039,23 @@
     "note": "Card #1 'The Cyborg Returns' shows the bare metal skeleton and has its own entry, The Terminator. #2 is the first card with Schwarzenegger's face. #34 is captioned 'Terminator'.",
     "extraImages": [],
     "noteKind": "info"
+  },
+  {
+    "id": "t-1000-1991-impel",
+    "franchise": "Terminator",
+    "character": "T-1000",
+    "year": 1991,
+    "setInfo": "Impel Terminator 2: Judgment Day #10 ‘The Unstoppable T-1000’ (140 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "t-1000-1991-impel-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Still unresolved: Topps also made a 44-piece Terminator 2 set in 1991, with the T-1000 at #5. Which set came out first is not known."
   },
   {
     "noCardReason": "",
@@ -3743,7 +3801,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still unresolved: 1967 Philadelphia is earlier than the 1975 Topps sticker this entry used to name, but the set's own checklist is not published anywhere I could find, so the numbers here come from graded labels rather than a list. Several numbers in the 55 could not be checked.",
+    "note": "The published checklist for the 55 stickers names the characters, and #7 is the lowest with the Thing.",
     "psaPop": {
       "cardNo": "7",
       "total": 37,
@@ -3761,7 +3819,26 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
     },
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "the-thing-1975-topps-puzzle",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-thing-1975-topps-puzzle",
+    "franchise": "Fantastic Four",
+    "character": "The Thing",
+    "year": 1975,
+    "setInfo": "Topps Comic Book Heroes puzzle/checklist card, centre, unnumbered (USA, 9 puzzle cards issued with 40 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-thing-1975-topps-puzzle.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the nine cards have no numbers. The Thing's head is also in the tiny corner box on the top left card and his arm is on the middle left card; the centre card is used because he fills it."
   },
   {
     "id": "doctor-doom-1975-topps",
@@ -3785,41 +3862,69 @@
       "rookies"
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "doctor-doom-1975-topps-puzzle"
+  },
+  {
+    "id": "doctor-doom-1975-topps-puzzle",
+    "franchise": "Fantastic Four",
+    "character": "Doctor Doom",
+    "year": 1975,
+    "setInfo": "Topps Comic Book Heroes puzzle/checklist card, bottom centre, unnumbered (USA, 9 puzzle cards issued with 40 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fantastic-four-100-bottom-centre-1975-topps-puzzle.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the nine cards have no numbers. Parts of his cloak and armour run onto the neighbouring cards; the bottom centre card is used because it has his face."
   },
   {
     "id": "human-torch-1967-phila",
     "franchise": "Fantastic Four",
     "character": "Human Torch",
-    "year": 1967,
-    "setInfo": "Philadelphia Gum Marvel Super Hero Stickers #1 'I Must Get That Roof Fixed!' (55 stickers)",
-    "rawPriceUsd": "$155 – $515",
-    "rawMedian": "$285",
-    "rawMedianFromRange": true,
+    "year": 1966,
+    "setInfo": "Donruss Marvel Super Heroes #34 ‘Next time I'll fly the kite!’ (66 cards), shared with Spider-Man",
+    "rawPriceUsd": "$1,500 – $3,350",
+    "rawMedian": "$2,500",
     "priceBasis": "raw",
-    "image": "human-torch-1967-phila.jpg",
+    "image": "spiderman-1966-donruss-psa.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "",
+    "note": "Moved from the 1967 Philadelphia Gum sticker #1. The man in the web is not named on the card: he is identified by his face and the light blue Fantastic Four uniform. This is the same card as Spider-Man’s first, and the 1967 sticker is the first to show the Human Torch on his own and in flame.",
     "psaPop": {
-      "cardNo": "1",
-      "total": 23,
+      "cardNo": "34",
+      "total": 511,
       "byGrade": {
-        "2": 1,
-        "3": 3,
-        "4": 9,
-        "5": 4,
-        "6": 2,
-        "7": 3
+        "1": 20,
+        "2": 51,
+        "3": 71,
+        "4": 115,
+        "5": 100,
+        "6": 75,
+        "7": 33,
+        "8": 34,
+        "9": 10,
+        "10": 2
       },
       "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
+      "source": "https://www.psacard.com/pop/non-sport-cards/1966/marvel-super-heroes/41488"
     },
-    "sticker": true
+    "rawSales": 25,
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "human-torch-1967-phila.jpg",
+        "caption": "The 1967 Philadelphia Gum sticker #1 this page showed before, his first on his own."
+      }
+    ]
   },
   {
     "id": "hawkeye-1975-topps",
@@ -3839,7 +3944,25 @@
       "rookies"
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "hawkeye-1977-fx-schmid"
+  },
+  {
+    "id": "hawkeye-1977-fx-schmid",
+    "franchise": "Marvel",
+    "character": "Hawkeye",
+    "year": 1977,
+    "setInfo": "FX Schmid Monster und Superhelden Trumpf-Quartett No. 62522, 7A (West Germany, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hawkeye-1977-quartet.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977."
   },
   {
     "id": "sub-mariner-1967-phila",
@@ -3872,7 +3995,25 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
     },
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "sub-mariner-1977-jotastar"
+  },
+  {
+    "id": "sub-mariner-1977-jotastar",
+    "franchise": "Marvel",
+    "character": "Namor the Sub-Mariner",
+    "year": 1977,
+    "setInfo": "Jotastar Super Heroes card game ‘The Sub-Mariner’, unnumbered (UK, 40 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sub-mariner-1977-top-trumps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: one of the nine puzzle cards in the 1975 Topps Comic Book Heroes packs shows the back of his head at its edge. He is cut off and not named, so it is not counted here. The 1977 date comes from collectors; no exact release date was found."
   },
   {
     "id": "godzilla-1950s-menko",
@@ -3911,7 +4052,25 @@
       "rookies"
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "falcon-1977-fx-schmid"
+  },
+  {
+    "id": "falcon-1977-fx-schmid",
+    "franchise": "Marvel",
+    "character": "The Falcon",
+    "year": 1977,
+    "setInfo": "FX Schmid Monster und Superhelden Trumpf-Quartett No. 62522, 8C (West Germany, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "falcon-1977-quartet.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977."
   },
   {
     "id": "mr-fantastic-1967-phila",
@@ -3943,7 +4102,25 @@
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
     },
     "noteKind": "info",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "mr-fantastic-1975-topps-puzzle"
+  },
+  {
+    "id": "mr-fantastic-1975-topps-puzzle",
+    "franchise": "Fantastic Four",
+    "character": "Mr. Fantastic",
+    "year": 1975,
+    "setInfo": "Topps Comic Book Heroes puzzle/checklist card, bottom centre, unnumbered (USA, 9 puzzle cards issued with 40 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fantastic-four-100-bottom-centre-1975-topps-puzzle.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the nine cards have no numbers. His head is also in the tiny corner box on the middle left card; the bottom centre card is used because he is in its main artwork."
   },
   {
     "id": "sailor-moon-1992-carddass",
@@ -4408,7 +4585,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "#24 is labelled DR. STRANGE on the front. The full 55-sticker checklist is published on the Trading Card Database, but it gives captions only, not characters. Scans of #1 to #10 (except #3), #12, #14 and #17 show other heroes and #13 is Thor; #3, #11, #15, #16 and #18 to #23 have not been seen, so a lower Strange is unlikely but not ruled out.",
+    "note": "The published checklist for the 55 stickers names the characters, and #24 is the lowest with Doctor Strange.",
     "psaPop": {
       "cardNo": "24",
       "total": 33,
@@ -4423,7 +4600,26 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
     },
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "doctor-strange-1977-jotastar",
+    "noteKind": "info"
+  },
+  {
+    "id": "doctor-strange-1977-jotastar",
+    "franchise": "Marvel",
+    "character": "Doctor Strange",
+    "year": 1977,
+    "setInfo": "Jotastar Super Heroes card game ‘Doctor Strange’, unnumbered (UK, 40 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "doctor-strange-1977-jotastar.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards."
   },
   {
     "id": "loki-1966-donruss",
@@ -4489,7 +4685,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "This set carries no card numbers at all, so there is no lower-numbered sticker to rule out — the caption is the only identifier.",
+    "note": "This set carries no card numbers at all, so there is no lower-numbered sticker to rule out — the caption is the only identifier. A 1975 Spanish album by Cropan lists him as piece #75. Those pieces are plastic rather than card, so they are not counted here.",
     "psaPop": {
       "cardNo": "—",
       "total": 118,
@@ -4507,7 +4703,25 @@
       "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
     },
     "noteKind": "info",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "punisher-1987-comic-images"
+  },
+  {
+    "id": "punisher-1987-comic-images",
+    "franchise": "Marvel",
+    "character": "The Punisher",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe Series 1 #68 'Punisher' (USA, 90 cards), PSA 9",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "punisher-1987-comic-images-68.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the fronts of some lower-numbered cards in this set have not been seen."
   },
   {
     "id": "magneto-1984-leaf",
@@ -4526,8 +4740,26 @@
     "rawSales": 20,
     "priceBasis": "raw",
     "image": "magneto-1984-leaf.jpg",
-    "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. Still unresolved: the 1980 Marvel Super Heroes sticker set from Venezuela was printed under licence from Marvel via Agencia Reyauca, so it qualifies. Its first 100 stickers do not include Magneto; the rest of its checklist could not be seen. If he is in it, that sticker is his first card.",
-    "sticker": true
+    "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. Still unresolved: the 1980 Marvel Super Heroes sticker set from Venezuela was printed under licence from Marvel via Agencia Reyauca, so it qualifies. Its first 100 stickers do not include Magneto; the rest of its checklist could not be seen. If he is in it, that sticker is his first card. A 1975 Spanish album by Cropan lists him as piece #24. Those pieces are plastic rather than card, so they are not counted here.",
+    "sticker": true,
+    "cardInstead": "magneto-1984-ftcc"
+  },
+  {
+    "id": "magneto-1984-ftcc",
+    "franchise": "X-Men",
+    "character": "Magneto",
+    "year": 1984,
+    "setInfo": "FTCC Marvel Superheroes First Issue Covers #5 'The X-Men' (USA, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "magneto-1984-ftcc.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: whether this card or the Leaf Secret Wars sticker came out first in 1984."
   },
   {
     "id": "storm-1984-leaf",
@@ -4540,11 +4772,11 @@
     "franchise": "X-Men",
     "character": "Storm",
     "year": 1980,
-    "setInfo": "Terrabusi Marvel Comics Superheroes #56 ‘Tormenta’ (Spain, 1980), printed © 1980 Marvel Comics Group",
+    "setInfo": "Terrabusi Marvel Comics Superheroes #56 ‘Tormenta’ (Argentina, 1980), printed © 1980 Marvel Comics Group",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "storm-1980-terrabusi-56.jpg",
-    "note": "Moved from the 1984 Leaf Secret Wars sticker #71 to this 1980 Spanish card, four years earlier. Terrabusi's set mixes round discs (about #1–48) with small rectangular cards (#49 on). Storm is in both: disc #8 and card #56. The card is used here because it is card-shaped; no scan of the disc has been found. Still unresolved: a 1980 Venezuelan Marvel sticker set (Agencia Reyauca) is from the same year, and about seventy of its numbers could not be checked for Storm.",
+    "note": "Moved from the 1984 Leaf Secret Wars sticker #71 to this 1980 Argentine card, four years earlier. Terrabusi's set mixes round discs (about #1–48) with small rectangular cards (#49 on). Storm is in both: disc #8 and card #56. The card is used here because it is card-shaped; no scan of the disc has been found. Still unresolved: a 1980 Venezuelan Marvel sticker set (Agencia Reyauca) is from the same year, and about seventy of its numbers could not be checked for Storm.",
     "extraImages": [
       {
         "file": "storm-1984-leaf.jpg",
@@ -4567,8 +4799,26 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
-    "note": "The 1976 stickers are unnumbered, so the sticker is named by character. The 1966 Donruss Marvel Super Heroes set has not been re-checked for him.",
-    "sticker": true
+    "note": "The 1976 stickers are unnumbered, so the sticker is named by character. The 1966 Donruss Marvel Super Heroes set has not been re-checked for him. A 1975 Spanish album by Cropan lists him as piece #76. Those pieces are plastic rather than card, so they are not counted here.",
+    "sticker": true,
+    "cardInstead": "silver-surfer-1977-jotastar"
+  },
+  {
+    "id": "silver-surfer-1977-jotastar",
+    "franchise": "Marvel",
+    "character": "Silver Surfer",
+    "year": 1977,
+    "setInfo": "Jotastar Super Heroes card game 'The Silver Surfer' (UK, 40 cards, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "silver-surfer-1977-top-trumps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "id": "professor-x-1987-ci",
@@ -4580,13 +4830,12 @@
     "revenueBillions": null,
     "franchise": "X-Men",
     "character": "Professor X",
-    "year": 1984,
-    "setInfo": "Leaf Marvel Super Heroes Secret Wars stickers #63, Professor X (top half; #64 is the bottom half)",
+    "year": 1982,
+    "setInfo": "Colin Penn Promotions The Superheroes Swop Sensation 'Professor Xavier' (South Africa, 70 cards, unnumbered)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "note": "The front of #63 has not been seen here. The checklist splits Professor X across #63 (top) and #64 (bottom), so #63 is taken as the first.",
-    "sticker": true
+    "image": "professor-x-1982-swop-sensation.jpg",
+    "note": "Moved from the 1984 Leaf Secret Wars sticker #63. Still unresolved: these are printed on card with text on the back, but they were made to go in an album, and one database calls them stickers. The copy shown is mounted in an album. A 1975 Spanish album by Cropan lists him as piece #17. Those pieces are plastic rather than card, so they are not counted here."
   },
   {
     "id": "nick-fury-1987-ci",
@@ -4603,8 +4852,27 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
-    "note": "",
-    "sticker": true
+    "note": "A 1975 Spanish album by Cropan lists him as piece #62. Those pieces are plastic rather than card, so they are not counted here.",
+    "sticker": true,
+    "cardInstead": "nick-fury-1980-terrabusi",
+    "noteKind": "info"
+  },
+  {
+    "id": "nick-fury-1980-terrabusi",
+    "franchise": "Marvel",
+    "character": "Nick Fury",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #62 'Nickfuria' (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nick-fury-1980-terrabusi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "id": "black-panther-1987-ci",
@@ -4616,13 +4884,12 @@
     "revenueBillions": null,
     "franchise": "Marvel",
     "character": "Black Panther",
-    "year": 1980,
-    "setInfo": "Agencia Reyauca Marvel Super Heroes sticker #34 'Black Panther' (Venezuela, 1980)",
+    "year": 1977,
+    "setInfo": "Jotastar Super Heroes card game ‘The Black Panther’, unnumbered (UK, 40 cards), PSA 5",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "note": "No photograph of the 1980 Reyauca sticker has been obtained yet. This entry used to name the 1987 Comic Images Marvel Universe card #87.",
-    "sticker": true
+    "image": "black-panther-1977-top-trumps-psa.jpg",
+    "note": "Moved from a 1980 Venezuelan sticker, Agencia Reyauca #34. Still unresolved: F.X. Schmid's German quartet, also copyright 1977, has him on card 4C, 'Der Schwarze Panther'. Which game came out first in 1977 is not known. A 1975 Spanish album by Cropan lists him as piece #56. Those pieces are plastic rather than card, so they are not counted here."
   },
   {
     "mediaRank": null,
@@ -4652,7 +4919,25 @@
       }
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "ghost-rider-1977-fx-schmid"
+  },
+  {
+    "id": "ghost-rider-1977-fx-schmid",
+    "franchise": "Marvel",
+    "character": "Ghost Rider",
+    "year": 1977,
+    "setInfo": "FX Schmid Monster und Superhelden Trumpf-Quartett No. 62522, 5A ‘Geist-Reiter’ (West Germany, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ghost-rider-1977-fx-schmid.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: he is also in the 1977 British Jotastar Super Heroes game, and which came out first is not known."
   },
   {
     "mediaRank": null,
@@ -4682,7 +4967,25 @@
       }
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "black-widow-1977-fx-schmid"
+  },
+  {
+    "id": "black-widow-1977-fx-schmid",
+    "franchise": "Marvel",
+    "character": "Black Widow",
+    "year": 1977,
+    "setInfo": "FX Schmid Monster und Superhelden Trumpf-Quartett No. 62522, 6C ‘Die Schwarze Witwe’ (West Germany, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "black-widow-1977-fx-schmid.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "mediaRank": null,
@@ -4708,7 +5011,25 @@
       }
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "doctor-octopus-1977-jotastar"
+  },
+  {
+    "id": "doctor-octopus-1977-jotastar",
+    "franchise": "Marvel",
+    "character": "Doctor Octopus",
+    "year": 1977,
+    "setInfo": "Jotastar Super Heroes card game ‘Doctor Octopus’, unnumbered (UK, 40 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "doctor-octopus-1977-jotastar.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards."
   },
   {
     "mediaRank": null,
@@ -4728,7 +5049,25 @@
     "priceBasis": "raw",
     "image": "luke-cage-1975-topps.jpg",
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "luke-cage-1980-terrabusi"
+  },
+  {
+    "id": "luke-cage-1980-terrabusi",
+    "franchise": "Marvel",
+    "character": "Luke Cage",
+    "year": 1980,
+    "setInfo": "Cromolandia/Terrabusi Colección Superhéroes #60 ‘Power Man’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "power-man-1980-terrabusi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
   },
   {
     "mediaRank": null,
@@ -4754,7 +5093,25 @@
       }
     ],
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "iron-fist-1980-terrabusi"
+  },
+  {
+    "id": "iron-fist-1980-terrabusi",
+    "franchise": "Marvel",
+    "character": "Iron Fist",
+    "year": 1980,
+    "setInfo": "Cromolandia/Terrabusi Colección Superhéroes #64 ‘Puño de Hierro’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "iron-fist-1980-terrabusi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
   },
   {
     "mediaRank": null,
@@ -4774,7 +5131,25 @@
     "priceBasis": "raw",
     "image": "shang-chi-1975-topps.jpg",
     "note": "",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "shang-chi-1980-terrabusi"
+  },
+  {
+    "id": "shang-chi-1980-terrabusi",
+    "franchise": "Marvel",
+    "character": "Shang-Chi",
+    "year": 1980,
+    "setInfo": "Cromolandia/Terrabusi Colección Superhéroes #61 ‘Kung Fu’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shang-chi-1980-terrabusi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
   },
   {
     "mediaRank": null,
@@ -4968,7 +5343,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "iceman-1976-topps.jpg",
-    "note": "",
+    "note": "A 1975 Spanish album by Cropan lists him as piece #19. Those pieces are plastic rather than card, so they are not counted here.",
     "psaPop": {
       "cardNo": "—",
       "total": 117,
@@ -4985,7 +5360,26 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
     },
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "iceman-1977-fx-schmid",
+    "noteKind": "info"
+  },
+  {
+    "id": "iceman-1977-fx-schmid",
+    "franchise": "X-Men",
+    "character": "Iceman",
+    "year": 1977,
+    "setInfo": "F.X. Schmid Monster und Superhelden quartet No. 62522 card 7C (Germany, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the German 7C has not been seen. Its place and picture are taken from the Davbar edition, whose cards match the German ones that have been seen."
   },
   {
     "mediaRank": null,
@@ -5017,7 +5411,25 @@
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
     },
     "noteKind": "info",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "invisible-girl-1975-topps-puzzle"
+  },
+  {
+    "id": "invisible-girl-1975-topps-puzzle",
+    "franchise": "Fantastic Four",
+    "character": "Invisible Girl",
+    "year": 1975,
+    "setInfo": "Topps Comic Book Heroes puzzle/checklist card, bottom centre, unnumbered (USA, 9 puzzle cards issued with 40 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fantastic-four-100-bottom-centre-1975-topps-puzzle.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: the nine cards have no numbers. Her head is also in the tiny corner box on the middle left card; the bottom centre card is used because she is in its main artwork."
   },
   {
     "mediaRank": null,
@@ -5059,7 +5471,25 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
     },
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "red-skull-1977-jotastar"
+  },
+  {
+    "id": "red-skull-1977-jotastar",
+    "franchise": "Marvel",
+    "character": "Red Skull",
+    "year": 1977,
+    "setInfo": "Jotastar Super Heroes card game 'The Red Skull' (UK, 40 cards, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "red-skull-1977-jotastar.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Still unresolved: F.X. Schmid's German quartet, also copyright 1977, has him on card 3B. Which game came out first in 1977 is not known."
   },
   {
     "mediaRank": null,
@@ -6834,7 +7264,25 @@
     ],
     "note": "Venom had taken proper form only months earlier, in Amazing Spider-Man #300, so Comic Images put him at the very end of its fifty-sticker set. He is on no lower sticker.",
     "noteKind": "info",
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "venom-1989-comic-images"
+  },
+  {
+    "id": "venom-1989-comic-images",
+    "franchise": "Venom",
+    "character": "Venom",
+    "year": 1989,
+    "setInfo": "Comic Images Todd McFarlane Spider-Man #3 'Venom' (USA, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "venom-1989-comic-images.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "id": "goofy-1938-castell",
@@ -7148,7 +7596,25 @@
     "rawPriceUsd": "$50 – $100",
     "rawMedian": "$90",
     "rawSales": 15,
-    "sticker": true
+    "sticker": true,
+    "cardInstead": "spiderman-black-suit-1987-comic-images"
+  },
+  {
+    "id": "spiderman-black-suit-1987-comic-images",
+    "franchise": "Spider-Man",
+    "character": "Spider-Man (black suit)",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe Series 1 #66 'Spider-Man' (USA, 90 cards), PSA 9",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "spiderman-black-suit-1987-66.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
   },
   {
     "noCardReason": "",
