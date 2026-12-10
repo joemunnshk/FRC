@@ -49,9 +49,9 @@ const SLIDES = [
     set: 'Amada Donkey Kong menko. Japan.',
   },
   {
-    id: 'pikachu-1996-club',
-    story: 'A sticker, packed with candy in a toy Game Boy that cost 100 yen, five months before the card game.',
-    set: 'Bandai Pokémon Club, Part 1. Japan.',
+    id: 'yugioh-bandai-1998',
+    story: 'Bandai made the first Yu-Gi-Oh! cards, not Konami. This set came out in 1998, the year before the game everyone knows.',
+    set: 'Bandai Yu-Gi-Oh! 1st Generation, #9. Japan.',
   },
 ] as const
 

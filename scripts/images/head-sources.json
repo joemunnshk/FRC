@@ -1589,5 +1589,20 @@
   "source": "supplied",
   "page": "https://yugioh.fandom.com/wiki/Dark_Magician",
   "image": "https://static.wikia.nocookie.net/yugioh/images/9/98/DarkMagician-LOB-EN-UR-UE.png/revision/latest"
+ },
+ "luffy-1998-shonen-jump": {
+  "source": "wikipedia",
+  "article": "Monkey D. Luffy",
+  "file": "Monkey_D_Luffy.png"
+ },
+ "zoro-1998-shonen-jump": {
+  "source": "wikipedia",
+  "article": "Roronoa Zoro",
+  "file": "Roronoa_Zoro.jpg"
+ },
+ "nami-1998-shonen-jump": {
+  "source": "wikipedia",
+  "article": "Nami (One Piece)",
+  "file": "Nami_(One_Piece_Odyssey).jpg"
  }
 }

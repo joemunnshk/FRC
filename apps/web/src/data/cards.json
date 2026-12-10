@@ -862,18 +862,25 @@
     "franchise": "Candy Crush",
     "character": "Candy Crush Saga (game)",
     "year": 2016,
-    "setInfo": "Winning Moves Top Trumps “Candy Crush Soda Saga” (2016), EAN 5036905026925 — a card per character; Top Trumps packs carry no printed card numbers",
+    "setInfo": "Winning Moves Top Trumps “Candy Crush” (2016), Tiffi, unnumbered, EAN 5036905026925",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy of the deck has been obtained.",
+    "image": "candy-crush-2016-tiffi.jpg",
+    "noCardReason": "",
     "mediaRank": 18,
     "revenueBillions": 20,
     "categories": [
       "media"
     ],
-    "note": "Listings that call this deck 'Top Trumps Candy Crush' carry the same barcode, EAN 5036905026925, as those calling it 'Candy Crush Soda Saga', so they are one product under two names; no separate plain Candy Crush pack has been found. The full character list of the deck has not been found.",
-    "oddball": true
+    "note": "Some shops call this deck ‘Candy Crush Soda Saga’. The pack says ‘Candy Crush’, and both names carry the same barcode. Picture: a shop’s product image.",
+    "oddball": true,
+    "extraImages": [
+      {
+        "file": "candy-crush-2016-mr-toffee.jpg",
+        "caption": "Mr. Toffee, from the same deck."
+      }
+    ],
+    "noteKind": "info"
   },
   {
     "id": "bugs-bunny-1964-primrose",
@@ -1540,14 +1547,14 @@
     "setInfo": "Rockstar Games “Grand Theft Auto III” promotional playing cards (2001) — a full deck carrying the game’s characters, given to press and to people who pre-ordered; a playing deck, so no card numbers",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy of the deck has been obtained.",
+    "image": "gta-2001-playing-cards-box.jpg",
+    "noCardReason": "",
     "mediaRank": 38,
     "revenueBillions": 10,
     "categories": [
       "media"
     ],
-    "note": "Which characters are in the deck, and on which cards, is not known. Listings show the box and the shrink wrap rather than the faces. The December 2026 Panini set will be the first numbered GTA trading cards, and when it ships it belongs in this collection beside this deck, not instead of it.",
+    "note": "The picture is the box. No photograph of the cards themselves has been found, so which characters are on which cards is not known.",
     "oddball": true
   },
   {
@@ -1649,10 +1656,10 @@
     "franchise": "Thomas & Friends",
     "character": "Thomas the Tank Engine",
     "year": 1992,
-    "setInfo": "Banpresto Thomas the Tank Engine cards (Japan, 1992), illustrated by Owen Bell — card number unestablished",
+    "setInfo": "Banpresto Thomas the Tank Engine cards #1 トーマス ‘Thomas’ (Japan, 1992), illustrated by Owen Bell",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "thomas-1992-banpresto.jpg",
     "noCardReason": "",
     "mediaRank": 44,
     "revenueBillions": 9.12,
@@ -1660,7 +1667,7 @@
       "media",
       "rookies"
     ],
-    "note": "The 1992 Banpresto set is documented on the Thomas wiki's Banpresto gallery as '1992 cards illustrated by Owen Bell', and Thomas is among the cards shown there. His card number is not established. The photograph here shows a different product, seven photographic prism cards printed © Britt Allcroft (Thomas) Limited 1992, none of them Thomas and none marked as Banpresto."
+    "note": "At least two other Banpresto Thomas sets are also marked 1992. Which of them came out first is not known."
   },
   {
     "id": "fortnite-2019-panini",
@@ -2382,17 +2389,23 @@
     "franchise": "Super Mario",
     "character": "Waluigi",
     "year": 2003,
-    "setInfo": "Nintendo “Mario Party-e” base set #27 ‘Super Waluigi’ (February 2003, United States) — an e-Reader card, catalogue 49637A 06-A027; 30 unique cards in a 64-card deck",
+    "setInfo": "Nintendo “Mario Party-e” #26 ‘Waluigi’ (United States, February 2003), an e-Reader card, catalogue 49636A 06-A026",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy has been obtained.",
+    "image": "waluigi-2003-mario-party-e-26.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "A Japanese card from between his debut in Mario Tennis in 2000 and this one may exist. Nothing from those three years could be found, and the entries this collection used to carry for him were a 2017 amiibo card and a 2022 Panini sticker — both fourteen years and more too late."
+    "note": "A Japanese card from between his debut in Mario Tennis in 2000 and this one may exist. None has been found.",
+    "extraImages": [
+      {
+        "file": "waluigi-2003-mario-party-e-27.jpg",
+        "caption": "No. 27, ‘Super Waluigi’, the next card in the deck."
+      }
+    ]
   },
   {
     "noCardReason": "",
@@ -4512,7 +4525,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "noCardReason": "",
     "franchise": "One Piece",
@@ -4555,7 +4568,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "noCardReason": "",
     "franchise": "One Piece",
@@ -4590,7 +4603,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "noCardReason": "",
     "franchise": "One Piece",
@@ -5932,14 +5945,14 @@
     "revenueBillions": null,
     "franchise": "The Legend of Korra",
     "character": "Korra",
-    "year": 2016,
-    "setInfo": "The Legend of Korra FYE-exclusive collector's tin, Complete Series, with lobby cards (Nickelodeon home video)",
+    "year": 2017,
+    "setInfo": "The Legend of Korra FYE-exclusive collector’s tin, lobby card, © 2017 Viacom (USA), unnumbered",
     "rawPriceUsd": "$60",
     "rawMedian": "$60",
     "rawSales": 1,
     "priceBasis": "raw",
-    "image": "",
-    "note": "The year is provisional. The tin's own date is not established; 2016 is when the Complete Series came out on Blu-ray (13 December 2016). The lobby cards' numbering and printer have not been read off a card. The price rests on one sold listing (eBay, 15 September 2026).",
+    "image": "korra-2017-fye-lobby-card.jpg",
+    "note": "The card prints © 2017, so it is dated to that year. The day the tin went on sale is not known. The price rests on one sold listing.",
     "oddball": true
   },
   {
@@ -5953,11 +5966,11 @@
     "franchise": "Avatar: Seven Havens",
     "character": "Pavi",
     "year": 2026,
-    "setInfo": "NYCC 2026 promo foil card set, Pavi & Geet (Nickelodeon / Paramount)",
+    "setInfo": "Paramount+ ‘Avatar Legends’ foil card, Pavi, New York Comic Con 2026 giveaway, unnumbered",
     "rawPriceUsd": "$75",
     "priceBasis": "raw",
-    "image": "",
-    "note": "Card number, printer and copyright line. One copy sold on eBay for $74.99 (listing 407297251000); a card lot including it sold for $89.99 on 13 November 2026 (840121168765). The price needs more sales behind it.",
+    "image": "pavi-2026-nycc.jpg",
+    "note": "Pavi also rides on the Geet card from the same giveaway. The price rests on one sale of the pair ($74.99).",
     "oddball": true
   },
   {
@@ -6603,17 +6616,17 @@
     "franchise": "Uncharted",
     "character": "Nathan Drake",
     "year": 2012,
-    "setInfo": "Bandai Uncharted: The Board Game (June 2012), Nathan Drake character card; its number, if it has one, is not established",
+    "setInfo": "Bandai Uncharted: The Board Game (June 2012), Nathan Drake character card, no number on the effects side",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "nathan-drake-2012-bandai.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Still open: whether Drake's first card is the board game's own character card or the 'Nathan Drake & Victor Sullivan' pre-order promo of the same year, and what either is numbered. No photograph of the character card has been found yet.",
+    "note": "A ‘Nathan Drake & Victor Sullivan’ promo pair was given to people who pre-ordered the same game. Its date within 2012 is not known, so it could be earlier.",
     "oddball": true,
     "ordinaryInstead": "nathan-drake-2025-secret-lair"
   },
@@ -6622,17 +6635,17 @@
     "franchise": "Uncharted",
     "character": "Chloe Frazer",
     "year": 2012,
-    "setInfo": "Bandai “Uncharted: The Board Game” (8 June 2012) — character card, one of the hand dealt at the start of play; the game holds 190 cards in all and no character card carries a printed number",
+    "setInfo": "Bandai Uncharted: The Board Game (8 June 2012), Chloe Frazer character card, no number on the effects side",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy of the game has been obtained.",
+    "image": "chloe-2012-bandai.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The full character list. The Uncharted Wiki names Nathan Drake, Chloe Frazer and Zoran Lazarevic as examples of the character cards, which is what puts her here, but no reachable source prints the complete list or shows the card. A photograph of the character cards from one box would settle both this entry and Victor Sullivan’s.",
+    "note": "",
     "oddball": true,
     "ordinaryInstead": "chloe-frazer-2025-secret-lair"
   },
@@ -6641,17 +6654,17 @@
     "franchise": "Uncharted",
     "character": "Victor Sullivan",
     "year": 2012,
-    "setInfo": "Bandai “Uncharted: The Board Game” (June 2012) — Victor Sullivan character card, one of eight numbered CH-001 to CH-008; his number not yet confirmed",
+    "setInfo": "Bandai Uncharted: The Board Game (8 June 2012), Victor Sullivan character card, no number on the effects side",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no picture of the card has been found.",
+    "image": "sully-2012-bandai.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The game's rulebook names Victor Sullivan among the character cards in the retail box, so that card, not the pre-order promo, is taken as his first. His exact number within CH-001 to CH-008 has not been confirmed. A second Sullivan card went out as a pre-order bonus with a Nathan Drake card; its date within 2012 is not known.",
+    "note": "A second Sullivan card went out as a pre-order bonus with a Nathan Drake card. Its date within 2012 is not known, so it could be earlier.",
     "oddball": true
   },
   {
@@ -7218,17 +7231,24 @@
     "franchise": "Studio Ghibli",
     "character": "Totoro",
     "year": 1988,
-    "setInfo": "No card identified — Studio Ghibli licensed telephone cards from 1988, and not one of the surviving Totoro cards can be dated",
+    "setInfo": "Animage ‘My Neighbour Totoro: Mei’s Picture Diary’ playing cards, 4 of spades (Japan), free with the January 1988 issue",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "This entry is now in doubt, and the doubt is the collection’s own doing. It used to rest on the rule that telephone cards are not trading cards; that rule has gone, and Ghibli did licence telephone cards. Tokuma Shoten’s 1988–1995 merchandise catalogue lists them, and unused Totoro cards credited to 二馬力 and 徳間書店 are sold in Japan today. Not one of them could be dated: the dealers give no year, the cards carry no printed date, and Ghibli’s own chronology records no card of any kind. So no card is named here yet, and the entry stays provisional. It is a dating problem now, not an absence. What remains true is that no Totoro TRADING card exists: the anime card checklists that carry Akira, Ghost in the Shell, Sailor Moon and Ranma ½ have no Ghibli entry at all, and the Chinese “Ghibli CCG” boosters dated 2023–24 name no licensor and are not official.",
+    "image": "totoro-1988-animage-4-spades.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "The sheet in the case is dated 10 January 1988, three months before the film opened. No earlier card has been found, but Totoro telephone cards from the period are undated, so one could be older. The ace of spades shows part of Totoro at a window.",
+    "extraImages": [
+      {
+        "file": "totoro-1988-animage-ace-spades.jpg",
+        "caption": "The ace of spades, with Totoro looking in at the window."
+      }
+    ],
+    "oddball": true
   },
   {
     "id": "jjk-2021-gojo",
@@ -7340,14 +7360,14 @@
     "setInfo": "Whitman “Paddington” card game (UK, made in Hong Kong) — 36 cards, nine photographs of four, carrying no printed numbers",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy of the game has been obtained.",
+    "image": "paddington-1976-whitman.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The year is unresolved, and 1976 is the earliest one the card itself allows rather than a date read off a box. The World of Playing Cards, which catalogues the game, dates it 1974. That cannot be right: the cards are photographs of the FilmFair stop-motion puppet and the box carries the BBC tv logo, and the puppet was not on television until the series began on 5 January 1976, with production completed the year before. The box and rules print no date, and the other games in Whitman's same Hong Kong-made series that do carry one are all from 1978. So the game is 1975 at the absolute earliest and 1976 on the broadcast. A dated box or a catalogue entry would settle it.",
+    "note": "The box prints © 1974 for Paddington and Company and FilmFair, and mentions the BBC television series. That is the copyright date, and the series did not start until 5 January 1976. The World of Playing Cards dates the game to 1974. The nine designs carry no numbers, so none of them is first.",
     "oddball": true
   },
   {
@@ -7418,17 +7438,23 @@
     "franchise": "Popeye",
     "character": "Popeye",
     "year": 1933,
-    "setInfo": "1933 Orbit Gum \"Popeye Comics\" #2 'Popeye Comic and How to Draw', issued with Tattoo Gum",
+    "setInfo": "1933 Orbit Gum \"Popeye Comics\" #1 ‘Popeye Comic and Compass Points’, issued with Tattoo Gum",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "popeye-1933-orbit-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "#1 'Popeye Comic and Compass Points' is the only lower number, and no photograph of its front could be found, so whether it shows Popeye is unchecked. The checklist records no characters for it, but that proves nothing: it records none for #8 'Sailor Knots' either, and #8 shows Popeye and Olive Oyl."
+    "note": "",
+    "extraImages": [
+      {
+        "file": "popeye-1933-orbit-2.jpg",
+        "caption": "No. 2, ‘How to Draw’, with Wimpy, Olive Oyl and Popeye."
+      }
+    ]
   },
   {
     "id": "woody-1953-carnation",
@@ -9448,18 +9474,25 @@
     "franchise": "Digimon",
     "character": "Agumon",
     "year": 1998,
-    "setInfo": "Bandai Carddass Digital Monster Part 1 #4 (Japan, gachapon) — 96 cards, 100 yen for a pack of four; no copy obtained",
+    "setInfo": "Bandai Carddass Digital Monster Part 1 #4 (Japan, gachapon) — 96 cards, 100 yen for a pack of four",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph because no copy has been obtained.",
+    "image": "agumon-1998-carddass-4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Not the first Digimon card: Bandai’s not-for-sale No.00 premium card was given away ahead of this set to advertise it, and is indexed separately. This is the first card of Part 1 proper to show Agumon. The year is deduced — Wikimon dates Part 1 to 1997, but its own set table says Part 1 covers the Digital Monster Ver. 1–5 pets and the Pendulum Nature Spirits, and those shipped in August and October 1998. No photograph of card #4 has been obtained.",
-    "noteKind": "info"
+    "note": "Card 1 is a crowd scene with Agumon somewhere in it. Card 4 is the first one that is about him, so it is the entry here. Bandai’s not-for-sale No.00 card was given away before this set to advertise it. The year is worked out: Wikimon dates Part 1 to 1997, but the set includes pets released in August and October 1998, and the cards print BANDAI 1998.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "digimon-1998-carddass-1.jpg",
+        "caption": "Card 1, a crowd of Digimon with Agumon among them."
+      }
+    ],
+    "oddball": true
   },
   {
     "id": "digimon-1998-carddass-no00",
@@ -35031,5 +35064,68 @@
       "ordinary-only"
     ],
     "note": "One guide says some countries had the set in 2020. A German shop gives spring 2021."
+  },
+  {
+    "id": "luffy-1998-shonen-jump",
+    "franchise": "One Piece",
+    "character": "Monkey D. Luffy",
+    "year": 1998,
+    "setInfo": "Shueisha Weekly Shonen Jump 1998 No. 6, official One Piece character card 〝海賊志願〟ルフィ (‘Aspiring Pirate’ Luffy), cut-out, unnumbered (Japan, 5 January 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "luffy-1998-shonen-jump.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "These were printed on a magazine page. The sheet tells readers to cut the cards out and paste them onto thick card, so a loose copy may be trimmed or backed. Bandai’s Carddass of November 1999 is the first One Piece card sold as a card.",
+    "noteKind": "info",
+    "released": "1998-01-05",
+    "oddball": true,
+    "ordinaryInstead": "luffy-1999-carddass"
+  },
+  {
+    "id": "zoro-1998-shonen-jump",
+    "franchise": "One Piece",
+    "character": "Roronoa Zoro",
+    "year": 1998,
+    "setInfo": "Shueisha Weekly Shonen Jump 1998 No. 6, official One Piece character card 〝海賊狩り〟のゾロ (‘Pirate Hunter’ Zoro), cut-out, unnumbered (Japan, 5 January 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zoro-1998-shonen-jump.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "These were printed on a magazine page. The sheet tells readers to cut the cards out and paste them onto thick card, so a loose copy may be trimmed or backed. Bandai’s Carddass of November 1999 is the first One Piece card sold as a card.",
+    "noteKind": "info",
+    "released": "1998-01-05",
+    "oddball": true,
+    "ordinaryInstead": "zoro-1999-carddass"
+  },
+  {
+    "id": "nami-1998-shonen-jump",
+    "franchise": "One Piece",
+    "character": "Nami",
+    "year": 1998,
+    "setInfo": "Shueisha Weekly Shonen Jump 1998 No. 6, official One Piece character card 〝海賊専門泥棒〟ナミ (‘Thief Who Robs Pirates’ Nami), cut-out, unnumbered (Japan, 5 January 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nami-1998-shonen-jump.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "These were printed on a magazine page. The sheet tells readers to cut the cards out and paste them onto thick card, so a loose copy may be trimmed or backed. Bandai’s Carddass of November 1999 is the first One Piece card sold as a card.",
+    "noteKind": "info",
+    "released": "1998-01-05",
+    "oddball": true,
+    "ordinaryInstead": "nami-1999-carddass"
   }
 ]
