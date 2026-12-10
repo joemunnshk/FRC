@@ -12,6 +12,7 @@ import {
   EBAY_DISCLOSURE,
   MERCARI_SEARCH,
   pokemonList,
+  stickerPair,
   dexArt,
 } from '../lib/cards'
 import type { CardDetail as CardDetailData } from '../lib/cardDetails'
@@ -71,6 +72,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [prev, next, navigate])
 
+  const pair = stickerPair(card)
   const dexEntry = card.image ? undefined : pokemonList.find((p) => p.id === card.id && p.dex)
 
   return (
@@ -145,6 +147,17 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                 {card.noteKind === 'info' ? 'Note' : 'Still unresolved'}
               </span>
               <p>{card.note}</p>
+            </aside>
+          )}
+
+          {pair && (
+            <aside className="card-note">
+              <span className="card-note-label">{pair.label}</span>
+              <p>
+                <Link to="/cards/$cardId" params={{ cardId: pair.card.id }}>
+                  {pair.card.setInfo}
+                </Link>
+              </p>
             </aside>
           )}
 

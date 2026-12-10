@@ -1,5 +1,27 @@
 [
   {
+    "id": "pikachu-1996-club",
+    "franchise": "Pokémon",
+    "character": "Pikachu",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Pikachu, unnumbered (Japan, late May 1996), PSA 2",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pikachu-1996-club-part-1.jpg",
+    "noCardReason": "",
+    "mediaRank": 1,
+    "revenueBillions": 130.7,
+    "categories": [
+      "pokemon",
+      "media"
+    ],
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "pikachu-corocoro-1996"
+  },
+  {
     "id": "pikachu-corocoro-1996",
     "franchise": "Pokémon",
     "character": "Pikachu",
@@ -9,14 +31,14 @@
     "priceBasis": "graded",
     "image": "pikachu-marketing-cgc.jpg",
     "noCardReason": "",
-    "mediaRank": 1,
+    "mediaRank": null,
     "revenueBillions": 130.7,
     "categories": [
-      "pokemon",
-      "media",
-      "tcg"
+      "tcg",
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "The Marketing Variation carries no printed date, no printer’s mark and no document. The CardBound documentary puts it at around 10 September 1996, worked backwards from publisher lead times rather than read off anything, and Bulbapedia records Pokémon cards reaching CoroCoro earlier still. So it is the first Pikachu, but it is not the first dated one: Bandai’s Carddass Part 1 No.025 Pikachu was in vending machines on 21–30 September 1996, and that date is printed in CoroCoro. The standard CoroCoro copy followed on 15 October 1996.",
+    "note": "The Marketing Variation carries no printed date, no printer’s mark and no document. The CardBound documentary puts it at around 10 September 1996, worked backwards from publisher lead times rather than read off anything, and Bulbapedia records Pokémon cards reaching CoroCoro earlier still. So it is the first Pikachu that is not a sticker, but it is not the first dated one: Bandai’s Carddass Part 1 No.025 Pikachu was in vending machines on 21–30 September 1996, and that date is printed in CoroCoro. The standard CoroCoro copy followed on 15 October 1996. Bandai’s Pokémon Club sticker of late May 1996 is earlier than all of them.",
     "extraImages": [
       {
         "file": "pikachu-marketing-cgc-back.jpg",
@@ -1079,7 +1101,8 @@
       "media",
       "rookies"
     ],
-    "note": "Sticker #1 of the album is the title logo and does not show her, so #2 is the first that does. The 2004 date comes from the LastSticker checklist and has not been confirmed from a second source. Panini returned to Dora with further albums in 2006, 2011, 2012 and 2014."
+    "note": "Sticker #1 of the album is the title logo and does not show her, so #2 is the first that does. The 2004 date comes from the LastSticker checklist and has not been confirmed from a second source. Panini returned to Dora with further albums in 2006, 2011, 2012 and 2014.",
+    "sticker": true
   },
   {
     "id": "pacman-1980-fleer",
@@ -1099,7 +1122,8 @@
       "media",
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "paw-patrol-2015-panini",
@@ -1118,7 +1142,8 @@
       "media"
     ],
     "note": "Sticker #1 is the first piece of a four-sticker 'Join the Team!' puzzle picture, and Marshall is its main figure, leaping in his fire helmet with Skye beside him. His own run of stickers is #14 to #22.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "sticker": true
   },
   {
     "id": "peanuts-1991-prosport",
@@ -1633,7 +1658,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
-    }
+    },
+    "sticker": true
   },
   {
     "id": "superman-1940-gum-inc",
@@ -2118,7 +2144,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "link-1989-topps-nintendo-audit.jpg",
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "noCardReason": "",
@@ -2187,7 +2214,8 @@
     "rawSales": 5,
     "priceBasis": "raw",
     "image": "sonic.jpg",
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "noCardReason": "",
@@ -2690,7 +2718,8 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "noCardReason": "",
@@ -2775,7 +2804,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "robotnik.jpg",
-    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out. The Trading Card Database gallery lists #2 and #3 as ‘Tails / Sonic / Robotnik’ in its numbering, which would put him far lower; those stickers have not been seen here to confirm it."
+    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out. The Trading Card Database gallery lists #2 and #3 as ‘Tails / Sonic / Robotnik’ in its numbering, which would put him far lower; those stickers have not been seen here to confirm it.",
+    "sticker": true
   },
   {
     "noCardReason": "",
@@ -2849,7 +2879,8 @@
         "caption": "1980 Terrabusi (Spain) disc #38. The back reads Coleccion Superheroes … Terrabusi. Shown for reference; discs are not counted."
       }
     ],
-    "noteKind": "info"
+    "noteKind": "info",
+    "sticker": true
   },
   {
     "noCardReason": "",
@@ -3729,7 +3760,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
-    }
+    },
+    "sticker": true
   },
   {
     "id": "doctor-doom-1975-topps",
@@ -3752,7 +3784,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "human-torch-1967-phila",
@@ -3785,7 +3818,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
-    }
+    },
+    "sticker": true
   },
   {
     "id": "hawkeye-1975-topps",
@@ -3804,7 +3838,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "sub-mariner-1967-phila",
@@ -3836,7 +3871,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
-    }
+    },
+    "sticker": true
   },
   {
     "id": "godzilla-1950s-menko",
@@ -3874,7 +3910,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "mr-fantastic-1967-phila",
@@ -3905,7 +3942,8 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
     },
-    "noteKind": "info"
+    "noteKind": "info",
+    "sticker": true
   },
   {
     "id": "sailor-moon-1992-carddass",
@@ -4224,7 +4262,8 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "krillin-1988-carddass.jpg",
-    "note": ""
+    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -4243,7 +4282,8 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "bulma-1988-carddass.jpg",
-    "note": ""
+    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -4262,7 +4302,8 @@
     "rawSales": 2,
     "priceBasis": "raw",
     "image": "roshi-1988-carddass.jpg",
-    "note": ""
+    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -4381,7 +4422,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
-    }
+    },
+    "sticker": true
   },
   {
     "id": "loki-1966-donruss",
@@ -4464,7 +4506,8 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
     },
-    "noteKind": "info"
+    "noteKind": "info",
+    "sticker": true
   },
   {
     "id": "magneto-1984-leaf",
@@ -4483,7 +4526,8 @@
     "rawSales": 20,
     "priceBasis": "raw",
     "image": "magneto-1984-leaf.jpg",
-    "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. Still unresolved: the 1980 Marvel Super Heroes sticker set from Venezuela was printed under licence from Marvel via Agencia Reyauca, so it qualifies. Its first 100 stickers do not include Magneto; the rest of its checklist could not be seen. If he is in it, that sticker is his first card."
+    "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. Still unresolved: the 1980 Marvel Super Heroes sticker set from Venezuela was printed under licence from Marvel via Agencia Reyauca, so it qualifies. Its first 100 stickers do not include Magneto; the rest of its checklist could not be seen. If he is in it, that sticker is his first card.",
+    "sticker": true
   },
   {
     "id": "storm-1984-leaf",
@@ -4523,7 +4567,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
-    "note": "The 1976 stickers are unnumbered, so the sticker is named by character. The 1966 Donruss Marvel Super Heroes set has not been re-checked for him."
+    "note": "The 1976 stickers are unnumbered, so the sticker is named by character. The 1966 Donruss Marvel Super Heroes set has not been re-checked for him.",
+    "sticker": true
   },
   {
     "id": "professor-x-1987-ci",
@@ -4540,7 +4585,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
-    "note": "The front of #63 has not been seen here. The checklist splits Professor X across #63 (top) and #64 (bottom), so #63 is taken as the first."
+    "note": "The front of #63 has not been seen here. The checklist splits Professor X across #63 (top) and #64 (bottom), so #63 is taken as the first.",
+    "sticker": true
   },
   {
     "id": "nick-fury-1987-ci",
@@ -4557,7 +4603,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "black-panther-1987-ci",
@@ -4574,7 +4621,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
-    "note": "No photograph of the 1980 Reyauca sticker has been obtained yet. This entry used to name the 1987 Comic Images Marvel Universe card #87."
+    "note": "No photograph of the 1980 Reyauca sticker has been obtained yet. This entry used to name the 1987 Comic Images Marvel Universe card #87.",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -4603,7 +4651,8 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -4632,7 +4681,8 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -4657,7 +4707,8 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -4676,7 +4727,8 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "luke-cage-1975-topps.jpg",
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -4701,7 +4753,8 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -4720,7 +4773,8 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "shang-chi-1975-topps.jpg",
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -4930,7 +4984,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
-    }
+    },
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -4961,7 +5016,8 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1967/super-hero-stickers/49179"
     },
-    "noteKind": "info"
+    "noteKind": "info",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -5002,7 +5058,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
-    }
+    },
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -5372,7 +5429,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
-    "note": "Which card is first is unsettled: the scratch-off cards are numbered only within each game, and the collector's checklist says the sticker numbering starts at #34, so the 'Samus' sticker's printed number is not confirmed. The year, 1989, comes from a collector's checklist rather than a printed date."
+    "note": "Which card is first is unsettled: the scratch-off cards are numbered only within each game, and the collector's checklist says the sticker numbering starts at #34, so the 'Samus' sticker's printed number is not confirmed. The year, 1989, comes from a collector's checklist rather than a printed date.",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -5425,7 +5483,8 @@
     "rawSales": 5,
     "priceBasis": "raw",
     "image": "tails-1993-topps.jpg",
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -5566,7 +5625,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
-    }
+    },
+    "sticker": true
   },
   {
     "mediaRank": null,
@@ -5640,7 +5700,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
-    }
+    },
+    "sticker": true
   },
   {
     "id": "fortnite-2018-psx",
@@ -6056,7 +6117,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "scoobydoo-1974-scooby",
@@ -6124,7 +6186,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "bttf-1985-marty",
@@ -6149,7 +6212,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "calvinandhobbes-no-card",
@@ -6386,7 +6450,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The published checklist is useless for this: all 180 entries are titled only ‘Sticker 1’, ‘Sticker 2’ and so on, so no lower number can be ruled in or out by name. #106 is the lowest sticker seen that shows Wallace."
+    "note": "The published checklist is useless for this: all 180 entries are titled only ‘Sticker 1’, ‘Sticker 2’ and so on, so no lower number can be ruled in or out by name. #106 is the lowest sticker seen that shows Wallace.",
+    "sticker": true
   },
   {
     "id": "paddington-1976-whitman",
@@ -6466,7 +6531,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The sticker in the photo is #15, a swing at a heart-printed ball in Tenderheart's own section (#12 to #17). He appears earlier, though: #7 shows him sitting on a rainbow, and a brown bear cut off at the edge of #4 may be him too. LastSticker has no scans of #1 to #3, so the lowest number is not yet settled."
+    "note": "The sticker in the photo is #15, a swing at a heart-printed ball in Tenderheart's own section (#12 to #17). He appears earlier, though: #7 shows him sitting on a rainbow, and a brown bear cut off at the edge of #4 may be him too. LastSticker has no scans of #1 to #3, so the lowest number is not yet settled.",
+    "sticker": true
   },
   {
     "id": "popeye-1933-orbit",
@@ -6537,7 +6603,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "wonderwoman-1966-foldees",
@@ -6766,7 +6833,8 @@
       "rookies"
     ],
     "note": "Venom had taken proper form only months earlier, in Amazing Spider-Man #300, so Comic Images put him at the very end of its fifty-sticker set. He is on no lower sticker.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "sticker": true
   },
   {
     "id": "goofy-1938-castell",
@@ -6841,7 +6909,8 @@
     "year": 1994,
     "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994) #97",
     "noCardReason": "The sticker is identified, but no photograph of a copy has been added yet.",
-    "note": "No price yet: loose 1994 Panini Sonic stickers rarely sell individually. #97 opens the album's 'Dr Robotnik and Knuckles' section and shows him beside Sonic on Angel Island, with Tails above. Stickers #1 to #96 were all checked on LastSticker's scans and none shows him."
+    "note": "No price yet: loose 1994 Panini Sonic stickers rarely sell individually. #97 opens the album's 'Dr Robotnik and Knuckles' section and shows him beside Sonic on Angel Island, with Tails above. Stickers #1 to #96 were all checked on LastSticker's scans and none shows him.",
+    "sticker": true
   },
   {
     "franchise": "Sonic the Hedgehog",
@@ -6877,7 +6946,8 @@
     "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994, 228 stickers) #61",
     "noCardReason": "",
     "note": "No price, because no sold single of #61 could be found. Stickers 1 to 60 were all checked against LastSticker's scans and none shows her; #61 is the first. LastSticker dates the album 1996, but Sonic Retro gives 1994 and records it as a free gift with Sonic the Comic No. 34, so 1994 is kept.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "sticker": true
   },
   {
     "franchise": "Star Wars",
@@ -7077,7 +7147,8 @@
     "image": "spiderman-black-suit.jpg",
     "rawPriceUsd": "$50 – $100",
     "rawMedian": "$90",
-    "rawSales": 15
+    "rawSales": 15,
+    "sticker": true
   },
   {
     "noCardReason": "",
@@ -7243,7 +7314,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "papa-smurf-1982-panini.jpg",
-    "note": "Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series, 'Les 100 Schtroumpfs', in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him. Until a checklist surfaces, this entry stays on the 1982 Panini album, where stickers #1 to #3 have been checked and do not show him."
+    "note": "Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series, 'Les 100 Schtroumpfs', in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him. Until a checklist surfaces, this entry stays on the 1982 Panini album, where stickers #1 to #3 have been checked and do not show him.",
+    "sticker": true
   },
   {
     "noCardReason": "",
@@ -7260,7 +7332,8 @@
     "year": 1982,
     "setInfo": "Panini The Smurfs album sticker #42 (Italy), 180 stickers",
     "image": "smurfette.jpg",
-    "rawPriceUsd": "—"
+    "rawPriceUsd": "—",
+    "sticker": true
   },
   {
     "noCardReason": "",
@@ -7605,15 +7678,36 @@
     "noteKind": "info"
   },
   {
+    "id": "charizard-1996-club",
     "franchise": "Pokémon",
+    "character": "Charizard",
     "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Charizard, unnumbered (Japan, late May 1996), PSA 5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "charizard-1996-club-part-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "pokemon"
     ],
-    "note": "Carddass Part 1 went into vending machines from 21 to 30 September 1996, per Bulbapedia citing CoroCoro's October 1996 issue, three to four weeks before the Japanese Base Set card No.006 of 20 October 1996 that this entry used to show. Each Carddass card came in a red and a green version; the copy photographed is the green.",
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "charizard-1996-base"
+  },
+  {
+    "franchise": "Pokémon",
+    "year": 1996,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Carddass Part 1 went into vending machines from 21 to 30 September 1996, per Bulbapedia citing CoroCoro's October 1996 issue, three to four weeks before the Japanese Base Set card No.006 of 20 October 1996 that this entry used to show. Each Carddass card came in a red and a green version; the copy photographed is the green. Bandai’s Pokémon Club sticker of late May 1996 is earlier.",
     "priceBasis": "none",
     "id": "charizard-1996-base",
     "character": "Charizard",
@@ -7894,7 +7988,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Card 76 of Carddass Part 2, which reached vending machines on 1–10 October 1996. The 151 this card is usually listed under, PSA included, is Mew’s Pokédex number rather than its number in the set.",
+    "note": "Still unresolved: Mew is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. Card 76 of Carddass Part 2, which reached vending machines on 1–10 October 1996. The 151 this card is usually listed under, PSA included, is Mew’s Pokédex number rather than its number in the set.",
     "priceBasis": "raw",
     "id": "mew-1996-carddass",
     "character": "Mew",
@@ -7931,8 +8025,7 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1996/pokemon-japanese-bandai-carddass-vending/55389"
-    },
-    "noteKind": "info"
+    }
   },
   {
     "id": "lugia-1999-carddass-anime-collection",
@@ -7972,12 +8065,33 @@
     "rawSales": 14
   },
   {
+    "id": "ho-oh-1999-amada-whf",
     "franchise": "Pokémon",
+    "character": "Ho-Oh",
+    "year": 1999,
+    "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 1, W30 Ho-Oh (Japan, December 1999), PSA 9",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ho-oh-1999-amada-whf.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "pokemon"
+    ],
+    "note": "The checklist dates Part 1 to December 1999 and PSA’s label says 1999, but the pack is printed 2000 and that winter’s fairs opened on 9 January 2000. Either way it is earlier than the first game card.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "hooh-2000-neo"
+  },
+  {
+    "franchise": "Pokémon",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon-tcg",
+      "cards-only"
     ],
     "note": "Bandai’s Pokémon Kids card of Ho-Oh came later: it first appeared in New Pokémon Kids Series II (Part 6), December 2001.",
     "priceBasis": "raw",
@@ -8248,6 +8362,27 @@
     "note": "The year is this database’s, not the owner’s. The documentation supplied with these photographs dates the card 1997. The folder’s own copyright line reads ©BANDAI 1997・1998, and a copyright line cannot name a year that has not happened yet — so the folder was printed in 1998, and it advertises Part 1 as still to come. What is genuinely unresolved is which magazine ran the giveaway and in which issue, which would date the card to the month."
   },
   {
+    "id": "bulbasaur-1996-club",
+    "franchise": "Pokémon",
+    "character": "Bulbasaur",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Bulbasaur, unnumbered (Japan, late May 1996), PSA 3",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bulbasaur-1996-club-part-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "bulbasaur-1996-carddass"
+  },
+  {
     "id": "bulbasaur-1996-carddass",
     "franchise": "Pokémon",
     "character": "Bulbasaur",
@@ -8260,7 +8395,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -8280,7 +8415,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
+    "note": "Still unresolved: Ivysaur is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-09-21"
   },
   {
@@ -8302,6 +8437,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "charmander-1996-club",
+    "franchise": "Pokémon",
+    "character": "Charmander",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Charmander, unnumbered (Japan, late May 1996), PSA 4",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "charmander-1996-club-part-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "charmander-1996-carddass"
+  },
+  {
     "id": "charmander-1996-carddass",
     "franchise": "Pokémon",
     "character": "Charmander",
@@ -8314,7 +8470,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -8334,8 +8490,29 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
+    "note": "Still unresolved: Charmeleon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-09-21"
+  },
+  {
+    "id": "squirtle-1996-club",
+    "franchise": "Pokémon",
+    "character": "Squirtle",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Squirtle, unnumbered (Japan, late May 1996), PSA 3",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "squirtle-1996-club-part-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "squirtle-1996-carddass"
   },
   {
     "id": "squirtle-1996-carddass",
@@ -8350,7 +8527,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -8370,7 +8547,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
+    "note": "Still unresolved: Wartortle is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-09-21"
   },
   {
@@ -8500,6 +8677,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "pidgey-1996-club",
+    "franchise": "Pokémon",
+    "character": "Pidgey",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Pidgey, unnumbered (Japan, late May 1996), PSA 3",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pidgey-1996-club-part-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "pidgey-1996-carddass"
+  },
+  {
     "id": "pidgey-1996-carddass",
     "franchise": "Pokémon",
     "character": "Pidgey",
@@ -8512,7 +8710,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -8554,6 +8752,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "rattata-1996-club",
+    "franchise": "Pokémon",
+    "character": "Rattata",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Rattata, unnumbered (Japan, late May 1996), PSA 3",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rattata-1996-club-part-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "rattata-1996-carddass"
+  },
+  {
     "id": "rattata-1996-carddass",
     "franchise": "Pokémon",
     "character": "Rattata",
@@ -8566,7 +8785,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -8716,6 +8935,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "nidoran-f-1996-club",
+    "franchise": "Pokémon",
+    "character": "Nidoran♀",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Nidoran♀, unnumbered (Japan, late May 1996), PSA 1.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nidoran-f-1996-club-part-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "nidoran-f-1996-carddass"
+  },
+  {
     "id": "nidoran-f-1996-carddass",
     "franchise": "Pokémon",
     "character": "Nidoran♀",
@@ -8728,7 +8968,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -8824,6 +9064,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "clefairy-1996-club",
+    "franchise": "Pokémon",
+    "character": "Clefairy",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Clefairy, unnumbered (Japan, late May 1996), PSA 2",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "clefairy-1996-club-part-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "clefairy-1996-carddass"
+  },
+  {
     "id": "clefairy-1996-carddass",
     "franchise": "Pokémon",
     "character": "Clefairy",
@@ -8836,7 +9097,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -8896,6 +9157,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "jigglypuff-1996-club",
+    "franchise": "Pokémon",
+    "character": "Jigglypuff",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Club Part 1 sticker, Jigglypuff, unnumbered (Japan, late May 1996), PSA 1.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jigglypuff-1996-club-part-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Fakes of these stickers have been reported since about April 2026, so a graded copy or a complete set with its case is the safer buy. A single sticker can also be half of a cut Pokémon Snack sheet, which shows two Pokémon and has darker grey. The month comes from CoroCoro Comic’s June 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
+    "noteKind": "info",
+    "released": "1996-05-21",
+    "sticker": true,
+    "cardInstead": "jigglypuff-1996-carddass"
+  },
+  {
     "id": "jigglypuff-1996-carddass",
     "franchise": "Pokémon",
     "character": "Jigglypuff",
@@ -8908,7 +9190,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -9180,7 +9462,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
+    "note": "Still unresolved: Psyduck is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-09-21"
   },
   {
@@ -9756,7 +10038,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
+    "note": "Still unresolved: Seel is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -10224,7 +10506,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
+    "note": "Still unresolved: Chansey is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -10584,7 +10866,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
+    "note": "Still unresolved: Eevee is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -10656,7 +10938,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
+    "note": "Still unresolved: Porygon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -10728,7 +11010,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "",
+    "note": "Still unresolved: Kabutops is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
     "released": "1996-10-01"
   },
   {
@@ -24244,6 +24526,26 @@
     "released": "2000-02-04"
   },
   {
+    "id": "mareep-1999-amada-whf",
+    "franchise": "Pokémon",
+    "character": "Mareep",
+    "year": 1999,
+    "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 1, W16 Mareep (Japan, December 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mareep-1999-amada-whf.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The checklist dates Part 1 to December 1999 and PSA’s label says 1999, but the pack is printed 2000 and that winter’s fairs opened on 9 January 2000. Either way it is earlier than the first game card.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "mareep-2000-gold-silver-to-a"
+  },
+  {
     "id": "mareep-2000-gold-silver-to-a",
     "franchise": "Pokémon",
     "character": "Mareep",
@@ -24256,7 +24558,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
     "note": "",
     "released": "2000-02-04"
@@ -24280,6 +24583,26 @@
     "released": "2000-02-04"
   },
   {
+    "id": "ampharos-1999-amada-whf",
+    "franchise": "Pokémon",
+    "character": "Ampharos",
+    "year": 1999,
+    "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 1, W17 Ampharos (Japan, December 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ampharos-1999-amada-whf.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The checklist dates Part 1 to December 1999 and PSA’s label says 1999, but the pack is printed 2000 and that winter’s fairs opened on 9 January 2000. Either way it is earlier than the first game card.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "ampharos-2000-gold-silver-to-a"
+  },
+  {
     "id": "ampharos-2000-gold-silver-to-a",
     "franchise": "Pokémon",
     "character": "Ampharos",
@@ -24292,7 +24615,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
     "note": "",
     "released": "2000-02-04"
@@ -24372,6 +24696,26 @@
     "noteKind": "info"
   },
   {
+    "id": "hoppip-1999-amada-whf",
+    "franchise": "Pokémon",
+    "character": "Hoppip",
+    "year": 1999,
+    "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 1, W20 Hoppip (Japan, December 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The checklist dates Part 1 to December 1999 and PSA’s label says 1999, but the pack is printed 2000 and that winter’s fairs opened on 9 January 2000. Either way it is earlier than the first game card.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "hoppip-2000-gold-silver-to-a"
+  },
+  {
     "id": "hoppip-2000-gold-silver-to-a",
     "franchise": "Pokémon",
     "character": "Hoppip",
@@ -24384,7 +24728,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
     "note": "A Hoppip promo with new art came later, with a volume of the manga How I Became a Pokémon Card.",
     "noteKind": "info",
@@ -24482,6 +24827,26 @@
     "released": "2000-02-04"
   },
   {
+    "id": "yanma-2000-amada-whf",
+    "franchise": "Pokémon",
+    "character": "Yanma",
+    "year": 2000,
+    "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 2, W51 Yanma (Japan, June 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The checklist gives only the month. The summer fair was held on 24–25 June 2000, before the first game card came out.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "yanma-2000-crossing-the-ruins"
+  },
+  {
     "id": "yanma-2000-crossing-the-ruins",
     "franchise": "Pokémon",
     "character": "Yanma",
@@ -24494,7 +24859,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
     "note": "Bandai’s Pokémon Kids card of Yanma came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000.",
     "released": "2000-07-07",
@@ -24685,6 +25051,26 @@
     "noteKind": "info"
   },
   {
+    "id": "dunsparce-2000-amada-whf",
+    "franchise": "Pokémon",
+    "character": "Dunsparce",
+    "year": 2000,
+    "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 2, W55 Dunsparce (Japan, June 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The checklist gives only the month. The summer fair was held on 24–25 June 2000, before the first game card came out.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "dunsparce-2000-crossing-the-ruins"
+  },
+  {
     "id": "dunsparce-2000-crossing-the-ruins",
     "franchise": "Pokémon",
     "character": "Dunsparce",
@@ -24697,7 +25083,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
     "note": "A Dunsparce promo came later, in Pokémon Card Information vol. 1 (January 2001). Bandai’s Pokémon Kids card of Dunsparce came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001.",
     "noteKind": "info",
@@ -24961,6 +25348,26 @@
     "noteKind": "info"
   },
   {
+    "id": "remoraid-2000-amada-whf",
+    "franchise": "Pokémon",
+    "character": "Remoraid",
+    "year": 2000,
+    "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 2, W58 Remoraid (Japan, June 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The checklist gives only the month. The summer fair was held on 24–25 June 2000, before the first game card came out.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "remoraid-2000-awakening-legends"
+  },
+  {
     "id": "remoraid-2000-awakening-legends",
     "franchise": "Pokémon",
     "character": "Remoraid",
@@ -24973,7 +25380,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
     "note": "Bandai’s Pokémon Kids card of Remoraid came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000.",
     "released": "2000-11-23",
@@ -25146,6 +25554,26 @@
     "released": "2000-02-04"
   },
   {
+    "id": "donphan-1999-amada-whf",
+    "franchise": "Pokémon",
+    "character": "Donphan",
+    "year": 1999,
+    "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 1, W25 Donphan (Japan, December 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The checklist dates Part 1 to December 1999 and PSA’s label says 1999, but the pack is printed 2000 and that winter’s fairs opened on 9 January 2000. Either way it is earlier than the first game card.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "donphan-2000-gold-silver-to-a"
+  },
+  {
     "id": "donphan-2000-gold-silver-to-a",
     "franchise": "Pokémon",
     "character": "Donphan",
@@ -25158,7 +25586,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
     "note": "",
     "released": "2000-02-04"
@@ -25312,6 +25741,26 @@
     "released": "2000-07-08"
   },
   {
+    "id": "suicune-1999-amada-whf",
+    "franchise": "Pokémon",
+    "character": "Suicune",
+    "year": 1999,
+    "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 1, W28 Suicune (Japan, December 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "suicune-1999-amada-whf.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The checklist dates Part 1 to December 1999 and PSA’s label says 1999, but the pack is printed 2000 and that winter’s fairs opened on 9 January 2000. Either way it is earlier than the first game card.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "suicune-2000-awakening-legends"
+  },
+  {
     "id": "suicune-2000-awakening-legends",
     "franchise": "Pokémon",
     "character": "Suicune",
@@ -25324,7 +25773,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
     "note": "A Suicune promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card. Still unresolved: Meiji’s Blue Metallic Get Card of Suicune is dated October 2000 by one source and November 2000 by another. Either date may be before this set, which would make the Meiji card Suicune’s first card. Bandai’s Pokémon Kids card of Suicune came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001.",
     "released": "2000-11-23"

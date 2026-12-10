@@ -49,9 +49,9 @@ const SLIDES = [
     set: 'Amada Donkey Kong menko. Japan.',
   },
   {
-    id: 'pikachu-corocoro-1996',
-    story: 'Never given away. Made before the magazine that advertised it, and sold in 2026 for $3.3 million.',
-    set: 'CoroCoro Comic promo, Marketing Variation. Japan.',
+    id: 'pikachu-1996-club',
+    story: 'A sticker, packed with candy in a toy Game Boy that cost 100 yen, five months before the card game.',
+    set: 'Bandai Pokémon Club, Part 1. Japan.',
   },
 ] as const
 

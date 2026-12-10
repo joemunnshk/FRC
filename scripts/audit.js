@@ -257,6 +257,18 @@ for (const c of cards) {
   if (!isMedia && c.mediaRank !== null) add('G. rank but not on media tab', `${id} — rank ${c.mediaRank}`)
 }
 
+// Every stand-in must be reachable from its sticker, and every link must land.
+cards.forEach((c) => {
+  if (c.cardInstead) {
+    const to = cards.find((x) => x.id === c.cardInstead)
+    if (!c.sticker) add('A. cardInstead on an entry that is not a sticker', c.id)
+    if (!to || to.sticker) add('A. cardInstead leads nowhere or to a sticker', c.id)
+  }
+  if (c.categories.includes('cards-only') && !cards.some((x) => x.cardInstead === c.id)) {
+    add('A. stand-in card no sticker points to', c.id)
+  }
+})
+
 // ---- set-level ----
 // Sharing a photograph is correct when both entries name the same card - Mickey
 // and Pluto are both on 1935 Gum, Inc. #1, so one picture serves both.
@@ -305,7 +317,9 @@ for (let r = 1; r <= 50; r++) if (!ranks.includes(r)) add('G. missing media rank
 // two often share a year, so the game cards are counted on their own.
 const seen = {}
 cards.forEach((c) => {
-  const tcgAlt = (c.categories || []).includes('pokemon-tcg') ? ' | tcg' : ''
+  // The same goes for the card that stands in for a sticker (9 Dec 2026).
+  const cats = c.categories || []
+  const tcgAlt = cats.includes('cards-only') ? ' | card' : cats.includes('pokemon-tcg') ? ' | tcg' : ''
   const k = c.character.toLowerCase().trim() + ' | ' + c.year + tcgAlt
   ;(seen[k] = seen[k] || []).push(c.id)
 })

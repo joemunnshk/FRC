@@ -1,6 +1,6 @@
 {
   "pikachu-corocoro-1996": {
-    "description": "Pikachu’s first card was never given away. This is the Marketing Variation of the CoroCoro Comic promo: a copy of the Ivy Pikachu made before the version readers got, and kept out of circulation. It differs from the published card in ways a collector can check. There is a pair of leaves below Pikachu’s left foot, the art sits slightly right in its box, the colour runs greener, and the illustrator credit names Kinebuchi where the published card prints Ken Sugimori. The working theory, recorded as a hypothesis on Bulbapedia, is that copies went to the publisher Shogakukan so the magazine could photograph a real card for its pages. That is how a printed page was made before scanning: lay the card down, shoot a negative, print from the negative.\n\nThe copy shown is graded CGC 8.5, cert 6155238001, and its label names The Card Bound Collection. It sold privately for $3.3 million in August 2026. CGC’s population report lists two marketing copies; Bulbapedia counts three accounted for.\n\nThe standard copy came next. On 15 October 1996 the November issue of CoroCoro Comic reached newsstands with a two-card glossy insert of Pikachu and Jigglypuff, glued to a sheet inside the magazine and peeled out by hand, five days before the Pokémon Trading Card Game went on sale. That copy is in the photographs here. Bandai’s Carddass cards were already in vending machines by late September, which is why the date in the note above matters.",
+    "description": "Pikachu’s first card that is not a sticker was never given away. This is the Marketing Variation of the CoroCoro Comic promo: a copy of the Ivy Pikachu made before the version readers got, and kept out of circulation. It differs from the published card in ways a collector can check. There is a pair of leaves below Pikachu’s left foot, the art sits slightly right in its box, the colour runs greener, and the illustrator credit names Kinebuchi where the published card prints Ken Sugimori. The working theory, recorded as a hypothesis on Bulbapedia, is that copies went to the publisher Shogakukan so the magazine could photograph a real card for its pages. That is how a printed page was made before scanning: lay the card down, shoot a negative, print from the negative.\n\nThe copy shown is graded CGC 8.5, cert 6155238001, and its label names The Card Bound Collection. It sold privately for $3.3 million in August 2026. CGC’s population report lists two marketing copies; Bulbapedia counts three accounted for.\n\nThe standard copy came next. On 15 October 1996 the November issue of CoroCoro Comic reached newsstands with a two-card glossy insert of Pikachu and Jigglypuff, glued to a sheet inside the magazine and peeled out by hand, five days before the Pokémon Trading Card Game went on sale. That copy is in the photographs here. Bandai’s Carddass cards were already in vending machines by late September, which is why the date in the note above matters.",
     "funFacts": [
       "Sold privately for $3.3 million in August 2026 at CGC 8.5, more than twenty times the price of the card it was made to advertise",
       "Five variants of the Ivy Pikachu are catalogued. This is the only one with leaves under Pikachu’s left foot, and the only one the public could never get",
@@ -4849,6 +4849,10 @@
       {
         "label": "Kanzenshuu — Carddass Perfect File Part 1",
         "url": "https://www.kanzenshuu.com/databook/daizenshuu/daiz-08/"
+      },
+      {
+        "label": "No Rarity 1996 — the three 1988 Goku printings (after an article by Bob on Adali.fr)",
+        "url": "https://norarity1996.com/columns/dragon-ball-1988-three-goku"
       }
     ]
   },
@@ -4874,6 +4878,10 @@
       {
         "label": "Kanzenshuu — Carddass Perfect File Part 1",
         "url": "https://www.kanzenshuu.com/databook/daizenshuu/daiz-08/"
+      },
+      {
+        "label": "No Rarity 1996 — the three 1988 Goku printings (after an article by Bob on Adali.fr)",
+        "url": "https://norarity1996.com/columns/dragon-ball-1988-three-goku"
       }
     ]
   },
@@ -4899,6 +4907,10 @@
       {
         "label": "Kanzenshuu — Carddass Perfect File Part 1",
         "url": "https://www.kanzenshuu.com/databook/daizenshuu/daiz-08/"
+      },
+      {
+        "label": "No Rarity 1996 — the three 1988 Goku printings (after an article by Bob on Adali.fr)",
+        "url": "https://norarity1996.com/columns/dragon-ball-1988-three-goku"
       }
     ]
   },
@@ -9075,7 +9087,7 @@
     ]
   },
   "charizard-1996-base": {
-    "description": "Charizard's first card is number 6 of Bandai's Pokémon Carddass Part 1, sold from vending machines in Japan from 21 to 30 September 1996, three to four weeks before the Pokémon Trading Card Game's first set. Carddass cards are not game cards: they carry no attacks and no HP. The front is a prism foil card with Ken Sugimori's art and 'MONSTERS COLLECTION' across the bottom; the back is a Pokédex page giving his type, Fire and Flying, his height and weight, and the rate at which he turns up in the Red and Green games.\n\nThe card the game began with came a month later: the Japanese Base Set, Expansion Pack of October 1996, where Charizard is No.006, holo, 120 HP. The English Base Set card everyone knows, 4/102, is three years later. He is リザードン, Lizardon, in Japanese.",
+    "description": "Charizard's first card that is not a sticker is number 6 of Bandai's Pokémon Carddass Part 1, sold from vending machines in Japan from 21 to 30 September 1996, three to four weeks before the Pokémon Trading Card Game's first set. Carddass cards are not game cards: they carry no attacks and no HP. The front is a prism foil card with Ken Sugimori's art and 'MONSTERS COLLECTION' across the bottom; the back is a Pokédex page giving his type, Fire and Flying, his height and weight, and the rate at which he turns up in the Red and Green games.\n\nThe card the game began with came a month later: the Japanese Base Set, Expansion Pack of October 1996, where Charizard is No.006, holo, 120 HP. The English Base Set card everyone knows, 4/102, is three years later. He is リザードン, Lizardon, in Japanese.",
     "funFacts": [
       "Three years older than the 1999 English Base Set #4/102 that the Western hobby treats as the Charizard rookie",
       "Fire Spin costs four energy and makes you discard two, so the card almost nobody could actually play is the one everybody wanted",
@@ -9467,6 +9479,10 @@
       {
         "label": "Bulbapedia — Pokémon Carddass Part 1 & 2 set lists",
         "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
@@ -9492,7 +9508,7 @@
     ]
   },
   "hooh-2000-neo": {
-    "description": "Ho-Oh is No.250 of Neo Revelation, the third Neo set: LV.45, 90 HP, with Sacred Fire and God Bird. The rainbow bird of Pokémon Gold, and the one the very first episode of the anime ends on: a silhouette over a rainbow that nobody could identify for two more years.",
+    "description": "Ho-Oh’s first card that is not a sticker is No.250 of Neo Revelation, the third Neo set: LV.45, 90 HP, with Sacred Fire and God Bird. The rainbow bird of Pokémon Gold, and the one the very first episode of the anime ends on: a silhouette over a rainbow that nobody could identify for two more years.",
     "funFacts": [
       "It appears in the first episode of the anime in 1997, three years before anyone could have a card of it",
       "Its attack ゴッドバード, God Bird, survives into English as Sky Attack",
@@ -9856,7 +9872,7 @@
     ]
   },
   "bulbasaur-1996-carddass": {
-    "description": "Bulbasaur’s first card is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 001’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Bulbasaur’s first card that is not a sticker is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 001’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Carddass Parts 1 and 2 between them put all 151 original Pokémon on a card for the first time, before the trading card game's first set",
       "Sold loose from vending machines, 20 yen a card or five for 100 yen",
@@ -9894,6 +9910,10 @@
       {
         "label": "Yahoo! Auctions Japan — sold listing k1251881585 (photograph)",
         "url": "https://auctions.yahoo.co.jp/jp/auction/k1251881585"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
@@ -9919,7 +9939,7 @@
     ]
   },
   "charmander-1996-carddass": {
-    "description": "Charmander’s first card is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 004’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Charmander’s first card that is not a sticker is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 004’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Carddass Parts 1 and 2 between them put all 151 original Pokémon on a card for the first time, before the trading card game's first set",
       "Sold loose from vending machines, 20 yen a card or five for 100 yen",
@@ -9957,11 +9977,15 @@
       {
         "label": "Yahoo! Auctions Japan — sold listing w1240742052 (photograph)",
         "url": "https://auctions.yahoo.co.jp/jp/auction/w1240742052"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
   "squirtle-1996-carddass": {
-    "description": "Squirtle’s first card is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 007’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Squirtle’s first card that is not a sticker is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 007’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Carddass Parts 1 and 2 between them put all 151 original Pokémon on a card for the first time, before the trading card game's first set",
       "Sold loose from vending machines, 20 yen a card or five for 100 yen",
@@ -9999,6 +10023,10 @@
       {
         "label": "Yahoo! Auctions Japan — sold listing s1246123745 (photograph)",
         "url": "https://auctions.yahoo.co.jp/jp/auction/s1246123745"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
@@ -10150,7 +10178,7 @@
     ]
   },
   "pidgey-1996-carddass": {
-    "description": "Pidgey’s first card is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 016’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Pidgey’s first card that is not a sticker is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 016’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Carddass Parts 1 and 2 between them put all 151 original Pokémon on a card for the first time, before the trading card game's first set",
       "Sold loose from vending machines, 20 yen a card or five for 100 yen",
@@ -10209,7 +10237,7 @@
     ]
   },
   "rattata-1996-carddass": {
-    "description": "Rattata’s first card is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 019’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Rattata’s first card that is not a sticker is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 019’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Carddass Parts 1 and 2 between them put all 151 original Pokémon on a card for the first time, before the trading card game's first set",
       "Sold loose from vending machines, 20 yen a card or five for 100 yen",
@@ -10387,7 +10415,7 @@
     ]
   },
   "nidoran-f-1996-carddass": {
-    "description": "Nidoran♀’s first card is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 029’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green.",
+    "description": "Nidoran♀’s first card that is not a sticker is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 029’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green.",
     "funFacts": [
       "Carddass Parts 1 and 2 between them put all 151 original Pokémon on a card for the first time, before the trading card game's first set",
       "Sold loose from vending machines, 20 yen a card or five for 100 yen",
@@ -10505,7 +10533,7 @@
     ]
   },
   "clefairy-1996-carddass": {
-    "description": "Clefairy’s first card is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 035’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Clefairy’s first card that is not a sticker is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 035’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Carddass Parts 1 and 2 between them put all 151 original Pokémon on a card for the first time, before the trading card game's first set",
       "Sold loose from vending machines, 20 yen a card or five for 100 yen",
@@ -10585,7 +10613,7 @@
     ]
   },
   "jigglypuff-1996-carddass": {
-    "description": "Jigglypuff’s first card is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 039’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Jigglypuff’s first card that is not a sticker is Bandai’s Pokémon Carddass Part 1 card printed ‘POCKET MONSTER 039’ (its Pokédex number; Carddass cards carry no set number), sold from vending machines in Japan from 21–30 September 1996, three to four weeks before the Pokémon Trading Card Game’s first set. Carddass cards are not game cards: they carry no attacks, no HP and cannot be played. The front shows the early watercolour art by Ken Sugimori that appeared across Pokémon products at the time, and the back gives the Pokémon’s height and how rare it is in Pokémon Red and Green. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Carddass Parts 1 and 2 between them put all 151 original Pokémon on a card for the first time, before the trading card game's first set",
       "Sold loose from vending machines, 20 yen a card or five for 100 yen",
@@ -10906,6 +10934,10 @@
       {
         "label": "Yahoo! Auctions Japan — sold listing c1249847751 (photograph)",
         "url": "https://auctions.yahoo.co.jp/jp/auction/c1249847751"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
@@ -11558,6 +11590,10 @@
       {
         "label": "Yahoo! Auctions Japan — sold listing 1252434329 (photograph)",
         "url": "https://auctions.yahoo.co.jp/jp/auction/1252434329"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
@@ -12093,6 +12129,10 @@
       {
         "label": "Yahoo! Auctions Japan — sold listing r1252456182 (photograph)",
         "url": "https://auctions.yahoo.co.jp/jp/auction/r1252456182"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
@@ -12510,6 +12550,10 @@
       {
         "label": "Yahoo! Auctions Japan — sold listing w1254100506 (photograph)",
         "url": "https://auctions.yahoo.co.jp/jp/auction/w1254100506"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
@@ -12590,6 +12634,10 @@
       {
         "label": "Yahoo! Auctions Japan — sold listing j1252763843 (photograph)",
         "url": "https://auctions.yahoo.co.jp/jp/auction/j1252763843"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
@@ -12671,6 +12719,10 @@
       {
         "label": "Bulbapedia — Pokémon Carddass Part 1 & 2 (set lists and release dates)",
         "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2"
+      },
+      {
+        "label": "PSA — 1996 Pokemon Club Part 2 (the ten stickers)",
+        "url": "https://www.psacard.com/auctionprices/non-sport-cards/1996-pokemon-club-part-2/272529"
       }
     ]
   },
@@ -31153,7 +31205,7 @@
     ]
   },
   "mareep-2000-gold-silver-to-a": {
-    "description": "Mareep’s first card is Mareep from the ‘Gold, Silver, to a New World...’ set, released in Japan on 4 February 2000. The same card came out in English in Neo Genesis (65/111). Bulbapedia’s full list of Mareep cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Mareep’s first card that is not a sticker is Mareep from the ‘Gold, Silver, to a New World...’ set, released in Japan on 4 February 2000. The same card came out in English in Neo Genesis (65/111). Bulbapedia’s full list of Mareep cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Bulbapedia lists 26 different Mareep cards in all, as of December 2026",
       "A Generation II Pokémon from the Johto region, number 179 in the National Pokédex",
@@ -31203,7 +31255,7 @@
     ]
   },
   "ampharos-2000-gold-silver-to-a": {
-    "description": "Ampharos’s first card is Ampharos from the ‘Gold, Silver, to a New World...’ set, released in Japan on 4 February 2000. The same card came out in English in Neo Genesis (1/111). Bulbapedia’s full list of Ampharos cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Ampharos’s first card that is not a sticker is Ampharos from the ‘Gold, Silver, to a New World...’ set, released in Japan on 4 February 2000. The same card came out in English in Neo Genesis (1/111). Bulbapedia’s full list of Ampharos cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Bulbapedia lists 30 different Ampharos cards in all, as of December 2026",
       "A Generation II Pokémon from the Johto region, number 181 in the National Pokédex",
@@ -31303,7 +31355,7 @@
     ]
   },
   "hoppip-2000-gold-silver-to-a": {
-    "description": "Hoppip’s first card is Hoppip from the ‘Gold, Silver, to a New World...’ set, released in Japan on 4 February 2000. The same card came out in English in Neo Genesis (61/111). Bulbapedia’s full list of Hoppip cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Hoppip’s first card that is not a sticker is Hoppip from the ‘Gold, Silver, to a New World...’ set, released in Japan on 4 February 2000. The same card came out in English in Neo Genesis (61/111). Bulbapedia’s full list of Hoppip cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Bulbapedia lists 13 different Hoppip cards in all, as of December 2026",
       "A Generation II Pokémon from the Johto region, number 187 in the National Pokédex",
@@ -31453,7 +31505,7 @@
     ]
   },
   "yanma-2000-crossing-the-ruins": {
-    "description": "Yanma’s first card is Yanma from the ‘Crossing the Ruins...’ set, released in Japan on 7 July 2000. The same card came out in English in Neo Discovery (17/75). Bulbapedia’s full list of Yanma cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Yanma’s first card that is not a sticker is Yanma from the ‘Crossing the Ruins...’ set, released in Japan on 7 July 2000. The same card came out in English in Neo Discovery (17/75). Bulbapedia’s full list of Yanma cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Bulbapedia lists 21 different Yanma cards in all, as of December 2026",
       "A Generation II Pokémon from the Johto region, number 193 in the National Pokédex",
@@ -31659,7 +31711,7 @@
     ]
   },
   "dunsparce-2000-crossing-the-ruins": {
-    "description": "Dunsparce’s first card is Dunsparce from the ‘Crossing the Ruins...’ set, released in Japan on 7 July 2000. The same card came out in English in Neo Discovery (54/75). Bulbapedia’s full list of Dunsparce cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Dunsparce’s first card that is not a sticker is Dunsparce from the ‘Crossing the Ruins...’ set, released in Japan on 7 July 2000. The same card came out in English in Neo Discovery (54/75). Bulbapedia’s full list of Dunsparce cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Bulbapedia lists 19 different Dunsparce cards in all, as of December 2026",
       "A Generation II Pokémon from the Johto region, number 206 in the National Pokédex",
@@ -31984,7 +32036,7 @@
     ]
   },
   "remoraid-2000-awakening-legends": {
-    "description": "Remoraid’s first card is Remoraid from the ‘Awakening Legends’ set, released in Japan on 23 November 2000. The same card came out in English in Neo Revelation (50/64). Bulbapedia’s full list of Remoraid cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Remoraid’s first card that is not a sticker is Remoraid from the ‘Awakening Legends’ set, released in Japan on 23 November 2000. The same card came out in English in Neo Revelation (50/64). Bulbapedia’s full list of Remoraid cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Bulbapedia lists 17 different Remoraid cards in all, as of December 2026",
       "A Generation II Pokémon from the Johto region, number 223 in the National Pokédex",
@@ -32184,7 +32236,7 @@
     ]
   },
   "donphan-2000-gold-silver-to-a": {
-    "description": "Donphan’s first card is Donphan from the ‘Gold, Silver, to a New World...’ set, released in Japan on 4 February 2000. The same card came out in English in Neo Genesis (21/111). Bulbapedia’s full list of Donphan cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Donphan’s first card that is not a sticker is Donphan from the ‘Gold, Silver, to a New World...’ set, released in Japan on 4 February 2000. The same card came out in English in Neo Genesis (21/111). Bulbapedia’s full list of Donphan cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Bulbapedia lists 19 different Donphan cards in all, as of December 2026",
       "A Generation II Pokémon from the Johto region, number 232 in the National Pokédex",
@@ -32387,7 +32439,7 @@
     ]
   },
   "suicune-2000-awakening-legends": {
-    "description": "Suicune’s first card is Suicune from the ‘Awakening Legends’ set, released in Japan on 23 November 2000. The same card came out in English in Neo Revelation (14/64). Bulbapedia’s full list of Suicune cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
+    "description": "Suicune’s first card that is not a sticker is Suicune from the ‘Awakening Legends’ set, released in Japan on 23 November 2000. The same card came out in English in Neo Revelation (14/64). Bulbapedia’s full list of Suicune cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan.",
     "funFacts": [
       "Bulbapedia lists 25 different Suicune cards in all, as of December 2026",
       "A Generation II Pokémon from the Johto region, number 245 in the National Pokédex",
@@ -39925,6 +39977,522 @@
       {
         "label": "Trader Cracks — 1991 Impel Terminator 2 checklist",
         "url": "https://www.tradercracks.com/1991-impel-terminator-2-judgement-day-trading-cards-checklist"
+      }
+    ]
+  },
+  "pikachu-1996-club": {
+    "description": "Pikachu’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Pikachu on the screen and a short Pokédex entry underneath. The first card of Pikachu that is not a sticker is the CoroCoro Comic Marketing Variation, dated to around 10 September 1996.\n\nThe copy shown is graded PSA 2, cert 89680144.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "2",
+      "cert": "89680144"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "charizard-1996-club": {
+    "description": "Charizard’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Charizard on the screen and a short Pokédex entry underneath. The first card of Charizard that is not a sticker is Bandai’s Carddass card, sold from 21–30 September 1996.\n\nThe copy shown is graded PSA 5, cert 89680145.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "5",
+      "cert": "89680145"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "charmander-1996-club": {
+    "description": "Charmander’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Charmander on the screen and a short Pokédex entry underneath. The first card of Charmander that is not a sticker is Bandai’s Carddass card, sold from 21–30 September 1996.\n\nThe copy shown is graded PSA 4, cert 89680141.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "4",
+      "cert": "89680141"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "squirtle-1996-club": {
+    "description": "Squirtle’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Squirtle on the screen and a short Pokédex entry underneath. The first card of Squirtle that is not a sticker is Bandai’s Carddass card, sold from 21–30 September 1996.\n\nThe copy shown is graded PSA 3, cert 89680143.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "3",
+      "cert": "89680143"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "bulbasaur-1996-club": {
+    "description": "Bulbasaur’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Bulbasaur on the screen and a short Pokédex entry underneath. The first card of Bulbasaur that is not a sticker is Bandai’s Carddass card, sold from 21–30 September 1996.\n\nThe copy shown is graded PSA 3, cert 89680142.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "3",
+      "cert": "89680142"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "pidgey-1996-club": {
+    "description": "Pidgey’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Pidgey on the screen and a short Pokédex entry underneath. The first card of Pidgey that is not a sticker is Bandai’s Carddass card, sold from 21–30 September 1996.\n\nThe copy shown is graded PSA 3, cert 89680146.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "3",
+      "cert": "89680146"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "clefairy-1996-club": {
+    "description": "Clefairy’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Clefairy on the screen and a short Pokédex entry underneath. The first card of Clefairy that is not a sticker is Bandai’s Carddass card, sold from 21–30 September 1996.\n\nThe copy shown is graded PSA 2, cert 89680149.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "2",
+      "cert": "89680149"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "jigglypuff-1996-club": {
+    "description": "Jigglypuff’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Jigglypuff on the screen and a short Pokédex entry underneath. The first card of Jigglypuff that is not a sticker is Bandai’s Carddass card, sold from 21–30 September 1996.\n\nThe copy shown is graded PSA 1.5, cert 89680150.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "1.5",
+      "cert": "89680150"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "rattata-1996-club": {
+    "description": "Rattata’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Rattata on the screen and a short Pokédex entry underneath. The first card of Rattata that is not a sticker is Bandai’s Carddass card, sold from 21–30 September 1996.\n\nThe copy shown is graded PSA 3, cert 89680147.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "3",
+      "cert": "89680147"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "nidoran-f-1996-club": {
+    "description": "Nidoran♀’s first card is a sticker. Bandai’s Pokémon Club was a 100-yen toy: a plastic case shaped like a Game Boy, holding a small vinyl figure, a sticker and candy. Part 1 reached shops in Japan in late May 1996, about three months after Pokémon Red and Green, and had ten stickers. PSA grades them as 1996 Pokemon Club Part 1.\n\nThe sticker is laid out like a Game Boy, with Nidoran♀ on the screen and a short Pokédex entry underneath. The first card of Nidoran♀ that is not a sticker is Bandai’s Carddass card, sold from 21–30 September 1996.\n\nThe copy shown is graded PSA 1.5, cert 89680148.",
+    "funFacts": [
+      "Ten Pokémon were in Part 1: Pikachu, Charizard, Charmander, Squirtle, Bulbasaur, Pidgey, Clefairy, Jigglypuff, Rattata and Nidoran♀",
+      "Dengeki Online’s history of 1996 names Pokémon Club and Bandai’s capsule figures as the first Pokémon merchandise in shops"
+    ],
+    "estimatedValue": "No single sale of this sticker is recorded here yet. A graded set of all ten, including the copy shown, sold for $50,020 at Goldin on 13 September 2025.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "1.5",
+      "cert": "89680148"
+    },
+    "sources": [
+      {
+        "label": "No Rarity 1996 — Pokémon Club and Pokémon Snack (release months, from CoroCoro Comic)",
+        "url": "https://norarity1996.com/columns/pokemon-club-snack-1996"
+      },
+      {
+        "label": "Dengeki Online — 30 years with Pokémon, 1996 (Pokémon Club in shops in May 1996)",
+        "url": "https://dengekionline.com/article/202602/67042"
+      },
+      {
+        "label": "Goldin — 1996 Pokémon Club Part 1, ten PSA-graded stickers (photograph and sale)",
+        "url": "https://goldin.co/item/1996-pokemon-club-part-1-psa-graded-collection-10-different-featuringz2zl8"
+      }
+    ]
+  },
+  "mareep-1999-amada-whf": {
+    "description": "Mareep’s first card is a sticker: W16 in the set Amada made for the World Hobby Fair, a toy and games show held across Japan. Part 1 has 30 stickers, sold ten to a 100-yen pack, and each is a 50 mm square. Mareep is shown with attack and defence numbers, a type and a level, so that two people could play stickers against each other.\n\nThe first card of Mareep that is not a sticker is the game card from Gold, Silver, to a New World....",
+    "funFacts": [
+      "PSA, CGC and Beckett have all graded stickers from this series",
+      "Parts 1 and 2 of the fair series have 60 stickers between them, and none of them is holo"
+    ],
+    "estimatedValue": "No sold data has been gathered for this sticker yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Pokémon Sticker List — World Hobby Fair stickers (checklist and months, Japanese)",
+        "url": "https://hijirino.sakura.ne.jp/pokemon-rwhf.html"
+      },
+      {
+        "label": "No Rarity 1996 — Amada’s World Hobby Fair stickers",
+        "url": "https://norarity1996.com/columns/amada-retsuden-world-hobby-fair"
+      },
+      {
+        "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
+      },
+      {
+        "label": "eBay — listing 387554311126 (photograph)",
+        "url": "https://www.ebay.com/itm/387554311126"
+      }
+    ]
+  },
+  "ampharos-1999-amada-whf": {
+    "description": "Ampharos’s first card is a sticker: W17 in the set Amada made for the World Hobby Fair, a toy and games show held across Japan. Part 1 has 30 stickers, sold ten to a 100-yen pack, and each is a 50 mm square. Ampharos is shown with attack and defence numbers, a type and a level, so that two people could play stickers against each other.\n\nThe first card of Ampharos that is not a sticker is the game card from Gold, Silver, to a New World....",
+    "funFacts": [
+      "PSA, CGC and Beckett have all graded stickers from this series",
+      "Parts 1 and 2 of the fair series have 60 stickers between them, and none of them is holo"
+    ],
+    "estimatedValue": "No sold data has been gathered for this sticker yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Pokémon Sticker List — World Hobby Fair stickers (checklist and months, Japanese)",
+        "url": "https://hijirino.sakura.ne.jp/pokemon-rwhf.html"
+      },
+      {
+        "label": "No Rarity 1996 — Amada’s World Hobby Fair stickers",
+        "url": "https://norarity1996.com/columns/amada-retsuden-world-hobby-fair"
+      },
+      {
+        "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
+      },
+      {
+        "label": "eBay — listing 387545307065 (photograph)",
+        "url": "https://www.ebay.com/itm/387545307065"
+      }
+    ]
+  },
+  "hoppip-1999-amada-whf": {
+    "description": "Hoppip’s first card is a sticker: W20 in the set Amada made for the World Hobby Fair, a toy and games show held across Japan. Part 1 has 30 stickers, sold ten to a 100-yen pack, and each is a 50 mm square. Hoppip is shown with attack and defence numbers, a type and a level, so that two people could play stickers against each other.\n\nThe first card of Hoppip that is not a sticker is the game card from Gold, Silver, to a New World....",
+    "funFacts": [
+      "PSA, CGC and Beckett have all graded stickers from this series",
+      "Parts 1 and 2 of the fair series have 60 stickers between them, and none of them is holo"
+    ],
+    "estimatedValue": "No sold data has been gathered for this sticker yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Pokémon Sticker List — World Hobby Fair stickers (checklist and months, Japanese)",
+        "url": "https://hijirino.sakura.ne.jp/pokemon-rwhf.html"
+      },
+      {
+        "label": "No Rarity 1996 — Amada’s World Hobby Fair stickers",
+        "url": "https://norarity1996.com/columns/amada-retsuden-world-hobby-fair"
+      },
+      {
+        "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
+      }
+    ]
+  },
+  "donphan-1999-amada-whf": {
+    "description": "Donphan’s first card is a sticker: W25 in the set Amada made for the World Hobby Fair, a toy and games show held across Japan. Part 1 has 30 stickers, sold ten to a 100-yen pack, and each is a 50 mm square. Donphan is shown with attack and defence numbers, a type and a level, so that two people could play stickers against each other.\n\nThe first card of Donphan that is not a sticker is the game card from Gold, Silver, to a New World....",
+    "funFacts": [
+      "PSA, CGC and Beckett have all graded stickers from this series",
+      "Parts 1 and 2 of the fair series have 60 stickers between them, and none of them is holo"
+    ],
+    "estimatedValue": "No sold data has been gathered for this sticker yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Pokémon Sticker List — World Hobby Fair stickers (checklist and months, Japanese)",
+        "url": "https://hijirino.sakura.ne.jp/pokemon-rwhf.html"
+      },
+      {
+        "label": "No Rarity 1996 — Amada’s World Hobby Fair stickers",
+        "url": "https://norarity1996.com/columns/amada-retsuden-world-hobby-fair"
+      },
+      {
+        "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
+      }
+    ]
+  },
+  "suicune-1999-amada-whf": {
+    "description": "Suicune’s first card is a sticker: W28 in the set Amada made for the World Hobby Fair, a toy and games show held across Japan. Part 1 has 30 stickers, sold ten to a 100-yen pack, and each is a 50 mm square. Suicune is shown with attack and defence numbers, a type and a level, so that two people could play stickers against each other.\n\nThe first card of Suicune that is not a sticker is the game card from Awakening Legends.",
+    "funFacts": [
+      "PSA, CGC and Beckett have all graded stickers from this series",
+      "Parts 1 and 2 of the fair series have 60 stickers between them, and none of them is holo"
+    ],
+    "estimatedValue": "No sold data has been gathered for this sticker yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Pokémon Sticker List — World Hobby Fair stickers (checklist and months, Japanese)",
+        "url": "https://hijirino.sakura.ne.jp/pokemon-rwhf.html"
+      },
+      {
+        "label": "No Rarity 1996 — Amada’s World Hobby Fair stickers",
+        "url": "https://norarity1996.com/columns/amada-retsuden-world-hobby-fair"
+      },
+      {
+        "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
+      },
+      {
+        "label": "eBay — listing 389198186339 (photograph)",
+        "url": "https://www.ebay.com/itm/389198186339"
+      }
+    ]
+  },
+  "ho-oh-1999-amada-whf": {
+    "description": "Ho-Oh’s first card is a sticker: W30 in the set Amada made for the World Hobby Fair, a toy and games show held across Japan. Part 1 has 30 stickers, sold ten to a 100-yen pack, and each is a 50 mm square. Ho-Oh is shown with attack and defence numbers, a type and a level, so that two people could play stickers against each other.\n\nThe first card of Ho-Oh that is not a sticker is the game card from Neo Revelation.",
+    "funFacts": [
+      "PSA, CGC and Beckett have all graded stickers from this series",
+      "Parts 1 and 2 of the fair series have 60 stickers between them, and none of them is holo"
+    ],
+    "estimatedValue": "No sold data has been gathered for this sticker yet.",
+    "gradedPrices": [],
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "9",
+      "cert": "92910621"
+    },
+    "sources": [
+      {
+        "label": "Pokémon Sticker List — World Hobby Fair stickers (checklist and months, Japanese)",
+        "url": "https://hijirino.sakura.ne.jp/pokemon-rwhf.html"
+      },
+      {
+        "label": "No Rarity 1996 — Amada’s World Hobby Fair stickers",
+        "url": "https://norarity1996.com/columns/amada-retsuden-world-hobby-fair"
+      },
+      {
+        "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
+      },
+      {
+        "label": "eBay — listing 116993936242 (photograph)",
+        "url": "https://www.ebay.com/itm/116993936242"
+      }
+    ]
+  },
+  "yanma-2000-amada-whf": {
+    "description": "Yanma’s first card is a sticker: W51 in the set Amada made for the World Hobby Fair, a toy and games show held across Japan. Part 2 has 30 stickers, sold ten to a 100-yen pack, and each is a 50 mm square. Yanma is shown with attack and defence numbers, a type and a level, so that two people could play stickers against each other.\n\nThe first card of Yanma that is not a sticker is the game card from Crossing the Ruins....",
+    "funFacts": [
+      "PSA, CGC and Beckett have all graded stickers from this series",
+      "Parts 1 and 2 of the fair series have 60 stickers between them, and none of them is holo"
+    ],
+    "estimatedValue": "No sold data has been gathered for this sticker yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Pokémon Sticker List — World Hobby Fair stickers (checklist and months, Japanese)",
+        "url": "https://hijirino.sakura.ne.jp/pokemon-rwhf.html"
+      },
+      {
+        "label": "No Rarity 1996 — Amada’s World Hobby Fair stickers",
+        "url": "https://norarity1996.com/columns/amada-retsuden-world-hobby-fair"
+      },
+      {
+        "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
+      }
+    ]
+  },
+  "dunsparce-2000-amada-whf": {
+    "description": "Dunsparce’s first card is a sticker: W55 in the set Amada made for the World Hobby Fair, a toy and games show held across Japan. Part 2 has 30 stickers, sold ten to a 100-yen pack, and each is a 50 mm square. Dunsparce is shown with attack and defence numbers, a type and a level, so that two people could play stickers against each other.\n\nThe first card of Dunsparce that is not a sticker is the game card from Crossing the Ruins....",
+    "funFacts": [
+      "PSA, CGC and Beckett have all graded stickers from this series",
+      "Parts 1 and 2 of the fair series have 60 stickers between them, and none of them is holo"
+    ],
+    "estimatedValue": "No sold data has been gathered for this sticker yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Pokémon Sticker List — World Hobby Fair stickers (checklist and months, Japanese)",
+        "url": "https://hijirino.sakura.ne.jp/pokemon-rwhf.html"
+      },
+      {
+        "label": "No Rarity 1996 — Amada’s World Hobby Fair stickers",
+        "url": "https://norarity1996.com/columns/amada-retsuden-world-hobby-fair"
+      },
+      {
+        "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
+      }
+    ]
+  },
+  "remoraid-2000-amada-whf": {
+    "description": "Remoraid’s first card is a sticker: W58 in the set Amada made for the World Hobby Fair, a toy and games show held across Japan. Part 2 has 30 stickers, sold ten to a 100-yen pack, and each is a 50 mm square. Remoraid is shown with attack and defence numbers, a type and a level, so that two people could play stickers against each other.\n\nThe first card of Remoraid that is not a sticker is the game card from Awakening Legends.",
+    "funFacts": [
+      "PSA, CGC and Beckett have all graded stickers from this series",
+      "Parts 1 and 2 of the fair series have 60 stickers between them, and none of them is holo"
+    ],
+    "estimatedValue": "No sold data has been gathered for this sticker yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Pokémon Sticker List — World Hobby Fair stickers (checklist and months, Japanese)",
+        "url": "https://hijirino.sakura.ne.jp/pokemon-rwhf.html"
+      },
+      {
+        "label": "No Rarity 1996 — Amada’s World Hobby Fair stickers",
+        "url": "https://norarity1996.com/columns/amada-retsuden-world-hobby-fair"
+      },
+      {
+        "label": "Wikipedia (Japanese) — World Hobby Fair, dates of each fair",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9B%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2"
       }
     ]
   }

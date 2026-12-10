@@ -584,7 +584,13 @@ type GallerySearch = {
   type?: string
   /** Pokémon only: true shows each Pokémon's first Pokémon Card Game card. */
   tcg?: true
+  /** Every list: true swaps each sticker for the first card that is not one. */
+  cards?: true
 }
+
+/** A tickbox in the query string. */
+const isOn = (v: unknown): true | undefined =>
+  v === true || v === 'true' || v === '1' || v === 1 ? true : undefined
 
 /** A query string is user input: take a value only if it is one we issue. */
 function oneOf<T extends string>(value: unknown, allowed: readonly T[]): T | undefined {
@@ -608,6 +614,7 @@ function withoutDefaults(s: GallerySearch): GallerySearch {
   if (s.region) out.region = s.region
   if (s.type) out.type = s.type
   if (s.tcg) out.tcg = true
+  if (s.cards) out.cards = true
   if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
   if (s.view && s.view !== 'gallery') out.view = s.view
   if (s.card) out.card = s.card
@@ -665,7 +672,8 @@ export const gallerySearch = (search: Record<string, unknown>): GallerySearch =>
     gen: oneOf(search.gen, GENERATIONS),
     region: oneOf(search.region, REGIONS),
     type: oneOf(search.type, TYPES),
-    tcg: search.tcg === true || search.tcg === 'true' || search.tcg === '1' || search.tcg === 1 ? true : undefined,
+    tcg: isOn(search.tcg),
+    cards: isOn(search.cards),
     sort: oneOf(search.sort, SORT_KEYS),
     view: oneOf(search.view, VIEWS),
     /* The card being read without leaving the gallery. It is a search
@@ -720,6 +728,8 @@ export function HomePage() {
   /* "Pokémon TCG only": game cards only. A Pokémon whose first card was a
      Bandai Carddass shows its first game card instead (Joe, 6 Dec 2026). */
   const tcgOnly = isPokemon && params.tcg === true
+  /* "Hide stickers" (Joe, 9 Dec 2026). Pokémon TCG only already has none. */
+  const cardsOnly = params.cards === true
   const openCardId = typeof params.card === 'string' ? params.card : undefined
 
   /* A link made before the lists became paths. Resolve it to the path it
@@ -924,7 +934,8 @@ export function HomePage() {
        panel, and a Pokémon with no first card identified has no page: drawing
        one led to a 404. There, the draw is from the entries that have one. */
     const wide = window.matchMedia('(min-width: 1024px)').matches
-    const pool = wide ? cardsInTab(tab) : cardsInTab(tab).filter((c) => !c.virtual)
+    const list = cardsInTab(tab, cardsOnly)
+    const pool = wide ? list : list.filter((c) => !c.virtual)
     let card = pool[Math.floor(Math.random() * pool.length)]
     if (open && pool.length > 1) {
       while (card.id === open) card = pool[Math.floor(Math.random() * pool.length)]
@@ -948,7 +959,7 @@ export function HomePage() {
     peekedTile.current = null
     if (peek) setTrail((t) => [...t, peek].slice(-MAX_TRAIL))
     setPeek(card)
-  }, [peek, openCardId, navigate, tab])
+  }, [peek, openCardId, navigate, tab, cardsOnly])
 
   /** Back to the card the last roll replaced. Already decoded, so instant. */
   const goBack = useCallback(() => {
@@ -1040,7 +1051,10 @@ export function HomePage() {
     }
   }, [openCardId, closeCard])
 
-  const inTab = useMemo(() => (tcgOnly ? pokemonListTcg : cardsInTab(tab)), [tab, tcgOnly])
+  const inTab = useMemo(
+    () => (tcgOnly ? pokemonListTcg : cardsInTab(tab, cardsOnly)),
+    [tab, tcgOnly, cardsOnly],
+  )
 
   /**
    * How many cards sit behind each filter. These are three constants over a
@@ -1050,8 +1064,8 @@ export function HomePage() {
    */
   const tabCounts = useMemo(
     () =>
-      Object.fromEntries(TABS.map((t) => [t, cardsInTab(t).length])) as Record<Tab, number>,
-    [],
+      Object.fromEntries(TABS.map((t) => [t, cardsInTab(t, cardsOnly).length])) as Record<Tab, number>,
+    [cardsOnly],
   )
 
   /** How many cards sit in each universe, so the dropdown can show its size. */
@@ -1079,7 +1093,7 @@ export function HomePage() {
 
   /** Whether anything inside the collapsed drawer is actually doing work. */
   const filtersChanged =
-    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
+    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
 
   const filtered = useMemo(() => {
     // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
@@ -1164,7 +1178,7 @@ export function HomePage() {
   function goTo(nextTab: Tab, nextView: View, keep?: GallerySearch) {
     navigate({
       to: listPath(nextTab, nextView),
-      search: () => withoutDefaults({ q: params.q, card: params.card, ...keep }),
+      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, ...keep }),
       resetScroll: false,
     } as unknown as NavArgs)
   }
@@ -1202,6 +1216,7 @@ export function HomePage() {
       region: undefined,
       type: undefined,
       tcg: undefined,
+      cards: undefined,
       sort: DEFAULT_SORT[tab],
     })
   }
@@ -1488,6 +1503,17 @@ export function HomePage() {
               </select>
             </label>
           )}
+
+          {/* On every list, not only Pokémon: stickers are graded and count as
+              firsts here, but some collectors want cardboard only. */}
+          <label className="control pill-check">
+            <input
+              type="checkbox"
+              checked={cardsOnly}
+              onChange={(e) => update({ cards: e.target.checked ? true : undefined })}
+            />
+            <span>Hide stickers</span>
+          </label>
 
           <label className="control pill-select w-sort">
             <span className="pill-label">Sort</span>

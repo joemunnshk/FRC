@@ -7,8 +7,11 @@ import { getUniverse } from './universes'
  * 'pokemon-tcg' holds a Pokémon's first Pokémon Card Game card when its first
  * card of any kind is something else (a Bandai Carddass, say). Those entries
  * appear only in the Pokémon list with "Pokémon TCG only" ticked.
+ *
+ * 'cards-only' holds a character's first card that is not a sticker, when the
+ * first of any kind is one. Those appear only with "Hide stickers" ticked.
  */
-export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg'
+export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg' | 'cards-only'
 
 /** A reference backing up the claims in a card's entry. */
 export interface Source {
@@ -113,6 +116,10 @@ export const CERT_LOOKUP: Partial<Record<Grader, (cert: string) => string>> = {
  */
 export interface Card {
   id: string
+  /** The entry is a sticker, so the "Hide stickers" box takes it off the lists. */
+  sticker?: true
+  /** On a sticker: the id of the character's first card that is not one. */
+  cardInstead?: string
   franchise: string
   character: string
   year: number
@@ -330,12 +337,10 @@ export function cardExists(card: Pick<Card, 'setInfo'>): boolean {
   return cardStatus(card) === 'named'
 }
 
-export const universeFirsts: Card[] = (() => {
+function firstPerUniverse(pool: Card[]): Card[] {
   const best = new Map<string, Card>()
-  for (const card of cards) {
+  for (const card of pool) {
     if (!cardExists(card)) continue
-    // A Pokémon's later game card, kept for the TCG-only list, is never a first.
-    if (card.categories.includes('pokemon-tcg')) continue
     const universe = getUniverse(card.franchise)
     const held = best.get(universe)
     if (!held) {
@@ -358,15 +363,43 @@ export const universeFirsts: Card[] = (() => {
     if (a < b) best.set(universe, card)
   }
   return [...best.values()]
-})()
+}
+
+/** Kept to stand in for another entry, so never a first in its own right. */
+const isStandIn = (c: Card) =>
+  c.categories.includes('pokemon-tcg') || c.categories.includes('cards-only')
+
+export const universeFirsts: Card[] = firstPerUniverse(cards.filter((c) => !isStandIn(c)))
+
+/** The same list with stickers hidden: the earliest card that is not one. */
+const universeFirstsCardsOnly: Card[] = firstPerUniverse(
+  cards.filter(
+    (c) =>
+      !c.sticker && (c.categories.includes('cards-only') || !c.categories.includes('pokemon-tcg')),
+  ),
+)
 
 const UNIVERSE_FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
 
 /** The cards a tab shows. Only `universe` is computed rather than tagged. */
-export function cardsInTab(tab: Tab): Card[] {
-  if (tab === 'universe') return universeFirsts
-  if (tab === 'pokemon') return pokemonList
-  return cards.filter((c) => c.categories.includes(tab))
+export function cardsInTab(tab: Tab, cardsOnly = false): Card[] {
+  if (tab === 'universe') return cardsOnly ? universeFirstsCardsOnly : universeFirsts
+  if (tab === 'pokemon') return cardsOnly ? pokemonListCardsOnly : pokemonList
+  const list = cards.filter((c) => c.categories.includes(tab))
+  return cardsOnly ? withoutStickers(list) : list
+}
+
+/**
+ * "Hide stickers": each sticker gives way to the same character's first card
+ * that is not one, named on the sticker's entry as cardInstead. A character
+ * with no such card found leaves the list.
+ */
+function withoutStickers(list: Card[]): Card[] {
+  return list.flatMap((c) => {
+    if (!c.sticker) return [c]
+    const instead = cards.find((x) => x.id === c.cardInstead)
+    return instead && !list.includes(instead) ? [instead] : []
+  })
 }
 
 /** Whether this card is the first of its universe, for the card's own page. */
@@ -547,6 +580,7 @@ export const TAB_LABELS_SHORT: Record<Tab, string> = {
 export const CATEGORY_LABELS: Record<Category, string> = {
   pokemon: 'Pokémon',
   'pokemon-tcg': 'Pokémon TCG',
+  'cards-only': 'First non-sticker',
   media: 'Top Grossing Media Franchises',
   tcg: 'Trading Card Games',
   rookies: 'Rookies',
@@ -559,6 +593,7 @@ export const CATEGORY_LABELS: Record<Category, string> = {
 export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
   pokemon: 'Pokémon',
   'pokemon-tcg': 'Pokémon TCG',
+  'cards-only': 'First non-sticker',
   media: 'Media',
   tcg: 'Card Games',
   rookies: 'Rookies',
@@ -872,7 +907,7 @@ export const pokemonList: Card[] = DEX.map((d) => {
  * licensed cards that came first: Bandai Carddass (1996 onward), Bandai's
  * Anime Collection, and the like. setInfo names the maker first.
  */
-export const isPokemonTcg = (c: Pick<Card, 'setInfo'>) => !/^(Bandai|Meiji|Topsun|Top Seika)\b/.test(c.setInfo)
+export const isPokemonTcg = (c: Pick<Card, 'setInfo'>) => !/^(Bandai|Amada|Meiji|Topsun|Top Seika)\b/.test(c.setInfo)
 
 /**
  * The Pokémon list with "Pokémon TCG only" ticked: each Pokémon's first game
@@ -885,6 +920,27 @@ export const pokemonListTcg: Card[] = pokemonList.map((entry) => {
   const game = cards.find((c) => c.categories.includes('pokemon-tcg') && fold2(c.character) === fold2(entry.character))
   return game ? { ...game, dex: entry.dex } : dexOnly(entry.dex!)
 })
+
+/** The Pokémon list with stickers hidden. Every Pokémon keeps its place. */
+export const pokemonListCardsOnly: Card[] = pokemonList.map((entry) => {
+  if (!entry.sticker) return entry
+  const instead = cards.find((c) => c.id === entry.cardInstead)
+  return instead ? { ...instead, dex: entry.dex } : dexOnly(entry.dex!)
+})
+
+/**
+ * The other half of a sticker and card pair, for the entry's own page: a
+ * sticker points at the first card that is not one, and that card back at it.
+ */
+export function stickerPair(card: Card): { label: string; card: Card } | null {
+  if (card.sticker) {
+    const instead = cards.find((c) => c.id === card.cardInstead)
+    return instead ? { label: 'First card that is not a sticker', card: instead } : null
+  }
+  if (!card.categories.includes('cards-only')) return null
+  const sticker = cards.find((c) => c.cardInstead === card.id)
+  return sticker ? { label: 'First of any kind, a sticker', card: sticker } : null
+}
 
 /** Whether the entry's note is an open question rather than an explanation. */
 export const hasOpenQuestion = (c: Pick<Card, 'note' | 'noteKind'>) =>

@@ -15,6 +15,9 @@ Same four tests as every other entry (see the method page):
 
 1. **A card.** Gradeable cardboard. Postcards, round discs, stickers on sheets
    too big to slab, tazos and pogs do not count; mention them in the note.
+   A sticker counts if the whole uncut piece fits PSA's standard card holder.
+   Set `sticker: true` and `cardInstead: <id>` on it, and keep the first
+   non-sticker card as a `cards-only` entry for the "Hide stickers" box.
 2. **Licensed.** Official Pokémon product (Nintendo / Creatures / Game Freak /
    The Pokémon Company, or their licensees such as Bandai, Topsun, Meiji).
 3. **Earliest set**, worldwide. Japanese releases nearly always come first.
