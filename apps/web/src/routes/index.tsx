@@ -1610,7 +1610,7 @@ export function HomePage() {
           </button>
           <div id="tick-options" className={`ticks${showTicks ? ' is-open' : ''}`}>
             {isPokemon && (
-              <label className="control tick">
+              <label className="control tick" title="Show each Pokémon’s first card from the trading card game">
                 <input
                   type="checkbox"
                   checked={tcgOnly}
@@ -1622,7 +1622,7 @@ export function HomePage() {
             {/* Stickers are graded and count as firsts here, but some
                 collectors want cardboard only. */}
             {hasStickers && (
-              <label className="control tick">
+              <label className="control tick" title="Swap each sticker for the character’s first card that is not one">
                 <input
                   type="checkbox"
                   checked={cardsOnly}
@@ -1632,7 +1632,7 @@ export function HomePage() {
               </label>
             )}
             {hasOddballs && (
-              <label className="control tick" title="Menko, phone cards, Carddass, playing cards, giveaways and the like">
+              <label className="control tick" title="Swap menko, phone cards, Carddass, playing cards, giveaways and the like for the character’s first standard card">
                 <input
                   type="checkbox"
                   checked={noOddballs}
@@ -1641,7 +1641,7 @@ export function HomePage() {
                 <span>Hide oddballs</span>
               </label>
             )}
-            <label className="control tick">
+            <label className="control tick" title="Untick to see entries with no photograph yet">
               <input
                 type="checkbox"
                 checked={picturesOnly}

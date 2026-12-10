@@ -1,10 +1,10 @@
 {
-  "lede": "Every entry here claims to name a character’s first trading card. That is a stronger claim than it sounds, and it is the one this collection has got wrong most often.",
+  "lede": "A fictional character’s rookie card is the first licensed card ever printed with them on it. This page explains how that card is chosen, what the filters do and what the collecting terms mean.",
   "intro": "Fictional characters have no rookie season to anchor the term, so this collection uses four tests. An entry has to pass all four.",
   "tests": [
     {
       "title": "It has to be a card.",
-      "body": "Something PSA or CGC would put in a holder: licensed cardboard, printed to be kept. Stickers, menko, promos, telephone cards and playing-card decks all count, and all are graded. Tattoos, transfers, pogs and tokens do not — nothing you stick to your arm or stack on a table. Nor do postcards or round discs: where one is earlier than the first card, the entry mentions it in its note. A sticker counts if the whole piece, uncut as it was issued, fits PSA’s standard card holder; a sheet that has to be cut first does not. Tick Hide stickers on any list to see each character’s first card that is not a sticker instead. Where the line is arguable the entry says so out loud."
+      "body": "Something PSA or CGC would put in a holder: licensed cardboard, printed to be kept. Stickers, menko, promos, telephone cards and playing-card decks all count, and all are graded. Tattoos, transfers, pogs and tokens do not — nothing you stick to your arm or stack on a table. Nor do postcards or round discs: where one is earlier than the first card, the entry mentions it in its note. A sticker counts if the whole piece, uncut as it was issued, fits PSA’s standard card holder; a sheet that has to be cut first does not. Where the line is arguable the entry says so out loud."
     },
     {
       "title": "It has to be officially licensed.",
@@ -16,7 +16,71 @@
     },
     {
       "title": "Within that set, the lowest-numbered card that shows the character in the artwork.",
-      "body": "Shows, not names. A character on the card is on the card whether or not the caption mentions them, and the scene card collectors chase usually sits far above the one that comes first. Genie is #6 of the 1993 SkyBox Aladdin set, not the #43 scene card this collection named for months."
+      "body": "Shows, not names. A character on the card is on the card whether or not the caption mentions them, and the scene card collectors chase usually sits far above the one that comes first. Genie is #6 of the 1993 SkyBox Aladdin set, not the better-known #43."
+    }
+  ],
+  "filters": [
+    {
+      "term": "Hide stickers",
+      "body": "Swaps each sticker for the same character’s first card that is not a sticker."
+    },
+    {
+      "term": "Hide oddballs",
+      "body": "Swaps each oddball (explained below) for the same character’s first standard trading card."
+    },
+    {
+      "term": "Pokémon TCG only",
+      "body": "On the Pokémon list. Shows each Pokémon’s first card from the Pokémon Trading Card Game, the one people play. Without it you see the first card of any kind, which is often a Japanese Carddass."
+    },
+    {
+      "term": "Hide cards without pictures",
+      "body": "Already ticked when you arrive. Untick it to see entries that have no photograph yet."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Oddball",
+      "body": "A licensed card that is not a standard trading card. Here that means menko, telephone cards, Carddass, playing cards and family card games, giveaways, and cards cut out of a magazine. They count as rookie cards, but many collectors prefer a standard one, so you can hide them."
+    },
+    {
+      "term": "Standard trading card",
+      "body": "A card made to be collected or played with and sold in shops, usually in packs, boxes or starter decks."
+    },
+    {
+      "term": "Menko",
+      "body": "Japanese game cards on thick card, round or rectangular. Players throw one down to flip another over."
+    },
+    {
+      "term": "Carddass",
+      "body": "Bandai’s cards from Japanese vending machines, sold since 1988. Many anime and game characters had their first card here."
+    },
+    {
+      "term": "Telephone card",
+      "body": "A prepaid card for public telephones. Japan printed thousands with characters on them, and collectors grade them like trading cards."
+    },
+    {
+      "term": "Sticker",
+      "body": "A peel-off sticker from a pack or an album set. Stickers count as rookie cards here, and can be hidden."
+    },
+    {
+      "term": "TCG",
+      "body": "Trading card game: cards you play with as well as collect, such as Pokémon, Magic or Yu-Gi-Oh!"
+    },
+    {
+      "term": "Promo",
+      "body": "A card given away or sold outside the normal set, for example at an event or with a magazine."
+    },
+    {
+      "term": "Raw",
+      "body": "A card that has not been graded."
+    },
+    {
+      "term": "Graded",
+      "body": "A card checked by a company such as PSA, CGC or Beckett, scored for condition, usually out of 10, and sealed in a plastic holder called a slab."
+    },
+    {
+      "term": "PSA population",
+      "body": "How many copies PSA has graded. A low number can mean a card is rare, or only that few people have sent one in."
     }
   ]
 }

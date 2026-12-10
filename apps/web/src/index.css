@@ -2296,6 +2296,8 @@ main:focus {
    is why tightening the lede alone never moved anything. */
 .method-page h2 {
   margin: 1.9rem 0 0.7rem;
+  /* A link to a heading must clear the sticky header. */
+  scroll-margin-top: 5rem;
   font-size: 1.05rem;
   font-family: var(--mono);
   text-transform: uppercase;
@@ -2377,6 +2379,24 @@ main:focus {
 
 .rule-list strong {
   color: var(--ink);
+}
+
+.term-list {
+  margin: 1rem 0 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.term-list dt {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.term-list dd {
+  margin: 0.1rem 0 0;
+  line-height: 1.6;
+  color: var(--ink-soft);
 }
 
 /* "Find one" — search links, deliberately not styled as buy buttons. This is

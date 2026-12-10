@@ -59,23 +59,6 @@ function MethodPage() {
         ))}
       </ol>
       <p>
-        The first test used to be narrower: telephone cards and playing-card decks were excluded on
-        the grounds that you use them rather than collect them. That line never survived contact
-        with the collection. Donald Duck’s 1938 first card is from a card game, Winnie-the-Pooh’s
-        1965 first card is from a card game, and Hello Kitty’s 1976 first card is an ordinary
-        playing deck. Japanese telephone cards are catalogued, traded and graded exactly like
-        trading cards, and through the 1980s they were often the only licensed card a character
-        had. So the rule now asks what it should have asked from the start: was it printed on card
-        stock, under licence, with the character on it.
-      </p>
-      <p>
-        Collectors often call cards like these oddballs, and not everyone counts them: menko
-        (Japanese game cards on thick card), telephone cards, Carddass and other vending-machine
-        cards, playing cards and family card games, and giveaways. “Hide oddballs” swaps each one
-        for the character’s first ordinary trading card, and “Hide stickers” does the same for
-        stickers. Where no such card has been found, the entry stays, so nobody leaves the list.
-      </p>
-      <p>
         The fourth test assumes a number, and plenty of sets never printed one. Magic’s 1993 Alpha
         has 295 cards and no collector numbers; Decipher’s Star Wars and Lord of the Rings sets,
         Sorcery, and most album stickers are the same. Where a set numbers nothing, the rule cannot
@@ -84,17 +67,23 @@ function MethodPage() {
         measurement, and it is marked as one rather than dressed up as a checklist position.
       </p>
       <p>
-        The fourth test is the one this collection keeps getting wrong, and it has a tell: when a
-        set’s title character is indexed at anything other than its first card, the number is
-        probably wrong. Every such entry is now flagged and re-checked.
-      </p>
-      <p>
         There is no agreed definition to borrow, even in sports cards where the term comes from.
         PSA’s own glossary is loose: a player’s first year of cards, and a player may have several
         rookie cards. Other collectors insist on the first widely distributed card in a licensed
         manufacturer’s base set, which is why Mickey Mantle’s 1952 Topps is called his rookie by
         almost everyone although his 1951 Bowman came first.
       </p>
+
+      <h2 id="filters">What the filters do</h2>
+      <p>
+        The tickboxes are above each list, under Options on a phone. A list only shows the ones it
+        needs. The sticker and oddball boxes swap a card, they do not remove the character. If no
+        replacement has been found, the original card stays.
+      </p>
+      <Definitions items={RULES.filters} />
+
+      <h2 id="terms">Collecting terms</h2>
+      <Definitions items={RULES.terms} />
 
       <h2>Where the prices come from</h2>
       <p>
@@ -165,5 +154,18 @@ function MethodPage() {
         Browse all {cards.length} cards
       </Link>
     </div>
+  )
+}
+
+function Definitions({ items }: { items: { term: string; body: string }[] }) {
+  return (
+    <dl className="term-list">
+      {items.map((item) => (
+        <div key={item.term}>
+          <dt>{item.term}</dt>
+          <dd>{item.body}</dd>
+        </div>
+      ))}
+    </dl>
   )
 }
