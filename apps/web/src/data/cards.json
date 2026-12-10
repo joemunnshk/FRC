@@ -3983,8 +3983,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 — one of the six clear “animation cel” cards the box advertises — which is itself sold as a Shrek rookie at  to . Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first.",
-    "noteKind": "info"
+    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 — one of the six clear “animation cel” cards the box advertises — which is itself sold as a Shrek rookie. Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first. Dart’s promo card P-1 also shows Shrek, with the words ‘Coming May 2001’, so it was probably given out before the set."
   },
   {
     "id": "donkey-2001-dart",
@@ -4702,7 +4701,7 @@
     "rawPriceUsd": "$20 – $70",
     "priceBasis": "raw",
     "image": "sanji-2000-carddass-audit.jpg",
-    "note": ""
+    "note": "He is also on card C-J1, a giveaway from Bandai’s stand at Jump Festa 2000, reported as 18 and 19 December 1999. That would make it his first card."
   },
   {
     "mediaRank": null,
@@ -11314,7 +11313,7 @@
     "franchise": "Pokémon",
     "character": "Vileplume",
     "year": 1996,
-    "setInfo": "Bandai Pokémon Carddass Part 1 No.045, Japan, 21–30 September 1996; red and green versions",
+    "setInfo": "Bandai Pokémon Carddass Part 2 No.045, Japan, 1–10 October 1996; red and green versions",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "pk-vileplume-1996.jpg",
@@ -11325,7 +11324,7 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-09-21",
+    "released": "1996-10-01",
     "oddball": true,
     "ordinaryInstead": "vileplume-1997-pokemon-jungle"
   },
@@ -11355,7 +11354,7 @@
     "franchise": "Pokémon",
     "character": "Paras",
     "year": 1996,
-    "setInfo": "Bandai Pokémon Carddass Part 2 No.046, Japan, 1–10 October 1996; red and green versions",
+    "setInfo": "Bandai Pokémon Carddass Part 1 No.046, Japan, 21–30 September 1996; red and green versions",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "pk-paras-1996.jpg",
@@ -11366,7 +11365,7 @@
       "cards-only"
     ],
     "note": "",
-    "released": "1996-10-01",
+    "released": "1996-09-21",
     "oddball": true,
     "ordinaryInstead": "paras-1997-pokemon-jungle"
   },
