@@ -600,6 +600,8 @@ type GallerySearch = {
   tcg?: true
   /** Every list: true swaps each sticker for the first card that is not one. */
   cards?: true
+  /** Every list: true swaps each menko or telephone card for an ordinary one. */
+  odd?: true
   /** Every list: true also shows entries with no photograph, hidden by default. */
   nopics?: true
 }
@@ -631,6 +633,7 @@ function withoutDefaults(s: GallerySearch): GallerySearch {
   if (s.type) out.type = s.type
   if (s.tcg) out.tcg = true
   if (s.cards) out.cards = true
+  if (s.odd) out.odd = true
   if (s.nopics) out.nopics = true
   if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
   if (s.view && s.view !== 'gallery') out.view = s.view
@@ -691,6 +694,7 @@ export const gallerySearch = (search: Record<string, unknown>): GallerySearch =>
     type: oneOf(search.type, TYPES),
     tcg: isOn(search.tcg),
     cards: isOn(search.cards),
+    odd: isOn(search.odd),
     nopics: isOn(search.nopics),
     sort: oneOf(search.sort, SORT_KEYS),
     view: oneOf(search.view, VIEWS),
@@ -748,6 +752,12 @@ export function HomePage() {
   const tcgOnly = isPokemon && params.tcg === true
   /* "Hide stickers" (Joe, 9 Dec 2026). Pokémon TCG only already has none. */
   const cardsOnly = params.cards === true
+  /* "Hide menko and phone cards" (Joe, 9 Dec 2026). */
+  const noOddballs = params.odd === true
+  const hide = useMemo(
+    () => ({ stickers: cardsOnly, oddballs: noOddballs }),
+    [cardsOnly, noOddballs],
+  )
   /* Entries with no photograph are hidden until a reader asks for them
      (Joe, 9 Dec 2026). Their pages and search-engine listings are unchanged. */
   const picturesOnly = params.nopics !== true
@@ -955,8 +965,8 @@ export function HomePage() {
        panel, and a Pokémon with no first card identified has no page: drawing
        one led to a 404. There, the draw is from the entries that have one. */
     const wide = window.matchMedia('(min-width: 1024px)').matches
-    const all = cardsInTab(tab, cardsOnly)
-    const list = picturesOnly ? withPictures(all) : all
+    const all = cardsInTab(tab, hide)
+    const list = picturesOnly ? withPictures(all, hide) : all
     const pool = wide ? list : list.filter((c) => !c.virtual)
     let card = pool[Math.floor(Math.random() * pool.length)]
     if (open && pool.length > 1) {
@@ -981,7 +991,7 @@ export function HomePage() {
     peekedTile.current = null
     if (peek) setTrail((t) => [...t, peek].slice(-MAX_TRAIL))
     setPeek(card)
-  }, [peek, openCardId, navigate, tab, cardsOnly, picturesOnly])
+  }, [peek, openCardId, navigate, tab, hide, picturesOnly])
 
   /** Back to the card the last roll replaced. Already decoded, so instant. */
   const goBack = useCallback(() => {
@@ -1074,15 +1084,16 @@ export function HomePage() {
   }, [openCardId, closeCard])
 
   const everyInTab = useMemo(
-    () => (tcgOnly ? pokemonListTcg : cardsInTab(tab, cardsOnly)),
-    [tab, tcgOnly, cardsOnly],
+    () => (tcgOnly ? pokemonListTcg : cardsInTab(tab, hide)),
+    [tab, tcgOnly, hide],
   )
   const inTab = useMemo(
-    () => (picturesOnly ? withPictures(everyInTab) : everyInTab),
-    [everyInTab, picturesOnly],
+    () => (picturesOnly ? withPictures(everyInTab, hide) : everyInTab),
+    [everyInTab, hide, picturesOnly],
   )
   /* A list with no stickers in it has no use for the box that hides them. */
   const hasStickers = useMemo(() => cardsInTab(tab).some((c) => c.sticker), [tab])
+  const hasOddballs = useMemo(() => cardsInTab(tab).some((c) => c.oddball), [tab])
 
   /**
    * How many cards sit behind each filter. These are three constants over a
@@ -1094,11 +1105,11 @@ export function HomePage() {
     () =>
       Object.fromEntries(
         TABS.map((t) => {
-          const list = cardsInTab(t, cardsOnly)
-          return [t, (picturesOnly ? withPictures(list) : list).length]
+          const list = cardsInTab(t, hide)
+          return [t, (picturesOnly ? withPictures(list, hide) : list).length]
         }),
       ) as Record<Tab, number>,
-    [cardsOnly, picturesOnly],
+    [hide, picturesOnly],
   )
 
   /** How many cards sit in each universe, so the dropdown can show its size. */
@@ -1126,7 +1137,7 @@ export function HomePage() {
 
   /** Whether anything inside the collapsed drawer is actually doing work. */
   const filtersChanged =
-    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || !picturesOnly || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
+    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || !picturesOnly || sort !== DEFAULT_SORT[tab] || view !== 'gallery'
 
   const matches = useCallback(
     (card: Card) => {
@@ -1219,7 +1230,7 @@ export function HomePage() {
   function goTo(nextTab: Tab, nextView: View, keep?: GallerySearch) {
     navigate({
       to: listPath(nextTab, nextView),
-      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, nopics: params.nopics, ...keep }),
+      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, odd: params.odd, nopics: params.nopics, ...keep }),
       resetScroll: false,
     } as unknown as NavArgs)
   }
@@ -1258,6 +1269,7 @@ export function HomePage() {
       type: undefined,
       tcg: undefined,
       cards: undefined,
+      odd: undefined,
       nopics: undefined,
       sort: DEFAULT_SORT[tab],
     })
@@ -1578,6 +1590,16 @@ export function HomePage() {
                   onChange={(e) => update({ cards: e.target.checked ? true : undefined })}
                 />
                 <span>Hide stickers</span>
+              </label>
+            )}
+            {hasOddballs && (
+              <label className="control tick" title="Menko are Japanese game cards on thick card">
+                <input
+                  type="checkbox"
+                  checked={noOddballs}
+                  onChange={(e) => update({ odd: e.target.checked ? true : undefined })}
+                />
+                <span>Hide menko and phone cards</span>
               </label>
             )}
             <label className="control tick">

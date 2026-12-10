@@ -10,8 +10,10 @@ import { getUniverse } from './universes'
  *
  * 'cards-only' holds a character's first card that is not a sticker, when the
  * first of any kind is one. Those appear only with "Hide stickers" ticked.
+ *
+ * 'ordinary-only' does the same for menko and telephone cards.
  */
-export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg' | 'cards-only'
+export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg' | 'cards-only' | 'ordinary-only'
 
 /** A reference backing up the claims in a card's entry. */
 export interface Source {
@@ -120,6 +122,10 @@ export interface Card {
   sticker?: true
   /** On a sticker: the id of the character's first card that is not one. */
   cardInstead?: string
+  /** The entry is a menko or a telephone card, which have their own box. */
+  oddball?: true
+  /** On one of those: the id of the character's first ordinary card. */
+  ordinaryInstead?: string
   franchise: string
   character: string
   year: number
@@ -367,39 +373,74 @@ function firstPerUniverse(pool: Card[]): Card[] {
 
 /** Kept to stand in for another entry, so never a first in its own right. */
 const isStandIn = (c: Card) =>
-  c.categories.includes('pokemon-tcg') || c.categories.includes('cards-only')
+  c.categories.includes('pokemon-tcg') ||
+  c.categories.includes('cards-only') ||
+  c.categories.includes('ordinary-only')
 
 export const universeFirsts: Card[] = firstPerUniverse(cards.filter((c) => !isStandIn(c)))
 
-/** The same list with stickers hidden: the earliest card that is not one. */
-const universeFirstsCardsOnly: Card[] = firstPerUniverse(
-  cards.filter(
-    (c) =>
-      !c.sticker && (c.categories.includes('cards-only') || !c.categories.includes('pokemon-tcg')),
-  ),
-)
+/**
+ * What a reader has asked not to see. `oddballs` is menko and telephone cards:
+ * licensed, graded and counted as firsts here, but not what every collector
+ * means by a trading card.
+ */
+export interface Hidden {
+  stickers?: boolean
+  oddballs?: boolean
+}
+
+const isHidden = (c: Card, hide: Hidden): boolean =>
+  (!!hide.stickers && !!c.sticker) || (!!hide.oddballs && !!c.oddball)
+
+/**
+ * The same character's first card of a kind the reader does want. A sticker
+ * can give way to a telephone card and that to an ordinary card, so this
+ * follows the links until one is allowed.
+ */
+function standInFor(card: Card, hide: Hidden): Card | undefined {
+  let at: Card | undefined = card
+  for (let step = 0; at && isHidden(at, hide) && step < 4; step++) {
+    const next: string | undefined = at.sticker && hide.stickers ? at.cardInstead : at.ordinaryInstead
+    at = cards.find((x) => x.id === next)
+  }
+  return at && !isHidden(at, hide) ? at : undefined
+}
+
+const firstsByHidden = new Map<string, Card[]>()
+
+/** The franchise list with kinds hidden: the earliest card of the rest. */
+function universeFirstsWithout(hide: Hidden): Card[] {
+  const key = `${!!hide.stickers}/${!!hide.oddballs}`
+  const held = firstsByHidden.get(key)
+  if (held) return held
+  const list = firstPerUniverse([
+    ...new Set(cards.filter((c) => !isStandIn(c)).map((c) => standInFor(c, hide) ?? c)),
+  ])
+  firstsByHidden.set(key, list)
+  return list
+}
 
 const UNIVERSE_FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
 
 /** The cards a tab shows. Only `universe` is computed rather than tagged. */
-export function cardsInTab(tab: Tab, cardsOnly = false): Card[] {
-  if (tab === 'universe') return cardsOnly ? universeFirstsCardsOnly : universeFirsts
-  if (tab === 'pokemon') return cardsOnly ? pokemonListCardsOnly : pokemonList
-  const list = cards.filter((c) => c.categories.includes(tab))
-  return cardsOnly ? withoutStickers(list) : list
+export function cardsInTab(tab: Tab, hide: Hidden = {}): Card[] {
+  if (tab === 'universe') {
+    return hide.stickers || hide.oddballs ? universeFirstsWithout(hide) : universeFirsts
+  }
+  if (tab === 'pokemon') return hide.stickers ? pokemonListCardsOnly : pokemonList
+  return swapHidden(
+    cards.filter((c) => c.categories.includes(tab)),
+    hide,
+  )
 }
 
 /**
- * "Hide stickers": each sticker gives way to the same character's first card
- * that is not one, named on the sticker's entry as cardInstead. A character
- * with no such card found leaves the list.
+ * "Hide stickers" and "Hide menko and phone cards": each hidden entry gives
+ * way to the same character's first card of another kind. A character never
+ * leaves the list: with nothing to swap in, the entry stays (Joe, 9 Dec 2026).
  */
-function withoutStickers(list: Card[]): Card[] {
-  return list.flatMap((c) => {
-    if (!c.sticker) return [c]
-    const instead = cards.find((x) => x.id === c.cardInstead)
-    return instead && !list.includes(instead) ? [instead] : []
-  })
+function swapHidden(list: Card[], hide: Hidden): Card[] {
+  return [...new Set(list.map((c) => standInFor(c, hide) ?? c))]
 }
 
 /** Whether a list has a photograph to show for this entry. */
@@ -408,12 +449,14 @@ export const hasPicture = (card: Card): boolean => !card.virtual && !!card.image
 /**
  * "Hide cards without pictures": a sticker with no photograph gives way to the
  * same character's first non-sticker card if that one has been photographed,
- * so the character stays in the list.
+ * so the character stays in the list. A card swapped in by one of the other
+ * boxes stays too, photographed or not, for the same reason.
  */
-export function withPictures(list: Card[]): Card[] {
+export function withPictures(list: Card[], hide: Hidden = {}): Card[] {
   return list.flatMap((c) => {
-    if (hasPicture(c)) return [c]
+    if (hasPicture(c) || (isStandIn(c) && !c.dex)) return [c]
     const instead = c.sticker ? cards.find((x) => x.id === c.cardInstead) : undefined
+    if (instead && isHidden(instead, hide)) return [standInFor(instead, hide) ?? instead]
     return instead && hasPicture(instead) && !list.includes(instead)
       ? [c.dex ? { ...instead, dex: c.dex } : instead]
       : []
@@ -599,6 +642,7 @@ export const CATEGORY_LABELS: Record<Category, string> = {
   pokemon: 'Pokémon',
   'pokemon-tcg': 'Pokémon TCG',
   'cards-only': 'First non-sticker',
+  'ordinary-only': 'First ordinary card',
   media: 'Top Grossing Media Franchises',
   tcg: 'Trading Card Games',
   rookies: 'Rookies',
@@ -612,6 +656,7 @@ export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
   pokemon: 'Pokémon',
   'pokemon-tcg': 'Pokémon TCG',
   'cards-only': 'First non-sticker',
+  'ordinary-only': 'First ordinary card',
   media: 'Media',
   tcg: 'Card Games',
   rookies: 'Rookies',
@@ -850,7 +895,7 @@ export function headSrc(card: Card): string | null {
   // there is, so it is the headshot, carded or not.
   if (card.dex) return dexArt(card)
   // A sticker and the card that stands in for it are the same character.
-  const id = HEADS.has(card.id) ? card.id : stickerPair(card)?.card.id
+  const id = HEADS.has(card.id) ? card.id : cardPairs(card).find((p) => HEADS.has(p.card.id))?.card.id
   return id && HEADS.has(id) ? `${import.meta.env.BASE_URL}cards/heads/${id}.webp` : null
 }
 
@@ -949,17 +994,29 @@ export const pokemonListCardsOnly: Card[] = pokemonList.map((entry) => {
 })
 
 /**
- * The other half of a sticker and card pair, for the entry's own page: a
- * sticker points at the first card that is not one, and that card back at it.
+ * The other entries for the same character, for the entry's own page: a
+ * sticker points at the first card that is not one, a menko or telephone card
+ * at the first ordinary card, and each of those back at what it stands in for.
  */
-export function stickerPair(card: Card): { label: string; card: Card } | null {
-  if (card.sticker) {
-    const instead = cards.find((c) => c.id === card.cardInstead)
-    return instead ? { label: 'First card that is not a sticker', card: instead } : null
+export function cardPairs(card: Card): { label: string; card: Card }[] {
+  const out: { label: string; card: Card }[] = []
+  const add = (label: string, other?: Card) => {
+    if (other) out.push({ label, card: other })
   }
-  if (!card.categories.includes('cards-only')) return null
-  const sticker = cards.find((c) => c.cardInstead === card.id)
-  return sticker ? { label: 'First of any kind, a sticker', card: sticker } : null
+  if (card.sticker) {
+    add('First card that is not a sticker', cards.find((c) => c.id === card.cardInstead))
+  }
+  if (card.categories.includes('cards-only')) {
+    add('First of any kind, a sticker', cards.find((c) => c.cardInstead === card.id))
+  }
+  if (card.oddball) {
+    add('First ordinary trading card', cards.find((c) => c.id === card.ordinaryInstead))
+  }
+  if (card.categories.includes('ordinary-only')) {
+    const odd = cards.find((c) => c.ordinaryInstead === card.id)
+    add(/menko/i.test(odd?.setInfo ?? '') ? 'Earlier, a menko' : 'Earlier, a telephone card', odd)
+  }
+  return out
 }
 
 /** Whether the entry's note is an open question rather than an explanation. */

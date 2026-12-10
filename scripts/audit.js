@@ -264,6 +264,16 @@ cards.forEach((c) => {
     if (!c.sticker) add('A. cardInstead on an entry that is not a sticker', c.id)
     if (!to || to.sticker) add('A. cardInstead leads nowhere or to a sticker', c.id)
   }
+  // The same for menko and telephone cards and their own box.
+  const named = /menko|telephone card/i.test(c.setInfo) && !/^No card identified/.test(c.setInfo)
+  if (named && !c.oddball) add('A. menko or telephone card not marked oddball', c.id)
+  if (c.oddball) {
+    const to = cards.find((x) => x.id === c.ordinaryInstead)
+    if (!to || to.oddball || to.sticker) add('A. oddball with no ordinary card to show instead', c.id)
+  }
+  if (c.categories.includes('ordinary-only') && !cards.some((x) => x.ordinaryInstead === c.id)) {
+    add('A. ordinary card no oddball points to', c.id)
+  }
   // "Hide stickers" swaps the character's card in. With no card, or a card with
   // no photograph, the character would drop out of the list instead.
   if (c.sticker && !c.dex && !c.categories.includes('pokemon')) {
@@ -326,7 +336,7 @@ const seen = {}
 cards.forEach((c) => {
   // The same goes for the card that stands in for a sticker (9 Dec 2026).
   const cats = c.categories || []
-  const tcgAlt = cats.includes('cards-only') ? ' | card' : cats.includes('pokemon-tcg') ? ' | tcg' : ''
+  const tcgAlt = cats.includes('ordinary-only') ? ' | ordinary' : cats.includes('cards-only') ? ' | card' : cats.includes('pokemon-tcg') ? ' | tcg' : ''
   const k = c.character.toLowerCase().trim() + ' | ' + c.year + tcgAlt
   ;(seen[k] = seen[k] || []).push(c.id)
 })

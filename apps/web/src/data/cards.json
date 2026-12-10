@@ -147,7 +147,27 @@
       "media",
       "rookies"
     ],
-    "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. The copy shown is CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing. Since March 2026 CGC has labelled these menko ‘c. 1985’, because no production records survive. mariomenko.com still dates this one to 1981."
+    "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. The copy shown is CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing. Since March 2026 CGC has labelled these menko ‘c. 1985’, because no production records survive. mariomenko.com still dates this one to 1981.",
+    "oddball": true,
+    "ordinaryInstead": "mario-1982-topps-rub-off"
+  },
+  {
+    "id": "mario-1982-topps-rub-off",
+    "franchise": "Super Mario",
+    "character": "Mario",
+    "year": 1982,
+    "setInfo": "Topps Donkey Kong rub-off game card, the girder screen (USA, 1982, one of 4, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "donkey-kong-1982-topps-rub-off.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The set's 32 stickers came in the same packs. The four rub-off cards have no numbers and all show the same three characters, so the first screen of the arcade game is used.",
+    "noteKind": "info"
   },
   {
     "id": "spongebob-2003-upper-deck",
@@ -1374,7 +1394,28 @@
       "media",
       "rookies"
     ],
-    "note": "The month of issue is not known, and whether an earlier 1986 Dragon Ball card exists has not been checked. The only photograph found is a small dealer image."
+    "note": "The month of issue is not known, and whether an earlier 1986 Dragon Ball card exists has not been checked. The only photograph found is a small dealer image.",
+    "oddball": true,
+    "ordinaryInstead": "goku-1988-carddass-1"
+  },
+  {
+    "id": "goku-1988-carddass-1",
+    "franchise": "Dragon Ball",
+    "character": "Son Goku",
+    "year": 1988,
+    "setInfo": "Bandai Dragon Ball Carddass Set 1 No. 1 孫悟空 ‘Son Goku’, prism (Japan, November 1988)",
+    "rawPriceUsd": "$410 – $705",
+    "priceBasis": "raw",
+    "image": "dragonball.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "",
+    "rawMedian": "$515",
+    "rawSales": 8
   },
   {
     "id": "dbz-ccg-2000-saiyan-saga",
@@ -1645,7 +1686,26 @@
         "file": "powerrangers.jpg",
         "caption": "The painted Gorenger menko this page showed before. Their maker is unknown and they may be unlicensed."
       }
-    ]
+    ],
+    "oddball": true,
+    "ordinaryInstead": "akaranger-1975-yamakatsu-2"
+  },
+  {
+    "id": "akaranger-1975-yamakatsu-2",
+    "franchise": "Power Rangers",
+    "character": "Akaranger",
+    "year": 1975,
+    "setInfo": "Yamakatsu 秘密戦隊ゴレンジャー mini card, series 1 #2 (Japan, 1975)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "akaranger-1975-yamakatsu-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The number comes from the seller, who lists the cards one by one; the back was not seen. #1 shows Kiranger, the yellow member, alone. Neither these nor the Amada menko can be dated closer than the show's run, so which came first is not known."
   },
   {
     "id": "middle-earth-1995-meccg",
@@ -2197,7 +2257,27 @@
         "caption": "The back, in the same CGC holder, printed with baseball plays for the menko game."
       }
     ],
-    "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. The copy shown is CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing. Since March 2026 CGC has labelled these menko ‘c. 1985’, because no production records survive. mariomenko.com still dates this one to 1981."
+    "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. The copy shown is CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing. Since March 2026 CGC has labelled these menko ‘c. 1985’, because no production records survive. mariomenko.com still dates this one to 1981.",
+    "oddball": true,
+    "ordinaryInstead": "donkey-kong-1982-topps-rub-off"
+  },
+  {
+    "id": "donkey-kong-1982-topps-rub-off",
+    "franchise": "Donkey Kong",
+    "character": "Donkey Kong",
+    "year": 1982,
+    "setInfo": "Topps Donkey Kong rub-off game card, the girder screen (USA, 1982, one of 4, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "donkey-kong-1982-topps-rub-off.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The set's 32 stickers came in the same packs. The four rub-off cards have no numbers and all show the same three characters, so the first screen of the arcade game is used.",
+    "noteKind": "info"
   },
   {
     "noCardReason": "",
@@ -2300,7 +2380,27 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "sonic-1992-sega-phonecard.jpg",
-    "note": "Moved from the 1993 Topps sticker #1. PSA and CGC label this card 1991 and Beckett 1992; the date used here is that of the console bundle it came in, which rests on one collector site. A white Sega card printed 1991 and marked not for sale may be earlier. Only one copy is known, and it is ungraded, so it is not used here."
+    "note": "Moved from the 1993 Topps sticker #1. PSA and CGC label this card 1991 and Beckett 1992; the date used here is that of the console bundle it came in, which rests on one collector site. A white Sega card printed 1991 and marked not for sale may be earlier. Only one copy is known, and it is ungraded, so it is not used here.",
+    "oddball": true,
+    "ordinaryInstead": "sonic-1993-topps-prism-1"
+  },
+  {
+    "id": "sonic-1993-topps-prism-1",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Sonic the Hedgehog",
+    "year": 1993,
+    "setInfo": "Topps Sonic the Hedgehog Prism #1 of 6 (USA, 1993, foil chase card)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sonic-1993-topps-prism-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sonic is not on any of the set's 33 base cards, which show the robots he fights. The set's stickers do show him.",
+    "noteKind": "info"
   },
   {
     "noCardReason": "",
@@ -3628,6 +3728,26 @@
       "rookies"
     ],
     "note": "Menko are unnumbered, and Bowser is on two of the 1985 rectangular menko, this one and one where he throws hammers at Mario; neither comes first by number. He is blue on both, which one collector reads as a possible Blue Bowser rather than Bowser himself. The same collector notes that the 1985 mini menko show him green on some and blue on others.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "bowser-1989-carddass-2"
+  },
+  {
+    "id": "bowser-1989-carddass-2",
+    "franchise": "Super Mario",
+    "character": "Bowser",
+    "year": 1989,
+    "setInfo": "Bandai Carddass Super Mario Bros. 3 #2 大魔王クッパ ‘Great Demon King Koopa’, prism (Japan, 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bowser-1989-carddass-2-psa.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "PSA dates the set 1989. The card itself prints © 1988 Nintendo, the year the game came out in Japan.",
     "noteKind": "info"
   },
   {
@@ -4141,7 +4261,26 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true,
+    "ordinaryInstead": "godzilla-1961-nu-cards-2"
+  },
+  {
+    "id": "godzilla-1961-nu-cards-2",
+    "franchise": "Godzilla",
+    "character": "Godzilla",
+    "year": 1961,
+    "setInfo": "Nu-Cards Horror Monster Series #2 ‘Gigantis, the Fire Monster’ (USA, 1961)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "godzilla-1961-nu-cards-2-sgc.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "No Toho or Warner Bros. credit is printed on the cards seen, so whether the set was licensed is not known. #4 in the same set also shows him, and more clearly."
   },
   {
     "id": "falcon-1975-topps",
@@ -5907,7 +6046,27 @@
     "rawSales": 2,
     "priceBasis": "raw",
     "image": "luigi-menko-1983.jpg",
-    "note": "The card prints © 1983 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing. Amada reissued the same designs in 1985 and those reprints are routinely sold as 1983. What is not in doubt is that it is a Mario Bros. arcade-era Japanese issue and so predates the 1989 Carddass card."
+    "note": "The card prints © 1983 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing. Amada reissued the same designs in 1985 and those reprints are routinely sold as 1983. What is not in doubt is that it is a Mario Bros. arcade-era Japanese issue and so predates the 1989 Carddass card.",
+    "oddball": true,
+    "ordinaryInstead": "luigi-1989-carddass-5"
+  },
+  {
+    "id": "luigi-1989-carddass-5",
+    "franchise": "Super Mario",
+    "character": "Luigi",
+    "year": 1989,
+    "setInfo": "Bandai Carddass Super Mario Bros. 3 #5 ルイージとピーチ姫 ‘Luigi and Princess Peach’, prism (Japan, 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "luigi-peach-1989-carddass-5-psa.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "PSA dates the set 1989. The card itself prints © 1988 Nintendo, the year the game came out in Japan.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5925,6 +6084,26 @@
     "priceBasis": "none",
     "image": "peach-1989-carddass-audit.jpg",
     "note": "The menko are unnumbered: each carries its own long serial rather than a checklist number. Peach is on at least two designs, Mario with Peach and Mario facing Bowser with Peach beside them, and a larger winner menko shows Bowser holding her, so which one stands as her first card is a choice.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "peach-1989-carddass-5"
+  },
+  {
+    "id": "peach-1989-carddass-5",
+    "franchise": "Super Mario",
+    "character": "Princess Peach",
+    "year": 1989,
+    "setInfo": "Bandai Carddass Super Mario Bros. 3 #5 ルイージとピーチ姫 ‘Luigi and Princess Peach’, prism (Japan, 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "luigi-peach-1989-carddass-5-psa.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "PSA dates the set 1989. The card itself prints © 1988 Nintendo, the year the game came out in Japan. She also has a card to herself, #42.",
     "noteKind": "info"
   },
   {
@@ -7625,7 +7804,26 @@
     "categories": [
       "cards-only"
     ],
-    "note": "A Waddingtons Sonic card game sold in the UK and listed as 1994 seems to show Knuckles on its box. Its cards were not seen. Amurol also sold Sonic & Knuckles gum boxes with game tips, and their contents were not seen."
+    "note": "A Waddingtons Sonic card game sold in the UK and listed as 1994 seems to show Knuckles on its box. Its cards were not seen. Amurol also sold Sonic & Knuckles gum boxes with game tips, and their contents were not seen.",
+    "oddball": true,
+    "ordinaryInstead": "knuckles-2004-score-66"
+  },
+  {
+    "id": "knuckles-2004-score-66",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Knuckles the Echidna",
+    "year": 2004,
+    "setInfo": "Score Sonic X trading cards #66 ‘Amy & Knuckles Emerge’ (USA, 2004, 99-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "#66 is the lowest card with Knuckles in its title. Lower-numbered scene cards may show him too, and the card has not been seen. Cards from before 2004 have not been ruled out."
   },
   {
     "franchise": "Sonic the Hedgehog",
@@ -7680,7 +7878,26 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Japanese telephone cards and card games from 1993 to 1995 were searched for without success, but the search was not complete. Amy first appeared in 1993."
+    "note": "Japanese telephone cards and card games from 1993 to 1995 were searched for without success, but the search was not complete. Amy first appeared in 1993.",
+    "oddball": true,
+    "ordinaryInstead": "amy-rose-2004-score-66"
+  },
+  {
+    "id": "amy-rose-2004-score-66",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Amy Rose",
+    "year": 2004,
+    "setInfo": "Score Sonic X trading cards #66 ‘Amy & Knuckles Emerge’ (USA, 2004, 99-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "#66 is the lowest card with Amy in its title. Lower-numbered scene cards may show her too, and the card has not been seen. Cards from before 2004 have not been ruled out."
   },
   {
     "franchise": "Star Wars",
@@ -8443,7 +8660,27 @@
     "categories": [
       "rookies"
     ],
-    "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. The copy shown is CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing. Since March 2026 CGC has labelled these menko ‘c. 1985’, because no production records survive. mariomenko.com still dates this one to 1981."
+    "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. The copy shown is CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing. Since March 2026 CGC has labelled these menko ‘c. 1985’, because no production records survive. mariomenko.com still dates this one to 1981.",
+    "oddball": true,
+    "ordinaryInstead": "pauline-1982-topps-rub-off"
+  },
+  {
+    "id": "pauline-1982-topps-rub-off",
+    "franchise": "Donkey Kong",
+    "character": "Pauline",
+    "year": 1982,
+    "setInfo": "Topps Donkey Kong rub-off game card, the girder screen (USA, 1982, one of 4, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "donkey-kong-1982-topps-rub-off.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The set's 32 stickers came in the same packs. The four rub-off cards have no numbers and all show the same three characters, so the first screen of the arcade game is used.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,

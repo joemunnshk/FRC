@@ -69,6 +69,12 @@ function MethodPage() {
         stock, under licence, with the character on it.
       </p>
       <p>
+        Collectors often call cards like these oddballs, and not everyone counts them. Every list
+        that has them carries a box to hide menko (Japanese game cards on thick card) and telephone
+        cards, beside the one that hides stickers. Ticking either swaps in the character’s first
+        card of another kind, so nobody leaves the list.
+      </p>
+      <p>
         The fourth test assumes a number, and plenty of sets never printed one. Magic’s 1993 Alpha
         has 295 cards and no collector numbers; Decipher’s Star Wars and Lord of the Rings sets,
         Sorcery, and most album stickers are the same. Where a set numbers nothing, the rule cannot
