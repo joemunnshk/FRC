@@ -210,6 +210,8 @@ export interface Card {
    * a reader that a settled entry was in doubt. Absent means an open question.
    */
   noteKind?: 'info'
+  /** A card worth knowing about that the rules leave out, with a link to read more. */
+  mention?: { title: string; text: string; link: string; url: string }
   /** PSA's population figures, where they have been read for this card. */
   psaPop?: PsaPop
   /**

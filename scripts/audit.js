@@ -264,12 +264,15 @@ cards.forEach((c) => {
     if (!c.sticker) add('A. cardInstead on an entry that is not a sticker', c.id)
     if (!to || to.sticker) add('A. cardInstead leads nowhere or to a sticker', c.id)
   }
-  // The same for menko and telephone cards and their own box.
-  const named = /menko|telephone card/i.test(c.setInfo) && !/^No card identified/.test(c.setInfo)
-  if (named && !c.oddball) add('A. menko or telephone card not marked oddball', c.id)
+  // The same for oddballs (menko, Carddass, playing cards and so on) and their own box.
+  const named = /menko|telephone card|carddass|playing cards/i.test(c.setInfo) && !/^No card identified/.test(c.setInfo)
+  if (named && !c.oddball) add('F. looks like an oddball but is not marked', c.id)
   if (c.oddball) {
     const to = cards.find((x) => x.id === c.ordinaryInstead)
-    if (!to || to.oddball || to.sticker) add('A. oddball with no ordinary card to show instead', c.id)
+    // With no ordinary card found yet the oddball stays in the list: work to do, not a fault.
+    if (!c.ordinaryInstead) add('F. oddball still waiting for an ordinary card', c.id)
+    else if (!to || to.oddball || to.sticker) add('A. ordinaryInstead leads nowhere, or to an oddball or sticker', c.id)
+    else if (c.image && !to.image) add('A. oddball whose ordinary card has no photograph', `${c.id} — ${to.id}`)
   }
   if (c.categories.includes('ordinary-only') && !cards.some((x) => x.ordinaryInstead === c.id)) {
     add('A. ordinary card no oddball points to', c.id)

@@ -443,7 +443,9 @@
       "media",
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true,
+    "ordinaryInstead": "winnie-the-pooh-1971-anglo-45"
   },
   {
     "id": "star-wars-1977-topps",
@@ -709,7 +711,7 @@
       "media",
       "rookies"
     ],
-    "note": "Batman appeared on Japanese menko, thick cards made for a throwing game, that may be older than this card. batmanmenko.com dates one by the maker Kagome, titled ‘Bat Man’ in English, to 1947–1949, from its lettering, card stock and printing. No other source for that date has been found, though Kagome is known to have made menko in the late 1940s and 1950s. The same site says these cards were made without DC’s permission. This site lists first licensed cards, so the 1966 Topps card stays as the main entry.",
+    "note": "",
     "psaPop": {
       "cardNo": "1",
       "total": 1903,
@@ -726,6 +728,12 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
+    },
+    "mention": {
+      "title": "Special mention: the Bat Man menko",
+      "text": "An older Japanese menko titled ‘Bat Man’ exists, made by Kagome. batmanmenko.com dates it to 1947–1949 from its lettering, card stock and printing; no other source for the date has been found. It is not listed as his first card because it was most likely unlicensed, and this site lists first licensed cards.",
+      "link": "Read about it on batmanmenko.com",
+      "url": "https://batmanmenko.com/holy-grail-batman-rookie"
     }
   },
   {
@@ -864,7 +872,8 @@
     "categories": [
       "media"
     ],
-    "note": "Listings that call this deck 'Top Trumps Candy Crush' carry the same barcode, EAN 5036905026925, as those calling it 'Candy Crush Soda Saga', so they are one product under two names; no separate plain Candy Crush pack has been found. The full character list of the deck has not been found."
+    "note": "Listings that call this deck 'Top Trumps Candy Crush' carry the same barcode, EAN 5036905026925, as those calling it 'Candy Crush Soda Saga', so they are one product under two names; no separate plain Candy Crush pack has been found. The full character list of the deck has not been found.",
+    "oddball": true
   },
   {
     "id": "bugs-bunny-1964-primrose",
@@ -1131,7 +1140,8 @@
         "file": "dora-panini-stickers-ra.jpg",
         "caption": "Her first sticker: Panini #2, silver foil, 2004."
       }
-    ]
+    ],
+    "oddball": true
   },
   {
     "id": "pacman-1980-fleer",
@@ -1209,7 +1219,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The year is uncertain. The World of Playing Cards lists the deck as 2016, but seller listings say 2014, which would make it earlier than his 2015 sticker. A dated box would settle it."
+    "note": "The year is uncertain. The World of Playing Cards lists the deck as 2016, but seller listings say 2014, which would make it earlier than his 2015 sticker. A dated box would settle it.",
+    "oddball": true
   },
   {
     "id": "peanuts-1991-prosport",
@@ -1317,7 +1328,8 @@
         "file": "space-invaders-1978-amada-no1-back.jpg",
         "caption": "The back: number 1, the 30-point invader and © Taito Corporation."
       }
-    ]
+    ],
+    "oddball": true
   },
   {
     "id": "warcraft-2006-upper-deck",
@@ -1457,7 +1469,8 @@
       "media",
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true
   },
   {
     "id": "demon-slayer-cards",
@@ -1534,7 +1547,8 @@
     "categories": [
       "media"
     ],
-    "note": "Which characters are in the deck, and on which cards, is not known. Listings show the box and the shrink wrap rather than the faces. The December 2026 Panini set will be the first numbered GTA trading cards, and when it ships it belongs in this collection beside this deck, not instead of it."
+    "note": "Which characters are in the deck, and on which cards, is not known. Listings show the box and the shrink wrap rather than the faces. The December 2026 Panini set will be the first numbered GTA trading cards, and when it ships it belongs in this collection beside this deck, not instead of it.",
+    "oddball": true
   },
   {
     "id": "rilakkuma-sanx-trading-cards",
@@ -2336,24 +2350,32 @@
     "setInfo": "Bandai Carddass Super Mario World (Japan) #1 ヨッシーは敵を食べちゃうんだ! (prism)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "yoshi-1991-carddass-ra.jpg"
+    "image": "yoshi-1991-carddass-ra.jpg",
+    "oddball": true,
+    "ordinaryInstead": "yoshi-1993-amurol-11"
   },
   {
     "id": "wario-1994-super-power-club",
     "franchise": "Super Mario",
     "character": "Wario",
-    "year": 1994,
-    "setInfo": "Nintendo Power “Super Power Club” Power Challenge card #129, Wario Land: Super Mario Land 3 (United States) — 170 cards, issued six to a perforated sheet inside the magazine",
+    "year": 1993,
+    "setInfo": "Merlin Collections Nintendo Collector Cards #119 ‘Super Mario Land 2’ (Europe, 144 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "wario-1994-super-power-club-129.jpg",
+    "image": "wario-1993-merlin-119.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The card's back gives Wario Land's release as March 1994, and the series ended with Nintendo Power volume 67 in December 1994. Card #39, Super Mario Land 2, names Wario in its text but its artwork does not show him. A Nagasakiya telephone card for the Super Famicom game Mario & Wario (released in Japan on 27 August 1993) shows Wario, and if it was issued with the game in 1993 it is his first card. It carries no date, and none has been found for it."
+    "note": "A Nagasakiya telephone card for the Super Famicom game Mario & Wario, released in Japan on 27 August 1993, also shows Wario. It carries no date. If it was issued with the game, it may be older than this card, whose month in 1993 is not known.",
+    "extraImages": [
+      {
+        "file": "wario-1994-super-power-club-129.jpg",
+        "caption": "Nintendo Power Super Power Club #129, from 1994."
+      }
+    ]
   },
   {
     "id": "waluigi-2003-mario-party-e",
@@ -3737,25 +3759,7 @@
     "note": "Menko are unnumbered, and Bowser is on two of the 1985 rectangular menko, this one and one where he throws hammers at Mario; neither comes first by number. He is blue on both, which one collector reads as a possible Blue Bowser rather than Bowser himself. The same collector notes that the 1985 mini menko show him green on some and blue on others.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "bowser-1989-carddass-2"
-  },
-  {
-    "id": "bowser-1989-carddass-2",
-    "franchise": "Super Mario",
-    "character": "Bowser",
-    "year": 1989,
-    "setInfo": "Bandai Carddass Super Mario Bros. 3 #2 大魔王クッパ ‘Great Demon King Koopa’, prism (Japan, 1989)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "bowser-1989-carddass-2-psa.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "ordinary-only"
-    ],
-    "note": "PSA dates the set 1989. The card itself prints © 1988 Nintendo, the year the game came out in Japan.",
-    "noteKind": "info"
+    "ordinaryInstead": "bowser-1989-topps-scratch-off"
   },
   {
     "id": "vegeta-1989-carddass",
@@ -4198,7 +4202,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977."
+    "note": "The German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977.",
+    "oddball": true,
+    "ordinaryInstead": "hawkeye-1980-terrabusi-74"
   },
   {
     "id": "sub-mariner-1967-phila",
@@ -4249,7 +4255,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": "One of the nine puzzle cards in the 1975 Topps Comic Book Heroes packs shows the back of his head at its edge. He is cut off and not named, so it is not counted here. The 1977 date comes from collectors; no exact release date was found."
+    "note": "One of the nine puzzle cards in the 1975 Topps Comic Book Heroes packs shows the back of his head at its edge. He is cut off and not named, so it is not counted here. The 1977 date comes from collectors; no exact release date was found.",
+    "oddball": true,
+    "ordinaryInstead": "namor-1980-terrabusi-67"
   },
   {
     "id": "godzilla-1950s-menko",
@@ -4325,7 +4333,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977."
+    "note": "The German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977.",
+    "oddball": true,
+    "ordinaryInstead": "falcon-1980-terrabusi-57"
   },
   {
     "id": "mr-fantastic-1967-phila",
@@ -4868,7 +4878,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards."
+    "note": "The pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards.",
+    "oddball": true,
+    "ordinaryInstead": "doctor-strange-1980-terrabusi-51"
   },
   {
     "id": "loki-1966-donruss",
@@ -5067,7 +5079,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true,
+    "ordinaryInstead": "silver-surfer-1980-terrabusi-55"
   },
   {
     "id": "professor-x-1987-ci",
@@ -5138,7 +5152,9 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "black-panther-1977-top-trumps-psa.jpg",
-    "note": "Moved from a 1980 Venezuelan sticker, Agencia Reyauca #34. F.X. Schmid's German quartet, also copyright 1977, has him on card 4C, 'Der Schwarze Panther'. Which game came out first in 1977 is not known. A 1975 Spanish album by Cropan lists him as piece #56. Those pieces are plastic rather than card, so they are not counted here."
+    "note": "Moved from a 1980 Venezuelan sticker, Agencia Reyauca #34. F.X. Schmid's German quartet, also copyright 1977, has him on card 4C, 'Der Schwarze Panther'. Which game came out first in 1977 is not known. A 1975 Spanish album by Cropan lists him as piece #56. Those pieces are plastic rather than card, so they are not counted here.",
+    "oddball": true,
+    "ordinaryInstead": "black-panther-1980-terrabusi-52"
   },
   {
     "mediaRank": null,
@@ -5186,7 +5202,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": "He is also in the 1977 British Jotastar Super Heroes game, and which came out first is not known."
+    "note": "He is also in the 1977 British Jotastar Super Heroes game, and which came out first is not known.",
+    "oddball": true,
+    "ordinaryInstead": "ghost-rider-1980-terrabusi-71"
   },
   {
     "mediaRank": null,
@@ -5234,7 +5252,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true,
+    "ordinaryInstead": "black-widow-1980-terrabusi-91"
   },
   {
     "mediaRank": null,
@@ -5278,7 +5298,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards."
+    "note": "The pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards.",
+    "oddball": true,
+    "ordinaryInstead": "doctor-octopus-1981-cromolandia-95"
   },
   {
     "mediaRank": null,
@@ -5628,7 +5650,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The photo is the same card in the South African edition by Davbar, © 1977, where he is called 'Frost Man'. The German 7C has not been seen, but the German cards that have been seen match the Davbar ones."
+    "note": "The photo is the same card in the South African edition by Davbar, © 1977, where he is called 'Frost Man'. The German 7C has not been seen, but the German cards that have been seen match the Davbar ones.",
+    "oddball": true,
+    "ordinaryInstead": "iceman-1980-terrabusi-90"
   },
   {
     "mediaRank": null,
@@ -5738,7 +5762,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": "F.X. Schmid's German quartet, also copyright 1977, has him on card 3B. Which game came out first in 1977 is not known."
+    "note": "F.X. Schmid's German quartet, also copyright 1977, has him on card 3B. Which game came out first in 1977 is not known.",
+    "oddball": true,
+    "ordinaryInstead": "red-skull-1980-terrabusi-148"
   },
   {
     "mediaRank": null,
@@ -5913,7 +5939,8 @@
     "rawSales": 1,
     "priceBasis": "raw",
     "image": "",
-    "note": "The year is provisional. The tin's own date is not established; 2016 is when the Complete Series came out on Blu-ray (13 December 2016). The lobby cards' numbering and printer have not been read off a card. The price rests on one sold listing (eBay, 15 September 2026)."
+    "note": "The year is provisional. The tin's own date is not established; 2016 is when the Complete Series came out on Blu-ray (13 December 2016). The lobby cards' numbering and printer have not been read off a card. The price rests on one sold listing (eBay, 15 September 2026).",
+    "oddball": true
   },
   {
     "id": "pavi-2026-nycc-promo",
@@ -5930,7 +5957,8 @@
     "rawPriceUsd": "$75",
     "priceBasis": "raw",
     "image": "",
-    "note": "Card number, printer and copyright line. One copy sold on eBay for $74.99 (listing 407297251000); a card lot including it sold for $89.99 on 13 November 2026 (840121168765). The price needs more sales behind it."
+    "note": "Card number, printer and copyright line. One copy sold on eBay for $74.99 (listing 407297251000); a card lot including it sold for $89.99 on 13 November 2026 (840121168765). The price needs more sales behind it.",
+    "oddball": true
   },
   {
     "mediaRank": null,
@@ -6016,7 +6044,8 @@
     "priceBasis": "none",
     "image": "toph-2006-upperdeck-v2.jpg",
     "note": "Toph is not in Master of Elements, which was finished in 2005 before she reached the show. ABK001 is the first card of the Burger King run. No earlier licensed card was found.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true
   },
   {
     "mediaRank": null,
@@ -6034,7 +6063,8 @@
     "priceBasis": "none",
     "image": "azula-2006-upperdeck-v2.jpg",
     "note": "Azula is not in Master of Elements. ABK001 shows Toph alone, so ABK002 is Azula's first card. No earlier licensed card was found.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true
   },
   {
     "mediaRank": null,
@@ -6093,25 +6123,7 @@
     "note": "The menko are unnumbered: each carries its own long serial rather than a checklist number. Peach is on at least two designs, Mario with Peach and Mario facing Bowser with Peach beside them, and a larger winner menko shows Bowser holding her, so which one stands as her first card is a choice.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "peach-1989-carddass-5"
-  },
-  {
-    "id": "peach-1989-carddass-5",
-    "franchise": "Super Mario",
-    "character": "Princess Peach",
-    "year": 1989,
-    "setInfo": "Bandai Carddass Super Mario Bros. 3 #5 ルイージとピーチ姫 ‘Luigi and Princess Peach’, prism (Japan, 1989)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "luigi-peach-1989-carddass-5-psa.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "ordinary-only"
-    ],
-    "note": "PSA dates the set 1989. The card itself prints © 1988 Nintendo, the year the game came out in Japan. She also has a card to herself, #42.",
-    "noteKind": "info"
+    "ordinaryInstead": "peach-1989-topps-scratch-off"
   },
   {
     "mediaRank": null,
@@ -6131,7 +6143,9 @@
     "priceBasis": "raw",
     "image": "kirby.jpg",
     "note": "An earlier note said no Bandai Carddass Kirby set could be found. It exists: PSA grades it as '1993 Carddass Kirby's Dream Land', with cards drawn from Kirby's Adventure, which came out in Japan in March 1993. That makes it a year later than this Nintendo Power card.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "kirby-1993-amurol-3"
   },
   {
     "mediaRank": null,
@@ -6184,7 +6198,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "zelda-1999-carddass-audit.jpg",
-    "note": "Card #01 'Prologue' is reported to show her among its characters, which would make it her first card; no scan of it has been checked."
+    "note": "Card #01 'Prologue' is reported to show her among its characters, which would make it her first card; no scan of it has been checked.",
+    "oddball": true
   },
   {
     "mediaRank": null,
@@ -6201,7 +6216,9 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "megaman-1992-carddass.jpg",
-    "note": "The 1992 series is Bandai's first Rockman Carddass series: listings title it ロックマン カードダス 1弾 (1992年). Japanese Rockman cards from outside Carddass, such as menko, from before 1992 have not been ruled out."
+    "note": "The 1992 series is Bandai's first Rockman Carddass series: listings title it ロックマン カードダス 1弾 (1992年). Japanese Rockman cards from outside Carddass, such as menko, from before 1992 have not been ruled out.",
+    "oddball": true,
+    "ordinaryInstead": "mega-man-2004-artbox-1"
   },
   {
     "mediaRank": null,
@@ -6328,7 +6345,8 @@
     "rawSales": 2,
     "priceBasis": "raw",
     "image": "donald-duck-shuffled.jpg",
-    "note": ""
+    "note": "",
+    "oddball": true
   },
   {
     "mediaRank": null,
@@ -6511,7 +6529,8 @@
       "rookies",
       "media"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true
   },
   {
     "id": "horizon-2016-psx",
@@ -6530,7 +6549,9 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true,
+    "ordinaryInstead": "aloy-2025-secret-lair"
   },
   {
     "id": "detroit-2017-psx",
@@ -6549,7 +6570,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true
   },
   {
     "id": "transformers-1985-megatron",
@@ -6591,7 +6613,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "Still open: whether Drake's first card is the board game's own character card or the 'Nathan Drake & Victor Sullivan' pre-order promo of the same year, and what either is numbered. No photograph of the character card has been found yet."
+    "note": "Still open: whether Drake's first card is the board game's own character card or the 'Nathan Drake & Victor Sullivan' pre-order promo of the same year, and what either is numbered. No photograph of the character card has been found yet.",
+    "oddball": true,
+    "ordinaryInstead": "nathan-drake-2025-secret-lair"
   },
   {
     "id": "chloe-2012-bandai",
@@ -6608,7 +6632,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "The full character list. The Uncharted Wiki names Nathan Drake, Chloe Frazer and Zoran Lazarevic as examples of the character cards, which is what puts her here, but no reachable source prints the complete list or shows the card. A photograph of the character cards from one box would settle both this entry and Victor Sullivan’s."
+    "note": "The full character list. The Uncharted Wiki names Nathan Drake, Chloe Frazer and Zoran Lazarevic as examples of the character cards, which is what puts her here, but no reachable source prints the complete list or shows the card. A photograph of the character cards from one box would settle both this entry and Victor Sullivan’s.",
+    "oddball": true,
+    "ordinaryInstead": "chloe-frazer-2025-secret-lair"
   },
   {
     "id": "sully-2012-bandai",
@@ -6625,7 +6651,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The game's rulebook names Victor Sullivan among the character cards in the retail box, so that card, not the pre-order promo, is taken as his first. His exact number within CH-001 to CH-008 has not been confirmed. A second Sullivan card went out as a pre-order bonus with a Nathan Drake card; its date within 2012 is not known."
+    "note": "The game's rulebook names Victor Sullivan among the character cards in the retail box, so that card, not the pre-order promo, is taken as his first. His exact number within CH-001 to CH-008 has not been confirmed. A second Sullivan card went out as a pre-order bonus with a Nathan Drake card; its date within 2012 is not known.",
+    "oddball": true
   },
   {
     "id": "sly-cooper-2012-gamestop-italia",
@@ -6643,7 +6670,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true
   },
   {
     "id": "transformers-1985-bumblebee",
@@ -6773,7 +6801,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Both P1 promos exist: one shows Sulley alone, in portrait, the other Mike and Sulley, in landscape. They share the number P1, so naming the landscape one is a choice rather than a finding, and that base #9 shows two other monsters has not been checked against a scan."
+    "note": "Both P1 promos exist: one shows Sulley alone, in portrait, the other Mike and Sulley, in landscape. They share the number P1, so naming the landscape one is a choice rather than a finding, and that base #9 shows two other monsters has not been checked against a scan.",
+    "oddball": true
   },
   {
     "id": "findingnemo-2003-nemo",
@@ -6937,7 +6966,8 @@
       "rookies"
     ],
     "note": "Three cards in the set are Scooby subjects but only #23 draws Scooby himself — #6 is Shaggy and Velma, #12 is Fred. Those two have been checked rather than assumed.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true
   },
   {
     "id": "motu-1984-heman",
@@ -6994,7 +7024,9 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The year is uncertain. Geeky Hobbies gives 2017, while another search result gave 2016. Paladone's Minecraft playing cards show Steve too and their first year was not established."
+    "note": "The year is uncertain. Geeky Hobbies gives 2017, while another search result gave 2016. Paladone's Minecraft playing cards show Steve too and their first year was not established.",
+    "oddball": true,
+    "ordinaryInstead": "steve-2021-panini-2"
   },
   {
     "id": "bttf-1985-marty",
@@ -7156,7 +7188,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "The card came in the box of the Famicom Metal Gear in December 1987. A collector's list of the Konami cards puts Metal Gear seventeenth of twenty, but that list is roughly alphabetical, so the position says nothing about release order. No sold record for this card has been found."
+    "note": "The card came in the box of the Famicom Metal Gear in December 1987. A collector's list of the Konami cards puts Metal Gear seventeenth of twenty, but that list is roughly alphabetical, so the position says nothing about release order. No sold record for this card has been found.",
+    "oddball": true,
+    "ordinaryInstead": "solid-snake-1998-konami-1"
   },
   {
     "id": "amongus-2021-crewmate",
@@ -7176,7 +7210,8 @@
       "rookies"
     ],
     "note": "The January 2022 date applies to North America only — the European release of 14 December 2021 never moved.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true
   },
   {
     "id": "totoro-no-card",
@@ -7294,7 +7329,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "1996 is an estimate. The card prints 1989, but that is the copyright year of the characters: Wendolene first appeared in A Close Shave, shown on 24 December 1995. The picture is on the back of every card, and the fronts are ordinary suits. A second deck in the same style has a Christmas picture, and which came first is not known."
+    "note": "1996 is an estimate. The card prints 1989, but that is the copyright year of the characters: Wendolene first appeared in A Close Shave, shown on 24 December 1995. The picture is on the back of every card, and the fronts are ordinary suits. A second deck in the same style has a Christmas picture, and which came first is not known.",
+    "oddball": true
   },
   {
     "id": "paddington-1976-whitman",
@@ -7311,7 +7347,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The year is unresolved, and 1976 is the earliest one the card itself allows rather than a date read off a box. The World of Playing Cards, which catalogues the game, dates it 1974. That cannot be right: the cards are photographs of the FilmFair stop-motion puppet and the box carries the BBC tv logo, and the puppet was not on television until the series began on 5 January 1976, with production completed the year before. The box and rules print no date, and the other games in Whitman's same Hong Kong-made series that do carry one are all from 1978. So the game is 1975 at the absolute earliest and 1976 on the broadcast. A dated box or a catalogue entry would settle it."
+    "note": "The year is unresolved, and 1976 is the earliest one the card itself allows rather than a date read off a box. The World of Playing Cards, which catalogues the game, dates it 1974. That cannot be right: the cards are photographs of the FilmFair stop-motion puppet and the box carries the BBC tv logo, and the puppet was not on television until the series began on 5 January 1976, with production completed the year before. The box and rules print no date, and the other games in Whitman's same Hong Kong-made series that do carry one are all from 1978. So the game is 1975 at the absolute earliest and 1976 on the broadcast. A dated box or a catalogue entry would settle it.",
+    "oddball": true
   },
   {
     "id": "got-2012-daenerys",
@@ -7355,7 +7392,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true
   },
   {
     "id": "carebears-1985-tenderheart",
@@ -7372,7 +7410,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Moved from a 1985 Panini sticker, because this card is printed © 1983. The name of the game is inferred from its six bears, which match a seller’s listing. Parker Brothers sold at least two other Care Bears card games in 1983, 'Spell BEAR!' and 'How Many Bears?'. Which came first is not known."
+    "note": "Moved from a 1985 Panini sticker, because this card is printed © 1983. The name of the game is inferred from its six bears, which match a seller’s listing. Parker Brothers sold at least two other Care Bears card games in 1983, 'Spell BEAR!' and 'How Many Bears?'. Which came first is not known.",
+    "oddball": true
   },
   {
     "id": "popeye-1933-orbit",
@@ -7406,7 +7445,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true
   },
   {
     "id": "yogi-1961-barratt",
@@ -7462,7 +7502,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "A Dutch Pink Panther kwartet also exists with no date, and card games in other countries were not fully searched."
+    "note": "A Dutch Pink Panther kwartet also exists with no date, and card games in other countries were not fully searched.",
+    "oddball": true
   },
   {
     "id": "wonderwoman-1966-foldees",
@@ -7736,7 +7777,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true
   },
   {
     "id": "lex-luthor-1940-gum-inc",
@@ -7977,7 +8019,8 @@
     "setInfo": "Bluebird Star Wars Episode I gold card #04 ‘Queen Amidala’ (New Zealand)",
     "image": "sw-padme.jpg",
     "rawPriceUsd": "$70",
-    "rawMedian": "$70"
+    "rawMedian": "$70",
+    "oddball": true
   },
   {
     "franchise": "Star Wars",
@@ -8308,7 +8351,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Two undated quartet games may be earlier: ASS 'Die Schlümpfe' from Germany, where card A4 shows him, and a Dutch 'Smurfen Kwartetspel' by J. van Brunschot. Kwatta's Belgian chocolate cards from the 1960s or 1970s are another lead."
+    "note": "Two undated quartet games may be earlier: ASS 'Die Schlümpfe' from Germany, where card A4 shows him, and a Dutch 'Smurfen Kwartetspel' by J. van Brunschot. Kwatta's Belgian chocolate cards from the 1960s or 1970s are another lead.",
+    "oddball": true
   },
   {
     "noCardReason": "",
@@ -8361,7 +8405,8 @@
     "year": 1987,
     "setInfo": "Motto Game Cards #592 — Kellogg's Tony the Tiger",
     "image": "tony-the-tiger.jpg",
-    "rawPriceUsd": "—"
+    "rawPriceUsd": "—",
+    "oddball": true
   },
   {
     "franchise": "DC",
@@ -8706,7 +8751,8 @@
     "priceBasis": "asking",
     "image": "daisy-1990-carddass.jpg",
     "note": "Priced on an asking price, not on sales. No sold single of this card could be found: the searches fill with 2022 Panini stickers and figures, and the 1990 Carddass turns up only as the graded copy offered at $150. Treat the figure as what one seller wants rather than what one has fetched.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "oddball": true
   },
   {
     "id": "charizard-1996-club",
@@ -25958,7 +26004,7 @@
     "franchise": "Pokémon",
     "character": "Sceptile",
     "year": 2003,
-    "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 003/050 Sceptile (Japan, 31 January 2003)",
+    "setInfo": "Pokémon Card Game ‘ADV Expansion Pack’ 003/055 Sceptile (Japan, 31 January 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "",
@@ -28722,14 +28768,14 @@
     "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE33 (Cleffa, Igglybuff and Smoochum) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-igglybuff-2000-carddass-anime-collection.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "pokemon"
     ],
-    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Igglybuff, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. An Igglybuff promo was given out at screenings of the third film from 8 July 2000. Bandai’s Pokémon Kids card of Igglybuff came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000.",
+    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Igglybuff, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. An Igglybuff promo was given out at screenings of the third film from 8 July 2000. Bandai’s Pokémon Kids card of Igglybuff came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000. MOVIE25 in the same part has a small Igglybuff in the background.",
     "oddball": true,
     "ordinaryInstead": "igglybuff-2000-crossing-the-ruins"
   },
@@ -29243,11 +29289,11 @@
     "franchise": "Pokémon",
     "character": "Unown",
     "year": 2000,
-    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE23 (Unown) (Japan, June 2000)",
+    "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE3 ‘エンテイ&アンノーン’ (Entei & Unown) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-unown-2000-movie3.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -29255,7 +29301,13 @@
     ],
     "note": "Only one source gives June 2000 as the month for this part. Unown E, N and O promos in Premium File 2 came on 8 July 2000. Bandai’s Pokémon Kids card of Unown came later: it first appeared in New Pokémon Kids Series II (Part 2), August 2000.",
     "oddball": true,
-    "ordinaryInstead": "unown-2000-crossing-the-ruins"
+    "ordinaryInstead": "unown-2000-crossing-the-ruins",
+    "extraImages": [
+      {
+        "file": "pk-unown-2000-movie23.jpg",
+        "caption": "MOVIE23, the card that shows Unown up close."
+      }
+    ]
   },
   {
     "id": "unown-2000-crossing-the-ruins",
@@ -29509,8 +29561,8 @@
     "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE16 (Teddiursa and Flaaffy) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-teddiursa-2000-carddass-anime-collection.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -29754,8 +29806,8 @@
     "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE34 (Houndour and Pikachu) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-houndour-2000-carddass-anime-collection.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -30611,8 +30663,8 @@
     "setInfo": "Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE31 (Smoochum and Magby) (Japan, June 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-smoochum-2000-carddass-anime-collection.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -34592,5 +34644,392 @@
     "note": "Players got it on entry to the Champions League in Yokohama on 9–10 September 2023, before Raging Surf (22 September 2023).",
     "noteKind": "info",
     "released": "2023-09-09"
+  },
+  {
+    "id": "hawkeye-1980-terrabusi-74",
+    "franchise": "Marvel",
+    "character": "Hawkeye",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #74 ‘Ojos de Aguila’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hawkeye-1980-terrabusi-74.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "namor-1980-terrabusi-67",
+    "franchise": "Marvel",
+    "character": "Namor the Sub-Mariner",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #67 ‘Namor’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "namor-1980-terrabusi-67.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "falcon-1980-terrabusi-57",
+    "franchise": "Marvel",
+    "character": "The Falcon",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #57 ‘Halcon’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "falcon-1980-terrabusi-57.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "doctor-strange-1980-terrabusi-51",
+    "franchise": "Marvel",
+    "character": "Doctor Strange",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #51 ‘Dr. Extraño’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "doctor-strange-1980-terrabusi-51.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "silver-surfer-1980-terrabusi-55",
+    "franchise": "Marvel",
+    "character": "Silver Surfer",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #55 ‘Surf Plata’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "silver-surfer-1980-terrabusi-55.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "black-panther-1980-terrabusi-52",
+    "franchise": "Marvel",
+    "character": "Black Panther",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #52 ‘Pantera Negra’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "black-panther-1980-terrabusi-52.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ghost-rider-1980-terrabusi-71",
+    "franchise": "Marvel",
+    "character": "Ghost Rider",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #71 ‘Moto Fantasma’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ghost-rider-1980-terrabusi-71.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "black-widow-1980-terrabusi-91",
+    "franchise": "Marvel",
+    "character": "Black Widow",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #91 ‘Black Widow’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "black-widow-1980-terrabusi-91.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "iceman-1980-terrabusi-90",
+    "franchise": "X-Men",
+    "character": "Iceman",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #90 ‘El Hombre Hielo’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "iceman-1980-terrabusi-90.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "red-skull-1980-terrabusi-148",
+    "franchise": "Marvel",
+    "character": "Red Skull",
+    "year": 1980,
+    "setInfo": "Terrabusi Colección Superhéroes #148 ‘Estan en la cueva de Craneo Rojo’ (Argentina, 260 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "red-skull-1980-terrabusi-148.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "doctor-octopus-1981-cromolandia-95",
+    "franchise": "Marvel",
+    "character": "Doctor Octopus",
+    "year": 1981,
+    "setInfo": "Cromolandia Mujer Araña y She Hulk contra los Super-Villanos #95 ‘Dr Octopus’ (Argentina, 280 pieces)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "doctor-octopus-1981-cromolandia-95.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The picture is from a copy stuck in an album. #89 has not been seen and could show him too."
+  },
+  {
+    "id": "winnie-the-pooh-1971-anglo-45",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Winnie-the-Pooh",
+    "year": 1971,
+    "setInfo": "Anglo Confectionery Walt Disney Parade #45 ‘Winnie the Pooh’ (UK, 78 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "winnie-the-pooh-1971-anglo-45.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Not every lower number in the set has been seen, so an earlier card with Pooh in the background is possible."
+  },
+  {
+    "id": "peach-1989-topps-scratch-off",
+    "franchise": "Super Mario",
+    "character": "Princess Peach",
+    "year": 1989,
+    "setInfo": "Topps Nintendo Game Packs scratch-off card, Super Mario Bros. Screen 10 (USA, 60 scratch-offs)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mario-1989-topps-scratch-screen-10-psa.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "bowser-1989-topps-scratch-off",
+    "franchise": "Super Mario",
+    "character": "Bowser",
+    "year": 1989,
+    "setInfo": "Topps Nintendo Game Packs scratch-off card, Super Mario Bros. Screen 10 (USA, 60 scratch-offs)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mario-1989-topps-scratch-screen-10-psa.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "yoshi-1993-amurol-11",
+    "franchise": "Super Mario",
+    "character": "Yoshi",
+    "year": 1993,
+    "setInfo": "Amurol Nintendo Game Boy Bubble Gum #11 ‘Yoshi’ (USA, 14 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yoshi-1993-amurol-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Merlin’s Nintendo cards in Europe (#104) and SkyBox’s film cards (#52) are also from 1993 and show Yoshi. Which of the three came first is not known."
+  },
+  {
+    "id": "kirby-1993-amurol-3",
+    "franchise": "Kirby",
+    "character": "Kirby",
+    "year": 1993,
+    "setInfo": "Amurol Nintendo Game Boy Bubble Gum #3 ‘Kirby’s Dream Land’ (USA, 14 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kirby-1993-amurol-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "mega-man-2004-artbox-1",
+    "franchise": "Mega Man",
+    "character": "Mega Man",
+    "year": 2004,
+    "setInfo": "Artbox Mega Man #1 ‘Mega Man’ (USA, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mega-man-2004-artbox-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "An earlier pack-sold card is possible. SNK and Capcom’s Japanese card game has not been checked for him."
+  },
+  {
+    "id": "solid-snake-1998-konami-1",
+    "franchise": "Metal Gear",
+    "character": "Solid Snake",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #001 ‘Solid Snake’ (100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "solid-snake-1998-konami-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The set has parallel versions of each card, and the copy pictured may be one of them."
+  },
+  {
+    "id": "nathan-drake-2025-secret-lair",
+    "franchise": "Uncharted",
+    "character": "Nathan Drake",
+    "year": 2025,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x Uncharted #SLD 2216 ‘Nathan Drake, Treasure Hunter’ (2025)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nathan-drake-2025-secret-lair.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "",
+    "released": "2025-10-27"
+  },
+  {
+    "id": "chloe-frazer-2025-secret-lair",
+    "franchise": "Uncharted",
+    "character": "Chloe Frazer",
+    "year": 2025,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x Uncharted #SLD 2220 ‘Passionate Archaeologist’ (2025)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chloe-frazer-2025-secret-lair.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "",
+    "released": "2025-10-27"
+  },
+  {
+    "id": "aloy-2025-secret-lair",
+    "franchise": "Horizon",
+    "character": "Aloy",
+    "year": 2025,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x Horizon: Into the Forbidden West #SLD 2221 ‘Aloy, Savior of Meridian’ (2025)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aloy-2025-secret-lair.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "",
+    "released": "2025-10-27"
+  },
+  {
+    "id": "steve-2021-panini-2",
+    "franchise": "Minecraft",
+    "character": "Steve",
+    "year": 2021,
+    "setInfo": "Panini Minecraft Adventure Trading Cards #2 (Europe, 230 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "steve-2021-panini-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "One guide says some countries had the set in 2020. A German shop gives spring 2021."
   }
 ]

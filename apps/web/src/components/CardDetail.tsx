@@ -150,6 +150,18 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
             </aside>
           )}
 
+          {card.mention && (
+            <aside className="card-note">
+              <span className="card-note-label">{card.mention.title}</span>
+              <p>
+                {card.mention.text}{' '}
+                <a href={card.mention.url} target="_blank" rel="noreferrer">
+                  {card.mention.link}
+                </a>
+              </p>
+            </aside>
+          )}
+
           {pairs.map((pair) => (
             <aside className="card-note" key={pair.card.id}>
               <span className="card-note-label">{pair.label}</span>
