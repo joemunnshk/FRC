@@ -405,6 +405,21 @@ function withoutStickers(list: Card[]): Card[] {
 /** Whether a list has a photograph to show for this entry. */
 export const hasPicture = (card: Card): boolean => !card.virtual && !!card.image
 
+/**
+ * "Hide cards without pictures": a sticker with no photograph gives way to the
+ * same character's first non-sticker card if that one has been photographed,
+ * so the character stays in the list.
+ */
+export function withPictures(list: Card[]): Card[] {
+  return list.flatMap((c) => {
+    if (hasPicture(c)) return [c]
+    const instead = c.sticker ? cards.find((x) => x.id === c.cardInstead) : undefined
+    return instead && hasPicture(instead) && !list.includes(instead)
+      ? [c.dex ? { ...instead, dex: c.dex } : instead]
+      : []
+  })
+}
+
 /** Whether this card is the first of its universe, for the card's own page. */
 export function isUniverseFirst(card: Card): boolean {
   return UNIVERSE_FIRST_IDS.has(card.id)

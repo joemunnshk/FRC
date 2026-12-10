@@ -1198,7 +1198,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The year. The World of Playing Cards lists the deck as 2016, but seller listings say 2014, which would make it earlier than his 2015 sticker. A dated box would settle it."
+    "note": "The year is uncertain. The World of Playing Cards lists the deck as 2016, but seller listings say 2014, which would make it earlier than his 2015 sticker. A dated box would settle it."
   },
   {
     "id": "peanuts-1991-prosport",
@@ -6810,7 +6810,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The year. Geeky Hobbies gives 2017, while another search result gave 2016. Paladone's Minecraft playing cards show Steve too and their first year was not established."
+    "note": "The year is uncertain. Geeky Hobbies gives 2017, while another search result gave 2016. Paladone's Minecraft playing cards show Steve too and their first year was not established."
   },
   {
     "id": "bttf-1985-marty",
@@ -8488,13 +8488,34 @@
     "noteKind": "info"
   },
   {
+    "id": "mewtwo-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Mewtwo",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Mewtwo and Clefairy, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-clefairy-mewtwo.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "mewtwo-1996-base"
+  },
+  {
     "franchise": "Pokémon",
     "year": 1996,
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "Carddass Part 2 went into vending machines from 1 to 10 October 1996, per Bulbapedia citing CoroCoro's October 1996 issue, ten days to three weeks before the Japanese Base Set card No.150 of 20 October 1996 that this entry used to show. Each Carddass card came in a red and a green version; the copy photographed is the green.",
     "priceBasis": "none",
@@ -8507,13 +8528,34 @@
     "noteKind": "info"
   },
   {
+    "id": "gengar-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Gengar",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Gengar and Muk, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-gengar-muk.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "gengar-1996-carddass"
+  },
+  {
     "franchise": "Pokémon",
     "year": 1996,
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "Carddass Part 1 reached the machines on 21–30 September 1996 and opens with a title card at #0; Part 2, which this card is in, followed on 1–10 October. No copy of that title card could be found for sale, so it is recorded in TCG-FIRST-CARDS.md rather than indexed. Note that the two numberings differ: this is card 23 of Part 2, and 94 is Gengar’s Pokédex number, which is what PSA lists it under.",
     "priceBasis": "raw",
@@ -8541,7 +8583,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1996/pokemon-japanese-bandai-carddass-vending/55389"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "franchise": "Yu-Gi-Oh!",
@@ -8745,14 +8788,34 @@
     }
   },
   {
+    "id": "mew-1996-snack",
     "franchise": "Pokémon",
+    "character": "Mew",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Mew and Venusaur, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-venusaur-mew.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "pokemon"
     ],
-    "note": "Mew is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. Card 76 of Carddass Part 2, which reached vending machines on 1–10 October 1996. The 151 this card is usually listed under, PSA included, is Mew’s Pokédex number rather than its number in the set.",
+    "note": "Mew is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "mew-1996-carddass"
+  },
+  {
+    "franchise": "Pokémon",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Card 76 of Carddass Part 2, which reached vending machines on 1–10 October 1996. The 151 this card is usually listed under, PSA included, is Mew’s Pokédex number rather than its number in the set.",
     "priceBasis": "raw",
     "id": "mew-1996-carddass",
     "character": "Mew",
@@ -8789,7 +8852,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1996/pokemon-japanese-bandai-carddass-vending/55389"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "lugia-1999-carddass-anime-collection",
@@ -9165,6 +9229,26 @@
     "released": "1996-09-21"
   },
   {
+    "id": "ivysaur-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Ivysaur",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Ivysaur and Oddish, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-oddish-ivysaur.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Ivysaur is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "ivysaur-1996-carddass"
+  },
+  {
     "id": "ivysaur-1996-carddass",
     "franchise": "Pokémon",
     "character": "Ivysaur",
@@ -9177,10 +9261,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "venusaur-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Venusaur",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Venusaur and Paras, unnumbered (Japan, late August 1996), CGC 8.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-venusaur-paras.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Ivysaur is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
-    "released": "1996-09-21"
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "venusaur-1996-carddass"
   },
   {
     "id": "venusaur-1996-carddass",
@@ -9195,7 +9300,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -9240,6 +9345,26 @@
     "released": "1996-09-21"
   },
   {
+    "id": "charmeleon-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Charmeleon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Charmeleon and Venonat, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-charmeleon-venonat.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Charmeleon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "charmeleon-1996-carddass"
+  },
+  {
     "id": "charmeleon-1996-carddass",
     "franchise": "Pokémon",
     "character": "Charmeleon",
@@ -9252,9 +9377,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
-    "note": "Charmeleon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
+    "note": "",
     "released": "1996-09-21"
   },
   {
@@ -9297,6 +9422,26 @@
     "released": "1996-09-21"
   },
   {
+    "id": "wartortle-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Wartortle",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Wartortle and Venomoth, unnumbered (Japan, late August 1996), CGC 3.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-venomoth-wartortle.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Wartortle is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "wartortle-1996-carddass"
+  },
+  {
     "id": "wartortle-1996-carddass",
     "franchise": "Pokémon",
     "character": "Wartortle",
@@ -9309,10 +9454,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "blastoise-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Blastoise",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Blastoise and Meowth, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-blastoise-meowth.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Wartortle is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
-    "released": "1996-09-21"
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "blastoise-1996-carddass"
   },
   {
     "id": "blastoise-1996-carddass",
@@ -9327,10 +9493,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "caterpie-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Caterpie",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Caterpie and Dugtrio, unnumbered (Japan, late August 1996), CGC 8.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-dugtrio-caterpie.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "caterpie-1996-carddass"
   },
   {
     "id": "caterpie-1996-carddass",
@@ -9345,10 +9532,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "metapod-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Metapod",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Metapod and Psyduck, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-metapod-psyduck.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "metapod-1996-carddass"
   },
   {
     "id": "metapod-1996-carddass",
@@ -9363,10 +9571,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "butterfree-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Butterfree",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Butterfree and Persian, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-persian-butterfree.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "butterfree-1996-carddass"
   },
   {
     "id": "butterfree-1996-carddass",
@@ -9381,10 +9610,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "weedle-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Weedle",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Weedle and Mankey, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-weedle-mankey.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "weedle-1996-carddass"
   },
   {
     "id": "weedle-1996-carddass",
@@ -9399,10 +9649,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "kakuna-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Kakuna",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kakuna and Golduck, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-golduck-kakuna.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "kakuna-1996-carddass"
   },
   {
     "id": "kakuna-1996-carddass",
@@ -9417,10 +9688,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "beedrill-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Beedrill",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Beedrill and Growlithe, unnumbered (Japan, late August 1996), CGC 9",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-beedrill-growlithe.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "beedrill-1996-carddass"
   },
   {
     "id": "beedrill-1996-carddass",
@@ -9435,7 +9727,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -9480,6 +9772,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "pidgeotto-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Pidgeotto",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Pidgeotto and Poliwag, unnumbered (Japan, late August 1996), CGC 4.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-pidgeotto-poliwag.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "pidgeotto-1996-carddass"
+  },
+  {
     "id": "pidgeotto-1996-carddass",
     "franchise": "Pokémon",
     "character": "Pidgeotto",
@@ -9492,10 +9805,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "pidgeot-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Pidgeot",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Pidgeot and Arcanine, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-arcanine-pidgeot.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "pidgeot-1996-carddass"
   },
   {
     "id": "pidgeot-1996-carddass",
@@ -9510,7 +9844,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -9555,6 +9889,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "raticate-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Raticate",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Raticate and Poliwhirl, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-poliwhirl-raticate.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "raticate-1996-carddass"
+  },
+  {
     "id": "raticate-1996-carddass",
     "franchise": "Pokémon",
     "character": "Raticate",
@@ -9567,10 +9922,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "spearow-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Spearow",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Spearow and Kadabra, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-spearow-kadabra.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "spearow-1996-carddass"
   },
   {
     "id": "spearow-1996-carddass",
@@ -9585,10 +9961,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "fearow-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Fearow",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Fearow and Abra, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-abra-fearow.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "fearow-1996-carddass"
   },
   {
     "id": "fearow-1996-carddass",
@@ -9603,10 +10000,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "ekans-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Ekans",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Ekans and Machop, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-ekans-machop.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "ekans-1996-carddass"
   },
   {
     "id": "ekans-1996-carddass",
@@ -9621,10 +10039,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "arbok-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Arbok",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Arbok and Alakazam, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-alakazam-arbok.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "arbok-1996-carddass"
   },
   {
     "id": "arbok-1996-carddass",
@@ -9639,10 +10078,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "raichu-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Raichu",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Raichu and Machoke, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-machoke-raichu.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "raichu-1996-carddass"
   },
   {
     "id": "raichu-1996-carddass",
@@ -9657,10 +10117,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "sandshrew-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Sandshrew",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Sandshrew and Weepinbell, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-sandshrew-weepinbell.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "sandshrew-1996-carddass"
   },
   {
     "id": "sandshrew-1996-carddass",
@@ -9675,10 +10156,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "sandslash-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Sandslash",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Sandslash and Bellsprout, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-bellsprout-sandslash.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "sandslash-1996-carddass"
   },
   {
     "id": "sandslash-1996-carddass",
@@ -9693,7 +10195,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -9738,6 +10240,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "nidorina-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Nidorina",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidorina and Victreebel, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-victreebel-nidorina.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "nidorina-1996-carddass"
+  },
+  {
     "id": "nidorina-1996-carddass",
     "franchise": "Pokémon",
     "character": "Nidorina",
@@ -9750,10 +10273,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "nidoqueen-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Nidoqueen",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidoqueen and Tentacruel, unnumbered (Japan, late August 1996), CGC 8.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-nidoqueen-tentacruel.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "nidoqueen-1996-carddass"
   },
   {
     "id": "nidoqueen-1996-carddass",
@@ -9768,10 +10312,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "nidoran-m-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Nidoran♂",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidoran♂ and Rapidash, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-rapidash-nidoran-m.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "nidoran-m-1996-carddass"
   },
   {
     "id": "nidoran-m-1996-carddass",
@@ -9786,10 +10351,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "nidorino-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Nidorino",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidorino and Graveler, unnumbered (Japan, late August 1996), CGC 9",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-nidorino-graveler.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "nidorino-1996-carddass"
   },
   {
     "id": "nidorino-1996-carddass",
@@ -9804,10 +10390,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "nidoking-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Nidoking",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidoking and Geodude, unnumbered (Japan, late August 1996), CGC 6.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-geodude-nidoking.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "nidoking-1996-carddass"
   },
   {
     "id": "nidoking-1996-carddass",
@@ -9822,7 +10429,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -9867,6 +10474,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "clefable-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Clefable",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Clefable and Golem, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-golem-clefable.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "clefable-1996-carddass"
+  },
+  {
     "id": "clefable-1996-carddass",
     "franchise": "Pokémon",
     "character": "Clefable",
@@ -9879,10 +10507,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "vulpix-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Vulpix",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Vulpix and Slowpoke, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-vulpix-slowpoke.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "vulpix-1996-carddass"
   },
   {
     "id": "vulpix-1996-carddass",
@@ -9897,10 +10546,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "ninetales-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Ninetales",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Ninetales and Bulbasaur, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-bulbasaur-ninetales.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "ninetales-1996-carddass"
   },
   {
     "id": "ninetales-1996-carddass",
@@ -9915,7 +10585,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
@@ -9960,6 +10630,27 @@
     "released": "1996-09-21"
   },
   {
+    "id": "wigglytuff-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Wigglytuff",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Wigglytuff and Slowbro, unnumbered (Japan, late August 1996), CGC 4",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-slowbro-wigglytuff.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "wigglytuff-1996-carddass"
+  },
+  {
     "id": "wigglytuff-1996-carddass",
     "franchise": "Pokémon",
     "character": "Wigglytuff",
@@ -9972,10 +10663,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "zubat-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Zubat",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Zubat and Farfetch’d, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-zubat-farfetchd.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "zubat-1996-carddass"
   },
   {
     "id": "zubat-1996-carddass",
@@ -9990,10 +10702,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "golbat-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Golbat",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Golbat and Magneton, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-magneton-golbat.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "golbat-1996-carddass"
   },
   {
     "id": "golbat-1996-carddass",
@@ -10008,10 +10741,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "oddish-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Oddish",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Ivysaur and Oddish, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-oddish-ivysaur.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "oddish-1996-carddass"
   },
   {
     "id": "oddish-1996-carddass",
@@ -10026,10 +10780,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "gloom-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Gloom",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Gloom and Bulbasaur, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-bulbasaur-gloom.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "gloom-1996-carddass"
   },
   {
     "id": "gloom-1996-carddass",
@@ -10044,10 +10819,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "vileplume-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Vileplume",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Vileplume and Charmander, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-vileplume-charmander.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "vileplume-1996-carddass"
   },
   {
     "id": "vileplume-1996-carddass",
@@ -10062,10 +10858,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "paras-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Paras",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Venusaur and Paras, unnumbered (Japan, late August 1996), CGC 8.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-venusaur-paras.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "paras-1996-carddass"
   },
   {
     "id": "paras-1996-carddass",
@@ -10080,10 +10897,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "parasect-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Parasect",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Parasect and Charizard, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-parasect-charizard.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "parasect-1996-carddass"
   },
   {
     "id": "parasect-1996-carddass",
@@ -10098,10 +10936,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "venonat-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Venonat",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Charmeleon and Venonat, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-charmeleon-venonat.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "venonat-1996-carddass"
   },
   {
     "id": "venonat-1996-carddass",
@@ -10116,10 +10975,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "venomoth-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Venomoth",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Wartortle and Venomoth, unnumbered (Japan, late August 1996), CGC 3.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-venomoth-wartortle.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "venomoth-1996-carddass"
   },
   {
     "id": "venomoth-1996-carddass",
@@ -10134,10 +11014,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "diglett-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Diglett",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Diglett and Squirtle, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-squirtle-diglett.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "diglett-1996-carddass"
   },
   {
     "id": "diglett-1996-carddass",
@@ -10152,10 +11053,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "dugtrio-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Dugtrio",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Caterpie and Dugtrio, unnumbered (Japan, late August 1996), CGC 8.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-dugtrio-caterpie.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "dugtrio-1996-carddass"
   },
   {
     "id": "dugtrio-1996-carddass",
@@ -10170,10 +11092,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "meowth-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Meowth",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Blastoise and Meowth, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-blastoise-meowth.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "meowth-1996-carddass"
   },
   {
     "id": "meowth-1996-carddass",
@@ -10188,10 +11131,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "persian-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Persian",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Butterfree and Persian, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-persian-butterfree.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "persian-1996-carddass"
   },
   {
     "id": "persian-1996-carddass",
@@ -10206,10 +11170,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "psyduck-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Psyduck",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Metapod and Psyduck, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-metapod-psyduck.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Psyduck is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "psyduck-1996-carddass"
   },
   {
     "id": "psyduck-1996-carddass",
@@ -10224,10 +11208,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "",
+    "released": "1996-09-21"
+  },
+  {
+    "id": "golduck-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Golduck",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kakuna and Golduck, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-golduck-kakuna.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Psyduck is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
-    "released": "1996-09-21"
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "golduck-1996-carddass"
   },
   {
     "id": "golduck-1996-carddass",
@@ -10242,10 +11247,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "mankey-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Mankey",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Weedle and Mankey, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-weedle-mankey.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "mankey-1996-carddass"
   },
   {
     "id": "mankey-1996-carddass",
@@ -10260,10 +11286,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "primeape-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Primeape",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Primeape and Pidgey, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-primeape-pidgey.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "primeape-1996-carddass"
   },
   {
     "id": "primeape-1996-carddass",
@@ -10278,10 +11325,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "growlithe-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Growlithe",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Beedrill and Growlithe, unnumbered (Japan, late August 1996), CGC 9",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-beedrill-growlithe.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "growlithe-1996-carddass"
   },
   {
     "id": "growlithe-1996-carddass",
@@ -10296,10 +11364,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "arcanine-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Arcanine",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Pidgeot and Arcanine, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-arcanine-pidgeot.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "arcanine-1996-carddass"
   },
   {
     "id": "arcanine-1996-carddass",
@@ -10314,10 +11403,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "poliwag-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Poliwag",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Pidgeotto and Poliwag, unnumbered (Japan, late August 1996), CGC 4.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-pidgeotto-poliwag.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "poliwag-1996-carddass"
   },
   {
     "id": "poliwag-1996-carddass",
@@ -10332,10 +11442,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "poliwhirl-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Poliwhirl",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Raticate and Poliwhirl, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-poliwhirl-raticate.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "poliwhirl-1996-carddass"
   },
   {
     "id": "poliwhirl-1996-carddass",
@@ -10350,10 +11481,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "poliwrath-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Poliwrath",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Poliwrath and Rattata, unnumbered (Japan, late August 1996), CGC 7",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-rattata-poliwrath.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "poliwrath-1996-carddass"
   },
   {
     "id": "poliwrath-1996-carddass",
@@ -10368,10 +11520,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "abra-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Abra",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Fearow and Abra, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-abra-fearow.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "abra-1996-carddass"
   },
   {
     "id": "abra-1996-carddass",
@@ -10386,10 +11559,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "kadabra-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Kadabra",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Spearow and Kadabra, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-spearow-kadabra.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "kadabra-1996-carddass"
   },
   {
     "id": "kadabra-1996-carddass",
@@ -10404,10 +11598,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "alakazam-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Alakazam",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Arbok and Alakazam, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-alakazam-arbok.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "alakazam-1996-carddass"
   },
   {
     "id": "alakazam-1996-carddass",
@@ -10422,10 +11637,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "machop-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Machop",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Ekans and Machop, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-ekans-machop.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "machop-1996-carddass"
   },
   {
     "id": "machop-1996-carddass",
@@ -10440,10 +11676,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "machoke-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Machoke",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Raichu and Machoke, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-machoke-raichu.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "machoke-1996-carddass"
   },
   {
     "id": "machoke-1996-carddass",
@@ -10458,10 +11715,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "machamp-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Machamp",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Machamp and Pikachu, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-pikachu-machamp.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "machamp-1996-carddass"
   },
   {
     "id": "machamp-1996-carddass",
@@ -10476,10 +11754,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "bellsprout-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Bellsprout",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Sandslash and Bellsprout, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-bellsprout-sandslash.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "bellsprout-1996-carddass"
   },
   {
     "id": "bellsprout-1996-carddass",
@@ -10494,10 +11793,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "weepinbell-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Weepinbell",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Sandshrew and Weepinbell, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-sandshrew-weepinbell.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "weepinbell-1996-carddass"
   },
   {
     "id": "weepinbell-1996-carddass",
@@ -10512,10 +11832,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "victreebel-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Victreebel",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidorina and Victreebel, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-victreebel-nidorina.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "victreebel-1996-carddass"
   },
   {
     "id": "victreebel-1996-carddass",
@@ -10530,10 +11871,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "tentacool-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Tentacool",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Tentacool and Nidoran♀, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Nidoran♀ is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "tentacool-1996-carddass"
   },
   {
     "id": "tentacool-1996-carddass",
@@ -10548,10 +11909,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "tentacruel-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Tentacruel",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidoqueen and Tentacruel, unnumbered (Japan, late August 1996), CGC 8.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-nidoqueen-tentacruel.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "tentacruel-1996-carddass"
   },
   {
     "id": "tentacruel-1996-carddass",
@@ -10566,10 +11948,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "geodude-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Geodude",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidoking and Geodude, unnumbered (Japan, late August 1996), CGC 6.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-geodude-nidoking.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "geodude-1996-carddass"
   },
   {
     "id": "geodude-1996-carddass",
@@ -10584,10 +11987,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "graveler-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Graveler",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidorino and Graveler, unnumbered (Japan, late August 1996), CGC 9",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-nidorino-graveler.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "graveler-1996-carddass"
   },
   {
     "id": "graveler-1996-carddass",
@@ -10602,10 +12026,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "golem-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Golem",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Clefable and Golem, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-golem-clefable.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "golem-1996-carddass"
   },
   {
     "id": "golem-1996-carddass",
@@ -10620,10 +12065,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "ponyta-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Ponyta",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Ponyta and Clefairy, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-clefairy-ponyta.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "ponyta-1996-carddass"
   },
   {
     "id": "ponyta-1996-carddass",
@@ -10638,10 +12104,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "rapidash-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Rapidash",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Nidoran♂ and Rapidash, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-rapidash-nidoran-m.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "rapidash-1996-carddass"
   },
   {
     "id": "rapidash-1996-carddass",
@@ -10656,10 +12143,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "slowpoke-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Slowpoke",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Vulpix and Slowpoke, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-vulpix-slowpoke.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "slowpoke-1996-carddass"
   },
   {
     "id": "slowpoke-1996-carddass",
@@ -10674,10 +12182,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "slowbro-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Slowbro",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Wigglytuff and Slowbro, unnumbered (Japan, late August 1996), CGC 4",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-slowbro-wigglytuff.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "slowbro-1996-carddass"
   },
   {
     "id": "slowbro-1996-carddass",
@@ -10692,10 +12221,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "magnemite-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Magnemite",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Magnemite and Jigglypuff, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-jigglypuff-magnemite.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "magnemite-1996-carddass"
   },
   {
     "id": "magnemite-1996-carddass",
@@ -10710,10 +12260,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "magneton-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Magneton",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Golbat and Magneton, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-magneton-golbat.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "magneton-1996-carddass"
   },
   {
     "id": "magneton-1996-carddass",
@@ -10728,10 +12299,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "farfetchd-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Farfetch’d",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Zubat and Farfetch’d, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-zubat-farfetchd.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "farfetchd-1996-carddass"
   },
   {
     "id": "farfetchd-1996-carddass",
@@ -10746,10 +12338,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "doduo-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Doduo",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Doduo and Dewgong, unnumbered (Japan, late August 1996), CGC 6",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-doduo-dewgong.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "doduo-1996-carddass"
   },
   {
     "id": "doduo-1996-carddass",
@@ -10764,10 +12377,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "dodrio-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Dodrio",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Dodrio and Seel, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-dodrio-seel.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "dodrio-1996-carddass"
   },
   {
     "id": "dodrio-1996-carddass",
@@ -10782,10 +12416,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "seel-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Seel",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Dodrio and Seel, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-dodrio-seel.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Seel is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "seel-1996-carddass"
   },
   {
     "id": "seel-1996-carddass",
@@ -10800,10 +12454,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "dewgong-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Dewgong",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Doduo and Dewgong, unnumbered (Japan, late August 1996), CGC 6",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-doduo-dewgong.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Seel is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
-    "released": "1996-10-01"
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "dewgong-1996-carddass"
   },
   {
     "id": "dewgong-1996-carddass",
@@ -10818,10 +12493,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "grimer-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Grimer",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Grimer and Onix, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Onix is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "grimer-1996-carddass"
   },
   {
     "id": "grimer-1996-carddass",
@@ -10836,10 +12531,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "muk-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Muk",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Gengar and Muk, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-gengar-muk.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "muk-1996-carddass"
   },
   {
     "id": "muk-1996-carddass",
@@ -10854,10 +12570,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "shellder-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Shellder",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Shellder and Hypno, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-shellder-hypno.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "shellder-1996-carddass"
   },
   {
     "id": "shellder-1996-carddass",
@@ -10872,10 +12609,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "cloyster-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Cloyster",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Cloyster and Drowzee, unnumbered (Japan, late August 1996), CGC 4.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-drowzee-cloyster.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "cloyster-1996-carddass"
   },
   {
     "id": "cloyster-1996-carddass",
@@ -10890,10 +12648,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "gastly-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Gastly",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Gastly and Electrode, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-gastly-electrode.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "gastly-1996-carddass"
   },
   {
     "id": "gastly-1996-carddass",
@@ -10908,10 +12687,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "haunter-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Haunter",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Haunter and Exeggcute, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-exeggcute-haunter.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "haunter-1996-carddass"
   },
   {
     "id": "haunter-1996-carddass",
@@ -10926,10 +12726,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "onix-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Onix",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Onix and Grimer, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Grimer is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "onix-1996-carddass"
   },
   {
     "id": "onix-1996-carddass",
@@ -10944,10 +12764,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "drowzee-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Drowzee",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Cloyster and Drowzee, unnumbered (Japan, late August 1996), CGC 4.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-drowzee-cloyster.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "drowzee-1996-carddass"
   },
   {
     "id": "drowzee-1996-carddass",
@@ -10962,10 +12803,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "hypno-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Hypno",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Shellder and Hypno, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-shellder-hypno.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "hypno-1996-carddass"
   },
   {
     "id": "hypno-1996-carddass",
@@ -10980,10 +12842,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "krabby-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Krabby",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Krabby and Voltorb, unnumbered (Japan, late August 1996), CGC 4.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-voltorb-krabby.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "krabby-1996-carddass"
   },
   {
     "id": "krabby-1996-carddass",
@@ -10998,10 +12881,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "kingler-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Kingler",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kingler and Cubone, unnumbered (Japan, late August 1996), CGC 7",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-kingler-cubone.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "kingler-1996-carddass"
   },
   {
     "id": "kingler-1996-carddass",
@@ -11016,10 +12920,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "voltorb-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Voltorb",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Krabby and Voltorb, unnumbered (Japan, late August 1996), CGC 4.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-voltorb-krabby.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "voltorb-1996-carddass"
   },
   {
     "id": "voltorb-1996-carddass",
@@ -11034,10 +12959,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "electrode-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Electrode",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Gastly and Electrode, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-gastly-electrode.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "electrode-1996-carddass"
   },
   {
     "id": "electrode-1996-carddass",
@@ -11052,10 +12998,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "exeggcute-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Exeggcute",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Haunter and Exeggcute, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-exeggcute-haunter.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "exeggcute-1996-carddass"
   },
   {
     "id": "exeggcute-1996-carddass",
@@ -11070,10 +13037,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "exeggutor-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Exeggutor",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Exeggutor and Marowak, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-exeggutor-marowak.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "exeggutor-1996-carddass"
   },
   {
     "id": "exeggutor-1996-carddass",
@@ -11088,10 +13076,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "cubone-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Cubone",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kingler and Cubone, unnumbered (Japan, late August 1996), CGC 7",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-kingler-cubone.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "cubone-1996-carddass"
   },
   {
     "id": "cubone-1996-carddass",
@@ -11106,10 +13115,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "marowak-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Marowak",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Exeggutor and Marowak, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-exeggutor-marowak.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "marowak-1996-carddass"
   },
   {
     "id": "marowak-1996-carddass",
@@ -11124,10 +13154,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "hitmonlee-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Hitmonlee",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Hitmonlee and Magmar, unnumbered (Japan, late August 1996), CGC 6",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-hitmonlee-magmar.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "hitmonlee-1996-carddass"
   },
   {
     "id": "hitmonlee-1996-carddass",
@@ -11142,10 +13193,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "hitmonchan-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Hitmonchan",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Hitmonchan and Chansey, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-chansey-hitmonchan.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "hitmonchan-1996-carddass"
   },
   {
     "id": "hitmonchan-1996-carddass",
@@ -11160,10 +13232,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "lickitung-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Lickitung",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Lickitung and Koffing, unnumbered (Japan, late August 1996), CGC 6.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-lickitung-koffing.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "lickitung-1996-carddass"
   },
   {
     "id": "lickitung-1996-carddass",
@@ -11178,10 +13271,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "koffing-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Koffing",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Lickitung and Koffing, unnumbered (Japan, late August 1996), CGC 6.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-lickitung-koffing.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "koffing-1996-carddass"
   },
   {
     "id": "koffing-1996-carddass",
@@ -11196,10 +13310,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "weezing-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Weezing",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Weezing and Squirtle, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-squirtle-weezing.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "weezing-1996-carddass"
   },
   {
     "id": "weezing-1996-carddass",
@@ -11214,10 +13349,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "rhyhorn-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Rhyhorn",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Rhyhorn and Seadra, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-rhyhorn-seadra.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "rhyhorn-1996-carddass"
   },
   {
     "id": "rhyhorn-1996-carddass",
@@ -11232,10 +13388,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "rhydon-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Rhydon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Rhydon and Horsea, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-horsea-rhydon.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "rhydon-1996-carddass"
   },
   {
     "id": "rhydon-1996-carddass",
@@ -11250,10 +13427,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "chansey-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Chansey",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Hitmonchan and Chansey, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-chansey-hitmonchan.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Chansey is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "chansey-1996-carddass"
   },
   {
     "id": "chansey-1996-carddass",
@@ -11268,10 +13465,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "tangela-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Tangela",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Tangela and Starmie, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-tangela-starmie.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Chansey is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
-    "released": "1996-10-01"
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "tangela-1996-carddass"
   },
   {
     "id": "tangela-1996-carddass",
@@ -11286,10 +13504,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "kangaskhan-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Kangaskhan",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kangaskhan and Staryu, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-staryu-kangaskhan.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "kangaskhan-1996-carddass"
   },
   {
     "id": "kangaskhan-1996-carddass",
@@ -11304,10 +13543,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "horsea-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Horsea",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Rhydon and Horsea, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-horsea-rhydon.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "horsea-1996-carddass"
   },
   {
     "id": "horsea-1996-carddass",
@@ -11322,10 +13582,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "seadra-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Seadra",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Rhyhorn and Seadra, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-rhyhorn-seadra.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "seadra-1996-carddass"
   },
   {
     "id": "seadra-1996-carddass",
@@ -11340,10 +13621,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "goldeen-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Goldeen",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Goldeen and Electabuzz, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Electabuzz is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "goldeen-1996-carddass"
   },
   {
     "id": "goldeen-1996-carddass",
@@ -11358,10 +13659,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "seaking-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Seaking",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Seaking and Jynx, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-jynx-seaking.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "seaking-1996-carddass"
   },
   {
     "id": "seaking-1996-carddass",
@@ -11376,10 +13698,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "staryu-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Staryu",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kangaskhan and Staryu, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-staryu-kangaskhan.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "staryu-1996-carddass"
   },
   {
     "id": "staryu-1996-carddass",
@@ -11394,10 +13737,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "starmie-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Starmie",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Tangela and Starmie, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-tangela-starmie.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "starmie-1996-carddass"
   },
   {
     "id": "starmie-1996-carddass",
@@ -11412,10 +13776,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "mr-mime-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Mr. Mime",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Mr. Mime and Scyther, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-mr-mime-scyther.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "mr-mime-1996-carddass"
   },
   {
     "id": "mr-mime-1996-carddass",
@@ -11430,10 +13815,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "scyther-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Scyther",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Mr. Mime and Scyther, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-mr-mime-scyther.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "scyther-1996-carddass"
   },
   {
     "id": "scyther-1996-carddass",
@@ -11448,10 +13854,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "jynx-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Jynx",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Seaking and Jynx, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-jynx-seaking.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "jynx-1996-carddass"
   },
   {
     "id": "jynx-1996-carddass",
@@ -11466,10 +13893,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "electabuzz-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Electabuzz",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Electabuzz and Goldeen, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Goldeen is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "electabuzz-1996-carddass"
   },
   {
     "id": "electabuzz-1996-carddass",
@@ -11484,10 +13931,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "magmar-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Magmar",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Hitmonlee and Magmar, unnumbered (Japan, late August 1996), CGC 6",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-hitmonlee-magmar.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "magmar-1996-carddass"
   },
   {
     "id": "magmar-1996-carddass",
@@ -11502,10 +13970,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "pinsir-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Pinsir",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Pinsir and Tauros, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-pinsir-tauros.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "pinsir-1996-carddass"
   },
   {
     "id": "pinsir-1996-carddass",
@@ -11520,10 +14009,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-09-21"
+  },
+  {
+    "id": "tauros-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Tauros",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Pinsir and Tauros, unnumbered (Japan, late August 1996), CGC 7.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-pinsir-tauros.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "tauros-1996-carddass"
   },
   {
     "id": "tauros-1996-carddass",
@@ -11538,10 +14048,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "magikarp-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Magikarp",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Magikarp and Gyarados, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-magikarp-gyarados.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "magikarp-1996-carddass"
   },
   {
     "id": "magikarp-1996-carddass",
@@ -11556,10 +14087,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "gyarados-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Gyarados",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Magikarp and Gyarados, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-magikarp-gyarados.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "gyarados-1996-carddass"
   },
   {
     "id": "gyarados-1996-carddass",
@@ -11574,10 +14126,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "lapras-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Lapras",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Lapras and Ditto, unnumbered (Japan, late August 1996), CGC 6",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-lapras-ditto.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "lapras-1996-carddass"
   },
   {
     "id": "lapras-1996-carddass",
@@ -11592,10 +14165,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "ditto-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Ditto",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Lapras and Ditto, unnumbered (Japan, late August 1996), CGC 6",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-lapras-ditto.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "ditto-1996-carddass"
   },
   {
     "id": "ditto-1996-carddass",
@@ -11610,10 +14204,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "eevee-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Eevee",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Eevee and Vaporeon, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-eevee-vaporeon.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Eevee is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "eevee-1996-carddass"
   },
   {
     "id": "eevee-1996-carddass",
@@ -11628,10 +14242,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "vaporeon-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Vaporeon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Eevee and Vaporeon, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-eevee-vaporeon.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Eevee is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
-    "released": "1996-10-01"
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "vaporeon-1996-carddass"
   },
   {
     "id": "vaporeon-1996-carddass",
@@ -11646,10 +14281,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "jolteon-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Jolteon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Jolteon and Flareon, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Flareon is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "jolteon-1996-carddass"
   },
   {
     "id": "jolteon-1996-carddass",
@@ -11664,10 +14319,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "flareon-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Flareon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Flareon and Jolteon, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Jolteon is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "flareon-1996-carddass"
   },
   {
     "id": "flareon-1996-carddass",
@@ -11682,10 +14357,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "porygon-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Porygon",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Porygon and Snorlax, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-porygon-snorlax.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Porygon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "porygon-1996-carddass"
   },
   {
     "id": "porygon-1996-carddass",
@@ -11700,10 +14395,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "omanyte-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Omanyte",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Omanyte and Articuno, unnumbered (Japan, late August 1996), CGC 3.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-omanyte-articuno.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Porygon is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
-    "released": "1996-10-01"
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "omanyte-1996-carddass"
   },
   {
     "id": "omanyte-1996-carddass",
@@ -11718,10 +14434,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "omastar-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Omastar",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Omastar and Moltres, unnumbered (Japan, late August 1996), CGC 6",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-omastar-moltres.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "omastar-1996-carddass"
   },
   {
     "id": "omastar-1996-carddass",
@@ -11736,10 +14473,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "kabuto-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Kabuto",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kabuto and Zapdos, unnumbered (Japan, late August 1996), CGC 6.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-zapdos-kabuto.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "kabuto-1996-carddass"
   },
   {
     "id": "kabuto-1996-carddass",
@@ -11754,10 +14512,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "kabutops-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Kabutops",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kabutops and Aerodactyl, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-kabutops-aerodactyl.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Kabutops is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2. On the Pokémon Snack sheets seen, captioned line drawings were given only to Pokémon that had been in Club, which suggests both parts of Club came first. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "kabutops-1996-carddass"
   },
   {
     "id": "kabutops-1996-carddass",
@@ -11772,10 +14550,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "",
+    "released": "1996-10-01"
+  },
+  {
+    "id": "aerodactyl-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Aerodactyl",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kabutops and Aerodactyl, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-kabutops-aerodactyl.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "pokemon"
     ],
-    "note": "Kabutops is also one of the ten stickers in Bandai’s Pokémon Club Part 2, which may be earlier. Part 1 came out in late May 1996, but no source found gives a month for Part 2.",
-    "released": "1996-10-01"
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "aerodactyl-1996-carddass"
   },
   {
     "id": "aerodactyl-1996-carddass",
@@ -11790,10 +14589,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "snorlax-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Snorlax",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Porygon and Snorlax, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-porygon-snorlax.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "snorlax-1996-carddass"
   },
   {
     "id": "snorlax-1996-carddass",
@@ -11808,10 +14628,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "articuno-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Articuno",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Omanyte and Articuno, unnumbered (Japan, late August 1996), CGC 3.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-omanyte-articuno.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "articuno-1996-carddass"
   },
   {
     "id": "articuno-1996-carddass",
@@ -11826,10 +14667,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "zapdos-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Zapdos",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Kabuto and Zapdos, unnumbered (Japan, late August 1996), CGC 6.5",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-zapdos-kabuto.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "zapdos-1996-carddass"
   },
   {
     "id": "zapdos-1996-carddass",
@@ -11844,10 +14706,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "moltres-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Moltres",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Omastar and Moltres, unnumbered (Japan, late August 1996), CGC 6",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-omastar-moltres.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "moltres-1996-carddass"
   },
   {
     "id": "moltres-1996-carddass",
@@ -11862,10 +14745,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "dratini-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Dratini",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Dratini and Pikachu, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-pikachu-dratini.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "dratini-1996-carddass"
   },
   {
     "id": "dratini-1996-carddass",
@@ -11880,10 +14784,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "dragonair-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Dragonair",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Dragonair and Charizard, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Charizard is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "dragonair-1996-carddass"
   },
   {
     "id": "dragonair-1996-carddass",
@@ -11898,10 +14822,31 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"
+  },
+  {
+    "id": "dragonite-1996-snack",
+    "franchise": "Pokémon",
+    "character": "Dragonite",
+    "year": 1996,
+    "setInfo": "Bandai Pokémon Snack sticker sheet, Dragonite and Jigglypuff, unnumbered (Japan, late August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snack1-dragonite-jigglypuff.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "noteKind": "info",
+    "released": "1996-08-21",
+    "sticker": true,
+    "cardInstead": "dragonite-1996-carddass"
   },
   {
     "id": "dragonite-1996-carddass",
@@ -11916,7 +14861,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
     "note": "",
     "released": "1996-10-01"

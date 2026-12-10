@@ -403,3 +403,20 @@ attack damage against the English card (two prints share a name in those sets), 
 **Still to do:** 63 pictures (22 Gen I Carddass, 41 Gen III/IV cards from 2003–05). Yahoo searches by
 number have found nothing usable for these; Suruga-ya has clean scans but sits behind a Cloudflare check
 only Joe can pass.
+
+## Pokémon Snack sticker sheets (9 December 2026)
+
+Bandai's Pokémon Snack (late August 1996) came out before Carddass (21 September), so its sticker
+sheets are the first for 141 of the original 151. The other ten were in Pokémon Club Part 1 (late May).
+
+- **Which sheets count:** plain dark grey top with "DOT MATRIX WITH STEREO SOUND", flat colours, "BANDAI
+  1996", two Pokémon, uncut. The later set (1996–97, Blastoise box) has gradient tops and patterned
+  backgrounds. CGC labels that one "Snack Blue Stickers (1997)". A single sticker is half a sheet.
+- **Size:** CGC grades the uncut sheet in its ordinary card holder, so it meets the sticker size rule.
+- **Photos:** 133 Pokémon have one. Not yet seen in the first design: Tentacool, Grimer, Onix, Goldeen,
+  Electabuzz, Jolteon, Flareon, Dragonair. Those eight are listed from Bandai's count of 151 and the
+  later set's pairs, and their notes say so.
+- **Club Part 2 month:** still unknown. It has Charmeleon, Ivysaur, Wartortle, Mew, Psyduck, Seel, Chansey,
+  Eevee, Porygon and Kabutops. On the Snack sheets seen, only Pokémon from Club Part 1 or 2 get a captioned
+  line drawing, which hints that Part 2 was also out first.
+- `scripts/images/flatten` squares up an angled photo of a flat card and crops to it.

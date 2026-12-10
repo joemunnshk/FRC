@@ -4,7 +4,7 @@
 # shell pipeline cannot measure how much of a frame a card fills.
 set -eu
 cd "$(dirname "$0")"
-for t in autocrop croprect inspect grid ogcard headshot; do
+for t in autocrop croprect inspect grid ogcard headshot flatten; do
   swiftc -O "$t.swift" -o "$t"
   echo "built $t"
 done

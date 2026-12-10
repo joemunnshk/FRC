@@ -9,7 +9,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   cards,
   cardsInTab,
-  hasPicture,
+  withPictures,
   pokemonListTcg,
   cardStatus,
   TAB_LABELS,
@@ -943,7 +943,7 @@ export function HomePage() {
        one led to a 404. There, the draw is from the entries that have one. */
     const wide = window.matchMedia('(min-width: 1024px)').matches
     const all = cardsInTab(tab, cardsOnly)
-    const list = picturesOnly ? all.filter(hasPicture) : all
+    const list = picturesOnly ? withPictures(all) : all
     const pool = wide ? list : list.filter((c) => !c.virtual)
     let card = pool[Math.floor(Math.random() * pool.length)]
     if (open && pool.length > 1) {
@@ -1065,7 +1065,7 @@ export function HomePage() {
     [tab, tcgOnly, cardsOnly],
   )
   const inTab = useMemo(
-    () => (picturesOnly ? everyInTab.filter(hasPicture) : everyInTab),
+    () => (picturesOnly ? withPictures(everyInTab) : everyInTab),
     [everyInTab, picturesOnly],
   )
   /* A list with no stickers in it has no use for the box that hides them. */
@@ -1082,7 +1082,7 @@ export function HomePage() {
       Object.fromEntries(
         TABS.map((t) => {
           const list = cardsInTab(t, cardsOnly)
-          return [t, picturesOnly ? list.filter(hasPicture).length : list.length]
+          return [t, (picturesOnly ? withPictures(list) : list).length]
         }),
       ) as Record<Tab, number>,
     [cardsOnly, picturesOnly],
