@@ -640,7 +640,9 @@
       "media",
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "oddball": true,
+    "ordinaryInstead": "hello-kitty-1999-sanrio-collectors-cards"
   },
   {
     "id": "call-of-duty-2021-upper-deck",
@@ -1405,26 +1407,7 @@
     ],
     "note": "The month of issue is not known, and whether an earlier 1986 Dragon Ball card exists has not been checked. The only photograph found is a small dealer image. Amada’s undated Dragon Ball Mini Cards could be earlier. All 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and one seller calls them 1988.",
     "oddball": true,
-    "ordinaryInstead": "goku-1988-carddass-1"
-  },
-  {
-    "id": "goku-1988-carddass-1",
-    "franchise": "Dragon Ball",
-    "character": "Son Goku",
-    "year": 1988,
-    "setInfo": "Bandai Dragon Ball Carddass Set 1 No. 1 孫悟空 ‘Son Goku’, prism (Japan, November 1988)",
-    "rawPriceUsd": "$410 – $705",
-    "priceBasis": "raw",
-    "image": "dragonball.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "ordinary-only"
-    ],
-    "note": "",
-    "rawMedian": "$515",
-    "rawSales": 8
+    "ordinaryInstead": "goku-1988-amada-1"
   },
   {
     "id": "dbz-ccg-2000-saiyan-saga",
@@ -4482,123 +4465,6 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
-    ],
-    "noCardReason": "",
-    "franchise": "One Piece",
-    "id": "luffy-1999-carddass",
-    "character": "Monkey D. Luffy",
-    "year": 1999,
-    "setInfo": "Bandai Carddass Hyper Battle First Stage #C01 ルフィ \"未来の海賊王\" — PSA 8",
-    "rawPriceUsd": "$625 – $2,450",
-    "rawMedian": "$1,300",
-    "rawSales": 15,
-    "priceBasis": "raw",
-    "image": "luffy-1999-carddass-psa.jpg",
-    "extraImages": [
-      {
-        "file": "luffy-1999-carddass-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "",
-    "psaPop": {
-      "cardNo": "1",
-      "total": 633,
-      "byGrade": {
-        "1": 14,
-        "2": 11,
-        "3": 26,
-        "4": 39,
-        "5": 65,
-        "6": 87,
-        "7": 139,
-        "8": 140,
-        "9": 106,
-        "10": 6
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/1999/one-piece-carddass-hyper-battle-first-stage/234337"
-    }
-  },
-  {
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "ordinary-only"
-    ],
-    "noCardReason": "",
-    "franchise": "One Piece",
-    "id": "zoro-1999-carddass",
-    "character": "Roronoa Zoro",
-    "year": 1999,
-    "setInfo": "Bandai Carddass Hyper Battle First Stage #C06 ゾロ (Japan, November 1999), PSA 10",
-    "rawPriceUsd": "$85 – $190",
-    "rawMedian": "$120",
-    "rawSales": 37,
-    "priceBasis": "raw",
-    "image": "zoro-1999-c06-psa.jpg",
-    "note": "",
-    "psaPop": {
-      "cardNo": "6",
-      "total": 147,
-      "byGrade": {
-        "1": 1,
-        "4": 2,
-        "5": 4,
-        "6": 6,
-        "7": 14,
-        "8": 23,
-        "9": 55,
-        "10": 42
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/1999/one-piece-carddass-hyper-battle-first-stage/234337"
-    }
-  },
-  {
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "ordinary-only"
-    ],
-    "noCardReason": "",
-    "franchise": "One Piece",
-    "id": "nami-1999-carddass",
-    "character": "Nami",
-    "year": 1999,
-    "setInfo": "Bandai Carddass Hyper Battle First Stage #C09 ナミ \"小悪魔\" — PSA 10",
-    "rawPriceUsd": "$75 – $200",
-    "rawMedian": "$110",
-    "rawSales": 27,
-    "priceBasis": "raw",
-    "image": "nami-1999-carddass-psa.jpg",
-    "extraImages": [
-      {
-        "file": "nami-1999-carddass-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "",
-    "psaPop": {
-      "cardNo": "9",
-      "total": 164,
-      "byGrade": {
-        "5": 4,
-        "6": 5,
-        "7": 4,
-        "8": 37,
-        "9": 61,
-        "10": 53
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/1999/one-piece-carddass-hyper-battle-first-stage/234337"
-    }
-  },
-  {
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
       "rookies"
     ],
     "noCardReason": "",
@@ -4632,24 +4498,9 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/tcg-cards/1999/one-piece-carddass-hyper-battle-first-stage/234337"
-    }
-  },
-  {
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "noCardReason": "",
-    "franchise": "One Piece",
-    "id": "sanji-2000-carddass",
-    "character": "Sanji",
-    "year": 2000,
-    "setInfo": "Bandai Carddass Second Stage #S13 サンジ (January 2000)",
-    "rawPriceUsd": "$20 – $70",
-    "priceBasis": "raw",
-    "image": "sanji-2000-carddass-audit.jpg",
-    "note": "He is also on card C-J1, a giveaway from Bandai’s stand at Jump Festa 2000, reported as 18 and 19 December 1999. That would make it his first card."
+    },
+    "oddball": true,
+    "ordinaryInstead": "usopp-2000-grand-box-c78"
   },
   {
     "mediaRank": null,
@@ -4690,7 +4541,9 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "bulma-1988-carddass.jpg",
-    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them. Amada’s undated Dragon Ball Mini Cards could be earlier. All 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and one seller calls them 1988."
+    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them. Amada’s undated Dragon Ball Mini Cards could be earlier. All 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and one seller calls them 1988.",
+    "oddball": true,
+    "ordinaryInstead": "bulma-1988-amada-28"
   },
   {
     "mediaRank": null,
@@ -4709,7 +4562,9 @@
     "rawSales": 2,
     "priceBasis": "raw",
     "image": "roshi-1988-carddass.jpg",
-    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them. Amada’s undated Dragon Ball Mini Cards could be earlier. All 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and one seller calls them 1988."
+    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them. Amada’s undated Dragon Ball Mini Cards could be earlier. All 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and one seller calls them 1988.",
+    "oddball": true,
+    "ordinaryInstead": "roshi-1988-amada-5"
   },
   {
     "mediaRank": null,
@@ -5774,7 +5629,9 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "chopper-2001-carddass-ra.jpg",
-    "note": ""
+    "note": "",
+    "oddball": true,
+    "ordinaryInstead": "chopper-2001-grand-box-5-c467"
   },
   {
     "mediaRank": null,
@@ -35029,7 +34886,7 @@
     "noteKind": "info",
     "released": "1998-01-05",
     "oddball": true,
-    "ordinaryInstead": "luffy-1999-carddass"
+    "ordinaryInstead": "luffy-2000-grand-box-c69"
   },
   {
     "id": "zoro-1998-shonen-jump",
@@ -35050,7 +34907,7 @@
     "noteKind": "info",
     "released": "1998-01-05",
     "oddball": true,
-    "ordinaryInstead": "zoro-1999-carddass"
+    "ordinaryInstead": "zoro-2000-grand-box-c72"
   },
   {
     "id": "nami-1998-shonen-jump",
@@ -35071,7 +34928,7 @@
     "noteKind": "info",
     "released": "1998-01-05",
     "oddball": true,
-    "ordinaryInstead": "nami-1999-carddass"
+    "ordinaryInstead": "nami-2000-grand-box-c75"
   },
   {
     "id": "krillin-1988-amada-21",
@@ -35698,5 +35555,204 @@
       "rookies"
     ],
     "note": ""
+  },
+  {
+    "id": "goku-1988-amada-1",
+    "franchise": "Dragon Ball",
+    "character": "Son Goku",
+    "year": 1988,
+    "setInfo": "Amada Dragon Ball PP Card Part 0 #1 ‘Kamehameha’, prism (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "goku-1988-amada-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The prism peels off its backing, but it was sold as a card and counts as one here. Card #7 is his first regular card. Amada’s undated Dragon Ball Mini Cards could be earlier still: their art is all from the first story, shown on television in early 1986, but no dated box or flyer has been found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bulma-1988-amada-28",
+    "franchise": "Dragon Ball",
+    "character": "Bulma",
+    "year": 1988,
+    "setInfo": "Amada Dragon Ball PP Card Part 0 #28 (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bulma-1988-amada-28.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "From the front this looks the same as Bandai’s Carddass #28. Check the back when buying: this one has Amada’s name. Amada’s undated Dragon Ball Mini Cards could be earlier still: their art is all from the first story, shown on television in early 1986, but no dated box or flyer has been found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "roshi-1988-amada-5",
+    "franchise": "Dragon Ball",
+    "character": "Master Roshi",
+    "year": 1988,
+    "setInfo": "Amada Dragon Ball PP Card Part 0 #5, prism (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "roshi-1988-amada-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "From the front this looks the same as Bandai’s Carddass #5. Check the back when buying: this one has Amada’s name. Amada’s undated Dragon Ball Mini Cards could be earlier still: their art is all from the first story, shown on television in early 1986, but no dated box or flyer has been found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "luffy-2000-grand-box-c69",
+    "franchise": "One Piece",
+    "character": "Monkey D. Luffy",
+    "year": 2000,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box #C69 ‘男の旅立ち’ (‘A man sets out’) (Japan, 2000, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "luffy-2000-grand-box-c69.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "zoro-2000-grand-box-c72",
+    "franchise": "One Piece",
+    "character": "Roronoa Zoro",
+    "year": 2000,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box #C72 ‘海賊狩りの異名’ (‘Known as the pirate hunter’) (Japan, 2000, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zoro-2000-grand-box-c72.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "nami-2000-grand-box-c75",
+    "franchise": "One Piece",
+    "character": "Nami",
+    "year": 2000,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box #C75 ‘航海術’ (‘Navigation’) (Japan, 2000, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nami-2000-grand-box-c75.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "usopp-2000-grand-box-c78",
+    "franchise": "One Piece",
+    "character": "Usopp",
+    "year": 2000,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box #C78 ‘ハッタリ’ (‘Bluff’) (Japan, 2000, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "usopp-2000-grand-box-c78.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sanji-2000-grand-box-c80",
+    "franchise": "One Piece",
+    "character": "Sanji",
+    "year": 2000,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box #C80 ‘フェミニスト’ (‘Feminist’) (Japan, 2000, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sanji-2000-grand-box-c80.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sanji-1999-jump-festa-c-j1",
+    "franchise": "One Piece",
+    "character": "Sanji",
+    "year": 1999,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Promo #C-J1 ‘冒険を求めて’ (‘In search of adventure’), Jump Festa 2000 giveaway (Japan, 18–19 December 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sanji-1999-jump-festa-c-j1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sanji is small on this card but plainly him, and a small picture counts here. The card is dated 1999 and names the event.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "sanji-2000-grand-box-c80"
+  },
+  {
+    "id": "chopper-2001-grand-box-5-c467",
+    "franchise": "One Piece",
+    "character": "Tony Tony Chopper",
+    "year": 2001,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box 5 #C467 ‘決意’ (‘Resolve’) (Japan, October 2001, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chopper-2001-grand-box-5-c467.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His machine card C435 is earlier. Grand Box 5 was a boxed deck sold in shops.",
+    "noteKind": "info"
+  },
+  {
+    "id": "hello-kitty-1999-sanrio-collectors-cards",
+    "franchise": "Hello Kitty",
+    "character": "Hello Kitty",
+    "year": 1999,
+    "setInfo": "Sanrio Hello Kitty Collectors’ Cards ‘Circus’, unnumbered (Japan, © 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hello-kitty-1999-sanrio-collectors-cards.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The cards have no set numbers, so any card from the 1999 set stands in here. A larger photo is wanted."
   }
 ]
