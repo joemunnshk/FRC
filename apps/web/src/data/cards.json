@@ -8138,7 +8138,13 @@
     "setInfo": "Motto Game Cards #592 — Kellogg's Tony the Tiger",
     "image": "tony-the-tiger.jpg",
     "rawPriceUsd": "—",
-    "oddball": true
+    "oddball": true,
+    "extraImages": [
+      {
+        "file": "tony-the-tiger-1978-kelloggs-back.jpg",
+        "caption": "Not counted here: Tony’s head on the back of a 1978 Kellogg’s 3-D Super Stars baseball card (#1, Steve Carlton), beside ‘Tony’s Pick’. He is not the subject of the card, and the cards came free in cereal boxes."
+      }
+    ]
   },
   {
     "franchise": "DC",
