@@ -1140,11 +1140,6 @@
   "article": "Steve (Minecraft)",
   "file": "Steve_(Minecraft).png"
  },
- "bttf-1985-marty": {
-  "source": "wikipedia",
-  "article": "Marty McFly",
-  "file": "Michael_J._Fox_as_Marty_McFly_in_Back_to_the_Future,_1985.jpg"
- },
  "calvinandhobbes-no-card": {
   "source": "wikipedia",
   "article": "Calvin and Hobbes",
@@ -1375,11 +1370,6 @@
   "source": "wikipedia",
   "article": "Papa Smurf",
   "file": "Papa_smurf-comics_version.png"
- },
- "smurfette-1982-panini": {
-  "source": "wikipedia",
-  "article": "Smurfette",
-  "file": "Smurfette-comics_version.png"
  },
  "tony-the-tiger-1987-motto": {
   "source": "wikipedia",
@@ -1678,5 +1668,15 @@
   "source": "supplied",
   "page": "https://yugioh.fandom.com/wiki/Dark_Magician_Girl",
   "image": "https://static.wikia.nocookie.net/yugioh/images/3/3e/DarkMagicianGirl-BLGG-EN-ScR-1E.png/revision/latest"
+ },
+ "smurfette-1979-smurfarna-79": {
+  "source": "wikipedia",
+  "article": "Smurfette",
+  "file": "Smurfette-comics_version.png"
+ },
+ "marty-mcfly-1985-kelloggs-1": {
+  "source": "wikipedia",
+  "article": "Marty McFly",
+  "file": "Michael_J._Fox_as_Marty_McFly_in_Back_to_the_Future,_1985.jpg"
  }
 }
