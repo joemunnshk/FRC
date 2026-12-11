@@ -117,7 +117,16 @@ function describe(c) {
   if (!NAMES_A_CARD(c)) {
     return clip(`${c.character} has no identified first trading card. ${c.noCardReason || ''}`.trim(), 155)
   }
-  const lead = `${c.character}'s first trading card: ${setName(c)}, ${c.year}.`
+  // A stand-in is not the character's first card, so its page must not say so:
+  // ordinary-only cards stand in for an oddball, cards-only ones for a sticker.
+  const kind = (c.categories || []).includes('ordinary-only')
+    ? 'first standard trading card'
+    : (c.categories || []).includes('cards-only') && !(c.categories || []).includes('rookies')
+      ? 'first card that is not a sticker'
+      : 'first trading card'
+  // Most set lines already carry the year; saying it twice read as a typo.
+  const set = setName(c)
+  const lead = `${c.character}'s ${kind}: ${set}${set.includes(String(c.year)) ? '' : `, ${c.year}`}.`
   const price = c.rawPriceUsd && c.rawPriceUsd !== '—' ? ` Sold copies ${c.rawPriceUsd}.` : ''
   // The entry's own opening sentence, where there is room for it. It is
   // written prose; the two facts above are a list.
@@ -160,7 +169,7 @@ function head(c) {
      described nothing. It was also the one unguarded field access in here,
      and would have taken the whole build down on a card without a setInfo. */
   const imgAlt = hasPhoto
-    ? `${c.character}'s first trading card: ${setName(c)}, ${c.year}`
+    ? `${c.character}'s card: ${setName(c)}, ${c.year}`
     : 'Fictional Rookie Cards'
   const img = hasPhoto ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/og.jpg`
   const dims = hasPhoto
@@ -191,6 +200,14 @@ function head(c) {
     `<meta name="twitter:image" content="${esc(img)}" />`,
     `<meta name="twitter:image:alt" content="${esc(imgAlt)}" />`,
     `<meta property="og:locale" content="en_GB" />`,
+    `<script type="application/ld+json">${JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Fictional Rookie Cards', item: `${SITE}/` },
+        { '@type': 'ListItem', position: 2, name: `${c.character} (${c.year})`, item: url },
+      ],
+    }).replace(/</g, '\\u003c')}</script>`,
   ].join('\n    ')
 }
 
@@ -235,13 +252,17 @@ for (const c of cards) {
 // all have cards named in their own set lines. Same rule as cardExists() in
 // src/lib/cards.ts, which this script cannot import. NAMES_A_CARD is defined
 // once, up beside describe(), rather than a third time here.
-const indexed = cards.filter(NAMES_A_CARD).length
+// Characters, not entries: the Rookies and Pokémon lists hold one entry per
+// character. Stand-ins, TCG-only alternates, games and franchise firsts are
+// other cards for something already counted, or not characters at all.
+const indexed = cards.filter((c) => NAMES_A_CARD(c) && (c.categories || []).some((k) => k === 'rookies' || k === 'pokemon')).length
 const homeDesc =
   `The first trading card ever printed for ${indexed} fictional characters. Dated, sourced, priced from sold listings, and shown as it was printed.`
 const homeHead = [
   `<title>Fictional Rookie Cards | The first card for every character</title>`,
   `<meta name="description" content="${esc(homeDesc)}" />`,
   `<link rel="canonical" href="${SITE}/" />`,
+  `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Fictional Rookie Cards', url: `${SITE}/`, description: homeDesc })}</script>`,
   `<meta property="og:type" content="website" />`,
   `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
   `<meta property="og:title" content="Fictional Rookie Cards" />`,
@@ -448,7 +469,7 @@ const urls = [
       ? [`  <url><loc>${SITE}/contribute/</loc><lastmod>${today}</lastmod><priority>0.5</priority></url>`]
       : [],
   )
-  .concat(cards.filter((c) => !isThinPokemon(c)).map((c) => `  <url><loc>${SITE}/cards/${c.id}/</loc><lastmod>${today}</lastmod></url>`))
+  .concat(cards.filter((c) => !isThinPokemon(c)).map((c) => `  <url><loc>${SITE}/cards/${c.id}/</loc></url>`))
 writeFileSync(join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
