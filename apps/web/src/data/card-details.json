@@ -583,41 +583,19 @@
     ]
   },
   "harry-potter-2001-wotc": {
-    "description": "Wizards of the Coast, the publisher of Magic: The Gathering, launched the Harry Potter Trading Card Game in August 2001, three months ahead of the first film. The 116-card Base Set drew entirely on Harry Potter and the Philosopher's Stone. It became the second best-selling toy in the United States before Wizards abruptly stopped printing it after the 2003 expansion.",
+    "description": "Harry’s first standard card is #4 of the Wizards of the Coast trading card game, which came out in August 2001, three months before the first film. ‘Dragon’s Escape’ shows him and Hermione carrying the crate that holds Norbert, Hagrid’s baby dragon. His own character card, the holo #8, is the one collectors chase.",
     "funFacts": [
-      "Launched before the first film, so the artwork is book-based rather than film-based",
-      "Briefly the second best-selling toy in the entire US market",
-      "Wizards killed the game in 2003 and never publicly explained why"
+      "His character card, #8 Holo, is the key card of the set",
+      "The game launched before the film, so the artwork follows the books"
     ],
-    "estimatedValue": "Only one ungraded sale could be found, at $300, so the raw band here is the weakest figure on the card. The certified ladder is far better evidenced: about $500 in PSA 6, $736 in PSA 7 and $2,095 in PSA 8, three sales at each rung. The holo 8/116 is the set’s key card and the gap between raw and slabbed reflects how few survive in grade.",
-    "gradedPrices": [
-      {
-        "grade": "PSA 4",
-        "price": "$283",
-        "sales": 1
-      },
-      {
-        "grade": "PSA 6",
-        "price": "$500",
-        "sales": 3
-      },
-      {
-        "grade": "PSA 7",
-        "price": "$736",
-        "sales": 3
-      },
-      {
-        "grade": "PSA 8",
-        "price": "$2,095",
-        "sales": 3
-      }
-    ],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "9",
-      "cert": "67436769"
-    },
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
     "sources": [
+      {
+        "label": "Harry Potter Wiki: Dragon’s Escape (trading card)",
+        "url": "https://harrypotter.fandom.com/wiki/Dragon%27s_Escape"
+      },
       {
         "label": "Harry Potter Wiki — Trading Card Game Base Set",
         "url": "https://harrypotter.fandom.com/wiki/Harry_Potter_Trading_Card_Game_Base_Set"
@@ -629,6 +607,12 @@
       {
         "label": "Wikipedia — List of highest-grossing media franchises",
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
+      }
+    ],
+    "extraImages": [
+      {
+        "file": "harry-potter-2001-wotc-psa.jpg",
+        "caption": "His own character card, #8 Holo, the key card of the set."
       }
     ]
   },
@@ -3861,29 +3845,19 @@
     ]
   },
   "hermione-granger-2001-wotc": {
-    "description": "Card #9 of the Wizards of the Coast base set, the Premium Holo of the pair she has at #9 and #10. The flavour text is Rowling’s first description of her, \"a bossy sort of voice, lots of bushy brown hair and rather large front teeth\", and the card’s power lets you play two Lessons at once, which is about right.",
+    "description": "Hermione’s first standard card is #4 of the Wizards of the Coast trading card game, which came out in August 2001, three months before the first film. ‘Dragon’s Escape’ shows her and Harry carrying the crate that holds Norbert, Hagrid’s baby dragon. Her own character cards are #9 Holo and #10 Foil.",
     "funFacts": [
-      "The TCG shipped in August 2001, three months before the first film, so the earliest Hermione card shows a painted illustration rather than Emma Watson.",
-      "Rowling has said Hermione is heavily based on herself at eleven: insecure and driven, with a fear of failure out of proportion to any real risk of it."
+      "Her character card, #9 Holo, quotes Rowling’s first description of her",
+      "The game launched before the film, so the artwork follows the books"
     ],
-    "estimatedValue": "Hermione has two adjacent premium cards, #9 Holo and #10 Foil; #9 is the lower of the pair. Measured on this card: the middle half of ungraded sales falls between $80 and $110, median $90, from 4 sold singles. That is too few to lean on, and quoted only because it is what exists. The full range runs $57 to $150. Certified, it runs about $600 in PSA 8 up to about $1,750 in PSA 9.",
-    "gradedPrices": [
-      {
-        "grade": "PSA 8",
-        "price": "$600",
-        "sales": 3
-      },
-      {
-        "grade": "PSA 9",
-        "price": "$1,750",
-        "sales": 1
-      }
-    ],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "8"
-    },
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
     "sources": [
+      {
+        "label": "Harry Potter Wiki: Dragon’s Escape (trading card)",
+        "url": "https://harrypotter.fandom.com/wiki/Dragon%27s_Escape"
+      },
       {
         "label": "Harry Potter Wiki — Trading Card Game Base Set",
         "url": "https://harrypotter.fandom.com/wiki/Harry_Potter_Trading_Card_Game_Base_Set"
@@ -3896,18 +3870,28 @@
         "label": "Wikipedia — Hermione Granger",
         "url": "https://en.wikipedia.org/wiki/Hermione_Granger"
       }
+    ],
+    "extraImages": [
+      {
+        "file": "hermione.jpg",
+        "caption": "Her own character card, #9 Holo."
+      }
     ]
   },
   "ron-weasley-2001-wotc": {
-    "description": "Card #17 of the base set, illustrated by D. Alexander Gregory and quoting Ron on the Hogwarts Express: \"I’m the sixth in our family to go to Hogwarts. You could say I’ve got a lot to live up to.\"",
+    "description": "Ron’s first standard card is #11 of the Wizards of the Coast trading card game, which came out in August 2001. ‘Human Chess Game’ shows him with Harry and Hermione on the giant chessboard, the scene where Ron plays and wins. His own character card is the holo #17.",
     "funFacts": [
-      "Rupert Grint got the part by sending in a video of himself rapping about why he wanted to be Ron. He was eleven and had never acted professionally.",
-      "Ron is the only member of the trio whose card ability speeds up your other Characters rather than your own resources, which is a neat read of him as the one who makes the group work."
+      "His character card, #17 Holo, was illustrated by D. Alexander Gregory",
+      "The chess game is the one test in the book that Ron passes for them"
     ],
-    "estimatedValue": "PSA's sales record holds 40 ungraded sales from Sep to Nov 2026: the median is $72, and the middle half sold between $55 and $100.",
+    "estimatedValue": "No sold data has been gathered for this card yet.",
     "gradedPrices": [],
     "exampleCert": null,
     "sources": [
+      {
+        "label": "Harry Potter Wiki: Human Chess Game (trading card)",
+        "url": "https://harrypotter.fandom.com/wiki/Human_Chess_Game_(Trading_Card)"
+      },
       {
         "label": "Harry Potter Wiki — Trading Card Game Base Set",
         "url": "https://harrypotter.fandom.com/wiki/Harry_Potter_Trading_Card_Game_Base_Set"
@@ -3919,6 +3903,12 @@
       {
         "label": "Wikipedia — Ron Weasley",
         "url": "https://en.wikipedia.org/wiki/Ron_Weasley"
+      }
+    ],
+    "extraImages": [
+      {
+        "file": "ron.jpg",
+        "caption": "His own character card, #17 Holo."
       }
     ]
   },
@@ -6531,13 +6521,13 @@
     ]
   },
   "raphael-1989-topps": {
-    "description": "The 1989 Topps set holds two numbered runs, 88 base cards and 11 peel-off stickers, and the stickers are the character cards. Beware the near-identical Complete Collector's Edition reissue: PSA prints “CE” on those labels. Raphael is sticker 1, the first of them: sai raised, red mask, on a blue triangle over flat yellow, with the peel tab in the corner and © 1989 Mirage Studios down the side. The cartoon softened him into the sarcastic one; the comics he came from had him as the genuinely angry one. His numbered base card is 22.",
+    "description": "The 1989 Topps set holds two numbered runs, 88 base cards and 11 peel-off stickers, and Raphael is number 1 in both. Base card #1, ‘The Epic Begins’, shows the four brothers side by side, Raphael in the red mask. Beware the near-identical Complete Collector’s Edition reissue: PSA prints “CE” on those labels.",
     "funFacts": [
-      "Sticker 1 of 11, the first of the four turtles in the sticker run. Base card #1, which shows all four turtles, shares the number",
+      "Sticker #1 of the same set is Raphael alone, sai raised. His own base card is #22",
       "His belt buckle reads R. The cartoon gave each turtle an initial so children could tell them apart",
       "The sai is the only one of the four weapons that is not a blade"
     ],
-    "estimatedValue": "Raphael's lowest-numbered item in the set is sticker #1; his base card is #22. Measured on this card: the middle half of ungraded sales falls between $3.25 and $13, median $8, from 4 sold singles. That is too few to lean on, and quoted only because it is what exists. The full range runs $1.49 to $45.84.",
+    "estimatedValue": "No sold data has been gathered for this card yet.",
     "gradedPrices": [],
     "exampleCert": null,
     "sources": [
@@ -6548,6 +6538,12 @@
       {
         "label": "Wikipedia — Teenage Mutant Ninja Turtles",
         "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles"
+      }
+    ],
+    "extraImages": [
+      {
+        "file": "raphael-1989-topps.jpg",
+        "caption": "Sticker #1 from the same set, Raphael on his own."
       }
     ]
   },
@@ -41967,22 +41963,6 @@
       }
     ]
   },
-  "raphael-1989-topps-base": {
-    "description": "The opening card of the first Topps Turtles set shows the four brothers side by side. Raphael is the one in the red mask. The front advertises 88 cards and 11 stickers.",
-    "funFacts": [
-      "All four brothers share this card. Raphael is also sticker #1 in the same set",
-      "His own base card is #22"
-    ],
-    "estimatedValue": "No sold data has been gathered for this card yet.",
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Trader Cracks, 1989 Topps Teenage Mutant Ninja Turtles checklist",
-        "url": "https://www.tradercracks.com/1989-90-topps-teenage-mutant-ninja-turtles-trading-cards-checklist"
-      }
-    ]
-  },
   "shredder-1989-topps-base": {
     "description": "Shredder sits at a control desk and watches the Turtles on a large screen. He is seen from behind, at the bottom right, with his helmet and claws showing. None of the five cards before it shows him.",
     "funFacts": [
@@ -46922,5 +46902,228 @@
       "name": "Satoshi Finds",
       "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
     }
+  },
+  "shrek-2001-dart-promo-p1": {
+    "description": "Shrek’s first card is Dart FlipCards’ promo P1, handed out before the 2001 set reached shops. It announces the cards with the words COMING MAY 2001, and Shrek’s grinning face fills the lower half, with six small pictures of cards from the set around him.",
+    "funFacts": [
+      "The words COMING MAY 2001 date it before the set, which followed the film’s release that month",
+      "Dart was a small card maker from the Montreal area",
+      "The market treats base card #2 as his rookie, but P1 and base #1 both come first"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Non-Sport Lists: Shrek (Dart, 2001), promo cards",
+        "url": "https://www.nslists.com/shrek.htm"
+      },
+      {
+        "label": "Satoshi Finds: Shrek trading cards 2001 (photograph)",
+        "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart"
+      }
+    ],
+    "credit": {
+      "what": "Photograph by",
+      "name": "Satoshi Finds",
+      "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart"
+    }
+  },
+  "donkey-2001-dart-promo-p1": {
+    "description": "Donkey’s first card is Dart FlipCards’ promo P1, handed out before the 2001 set reached shops with the words COMING MAY 2001. He is in the small picture at the lower left, one of six cards from the set shown around Shrek.",
+    "funFacts": [
+      "He is only a small picture on the card, which still counts here",
+      "His own card in the set is #3"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Non-Sport Lists: Shrek (Dart, 2001), promo cards",
+        "url": "https://www.nslists.com/shrek.htm"
+      },
+      {
+        "label": "Satoshi Finds: Shrek trading cards 2001 (photograph)",
+        "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart"
+      }
+    ],
+    "credit": {
+      "what": "Photograph by",
+      "name": "Satoshi Finds",
+      "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart"
+    }
+  },
+  "princess-fiona-2001-dart-promo-p1": {
+    "description": "Fiona’s first card is Dart FlipCards’ promo P1, handed out before the 2001 set reached shops with the words COMING MAY 2001. She is in the small picture at the top left, beside Shrek at sunset, one of six cards from the set shown around him.",
+    "funFacts": [
+      "She is only a small picture on the card, which still counts here",
+      "Her own card in the set is #4"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Non-Sport Lists: Shrek (Dart, 2001), promo cards",
+        "url": "https://www.nslists.com/shrek.htm"
+      },
+      {
+        "label": "Satoshi Finds: Shrek trading cards 2001 (photograph)",
+        "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart"
+      }
+    ],
+    "credit": {
+      "what": "Photograph by",
+      "name": "Satoshi Finds",
+      "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart"
+    }
+  },
+  "albus-dumbledore-2000-mystery-at-hogwarts": {
+    "description": "Dumbledore’s first card comes from a board game, Mattel’s Mystery at Hogwarts from 2000, a year before the first trading card game and the first film. On the Hall Pass card he stands in a stone archway holding a wooden pass, and the scroll reads “Dumbledore grants you… Go anywhere on the board.”",
+    "funFacts": [
+      "The artwork is based on the books, because the films had not come out yet",
+      "Hagrid and McGonagall also have cards in the same game"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Shawn McKelvey, the illustrator, on drawing the game",
+        "url": "http://www.mckelveyillustration.com/new-blog/tag/Mystery+at+Hogwarts"
+      },
+      {
+        "label": "Non-Sports PhD: the first Harry Potter cards, 2000 to 2001",
+        "url": "https://nonsportsphd.com/articles/first-harry-potter-cards-2000-2001"
+      },
+      {
+        "label": "eBay listing (photographs)",
+        "url": "https://www.ebay.com/itm/800978958711"
+      }
+    ],
+    "credit": {
+      "what": "Found through research by",
+      "name": "Satoshi Finds",
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+    }
+  },
+  "albus-dumbledore-2001-wotc": {
+    "description": "His first standard card is #67 of the Wizards of the Coast game, ‘Stupefy’: a white-bearded wizard in purple robes casting the spell, with a line signed by Dumbledore, “I arrived in time to prevent that…”. His own character card came in 2002, #1 of the Adventures at Hogwarts expansion.",
+    "funFacts": [
+      "The card does not name the wizard in the picture, but it quotes Dumbledore",
+      "His character card is #1 of Adventures at Hogwarts, 2002"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Harry Potter Wiki: Harry Potter Trading Card Game Base Set",
+        "url": "https://harrypotter.fandom.com/wiki/Harry_Potter_Trading_Card_Game_Base_Set"
+      },
+      {
+        "label": "Harry Potter Wiki: Albus Dumbledore (trading card)",
+        "url": "https://harrypotter.fandom.com/wiki/Albus_Dumbledore_(Trading_Card)"
+      }
+    ]
+  },
+  "rubeus-hagrid-2000-mystery-at-hogwarts": {
+    "description": "Hagrid’s first card comes from a board game, Mattel’s Mystery at Hogwarts from 2000, a year before the first trading card game and the first film. He leans out of a brick archway holding up a lantern, on a card that lets a player swap places with anyone on the board.",
+    "funFacts": [
+      "The artwork is based on the books, because the films had not come out yet",
+      "Dumbledore and McGonagall also have cards in the same game"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Shawn McKelvey, the illustrator, on drawing the game",
+        "url": "http://www.mckelveyillustration.com/new-blog/tag/Mystery+at+Hogwarts"
+      },
+      {
+        "label": "Non-Sports PhD: the first Harry Potter cards, 2000 to 2001",
+        "url": "https://nonsportsphd.com/articles/first-harry-potter-cards-2000-2001"
+      },
+      {
+        "label": "eBay listing (photographs)",
+        "url": "https://www.ebay.com/itm/800978958711"
+      }
+    ],
+    "credit": {
+      "what": "Found through research by",
+      "name": "Satoshi Finds",
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+    }
+  },
+  "rubeus-hagrid-2001-wotc": {
+    "description": "His first standard card is #6 of the Wizards of the Coast game, ‘Gringotts’ Cart Ride’: Hagrid squeezed into a mine cart with Harry and the goblin Griphook. The artwork is credited to Warner Bros. His own character card is the holo #18.",
+    "funFacts": [
+      "The flavour text reads “The rattling cart seemed to know its own way, because Griphook wasn’t steering.”",
+      "His character card, #18 Holo, was painted by Pete Venters"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Harry Potter Wiki: Harry Potter Trading Card Game Base Set",
+        "url": "https://harrypotter.fandom.com/wiki/Harry_Potter_Trading_Card_Game_Base_Set"
+      },
+      {
+        "label": "Harry Potter Wiki: Rubeus Hagrid (trading card)",
+        "url": "https://harrypotter.fandom.com/wiki/Rubeus_Hagrid_(Trading_Card)"
+      }
+    ]
+  },
+  "minerva-mcgonagall-2000-mystery-at-hogwarts": {
+    "description": "McGonagall’s first card comes from a board game, Mattel’s Mystery at Hogwarts from 2000, a year before the first trading card game and the first film. On the Welcome to Hogwarts card she stands at the great doors in green robes, hair in a bun, arms open.",
+    "funFacts": [
+      "The artwork is based on the books, where she meets the first years at the doors",
+      "Dumbledore and Hagrid also have cards in the same game"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Shawn McKelvey, the illustrator, on drawing the game",
+        "url": "http://www.mckelveyillustration.com/new-blog/tag/Mystery+at+Hogwarts"
+      },
+      {
+        "label": "Non-Sports PhD: the first Harry Potter cards, 2000 to 2001",
+        "url": "https://nonsportsphd.com/articles/first-harry-potter-cards-2000-2001"
+      },
+      {
+        "label": "eBay listing (photographs)",
+        "url": "https://www.ebay.com/itm/800978958711"
+      }
+    ],
+    "credit": {
+      "what": "Found through research by",
+      "name": "Satoshi Finds",
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+    }
+  },
+  "minerva-mcgonagall-2001-quidditch-cup": {
+    "description": "Her first standard card is #21 of Quidditch Cup, the first expansion for the Wizards of the Coast game, released on 16 November 2001. She is not pictured in the Base Set. Her character card shows her in green, with a power that cancels an opponent’s Adventure.",
+    "funFacts": [
+      "Wizards announced Quidditch Cup on 7 November 2001 for release nine days later",
+      "She is the only teacher with a character card in the set"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Harry Potter Wiki: Quidditch Cup expansion",
+        "url": "https://harrypotter.fandom.com/wiki/Harry_Potter_Trading_Card_Game_Quidditch_Cup_Expansion"
+      },
+      {
+        "label": "Raving Toy Maniac: Wizards press release, 7 November 2001",
+        "url": "https://toymania.com/news/messages/1280.shtml"
+      }
+    ]
   }
 }

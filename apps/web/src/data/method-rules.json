@@ -16,7 +16,7 @@
     },
     {
       "title": "Within that set, the lowest-numbered card that shows the character in the artwork.",
-      "body": "Shows, not names. A character on the card is on the card whether or not the caption mentions them, and the scene card collectors chase usually sits far above the one that comes first. Genie is #6 of the 1993 SkyBox Aladdin set, not the better-known #43."
+      "body": "Shows, not names. A character on the card is on the card whether or not the caption mentions them, and the scene card collectors chase usually sits far above the one that comes first. Genie is #6 of the 1993 SkyBox Aladdin set, not the better-known #43. A small picture counts, such as a thumbnail of another card printed on a promo. A dark silhouette does not, unless it is plainly the character, as E.T. is in the bicycle basket on his first card. If a card and a sticker in the same set share the lowest number, the card counts."
     }
   ],
   "filters": [
@@ -47,6 +47,10 @@
     {
       "term": "Oddball",
       "body": "A licensed card that is not a standard trading card. Here that means menko, telephone cards, Carddass, playing cards and family card games, giveaways, and cards cut out of a magazine. They count as rookie cards, but many collectors prefer a standard one, so you can hide them. Where to draw the line is a judgement, and we’re open to feedback."
+    },
+    {
+      "term": "Silhouette",
+      "body": "A figure shown only as a dark shape. It does not count as showing the character unless it is plainly them."
     },
     {
       "term": "Standard trading card",

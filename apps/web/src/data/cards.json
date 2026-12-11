@@ -604,11 +604,10 @@
     "franchise": "Wizarding World",
     "character": "Harry Potter",
     "year": 2001,
-    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set, #8/116 (Holo)",
-    "rawPriceUsd": "$300",
-    "rawMedian": "$300",
-    "priceBasis": "raw",
-    "image": "harry-potter-2001-wotc-psa.jpg",
+    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #4/116 ‘Dragon’s Escape’ (USA, August 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hp-2001-wotc-dragons-escape.jpg",
     "extraImages": [
       {
         "file": "harry-potter-2001-wotc-psa-back.jpg",
@@ -621,25 +620,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "",
-    "psaPop": {
-      "cardNo": "8",
-      "total": 746,
-      "byGrade": {
-        "1": 1,
-        "2": 1,
-        "3": 2,
-        "4": 8,
-        "5": 16,
-        "6": 59,
-        "7": 128,
-        "8": 294,
-        "9": 224,
-        "10": 13
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2001/wotc-harry-potter/54189"
-    }
+    "note": ""
   },
   {
     "id": "hello-kitty-1976-sanrio",
@@ -3627,67 +3608,34 @@
     "franchise": "Harry Potter",
     "character": "Hermione Granger",
     "year": 2001,
-    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #9 ‘Hermione Granger’ (Premium Holo)",
-    "rawPriceUsd": "$80 – $110",
-    "rawMedian": "$90",
-    "rawSales": 4,
-    "priceBasis": "raw",
-    "image": "hermione.jpg",
+    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #4/116 ‘Dragon’s Escape’ (USA, August 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hp-2001-wotc-dragons-escape.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "",
-    "psaPop": {
-      "cardNo": "9",
-      "total": 235,
-      "byGrade": {
-        "2": 1,
-        "5": 1,
-        "6": 9,
-        "7": 25,
-        "8": 113,
-        "9": 82,
-        "10": 4
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2001/wotc-harry-potter/54189"
-    }
+    "note": ""
   },
   {
     "id": "ron-weasley-2001-wotc",
     "franchise": "Harry Potter",
     "character": "Ron Weasley",
     "year": 2001,
-    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set, #17/116 (Holo) — Character • Wizard • Gryffindor • Unique",
-    "rawPriceUsd": "$55 – $100",
-    "rawMedian": "$72",
-    "rawSales": 40,
-    "priceBasis": "raw",
-    "image": "ron.jpg",
+    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #11/116 ‘Human Chess Game’ (USA, August 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hp-2001-wotc-human-chess-game.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "",
-    "psaPop": {
-      "cardNo": "17",
-      "total": 225,
-      "byGrade": {
-        "5": 3,
-        "6": 5,
-        "7": 24,
-        "8": 103,
-        "9": 88,
-        "10": 2
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2001/wotc-harry-potter/54189"
-    }
+    "note": ""
   },
   {
     "id": "severus-snape-2001-wotc",
@@ -3980,9 +3928,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 — one of the six clear “animation cel” cards the box advertises — which is itself sold as a Shrek rookie. Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first. Dart’s promo card P-1 also shows Shrek, with the words ‘Coming May 2001’, so it was probably given out before the set."
+    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 — one of the six clear “animation cel” cards the box advertises — which is itself sold as a Shrek rookie. Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first."
   },
   {
     "id": "donkey-2001-dart",
@@ -3999,7 +3947,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": ""
   },
@@ -4018,7 +3966,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": ""
   },
@@ -6399,48 +6347,12 @@
     "id": "raphael-1989-topps",
     "character": "Raphael",
     "year": 1989,
-    "setInfo": "Topps Teenage Mutant Ninja Turtles sticker #1 ‘Raphael’",
-    "rawPriceUsd": "$3.25 – $13",
-    "rawMedian": "$8",
-    "rawSales": 4,
-    "priceBasis": "raw",
-    "image": "raphael-1989-topps.jpg",
-    "note": "Base card #1, the set's opening card, also shows Raphael with the other three turtles, so he is number 1 in both the base run and the sticker run. The method has no tie-break for two cards with the same number in one set; sticker #1 is kept here.",
-    "psaPop": {
-      "cardNo": "1",
-      "total": 215,
-      "byGrade": {
-        "3": 1,
-        "4": 6,
-        "5": 10,
-        "6": 25,
-        "7": 33,
-        "8": 64,
-        "9": 63,
-        "10": 13
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1989/topps-teenage-mutant-ninja-turtles-stickers/121144"
-    },
-    "sticker": true,
-    "cardInstead": "raphael-1989-topps-base"
-  },
-  {
-    "id": "raphael-1989-topps-base",
-    "franchise": "Teenage Mutant Ninja Turtles",
-    "character": "Raphael",
-    "year": 1989,
     "setInfo": "Topps Teenage Mutant Ninja Turtles #1 ‘The Epic Begins’ (USA, 88 cards and 11 stickers)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "raphael-1989-topps-base.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "cards-only"
-    ],
-    "note": ""
+    "note": "Sticker #1 in the same set is also Raphael. When a card and a sticker share the lowest number, the card counts.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -35595,5 +35507,176 @@
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "severus-snape-2001-wotc"
+  },
+  {
+    "id": "shrek-2001-dart-promo-p1",
+    "franchise": "Shrek",
+    "character": "Shrek",
+    "year": 2001,
+    "setInfo": "Dart FlipCards Shrek promo P1 ‘Coming May 2001’ (Canada, before May 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shrek-2001-dart-promo-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promotional card given out before the set, so it is an oddball. The first standard card is in the 2001 Dart set.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "shrek-2001-dart"
+  },
+  {
+    "id": "donkey-2001-dart-promo-p1",
+    "franchise": "Shrek",
+    "character": "Donkey",
+    "year": 2001,
+    "setInfo": "Dart FlipCards Shrek promo P1 ‘Coming May 2001’ (Canada, before May 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shrek-2001-dart-promo-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promotional card given out before the set, so it is an oddball. The first standard card is in the 2001 Dart set.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "donkey-2001-dart"
+  },
+  {
+    "id": "princess-fiona-2001-dart-promo-p1",
+    "franchise": "Shrek",
+    "character": "Princess Fiona",
+    "year": 2001,
+    "setInfo": "Dart FlipCards Shrek promo P1 ‘Coming May 2001’ (Canada, before May 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shrek-2001-dart-promo-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promotional card given out before the set, so it is an oddball. The first standard card is in the 2001 Dart set.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "princess-fiona-2001-dart"
+  },
+  {
+    "id": "albus-dumbledore-2000-mystery-at-hogwarts",
+    "franchise": "Harry Potter",
+    "character": "Albus Dumbledore",
+    "year": 2000,
+    "setInfo": "Mattel Mystery at Hogwarts board game, ‘Hall Pass’ card, unnumbered (USA, 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "albus-dumbledore-2000-mystery-at-hogwarts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cards have no numbers. The month the game came out is not known.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "albus-dumbledore-2001-wotc"
+  },
+  {
+    "id": "albus-dumbledore-2001-wotc",
+    "franchise": "Harry Potter",
+    "character": "Albus Dumbledore",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #67/116 ‘Stupefy’ (USA, August 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "albus-dumbledore-2001-wotc.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "rubeus-hagrid-2000-mystery-at-hogwarts",
+    "franchise": "Harry Potter",
+    "character": "Rubeus Hagrid",
+    "year": 2000,
+    "setInfo": "Mattel Mystery at Hogwarts board game, ‘Hagrid Shows You the Way!’ card, unnumbered (USA, 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rubeus-hagrid-2000-mystery-at-hogwarts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cards have no numbers. The month the game came out is not known.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "rubeus-hagrid-2001-wotc"
+  },
+  {
+    "id": "rubeus-hagrid-2001-wotc",
+    "franchise": "Harry Potter",
+    "character": "Rubeus Hagrid",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #6/116 ‘Gringotts’ Cart Ride’ (USA, August 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rubeus-hagrid-2001-wotc.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "minerva-mcgonagall-2000-mystery-at-hogwarts",
+    "franchise": "Harry Potter",
+    "character": "Minerva McGonagall",
+    "year": 2000,
+    "setInfo": "Mattel Mystery at Hogwarts board game, ‘Welcome to Hogwarts!’ card, unnumbered (USA, 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "minerva-mcgonagall-2000-mystery-at-hogwarts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cards have no numbers. The month the game came out is not known. The card does not print her name. She is identified by her green robes and her role in the book, greeting the first years.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "minerva-mcgonagall-2001-quidditch-cup"
+  },
+  {
+    "id": "minerva-mcgonagall-2001-quidditch-cup",
+    "franchise": "Harry Potter",
+    "character": "Minerva McGonagall",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Quidditch Cup #21/80 ‘Prof. Minerva McGonagall’ (USA, 16 November 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "minerva-mcgonagall-2001-quidditch-cup.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Minerva McGonagall’s Sorcerer’s Stone film card, #73 of Wizards’ 2001 movie set, came out around the film in November 2001. Its exact date is not known, so it may be earlier than this card."
   }
 ]

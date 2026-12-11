@@ -1624,5 +1624,32 @@
   "source": "wikipedia",
   "article": "Severus Snape",
   "file": "Ootp076.jpg"
+ },
+ "shrek-2001-dart-promo-p1": {
+  "source": "wikipedia",
+  "article": "Shrek (character)",
+  "file": "Shrek_(character).png"
+ },
+ "donkey-2001-dart-promo-p1": {
+  "source": "wikipedia",
+  "article": "Donkey (Shrek)",
+  "file": "Donkey_(Shrek).png"
+ },
+ "princess-fiona-2001-dart-promo-p1": {
+  "source": "wikipedia",
+  "article": "Princess Fiona",
+  "file": "Princess_Fiona.png"
+ },
+ "albus-dumbledore-2001-wotc": {
+  "source": "supplied",
+  "note": "same headshot as albus-dumbledore-2000-mystery-at-hogwarts"
+ },
+ "rubeus-hagrid-2001-wotc": {
+  "source": "supplied",
+  "note": "same headshot as rubeus-hagrid-2000-mystery-at-hogwarts"
+ },
+ "minerva-mcgonagall-2001-quidditch-cup": {
+  "source": "supplied",
+  "note": "same headshot as minerva-mcgonagall-2000-mystery-at-hogwarts"
  }
 }
