@@ -1971,7 +1971,8 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "A 1986 'Ewoks-Droids' children's card deck by Heraclio Fournier of Spain does exist. It is a playing-card game rather than a collectible card game, and its licence has not been confirmed, so it is not counted here. Whether it should be is still open."
+    "note": "A 1986 'Ewoks-Droids' children's card game by Heraclio Fournier of Spain exists, but it is a playing-card game, not the Star Wars Customizable Card Game this entry covers, so it does not affect it.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -2008,8 +2009,14 @@
     "rawMedian": "$30",
     "rawSales": 15,
     "priceBasis": "raw",
-    "image": "gundam.jpg",
-    "note": "The photograph shows the GD01-G001 LR+ limited-box parallel, the leaping red-shield art, not the standard GD01-001 (LR), whose art has the Gundam in ruins with its bazooka and E.F.S.F. shield. A photograph of the standard card is still wanted. A further version came in the 1st Anniversary Set."
+    "image": "gundam-2025-card-game-gd01-001-lr.jpg",
+    "note": "The picture is the standard GD01-001 (LR), the Gundam lunging behind a pink beam-saber slash, from a dealer’s watermarked scan; a clean photo is wanted. The same number was also printed as an LR+ parallel (bazooka and E.F.S.F. shield), an LR++ parallel (gold outline, large red shield) and in the 1st Anniversary Set.",
+    "extraImages": [
+      {
+        "file": "gundam.jpg",
+        "caption": "The LR++ parallel of the same card, which this entry showed before."
+      }
+    ]
   },
   {
     "mediaRank": null,
@@ -2199,15 +2206,21 @@
     "noCardReason": "",
     "id": "union-arena-2023",
     "franchise": "Union Arena",
-    "character": "Gon Freecss",
+    "character": "Kaname Ohgi",
     "year": 2023,
-    "setInfo": "Bandai Union Arena, HUNTER×HUNTER Vol.2 promo UAPR/HTR-2-075 Gon Freecss (PR, not for sale)",
+    "setInfo": "Bandai Union Arena, Code Geass: Lelouch of the Rebellion booster UA01BT/CGH-1-001 Kaname Ohgi (U) (Japan, 24 March 2023)",
     "rawPriceUsd": "$4 – $80",
     "rawMedian": "$17",
     "rawSales": 38,
     "priceBasis": "raw",
-    "image": "unionarena.jpg",
-    "note": "The game launched in Japan on 24 March 2023, but the promo shown carries the HTR-2 prefix of the later HUNTER×HUNTER Vol.2 period, so it is not a launch-year card."
+    "image": "union-arena-2023-cgh-1-001.jpg",
+    "note": "Starter deck cards from the same day are numbered higher in the same CGH-1 run. Whether any promo was handed out before launch has not been checked. The picture is a dealer's watermarked scan; a clean photo is wanted.",
+    "extraImages": [
+      {
+        "file": "unionarena.jpg",
+        "caption": "A later promo, UAPR/HTR-2-075 Gon Freecss, which this entry showed before."
+      }
+    ]
   },
   {
     "mediaRank": null,
@@ -4367,7 +4380,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The 1962 date follows The Dinosaur Fan and PSA; the card itself prints no year. Primrose's UK Flintstones set is slabbed 1963 by PSA but listed as 1962 by KSA and some dealers, so if Primrose is 1962 the two sets share a year and the order between them is open."
+    "note": "The 1962 date follows The Dinosaur Fan and PSA; the card itself prints no year. Primrose's UK Flintstones set is slabbed 1963 by PSA but listed as 1962 by KSA and some dealers, so if Primrose is 1962 the two sets share a year and the order between them is open. Spear’s Flintstones Happy Families card game from the UK, licensed from Hanna-Barbera, has ‘Fred Goes Hunting’ as card A. The World of Playing Cards dates it to about 1960, but the deck prints no date, so it has not replaced this entry; if it is confirmed earlier, it becomes his first card as an oddball."
   },
   {
     "id": "barney-rubble-1963-primrose",
@@ -4384,7 +4397,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The set is numbered 36 to 70, and why it starts at 36 has not been established. Some dealers also date the Primrose set to 1962; if it is, which of the two came first is not settled."
+    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates Primrose's British Flintstones set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Spear's Flintstones Happy Families card game, dated about 1960, has Barney on card A and is the earlier oddball. The deck prints no date, so it has not replaced this entry."
   },
   {
     "id": "wilma-flintstone-1963-primrose",
@@ -4401,7 +4414,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Dynamic Toy printed no date and no licensor's name on the card, only 'Copyrighted' on the back, so 1962 follows The Dinosaur Fan's catalogue. Primrose's Flintstones set is slabbed 1963 by PSA but listed as 1962 by KSA and several dealers; if both are 1962, which came first is not settled. Why the numbering starts at 36 is also unexplained."
+    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates Primrose's British Flintstones set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Spear's Flintstones Happy Families card game, dated about 1960, has Wilma on card A and is the earlier oddball. The deck prints no date, so it has not replaced this entry."
   },
   {
     "id": "dino-1963-primrose",
@@ -4418,7 +4431,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The set is numbered 36 to 70, and why it starts at 36 has not been established. If a lower-numbered run exists, it could hold an earlier Dino. PSA dates the Primrose set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled."
+    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates the Primrose set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Edu-Cards' Flintstones Pre-Historic Animal Rummy card game, marked 1961, shows the cartoon's prehistoric animals and may include Dino on a card; its card faces have not been seen."
   },
   {
     "id": "betty-rubble-1963-primrose",
@@ -4435,7 +4448,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The set is numbered 36 to 70, and why it starts at 36 has not been established. Some dealers also date the Primrose set to 1962; if it is, which of the two came first is not settled."
+    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates Primrose's British Flintstones set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Spear's Flintstones Happy Families card game, dated about 1960, has Betty on card A and is the earlier oddball. The deck prints no date, so it has not replaced this entry."
   },
   {
     "id": "jasmine-1993-skybox",
@@ -6420,7 +6433,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "A ‘Nathan Drake & Victor Sullivan’ promo pair was given to people who pre-ordered the same game. Its date within 2012 is not known, so it could be earlier.",
+    "note": "The base game's rulebook lists Nathan Drake first among its eight character cards, CH-001 to CH-008, so he is most likely CH-001, but the number has not been read off a card. A 'Nathan Drake & Victor Sullivan' promo pair was a pre-order bonus for the same game; it cannot predate the game, and on the same day the set card wins.",
     "oddball": true,
     "ordinaryInstead": "nathan-drake-2025-secret-lair"
   },
@@ -6833,7 +6846,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The year is uncertain. Geeky Hobbies gives 2017, while another search result gave 2016. Paladone's Minecraft playing cards show Steve too and their first year was not established.",
+    "note": "UNO Minecraft is Mattel product FPD61, first listed by a retailer on 18 November 2017. Paladone's Minecraft playing cards with Steve are a later product. Mattel's earlier Minecraft Card Game? of 2015 has resource, craft, Creeper and TNT cards; whether Steve is on any of them has not been checked.",
     "oddball": true,
     "ordinaryInstead": "steve-2021-panini-2"
   },
@@ -7075,7 +7088,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "PSA labels the set 1965, including the copy pictured. 1964 follows the collecting write-ups and the TARDIS wiki; no month of issue has been found."
+    "note": "PSA labels the set 1965, including the copy pictured. 1964 follows the collecting write-ups and the TARDIS wiki; one guide gives August 1964 and another says mid-1964, but this has not been confirmed from a primary source."
   },
   {
     "id": "wallacegromit-1995-wallace",
@@ -35157,7 +35170,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "The card number has not been found. Cards Inc. made Wallace & Gromit ‘Sticards’ in 2005, which would be earlier if they count as cards. The picture is the publisher’s own."
+    "note": "The card number has not been found. Cards Inc's 2005 Curse of the Were-Rabbit packs held two trading cards as well as stickers: 45 puzzle cards in five sets of nine, the first being Anti-Pesto (#1 to #9). Wallace is very likely on one of those, which would be earlier, but no photograph of the cards has been found. The picture is the publisher's own."
   },
   {
     "id": "harry-potter-2000-mystery-at-hogwarts",
