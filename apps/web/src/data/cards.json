@@ -1548,7 +1548,7 @@
     "categories": [
       "media"
     ],
-    "note": "The picture is the box. No photograph of the cards themselves has been found, so which characters are on which cards is not known.",
+    "note": "The picture is the box. No photograph of the cards themselves has been found, so which characters are on which cards is not known. Panini’s Grand Theft Auto VI trading cards are due on 18 December 2026, the first standard GTA cards; they show the game’s fictional athletes.",
     "oddball": true
   },
   {
@@ -7022,8 +7022,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The January 2022 date applies to North America only — the European release of 14 December 2021 never moved.",
-    "noteKind": "info",
+    "note": "The January 2022 date applies to North America only — the European release of 14 December 2021 never moved. Possibly earlier: a licensed Korean Among Us card game by Algopatoy, with a starter box listed from April 2021 and an expansion sold in random five-card packs from May 2021. No photo of a real single card has been found.",
     "oddball": true
   },
   {
@@ -7331,7 +7330,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "A Dutch Pink Panther kwartet also exists with no date, and card games in other countries were not fully searched.",
+    "note": "A Dutch Pink Panther kwartet also exists with no date, and card games in other countries were not fully searched. Possibly earlier: Fher’s Spanish ‘La Pantera Rosa y el Inspector’ album cards (cromos, not stickers), sold in 1-peseta packets and dated 1972 by sellers and COMC. The year and the number of his first card there are not confirmed, and the only photo found is watermarked.",
     "oddball": true
   },
   {
@@ -9271,7 +9270,8 @@
       "rookies"
     ],
     "note": "The year was worked out for this site and does not come from the owner. The documentation supplied with these photographs dates the card 1997. The folder’s own copyright line reads ©BANDAI 1997・1998, and a copyright line cannot name a year that has not happened yet — so the folder was printed in 1998, and it advertises Part 1 as still to come. What is genuinely unresolved is which magazine ran the giveaway and in which issue, which would date the card to the month.",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "digimon-1999-starter-st-1"
   },
   {
     "id": "bulbasaur-1996-club",
@@ -36204,7 +36204,8 @@
       "rookies"
     ],
     "note": "Nothing earlier than this set was found for Family Guy, but a Fox promotional card from 1999 to 2002 has not been ruled out. The exact date P1 went out is not known, only that it came before the April 2005 set. The stand-in has no photograph yet, and the title card #1 should be checked in case it shows Peter and so becomes the stand-in.",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "peter-griffin-2005-inkworks-1"
   },
   {
     "id": "deadpool-1991-comic-images-x-force-60",
@@ -36390,5 +36391,40 @@
     ],
     "note": "Topps Now cards were sold on Topps’s website for a week and printed to order; like Topps On-Demand, they are counted as standard cards here. The picture is Topps’s own product image, as no photograph of a loose #11 has been found.",
     "released": "2019-11-25"
+  },
+  {
+    "id": "peter-griffin-2005-inkworks-1",
+    "franchise": "Family Guy",
+    "character": "Peter Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #1, title card (USA, 2005, 72-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "peter-griffin-2005-inkworks-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The listing calls it the ’Meet the Griffins Title/Header #1’; TraderCracks calls #1 ’Title Card’. If Joe prefers a card where Peter is the only subject, use #2 ’Peter Griffin’ (eBay 227564210258). The set is dated April 2005; no exact day found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "digimon-1999-starter-st-1",
+    "franchise": "Digimon",
+    "character": "Digital Monster",
+    "year": 1999,
+    "setInfo": "Bandai Digital Monster Card Game, Starter Ver. 1, St-1 Agumon (Japan, June 1999, 60-card starter)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-1999-starter-st-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
   }
 ]
