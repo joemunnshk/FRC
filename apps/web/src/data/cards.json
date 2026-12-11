@@ -4400,9 +4400,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates Primrose's British Flintstones set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Spear's Flintstones Happy Families card game, dated about 1960, has Barney on card A and is the earlier oddball. The deck prints no date, so it has not replaced this entry."
+    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates Primrose's British Flintstones set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Spear's Flintstones Happy Families card game, dated about 1960, has Barney on card A and is the earlier oddball."
   },
   {
     "id": "wilma-flintstone-1963-primrose",
@@ -4417,9 +4417,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates Primrose's British Flintstones set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Spear's Flintstones Happy Families card game, dated about 1960, has Wilma on card A and is the earlier oddball. The deck prints no date, so it has not replaced this entry."
+    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates Primrose's British Flintstones set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Spear's Flintstones Happy Families card game, dated about 1960, has Wilma on card A and is the earlier oddball."
   },
   {
     "id": "dino-1963-primrose",
@@ -4451,9 +4451,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates Primrose's British Flintstones set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Spear's Flintstones Happy Families card game, dated about 1960, has Betty on card A and is the earlier oddball. The deck prints no date, so it has not replaced this entry."
+    "note": "The 36 is explained: Dynamic Toy numbered all its 1962 jumbo card sets in one running sequence, 35 to a box. Believe It or Not took 1 to 35, The Flintstones 36 to 70, Disney 71 to 105, Popeye 106 to 140, Barbie 141 to 175 and Barbie and Ken 176 to 210, so there is no lower-numbered Flintstones run. PSA dates Primrose's British Flintstones set to 1963, but KSA and several dealers list it as 1962; if both are 1962, which came first is not settled. Spear's Flintstones Happy Families card game, dated about 1960, has Betty on card A and is the earlier oddball."
   },
   {
     "id": "jasmine-1993-skybox",
@@ -8126,7 +8126,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "swedish-chef-1978-hai.jpg",
-    "note": "TCDB's archived checklist names 71 of the 78 cards, and only #51 and #54 are titled for him. The group cards below #51 (#1, #3, #5, #9, #16, #20, #21 and #43) were checked and he is not in them. Cards #26, #33 and #38 have not been seen, so a lower appearance there cannot yet be ruled out.",
+    "note": "TCDB's archived checklist names 71 of the 78 cards, and only #51 and #54 are titled for him. Every lower card that could show a group was checked and he is not in them: #1, #3, #5, #9, #16, #20, #21 and #43, plus #26 and #38 (Pigs in Space: Link Hogthrob, Dr Strangepork and Miss Piggy) and #33 (Doglion).",
     "psaPop": {
       "cardNo": "51",
       "total": 10,
@@ -8138,7 +8138,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "franchise": "DC",
@@ -36296,5 +36297,62 @@
     "note": "Open: Part 1’s release month was not found. An Epoch Barcode Battler Street Fighter II card listed as No.1 Ryu, 1992, and any 1991 Japanese PP cards could beat it and were not checked. The Topps stand-in is #10 only because #1 to #9 have not been seen; #1 ’In Your Face’ and #2 ’Fists of Fire’ may show him.",
     "oddball": true,
     "ordinaryInstead": "ryu-1993-topps-10"
+  },
+  {
+    "id": "wilma-flintstone-1960-spears-happy-families",
+    "franchise": "The Flintstones",
+    "character": "Wilma Flintstone",
+    "year": 1960,
+    "setInfo": "J. W. Spear & Sons The Flintstones Happy Families card game, family A ‘Wilma Goes Hunting’ (UK, c.1960, 36 cards in 9 lettered families)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wilma-flintstone-1960-spears-happy-families.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Year from The World of Playing Cards, which dates the deck to about 1960 (wopc.co.uk/games/spears/flintstones-happy-families). The deck itself prints no date, and the show began in America in September 1960, so a later year is possible. Card-game cards are oddballs; her first standard card is kept as the stand-in.",
+    "oddball": true,
+    "ordinaryInstead": "wilma-flintstone-1963-primrose"
+  },
+  {
+    "id": "barney-rubble-1960-spears-happy-families",
+    "franchise": "The Flintstones",
+    "character": "Barney Rubble",
+    "year": 1960,
+    "setInfo": "J. W. Spear & Sons The Flintstones Happy Families card game, family A ‘Barney Goes Hunting’ (UK, c.1960, 36 cards in 9 lettered families)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "barney-rubble-1960-spears-happy-families.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Year from The World of Playing Cards, which dates the deck to about 1960 (wopc.co.uk/games/spears/flintstones-happy-families). The deck itself prints no date, and the show began in America in September 1960, so a later year is possible. Card-game cards are oddballs; his first standard card is kept as the stand-in.",
+    "oddball": true,
+    "ordinaryInstead": "barney-rubble-1963-primrose"
+  },
+  {
+    "id": "betty-rubble-1960-spears-happy-families",
+    "franchise": "The Flintstones",
+    "character": "Betty Rubble",
+    "year": 1960,
+    "setInfo": "J. W. Spear & Sons The Flintstones Happy Families card game, family A ‘Betty Goes Hunting’ (UK, c.1960, 36 cards in 9 lettered families)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "betty-rubble-1960-spears-happy-families.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Year from The World of Playing Cards, which dates the deck to about 1960 (wopc.co.uk/games/spears/flintstones-happy-families). The deck itself prints no date, and the show began in America in September 1960, so a later year is possible. Card-game cards are oddballs; her first standard card is kept as the stand-in.",
+    "oddball": true,
+    "ordinaryInstead": "betty-rubble-1963-primrose"
   }
 ]
