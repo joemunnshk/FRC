@@ -35770,5 +35770,122 @@
       "rookies"
     ],
     "note": ""
+  },
+  {
+    "id": "shanks-2000-grand-box-c82",
+    "franchise": "One Piece",
+    "character": "Shanks",
+    "year": 2000,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box #C82 ‘赤髪の鬼神’ (‘Red-Haired Demon’) (Japan, 2000, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shanks-2000-grand-box-c82.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card C67 in the same box, the Red Hair Pirates, comes first, but Shanks is in shadow under his hat and his red hair does not show, so it is not plainly him. Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "shanks-1998-shonen-jump",
+    "franchise": "One Piece",
+    "character": "Shanks",
+    "year": 1998,
+    "setInfo": "Shueisha Weekly Shonen Jump 1998 No. 6, official One Piece character card 〝海賊頭〟シャンクス (‘Pirate Captain’ Shanks), cut-out, unnumbered (Japan, 5 January 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shanks-1998-shonen-jump.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card was printed on a magazine foldout that told readers to cut it out and stick it on thick card, so loose copies may be trimmed or backed.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "shanks-2000-grand-box-c82",
+    "released": "1998-01-05"
+  },
+  {
+    "id": "buggy-2000-grand-box-c98",
+    "franchise": "One Piece",
+    "character": "Buggy",
+    "year": 2000,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box #C98 ‘剣の舞’ (‘Sword Dance’) (Japan, 2000, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "buggy-2000-grand-box-c98.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "buggy-1998-shonen-jump",
+    "franchise": "One Piece",
+    "character": "Buggy",
+    "year": 1998,
+    "setInfo": "Shueisha Weekly Shonen Jump 1998 No. 6, official One Piece character card 〝バギー海賊団船長〟バギー (‘Captain of the Buggy Pirates’ Buggy), cut-out, unnumbered (Japan, 5 January 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "buggy-1998-shonen-jump.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card was printed on a magazine foldout that told readers to cut it out and stick it on thick card, so loose copies may be trimmed or backed.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "buggy-2000-grand-box-c98",
+    "released": "1998-01-05"
+  },
+  {
+    "id": "koby-2000-grand-box-c88",
+    "franchise": "One Piece",
+    "character": "Koby",
+    "year": 2000,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box #C88 ‘未来の海軍将校’ (‘Future Marine Officer’) (Japan, 2000, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "koby-2000-grand-box-c88.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The number is not legible in the photograph. C88 is the only Koby card from C79 to C90 in the checklist, and the seller lists the lot as C79 to C90. Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "koby-1998-shonen-jump",
+    "franchise": "One Piece",
+    "character": "Koby",
+    "year": 1998,
+    "setInfo": "Shueisha Weekly Shonen Jump 1998 No. 6, official One Piece character card 〝下っ端〟コビー (‘Dogsbody’ Koby), cut-out, unnumbered (Japan, 5 January 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "koby-1998-shonen-jump.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card was printed on a magazine foldout that told readers to cut it out and stick it on thick card, so loose copies may be trimmed or backed.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "koby-2000-grand-box-c88",
+    "released": "1998-01-05"
   }
 ]
