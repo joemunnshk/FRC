@@ -1447,22 +1447,27 @@
     "franchise": "Street Fighter",
     "character": "Chun-Li",
     "year": 1992,
-    "setInfo": "Bandai Street Fighter II Carddass (Japan), #27 Chun-Li vs Chun-Li prism",
+    "setInfo": "Bandai Street Fighter II Carddass Part 1 #2 prism, ‘Hyakuretsukyaku’ (Japan, 1992)",
     "rawPriceUsd": "$11 – $60",
     "rawMedian": "$26",
     "rawMedianFromRange": true,
     "priceBasis": "raw",
-    "image": "streetfighter.jpg",
+    "image": "street-fighter-1992-carddass-2.jpg",
     "noCardReason": "",
-    "mediaRank": 35,
-    "revenueBillions": 10.7,
+    "mediaRank": null,
+    "revenueBillions": null,
     "categories": [
-      "media",
       "rookies"
     ],
-    "note": "",
+    "note": "Part 1 opens with three prisms: Ryu at #1, Chun-Li alone at #2 doing her Hyakuretsukyaku (Lightning Kick), and the two of them with Guile at #3. Carddass cards came from vending machines, so it is marked oddball. The month of Part 1 is not known.",
     "oddball": true,
-    "ordinaryInstead": "chun-li-1993-topps-12"
+    "ordinaryInstead": "chun-li-1993-topps-12",
+    "extraImages": [
+      {
+        "file": "streetfighter.jpg",
+        "caption": "#27 ‘Chun-Li vs Chun-Li’, which this entry showed before."
+      }
+    ]
   },
   {
     "id": "demon-slayer-cards",
@@ -36078,5 +36083,218 @@
     "note": "Year from The World of Playing Cards, which dates the deck to about 1960 (wopc.co.uk/games/spears/flintstones-happy-families). The deck itself prints no date, and the show began in America in September 1960, so a later year is possible. Card-game cards are oddballs; his first standard card is kept as the stand-in.",
     "oddball": true,
     "ordinaryInstead": "fred-flintstone-monty-gum"
+  },
+  {
+    "id": "gizmo-1984-topps-1",
+    "franchise": "Gremlins",
+    "character": "Gizmo",
+    "year": 1984,
+    "setInfo": "Topps Gremlins #1 ’Gremlins’ title card (USA, 1984, 82 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gizmo-1984-topps-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The photo is of a sealed set whose top card shows the wrapper art and whose bottom card is the #82 checklist, so the top card is read as #1; a loose single of #1 would be a better photo. No promo or foreign card before the June 1984 film was found. Sticker #1 shows Gizmo too, but a card beats a sticker from the same packs."
+  },
+  {
+    "id": "alf-1987-topps-1",
+    "franchise": "ALF",
+    "character": "ALF",
+    "year": 1987,
+    "setInfo": "Topps ALF Series 1 #1 title card (USA, 1987, 47 cards, 22 Bouillabaseball cards and 18 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "alf-1987-topps-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "No card earlier than this Topps set was found, and no promo for it is listed. Not yet checked: European sticker albums from 1987 and 1988, which would only beat it if they came out first in 1987."
+  },
+  {
+    "id": "jack-skellington-1993-skybox-1",
+    "franchise": "The Nightmare Before Christmas",
+    "character": "Jack Skellington",
+    "year": 1993,
+    "setInfo": "SkyBox The Nightmare Before Christmas #1 ’A Tale of a Well-Meaning Skeleton’s Dream’ (USA, autumn 1993, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jack-skellington-1993-skybox-1-back.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Jack is on #1 through the title logo, which is his face, on both front and back; his first photographed scene card comes a few numbers later. The S1 promo was checked by photo and does not show him. The front of #1 is seen only small in a binder photo, so a close photo of the front would be better. The Amada Japanese cards were not dated."
+  },
+  {
+    "id": "thanos-1987-comic-images-colossal-conflicts-79",
+    "franchise": "Marvel",
+    "character": "Thanos",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #79 ’Thanos’ (USA, 1987, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "thanos-1987-comic-images-colossal-conflicts-79.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Not on the 1966 Donruss, 1967 Philadelphia Gum, 1975 Topps Comic Book Heroes or 1976 Topps sticker sets, or on the 1986 Marvel Universe stickers. The 1980 Argentine Terrabusi set and the Brazilian sets of the late 1970s were not checked for him, and could beat this card if he is in them. The photograph is one card cropped from a binder page of a complete set."
+  },
+  {
+    "id": "gambit-1991-impel-marvel-universe-ii-17",
+    "franchise": "Marvel",
+    "character": "Gambit",
+    "year": 1991,
+    "setInfo": "Impel Marvel Universe Series II #17 ’Gambit’, Super Heroes (USA, 1991, 162 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gambit-1991-impel-marvel-universe-ii-17.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Two other 1991 cards also show him: Comic Images X-Men (Jim Lee art) #17, a close-up with no name on the front, and Comic Images X-Force #51. No release month was found for either Comic Images set, so either could have reached shops before this one. If one did, that card is his first. The June 1991 date for this set comes from one collecting guide and is not confirmed. The photo is dark and taken through a slab; a better one is wanted."
+  },
+  {
+    "id": "peter-griffin-2005-inkworks-p1",
+    "franchise": "Family Guy",
+    "character": "Peter Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One promo #P1 ’Griffin Family’ (rectangular frame), general distribution (USA, early 2005, before the April 2005 set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "peter-griffin-2005-inkworks-p1-front.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Nothing earlier than this set was found for Family Guy, but a Fox promotional card from 1999 to 2002 has not been ruled out. The exact date P1 went out is not known, only that it came before the April 2005 set. The stand-in has no photograph yet, and the title card #1 should be checked in case it shows Peter and so becomes the stand-in.",
+    "oddball": true
+  },
+  {
+    "id": "deadpool-1991-comic-images-x-force-60",
+    "franchise": "Marvel",
+    "character": "Deadpool",
+    "year": 1991,
+    "setInfo": "Comic Images X-Force #60 ’Deadpool’ (USA, 1991, 90 cards, sold 10 to a pack)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "deadpool-1991-comic-images-x-force-60.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "deadpool-1991-impel-x-force-3",
+    "franchise": "Marvel",
+    "character": "Deadpool",
+    "year": 1991,
+    "setInfo": "Impel X-Force promo #3 ’Deadpool’ (USA, 1991, 5 cards, one sealed in the polybag with each copy of X-Force #1)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "deadpool-1991-impel-x-force-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This card came inside a comic, so it is flagged as an oddball; the stand-in is the Comic Images X-Force card #60. X-Force #1 is cover-dated August 1991 and sources put its release in July or on 1 August. No release month was found for the Comic Images set, so if it reached shops first, #60 would be his first card outright. Cards #1 to #59 of the Comic Images set are scenes from the comics and were not all checked by eye for a glimpse of him.",
+    "oddball": true,
+    "ordinaryInstead": "deadpool-1991-comic-images-x-force-60"
+  },
+  {
+    "id": "mike-wazowski-2001-topps-1",
+    "franchise": "Monsters, Inc.",
+    "character": "Mike Wazowski",
+    "year": 2001,
+    "setInfo": "Topps Monsters, Inc. #1 ‘Checklist’ (USA, 2001, 50 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sulley-2001-topps-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "mike-wazowski-2001-topps-p1",
+    "franchise": "Monsters, Inc.",
+    "character": "Mike Wazowski",
+    "year": 2001,
+    "setInfo": "Topps Monsters, Inc. promo #P1 (Mike Wazowski & Sulley, landscape) (USA, 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sulley.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Uses the photos already on the site for Sulley’s entry. Because both P1 promos share a number, naming the landscape one is a choice, as Sulley’s entry already says; Mike is only on the landscape one. No Japanese or European card before the November 2001 film was found, though none was searched for in depth.",
+    "oddball": true,
+    "ordinaryInstead": "mike-wazowski-2001-topps-1"
+  },
+  {
+    "id": "ryu-1993-topps-10",
+    "franchise": "Street Fighter",
+    "character": "Ryu",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #10 ’Tiger Upper Cut!’ (USA, 1993, 88 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ryu-1993-topps-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "#10 is the lowest Topps card seen to show him; #1 to #9 have not been seen.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ryu-1992-bandai-carddass-sf2-1",
+    "franchise": "Street Fighter",
+    "character": "Ryu",
+    "year": 1992,
+    "setInfo": "Bandai Street Fighter II Carddass Part 1 #1 prism, ’Kyuukyoku no daiwaza, Shoryuken o ukete miro!!’ (Japan, 1992), HP 3500",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ryu-1992-bandai-carddass-sf2-1.jpg",
+    "noCardReason": "",
+    "mediaRank": 35,
+    "revenueBillions": 10.7,
+    "categories": [
+      "media",
+      "rookies"
+    ],
+    "note": "Open: Part 1’s release month was not found. An Epoch Barcode Battler Street Fighter II card listed as No.1 Ryu, 1992, and any 1991 Japanese PP cards could beat it and were not checked. The Topps stand-in is #10 only because #1 to #9 have not been seen; #1 ’In Your Face’ and #2 ’Fists of Fire’ may show him.",
+    "oddball": true,
+    "ordinaryInstead": "ryu-1993-topps-10"
   }
 ]
