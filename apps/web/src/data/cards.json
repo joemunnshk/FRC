@@ -36354,5 +36354,23 @@
     "note": "Year from The World of Playing Cards, which dates the deck to about 1960 (wopc.co.uk/games/spears/flintstones-happy-families). The deck itself prints no date, and the show began in America in September 1960, so a later year is possible. Card-game cards are oddballs; her first standard card is kept as the stand-in.",
     "oddball": true,
     "ordinaryInstead": "betty-rubble-1963-primrose"
+  },
+  {
+    "id": "grogu-2019-topps-now-11",
+    "franchise": "Star Wars",
+    "character": "Grogu",
+    "year": 2019,
+    "setInfo": "Topps Now Star Wars: The Mandalorian, Season 1 // Chapter 3, #11 ’Returning to the Client’ (USA, 2019, sold as a five-card set, #11 to #15, print run 1,315)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "grogu-2019-topps-now-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps Now cards were sold on Topps’s website for a week and printed to order; like Topps On-Demand, they are counted as standard cards here. The picture is Topps’s own product image, as no photograph of a loose #11 has been found.",
+    "released": "2019-11-25"
   }
 ]
