@@ -4378,7 +4378,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": "The 1962 date follows The Dinosaur Fan and PSA; the card itself prints no year. Primrose's UK Flintstones set is slabbed 1963 by PSA but listed as 1962 by KSA and some dealers, so if Primrose is 1962 the two sets share a year and the order between them is open. Spear’s Flintstones Happy Families card game from the UK, licensed from Hanna-Barbera, has ‘Fred Goes Hunting’ as card A. The World of Playing Cards dates it to about 1960, but the deck prints no date, so it has not replaced this entry; if it is confirmed earlier, it becomes his first card as an oddball."
   },
@@ -36059,5 +36059,24 @@
         "caption": "His later card: Motto trivia game card #592 (1987)."
       }
     ]
+  },
+  {
+    "id": "fred-flintstone-1960-spears-happy-families",
+    "franchise": "The Flintstones",
+    "character": "Fred Flintstone",
+    "year": 1960,
+    "setInfo": "J. W. Spear & Sons The Flintstones Happy Families card game, family A ‘Fred Goes Hunting’ (UK, c.1960, 36 cards in 9 lettered families)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fred-flintstone-1960-spears-happy-families.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Year from The World of Playing Cards, which dates the deck to about 1960 (wopc.co.uk/games/spears/flintstones-happy-families). The deck itself prints no date, and the show began in America in September 1960, so a later year is possible. Card-game cards are oddballs; his first standard card is kept as the stand-in.",
+    "oddball": true,
+    "ordinaryInstead": "fred-flintstone-monty-gum"
   }
 ]
