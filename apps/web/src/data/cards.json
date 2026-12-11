@@ -182,7 +182,7 @@
     "rawMedian": "$280",
     "rawSales": 2,
     "priceBasis": "raw",
-    "image": "spongebob-2003-upper-deck-aa000.jpg",
+    "image": "spongebob-2003-upper-deck-aa000-psa10.jpg",
     "extraImages": [
       {
         "file": "spongebob-2003-upper-deck-psa-back.jpg",
@@ -191,6 +191,10 @@
       {
         "file": "spongebob-2003-upper-deck-psa.jpg",
         "caption": "AA-001 ‘SpongeBob’, his regular card in the same set, which this entry showed before."
+      },
+      {
+        "file": "spongebob-2003-upper-deck-aa000.jpg",
+        "caption": "A dealer’s scan of an ungraded copy."
       }
     ],
     "noCardReason": "",
@@ -200,7 +204,7 @@
       "media",
       "rookies"
     ],
-    "note": "AA-000 is the set’s secret ‘Lost Episode’ foil, numbered ahead of the regular SpongeBob card AA-001, so it is his first card by number. The Deep Sea Duel starter deck, released with the set, also has a SpongeBob card numbered DSD-000, and which of the two reached shops first is not known. The picture is a dealer’s scan; a photo of a copy without a watermark is wanted.",
+    "note": "AA-000 is the set’s secret ‘Lost Episode’ foil, numbered ahead of the regular SpongeBob card AA-001, so it is his first card by number. The Deep Sea Duel starter deck, released with the set, also has a SpongeBob card numbered DSD-000, and which of the two reached shops first is not known. The copy shown is graded PSA 10.",
     "psaPop": {
       "cardNo": "1",
       "total": 125,
@@ -2014,12 +2018,16 @@
     "rawMedian": "$30",
     "rawSales": 15,
     "priceBasis": "raw",
-    "image": "gundam-2025-card-game-gd01-001-lr.jpg",
-    "note": "The picture is the standard GD01-001 (LR), the Gundam lunging behind a pink beam-saber slash, from a dealer’s watermarked scan; a clean photo is wanted. The same number was also printed as an LR+ parallel (bazooka and E.F.S.F. shield), an LR++ parallel (gold outline, large red shield) and in the 1st Anniversary Set.",
+    "image": "gundam-2025-card-game-gd01-001-lr-en.jpg",
+    "note": "The picture is the standard GD01-001 (LR), the Gundam lunging behind a pink beam-saber slash, from the English printing. The same number was also printed as an LR+ parallel (bazooka and E.F.S.F. shield), an LR++ parallel (gold outline, large red shield) and in the 1st Anniversary Set.",
     "extraImages": [
       {
         "file": "gundam.jpg",
         "caption": "The LR++ parallel of the same card, which this entry showed before."
+      },
+      {
+        "file": "gundam-2025-card-game-gd01-001-lr.jpg",
+        "caption": "The Japanese printing of the standard card, from a dealer’s scan."
       }
     ]
   },
@@ -2218,12 +2226,16 @@
     "rawMedian": "$17",
     "rawSales": 38,
     "priceBasis": "raw",
-    "image": "union-arena-2023-cgh-1-001.jpg",
-    "note": "Starter deck cards from the same day are numbered higher in the same CGH-1 run. Whether any promo was handed out before launch has not been checked. The picture is a dealer's watermarked scan; a clean photo is wanted.",
+    "image": "union-arena-2023-cgh-1-001-v2.jpg",
+    "note": "Starter deck cards from the same day are numbered higher in the same CGH-1 run. Whether any promo was handed out before launch has not been checked.",
     "extraImages": [
       {
         "file": "unionarena.jpg",
         "caption": "A later promo, UAPR/HTR-2-075 Gon Freecss, which this entry showed before."
+      },
+      {
+        "file": "union-arena-2023-cgh-1-001.jpg",
+        "caption": "A dealer’s scan of the same card."
       }
     ]
   },
@@ -6003,11 +6015,11 @@
     "id": "samus-1993-amurol",
     "character": "Samus Aran",
     "year": 1989,
-    "setInfo": "O-Pee-Chee Nintendo Game Packs 2nd Series (Canada), 'Samus' sticker with Metroid logo",
+    "setInfo": "O-Pee-Chee Nintendo Game Packs 2nd Series (Canada) #57 ‘Samus’ sticker with Metroid logo",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "note": "Which card is first is unsettled: the scratch-off cards are numbered only within each game, and the collector's checklist says the sticker numbering starts at #34, so the 'Samus' sticker's printed number is not confirmed. The year, 1989, comes from a collector's checklist rather than a printed date.",
+    "image": "samus-1989-opc-57.jpg",
+    "note": "The sticker’s number, #57, is read from the PSA label and the tip card on its back. The scratch-off cards are numbered only within each game, so which of the two came first is still open. The year, 1989, comes from a collector’s checklist and PSA rather than a printed date.",
     "sticker": true,
     "cardInstead": "samus-1989-o-pee-chee-scratch-off"
   },
@@ -36090,17 +36102,17 @@
     "franchise": "Gremlins",
     "character": "Gizmo",
     "year": 1984,
-    "setInfo": "Topps Gremlins #1 ’Gremlins’ title card (USA, 1984, 82 cards and 11 stickers)",
+    "setInfo": "Topps Gremlins #1 title card ‘A Topps Picture Card Series’ (USA, 1984, 82 cards, 11 stickers)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "gizmo-1984-topps-1.jpg",
+    "image": "gizmo-1984-topps-1-v2.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The photo is of a sealed set whose top card shows the wrapper art and whose bottom card is the #82 checklist, so the top card is read as #1; a loose single of #1 would be a better photo. No promo or foreign card before the June 1984 film was found. Sticker #1 shows Gizmo too, but a card beats a sticker from the same packs."
+    "note": "#1 is the yellow title card, with Gizmo at top left and Stripe at bottom right; its back starts the story that runs on into #2, ‘A Special Gift?’."
   },
   {
     "id": "alf-1987-topps-1",
@@ -36127,14 +36139,20 @@
     "setInfo": "SkyBox The Nightmare Before Christmas #1 ’A Tale of a Well-Meaning Skeleton’s Dream’ (USA, autumn 1993, 90 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "jack-skellington-1993-skybox-1-back.jpg",
+    "image": "jack-skellington-1993-skybox-1-front.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Jack is on #1 through the title logo, which is his face, on both front and back; his first photographed scene card comes a few numbers later. The S1 promo was checked by photo and does not show him. The front of #1 is seen only small in a binder photo, so a close photo of the front would be better. The Amada Japanese cards were not dated."
+    "note": "Jack is on #1 through the title logo, which is his face; his first photographed scene card comes a few numbers later. The S1 promo was checked by photo and does not show him. The copy shown is graded PSA 9.",
+    "extraImages": [
+      {
+        "file": "jack-skellington-1993-skybox-1-back.jpg",
+        "caption": "The back of #1, ‘A Tale of a Well-Meaning Skeleton’s Dream’."
+      }
+    ]
   },
   {
     "id": "thanos-1987-comic-images-colossal-conflicts-79",
@@ -36161,14 +36179,14 @@
     "setInfo": "Impel Marvel Universe Series II #17 ’Gambit’, Super Heroes (USA, 1991, 162 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "gambit-1991-impel-marvel-universe-ii-17.jpg",
+    "image": "gambit-1991-impel-marvel-universe-ii-17-v2.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Two other 1991 cards also show him: Comic Images X-Men (Jim Lee art) #17, a close-up with no name on the front, and Comic Images X-Force #51. No release month was found for either Comic Images set, so either could have reached shops before this one. If one did, that card is his first. The June 1991 date for this set comes from one collecting guide and is not confirmed. The photo is dark and taken through a slab; a better one is wanted."
+    "note": "Two other 1991 cards also show him: Comic Images X-Men (Jim Lee art) #17, a close-up with no name on the front, and Comic Images X-Force #51. No release month was found for either Comic Images set, so either could have reached shops before this one. If one did, that card is his first. The June 1991 date for this set comes from one collecting guide and is not confirmed."
   },
   {
     "id": "peter-griffin-2005-inkworks-p1",
