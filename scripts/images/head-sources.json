@@ -375,11 +375,6 @@
   "article": "Donkey Kong (character)",
   "file": "Donkey_Kong_character.png"
  },
- "link-1989-topps-nintendo": {
-  "source": "wikipedia",
-  "article": "Link (The Legend of Zelda)",
-  "file": "Link_(Hyrule_Historia).png"
- },
  "yoshi-1991-carddass": {
   "source": "wikipedia",
   "article": "Yoshi",
@@ -1654,5 +1649,9 @@
  "draco-malfoy-2001-wotc": {
   "source": "supplied",
   "note": "cut by hand from the upright listing photo, since the card file is turned"
+ },
+ "link-1986-lotte-famicom-card": {
+  "source": "supplied",
+  "note": "cut by hand from the photo"
  }
 }

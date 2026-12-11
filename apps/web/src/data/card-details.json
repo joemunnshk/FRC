@@ -2466,36 +2466,6 @@
       "url": "https://mariomenko.com/"
     }
   },
-  "link-1989-topps-nintendo": {
-    "description": "Link reached cardboard in the same 1989 Topps Nintendo Game Pack that gave Mario his first Nintendo-branded card. Tip sticker #5, 'The Legend of Zelda', is his introduction in it: Link crouched with sword and shield against the set's flat yellow ground, the game's logo below him. The set covers six NES games across 60 scratch-off cards and 33 tip cards, with ten scratch-offs each for The Legend of Zelda and Zelda II: The Adventure of Link. Topps printed only three characters on the pack wrappers, Mario, Princess Toadstool and Link, so he was a headline name from the start rather than a supporting entry.",
-    "funFacts": [
-      "Shares a debut set with Mario: the 1989 Game Pack covers six NES games at once",
-      "One of only three characters Topps put on the wrappers, alongside Mario and Princess Toadstool",
-      "He is on the tip stickers again, among them #12 ‘Win with Link’ and #17 ‘LinkLinkLinkLinkLink’",
-      "A launch fighter in Super Smash Bros. in 1999, ten years after this sticker"
-    ],
-    "estimatedValue": "Not yet re-priced for this card.",
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Super Mario Wiki — Nintendo Game Pack",
-        "url": "https://www.mariowiki.com/Nintendo_Game_Pack"
-      },
-      {
-        "label": "Wikipedia — The Legend of Zelda",
-        "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda"
-      },
-      {
-        "label": "Wikipedia — Super Smash Bros. (1999), for the launch roster",
-        "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._(video_game)"
-      },
-      {
-        "label": "House of Checklists — 1989 Topps Nintendo",
-        "url": "https://nslists.com/nintendo.htm"
-      }
-    ]
-  },
   "yoshi-1991-carddass": {
     "description": "Card #1 of Bandai's Super Mario World Carddass, a prism card captioned ヨッシーは敵を食べちゃうんだ!, roughly \"Yoshi eats his enemies!\", and titled マリオとヨッシー, Mario and Yoshi: Mario rides Yoshi, pointing ahead, while Yoshi's tongue shoots out to catch an enemy. Yoshi arrived in Super Mario World in November 1990 and Bandai had him on a Carddass vending card in Japan within a year. Carddass machines dispensed cards for a coin a pull, which is why the set is common in Japan and was almost invisible everywhere else.",
     "funFacts": [
@@ -40263,17 +40233,25 @@
     }
   },
   "luigi-1983-amada-mario-bros-menko": {
-    "description": "Luigi was invented for the 1983 Mario Bros. arcade machine as a second player in green, and Amada had him on a menko disc the same year: MARIO BROS. across the top, Mario in blue at the left, Luigi in green at the right, a Sidestepper crab flipped between them with a Fighter Fly above, and © 1983 Nintendo Co., Ltd. along the foot. The 1989 Carddass card comes six years later.",
+    "description": "Luigi was invented for the 1983 Mario Bros. arcade machine as a second player in green, and Amada had him on a menko the same year. This square card has a silver border: Mario in blue runs from a Sidestepper crab while Luigi climbs out of a pipe at the right, with a Shellcreeper turtle and a Fighter Fly above them, and © 1983 Nintendo Co., Ltd. at the foot. The back is a baseball game, with an attack and a defence result and a dice face.",
     "funFacts": [
       "He exists because Mario Bros. needed a second player. He started as a palette swap of his brother in green",
       "Menko are a playground game: you throw your card down to flip your opponent’s, which is why flat copies are scarce",
       "The card carries Mario as well, so it is the first Mario Bros. card for both of them. Mario’s own first card is the 1981 Donkey Kong menko, two years earlier",
-      "Amada reissued these designs in 1985 and sellers list the reprints as 1983, so the year on its own is not enough to go on"
+      "The back turns every card into a baseball game: this one reads three-base hit in attack and ball in defence"
     ],
     "estimatedValue": "Measured on this card: three sold singles, two at $32.70 and $50 and one at $300. Three sales are an anecdote rather than a price, and the spread is too wide to quote a band. Ordinary copies change hands around $33 to $50, and the $300 sale was listed as a rarity.",
     "gradedPrices": [],
     "exampleCert": null,
     "sources": [
+      {
+        "label": "mariomenko.com: dating Amada’s Nintendo menko",
+        "url": "https://mariomenko.com/amada-menko-dates-1"
+      },
+      {
+        "label": "Ben Gilmore of mariomenko.com, by email to the site, December 2026 (photographs)",
+        "url": "https://mariomenko.com/"
+      },
       {
         "label": "Wikipedia — Mario Bros.",
         "url": "https://en.wikipedia.org/wiki/Mario_Bros."
@@ -40286,7 +40264,22 @@
         "label": "Wikipedia — Menko",
         "url": "https://en.wikipedia.org/wiki/Menko"
       }
-    ]
+    ],
+    "extraImages": [
+      {
+        "file": "luigi-1983-amada-silver-border-back.jpg",
+        "caption": "The back: a baseball game, with a three-base hit in attack and a ball in defence."
+      },
+      {
+        "file": "luigi-menko-1983.jpg",
+        "caption": "Amada’s round Mario Bros. menko disc, also © 1983, which this page showed before. A disc is not counted as a card here."
+      }
+    ],
+    "credit": {
+      "what": "Photographs and research by",
+      "name": "Ben Gilmore, mariomenko.com",
+      "url": "https://mariomenko.com/"
+    }
   },
   "igglybuff-2000-crossing-the-ruins": {
     "description": "Igglybuff’s first Pokémon Card Game card is Igglybuff from the ‘Crossing the Ruins...’ set, released in Japan on 7 July 2000. The same card came out in English in Neo Discovery (40/75). Bulbapedia’s full list of Igglybuff cards has nothing earlier, promos included. The photograph is of a copy sold on Yahoo! Auctions Japan. Its first card of any kind came earlier and is the main entry on this site: Bandai Carddass Pocket Monsters Anime Collection Gold & Silver Part 3, MOVIE33 (Cleffa, Igglybuff and Smoochum) (Japan, June 2000).",
@@ -41626,21 +41619,6 @@
       {
         "label": "Photograph",
         "url": "https://www.primatoys.co.za/siteitems/Images/Products/paw%20patrol/jumbo-playing-cards/57935-large-playing-cards-6.jpg"
-      }
-    ]
-  },
-  "link-1989-topps-scratch-off": {
-    "description": "Topps Nintendo packs held three scratch-off game cards and two stickers. The Legend of Zelda has ten screens, and the first shows Link, sword drawn, facing two Tektites. The card is plain cardboard with silver spots to scratch.",
-    "funFacts": [
-      "The 60 scratch-off cards are numbered only within each game, not across the set"
-    ],
-    "estimatedValue": "No sold data has been gathered for this card yet.",
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Link's Lil Tri4ce Zelda Collection, set details, card list and photographs",
-        "url": "http://linksliltri4cezeldacollection.weebly.com/topps---nintendo-game-packs-trading-card-set.html"
       }
     ]
   },
@@ -47267,5 +47245,38 @@
         "url": "https://auctions.yahoo.co.jp/jp/auction/p1236925382"
       }
     ]
+  },
+  "link-1986-lotte-famicom-card": {
+    "description": "Link’s first card is a scratch game card that Lotte packed with its Famicom Card gum in Japan in 1986, the year The Legend of Zelda came out on the Famicom Disk System. Link stands with sword and shield in a blue dungeon room. You scratch four of the panels, and you win if a clock turns up among them. Another Zelda card from the series has Link beside an overworld map with a Zora rising from the water. That is three years before the 1989 Topps Nintendo Game Packs.",
+    "funFacts": [
+      "The series ran a points scheme: collect 20 points and mail them to Lotte for a free Disk System game, with The Legend of Zelda first on the list",
+      "Scratched copies are the norm, since the game was the point of the card",
+      "The 1989 Topps Nintendo Game Pack scratch-offs and tip stickers came three years later",
+      "A launch fighter in Super Smash Bros. in 1999, ten years after this sticker"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Ben Gilmore of mariomenko.com, by email to the site, December 2026 (photographs)",
+        "url": "https://mariomenko.com/"
+      },
+      {
+        "label": "Wikipedia: The Legend of Zelda",
+        "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda"
+      }
+    ],
+    "extraImages": [
+      {
+        "file": "link-1986-lotte-famicom-card-2.jpg",
+        "caption": "Another Zelda card from the series: scratch to find the secret entrance, but three Zoras and the game is over."
+      }
+    ],
+    "credit": {
+      "what": "Photographs and research by",
+      "name": "Ben Gilmore, mariomenko.com",
+      "url": "https://mariomenko.com/"
+    }
   }
 }

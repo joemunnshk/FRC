@@ -2283,42 +2283,6 @@
     "categories": [
       "rookies"
     ],
-    "id": "link-1989-topps-nintendo",
-    "franchise": "The Legend of Zelda",
-    "character": "Link",
-    "year": 1989,
-    "setInfo": "Topps Nintendo Game Pack tip sticker #5 ‘The Legend of Zelda’",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "link-1989-topps-nintendo-audit.jpg",
-    "note": "",
-    "sticker": true,
-    "cardInstead": "link-1989-topps-scratch-off"
-  },
-  {
-    "id": "link-1989-topps-scratch-off",
-    "franchise": "The Legend of Zelda",
-    "character": "Link",
-    "year": 1989,
-    "setInfo": "Topps Nintendo Game Packs scratch-off card, The Legend of Zelda Screen 1 of 10 (USA, 60 scratch-off cards, numbered within each game)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "link-1989-topps-scratch.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "cards-only"
-    ],
-    "note": "Zelda II: The Adventure of Link has its own Screen 1 in the same packs, so two cards share the lowest number. The first game is used here. No Japanese Zelda menko or card from 1986 to 1988 was found, but the search was thin."
-  },
-  {
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
     "id": "yoshi-1991-carddass",
     "franchise": "Super Mario",
     "character": "Yoshi",
@@ -5911,15 +5875,16 @@
     "id": "luigi-1983-amada-mario-bros-menko",
     "character": "Luigi",
     "year": 1983,
-    "setInfo": "Amada / Nintendo Mario Bros. round menko (Japan), unnumbered — © 1983 Nintendo Co., Ltd. printed on the front",
+    "setInfo": "Amada / Nintendo Mario Bros. silver-border menko (Japan), unnumbered — © 1983 Nintendo Co., Ltd. printed on the front",
     "rawPriceUsd": "$33 – $50",
     "rawMedian": "$41",
     "rawSales": 2,
     "priceBasis": "raw",
-    "image": "luigi-menko-1983.jpg",
-    "note": "The card prints © 1983 Nintendo Co., Ltd. on its own front, which dates the licence rather than the printing. Amada reissued the same designs in 1985 and those reprints are routinely sold as 1983. What is not in doubt is that it is a Mario Bros. arcade-era Japanese issue and so predates the 1989 Carddass card.",
+    "image": "luigi-1983-amada-silver-border.jpg",
+    "note": "Amada also made a round Mario Bros. menko disc with Luigi on it, which is shown below. A disc is not a card here, and the collector Ben Gilmore says this square card is the earlier of the two. Mariomenko.com says the year printed on Amada’s silver-border menko is the year they were made, and that only one date appears on them.",
     "oddball": true,
-    "ordinaryInstead": "luigi-1989-opc-scratch-off"
+    "ordinaryInstead": "luigi-1989-opc-scratch-off",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -35754,5 +35719,22 @@
       "ordinary-only"
     ],
     "note": "The cards have no set numbers, so any card from the 1999 set stands in here. A larger photo is wanted."
+  },
+  {
+    "id": "link-1986-lotte-famicom-card",
+    "franchise": "The Legend of Zelda",
+    "character": "Link",
+    "year": 1986,
+    "setInfo": "Lotte Famicom Card ‘ファミコンカード’ gum scratch card, The Legend of Zelda, unnumbered (Japan, 1986)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "link-1986-lotte-famicom-card.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "No set number is printed on the card. The year comes from the series: Lotte’s Mario points card in the same set is marked © 1986 Nintendo and offers The Legend of Zelda as a prize. Which of the Zelda cards came first is not known, so any of them stands for the set."
   }
 ]
