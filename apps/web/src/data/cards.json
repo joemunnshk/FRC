@@ -36650,5 +36650,43 @@
     ],
     "note": "The facehugger is the creature’s first stage, and it counts as the Xenomorph’s first card. Earlier creature cards show only the eggs: #50 ‘Egg Hatchery’ and #53 ‘Unearthly Assault!’. The adult first appears on #79 ‘Walking Nightmare!’, or possibly #76 ‘Unstoppable Horror!’, which a PSA label lists as ‘Lambert, Xenomorph’.",
     "noteKind": "info"
+  },
+  {
+    "id": "groot-2012-marvel-beginnings-3-483",
+    "franchise": "Marvel",
+    "character": "Groot",
+    "year": 2012,
+    "setInfo": "Upper Deck Marvel Beginnings III #483 ‘Groot’ (USA, 2012, 180 cards, #361–540)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "groot-2012-marvel-beginnings-3-483.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The photo is cut from a graded copy and carries a faint COMC watermark; a clean photo is wanted.",
+    "noteKind": "info",
+    "released": "2012-12-18"
+  },
+  {
+    "id": "groot-2010-rittenhouse-sketch",
+    "franchise": "Marvel",
+    "character": "Groot",
+    "year": 2010,
+    "setInfo": "Rittenhouse 70 Years of Marvel Comics SketchaFEX sketch card, Groot by Joe St. Pierre (USA, 2010, hand-drawn one of one)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "groot-2010-rittenhouse-sketch.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hand-drawn sketch cards count as oddballs; his first printed card, Marvel Beginnings III #483, stands in as the standard card. Other Groot sketch cards from the same set may exist. The picture is a small copy of Heritage’s lot photo; a larger one is wanted.",
+    "oddball": true,
+    "ordinaryInstead": "groot-2012-marvel-beginnings-3-483"
   }
 ]
