@@ -100,7 +100,9 @@ const strings = (v, out = []) => {
 }
 const BAD = [/<\s*\/?\s*[a-z!]/i, /javascript:/i, /data:text\/html/i, /\bon[a-z]+\s*=/i, /[​-‏‪-‮⁠-⁤﻿]/]
 for (const s of strings([nc, newDetails[card]])) {
-  for (const re of BAD) if (re.test(s)) fail(`text contains something that is not plain text: ${s.slice(0, 80)}`)
+  // Browsers drop tabs and newlines inside a URL, so java\tscript: is javascript:.
+  const flat = s.replace(/[\t\n\r]/g, '')
+  for (const re of BAD) if (re.test(s) || re.test(flat)) fail(`text contains something that is not plain text: ${s.slice(0, 80)}`)
   if (s.length > 4000) fail(`a text field is over 4,000 characters`)
 }
 
@@ -115,10 +117,12 @@ const hostOf = (u) => {
 const known = new Set()
 for (const d of Object.values(oldDetails)) for (const s of d.sources || []) known.add(hostOf(s.url))
 const oldUrls = new Set(strings(oldDetails[card]).concat(strings(oc)).flatMap((s) => s.match(/https?:\/\/\S+/g) || []))
+// Every url-like value, whatever its case or scheme: HTTPS://x and //x both
+// open in a browser, so they are checked like any other link.
 for (const s of strings([nc, newDetails[card]]))
-  for (const u of s.match(/https?:\/\/[^\s"')]+/g) || []) {
+  for (const u of s.match(/(?:[a-z][a-z0-9+.-]*:)?\/\/[^\s"')]+/gi) || []) {
     if (oldUrls.has(u)) continue
-    if (!u.startsWith('https://')) fail(`new link is not https: ${u}`)
+    if (!/^https:\/\//.test(u)) fail(`new link is not https: ${u}`)
     else if (!known.has(hostOf(u))) fail(`new link to a domain the collection has never cited: ${hostOf(u)}`)
   }
 

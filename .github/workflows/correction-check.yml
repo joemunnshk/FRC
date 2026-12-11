@@ -27,4 +27,7 @@ jobs:
           HEAD_REF: ${{ github.head_ref }}
         run: |
           CARD="$(echo "$HEAD_REF" | cut -d/ -f2)"
-          node scripts/corrections/validate-change.mjs --card "$CARD" --base "origin/${{ github.base_ref }}"
+          # The validator is taken from main, not from the branch, so a branch
+          # that edits the validator cannot pass its own check.
+          git show "origin/${{ github.base_ref }}:scripts/corrections/validate-change.mjs" > "$RUNNER_TEMP/validate.mjs"
+          node "$RUNNER_TEMP/validate.mjs" --card "$CARD" --base "origin/${{ github.base_ref }}"
