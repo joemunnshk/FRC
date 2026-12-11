@@ -669,7 +669,7 @@
       "Painted by Norman Saunders, the same artist behind the notorious Mars Attacks set",
       "Superman got licensed cards in 1940. Batman waited until the TV show, 26 years later"
     ],
-    "estimatedValue": "Measured on card #1 alone, not on every card the character appears on. The middle half of ungraded sales falls between $220 and $475, median $375, from 11 sold singles, with the full range running $5 to $1749.99. Certified, it runs about $450 in PSA 1 up to about $2,807 in PSA 9.",
+    "estimatedValue": "The raw band holds: low-grade copies sold at $234 (CGC Authentic) and $255 (CGC 2) on Fanatics Collect in July 2026, and PriceCharting’s guide is about $320. The graded ladder was wrong at the top: a PSA 9 made $131,250 at Heritage on 11 December 2025, after a PSA 9 at $45,000 in June 2024, not the $2,807 on file.",
     "gradedPrices": [
       {
         "grade": "PSA 1",
@@ -693,7 +693,7 @@
       },
       {
         "grade": "PSA 9",
-        "price": "$2,807",
+        "price": "$131,250",
         "sales": 1
       }
     ],
@@ -726,6 +726,22 @@
       {
         "label": "Wikipedia — List of highest-grossing media franchises",
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
+      },
+      {
+        "label": "CGC featured card article, Aug 2026 (CGC 2 $255 and Authentic $234, July 2026)",
+        "url": "https://www.cgcgrading.com/news/articles/cgc-featured-card-1966-topps-batman-107A7jbOtN99KTifG3mMAP/"
+      },
+      {
+        "label": "Cllct: PSA 9 sells for $131,250 at Heritage",
+        "url": "https://www.cllct.com/sports-collectibles/sports-cards/batman-rookie-card-poised-to-sell-for-public-record-at-heritage"
+      },
+      {
+        "label": "PriceCharting 1966 Topps Batman Black Bat",
+        "url": "https://www.pricecharting.com/console/1966-topps-batman-black-bat"
+      },
+      {
+        "label": "SI: PSA 9 #1 sold for $131,250 at Heritage, 11 Dec 2025",
+        "url": "https://www.si.com/collectibles/batman-rookie-card-set-new-record-amid-hot-market"
       }
     ],
     "credit": {
@@ -741,27 +757,22 @@
       "PSA receives more submissions from the Spider-Man run than any other section of the set",
       "Arrived only four years after Spider-Man was created. That is an unusually early character debut"
     ],
-    "estimatedValue": "Measured on card #34 alone. Spider-Man's run in the set carries on to #44, and those later cards sell for a fraction of the first. The middle half of ungraded sales falls between $1,500 and $3,350, from 25 sold listings, with a median of $2,500. Certified, PSA 3 copies run about $1,575 and PSA 6 about $5,350; the ladder is noisy because few examples trade in any one grade. This is the most valuable card in the 1966 Donruss set and one of the most valuable fictional rookie cards of any kind.",
+    "estimatedValue": "Ungraded #34 copies sold on eBay for about $100 to $520 through 2025 (PriceCharting’s sales log), and PriceCharting’s ungraded guide had risen to about $1,035 by late 2026 as the card climbed. The old band of $1,500 to $3,350 sat above what a PSA 7 made in February 2025 ($2,781), so it overstated raw copies; graded prices did jump in 2026, with an SGC 7 reaching $8,000 at CertifiedLink in November 2026.",
     "gradedPrices": [
       {
-        "grade": "PSA 3",
-        "price": "$1,575",
-        "sales": 4
-      },
-      {
-        "grade": "PSA 4",
-        "price": "$2,155",
+        "grade": "SGC 7",
+        "price": "$8,000",
         "sales": 1
       },
       {
-        "grade": "PSA 5",
-        "price": "$4,975",
-        "sales": 3
+        "grade": "PSA 7",
+        "price": "$2,781",
+        "sales": 1
       },
       {
-        "grade": "PSA 6",
-        "price": "$5,350",
-        "sales": 2
+        "grade": "CGC 8",
+        "price": "$2,000",
+        "sales": 1
       }
     ],
     "exampleCert": {
@@ -785,6 +796,18 @@
       {
         "label": "Wikipedia — List of highest-grossing media franchises",
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises"
+      },
+      {
+        "label": "PriceCharting Spider-Man #34 (ungraded guide about $1,035; 2025 raw eBay sales $100 to $521)",
+        "url": "https://www.pricecharting.com/game/marvel-1966-super-heroes/spider-man-34"
+      },
+      {
+        "label": "Auction Report: SGC 7 #34 at $8,000, CertifiedLink, 12 Nov 2026",
+        "url": "https://www.auctionreport.com/1966-donruss-spider-man-rookie-card-leads-certifiedlink-auction-results/"
+      },
+      {
+        "label": "GradeX non-sport sales list (reports a PSA 9 at $175,100, Aug 2026; not confirmed elsewhere)",
+        "url": "https://gradexmedia.com/nonsport-card-sales/"
       }
     ]
   },
@@ -1936,8 +1959,14 @@
       "Alpha cards have visibly rounder corners than every later printing, a production quirk that makes them instantly identifiable",
       "An Alpha Black Lotus graded PSA 10 sold for $540,000, and a signed copy later went for over $3 million"
     ],
-    "estimatedValue": "Raw copies sell at about $47,000 on recent sold listings. Single Alpha comp at $46,746; Alpha commons run $35 to $90.",
-    "gradedPrices": [],
+    "estimatedValue": "A lightly played Alpha Black Lotus sold on eBay for $33,187.50 in January 2026, and PriceCharting’s ungraded guide sat between about $28,000 and $33,000 through 2026. Cleaner raw copies sell higher, so a range fits better than the old single figure of about $47,000, which rested on one comp. Graded copies are another market: a PSA 10 made $2,208,200 at Goldin in September 2026.",
+    "gradedPrices": [
+      {
+        "grade": "PSA 10",
+        "price": "$2,208,200",
+        "sales": 1
+      }
+    ],
     "exampleCert": {
       "grader": "PSA",
       "grade": "3",
@@ -1951,6 +1980,14 @@
       {
         "label": "Wikipedia — Black Lotus",
         "url": "https://en.wikipedia.org/wiki/Black_Lotus_(Magic:_The_Gathering)"
+      },
+      {
+        "label": "PriceCharting Alpha Black Lotus (ungraded guide; LP eBay sale $33,187.50, 26 Jan 2026)",
+        "url": "https://www.pricecharting.com/game/magic-alpha/black-lotus"
+      },
+      {
+        "label": "Star City Games: PSA 10 sells for $2.2M at Goldin, Sept 2026",
+        "url": "https://articles.starcitygames.com/magic-the-gathering/psa-10-alpha-black-lotus-sells-for-2-2m-at-2026-summer-goldin-100/"
       }
     ]
   },
@@ -2406,17 +2443,17 @@
       "The card carries Donkey Kong, Mario and Pauline together, so it is the first card for all three",
       "Topps' American Donkey Kong stickers followed in 1982 and are what the Western hobby knows"
     ],
-    "estimatedValue": "Ungraded copies have a median of $2,000, from 11 single-card sales between October 2025 and September 2026. The middle half fall between $775 and $4,275, and the full range is $400 to $10,000. Prices have risen: the seven sales in 2026 have a median of $3,550.\n\nGraded copies reach five figures. A CGC 7.5 made $12,810 at Goldin in June 2026, and a CGC 7.5 sold for $12,099 on eBay in November. The highest sale found is $24,995 for a CGC 4 in April 2026, far above the other two CGC 4 sales, at $3,120 and $5,000. A CGC 1.5 made $5,795 at Goldin in September 2026.\n\nMost of these sales come from the log kept by mariomenko.com. Round Donkey Kong menko and the small game-screen cards also print © 1981, but they are different cards and sell for roughly $70 to $190.",
+    "estimatedValue": "These are sales of the same 1981 Amada rectangular menko listed as Mario’s first card. The old band leaned on cheap sales from late 2025 and now understates the card. The seven raw sales logged by mariomenko.com in 2026 run from $550 to $9,999.99 with a median of $3,550, and the middle half sit between $1,250 and $5,000; examples include $3,550 (Jan), $5,000 (Feb), $9,999.99 (Mar) and $2,499.99 (Sep). Graded copies reach five figures: a CGC 7.5 made $12,810 at Goldin in June 2026 and another sold for about $12,099 on eBay in November 2026, while a CGC 6 sold for $10,000 on eBay in December 2025.",
     "gradedPrices": [
       {
-        "grade": "CGC 3",
-        "price": "$2,275",
-        "sales": 4
+        "grade": "CGC 7.5",
+        "price": "$12,099",
+        "sales": 1
       },
       {
-        "grade": "CGC 4",
-        "price": "$5,000",
-        "sales": 3
+        "grade": "CGC 7.5",
+        "price": "$12,810",
+        "sales": 1
       },
       {
         "grade": "CGC 6",
@@ -2424,9 +2461,9 @@
         "sales": 1
       },
       {
-        "grade": "CGC 7.5",
-        "price": "$12,455",
-        "sales": 2
+        "grade": "CGC 4",
+        "price": "$3,120",
+        "sales": 1
       }
     ],
     "exampleCert": {
@@ -4357,27 +4394,22 @@
       "He shares his first card with Spider-Man, whose first card this is too",
       "His first card on his own came a year later, as sticker #1 of Philadelphia Gum’s 1967 set"
     ],
-    "estimatedValue": "These are sales of the card as Spider-Man’s first. Measured on card #34 alone. Spider-Man's run in the set carries on to #44, and those later cards sell for a fraction of the first. The middle half of ungraded sales falls between $1,500 and $3,350, from 25 sold listings, with a median of $2,500. Certified, PSA 3 copies run about $1,575 and PSA 6 about $5,350; the ladder is noisy because few examples trade in any one grade. This is the most valuable card in the 1966 Donruss set and one of the most valuable fictional rookie cards of any kind.",
+    "estimatedValue": "Ungraded #34 copies sold on eBay for about $100 to $520 through 2025 (PriceCharting’s sales log), and PriceCharting’s ungraded guide had risen to about $1,035 by late 2026 as the card climbed. The old band of $1,500 to $3,350 sat above what a PSA 7 made in February 2025 ($2,781), so it overstated raw copies; graded prices did jump in 2026, with an SGC 7 reaching $8,000 at CertifiedLink in November 2026.",
     "gradedPrices": [
       {
-        "grade": "PSA 3",
-        "price": "$1,575",
-        "sales": 4
-      },
-      {
-        "grade": "PSA 4",
-        "price": "$2,155",
+        "grade": "SGC 7",
+        "price": "$8,000",
         "sales": 1
       },
       {
-        "grade": "PSA 5",
-        "price": "$4,975",
-        "sales": 3
+        "grade": "PSA 7",
+        "price": "$2,781",
+        "sales": 1
       },
       {
-        "grade": "PSA 6",
-        "price": "$5,350",
-        "sales": 2
+        "grade": "CGC 8",
+        "price": "$2,000",
+        "sales": 1
       }
     ],
     "exampleCert": {
@@ -4401,6 +4433,18 @@
       {
         "label": "Jeff Allender's House of Checklists — Marvel Super Heroes Stickers (Philadelphia Gum, 1967)",
         "url": "https://nslists.com/mrvstkph.htm"
+      },
+      {
+        "label": "PriceCharting Spider-Man #34 (ungraded guide about $1,035; 2025 raw eBay sales $100 to $521)",
+        "url": "https://www.pricecharting.com/game/marvel-1966-super-heroes/spider-man-34"
+      },
+      {
+        "label": "Auction Report: SGC 7 #34 at $8,000, CertifiedLink, 12 Nov 2026",
+        "url": "https://www.auctionreport.com/1966-donruss-spider-man-rookie-card-leads-certifiedlink-auction-results/"
+      },
+      {
+        "label": "GradeX non-sport sales list (reports a PSA 9 at $175,100, Aug 2026; not confirmed elsewhere)",
+        "url": "https://gradexmedia.com/nonsport-card-sales/"
       }
     ]
   },
@@ -9039,17 +9083,17 @@
       "The card carries Donkey Kong, Mario and Pauline together, so it is the first card for all three",
       "She vanished from the series for decades and came back in Super Mario Odyssey in 2017 as the mayor of New Donk City"
     ],
-    "estimatedValue": "Ungraded copies have a median of $2,000, from 11 single-card sales between October 2025 and September 2026. The middle half fall between $775 and $4,275, and the full range is $400 to $10,000. Prices have risen: the seven sales in 2026 have a median of $3,550.\n\nGraded copies reach five figures. A CGC 7.5 made $12,810 at Goldin in June 2026, and a CGC 7.5 sold for $12,099 on eBay in November. The highest sale found is $24,995 for a CGC 4 in April 2026, far above the other two CGC 4 sales, at $3,120 and $5,000. A CGC 1.5 made $5,795 at Goldin in September 2026.\n\nMost of these sales come from the log kept by mariomenko.com. Round Donkey Kong menko and the small game-screen cards also print © 1981, but they are different cards and sell for roughly $70 to $190.",
+    "estimatedValue": "These are sales of the same 1981 Amada rectangular menko listed as Mario’s first card. The old band leaned on cheap sales from late 2025 and now understates the card. The seven raw sales logged by mariomenko.com in 2026 run from $550 to $9,999.99 with a median of $3,550, and the middle half sit between $1,250 and $5,000; examples include $3,550 (Jan), $5,000 (Feb), $9,999.99 (Mar) and $2,499.99 (Sep). Graded copies reach five figures: a CGC 7.5 made $12,810 at Goldin in June 2026 and another sold for about $12,099 on eBay in November 2026, while a CGC 6 sold for $10,000 on eBay in December 2025.",
     "gradedPrices": [
       {
-        "grade": "CGC 3",
-        "price": "$2,275",
-        "sales": 4
+        "grade": "CGC 7.5",
+        "price": "$12,099",
+        "sales": 1
       },
       {
-        "grade": "CGC 4",
-        "price": "$5,000",
-        "sales": 3
+        "grade": "CGC 7.5",
+        "price": "$12,810",
+        "sales": 1
       },
       {
         "grade": "CGC 6",
@@ -9057,9 +9101,9 @@
         "sales": 1
       },
       {
-        "grade": "CGC 7.5",
-        "price": "$12,455",
-        "sales": 2
+        "grade": "CGC 4",
+        "price": "$3,120",
+        "sales": 1
       }
     ],
     "exampleCert": {
@@ -9190,32 +9234,27 @@
       "A PSA 9 has sold for over $7,000, which is more than most of the base set holos",
       "The 1997 Carddass File #094 and the 1997 Mystery of the Fossils holo are both later, and both are regularly sold as his first"
     ],
-    "estimatedValue": "Measured on this card: one raw sale traced, at $450. One sale is an anecdote rather than a price. The graded market is where it trades: about $578 in PSA 5, $898 in PSA 6, $999 in PSA 7, $1,799 in PSA 8 and $4,427 in PSA 9.",
+    "estimatedValue": "Only one raw sale of the green prism has been traced, at $450 in November 2026 on eBay, so treat it as a single data point. Graded copies sell for less than the site said: PokeInvest’s sold-listing medians in December 2026 put PSA 7 at about $400, PSA 8 at about $880 and PSA 9 at about $1,925. The red prism version of the same card is cheaper, at about $145 raw and $858 in PSA 9.",
     "gradedPrices": [
       {
-        "grade": "PSA 5",
-        "price": "$578",
-        "sales": 3
-      },
-      {
-        "grade": "PSA 6",
-        "price": "$898",
+        "grade": "PSA 7",
+        "price": "$400",
         "sales": 1
       },
       {
-        "grade": "PSA 7",
-        "price": "$999",
-        "sales": 5
-      },
-      {
         "grade": "PSA 8",
-        "price": "$1,799",
-        "sales": 3
+        "price": "$880",
+        "sales": 1
       },
       {
         "grade": "PSA 9",
-        "price": "$4,427",
-        "sales": 6
+        "price": "$1,925",
+        "sales": 1
+      },
+      {
+        "grade": "CGC 10",
+        "price": "$1,950",
+        "sales": 1
       }
     ],
     "exampleCert": {
@@ -9238,6 +9277,14 @@
       {
         "label": "Bulbapedia — Pokémon Carddass Part 1 & 2 set lists",
         "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2"
+      },
+      {
+        "label": "PokeInvest, Gengar Prism [Green] #94 (eBay sold medians)",
+        "url": "https://www.pokeinvest.io/card/16440"
+      },
+      {
+        "label": "PokeInvest, Gengar Prism [Red] #94, for comparison",
+        "url": "https://www.pokeinvest.io/card/83175"
       }
     ]
   },
@@ -40148,17 +40195,17 @@
       "Menko are a playground game: you throw your card down to flip your opponent’s. That is why so few survive flat",
       "The card carries Donkey Kong, Mario and Pauline together, so it is the first card for all three"
     ],
-    "estimatedValue": "Ungraded copies have a median of $2,000, from 11 single-card sales between October 2025 and September 2026. The middle half fall between $775 and $4,275, and the full range is $400 to $10,000. Prices have risen: the seven sales in 2026 have a median of $3,550.\n\nGraded copies reach five figures. A CGC 7.5 made $12,810 at Goldin in June 2026, and a CGC 7.5 sold for $12,099 on eBay in November. The highest sale found is $24,995 for a CGC 4 in April 2026, far above the other two CGC 4 sales, at $3,120 and $5,000. A CGC 1.5 made $5,795 at Goldin in September 2026.\n\nMost of these sales come from the log kept by mariomenko.com. Round Donkey Kong menko and the small game-screen cards also print © 1981, but they are different cards and sell for roughly $70 to $190.",
+    "estimatedValue": "The old band leaned on cheap sales from late 2025 and now understates the card. The seven raw sales logged by mariomenko.com in 2026 run from $550 to $9,999.99 with a median of $3,550, and the middle half sit between $1,250 and $5,000; examples include $3,550 (Jan), $5,000 (Feb), $9,999.99 (Mar) and $2,499.99 (Sep). Graded copies reach five figures: a CGC 7.5 made $12,810 at Goldin in June 2026 and another sold for about $12,099 on eBay in November 2026, while a CGC 6 sold for $10,000 on eBay in December 2025.",
     "gradedPrices": [
       {
-        "grade": "CGC 3",
-        "price": "$2,275",
-        "sales": 4
+        "grade": "CGC 7.5",
+        "price": "$12,099",
+        "sales": 1
       },
       {
-        "grade": "CGC 4",
-        "price": "$5,000",
-        "sales": 3
+        "grade": "CGC 7.5",
+        "price": "$12,810",
+        "sales": 1
       },
       {
         "grade": "CGC 6",
@@ -40166,9 +40213,9 @@
         "sales": 1
       },
       {
-        "grade": "CGC 7.5",
-        "price": "$12,455",
-        "sales": 2
+        "grade": "CGC 4",
+        "price": "$3,120",
+        "sales": 1
       }
     ],
     "exampleCert": {
