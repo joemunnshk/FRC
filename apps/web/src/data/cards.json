@@ -7180,7 +7180,8 @@
       "rookies"
     ],
     "note": "Moved from a 1985 Panini sticker, because this card is printed © 1983. The name of the game is inferred from its six bears, which match a seller’s listing. Parker Brothers sold at least two other Care Bears card games in 1983, 'Spell BEAR!' and 'How Many Bears?'. Which came first is not known.",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "tenderheart-bear-2024-panini-smashlings-cb5"
   },
   {
     "id": "popeye-1933-orbit",
@@ -8094,43 +8095,6 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
     }
-  },
-  {
-    "id": "papa-smurf-1982-panini",
-    "year": 1982,
-    "franchise": "The Smurfs",
-    "character": "Papa Smurf",
-    "categories": [
-      "rookies"
-    ],
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "setInfo": "Panini The Smurfs album sticker #4 (Italy), 180 stickers",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "papa-smurf-1982-panini.jpg",
-    "note": "Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series, 'Les 100 Schtroumpfs', in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him. Until a checklist surfaces, this entry stays on the 1982 Panini album, where stickers #1 to #3 have been checked and do not show him. A Swedish set marked © 1979, Smurfarna, is earlier. A checklist gives him #37 (‘Gammelsmurf’), but the card has not been seen.",
-    "sticker": true,
-    "cardInstead": "papa-smurf-1982-milton-bradley"
-  },
-  {
-    "id": "papa-smurf-1982-milton-bradley",
-    "franchise": "The Smurfs",
-    "character": "Papa Smurf",
-    "year": 1982,
-    "setInfo": "Milton Bradley The Smurf Card Game, Papa Smurf card (USA and Canada, unnumbered)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "papa-smurf-1982-mb.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "cards-only"
-    ],
-    "note": "Two undated quartet games may be earlier: ASS 'Die Schlümpfe' from Germany, where card A4 shows him, and a Dutch 'Smurfen Kwartetspel' by J. van Brunschot. Kwatta's Belgian chocolate cards from the 1960s or 1970s are another lead. A Swedish set marked © 1979, Smurfarna, is earlier. A checklist gives him #37 (‘Gammelsmurf’), but the card has not been seen.",
-    "oddball": true
   },
   {
     "noCardReason": "",
@@ -35887,5 +35851,39 @@
     "oddball": true,
     "ordinaryInstead": "koby-2000-grand-box-c88",
     "released": "1998-01-05"
+  },
+  {
+    "id": "papa-smurf-1979-smurfarna-44",
+    "franchise": "The Smurfs",
+    "character": "Papa Smurf",
+    "year": 1979,
+    "setInfo": "Andra Motiv / Semic ‘Smurfarna’ #44 ‘Gammelsmurf’ (Sweden, 1979)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "papa-smurf-1979-smurfarna-44.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A checklist also gives him #37 in this set. That card has not been seen; if it shows him, it would come first by number. Card #133, Papa Smurf on a sledge, is also printed © 1979. Whether these small cards had sticky backs has not been confirmed; PSA grades them as cards. Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series, 'Les 100 Schtroumpfs', in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him."
+  },
+  {
+    "id": "tenderheart-bear-2024-panini-smashlings-cb5",
+    "franchise": "Care Bears",
+    "character": "Tenderheart Bear",
+    "year": 2024,
+    "setInfo": "Panini Piñata Smashlings Series 1, Care Bears subset #CB5 ‘Tenderheart Bear’ (UK and USA, 2024)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tenderheart-bear-2024-panini-smashlings-cb5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shops give the blaster box as August 2024 and the hobby box as 25 October 2024. No earlier standard trading card of him has been found, but a 1980s card could exist without being listed online."
   }
 ]
