@@ -37442,5 +37442,77 @@
     ],
     "note": "",
     "released": "2025-10-27"
+  },
+  {
+    "id": "don-quixote-1884-liebig-s129",
+    "franchise": "Don Quixote",
+    "character": "Don Quixote",
+    "year": 1884,
+    "setInfo": "Liebig S129 ’Contes de Perrault’ (Well-Known Stories), card ’Histoire de Don Quichotte’ (France, c.1884; unnumbered 6-card set, also issued as an 8-card version S129a)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "don-quixote-1884-liebig-s129.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "don-quixote-1819-cartes-a-rire-knave-diamonds",
+    "franchise": "Don Quixote",
+    "character": "Don Quixote",
+    "year": 1819,
+    "setInfo": "’Cartes à Rire’ satirical transformation playing cards (’des théâtres et des journaux’), Knave of Diamonds ’Don-Quichotte’ (Paris, c.1819, anonymous)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "don-quixote-1819-cartes-a-rire-knave-diamonds.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cartolino lead is correct in substance: Liebig S129/S129a, catalogued as ’Contes de Perrault’, does include an ’Histoire de Don Quichotte’ card. I checked cartolino’s scans of both versions; the card shows Quixote with lance on horseback and Sancho on his donkey, with a strip of six small Quixote scenes on the inset label. The c.1884 date is approximate (Sanguinetti order; the neighbouring S128 is dated 1884 by Creighton). The cards are unnumbered, so the card title stands in for the number. The dedicated Liebig Don Quichotte sets are later (S552 c.1898 and S1334 c.1930s; dates approximate). Earlier Liebig sets (S1-S128) were checked by title only, not by picture. The 1819 Cartes à Rire knave beats the Liebig card as an oddball (card-game card). The WOPC photo appears to be an original copy, but WOPC does not state whether it is an original or a facsimile. A dealer listing also mentions a Susse ’Jeu des Caricatures’ (c.1820-25) with Don Quixote on the King of Diamonds; that is later than or about the same as 1819, and unverified. I found no evidence of an 18th-century Quixote deck. Spanish chocolate cromos (Amatller, Matías López) and cigarette-paper cards look later than 1884 and are oddballs anyway; I did not chase them further. The stand-in photo is a small crop (300x210, landscape) from a cartolino set scan; a larger scan would help, and the landscape card will need rotate.tsv.",
+    "oddball": true,
+    "ordinaryInstead": "don-quixote-1884-liebig-s129"
+  },
+  {
+    "id": "green-goblin-1990-impel-74",
+    "franchise": "Spider-Man",
+    "character": "Green Goblin",
+    "year": 1990,
+    "setInfo": "Impel ’Marvel Universe’ (Series I) #74 ’Green Goblin’, Super-Villains (USA, 1990)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "green-goblin-1990-impel-74.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "green-goblin-1975-cropan-2",
+    "franchise": "Spider-Man",
+    "character": "Green Goblin",
+    "year": 1975,
+    "setInfo": "Cropan ’Descubre a tus Héroes Fantásticos’ #2 ’El Duendecillo Verde’ (Spain, 1975)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "green-goblin-1975-cropan-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Cropan cards are plastic cromos given away in snack cakes (album text: ’Todos los cromos los encontrarás en los productos CROPAN’), so this is an oddball snack premium and not a sticker. The photo is cropped from a scan of a filled album page, so it shows a real copy with the ’2’ visible. Cropan’s year is 1975; the month is unknown. Checked and ruled out: 1966 Donruss (#34-44 show Spider-Man, Human Torch and Scorpion, no Goblin), 1967 Philadelphia, 1967 Kool Pops and 1975 Topps. Later Goblin items before 1990 are game cards (1977 Top Trumps UK, 1977 Momentum Super Quartettes, Australia) or stickers (1979 Ping Pong Brazil #13, 1982 Editorial Hermanos #5, 1981 Reyauca). No standard non-sticker card turned up before 1990 Impel #74. FirstEverMarvel lists only first appearances per set, though, so Latin American cromo albums such as Dimensão 1978 (Brazil), Fher 1980/81 (Mexico) and Terrabusi 1980 (Argentina, a biscuit premium) could hold an earlier Goblin. Impel’s lower cards (#2, #28-30 Spider-Man and Aunt May) are not known to show him. The stand-in photo is a small watermarked scan of the front from The Toy Box blog; the number is on the back and not visible. A better photo of a real copy is wanted (eBay, COMC and PriceCharting were blocked).",
+    "oddball": true,
+    "ordinaryInstead": "green-goblin-1990-impel-74"
   }
 ]
