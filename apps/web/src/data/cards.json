@@ -1342,7 +1342,8 @@
         "caption": "The back: number 1, the 30-point invader and © Taito Corporation."
       }
     ],
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "space-invaders-1998-shinseisha-game-history-1"
   },
   {
     "id": "warcraft-2006-upper-deck",
@@ -7300,7 +7301,7 @@
     "franchise": "The Pink Panther",
     "character": "The Pink Panther",
     "year": 1972,
-    "setInfo": "1972 Editorial Fher (Bilbao) \"La Pantera Rosa y el Inspector\" sticker collection",
+    "setInfo": "Editorial Fher ‘La Pantera Rosa y el Inspector’ #1 ‘Vivir a lo grande’ (Spain, 1972), card-stock album card",
     "rawPriceUsd": "Under $1",
     "rawMedian": "$1",
     "priceBasis": "raw",
@@ -7311,27 +7312,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "",
-    "sticker": true,
-    "cardInstead": "pink-panther-1976-whitman"
-  },
-  {
-    "id": "pink-panther-1976-whitman",
-    "franchise": "The Pink Panther",
-    "character": "The Pink Panther",
-    "year": 1976,
-    "setInfo": "Whitman The Pink Panther Card Game, Pink Panther card (USA, 1976, 45 cards, unnumbered)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "pink-panther-1976-whitman-card.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "cards-only"
-    ],
-    "note": "A Dutch Pink Panther kwartet also exists with no date, and card games in other countries were not fully searched. Possibly earlier: Fher’s Spanish ‘La Pantera Rosa y el Inspector’ album cards (cromos, not stickers), sold in 1-peseta packets and dated 1972 by sellers and COMC. The year and the number of his first card there are not confirmed, and the only photo found is watermarked.",
-    "oddball": true
+    "note": "Fher’s album cards are thin card, glued into the album rather than self-adhesive, so they count as cards, not stickers. The back of #1 reads © 1972. The photo is a COMC scan with its watermark; a clean photo is wanted. Later: Whitman’s 1976 Pink Panther card game.",
+    "noteKind": "info"
   },
   {
     "id": "wonderwoman-1966-foldees",
@@ -36076,7 +36058,8 @@
         "file": "tony-the-tiger.jpg",
         "caption": "His later card: Motto trivia game card #592 (1987)."
       }
-    ]
+    ],
+    "ordinaryInstead": "tony-the-tiger-1997-pinnacle-certified-80"
   },
   {
     "id": "fred-flintstone-1960-spears-happy-families",
@@ -37029,5 +37012,41 @@
     "note": "A gummed album stamp is counted as a sticker; his first card is the 1948 Italian film-frame card of Glenn Strange as the Monster.",
     "sticker": true,
     "cardInstead": "frankenstein-1948-anonymous-film-stars"
+  },
+  {
+    "id": "tony-the-tiger-1997-pinnacle-certified-80",
+    "franchise": "Kellogg's",
+    "character": "Tony the Tiger",
+    "year": 1997,
+    "setInfo": "1997 Pinnacle Certified Racing #80 ‘War Paint’, Terry Labonte’s Hendrick Motorsports Kellogg’s Frosted Flakes car (USA)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tony-the-tiger-1997-pinnacle-certified-80.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A landscape card, so it needs a rotate.tsv entry. Tony is on the car rather than standing on his own, but his face is large and plain on the bonnet. The same car is on the 1997 Pinnacle Portraits 8x10 TL4 (one per pack), which may have come out at about the same time; which 1997 Pinnacle product reached shops first was not settled, and other 1997–98 racing sets (Wheels, Press Pass, Maxx) may show the car too. #80 is the only card in Pinnacle Certified known to show it. Later: 2003–04 Press Pass Stealth Labonte ‘Tony the Tiger car’ cards. Not used: the 1998 Wheels High Gear #65 car is the Frankenstein scheme, ARG ‘Serial Mascots’ 2026 is an unlicensed sketch card, and the GPK ‘Tiger Tony’ is a parody.",
+    "noteKind": "info"
+  },
+  {
+    "id": "space-invaders-1998-shinseisha-game-history-1",
+    "franchise": "Space Invaders",
+    "character": "Space Invaders",
+    "year": 1998,
+    "setInfo": "Shinseisha ‘Game History Card’ (Taito) #01 ‘Space Invaders’ (Japan, 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "space-invaders-1998-shinseisha-game-history-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "How it was sold is not confirmed. Suruga-ya files the singles as trading cards, and the set has at least 75 cards and its own checklist cards (#45 リストカード1), which suggests packs; no pack or box was seen, though, and it could have been a Gamest bonus. Rejected: 1980 Reyauca (Venezuela) ‘Invasores del Espacio’ are paper stickers; 1982 Shredded Wheat scratch cards and 2003 Bandai Choco Vader cards are food inserts; 1992–95 Nintendo Super Power Club #158 and 1994 Nintendo Power Challenge cards came with the magazine or club; 1985 Amada Famicom menko and mini cards are oddballs; the GPK Game Over ‘Chase Invaders’ is an unlicensed parody.",
+    "noteKind": "info"
   }
 ]
