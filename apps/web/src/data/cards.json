@@ -151,7 +151,8 @@
     ],
     "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. The copy shown is CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing. Since March 2026 CGC has labelled these menko ‘c. 1985’, because no production records survive. mariomenko.com still dates this one to 1981.",
     "oddball": true,
-    "ordinaryInstead": "mario-1982-topps-rub-off"
+    "ordinaryInstead": "mario-1982-topps-rub-off",
+    "noteKind": "info"
   },
   {
     "id": "mario-1982-topps-rub-off",
@@ -307,7 +308,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "squidward-2003-upperdeck",
@@ -425,7 +427,8 @@
         "file": "mickey-wills-1931-back.jpg",
         "caption": "The back: “Walt Disney and ‘Mickey Mouse’”, number 24 of the third series of 50, issued by the Imperial Tobacco Co. In the same PSA holder, cert 63640845."
       }
-    ]
+    ],
+    "noteKind": "info"
   },
   {
     "id": "winnie-the-pooh-1965-card-library",
@@ -884,7 +887,7 @@
       "media",
       "rookies"
     ],
-    "note": "Our own rule flags this: the set is called Bugs Bunny and he is on #3, not #1. The card back settles it: #1 is 'Don't Burst It' (Sylvester and Tweety) and #2 is 'A Sharp Plectrum' (Speedy), both photographed and read. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Post cereal printed Looney Tunes postcards on its box backs around the time of The Bugs Bunny Show, which may predate this set; their date, and whether cut-out box backs count as cards, have not been confirmed. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Bugs Bunny, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "Our own rule flags this: the set is called Bugs Bunny and he is on #3, not #1. The card back settles it: #1 is 'Don't Burst It' (Sylvester and Tweety) and #2 is 'A Sharp Plectrum' (Speedy), both photographed and read. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Bugs Bunny, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
     "psaPop": {
       "cardNo": "3",
       "total": 27,
@@ -898,7 +901,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "speedy-gonzales-1964-primrose",
@@ -928,7 +932,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "elmer-fudd-1964-primrose",
@@ -989,7 +994,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "foghorn-leghorn-1964-primrose",
@@ -1020,7 +1026,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "pepe-le-pew-1964-primrose",
@@ -1057,7 +1064,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "toy-story-1995-skybox",
@@ -1296,7 +1304,8 @@
       "media",
       "rookies"
     ],
-    "note": "The photograph is a base card of this number, bought in from a seller’s listing rather than from a copy in hand. The series was open when this went in and is now settled: Anna’s #1, which a seller listing explicitly as Activity Cards sold, carries the same design — a points number top left, a card number bottom right, the same ornate border. It replaces a photograph that was plainly the wrong card."
+    "note": "The photograph is a base card of this number, bought in from a seller’s listing rather than from a copy in hand. The series was open when this went in and is now settled: Anna’s #1, which a seller listing explicitly as Activity Cards sold, carries the same design — a points number top left, a card number bottom right, the same ornate border. It replaces a photograph that was plainly the wrong card.",
+    "noteKind": "info"
   },
   {
     "id": "space-invaders-1978-amada",
@@ -1424,7 +1433,8 @@
     "categories": [
       "tcg"
     ],
-    "note": "PriceCharting's checklist numbers the set to 250, but dealers sell Limited singles as 1 to 246, so whether cards 247 to 250 were in the first printing is not settled. It does not affect card #1."
+    "note": "PriceCharting's checklist numbers the set to 250, but dealers sell Limited singles as 1 to 246, so whether cards 247 to 250 were in the first printing is not settled. It does not affect card #1.",
+    "noteKind": "info"
   },
   {
     "id": "street-fighter-1992-carddass",
@@ -2256,7 +2266,8 @@
     ],
     "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. The copy shown is CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing. Since March 2026 CGC has labelled these menko ‘c. 1985’, because no production records survive. mariomenko.com still dates this one to 1981.",
     "oddball": true,
-    "ordinaryInstead": "donkey-kong-1982-topps-rub-off"
+    "ordinaryInstead": "donkey-kong-1982-topps-rub-off",
+    "noteKind": "info"
   },
   {
     "id": "donkey-kong-1982-topps-rub-off",
@@ -3044,7 +3055,7 @@
     "rawMedian": "$70",
     "priceBasis": "raw",
     "image": "daffy-1964-primrose.jpg",
-    "note": "The market calls #18 'Easy At This Range' his rookie and prices it as one. #9 is earlier and shows him alone. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Post cereal printed Looney Tunes postcards on its box backs around the time of The Bugs Bunny Show, which may predate this set; their date, and whether cut-out box backs count as cards, have not been confirmed. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Daffy Duck, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "The market calls #18 'Easy At This Range' his rookie and prices it as one. #9 is earlier and shows him alone. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Daffy Duck, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
     "psaPop": {
       "cardNo": "9",
       "total": 11,
@@ -3057,7 +3068,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "wolverine-1979-ping-pong",
@@ -3369,7 +3381,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "wile-e-coyote-1964-primrose",
@@ -3400,7 +3413,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "sylvester-1964-primrose",
@@ -3431,7 +3445,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "porky-pig-1964-primrose",
@@ -3461,7 +3476,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "tweety-1964-primrose",
@@ -3492,7 +3508,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
-    }
+    },
+    "noteKind": "info"
   },
   {
     "id": "tasmanian-devil-1990-comic-ball",
@@ -3878,7 +3895,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 — one of the six clear “animation cel” cards the box advertises — which is itself sold as a Shrek rookie. Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first."
+    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 — one of the six clear “animation cel” cards the box advertises — which is itself sold as a Shrek rookie. Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first.",
+    "noteKind": "info"
   },
   {
     "id": "donkey-2001-dart",
@@ -3993,7 +4011,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The nine cards have no numbers. The Thing's head is also in the tiny corner box on the top left card and his arm is on the middle left card; the centre card is used because he fills it."
+    "note": "The nine cards have no numbers. The Thing's head is also in the tiny corner box on the top left card and his arm is on the middle left card; the centre card is used because he fills it.",
+    "noteKind": "info"
   },
   {
     "id": "doctor-doom-1975-topps",
@@ -4035,7 +4054,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The nine cards have no numbers. Parts of his cloak and armour run onto the neighbouring cards; the bottom centre card is used because it has his face."
+    "note": "The nine cards have no numbers. Parts of his cloak and armour run onto the neighbouring cards; the bottom centre card is used because it has his face.",
+    "noteKind": "info"
   },
   {
     "id": "human-torch-1967-phila",
@@ -4119,7 +4139,8 @@
     ],
     "note": "The German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977.",
     "oddball": true,
-    "ordinaryInstead": "hawkeye-1980-terrabusi-74"
+    "ordinaryInstead": "hawkeye-1980-terrabusi-74",
+    "noteKind": "info"
   },
   {
     "id": "sub-mariner-1967-phila",
@@ -4250,7 +4271,8 @@
     ],
     "note": "The German card itself has not been seen. The picture is the same numbered card from the English-language South African edition, whose back is printed © 1977.",
     "oddball": true,
-    "ordinaryInstead": "falcon-1980-terrabusi-57"
+    "ordinaryInstead": "falcon-1980-terrabusi-57",
+    "noteKind": "info"
   },
   {
     "id": "mr-fantastic-1967-phila",
@@ -4300,7 +4322,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The nine cards have no numbers. His head is also in the tiny corner box on the middle left card; the bottom centre card is used because he is in its main artwork."
+    "note": "The nine cards have no numbers. His head is also in the tiny corner box on the middle left card; the bottom centre card is used because he is in its main artwork.",
+    "noteKind": "info"
   },
   {
     "id": "sailor-moon-1992-carddass",
@@ -4673,7 +4696,8 @@
     ],
     "note": "The pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards.",
     "oddball": true,
-    "ordinaryInstead": "doctor-strange-1980-terrabusi-51"
+    "ordinaryInstead": "doctor-strange-1980-terrabusi-51",
+    "noteKind": "info"
   },
   {
     "id": "loki-1966-donruss",
@@ -5093,7 +5117,8 @@
     ],
     "note": "The pack is dated 1977 by collectors, and no exact release date was found. Sources count it as 40 cards or 42 with the rules cards.",
     "oddball": true,
-    "ordinaryInstead": "doctor-octopus-1981-cromolandia-95"
+    "ordinaryInstead": "doctor-octopus-1981-cromolandia-95",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5131,7 +5156,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
+    "note": "The set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5175,7 +5201,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
+    "note": "The set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5213,7 +5240,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper."
+    "note": "The set was made to be collected in an album. These rectangular pieces are plain cardboard and not self-adhesive, unlike #231 to #260. Later reissues are on paper.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5445,7 +5473,8 @@
     ],
     "note": "The photo is the same card in the South African edition by Davbar, © 1977, where he is called 'Frost Man'. The German 7C has not been seen, but the German cards that have been seen match the Davbar ones.",
     "oddball": true,
-    "ordinaryInstead": "iceman-1980-terrabusi-90"
+    "ordinaryInstead": "iceman-1980-terrabusi-90",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5495,7 +5524,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The nine cards have no numbers. Her head is also in the tiny corner box on the middle left card; the bottom centre card is used because she is in its main artwork."
+    "note": "The nine cards have no numbers. Her head is also in the tiny corner box on the middle left card; the bottom centre card is used because she is in its main artwork.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -5737,7 +5767,8 @@
     "priceBasis": "raw",
     "image": "korra-2017-fye-lobby-card.jpg",
     "note": "The card prints © 2017, so it is dated to that year. The day the tin went on sale is not known. The price rests on one sold listing.",
-    "oddball": true
+    "oddball": true,
+    "noteKind": "info"
   },
   {
     "id": "pavi-2026-nycc-promo",
@@ -5755,7 +5786,8 @@
     "priceBasis": "raw",
     "image": "pavi-2026-nycc.jpg",
     "note": "Pavi also rides on the Geet card from the same giveaway. The price rests on one sale of the pair ($74.99).",
-    "oddball": true
+    "oddball": true,
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -6102,7 +6134,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "driger-2001-beyblade-ccg-010.jpg",
-    "note": "#010 is the first Driger card. Suruga-ya's catalogue of the Ver.1.0 set gives the whole opening run: #001 to #005 are Dragoon tops, #006 to #009 Dranzer, #010 Driger Fang, #011 Driger Slash, #012 Death Driger and #013 onward Draciel. #012 Death Driger is the Shadow Driger toy, not Ray's own Beyblade."
+    "note": "#010 is the first Driger card. Suruga-ya's catalogue of the Ver.1.0 set gives the whole opening run: #001 to #005 are Dragoon tops, #006 to #009 Dranzer, #010 Driger Fang, #011 Driger Slash, #012 Death Driger and #013 onward Draciel. #012 Death Driger is the Shadow Driger toy, not Ray's own Beyblade.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -6954,7 +6987,8 @@
     ],
     "note": "The card came in the box of the Famicom Metal Gear in December 1987. A collector's list of the Konami cards puts Metal Gear seventeenth of twenty, but that list is roughly alphabetical, so the position says nothing about release order. No sold record for this card has been found.",
     "oddball": true,
-    "ordinaryInstead": "solid-snake-1998-konami-1"
+    "ordinaryInstead": "solid-snake-1998-konami-1",
+    "noteKind": "info"
   },
   {
     "id": "amongus-2021-crewmate",
@@ -7619,7 +7653,8 @@
     "noCardReason": "The sticker is identified, but no photograph of a copy has been added yet.",
     "note": "No price yet: loose 1994 Panini Sonic stickers rarely sell individually. #97 opens the album's 'Dr Robotnik and Knuckles' section and shows him beside Sonic on Angel Island, with Tails above. Stickers #1 to #96 were all checked on LastSticker's scans and none shows him.",
     "sticker": true,
-    "cardInstead": "knuckles-1996-sega-phone-card"
+    "cardInstead": "knuckles-1996-sega-phone-card",
+    "noteKind": "info"
   },
   {
     "id": "knuckles-1996-sega-phone-card",
@@ -8461,7 +8496,8 @@
     ],
     "note": "Amada made both round and rectangular menko for Nintendo. mariomenko.com, which found this card and had the first one graded, is explicit that the round ones were made in quantity and the rectangular ones were not, and that the rectangular 1981 Donkey Kong/Jumpman menko is the rare one. The copy shown is CGC 8.5, cert 4318558001. Dating still rests on the card’s own copyright line, © 1981 Nintendo Co., Ltd., which dates the licence rather than the printing. Since March 2026 CGC has labelled these menko ‘c. 1985’, because no production records survive. mariomenko.com still dates this one to 1981.",
     "oddball": true,
-    "ordinaryInstead": "pauline-1982-topps-rub-off"
+    "ordinaryInstead": "pauline-1982-topps-rub-off",
+    "noteKind": "info"
   },
   {
     "id": "pauline-1982-topps-rub-off",
@@ -34800,7 +34836,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "One guide says some countries had the set in 2020. A German shop gives spring 2021."
+    "note": "One guide says some countries had the set in 2020. A German shop gives spring 2021.",
+    "noteKind": "info"
   },
   {
     "id": "luffy-1998-shonen-jump",
@@ -35907,7 +35944,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Card #1 is the set’s title and checklist card, with Sulley waving beside Mike. #15 ‘Yikes! It’s a Human Kid’ is his first card in the main run."
+    "note": "Card #1 is the set’s title and checklist card, with Sulley waving beside Mike. #15 ‘Yikes! It’s a Human Kid’ is his first card in the main run.",
+    "noteKind": "info"
   },
   {
     "id": "padme-1999-topps-widevision-24",
@@ -35942,7 +35980,8 @@
       "ordinary-only"
     ],
     "note": "No licensed card set showed her between Upper Deck’s 2006 Burger King promos and this one. Topps sold the set through its website only, for seven days, but as numbered packs of a trading card set, so it counts as standard here.",
-    "released": "2021-07-22"
+    "released": "2021-07-22",
+    "noteKind": "info"
   },
   {
     "id": "azula-2021-topps-on-demand-15",
@@ -35960,7 +35999,8 @@
       "ordinary-only"
     ],
     "note": "Cards #1 to #14 show other characters. Topps sold the set through its website only, for seven days, but as numbered packs of a trading card set, so it counts as standard here.",
-    "released": "2021-07-22"
+    "released": "2021-07-22",
+    "noteKind": "info"
   },
   {
     "id": "jack-sparrow-2006-upper-deck-pdc033",
