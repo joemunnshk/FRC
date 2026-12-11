@@ -453,10 +453,36 @@ writeFileSync(
   ),
 )
 
+/* The recently added page: what changed since a visitor last came. */
+const newDesc = 'The characters most recently added to Fictional Rookie Cards, newest first, with the date each one went in.'
+mkdirSync(join(dist, 'new'), { recursive: true })
+writeFileSync(
+  join(dist, 'new', 'index.html'),
+  await page(
+    '/new',
+    [
+      `<title>Recently added | Fictional Rookie Cards</title>`,
+      `<meta name="description" content="${esc(newDesc)}" />`,
+      `<link rel="canonical" href="${SITE}/new/" />`,
+      `<meta property="og:type" content="website" />`,
+      `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
+      `<meta property="og:title" content="Recently added | Fictional Rookie Cards" />`,
+      `<meta property="og:description" content="${esc(newDesc)}" />`,
+      `<meta property="og:url" content="${SITE}/new/" />`,
+      `<meta property="og:image" content="${SITE}/og.jpg" />`,
+      `<meta name="twitter:card" content="summary_large_image" />`,
+      `<meta name="twitter:title" content="Recently added | Fictional Rookie Cards" />`,
+      `<meta name="twitter:description" content="${esc(newDesc)}" />`,
+      `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
+    ].join('\n    '),
+  ),
+)
+
 const today = new Date().toISOString().slice(0, 10)
 const urls = [
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
   `  <url><loc>${SITE}/method/</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
+  `  <url><loc>${SITE}/new/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,
   // The lists. Checklist views are the same cards in a table, so they are
   // left out rather than offered to a crawler as separate pages.
   `  <url><loc>${SITE}/franchise/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,

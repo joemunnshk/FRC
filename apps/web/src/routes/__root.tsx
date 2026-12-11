@@ -178,6 +178,9 @@ function RootLayout() {
             <Link to="/method" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
               Definition of a rookie card →
             </Link>
+            <Link to="/new" className="rule-link new-link" activeProps={{ 'aria-current': 'page' }}>
+              New
+            </Link>
             {SUBMISSIONS_OPEN && (
               <Link
                 to="/contribute"
@@ -209,6 +212,9 @@ function RootLayout() {
             Definition of a rookie card
           </Link>
         )}
+        <Link to="/new" className="foot-link">
+          Recently added
+        </Link>
         {LEGAL_READY && (
           <>
             <Link to="/terms" className="foot-link">

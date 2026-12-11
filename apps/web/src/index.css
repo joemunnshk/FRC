@@ -5900,3 +5900,77 @@ html.has-peek body {
     margin-top: 0;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Recently added (/new). The gallery's own tiles, grouped under the date each
+   batch went in. */
+.new-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.75rem 1.5rem 3rem;
+}
+
+.new-page .back-link {
+  margin-bottom: 1.5rem;
+}
+
+.new-page h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 0 0 0.5rem;
+}
+
+.new-lede {
+  margin: 0 0 2rem;
+  color: var(--ink-soft);
+}
+
+.new-day + .new-day {
+  margin-top: 2.5rem;
+}
+
+.new-date {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0 0 1rem;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.new-count {
+  color: var(--ink-faint);
+}
+
+.new-page .card-grid {
+  padding: 0;
+}
+
+.new-more {
+  display: block;
+  margin: 2.5rem auto 0;
+  min-height: 2.5rem;
+  padding: 0 1.4rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  border-radius: 999px;
+  background: none;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.new-more:hover {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+@media (max-width: 640px) {
+  .new-page {
+    padding: 1.1rem 1rem 2rem;
+  }
+}
