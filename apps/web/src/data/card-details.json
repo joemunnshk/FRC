@@ -50175,5 +50175,53 @@
         "url": "https://www.wopc.co.uk/uk/pepys/winnie-the-pooh"
       }
     ]
+  },
+  "rick-sanchez-2018-cryptozoic-season-1-01": {
+    "description": "The first card of Cryptozoic’s first Rick and Morty set is a title card. It shows Rick, drooling and pointing at Morty, in the cockpit of his space cruiser.",
+    "funFacts": [
+      "Packs held 5 cards, and the inserts included scratch-and-sniff cards and temporary tattoos",
+      "Voice actors signed autograph cards, found about 1 in 48 packs"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "eBay listing of a 45-card base set, photo of card #01 (seller photo)",
+        "url": "https://www.ebay.com/itm/800232445064"
+      },
+      {
+        "label": "Beckett 2018 non-sport release dates (27 June 2018)",
+        "url": "https://www.beckett.com/news/2018-non-sport-trading-card-release-dates-checklists/"
+      },
+      {
+        "label": "Cardboard Connection checklist",
+        "url": "https://www.cardboardconnection.com/cryptozoic-rick-and-morty-season-1-trading-cards"
+      }
+    ]
+  },
+  "kratos-2025-secret-lair": {
+    "description": "A borderless mythic Magic card with new art by Magali Villeneuve. Kratos stands with the Blades of Chaos chained to his arms while a Greek city burns behind him.",
+    "funFacts": [
+      "It came in the God of War: Greek drop, one of seven Secret Lair x PlayStation drops sold in October 2025",
+      "A second Kratos card, ‘Kratos, Stoic Father’ (SLD 2213), came in the Norse drop with Atreus"
+    ],
+    "estimatedValue": "No sold data has been gathered for this card yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "eBay listing, scan of a real non-foil copy",
+        "url": "https://www.ebay.com/itm/376772599552"
+      },
+      {
+        "label": "Scryfall: SLD 2207 (date and number)",
+        "url": "https://scryfall.com/card/sld/2207"
+      },
+      {
+        "label": "Secret Lair x God of War: Greek product page",
+        "url": "https://secretlair.wizards.com/us/en/product/1246540/secret-lair-x-god-of-war-greek"
+      }
+    ]
   }
 }

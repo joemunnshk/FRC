@@ -36909,7 +36909,8 @@
     ],
     "note": "The game’s cards are unnumbered and were all released together. The ’Rick’ Action card hasn’t been seen, but the ’Morty’ Action card clearly shows Rick at full height (seen in a BoardGameGeek photo of real cards), so it is used here. Swap in the Rick card if a photo turns up. Board-game cards are oddballs. Stand-in: Cryptozoic Season 1 (2018) base; the P1 promo (Oct 2017) is earlier but is also a promo. Not checked: any 2014-15 Adult Swim convention promo cards. The photo is cropped from a BoardGameGeek user photo (560x760).",
     "oddball": true,
-    "released": "2016-06-22"
+    "released": "2016-06-22",
+    "ordinaryInstead": "rick-sanchez-2018-cryptozoic-season-1-01"
   },
   {
     "id": "kratos-2016-gamesmaster-legends",
@@ -36926,8 +36927,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "The card was seen on a real copy (eBay UK, 2016, ’Legends Combat Cards’). It was given away with a magazine and is a game-style stat card, so it’s marked oddball. No standard stand-in was found: PSX 2017 #083 and the 2025 Magic Secret Lair cards are also oddballs. Still open: the 2012 PlayStation All-Stars GameStop Italia playing-card deck (Kratos not yet seen on it). Photo cropped from the eBay listing.",
-    "oddball": true
+    "note": "The card was seen on a real copy (eBay UK, 2016, ’Legends Combat Cards’). It was given away with a magazine and is a game-style stat card, so it’s marked oddball. His first standard card is the 2025 Magic: The Gathering Secret Lair card SLD 2207 (PSX 2017 #083 is a show giveaway, so an oddball). Still open: the 2012 PlayStation All-Stars GameStop Italia playing-card deck (Kratos not yet seen on it). Photo cropped from the eBay listing.",
+    "oddball": true,
+    "ordinaryInstead": "kratos-2025-secret-lair"
   },
   {
     "id": "grinch-2000-dynamic-forces-promo-nno",
@@ -37404,5 +37406,41 @@
       "rookies"
     ],
     "note": "The site’s Pooh note already checked this set: #20 shows Tigger alone and is the only Tigger card below #45. Tigger is not in the 1965 Pepys Winnie the Pooh card game (the site’s Pooh oddball), whose characters come from Disney’s 1966 featurette, made before Tigger’s Disney debut; the WOPC scans show Pooh, Piglet, Kanga and Roo, Christopher Robin, Eeyore, Rabbit and Owl but no Tigger. No card of Milne and Shepard’s book Tigger before the Disney era was found, and nothing from 1968-1970 turned up. The set is dated 1971 by most sellers and COMC; one seller says 1970. The photo is a COMC scan of a real copy."
+  },
+  {
+    "id": "rick-sanchez-2018-cryptozoic-season-1-01",
+    "franchise": "Rick and Morty",
+    "character": "Rick Sanchez",
+    "year": 2018,
+    "setInfo": "Cryptozoic Rick and Morty Season 1 #01 ‘Trading Cards Season 1’ (USA, 2018, 45-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rick-sanchez-2018-cryptozoic-season-1-01.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "",
+    "released": "2018-06-27"
+  },
+  {
+    "id": "kratos-2025-secret-lair",
+    "franchise": "God of War",
+    "character": "Kratos",
+    "year": 2025,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x God of War: Greek #SLD 2207 ‘Kratos, God of War’ (2025)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kratos-2025-secret-lair.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "",
+    "released": "2025-10-27"
   }
 ]
