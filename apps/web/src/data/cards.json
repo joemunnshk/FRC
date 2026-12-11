@@ -419,7 +419,7 @@
       "media",
       "rookies"
     ],
-    "note": "Two things about this entry are arguable and neither is hidden. The Mickey on the card is a merchandise doll in a photograph rather than a drawing of the character — by a strict reading that is a picture of a toy. And whether Wills's held a Disney licence could not be established; cigarette card sets of film people in 1931 routinely used press photographs without one, which would fail this collection's second test. It is here because it is the earliest card showing him, it is graded as a Mickey Mouse card by every grader, and the market calls it his rookie. His first drawn card is the 1935 Gum, Inc. (R89) #1.",
+    "note": "Two things about this entry are arguable and neither is hidden. The Mickey on the card is a merchandise doll in a photograph rather than a drawing. A doll made as the character counts here as a picture of him. And whether Wills's held a Disney licence could not be established; cigarette card sets of film people in 1931 routinely used press photographs without one, which would fail this collection's second test. It is here because it is the earliest card showing him, it is graded as a Mickey Mouse card by every grader, and the market calls it his rookie. His first drawn card is the 1935 Gum, Inc. (R89) #1.",
     "extraImages": [
       {
         "file": "mickey-wills-1931-back.jpg",
@@ -3911,7 +3911,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Card #1 is the film's poster art: Belle and the Beast dancing in the ballroom, lit from behind so they read largely in silhouette. It counts on the same rule as E.T.'s Topps #1, where he is a silhouette in the bicycle basket. #5 'A Peculiar Mademoiselle', Belle walking through the village with a book, is the first card to show her clearly; #19 'Belle's Dreams' comes later still."
+    "note": "Card #1 is the film's poster art: Belle and the Beast dancing in the ballroom, lit from behind. A silhouette only counts here when it is plainly the character, and the gown and the dance make this plainly Belle, as the bicycle in the moon makes E.T. plainly E.T. on his Topps #1. #5 'A Peculiar Mademoiselle', Belle walking through the village with a book, is the first card to show her face clearly.",
+    "noteKind": "info"
   },
   {
     "id": "shrek-2001-dart",
@@ -5984,7 +5985,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "momo-2006-upperdeck-v2.jpg",
-    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. If that is not enough to count, the next card showing him clearly is AME117 Sustenance, and his ally card is AME123. Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Momo clinging to Appa’s saddle. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
+    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. A partial or small picture counts here when it is plainly him. The next card showing him in full is AME117 Sustenance, and his ally card is AME123. Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Momo clinging to Appa’s saddle. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
   },
   {
     "mediaRank": null,
@@ -6001,7 +6002,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "suki-2006-upperdeck-v2.jpg",
-    "note": "No card in the set names Suki. AME071 to AME074 show Kyoshi Warriors, who all wear the same uniform and face paint, so this entry rests on reading the warrior as Suki. If that is not accepted, her first named card is #10 in the 2021 Topps Avatar set, and any earlier Topps on-demand Avatar cards would need checking."
+    "note": "No card in the set names Suki. AME071 to AME074 show Kyoshi Warriors, who all wear the same uniform and face paint. This entry reads the warrior on AME071 as Suki, the warriors’ leader and the one the show introduces, and accepts that it cannot be proved from the card. Her first named card is #10 in the 2021 Topps Avatar set.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -12316,17 +12318,18 @@
     "setInfo": "Bandai Pokémon Snack sticker sheet, Tentacool and Nidoran♀, unnumbered (Japan, late August 1996)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pk-tentacool-1996-snack.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "pokemon"
     ],
-    "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Nidoran♀ is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
+    "note": "The photograph shows Tentacool’s half of a first-design sheet, cut away from its partner; no uncut sheet in the plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Nidoran♀ is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known.",
     "released": "1996-08-21",
     "sticker": true,
-    "cardInstead": "tentacool-1996-carddass"
+    "cardInstead": "tentacool-1996-carddass",
+    "noteKind": "info"
   },
   {
     "id": "tentacool-1996-carddass",
@@ -35678,5 +35681,22 @@
       "ordinary-only"
     ],
     "note": "Minerva McGonagall’s Sorcerer’s Stone film card, #73 of Wizards’ 2001 movie set, came out around the film in November 2001. Its exact date is not known, so it may be earlier than this card."
+  },
+  {
+    "id": "draco-malfoy-2001-wotc",
+    "franchise": "Harry Potter",
+    "character": "Draco Malfoy",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #2/116 ‘Draco Malfoy’ (Holo) (USA, August 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "draco-malfoy-2001-wotc.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
   }
 ]
