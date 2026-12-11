@@ -317,17 +317,13 @@ const LISTS = [
 ]
 
 for (const list of LISTS) {
-  for (const view of ['', '/checklist']) {
-    const url = `${list.path}${view}`
-    const title = view ? list.title.replace(' | ', ' checklist | ') : list.title
-    // The checklist view had the gallery's description word for word; two
-    // pages with one description read to a search engine as a duplicate.
-    const desc = view ? `As a sortable checklist. ${list.desc}` : list.desc
-    // /rookies is the home page under another name, so its checklist is
-    // /checklist under another name: one canonical for the two.
-    const canonical = view
-      ? (list.canonical ? `${list.canonical === '/' ? '' : list.canonical}/checklist` : url)
-      : (list.canonical ?? url)
+  // The checklist view was removed (Joe, 12 Dec 2026); _redirects sends its
+  // old addresses to the gallery.
+  {
+    const url = list.path
+    const title = list.title
+    const desc = list.desc
+    const canonical = list.canonical ?? url
     const head = [
       `<title>${esc(title)}</title>`,
       `<meta name="description" content="${esc(desc)}" />`,
@@ -347,19 +343,6 @@ for (const list of LISTS) {
     writeFileSync(join(dist, url.slice(1), 'index.html'), await page(url, head))
   }
 }
-/* The home page is the rookies gallery, so /checklist is its checklist. */
-mkdirSync(join(dist, 'checklist'), { recursive: true })
-writeFileSync(
-  join(dist, 'checklist', 'index.html'),
-  await page(
-    '/checklist',
-    [
-      `<title>Rookie cards checklist | Fictional Rookie Cards</title>`,
-      `<meta name="description" content="${esc(`As a sortable checklist. ${homeDesc}`)}" />`,
-      `<link rel="canonical" href="${SITE}/checklist/" />`,
-    ].join('\n    '),
-  ),
-)
 
 // The method page explains how the collection was built; it is the page that
 // makes the "Still unresolved" notes read as rigour rather than confusion, so
@@ -483,8 +466,7 @@ const urls = [
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
   `  <url><loc>${SITE}/method/</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
   `  <url><loc>${SITE}/new/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,
-  // The lists. Checklist views are the same cards in a table, so they are
-  // left out rather than offered to a crawler as separate pages.
+  // The lists.
   `  <url><loc>${SITE}/franchise/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/tcg/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/pokemon/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,

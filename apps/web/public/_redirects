@@ -1,6 +1,11 @@
+# The checklist view was removed (Joe, 12 Dec 2026): its addresses go to the gallery.
+/checklist            /                       301
+/checklist/           /                       301
+/universe/checklist   /franchise/             301
+/universe/checklist/  /franchise/             301
+/:list/checklist      /:list/                 301
+/:list/checklist/     /:list/                 301
 # Universe Firsts was renamed Franchise Firsts, address included.
-/universe/checklist   /franchise/checklist/   301
-/universe/checklist/  /franchise/checklist/   301
 /universe             /franchise/             301
 /universe/            /franchise/             301
 /cards/sylveon-2014-rising-fist  /cards/sylveon-2013-xy-black-star-promos/  301

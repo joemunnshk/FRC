@@ -5720,6 +5720,14 @@ html.has-peek body {
   }
 }
 
+/* The view toggle only exists on phones now, where it switches between the
+   gallery and the filters; the checklist it used to offer was removed. */
+@media (min-width: 641px) {
+  .toolbar .view-toggle {
+    display: none;
+  }
+}
+
 /* Phones: lists, then search, then Random / Gallery / Filters, then whatever
    Filters opens. The two rows are flattened so the search box can sit between
    the lists and the buttons. */

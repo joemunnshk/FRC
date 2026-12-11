@@ -788,7 +788,7 @@ export function HomePage() {
      markup; the check is the same, it just happens during render. */
   const unknownList = fromPath === null
   const tab = fromPath?.tab ?? DEFAULT_TAB
-  const view: View = fromPath?.view ?? 'gallery'
+  const view: View = 'gallery'
   usePageTitle(unknownList ? NOT_FOUND_TITLE : listTitle(tab, view))
   const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
   const urlQuery = typeof params.q === 'string' ? params.q.slice(0, 100) : ''
@@ -813,32 +813,13 @@ export function HomePage() {
   const picturesOnly = params.nopics !== true
   const openCardId = typeof params.card === 'string' ? params.card : undefined
 
-  /* Phones have no checklist (Joe, 9 Dec 2026), so a link to one, or a window
-     narrowed to phone width, shows the same list as a gallery. */
-  useEffect(() => {
-    if (view !== 'checklist') return
-    const phone = window.matchMedia('(max-width: 640px)')
-    const toGallery = () => {
-      if (!phone.matches) return
-      navigate({
-        to: listPath(tab, 'gallery'),
-        search: (prev: GallerySearch) => prev,
-        replace: true,
-        resetScroll: false,
-      } as unknown as NavArgs)
-    }
-    toGallery()
-    phone.addEventListener('change', toGallery)
-    return () => phone.removeEventListener('change', toGallery)
-  }, [view, tab, navigate])
-
   /* A link made before the lists became paths. Resolve it to the path it
      means and replace the URL, so the old form never shows in the bar and
      never gets shared on again. */
   useEffect(() => {
     if (!params.tab && !params.view) return
     const legacyTab = oneOf(params.tab, TABS) ?? DEFAULT_TAB
-    const legacyView: View = oneOf(params.view, VIEWS) ?? 'gallery'
+    const legacyView: View = 'gallery'
     navigate({
       to: listPath(legacyTab, legacyView),
       search: () => withoutDefaults({ ...params, tab: undefined, view: undefined }),
@@ -1517,15 +1498,8 @@ export function HomePage() {
           >
             Gallery
           </button>
-          <button
-            type="button"
-            className={`checklist-btn${view === 'checklist' ? ' on' : ''}`}
-            aria-pressed={view === 'checklist'}
-            onClick={() => goTo(tab, 'checklist')}
-          >
-            Checklist
-          </button>
-          {/* Phones have no checklist; this takes its place. */}
+          {/* Phones only: the gallery and the filters share this control.
+              The checklist view was removed (Joe, 12 Dec 2026). */}
           <button
             type="button"
             className="filters-btn"
@@ -1795,123 +1769,6 @@ export function HomePage() {
         </div>
       )}
 
-      {view === 'checklist' && filtered.length > 0 && (
-        <div className="checklist-wrap">
-          <table className="checklist">
-            {/* Fixed widths, so flicking between lists does not re-lay the
-                table out around whichever name or set line is longest. */}
-            <colgroup>
-              <col className="w-year" />
-              <col className="w-name" />
-              <col className="w-universe" />
-              <col />
-              <col className="w-value" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th className="col-year">{isPokemon ? 'No.' : 'Year'}</th>
-                {/* On Franchise firsts a row is named by its franchise, so the
-                    two columns swap: the header said Character over a column
-                    of Disney, DC and Marvel, beside a second Franchise column
-                    saying the same thing again. */}
-                <th>{tab === 'universe' ? 'Franchise' : 'Character'}</th>
-                <th>{isPokemon ? 'Type' : tab === 'universe' ? 'Character' : 'Franchise'}</th>
-                {/* Revenue belongs to a ranked media franchise, and only some
-                    universes have one, so the column would be mostly dashes.
-                    The figure is still on the card's own page. */}
-                <th>Set</th>
-                {/* The column a collector scans for. The gallery shows it on
-                    every tile; leaving it out of the checklist made the denser
-                    view the less useful one. */}
-                <th className="col-value">Value</th>
-              </tr>
-            </thead>
-            <tbody>
-              {filtered.map((card) => {
-                const display = getCardDisplay(card, tab)
-                return (
-                  <tr key={card.id} className={peek?.id === card.id ? 'is-peeked' : undefined}>
-                    {/* On the Pokémon list the first column is the Pokédex
-                        number: an uncarded Pokémon has no card year to show. */}
-                    <td className="col-year">{isPokemon && card.dex ? dexNumber(card.dex) : card.year}</td>
-                    <td>
-                      {/* The link stretches over the whole row, so the row is
-                          clickable without giving up a real keyboard target.
-
-                          It opens the summary panel on a desktop, exactly as
-                          a tile does. The checklist is the denser of the two
-                          views and the one you scan when you are comparing,
-                          so being able to look at an entry without losing the
-                          row you were on matters more here, not less. */}
-                      {card.virtual ? (
-                        <button
-                          type="button"
-                          className="row-link row-link-plain"
-                          onClick={(e) => {
-                            if (window.matchMedia('(min-width: 1024px)').matches) showPeek(card, e.currentTarget)
-                          }}
-                        >
-                          <Head card={card} reserve />
-                          {card.character}
-                        </button>
-                      ) : (
-                      <Link
-                        to="/cards/$cardId"
-                        params={{ cardId: card.id }}
-                        className="row-link"
-                        onClick={(e) => {
-                          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
-                          if (!window.matchMedia('(min-width: 1024px)').matches) return
-                          e.preventDefault()
-                          showPeek(card, e.currentTarget)
-                        }}
-                      >
-                        {/* A column of names reads as a column only if they
-                            share a left edge. Without the gap, the 98 with no
-                            headshot started 32px left of the rest. */}
-                        <Head card={card} reserve />
-                        {display.title}
-                      </Link>
-                      )}
-                    </td>
-                    {/* Same column, same width: on the Pokémon list it is the
-                        types, since every row would otherwise say Pokémon. */}
-                    <td className="col-franchise">
-                      {isPokemon && card.dex
-                        ? card.dex.types.join(' / ')
-                        : tab === 'universe'
-                          ? card.character
-                          : getUniverse(card.franchise)}
-                    </td>
-                    {/* An identifier, not prose — see the card page. */}
-                    <td className="col-set" translate="no">
-                      {/* The span is load-bearing: a td cannot carry the
-                          line clamp, because a table cell's display is
-                          blockified whatever it is set to. */}
-                      <span className="set-clamp">{card.setInfo}</span>
-                    </td>
-                    <td className="col-value">
-                      {listPrice(card) ? (
-                        <>
-                          {PRICE_BASIS_LABEL[card.priceBasis] && (
-                            <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
-                          )}
-                          {listPrice(card)}
-                        </>
-                      ) : (
-                        <span className="price-none" title="On the entry: this card's figure is a graded sale">
-                          —
-                        </span>
-                      )}
-                    </td>
-                  </tr>
-                )
-              })}
-            </tbody>
-          </table>
-        </div>
-      )}
-
       <PeekPanel
         card={peek}
         onBack={trail.length > 0 ? goBack : undefined}
@@ -1961,7 +1818,7 @@ export function HomePage() {
           stacking two stray hairlines under the empty state. */}
       <div
         className={
-          view === 'checklist' || filtered.length === 0 ? 'card-grid is-hidden' : 'card-grid'
+          filtered.length === 0 ? 'card-grid is-hidden' : 'card-grid'
         }
       >
         {filtered.map((card) => {
