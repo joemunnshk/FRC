@@ -5843,7 +5843,8 @@
     "image": "toph-2006-upperdeck-v2.jpg",
     "note": "Toph is not in Master of Elements, which was finished in 2005 before she reached the show. ABK001 is the first card of the Burger King run. No earlier licensed card was found.",
     "noteKind": "info",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "toph-2021-topps-on-demand-7"
   },
   {
     "mediaRank": null,
@@ -5862,7 +5863,8 @@
     "image": "azula-2006-upperdeck-v2.jpg",
     "note": "Azula is not in Master of Elements. ABK001 shows Toph alone, so ABK002 is Azula's first card. No earlier licensed card was found.",
     "noteKind": "info",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "azula-2021-topps-on-demand-15"
   },
   {
     "mediaRank": null,
@@ -6562,7 +6564,8 @@
       "rookies"
     ],
     "note": "Both P1 promos exist: one shows Sulley alone, in portrait, the other Mike and Sulley, in landscape. They share the number P1, so naming the landscape one is a choice rather than a finding, and that base #9 shows two other monsters has not been checked against a scan.",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "sulley-2001-topps-1"
   },
   {
     "id": "findingnemo-2003-nemo",
@@ -7162,7 +7165,8 @@
       "rookies"
     ],
     "note": "",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "jack-sparrow-2006-upper-deck-pdc033"
   },
   {
     "id": "carebears-1985-tenderheart",
@@ -7799,7 +7803,8 @@
     "image": "sw-padme.jpg",
     "rawPriceUsd": "$70",
     "rawMedian": "$70",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "padme-1999-topps-widevision-24"
   },
   {
     "franchise": "Star Wars",
@@ -35885,5 +35890,92 @@
       "ordinary-only"
     ],
     "note": "Shops give the blaster box as August 2024 and the hobby box as 25 October 2024. No earlier standard trading card of him has been found, but a 1980s card could exist without being listed online."
+  },
+  {
+    "id": "sulley-2001-topps-1",
+    "franchise": "Monsters, Inc.",
+    "character": "Sulley",
+    "year": 2001,
+    "setInfo": "Topps Monsters, Inc. #1 ‘Checklist’ (USA, 2001, 50 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sulley-2001-topps-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #1 is the set’s title and checklist card, with Sulley waving beside Mike. #15 ‘Yikes! It’s a Human Kid’ is his first card in the main run."
+  },
+  {
+    "id": "padme-1999-topps-widevision-24",
+    "franchise": "Star Wars",
+    "character": "Padmé Amidala",
+    "year": 1999,
+    "setInfo": "Topps Star Wars Episode I Widevision Series One #24 ‘Space Junk for Sale’ (USA, 1999, 80 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "padme-1999-topps-widevision-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "#22 ‘A Brave Little R2 Unit’ probably shows her too, cleaning R2-D2 in a red robe, but her back is to the camera. Cards #1 and #18 to #23 were checked and do not plainly show her."
+  },
+  {
+    "id": "toph-2021-topps-on-demand-7",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Toph",
+    "year": 2021,
+    "setInfo": "Topps On-Demand Set #4 Avatar: The Last Airbender #7 ‘Toph’ (USA, 2021, 20 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "toph-2021-topps-on-demand-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "No licensed card set showed her between Upper Deck’s 2006 Burger King promos and this one. Topps sold the set through its website only, for seven days, but as numbered packs of a trading card set, so it counts as standard here.",
+    "released": "2021-07-22"
+  },
+  {
+    "id": "azula-2021-topps-on-demand-15",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Princess Azula",
+    "year": 2021,
+    "setInfo": "Topps On-Demand Set #4 Avatar: The Last Airbender #15 ‘Azula’ (USA, 2021, 20 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "azula-2021-topps-on-demand-15.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Cards #1 to #14 show other characters. Topps sold the set through its website only, for seven days, but as numbered packs of a trading card set, so it counts as standard here.",
+    "released": "2021-07-22"
+  },
+  {
+    "id": "jack-sparrow-2006-upper-deck-pdc033",
+    "franchise": "Pirates of the Caribbean",
+    "character": "Jack Sparrow",
+    "year": 2006,
+    "setInfo": "Upper Deck Pirates of the Caribbean Trading Card Game (Quickstrike), Dead Man’s Chest #PDC033 ‘Look Before You Leap’ (USA, 2006, 235 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jack-sparrow-2006-upper-deck-pdc033.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Not every card from PDC001 to PDC032 has been checked, so a lower-numbered Jack card is possible. The game launched in June 2006."
   }
 ]
