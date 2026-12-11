@@ -265,7 +265,8 @@ cards.forEach((c) => {
     if (!to || to.sticker) add('A. cardInstead leads nowhere or to a sticker', c.id)
   }
   // The same for oddballs (menko, Carddass, playing cards and so on) and their own box.
-  const named = /menko|telephone card|carddass|playing cards/i.test(c.setInfo) && !/^No card identified/.test(c.setInfo)
+  // Grand Box decks and Carddass Masters packs carry the Carddass name but were sold in shops.
+  const named = /menko|telephone card|carddass|playing cards/i.test(c.setInfo) && !/^No card identified/.test(c.setInfo) && !/Grand Box|Carddass Masters/i.test(c.setInfo)
   if (named && !c.oddball) add('F. looks like an oddball but is not marked', c.id)
   if (c.oddball) {
     const to = cards.find((x) => x.id === c.ordinaryInstead)
