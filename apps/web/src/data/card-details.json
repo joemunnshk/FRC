@@ -2388,7 +2388,7 @@
       "Launched in Japan first, with the English edition announced only in December 2023",
       "Sells strongly through Japanese channels even where it under-registers on Western marketplaces"
     ],
-    "estimatedValue": "Gon Freecss had Bandai Carddass cards in 1999; this entry is here as Union Arena’s landmark card, not as his debut. Measured on this card: the middle half of ungraded sales falls between $4 and $80, median $17, from 38 sold singles, with the full range running Under $1 to $1,350. Certified, it runs about $975 in PSA 8 up to about $700 in PSA 10.",
+    "estimatedValue": "Gon Freecss had Bandai Carddass cards in 1999; this entry is here as Union Arena’s landmark card, not as his debut. Measured on this card: the middle half of ungraded sales falls between $4 and $80, median $17, from 38 sold singles. Certified, it runs about $350 in PSA 9 and $700 in PSA 10.",
     "gradedPrices": [
       {
         "grade": "PSA 9",
@@ -2414,6 +2414,14 @@
       {
         "label": "Dorkaholics — Bandai announces Union Arena English version, release October 2024",
         "url": "https://www.dorkaholics.com/bandai-announces-union-arena-card-game-english-version"
+      },
+      {
+        "label": "PokeBox USA: the regular Vol.2 booster card UEX04BT/HTR-2-075 Gon (Rare) shares this number; cheap regular copies may be mixed into the 'Under $1' low end",
+        "url": "https://www.pokeboxusa.com/collections/union-arena-single-cards/products/gon-freecss-075-uex04bt-htr-2-075-uex04bt-hunter-x-hunter-vol-2-uex04bt"
+      },
+      {
+        "label": "CardTrader: HUNTER X HUNTER Vol.2 release event promos listing",
+        "url": "https://www.cardtrader.com/en/games/union-arena/expansions/hunter-x-hunter-vol-2-release-event-promos/categories"
       }
     ]
   },
@@ -2903,7 +2911,7 @@
       "Painted by Norman Saunders, the artist behind Mars Attacks",
       "Created in 1940, so he waited 26 years for a card, the same wait as Batman"
     ],
-    "estimatedValue": "Measured on card #2 alone, not on every card the character appears on. The middle half of ungraded sales falls between $35 and $100, median $75, from 20 sold singles, with the full range running $15.50 to $272. Certified, it runs about $130 in PSA 3 up to about $510 in PSA 6.",
+    "estimatedValue": "Ungraded copies of card #2 usually change hands between about $35 and $100, and PriceCharting’s ungraded guide sat near $60 in 2026. Graded copies sold on eBay at $98.95 in PSA 4.5 (June 2025), $265 in PSA 6 (July 2025) and $185 in PSA 5 (December 2025). A PSA 10 made $62,500 at Heritage in December 2025, in the same sale where a Batman #1 set a record.",
     "gradedPrices": [
       {
         "grade": "PSA 3",
@@ -2918,6 +2926,11 @@
       {
         "grade": "PSA 6",
         "price": "$510",
+        "sales": 1
+      },
+      {
+        "grade": "PSA 10",
+        "price": "$62,500",
         "sales": 1
       }
     ],
@@ -2942,6 +2955,18 @@
       {
         "label": "Full-set scans of 1966 Topps Batman Black Bat, card #21",
         "url": "https://photos.imageevent.com/supplex55/1966toppsbatman/icons/black%20bat%2021.jpeg"
+      },
+      {
+        "label": "Sports Illustrated, 12 Dec 2025: Robin - Boy Wonder #2 PSA 10 sold for $62,500 at Heritage",
+        "url": "https://www.si.com/collectibles/batman-rookie-card-set-new-record-amid-hot-market"
+      },
+      {
+        "label": "PriceCharting set page (search snippet): #2 Robin - Boy Wonder ungraded $60",
+        "url": "https://www.pricecharting.com/console/1966-topps-batman-black-bat"
+      },
+      {
+        "label": "eBay sales per search snippets: PSA 5 $185 (Dec 2025), PSA 6 $265 (Jul 2025), PSA 4.5 $98.95 (Jun 2025); years inferred from weekday, so treat dates as approximate",
+        "url": "https://www.ebay.de/itm/297786822153"
       }
     ],
     "credit": {
@@ -3056,7 +3081,7 @@
       "Painted by Norman Saunders, the artist behind Mars Attacks",
       "Frank Gorshin's Emmy-nominated performance is what put him on cardboard at all"
     ],
-    "estimatedValue": "Measured on card #36 alone, not on every card the character appears on. The middle half of ungraded sales falls between $20 and $80, median $45, from 35 sold singles, with the full range running $4.25 to $185. Certified, it runs about $150 in PSA 4 up to about $975 in PSA 8.",
+    "estimatedValue": "Measured on card #36 alone: ungraded copies mostly sell between $20 and $80, with a median near $45. Graded copies climb steeply: a PSA 8 has sold for about $975, and a PSA 10 sold for about $8,000 on 23 November 2025, as Sports Illustrated reported in December 2025.",
     "gradedPrices": [
       {
         "grade": "PSA 4",
@@ -3082,6 +3107,11 @@
         "grade": "PSA 8",
         "price": "$975",
         "sales": 1
+      },
+      {
+        "grade": "PSA 10",
+        "price": "$8,000",
+        "sales": 1
       }
     ],
     "exampleCert": {
@@ -3101,6 +3131,18 @@
       {
         "label": "The Riddle Factory — Riddler comic book appearances",
         "url": "https://theriddlefactory.wordpress.com/comic-book-appearances"
+      },
+      {
+        "label": "Sports Illustrated, 12 Dec 2025: PSA 10 Riddler #36 sold for about $8K on 23 Nov 2025 (venue not named)",
+        "url": "https://www.si.com/collectibles/batman-rookie-card-set-new-record-amid-hot-market"
+      },
+      {
+        "label": "Search snippet: Heritage-style catalogue line for #36 The Riddler PSA 9 realised $1,562.50, undated and source page not confirmed, so not used",
+        "url": "https://entertainment.ha.com/itm/memorabilia/trading-cards/1966-topps-batman-black-bat-37-a-trap-for-batman-psa-9-only-one-higher-/a/43241-74037.s"
+      },
+      {
+        "label": "PriceCharting set page (search snippet): PSA 5 #36 eBay $60, PSA 6 $72; page fetch blocked",
+        "url": "https://www.pricecharting.com/console/1966-topps-batman-black-bat"
       }
     ]
   },
