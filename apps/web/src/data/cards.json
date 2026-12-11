@@ -7093,19 +7093,25 @@
     "franchise": "Doctor Who",
     "character": "Dalek",
     "year": 1964,
-    "setInfo": "Cadet Sweets \"Dr Who and the Daleks\", 50 sweet-cigarette cards, #42 \"Dr. Who Orders…\"",
+    "setInfo": "Cadet Sweets ‘Dr Who and the Daleks’, 50 sweet-cigarette cards, #1 (UK, 1964), the Doctor watching Daleks battle Voords on Marinus",
     "rawPriceUsd": "$7 – $35",
     "rawMedian": "$16",
     "rawMedianFromRange": true,
     "priceBasis": "raw",
-    "image": "dalek.jpg",
+    "image": "the-doctor-1964-cadet-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "PSA labels the set 1965, including the copy pictured. 1964 follows the collecting write-ups and the TARDIS wiki; one guide gives August 1964 and another says mid-1964, but this has not been confirmed from a primary source."
+    "note": "PSA labels the set 1965, including the copy pictured. 1964 follows the collecting write-ups and the TARDIS wiki; one guide gives August 1964 and another says mid-1964, but this has not been confirmed from a primary source. Card #1 already shows several Daleks, and its back names them, so it is their first card.",
+    "extraImages": [
+      {
+        "file": "dalek.jpg",
+        "caption": "#42 ‘Dr. Who Orders…’, which this entry showed before."
+      }
+    ]
   },
   {
     "id": "wallacegromit-1995-wallace",
@@ -7636,7 +7642,7 @@
     "franchise": "Sonic the Hedgehog",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
+    "image": "knuckles-1994-panini.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -7646,11 +7652,11 @@
     "character": "Knuckles the Echidna",
     "year": 1994,
     "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994) #97",
-    "noCardReason": "The sticker is identified, but no photograph of a copy has been added yet.",
     "note": "No price yet: loose 1994 Panini Sonic stickers rarely sell individually. #97 opens the album's 'Dr Robotnik and Knuckles' section and shows him beside Sonic on Angel Island, with Tails above. Stickers #1 to #96 were all checked on LastSticker's scans and none shows him.",
     "sticker": true,
     "cardInstead": "knuckles-1996-sega-phone-card",
-    "noteKind": "info"
+    "noteKind": "info",
+    "noCardReason": null
   },
   {
     "id": "knuckles-1996-sega-phone-card",
@@ -12748,8 +12754,7 @@
     "setInfo": "Bandai Pokémon Snack sticker sheet, Grimer and Onix, unnumbered (Japan, late August 1996)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "grimer-1996-snack.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -12758,7 +12763,8 @@
     "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Onix is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
     "released": "1996-08-21",
     "sticker": true,
-    "cardInstead": "grimer-1996-carddass"
+    "cardInstead": "grimer-1996-carddass",
+    "noCardReason": null
   },
   {
     "id": "grimer-1996-carddass",
@@ -12993,8 +12999,7 @@
     "setInfo": "Bandai Pokémon Snack sticker sheet, Onix and Grimer, unnumbered (Japan, late August 1996)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "onix-1996-snack.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -13003,7 +13008,8 @@
     "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Grimer is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
     "released": "1996-08-21",
     "sticker": true,
-    "cardInstead": "onix-1996-carddass"
+    "cardInstead": "onix-1996-carddass",
+    "noCardReason": null
   },
   {
     "id": "onix-1996-carddass",
@@ -13934,8 +13940,7 @@
     "setInfo": "Bandai Pokémon Snack sticker sheet, Goldeen and Electabuzz, unnumbered (Japan, late August 1996)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "goldeen-1996-snack.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -13944,7 +13949,8 @@
     "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Electabuzz is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
     "released": "1996-08-21",
     "sticker": true,
-    "cardInstead": "goldeen-1996-carddass"
+    "cardInstead": "goldeen-1996-carddass",
+    "noCardReason": null
   },
   {
     "id": "goldeen-1996-carddass",
@@ -14220,8 +14226,7 @@
     "setInfo": "Bandai Pokémon Snack sticker sheet, Electabuzz and Goldeen, unnumbered (Japan, late August 1996)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "electabuzz-1996-snack.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -14230,7 +14235,8 @@
     "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Goldeen is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
     "released": "1996-08-21",
     "sticker": true,
-    "cardInstead": "electabuzz-1996-carddass"
+    "cardInstead": "electabuzz-1996-carddass",
+    "noCardReason": null
   },
   {
     "id": "electabuzz-1996-carddass",
@@ -14628,8 +14634,7 @@
     "setInfo": "Bandai Pokémon Snack sticker sheet, Jolteon and Flareon, unnumbered (Japan, late August 1996)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "jolteon-1996-snack.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -14638,7 +14643,8 @@
     "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Flareon is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
     "released": "1996-08-21",
     "sticker": true,
-    "cardInstead": "jolteon-1996-carddass"
+    "cardInstead": "jolteon-1996-carddass",
+    "noCardReason": null
   },
   {
     "id": "jolteon-1996-carddass",
@@ -14668,8 +14674,7 @@
     "setInfo": "Bandai Pokémon Snack sticker sheet, Flareon and Jolteon, unnumbered (Japan, late August 1996)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "flareon-1996-snack.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -14678,7 +14683,8 @@
     "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Jolteon is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
     "released": "1996-08-21",
     "sticker": true,
-    "cardInstead": "flareon-1996-carddass"
+    "cardInstead": "flareon-1996-carddass",
+    "noCardReason": null
   },
   {
     "id": "flareon-1996-carddass",
@@ -15160,8 +15166,7 @@
     "setInfo": "Bandai Pokémon Snack sticker sheet, Dragonair and Charizard, unnumbered (Japan, late August 1996)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "dragonair-1996-snack.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -15170,7 +15175,8 @@
     "note": "No photograph of this sheet in its first, plain grey design has been found. Bandai lists all 151 stickers, and the pairing with Charizard is taken from the later set. The August date comes from CoroCoro Comic’s September 1996 issue, as reported by the collector Ichino Lugia; no exact day is known. A sticker showing one Pokémon is half of a cut sheet. A later set with patterned backgrounds uses mostly the same pairs.",
     "released": "1996-08-21",
     "sticker": true,
-    "cardInstead": "dragonair-1996-carddass"
+    "cardInstead": "dragonair-1996-carddass",
+    "noCardReason": null
   },
   {
     "id": "dragonair-1996-carddass",
@@ -28781,8 +28787,7 @@
     "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 1, W20 Hoppip (Japan, December 1999)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "hoppip-1999-amada-whf.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -28791,7 +28796,8 @@
     "note": "The checklist dates Part 1 to December 1999 and PSA’s label says 1999, but the pack is printed 2000 and that winter’s fairs opened on 9 January 2000. Either way it is earlier than the first game card.",
     "noteKind": "info",
     "sticker": true,
-    "cardInstead": "hoppip-2000-gold-silver-to-a"
+    "cardInstead": "hoppip-2000-gold-silver-to-a",
+    "noCardReason": null
   },
   {
     "id": "hoppip-2000-gold-silver-to-a",
@@ -29651,8 +29657,7 @@
     "setInfo": "Amada Pokémon ‘Saikyo Seal Retsuden’ World Hobby Fair sticker, Part 1, W25 Donphan (Japan, December 1999)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "donphan-1999-amada-whf.jpg",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -29661,7 +29666,8 @@
     "note": "The checklist dates Part 1 to December 1999 and PSA’s label says 1999, but the pack is printed 2000 and that winter’s fairs opened on 9 January 2000. Either way it is earlier than the first game card.",
     "noteKind": "info",
     "sticker": true,
-    "cardInstead": "donphan-2000-gold-silver-to-a"
+    "cardInstead": "donphan-2000-gold-silver-to-a",
+    "noCardReason": null
   },
   {
     "id": "donphan-2000-gold-silver-to-a",
@@ -37048,5 +37054,355 @@
     ],
     "note": "How it was sold is not confirmed. Suruga-ya files the singles as trading cards, and the set has at least 75 cards and its own checklist cards (#45 リストカード1), which suggests packs; no pack or box was seen, though, and it could have been a Gamest bonus. Rejected: 1980 Reyauca (Venezuela) ‘Invasores del Espacio’ are paper stickers; 1982 Shredded Wheat scratch cards and 2003 Bandai Choco Vader cards are food inserts; 1992–95 Nintendo Super Power Club #158 and 1994 Nintendo Power Challenge cards came with the magazine or club; 1985 Amada Famicom menko and mini cards are oddballs; the GPK Game Over ‘Chase Invaders’ is an unlicensed parody.",
     "noteKind": "info"
+  },
+  {
+    "id": "stormtrooper-1977-topps-9",
+    "franchise": "Star Wars",
+    "character": "Stormtrooper",
+    "year": 1977,
+    "setInfo": "Topps Star Wars Series 1 (Blue Border) #9 ’Rebels defend their starship!’ (USA, 1977, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "stormtrooper-1977-topps-9.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cards #2 to #8 and #10 to #23 were checked by eye and show no stormtrooper (#1 is Luke in borrowed stormtrooper armour, which does not count as the character). The first card with stormtroopers in its title is #24. No Star Wars card earlier than Topps Series 1 is known; the site’s Luke and Vader entries use the same set."
+  },
+  {
+    "id": "pluto-1935-gum-inc-1",
+    "franchise": "Disney",
+    "character": "Pluto",
+    "year": 1935,
+    "setInfo": "Gum, Inc. Mickey Mouse (R89) #1 ’Let’s Make Hoop-ee!’ (USA, 1935; also issued in Canada by O-Pee-Chee)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pluto-1935-gum-inc-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The site’s Minnie entry (same set, #5) already notes that cards #1, #2 and #3 show Mickey with Pluto; #1 is confirmed here, and #3 ’Fleas, go ’way’ was also seen with Pluto. Pluto is not named on #1; later cards such as #62 ’Like it, Pluto?’ name him. The pictured copy is the Canadian O-Pee-Chee (V303) printing, per the seller; its front is the same as the Gum, Inc. card. The site’s Mickey card (Wills Cinema Stars, 1931) shows a Mickey doll, not Pluto. No earlier licensed Pluto card was found, but European cards from 1931 to 1934 were not searched in depth."
+  },
+  {
+    "id": "the-doctor-1964-cadet-1",
+    "franchise": "Doctor Who",
+    "character": "The Doctor",
+    "year": 1964,
+    "setInfo": "Cadet Sweets ’Doctor Who and the Daleks’ sweet-cigarette cards #1 (UK, 1964, 50 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-doctor-1964-cadet-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "IMPORTANT for the existing Dalek entry: card #1 of this same set already shows Daleks (several, plainly drawn) and its back names them, so the site’s Dalek entry at #42 ’Dr. Who Orders...’ looks wrong by the lowest-number rule; #1 should probably replace it (same photo can serve). Year as for the Dalek entry: 1964 by most guides, PSA labels the set 1965. Sweet-cigarette cards are treated as standard cards here, as with the Dalek entry. A Goodies reissue of the same cards exists and is later."
+  },
+  {
+    "id": "sub-zero-1994-classic-6",
+    "franchise": "Mortal Kombat",
+    "character": "Sub-Zero",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) #6 ’Character Profile: Sub-Zero’ (USA, 1994, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sub-zero-1994-classic-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cards #1 to #5 were checked by eye and are single-character portraits of Shang Tsung, Goro, Liu Kang, Kano and Rayden, so #6 is the first with Sub-Zero. This is the same set as the site’s Scorpion entry (#7). The set’s promo cards P1 to P4 (or P1 to P5) were not checked; if one shows Sub-Zero and came out before the set it would be an earlier oddball, and the same applies to Scorpion."
+  },
+  {
+    "id": "shaggy-1994-cardz-46",
+    "franchise": "Scooby-Doo",
+    "character": "Shaggy Rogers",
+    "year": 1994,
+    "setInfo": "Cardz Hanna-Barbera Classics #46 ’Scooby-Doo, Where Are You?’ (USA, 1994, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shaggy-1994-cardz-46.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "shaggy-1974-wonder-bread-6",
+    "franchise": "Scooby-Doo",
+    "character": "Shaggy Rogers",
+    "year": 1974,
+    "setInfo": "Wonder Bread Hanna-Barbera Magic Trick Cards #6 ’The Bottoms Up Glasses’ (Shaggy and Velma) (USA, 1974, bread insert)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shaggy-1974-wonder-bread-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Same evidence base as the site’s Scooby-Doo entry: #6 (Shaggy and Velma) and #12 (Fred) are the other Scooby cards in the set, so #6 is the lowest with Shaggy. Bread inserts are oddballs. Stand-in is the 1994 Cardz #46 already used for Scooby; Shaggy is clearly on it (photo is the project’s own scan). The magic-trick title ’The Bottoms Up Glasses’ comes from an eBay listing for #6.",
+    "oddball": true,
+    "ordinaryInstead": "shaggy-1994-cardz-46"
+  },
+  {
+    "id": "fonzie-1976-topps-happy-days-1",
+    "franchise": "Happy Days",
+    "character": "Fonzie (Arthur Fonzarelli)",
+    "year": 1976,
+    "setInfo": "Topps Happy Days Series 1 (blue border) #1 ’A chick is like a phone... easy to pick up!’ (USA, 1976, 44 cards + 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fonzie-1976-topps-happy-days-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "#1 is the first card of the first series and shows Fonzie with Richie, so lowest-number settles it. The 11 stickers came in the same packs; the card wins. O-Pee-Chee issued a Canadian version in 1976 too; which shipped first was not found, but the number and picture are the same. Exact release date not found. Nothing earlier for Happy Days (on air from January 1974) was found."
+  },
+  {
+    "id": "the-mandalorian-2019-topps-now-trailer-1",
+    "franchise": "Star Wars",
+    "character": "The Mandalorian (Din Djarin)",
+    "year": 2019,
+    "setInfo": "Topps Now Star Wars: The Mandalorian Trailer Set #1 ’The Mandalorian’ (USA, 2019, 10 cards sold as a set, print run 1,425)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-mandalorian-2019-topps-now-trailer-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The photo shows a real sealed set in its case with card #1 on top (card #10’s back shows through the other side). Topps Now cards are treated as standard, as with the site’s Grogu entry. Release date not pinned down: the trailer debuted at D23 on 23 August 2019 and the set was a limited-time Topps webstore release, so it falls between late August and November 2019; it is in any case earlier than the episodic Chapter 1 cards (13 November 2019). No earlier card of the character was found."
+  },
+  {
+    "id": "wicket-1983-topps-rotj-71",
+    "franchise": "Star Wars",
+    "character": "Wicket the Ewok",
+    "year": 1983,
+    "setInfo": "Topps Star Wars: Return of the Jedi Series 1 (red border) #71 ’Approaching the Princess’ (USA, 1983, 132 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wicket-1983-topps-rotj-71.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card titles #1 to #70 were checked on the House of Checklists list (none mentions an Ewok, Wicket or Endor before #68); #66, #67, #68 ’Forest of Endor’, #69 and #70 were checked by eye and show no Ewok. Cards #1 to #65 follow the story through Jabba’s palace and the rebel briefing and were not checked picture by picture. The O-Pee-Chee Canadian version (1983) has the same number and picture with bilingual captions. No earlier licensed Ewok card was found; ROTJ opened on 25 May 1983 and the Topps cards came out around then."
+  },
+  {
+    "id": "sephiroth-1997-carddass-masters-37",
+    "franchise": "Final Fantasy",
+    "character": "Sephiroth",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VII #37 ’Sephiroth’, foil, first edition (Japan, 1997, 139 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sephiroth-1997-carddass-masters-37.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Same set as the site’s Cloud entry (#1), which treats Carddass Masters as a standard card, so this does too. Cards #1 to #36 are the nine playable characters four times over (eBay titles for most numbers confirm the pattern: e.g. #9 and #36 Cid, #10 and #19 Cloud, #17 and #35 Vincent); #2, #6, #11, #18, #21, #24 and #28 were not seen and are inferred to be party members from the pattern. #37 is the first Sephiroth card, followed by #38 and #39. Exact release date in 1997 not found."
+  },
+  {
+    "id": "stewie-griffin-2005-inkworks-1",
+    "franchise": "Family Guy",
+    "character": "Stewie Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #1, title card (USA, April 2005, 72-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "peter-griffin-2005-inkworks-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "stewie-griffin-2005-inkworks-p1",
+    "franchise": "Family Guy",
+    "character": "Stewie Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One promo #P1 ’Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "peter-griffin-2005-inkworks-p1-front.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Same cards and evidence as the site’s Peter Griffin entries: nothing earlier was found for Family Guy, though a 1999-2002 Fox promotional card is not ruled out. Promo is an oddball, so the base #1 title card (Stewie bottom right) is the stand-in. Both photos are the project’s existing photos of real copies (peter-griffin-2005-inkworks-p1.jpg and -1.jpg), reused here.",
+    "oddball": true,
+    "ordinaryInstead": "stewie-griffin-2005-inkworks-1"
+  },
+  {
+    "id": "picard-1991-impel-star-trek-25th-6",
+    "franchise": "Star Trek",
+    "character": "Jean-Luc Picard",
+    "year": 1991,
+    "setInfo": "Impel Star Trek 25th Anniversary Series 1 #6 ’Haven’ (USA, 1991, 160 cards) - first non-sticker card",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "picard-1991-impel-star-trek-25th-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "picard-1987-panini-tng-sticker-1",
+    "franchise": "Star Trek",
+    "character": "Jean-Luc Picard",
+    "year": 1987,
+    "setInfo": "Panini Star Trek: The Next Generation album sticker #1 ’Captain Jean-Luc Picard’ (Italy, for the European market, (c) 1987, 240 stickers) - STICKER",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "picard-1987-panini-tng-sticker-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "STICKER: needs the card-instead field. First non-sticker card: 1991 Impel Star Trek 25th Anniversary #6 ’Haven’ (Picard stands at the right of the scene; checked by eye). The set alternates TOS (odd numbers) and TNG (even) episode cards; #2 ’The Last Outpost’ and #4 ’Where No One Has Gone Before’ were checked and do not show him, so #6 is the lowest; his named portrait is #124. Card numbers from Trader Cracks’ checklist. The Panini sticker number is from the seller (eBay 820354671117, ’stickers #1, 35 and 58’); the same picture is first in another seller’s ordered complete set. No TNG card set before 1991 was found (Impel’s dedicated TNG set and SkyBox came in 1992).",
+    "sticker": true,
+    "cardInstead": "picard-1991-impel-star-trek-25th-6"
+  },
+  {
+    "id": "ken-1993-topps-8",
+    "franchise": "Street Fighter",
+    "character": "Ken Masters",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #8 ’Iron Claw!’ (USA, 1993, 88 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ken-1993-topps-8.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ken-1992-bandai-carddass-sf2-7",
+    "franchise": "Street Fighter",
+    "character": "Ken Masters",
+    "year": 1992,
+    "setInfo": "Bandai Street Fighter II Carddass Part 1 #7 ’Omae nado, kono ore no teki de wa nai!!’ (Tatsumaki Senpukyaku), HP 3500 (Japan, 1992)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ken-1992-bandai-carddass-sf2-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Vending-machine Carddass cards are oddballs, following the site’s Ryu entry (same set, #1). Part 1 checked: #1 Ryu prism, #2 Chun-Li prism, #3 Ryu, Chun-Li and Guile prism, #4 Ryu vs Sagat, #6 Ryu Hadoken, #7 Ken; #5 was not seen and could show Ken. Release month not found; an Epoch Barcode Battler card and 1991 Japanese PP cards were not checked (same open question as Ryu). Topps stand-in: cards #1 to #8 were seen; #8 is the first with Ken (Zangief vs Ken, both names on the life bars). Useful for the Ryu entry: none of Topps #1 to #8 shows Ryu, so only #9 ’Tiger!’ is left unchecked below his #10.",
+    "oddball": true,
+    "ordinaryInstead": "ken-1993-topps-8"
+  },
+  {
+    "id": "spawn-1992-comic-images-shadowhawk-59",
+    "franchise": "Spawn",
+    "character": "Spawn",
+    "year": 1992,
+    "setInfo": "Comic Images Shadowhawk #59 ’Spawn’ (USA, 1992, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "spawn-1992-comic-images-shadowhawk-59.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "spawn-1992-wizard-promo-1",
+    "franchise": "Spawn",
+    "character": "Spawn",
+    "year": 1992,
+    "setInfo": "Wizard magazine Image series promo #1 ’Todd McFarlane’s Spawn’, prism foil, polybagged with Wizard #11 (USA, July 1992)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "spawn-1992-wizard-promo-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Magazine giveaways are oddballs, so the stand-in is the Comic Images Shadowhawk set’s #59 Spawn (1992), the first regular set card of him found (Spawnworld’s card list). Spawnworld lists four 1992 items: Eclipse Famous Comic Book Creators #57 (McFarlane himself, not Spawn), the Wizard promos, a Double Barrel ’Inside Comics’ card and the Shadowhawk set; their order within 1992 is not documented, but Wizard #11 is dated July 1992 and Shadowhawk #1 came out in August 1992, so the Shadowhawk cards are later. A no-prism Wizard ’test’ version exists. Wizard also issued gold and platinum Spawn cards with the 1992 Image Jam set, later in the year.",
+    "oddball": true,
+    "ordinaryInstead": "spawn-1992-comic-images-shadowhawk-59"
+  },
+  {
+    "id": "stripe-1984-topps-gremlins-1",
+    "franchise": "Gremlins",
+    "character": "Stripe",
+    "year": 1984,
+    "setInfo": "Topps Gremlins #1 title card ’A Topps Picture Card Series’ (USA, 1984, 82 cards, 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gizmo-1984-topps-1-v2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Same card as the site’s Gizmo entry (gizmo-1984-topps-1), whose note records Stripe at the bottom right; the photo is the project’s photo of that card. #1 is the lowest number, so nothing in the set can come earlier. No Gremlins card before the June 1984 Topps set was found."
+  },
+  {
+    "id": "tigger-1971-anglo-20",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Tigger",
+    "year": 1971,
+    "setInfo": "Anglo Confectionery Walt Disney Characters (’Walt Disney Parade’) #20 ’Tigger’ (UK, 1971, 78 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tigger-1971-anglo-20.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The site’s Pooh note already checked this set: #20 shows Tigger alone and is the only Tigger card below #45. Tigger is not in the 1965 Pepys Winnie the Pooh card game (the site’s Pooh oddball), whose characters come from Disney’s 1966 featurette, made before Tigger’s Disney debut; the WOPC scans show Pooh, Piglet, Kanga and Roo, Christopher Robin, Eeyore, Rabbit and Owl but no Tigger. No card of Milne and Shepard’s book Tigger before the Disney era was found, and nothing from 1968-1970 turned up. The set is dated 1971 by most sellers and COMC; one seller says 1970. The photo is a COMC scan of a real copy."
   }
 ]
