@@ -35736,5 +35736,39 @@
       "rookies"
     ],
     "note": "No set number is printed on the card. The year comes from the series: Lotte’s Mario points card in the same set is marked © 1986 Nintendo and offers The Legend of Zelda as a prize. Which of the Zelda cards came first is not known, so any of them stands for the set."
+  },
+  {
+    "id": "marge-simpson-1990-topps",
+    "franchise": "The Simpsons",
+    "character": "Marge Simpson",
+    "year": 1990,
+    "setInfo": "Topps The Simpsons #1 'Don't Forget Your Lunches!' (USA, 1990, 88 cards and 22 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "marge-simpson-1990-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "maggie-simpson-1990-topps",
+    "franchise": "The Simpsons",
+    "character": "Maggie Simpson",
+    "year": 1990,
+    "setInfo": "Topps The Simpsons #2 'Suck!' (USA, 1990, 88 cards and 22 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maggie-simpson-1990-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
   }
 ]
