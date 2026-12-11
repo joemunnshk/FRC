@@ -8123,30 +8123,6 @@
     }
   },
   {
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "This is a trivia game card, not a trading card issue, and whether it should count is arguable. It is licensed, it is a card, and graders do slab it — the autographed copies are in PSA holders — so it passes this collection's four tests. If an earlier Kellogg's card of him exists, this entry is wrong.",
-    "priceBasis": "none",
-    "id": "tony-the-tiger-1987-motto",
-    "franchise": "Kellogg's",
-    "character": "Tony the Tiger",
-    "year": 1987,
-    "setInfo": "Motto Game Cards #592 — Kellogg's Tony the Tiger",
-    "image": "tony-the-tiger.jpg",
-    "rawPriceUsd": "—",
-    "oddball": true,
-    "extraImages": [
-      {
-        "file": "tony-the-tiger-1978-kelloggs-back.jpg",
-        "caption": "Not counted here: Tony’s head on the back of a 1978 Kellogg’s 3-D Super Stars baseball card (#1, Steve Carlton), beside ‘Tony’s Pick’. He is not the subject of the card, and the cards came free in cereal boxes."
-      }
-    ]
-  },
-  {
     "franchise": "DC",
     "year": 1966,
     "noCardReason": "",
@@ -36046,5 +36022,29 @@
     ],
     "note": "He is small on #89 but plainly him, though the card does not name him. His own card is #95 ‘Dr Octopus’.",
     "noteKind": "info"
+  },
+  {
+    "id": "tony-the-tiger-1978-kelloggs-1",
+    "franchise": "Kellogg's",
+    "character": "Tony the Tiger",
+    "year": 1978,
+    "setInfo": "Kellogg’s 3-D Super Stars #1 ‘Steve Carlton’ (USA, 1978, 57 cards), Tony on the back",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tony-the-tiger-1978-kelloggs-back.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A cereal-box card, so it is marked oddball. Tony is on the back rather than the front, and that counts here because he is plainly pictured on an official Kellogg’s card. #1 is the lowest number; some 1978 backs carry the Raisin Bran sun instead of Tony. His later card, the 1987 Motto trivia game card #592, is a game card and an oddball too, so no standard card of him has been found.",
+    "oddball": true,
+    "extraImages": [
+      {
+        "file": "tony-the-tiger.jpg",
+        "caption": "His later card: Motto trivia game card #592 (1987)."
+      }
+    ]
   }
 ]

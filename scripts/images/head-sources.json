@@ -1371,11 +1371,6 @@
   "article": "Papa Smurf",
   "file": "Papa_smurf-comics_version.png"
  },
- "tony-the-tiger-1987-motto": {
-  "source": "wikipedia",
-  "article": "Tony the Tiger",
-  "file": "Tony_the_Tiger_(Kellogg's_Frosted_Flakes'_mascot).jpg"
- },
  "the-atom-1966-foldees": {
   "source": "card"
  },
@@ -1678,5 +1673,10 @@
   "source": "wikipedia",
   "article": "Marty McFly",
   "file": "Michael_J._Fox_as_Marty_McFly_in_Back_to_the_Future,_1985.jpg"
+ },
+ "tony-the-tiger-1978-kelloggs-1": {
+  "source": "wikipedia",
+  "article": "Tony the Tiger",
+  "file": "Tony_the_Tiger_(Kellogg's_Frosted_Flakes'_mascot).jpg"
  }
 }
