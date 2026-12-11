@@ -35837,17 +35837,24 @@
     "franchise": "The Smurfs",
     "character": "Papa Smurf",
     "year": 1979,
-    "setInfo": "Andra Motiv / Semic ‘Smurfarna’ #44 ‘Gammelsmurf’ (Sweden, 1979)",
+    "setInfo": "Andra Motiv / Semic ‘Smurfarna’ #37 ‘Gammelsmurf’ (Sweden, 1979)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "papa-smurf-1979-smurfarna-44.jpg",
+    "image": "papa-smurf-1979-smurfarna-37.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "A checklist also gives him #37 in this set. That card has not been seen; if it shows him, it would come first by number. Backs are plain blank card with no peel-off layer, so these are cards, not stickers. He also has #133 (with a sledge) and #141 in the set. Still unresolved, and it may move this entry: the Belgian chocolate firm Kwatta issued a Smurfs chromo series, 'Les 100 Schtroumpfs', in the 1960s, and was the first brand Peyo licensed the Smurfs to. A Belgian chocolate-history archive dates a Kwatta Smurfs campaign to 1964, and Kwatta's Bois-d'Haine factory closed in 1974, so the series falls somewhere in that decade. The chromos carry no year and no published checklist could be found; the pictures are tiles of one large poster rather than character portraits, and the one eBay seller who lists them labels cards 'Papa Smurf' that do not visibly show him."
+    "note": "Seen on real copies, including a PSA 5. Backs are plain blank card with no peel-off layer, so these are cards, not stickers. He also has #44, #119, #133 and #141 in the set. Of the lower numbers, #18 and #26 have no name on the dealer checklist and have not been seen; every other card from #1 to #36 is named for another Smurf. Still unresolved: the Belgian chocolate firm Kwatta’s 1964 Smurfs picture series, given away with chocolate bars (an oddball if he is on it).",
+    "extraImages": [
+      {
+        "file": "papa-smurf-1979-smurfarna-44.jpg",
+        "caption": "#44 ‘Gammelsmurf’, which this entry showed before."
+      }
+    ],
+    "noteKind": "info"
   },
   {
     "id": "tenderheart-bear-2024-panini-smashlings-cb5",
@@ -35992,17 +35999,24 @@
     "franchise": "The Smurfs",
     "character": "Smurfette",
     "year": 1979,
-    "setInfo": "Andra Motiv / Semic ‘Smurfarna’ #79 ‘Smurfina’ (Sweden, 1979)",
+    "setInfo": "Andra Motiv / Semic ‘Smurfarna’ #48 ‘Smurfina’ (Sweden, 1979)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "smurfette-1979-smurfarna-79.jpg",
+    "image": "smurfette-1979-smurfarna-48.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "#79 is the lowest Smurfarna card seen to show her; #27 and #48 have been suggested and not checked. Her first Panini sticker is #21 (1982), and her first American card is Topps Smurf Supercards #12 (1982)."
+    "note": "Seen on real copies. #27 is Kokettsmurf, a male Smurf with a flower in his hat, not her. #18 and #26 have no name on the dealer checklist and have not been seen. Her first Panini sticker is #21 (1982), and her first American card is Topps Smurf Supercards #12 (1982).",
+    "extraImages": [
+      {
+        "file": "smurfette-1979-smurfarna-79.jpg",
+        "caption": "#79 ‘Smurfina’, which this entry showed before."
+      }
+    ],
+    "noteKind": "info"
   },
   {
     "id": "marty-mcfly-1985-kelloggs-1",
@@ -37514,5 +37528,41 @@
     "note": "The Cropan cards are plastic cromos given away in snack cakes (album text: ’Todos los cromos los encontrarás en los productos CROPAN’), so this is an oddball snack premium and not a sticker. The photo is cropped from a scan of a filled album page, so it shows a real copy with the ’2’ visible. Cropan’s year is 1975; the month is unknown. Checked and ruled out: 1966 Donruss (#34-44 show Spider-Man, Human Torch and Scorpion, no Goblin), 1967 Philadelphia, 1967 Kool Pops and 1975 Topps. Later Goblin items before 1990 are game cards (1977 Top Trumps UK, 1977 Momentum Super Quartettes, Australia) or stickers (1979 Ping Pong Brazil #13, 1982 Editorial Hermanos #5, 1981 Reyauca). No standard non-sticker card turned up before 1990 Impel #74. FirstEverMarvel lists only first appearances per set, though, so Latin American cromo albums such as Dimensão 1978 (Brazil), Fher 1980/81 (Mexico) and Terrabusi 1980 (Argentina, a biscuit premium) could hold an earlier Goblin. Impel’s lower cards (#2, #28-30 Spider-Man and Aunt May) are not known to show him. The stand-in photo is a small watermarked scan of the front from The Toy Box blog; the number is on the back and not visible. A better photo of a real copy is wanted (eBay, COMC and PriceCharting were blocked).",
     "oddball": true,
     "ordinaryInstead": "green-goblin-1990-impel-74"
+  },
+  {
+    "id": "dorothy-gale-1939-gallaher-13",
+    "franchise": "The Wizard of Oz",
+    "character": "Dorothy Gale",
+    "year": 1939,
+    "setInfo": "Gallaher Ltd. ’My Favourite Part’ #13 ’Judy Garland’ (UK tobacco card, 1939)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dorothy-gale-1939-gallaher-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "dorothy-gale-1925-exhibit-w404",
+    "franchise": "The Wizard of Oz",
+    "character": "Dorothy Gale",
+    "year": 1925,
+    "setInfo": "Exhibit Supply Co. (or Mutoscope) ’Scenes from Movies’ arcade card (W404), unnumbered: ’Larry Semon, Dorothy Dwan and Babe Hardy in \"The Wizard of Oz\"’ (USA, ca. 1925)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "No photo of a real copy has turned up yet. The card is known from the Metropolitan Museum’s Burdick collection, whose record has no image.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "W404 is an arcade vending card (3 3/8 x 5 3/8 in), so an oddball under the rules. It is known only from the Met record, which has no image. I could not find a photo of a real copy, so I can’t confirm whether it has a postcard back (some Exhibit cards do, which would rule it out) or how clearly Dorothy appears. Joe ruled the 1939 Gallaher Judy Garland card can stand in for her (12 Dec 2026).",
+    "oddball": true,
+    "ordinaryInstead": "dorothy-gale-1939-gallaher-13"
   }
 ]
