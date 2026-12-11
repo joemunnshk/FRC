@@ -2320,7 +2320,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "A Nagasakiya telephone card for the Super Famicom game Mario & Wario, released in Japan on 27 August 1993, also shows Wario. It carries no date. If it was issued with the game, it may be older than this card, whose month in 1993 is not known.",
+    "note": "A Nagasakiya telephone card for the Super Famicom game Mario & Wario, released in Japan on 27 August 1993, also shows Wario: his giant grinning face looms over Mario and Wanda. The card carries no date. Nagasakiya made similar cards for other Nintendo games, such as Super Mario World, apparently as store promotions, so it was probably issued around the game's release. If so, it may be older than this card, whose month in 1993 is not known.",
     "extraImages": [
       {
         "file": "wario-1994-super-power-club-129.jpg",
@@ -3001,9 +3001,10 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "robotnik.jpg",
-    "note": "Robotnik's sticker number is unresolved. Sellers of this set use two numbering schemes - the base sticker run and the 'Flick It' run - and the same picture turns up under different numbers in each, so 'Sonic Sneakers!' is sold as both #2 and #23. #18 'Beat Robotnik' is the lowest number at which he has been seen; a lower one in either scheme cannot be ruled out. The Trading Card Database gallery lists #2 and #3 as ‘Tails / Sonic / Robotnik’ in its numbering, which would put him far lower; those stickers have not been seen here to confirm it. Foil Prism card #2 in the same packs shows him too, but only his hands, nose and moustache, with his head cut off by the edge.",
+    "note": "The stickers are numbered 1 to 33 on the back; ‘Flick It’ is the flip-book animation printed along the edge, not a second numbering. Stickers #2 and #3 are cut from the Sonic the Hedgehog 2 cover and show Robotnik only as a hand gripping the big 2 and part of his face, the same view as Foil Prism card #2 in the same packs. #18 Beat Robotnik is the first sticker that shows him in full. Sellers sometimes give other numbers, probably by mixing in Topps’s second Sonic set of 1993. #18 is used here, because on #2 and #3 he is too little of the picture to be plainly him.",
     "sticker": true,
-    "cardInstead": "robotnik-1993-topps-prism"
+    "cardInstead": "robotnik-1993-topps-prism",
+    "noteKind": "info"
   },
   {
     "id": "robotnik-1993-topps-prism",
@@ -5604,7 +5605,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "kakashi-2002-bandai-ra.jpg",
-    "note": "Given away by Shueisha, Naruto's publisher, to visitors at Jump Festa 2001, held on 23 and 24 December 2000. The number, No. 14, is printed on the back and is taken from Slab-Z's description; the back has not been seen here. The Bandai Naruto Card Game 忍-11, December 2002, was named here before.",
+    "note": "Given away by Shueisha, Naruto's publisher, to visitors at Jump Festa 2001, held on 23 and 24 December 2000. The back is numbered No. 14 and printed ‘2000 MADE IN JAPAN’. The Bandai Naruto Card Game 忍-11, December 2002, was named here before. Listings also show a Naruto 2001 calendar card with Kakashi said to come from the same Jump Festa; if so it would tie on date.",
     "oddball": true,
     "ordinaryInstead": "kakashi-2002-card-game-11"
   },
@@ -5804,7 +5805,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "sokka-2006-upperdeck-v2.jpg",
-    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167. APR002 Sokka's Mettle is the first card with his name in the title. Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Sokka falling from Appa’s tail. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
+    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167. APR002 Sokka's Mettle is the first card with his name in the title. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Sokka falling from Appa’s tail. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006."
   },
   {
     "mediaRank": null,
@@ -5821,7 +5822,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "appa-2006-upperdeck-v2.jpg",
-    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa. Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Appa. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
+    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Appa. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006."
   },
   {
     "mediaRank": null,
@@ -5838,7 +5839,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "momo-2006-upperdeck-v2.jpg",
-    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. A partial or small picture counts here when it is plainly him. The next card showing him in full is AME117 Sustenance, and his ally card is AME123. Upper Deck’s promo APR001 “Appa’s Wild Ride”, packed with first pressings of the Book 1 Volume 1 DVD (late January 2006), shows Momo clinging to Appa’s saddle. The DVD came out a few weeks before Master of Elements reached shops in February 2006, so APR001 may be the earlier card; which DVD volume carried which promo has not been confirmed from the packaging."
+    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. A partial or small picture counts here when it is plainly him. The next card showing him in full is AME117 Sustenance, and his ally card is AME123. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Momo clinging to Appa’s saddle. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006."
   },
   {
     "mediaRank": null,
@@ -6013,7 +6014,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "zelda-1989-opc-47.jpg",
-    "note": "Sticker #34 has a figure lying on an altar that is meant to be her, too faint to make out. Sticker #110 in the 1989 Diamond album from the USA also shows her, and which of the two sets came first is not known.",
+    "note": "Sticker #34 has a figure lying on an altar that is meant to be her, too faint to make out. Sticker #110 in Diamond Publishing’s Nintendo Sticker Activity Album from the USA also shows her. That album is marked ©1989 Nintendo of America, so it comes from the same year as this set and the year is right either way, but neither can be dated to the month and which came first is not known.",
     "sticker": true,
     "cardInstead": "zelda-1993-merlin-67",
     "extraImages": [
@@ -6042,7 +6043,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "megaman-1992-carddass.jpg",
-    "note": "The 1992 series is Bandai's first Rockman Carddass series: listings title it ロックマン カードダス 1弾 (1992年). Japanese Rockman cards from outside Carddass, such as menko, from before 1992 have not been ruled out.",
+    "note": "The 1992 series is Bandai's first Rockman Carddass series: listings title it ロックマン カードダス 1弾 (1992年). No Rockman card from before 1992 has been found; Lotte’s round Circle Attack cards and the menko seen are later, and count as discs. A Capcom telephone card with the Rockman 3 box art, which cannot be earlier than late 1990, carries no date and has not been placed.",
     "oddball": true,
     "ordinaryInstead": "mega-man-2004-artbox-1"
   },
@@ -6082,7 +6083,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Japanese telephone cards from late 1992 or 1993 showing Tails were not ruled out. Sonic the Hedgehog 2 came out in November 1992."
+    "note": "Japanese telephone cards from late 1992 or 1993 showing Tails were not ruled out. Sonic the Hedgehog 2 came out in November 1992. One undated Sega card, branded SEGASONIC THE HEDGEHOG, shows Tails beside Sonic and may be from that time."
   },
   {
     "mediaRank": null,
@@ -6099,7 +6100,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "dragoon-2001-beyblade-ccg-ra.jpg",
-    "note": "Indexed on base card #001 rather than the SP-002 full-foil printing of the same Beyblade, which sits in the same Ver.1.0 release under a higher, separate SP number. A promo, PR-001 Dragoon Storm, also exists; when it was issued relative to Ver.1.0 has not been established."
+    "note": "Indexed on base card #001 rather than the SP-002 full-foil printing of the same Beyblade, which sits in the same Ver.1.0 release under a higher, separate SP number. A promo, PR-001 Dragoon Storm, came free with the July 2001 issue of Monthly CoroCoro Comic, on sale from 15 June 2001. The card game itself is said to have come out around July 2001, so the promo is probably the earlier card, but the exact release date of Ver.1.0 has not been found."
   },
   {
     "mediaRank": null,
@@ -8742,9 +8743,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "Premium Pack 4 was first available at Jump Festa on 23–24 December 2000 and went on sale on 18 January 2001. Yugipedia marks P4-01 as a reprint: Dark Magician Girl was first printed in the OCG on a Yu-Gi-Oh! Duel Monsters III tournament prize card, Street Duel Legend of Power, released on 27 August 2000. Whether a tournament prize card counts as a licensed issue for this list has not been decided.",
+    "note": "Premium Pack 4 was first available at Jump Festa on 23 and 24 December 2000 and went on sale on 18 January 2001. It is her first card sold in packs. Her first card of all is the tournament prize card G3-11 from Street Duel Legend of Power, July to August 2000, which has its own entry.",
     "priceBasis": "raw",
     "id": "dark-magician-girl-2001",
     "character": "Dark Magician Girl",
@@ -8759,7 +8760,8 @@
     "setInfo": "Konami Premium Pack 4 #P4-01 ブラック・マジシャン・ガール (Japan) — Ultra Rare, PSA 9",
     "rawPriceUsd": "$5.50 – $11.50",
     "rawMedian": "$8",
-    "rawSales": 11
+    "rawSales": 11,
+    "noteKind": "info"
   },
   {
     "franchise": "Yu-Gi-Oh!",
@@ -29922,7 +29924,7 @@
       "pokemon-tcg",
       "cards-only"
     ],
-    "note": "A Suicune promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card. Meiji’s Blue Metallic Get Card of Suicune is dated October 2000 by one source and November 2000 by another. Either date may be before this set, which would make the Meiji card Suicune’s first card. Bandai’s Pokémon Kids card of Suicune came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001.",
+    "note": "A Suicune promo in Premium File 3 came out the same day, 23 November 2000. When a promo and a set card share a release day, the site counts the set card. Meiji’s Blue Metallic Get Card of Suicune, packed with Meiji’s Pokémon chocolate snack, is dated November 2000 in a checklist of Meiji’s cards, and a surviving box has a best-before date of October 2001. If it came out before 23 November it would be Suicune’s first card, though only as a food premium. Meiji’s earlier Gold and Silver Get Cards of 2000 do not include Suicune. Bandai’s Pokémon Kids card of Suicune came later: it first appeared in New Pokémon Kids Series II (Part 4), March 2001.",
     "released": "2000-11-23"
   },
   {
@@ -34714,7 +34716,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Merlin’s Nintendo cards in Europe (#104) and SkyBox’s film cards (#52) are also from 1993 and show Yoshi. Which of the three came first is not known."
+    "note": "Merlin’s Nintendo cards in Europe (#104) and SkyBox’s Super Mario Bros. film cards (#52) are also from 1993 and show Yoshi. The SkyBox cards came out in the summer, to go with the film, which opened in America on 28 May 1993. This set has tips for Yoshi’s Cookie, a 1993 game in America, and the Merlin set has no game later than Super Mario Kart. None of the three has been dated to the month, so which came first is not known."
   },
   {
     "id": "kirby-1993-amurol-3",
@@ -36018,5 +36020,36 @@
       "ordinary-only"
     ],
     "note": "Not every card from PDC001 to PDC032 has been checked, so a lower-numbered Jack card is possible. The game launched in June 2006."
+  },
+  {
+    "id": "dark-magician-girl-2000-g3-11",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Dark Magician Girl",
+    "year": 2000,
+    "setInfo": "Konami Yu-Gi-Oh! OCG tournament prize card #G3-11 ブラック・マジシャン・ガール, Yu-Gi-Oh! Duel Monsters III Official Tournament Street Duel Legend of Power (Japan, 27 August 2000), Secret Rare",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dark-magician-girl-2000-g3-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Yugipedia gives the release date as 27 August 2000, the last day of the tournament run, which began on 25 July 2000. The card was announced with different art and an effect that counted Spellcasters; the printed card counts Dark Magician and Magician of Black Chaos instead. Her first card sold in packs is Premium Pack 4 #P4-01.",
+    "noteKind": "info",
+    "released": "2000-08-27",
+    "oddball": true,
+    "ordinaryInstead": "dark-magician-girl-2001",
+    "extraImages": [
+      {
+        "file": "dark-magician-girl-2000-g3-11-back.jpg",
+        "caption": "The back of the same Secret Rare copy."
+      },
+      {
+        "file": "dark-magician-girl-2000-g3-11-rare.jpg",
+        "caption": "The Rare version, given to players who placed second to seventh."
+      }
+    ]
   }
 ]
