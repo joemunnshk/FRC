@@ -1,10 +1,13 @@
 import {
   cards,
   cardPairs,
+  cardsInTab,
   compareChronologically,
   pokemonList,
+  withPictures,
   type Card,
   type DexEntry,
+  type Tab,
 } from './cards'
 import { getUniverse } from './universes'
 import { franchiseSlug, franchisePages } from './franchises'
@@ -41,6 +44,37 @@ export interface CardContext {
   franchise?: { name: string; slug: string; count: number }
   /** A Pokémon with no photograph shows its official artwork instead. */
   dex?: DexEntry
+  /** Previous and next in each list this card is in, in that list's own
+   *  default order, so a card page follows the list it was opened from. */
+  lists?: Partial<Record<Tab, ListPlace>>
+}
+
+export interface ListPlace {
+  prev?: CardRef
+  next?: CardRef
+  position: number
+  total: number
+}
+
+const TABS: Tab[] = ['rookies', 'universe', 'tcg', 'pokemon']
+
+function listPlaces(card: Card): Partial<Record<Tab, ListPlace>> {
+  const out: Partial<Record<Tab, ListPlace>> = {}
+  for (const tab of TABS) {
+    const all = cardsInTab(tab)
+    // The default view leaves out cards without pictures, unless this is one.
+    let run = card.image ? withPictures(all) : all
+    if (tab !== 'pokemon') run = [...run].sort((a, b) => compareChronologically(a, b))
+    const i = run.findIndex((c) => c.id === card.id)
+    if (i < 0) continue
+    out[tab] = {
+      prev: i > 0 ? ref(run[i - 1]) : undefined,
+      next: i < run.length - 1 ? ref(run[i + 1]) : undefined,
+      position: i + 1,
+      total: run.length,
+    }
+  }
+  return out
 }
 
 export const ref = (c: Card): CardRef => ({ id: c.id, character: c.character, year: c.year, image: c.image ?? null })
@@ -88,6 +122,7 @@ export function cardContext(card: Card): CardContext {
     related: related.map(ref),
     franchise: page ? { name: page.name, slug: franchiseSlug(page.name), count: page.cards.length } : undefined,
     dex,
+    lists: listPlaces(card),
   }
 }
 

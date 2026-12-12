@@ -384,9 +384,15 @@ function SiteSearch({
     if (!query) return
     void navigate({ to: '/', search: { q: query } } as never).then(() =>
       setTimeout(() => {
-        const grid = document.querySelector<HTMLElement>('.card-grid')
-        const pin = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--toolbar-h')) || 0
-        if (grid) window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - pin - 90 })
+        // No Rookies match but another list has some: go to that list.
+        if (!document.querySelector('a.card-tile')) {
+          document.querySelector<HTMLButtonElement>('.empty-state button.reset-filters')?.click()
+        }
+        setTimeout(() => {
+          const bar = document.querySelector<HTMLElement>('.toolbar')
+          const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76
+          if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - top })
+        }, 80)
       }, 60),
     )
   }

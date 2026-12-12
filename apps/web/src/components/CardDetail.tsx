@@ -11,6 +11,7 @@ import {
   EBAY_DISCLOSURE,
   MERCARI_SEARCH,
   dexArt,
+  type Tab,
 } from '../lib/cardBasics'
 import type { CardContext, CardRef } from '../lib/cardContext'
 import type { CardDetail as CardDetailData } from '../lib/cardDetails'
@@ -54,7 +55,19 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
   const display = getCardDisplay(card)
   const universe = getUniverse(card.franchise)
   const navigate = useNavigate()
-  const { prev, next, position, total } = context
+  /* Previous and next follow the list this card was opened from (saved by
+     the list in sessionStorage), read after hydration so the prerendered
+     page and the first client render agree. */
+  const [fromTab, setFromTab] = useState<Tab | null>(null)
+  useEffect(() => {
+    const saved = savedList()
+    if (!saved) return
+    const first = new URL(saved.href, location.origin).pathname.split('/').filter(Boolean)[0]
+    const tab: Record<string, Tab> = { franchise: 'universe', universe: 'universe', tcg: 'tcg', pokemon: 'pokemon', rookies: 'rookies' }
+    setFromTab(first ? (tab[first] ?? null) : 'rookies')
+  }, [])
+  const place = (fromTab && context.lists?.[fromTab]) || context
+  const { prev, next, position, total } = place
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
