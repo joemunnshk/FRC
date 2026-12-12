@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from '@tanstack/react-router'
 import { franchiseTitle, usePageTitle } from '../lib/pageTitle'
 import type { Card } from '../lib/cards'
+import { headSrc } from '../lib/cards'
 
 export const Route = createFileRoute('/franchise/$slug')({
   // Imported inside the loader so the collection stays out of the script
@@ -52,9 +53,12 @@ function FranchisePageView() {
                 <span className="franchise-name">{card.franchise}</span>
                 <span className="tile-year tabular">{card.year}</span>
               </div>
-              <h3 className="tile-name">
-                <span>{card.character}</span>
-              </h3>
+              <h2 className="tile-name">
+                {headSrc(card) && (
+                  <img className="head" src={headSrc(card)!} alt="" aria-hidden="true" width={34} height={34} loading="lazy" decoding="async" />
+                )}
+                <span title={card.character}>{card.character}</span>
+              </h2>
               <div className="tile-set" translate="no">
                 {card.setInfo}
               </div>

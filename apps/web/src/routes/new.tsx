@@ -71,7 +71,7 @@ function NewPage() {
                     {headSrc(card) && (
                       <img className="head" src={headSrc(card)!} alt="" aria-hidden="true" width={28} height={28} loading="lazy" decoding="async" />
                     )}
-                    <span>{card.character}</span>
+                    <span title={card.character}>{card.character}</span>
                   </h2>
                   <div className="tile-set" translate="no">
                     {card.setInfo}

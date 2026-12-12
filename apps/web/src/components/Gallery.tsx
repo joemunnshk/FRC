@@ -450,6 +450,22 @@ export function HomePage() {
     }
   }, [tickTip])
 
+  /* A search typed while scrolled far down shortens the list under you and
+     leaves its results above the screen. Bring the top of the list up under
+     the bars whenever the query changes and the list starts above view. */
+  const prevQuery = useRef(urlQuery)
+  useEffect(() => {
+    if (prevQuery.current === urlQuery) return
+    prevQuery.current = urlQuery
+    const grid = document.querySelector<HTMLElement>('.card-grid:not(.is-hidden)') ?? document.querySelector<HTMLElement>('.empty-state')
+    const bar = toolbarRef.current
+    if (!grid || !bar) return
+    const pinned = bar.getBoundingClientRect().bottom
+    if (grid.getBoundingClientRect().top < pinned) {
+      window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - pinned - 8 })
+    }
+  }, [urlQuery])
+
   // The URL changed from somewhere other than the box itself: back, forward,
   // a pasted link, or Reset all filters.
   useEffect(() => {
@@ -641,18 +657,30 @@ export function HomePage() {
     if (!overlayOpen) return
     const active = document.activeElement
     returnFocus.current = active instanceof HTMLElement && active !== document.body ? active : null
-    const behind = document.querySelectorAll<HTMLElement>('.topbar, .hero, .toolbar, .card-grid, .site-foot, .back-top')
+    const behind = document.querySelectorAll<HTMLElement>('.skip-link, .topbar, .hero, .toolbar, .card-grid, .site-foot, .back-top, .bottombar')
     behind.forEach((el) => el.setAttribute('inert', ''))
     sheetRef.current?.focus({ preventScroll: true })
     return () => {
       behind.forEach((el) => el.removeAttribute('inert'))
-      const id = new URLSearchParams(location.search).get('card')
+      const id = lastOpenId.current
       const tile = returnFocus.current?.closest('a.card-tile') ? returnFocus.current : null
       const target =
         (id && document.querySelector<HTMLElement>(`a.card-tile[href="/cards/${CSS.escape(id)}/"]`)) || tile || returnFocus.current
       target?.focus({ preventScroll: true })
     }
   }, [overlayOpen])
+
+  /* A new card in the open sheet starts at its top, not at the scroll
+     position the last one was left at. */
+  const lastOpenId = useRef<string | undefined>(undefined)
+  useEffect(() => {
+    if (openCardId) {
+      if (lastOpenId.current && lastOpenId.current !== openCardId) {
+        document.querySelector('.overlay-scrim')?.scrollTo({ top: 0 })
+      }
+      lastOpenId.current = openCardId
+    }
+  }, [openCardId])
 
   useEffect(() => {
     if (!openCardId) return
@@ -1572,7 +1600,7 @@ export function HomePage() {
                     set line. See headSrc for why 98 cards have none. */}
                 <h2 className="tile-name">
                   <Head card={card} />
-                  <span>{display.title}</span>
+                  <span title={display.title}>{display.title}</span>
                 </h2>
                 <div className="tile-set" translate="no">
                   {card.setInfo}
