@@ -800,7 +800,11 @@ export function HomePage() {
      and Next from the last Marvel card does not leave Marvel. A card opened
      from outside the list (a shared link, Random) falls back to its own
      list. */
-  const overlayCard = openCard ?? (openCardId ? cards.find((c) => c.id === openCardId) : undefined)
+  /* The full entry only once it is this card's: while the next one loads,
+     the list card stands in. Showing the previous card's full entry under
+     the new id was the flash of the wrong card on Random and Next. */
+  const overlayCard =
+    openCard && openCard.id === openCardId ? openCard : openCardId ? cards.find((c) => c.id === openCardId) : undefined
   const overlayContext = useMemo(() => {
     if (!overlayCard) return null
     const base = cardContext(overlayCard)

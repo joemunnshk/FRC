@@ -7844,3 +7844,36 @@ body {
   clip: rect(0 0 0 0) !important;
   white-space: nowrap !important;
 }
+
+/* Filters on a phone: an old rule from the segmented switch turned the
+   label dark under the pointer, and a tap leaves the pointer there, so the
+   text went black once the panel opened. The label is light in every state. */
+@media (max-width: 640px) {
+  .toolbar .view-toggle .filters-btn,
+  .toolbar .view-toggle .filters-btn:hover,
+  .toolbar .view-toggle.filters-open .filters-btn,
+  .toolbar .view-toggle.filters-open .filters-btn:hover {
+    color: var(--ink);
+  }
+}
+
+/* The list caption is one line on every phone: it scales down a touch on
+   the narrowest screens rather than wrapping. */
+@media (max-width: 640px) {
+  .toolbar .tab-caption {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: clamp(0.68rem, 3.1vw, 0.8rem);
+  }
+}
+
+/* The hero is centred on desktop: story and card sit together in the
+   middle of the page instead of at its two edges. */
+@media (min-width: 861px) {
+  .hero {
+    grid-template-columns: minmax(0, 34rem) minmax(0, 360px);
+    justify-content: center;
+    column-gap: clamp(2.5rem, 5vw, 5rem);
+  }
+}

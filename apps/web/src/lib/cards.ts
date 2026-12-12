@@ -422,10 +422,10 @@ export const TAB_LABELS: Record<Tab, string> = {
  * that it is one card per universe, not one per character.
  */
 export const TAB_BLURBS: Record<Tab, string> = {
-  rookies: 'The first card ever printed for each character, one entry per character.',
-  universe: 'The single earliest card in each franchise. Disney has one, Marvel has one.',
-  tcg: 'The first card of each trading card game, from the game itself rather than its characters.',
-  pokemon: 'The first card for each of the 1,025 Pokémon, in Pokédex order.',
+  rookies: 'The first card ever printed, for every character.',
+  universe: 'The rookie card of each franchise ("Star Wars Rookie Card").',
+  tcg: 'The first card of each trading card game.',
+  pokemon: 'The first card of all 1,025 Pokémon.',
 }
 
 export const TAB_LABELS_SHORT: Record<Tab, string> = {
