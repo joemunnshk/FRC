@@ -18,7 +18,7 @@ hello-kitty-1976-sanrio	none
 call-of-duty-2021-upper-deck	none
 transformers-1985-action-cards	none
 pepe-le-pew-1964-primrose	none
-dora-2002-mattel-uno	none
+dora-2002-mattel-uno	0.30 0.214 0.40 0.286
 avengers-1966-donruss	none
 space-invaders-1978-amada	none
 warcraft-2006-upper-deck	none
@@ -75,7 +75,7 @@ monstersinc-2001-sulley	none
 finalfantasy-1997-cloud	none
 ghostbusters-1988-slimer	none
 scoobydoo-1974-scooby	none
-amongus-2021-crewmate	none
+amongus-2021-crewmate	0.25 0.116 0.475 0.34
 doctorwho-1965-dalek	none
 wallacegromit-1995-wallace	none
 popeye-1933-orbit	none
@@ -140,22 +140,22 @@ toph-2006-upperdeck	0.33 0.12 0.24 0.18
 wednesday-1964-donruss-10	0.14 0.26 0.26 0.19
 xenomorph-1979-topps-57	0.26 0.41 0.48 0.33
 # 12 Dec 2026: no usable face in the photo (too small, too low resolution, sideways, or the character is not clearly shown)
-elmo-1992-idolmaker-46	none
+elmo-1992-idolmaker-46	0.25 0.19 0.275 0.196 270
 frodo-1977-spi-war-of-the-ring	none
 gandalf-1977-spi-war-of-the-ring	none
 momo-2006-upperdeck	none
-totoro-no-card	none
+totoro-no-card	0.30 0.40 0.30 0.214
 crash-bandicoot-1997-sce-parappa-telephone-card	none
 dbz-ccg-2000-saiyan-saga	none
-fonzie-1976-topps-happy-days-1	none
-pluto-1935-gum-inc-1	none
+fonzie-1976-topps-happy-days-1	0.60 0.196 0.25 0.179 270
+pluto-1935-gum-inc-1	0.30 0.26 0.225 0.16 270
 sokka-2006-upperdeck	none
 spawn-1992-wizard-promo-1	none
 stormtrooper-1977-topps-9	none
 the-doctor-1964-cadet-1	none
-tigger-1971-anglo-20	none
-voldemort-2002-adventures-at-hogwarts-29	none
-wicket-1983-topps-rotj-71	none
+tigger-1971-anglo-20	0.325 0.56 0.30 0.214 180
+voldemort-2002-adventures-at-hogwarts-29	0.60 0.60 0.20 0.143 270
+wicket-1983-topps-rotj-71	0.125 0.40 0.1375 0.098
 amy-rose-1996-sega-phone-card	0.117 0.258 0.282 0.201
 astro-boy-1980-amada-mini-card	0.221 0.133 0.362 0.258
 battle-bus-2022-secret-lair	0.066 0.116 0.681 0.487

@@ -32,6 +32,11 @@
       "link": "Tell us what you think"
     },
     {
+      "id": "cameos",
+      "term": "Hide cameos",
+      "body": "Swaps each cameo for the first card the character is the subject of. A cameo is a card where the character is there but is not what the card is about: small or in the background, cut off, seen from behind, one face in a group, or shown only as a logo, a silhouette or a toy. Where no such card has been found yet, the cameo stays."
+    },
+    {
       "id": "tcg",
       "term": "Pokémon TCG only",
       "body": "Shows each Pokémon’s first card from the Pokémon Trading Card Game, the one people play. Without it you see the first card of any kind. For 182 of the 1,025 that is not a game card, but a card or sticker from another maker such as Bandai."
@@ -47,6 +52,10 @@
     {
       "term": "Oddball",
       "body": "A licensed card that is not a standard trading card. Here that means menko, telephone cards, Carddass, playing cards and family card games, giveaways, and cards cut out of a magazine. They count as rookie cards, but many collectors prefer a standard one, so you can hide them. Where to draw the line is a judgement, and we’re open to feedback."
+    },
+    {
+      "term": "Cameo",
+      "body": "A card that shows the character without being about them: small or in the background, cut off, seen from behind, one face in a group, or shown only as a logo, a silhouette or a toy. It still counts as their rookie card if it is the first. The Hide cameos box swaps it for the first card they are the subject of."
     },
     {
       "term": "Silhouette",

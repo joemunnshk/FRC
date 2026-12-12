@@ -20,7 +20,7 @@ import { getUniverse } from './universes'
  *
  * 'ordinary-only' does the same for menko and telephone cards.
  */
-export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg' | 'cards-only' | 'ordinary-only'
+export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg' | 'cards-only' | 'ordinary-only' | 'starring-only'
 
 /** A reference backing up the claims in a card's entry. */
 export interface Source {
@@ -133,6 +133,14 @@ export interface Card {
   oddball?: true
   /** On one of those: the id of the character's first ordinary card, if it has one. */
   ordinaryInstead?: string
+  /**
+   * The character is on the card but is not its subject: small or in the
+   * background, cut off, seen from behind, one face in a group, or shown only
+   * as a logo, a silhouette or merchandise. "Hide cameos" swaps it.
+   */
+  cameo?: true
+  /** On a cameo: the id of the first card the character is the subject of. */
+  starringInstead?: string
   franchise: string
   character: string
   year: number

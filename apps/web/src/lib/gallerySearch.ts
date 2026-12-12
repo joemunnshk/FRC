@@ -82,6 +82,8 @@ export type GallerySearch = {
   cards?: true
   /** Every list: true swaps each menko or telephone card for an ordinary one. */
   odd?: true
+  /** Every list: true swaps each cameo for the first card the character stars on. */
+  cameo?: true
   /** Every list: true also shows entries with no photograph, hidden by default. */
   nopics?: true
 }
@@ -114,6 +116,7 @@ export function withoutDefaults(s: GallerySearch): GallerySearch {
   if (s.tcg) out.tcg = true
   if (s.cards) out.cards = true
   if (s.odd) out.odd = true
+  if (s.cameo) out.cameo = true
   if (s.nopics) out.nopics = true
   if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
   if (s.view && s.view !== 'gallery') out.view = s.view
@@ -138,6 +141,7 @@ export const gallerySearch = (search: Record<string, unknown>): GallerySearch =>
     tcg: isOn(search.tcg),
     cards: isOn(search.cards),
     odd: isOn(search.odd),
+    cameo: isOn(search.cameo),
     nopics: isOn(search.nopics),
     sort: oneOf(search.sort, SORT_KEYS),
     view: oneOf(search.view, VIEWS),

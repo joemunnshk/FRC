@@ -275,6 +275,12 @@ cards.forEach((c) => {
     else if (!to || to.oddball || to.sticker) add('A. ordinaryInstead leads nowhere, or to an oddball or sticker', c.id)
     else if (c.image && !to.image) add('A. oddball whose ordinary card has no photograph', `${c.id} — ${to.id}`)
   }
+  // Cameos and their "Hide cameos" stand-in: the first card the character is the subject of.
+  if (c.cameo) {
+    const to = cards.find((x) => x.id === c.starringInstead)
+    if (!c.starringInstead) add('F. cameo still waiting for a card they are the subject of', c.id)
+    else if (!to || to.cameo) add('A. starringInstead leads nowhere, or to another cameo', c.id)
+  }
   if (c.categories.includes('ordinary-only') && !cards.some((x) => x.ordinaryInstead === c.id)) {
     add('A. ordinary card no oddball points to', c.id)
   }

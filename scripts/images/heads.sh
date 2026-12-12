@@ -14,6 +14,10 @@
 #
 #   mickey-mouse-1935-gum-inc   none
 #   spock-1967-leaf             0.12 0.31 0.24 0.17
+#   pluto-1935-gum-inc-1        0.10 0.05 0.30 0.21 90
+#
+# An optional fifth number turns the crop clockwise by that many degrees,
+# for a landscape card stored upright whose figures lie on their side.
 #
 # A rectangle is fractions of the 800x1120 card file, x y w h, the same
 # convention as crops.tsv. "none" means no headshot is shown, and the site
@@ -69,8 +73,9 @@ while IFS=$'\t' read -r id image; do
     # Hand-measured: crop the rectangle, then let headshot round it off by
     # treating the crop as the whole frame. Its face detector re-runs on a
     # picture that is now only the face, which is harmless.
-    # shellcheck disable=SC2086
-    "$HERE/croprect" "$CARDS/$image" "$TMP/$id.jpg" $rule >/dev/null 2>&1
+    read -r rx ry rw rh rot <<< "$rule"
+    "$HERE/croprect" "$CARDS/$image" "$TMP/$id.jpg" "$rx" "$ry" "$rw" "$rh" >/dev/null 2>&1
+    [ -n "${rot:-}" ] && sips -r "$rot" "$TMP/$id.jpg" >/dev/null 2>&1
     src="$TMP/$id.jpg"
     manual=$((manual + 1))
   else

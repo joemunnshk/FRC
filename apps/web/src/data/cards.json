@@ -436,7 +436,8 @@
         "caption": "The back: “Walt Disney and ‘Mickey Mouse’”, number 24 of the third series of 50, issued by the Imperial Tobacco Co. In the same PSA holder, cert 63640845."
       }
     ],
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true
   },
   {
     "id": "winnie-the-pooh-1965-card-library",
@@ -736,7 +737,7 @@
     "franchise": "Spider-Man",
     "character": "Spider-Man",
     "year": 1966,
-    "setInfo": "Donruss Marvel Super Heroes #34 (of 66)",
+    "setInfo": "Donruss Marvel Super Heroes #34 ‘Next time I'll fly the kite!’ (66 cards), shared with the Human Torch",
     "rawPriceUsd": "$500 – $1,500",
     "rawMedian": "$2,500",
     "rawSales": 25,
@@ -1125,7 +1126,8 @@
       "media",
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "cameo": true
   },
   {
     "id": "dora-2002-mattel-uno",
@@ -3209,7 +3211,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "et-1982-topps-audit.jpg",
-    "note": ""
+    "note": "",
+    "cameo": true
   },
   {
     "noCardReason": "",
@@ -3420,7 +3423,8 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
     },
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true
   },
   {
     "id": "wile-e-coyote-1964-primrose",
@@ -3951,7 +3955,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "ordinary-only",
+      "starring-only"
     ],
     "note": ""
   },
@@ -3970,7 +3975,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "ordinary-only",
+      "starring-only"
     ],
     "note": ""
   },
@@ -5331,12 +5337,13 @@
     "franchise": "The Lion King",
     "character": "Mufasa",
     "year": 1994,
-    "setInfo": "SkyBox The Lion King Series 1 #1 ‘A Tale of Courage, Adventure and Humor’",
+    "setInfo": "SkyBox The Lion King Series 1 #1 ‘A tale of courage, adventure and humor’ (poster card)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "lion-king-1994-skybox-v2.jpg",
     "note": "Card #1 uses the film’s poster painting, with Mufasa’s face in the clouds above Pride Rock. His first card from a film still is #4, ‘The Ceremony Is About to Begin’.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true
   },
   {
     "mediaRank": null,
@@ -5441,7 +5448,8 @@
     "priceBasis": "none",
     "image": "timon-1994-skybox-audit.jpg",
     "note": "#38 is his first card. #37 'Buzzards fly overhead' shows Simba alone in the desert, and the poster card #1 does not show him.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true
   },
   {
     "mediaRank": null,
@@ -5649,7 +5657,9 @@
     "image": "kakashi-2002-bandai-ra.jpg",
     "note": "Given away by Shueisha, Naruto's publisher, to visitors at Jump Festa 2001, held on 23 and 24 December 2000. The back is numbered No. 14 and printed ‘2000 MADE IN JAPAN’. The Bandai Naruto Card Game 忍-11, December 2002, was named here before. Listings also show a Naruto 2001 calendar card with Kakashi said to come from the same Jump Festa; if so it would tie on date.",
     "oddball": true,
-    "ordinaryInstead": "kakashi-2002-card-game-11"
+    "ordinaryInstead": "kakashi-2002-card-game-11",
+    "cameo": true,
+    "starringInstead": "kakashi-2002-card-game-11"
   },
   {
     "mediaRank": null,
@@ -5737,7 +5747,8 @@
     "priceBasis": "none",
     "image": "aang-2006-upperdeck-v2.jpg",
     "note": "No card numbered below AME005 shows Aang: AME001 and AME002 show Commander Zhao, AME003 and AME004 show Zuko. His own ally card is AME119 and his first chamber card AME176.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true
   },
   {
     "mediaRank": null,
@@ -5847,7 +5858,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "sokka-2006-upperdeck-v2.jpg",
-    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167. APR002 Sokka's Mettle is the first card with his name in the title. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Sokka falling from Appa’s tail. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006."
+    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167. APR002 Sokka's Mettle is the first card with his name in the title. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Sokka falling from Appa’s tail. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006.",
+    "cameo": true
   },
   {
     "mediaRank": null,
@@ -5881,7 +5893,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "momo-2006-upperdeck-v2.jpg",
-    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. A partial or small picture counts here when it is plainly him. The next card showing him in full is AME117 Sustenance, and his ally card is AME123. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Momo clinging to Appa’s saddle. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006."
+    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. A partial or small picture counts here when it is plainly him. The next card showing him in full is AME117 Sustenance, and his ally card is AME123. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Momo clinging to Appa’s saddle. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006.",
+    "cameo": true
   },
   {
     "mediaRank": null,
@@ -6236,7 +6249,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "leonardo-1989-topps-audit.jpg",
-    "note": ""
+    "note": "",
+    "cameo": true
   },
   {
     "mediaRank": null,
@@ -6254,7 +6268,8 @@
     "priceBasis": "none",
     "image": "raphael-1989-topps-base.jpg",
     "note": "Sticker #1 in the same set is also Raphael. When a card and a sticker share the lowest number, the card counts.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true
   },
   {
     "mediaRank": null,
@@ -6271,7 +6286,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "michelangelo-1989-topps-audit.jpg",
-    "note": ""
+    "note": "",
+    "cameo": true
   },
   {
     "mediaRank": null,
@@ -6288,7 +6304,8 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "donatello-1989-topps-audit.jpg",
-    "note": ""
+    "note": "",
+    "cameo": true
   },
   {
     "mediaRank": null,
@@ -6627,7 +6644,7 @@
     "franchise": "Monsters, Inc.",
     "character": "Sulley",
     "year": 2001,
-    "setInfo": "2001 Topps Monsters, Inc. promo #P1 (Mike Wazowski & Sulley)",
+    "setInfo": "Topps Monsters, Inc. promo #P1 (Mike Wazowski & Sulley, landscape) (USA, 2001)",
     "rawPriceUsd": "$5 – $15",
     "rawMedian": "$9",
     "rawMedianFromRange": true,
@@ -7093,7 +7110,7 @@
     "franchise": "Doctor Who",
     "character": "Dalek",
     "year": 1964,
-    "setInfo": "Cadet Sweets ‘Dr Who and the Daleks’, 50 sweet-cigarette cards, #1 (UK, 1964), the Doctor watching Daleks battle Voords on Marinus",
+    "setInfo": "Cadet Sweets ‘Doctor Who and the Daleks’ sweet-cigarette cards #1 (UK, 1964, 50 cards), the Doctor watching Daleks battle Voords on Marinus",
     "rawPriceUsd": "$7 – $35",
     "rawMedian": "$16",
     "rawMedianFromRange": true,
@@ -8088,7 +8105,8 @@
     "priceBasis": "none",
     "image": "animal-1978-hai-ra.jpg",
     "note": "#9 is a group card: Animal is in the back row of the cast photograph under the show logo. His first card of his own is #22 'Animal'. Cards #1 to #8 were checked and do not show him.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true
   },
   {
     "id": "scooter-1978-hai",
@@ -8106,7 +8124,8 @@
     "priceBasis": "none",
     "image": "scooter-1978-hai-ra.jpg",
     "note": "#9 is a group card: Scooter is in the middle of the cast photograph, behind Kermit. The first card to name him is #34 'Scooter + J. P. Grosse'. Cards #1 to #8 were checked and do not show him.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true
   },
   {
     "id": "swedish-chef-1978-hai",
@@ -9206,7 +9225,9 @@
       }
     ],
     "oddball": true,
-    "ordinaryInstead": "agumon-1999-starter-1"
+    "ordinaryInstead": "agumon-1999-starter-1",
+    "cameo": true,
+    "starringInstead": "agumon-1999-starter-1"
   },
   {
     "id": "digimon-1998-carddass-no00",
@@ -34937,7 +34958,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "ordinary-only",
+      "starring-only"
     ],
     "note": ""
   },
@@ -35027,7 +35049,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "ordinary-only",
+      "starring-only"
     ],
     "note": "The set was sold in shops as a starter box and booster packs, and from 100-yen machines, all from the same day.",
     "noteKind": "info",
@@ -35315,7 +35338,9 @@
     "note": "A promotional card given out before the set, so it is an oddball. The first standard card is in the 2001 Dart set.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "donkey-2001-dart"
+    "ordinaryInstead": "donkey-2001-dart",
+    "cameo": true,
+    "starringInstead": "donkey-2001-dart"
   },
   {
     "id": "princess-fiona-2001-dart-promo-p1",
@@ -35335,7 +35360,9 @@
     "note": "A promotional card given out before the set, so it is an oddball. The first standard card is in the 2001 Dart set.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "princess-fiona-2001-dart"
+    "ordinaryInstead": "princess-fiona-2001-dart",
+    "cameo": true,
+    "starringInstead": "princess-fiona-2001-dart"
   },
   {
     "id": "albus-dumbledore-2000-mystery-at-hogwarts",
@@ -35604,7 +35631,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "ordinary-only",
+      "starring-only"
     ],
     "note": "Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
     "noteKind": "info"
@@ -35627,7 +35655,9 @@
     "note": "Sanji is small on this card but plainly him, and a small picture counts here. The card is dated 1999 and names the event.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "sanji-2000-grand-box-c80"
+    "ordinaryInstead": "sanji-2000-grand-box-c80",
+    "cameo": true,
+    "starringInstead": "sanji-2000-grand-box-c80"
   },
   {
     "id": "chopper-2001-grand-box-5-c467",
@@ -36155,7 +36185,8 @@
         "file": "jack-skellington-1993-skybox-1-back.jpg",
         "caption": "The back of #1, ‘A Tale of a Well-Meaning Skeleton’s Dream’."
       }
-    ]
+    ],
+    "cameo": true
   },
   {
     "id": "thanos-1987-comic-images-colossal-conflicts-79",
@@ -36196,7 +36227,7 @@
     "franchise": "Family Guy",
     "character": "Peter Griffin",
     "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ’Griffin Family’ (rectangular frame), general distribution (USA, early 2005, before the April 2005 set)",
+    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "peter-griffin-2005-inkworks-p1-front.jpg",
@@ -36208,7 +36239,8 @@
     ],
     "note": "Nothing earlier than this set was found for Family Guy, but a Fox promotional card from 1999 to 2002 has not been ruled out. The exact date P1 went out is not known, only that it came before the April 2005 set. The stand-in has no photograph yet, and the title card #1 should be checked in case it shows Peter and so becomes the stand-in.",
     "oddball": true,
-    "ordinaryInstead": "peter-griffin-2005-inkworks-1"
+    "ordinaryInstead": "peter-griffin-2005-inkworks-1",
+    "cameo": true
   },
   {
     "id": "deadpool-1991-comic-images-x-force-60",
@@ -36393,14 +36425,15 @@
       "rookies"
     ],
     "note": "Topps Now cards were sold on Topps’s website for a week and printed to order; like Topps On-Demand, they are counted as standard cards here. The picture is Topps’s own product image, as no photograph of a loose #11 has been found.",
-    "released": "2019-11-25"
+    "released": "2019-11-25",
+    "cameo": true
   },
   {
     "id": "peter-griffin-2005-inkworks-1",
     "franchise": "Family Guy",
     "character": "Peter Griffin",
     "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One #1, title card (USA, 2005, 72-card base set)",
+    "setInfo": "Inkworks Family Guy Season One #1, title card (USA, April 2005, 72-card base set)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "peter-griffin-2005-inkworks-1.jpg",
@@ -37086,7 +37119,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Cards #2 to #8 and #10 to #23 were checked by eye and show no stormtrooper (#1 is Luke in borrowed stormtrooper armour, which does not count as the character). The first card with stormtroopers in its title is #24. No Star Wars card earlier than Topps Series 1 is known; the site’s Luke and Vader entries use the same set."
+    "note": "Cards #2 to #8 and #10 to #23 were checked by eye and show no stormtrooper (#1 is Luke in borrowed stormtrooper armour, which does not count as the character). The first card with stormtroopers in its title is #24. No Star Wars card earlier than Topps Series 1 is known; the site’s Luke and Vader entries use the same set.",
+    "cameo": true
   },
   {
     "id": "pluto-1935-gum-inc-1",
@@ -37110,7 +37144,7 @@
     "franchise": "Doctor Who",
     "character": "The Doctor",
     "year": 1964,
-    "setInfo": "Cadet Sweets ’Doctor Who and the Daleks’ sweet-cigarette cards #1 (UK, 1964, 50 cards)",
+    "setInfo": "Cadet Sweets ‘Doctor Who and the Daleks’ sweet-cigarette cards #1 (UK, 1964, 50 cards), the Doctor watching Daleks battle Voords on Marinus",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "the-doctor-1964-cadet-1.jpg",
@@ -37120,7 +37154,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "IMPORTANT for the existing Dalek entry: card #1 of this same set already shows Daleks (several, plainly drawn) and its back names them, so the site’s Dalek entry at #42 ’Dr. Who Orders...’ looks wrong by the lowest-number rule; #1 should probably replace it (same photo can serve). Year as for the Dalek entry: 1964 by most guides, PSA labels the set 1965. Sweet-cigarette cards are treated as standard cards here, as with the Dalek entry. A Goodies reissue of the same cards exists and is later."
+    "note": "IMPORTANT for the existing Dalek entry: card #1 of this same set already shows Daleks (several, plainly drawn) and its back names them, so the site’s Dalek entry at #42 ’Dr. Who Orders...’ looks wrong by the lowest-number rule; #1 should probably replace it (same photo can serve). Year as for the Dalek entry: 1964 by most guides, PSA labels the set 1965. Sweet-cigarette cards are treated as standard cards here, as with the Dalek entry. A Goodies reissue of the same cards exists and is later.",
+    "cameo": true
   },
   {
     "id": "sub-zero-1994-classic-6",
@@ -37265,7 +37300,7 @@
     "franchise": "Family Guy",
     "character": "Stewie Griffin",
     "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ’Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "peter-griffin-2005-inkworks-p1-front.jpg",
@@ -37277,7 +37312,8 @@
     ],
     "note": "Same cards and evidence as the site’s Peter Griffin entries: nothing earlier was found for Family Guy, though a 1999-2002 Fox promotional card is not ruled out. Promo is an oddball, so the base #1 title card (Stewie bottom right) is the stand-in. Both photos are the project’s existing photos of real copies (peter-griffin-2005-inkworks-p1.jpg and -1.jpg), reused here.",
     "oddball": true,
-    "ordinaryInstead": "stewie-griffin-2005-inkworks-1"
+    "ordinaryInstead": "stewie-griffin-2005-inkworks-1",
+    "cameo": true
   },
   {
     "id": "picard-1991-impel-star-trek-25th-6",

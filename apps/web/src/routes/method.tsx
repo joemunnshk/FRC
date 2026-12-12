@@ -77,7 +77,7 @@ function MethodPage() {
       <h2 id="filters">What the filters do</h2>
       <p>
         The tickboxes are above each list. On a phone, tap Filters, then Options. A list only shows
-        the ones it needs. Tap the (i) beside a box for the same explanation. The sticker and oddball boxes swap a card, they do not remove the character. If no
+        the ones it needs. Tap the (i) beside a box for the same explanation. The sticker, oddball and cameo boxes swap a card, they do not remove the character. If no
         replacement has been found, the original card stays.
       </p>
       <Definitions items={RULES.filters} />

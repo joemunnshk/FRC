@@ -160,7 +160,8 @@ function firstPerUniverse(pool: Card[]): Card[] {
 const isStandIn = (c: Card) =>
   c.categories.includes('pokemon-tcg') ||
   c.categories.includes('cards-only') ||
-  c.categories.includes('ordinary-only')
+  c.categories.includes('ordinary-only') ||
+  c.categories.includes('starring-only')
 
 export const universeFirsts: Card[] = firstPerUniverse(cards.filter((c) => !isStandIn(c)))
 
@@ -173,10 +174,11 @@ export const universeFirsts: Card[] = firstPerUniverse(cards.filter((c) => !isSt
 export interface Hidden {
   stickers?: boolean
   oddballs?: boolean
+  cameos?: boolean
 }
 
 const isHidden = (c: Card, hide: Hidden): boolean =>
-  (!!hide.stickers && !!c.sticker) || (!!hide.oddballs && !!c.oddball)
+  (!!hide.stickers && !!c.sticker) || (!!hide.oddballs && !!c.oddball) || (!!hide.cameos && !!c.cameo)
 
 /**
  * The same character's first card of a kind the reader does want. A sticker
@@ -186,7 +188,14 @@ const isHidden = (c: Card, hide: Hidden): boolean =>
 function standInFor(card: Card, hide: Hidden): Card | undefined {
   let at: Card | undefined = card
   for (let step = 0; at && isHidden(at, hide) && step < 4; step++) {
-    const next: string | undefined = at.sticker && hide.stickers ? at.cardInstead : at.ordinaryInstead
+    const next: string | undefined =
+      at.sticker && hide.stickers
+        ? at.cardInstead
+        : at.oddball && hide.oddballs
+          ? at.ordinaryInstead
+          : at.cameo && hide.cameos
+            ? at.starringInstead
+            : undefined
     at = cards.find((x) => x.id === next)
   }
   return at && !isHidden(at, hide) ? at : undefined
@@ -196,7 +205,7 @@ const firstsByHidden = new Map<string, Card[]>()
 
 /** The franchise list with kinds hidden: the earliest card of the rest. */
 function universeFirstsWithout(hide: Hidden): Card[] {
-  const key = `${!!hide.stickers}/${!!hide.oddballs}`
+  const key = `${!!hide.stickers}/${!!hide.oddballs}/${!!hide.cameos}`
   const held = firstsByHidden.get(key)
   if (held) return held
   const list = firstPerUniverse([
@@ -211,9 +220,9 @@ const UNIVERSE_FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
 /** The cards a tab shows. Only `universe` is computed rather than tagged. */
 export function cardsInTab(tab: Tab, hide: Hidden = {}): Card[] {
   if (tab === 'universe') {
-    return hide.stickers || hide.oddballs ? universeFirstsWithout(hide) : universeFirsts
+    return hide.stickers || hide.oddballs || hide.cameos ? universeFirstsWithout(hide) : universeFirsts
   }
-  if (tab === 'pokemon') return hide.stickers || hide.oddballs ? pokemonListWithout(hide) : pokemonList
+  if (tab === 'pokemon') return hide.stickers || hide.oddballs || hide.cameos ? pokemonListWithout(hide) : pokemonList
   return swapHidden(
     cards.filter((c) => c.categories.includes(tab)),
     hide,
@@ -245,7 +254,7 @@ export function withPictures(list: Card[], hide: Hidden = {}): Card[] {
     /* An oddball with no photograph gives way the same way a sticker does.
        It used to just drop out, so Dorothy (1925 arcade card, no photo yet)
        was in the list only with "Hide oddballs" ticked (Joe, 12 Dec 2026). */
-    const next = c.sticker ? c.cardInstead : c.oddball ? c.ordinaryInstead : undefined
+    const next = c.sticker ? c.cardInstead : c.oddball ? c.ordinaryInstead : c.cameo ? c.starringInstead : undefined
     const instead = next ? cards.find((x) => x.id === next) : undefined
     if (instead && isHidden(instead, hide)) return [standInFor(instead, hide) ?? instead]
     return instead && hasPicture(instead) && !list.includes(instead)
@@ -431,6 +440,7 @@ export const CATEGORY_LABELS: Record<Category, string> = {
   'pokemon-tcg': 'Pokémon TCG',
   'cards-only': 'First non-sticker',
   'ordinary-only': 'First ordinary card',
+  'starring-only': 'First card they are the subject of',
   media: 'Top Grossing Media Franchises',
   tcg: 'Trading Card Games',
   rookies: 'Rookies',
@@ -445,6 +455,7 @@ export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
   'pokemon-tcg': 'Pokémon TCG',
   'cards-only': 'First non-sticker',
   'ordinary-only': 'First ordinary card',
+  'starring-only': 'First card they are the subject of',
   media: 'Media',
   tcg: 'Card Games',
   rookies: 'Rookies',
@@ -639,7 +650,7 @@ const pokemonByHidden = new Map<string, Card[]>()
 
 /** The Pokémon list with kinds hidden. Every Pokémon keeps its place. */
 function pokemonListWithout(hide: Hidden): Card[] {
-  const key = `${!!hide.stickers}/${!!hide.oddballs}`
+  const key = `${!!hide.stickers}/${!!hide.oddballs}/${!!hide.cameos}`
   const held = pokemonByHidden.get(key)
   if (held) return held
   const list = pokemonList.map((entry) => {
@@ -669,6 +680,12 @@ export function cardPairs(card: Card): { label: string; card: Card }[] {
   }
   if (card.oddball) {
     add('First ordinary trading card', cards.find((c) => c.id === card.ordinaryInstead))
+  }
+  if (card.cameo) {
+    add('First card they are the subject of', cards.find((c) => c.id === card.starringInstead))
+  }
+  if (card.categories.includes('starring-only')) {
+    add('Earlier, a cameo', cards.find((c) => c.starringInstead === card.id))
   }
   if (card.categories.includes('ordinary-only')) {
     const odd = cards.find((c) => c.ordinaryInstead === card.id)

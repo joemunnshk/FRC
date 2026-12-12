@@ -178,7 +178,10 @@ function PeekPanel({
     <button type="button" className="peek-edge" onClick={onClose} aria-label="Close summary">
       <span aria-hidden="true">→</span>
     </button>
-    <aside className="peek" aria-label={`${card.character}, summary`}>
+    {/* The blur is set here as well as in the stylesheet: the CSS build
+        rewrites backdrop-filter to the -webkit- spelling only, which Chrome
+        ignores, so on Chrome the glass had no frost at all. */}
+    <aside className="peek" style={{ backdropFilter: 'blur(40px)' }} aria-label={`${card.character}, summary`}>
       <header className="peek-bar">
         {first && <span className="peek-badge">Franchise first</span>}
       </header>
@@ -670,9 +673,11 @@ export function HomePage() {
   const cardsOnly = params.cards === true
   /* "Hide menko and phone cards" (Joe, 9 Dec 2026). */
   const noOddballs = params.odd === true
+  /* "Hide cameos" (Joe, 12 Dec 2026). */
+  const noCameos = params.cameo === true
   const hide = useMemo(
-    () => ({ stickers: cardsOnly, oddballs: noOddballs }),
-    [cardsOnly, noOddballs],
+    () => ({ stickers: cardsOnly, oddballs: noOddballs, cameos: noCameos }),
+    [cardsOnly, noOddballs, noCameos],
   )
   /* Entries with no photograph are hidden until a reader asks for them
      (Joe, 9 Dec 2026). Their pages and search-engine listings are unchanged. */
@@ -1044,6 +1049,7 @@ export function HomePage() {
   /* A list with no stickers in it has no use for the box that hides them. */
   const hasStickers = useMemo(() => cardsInTab(tab).some((c) => c.sticker), [tab])
   const hasOddballs = useMemo(() => cardsInTab(tab).some((c) => c.oddball), [tab])
+  const hasCameos = useMemo(() => cardsInTab(tab).some((c) => c.cameo), [tab])
 
   /**
    * How many cards sit behind each filter. These are three constants over a
@@ -1086,9 +1092,9 @@ export function HomePage() {
       : 'All'
 
   /** Whether anything inside the collapsed drawer is actually doing work. */
-  const ticksChanged = tcgOnly || cardsOnly || noOddballs || !picturesOnly
+  const ticksChanged = tcgOnly || cardsOnly || noOddballs || noCameos || !picturesOnly
   const filtersChanged =
-    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || !picturesOnly || sort !== DEFAULT_SORT[tab]
+    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || noCameos || !picturesOnly || sort !== DEFAULT_SORT[tab]
 
   const matches = useCallback(
     (card: Card) => {
@@ -1195,7 +1201,7 @@ export function HomePage() {
   function goTo(nextTab: Tab, nextView: View, keep?: GallerySearch) {
     navigate({
       to: listPath(nextTab, nextView),
-      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, odd: params.odd, nopics: params.nopics, ...keep }),
+      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, odd: params.odd, cameo: params.cameo, nopics: params.nopics, ...keep }),
       resetScroll: false,
     } as unknown as NavArgs)
   }
@@ -1567,6 +1573,18 @@ export function HomePage() {
                     onChange={(e) => update({ odd: e.target.checked ? true : undefined })}
                   />
                   <span>Hide oddballs</span>
+                </label>
+              </TickRow>
+            )}
+            {hasCameos && (
+              <TickRow id="cameos" open={tickTip === 'cameos'} onToggle={setTickTip}>
+                <label className="control tick">
+                  <input
+                    type="checkbox"
+                    checked={noCameos}
+                    onChange={(e) => update({ cameo: e.target.checked ? true : undefined })}
+                  />
+                  <span>Hide cameos</span>
                 </label>
               </TickRow>
             )}
