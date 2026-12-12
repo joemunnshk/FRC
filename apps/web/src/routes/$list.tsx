@@ -1,4 +1,5 @@
-import { createFileRoute, lazyRouteComponent } from '@tanstack/react-router'
+import { createFileRoute } from '@tanstack/react-router'
+import { HomePage } from '../components/Gallery'
 import { gallerySearch } from '../lib/gallerySearch'
 
 /**
@@ -18,8 +19,11 @@ import { gallerySearch } from '../lib/gallerySearch'
  */
 export const Route = createFileRoute('/$list')({
   validateSearch: gallerySearch,
-  /* Loaded lazily, like every other page's component. A static import of
-     ./index put the whole gallery, and the collection with it, into the
-     script every page loads, card pages included. */
-  component: lazyRouteComponent(() => import('../components/Gallery'), 'HomePage'),
+  /* The router's code-splitting moves a route's component, and what it
+     imports, into the route's own chunk. That only works for a component
+     defined outside a route file: importing it from ./index, as this did,
+     dragged that whole route file (and the collection) into the script
+     every page loads. A lazyRouteComponent() wrapper instead broke the
+     build-time render, which cannot wait for a second lazy layer. */
+  component: HomePage,
 })

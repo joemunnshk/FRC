@@ -73,6 +73,12 @@ export function Hero() {
   const root = useRef<HTMLElement>(null)
   const imgs = useRef<(HTMLImageElement | null)[]>([])
   const pending = useRef(0)
+  /* Which photographs have been asked for. All six are stacked in one frame,
+     so loading="lazy" never held any back: the front page fetched six 800px
+     photographs (about 1.1MB) to show one. Now it fetches the one on show and
+     the next in line, and each change asks for the one after (UI review,
+     12 Dec 2026). */
+  const [wanted, setWanted] = useState<Set<number>>(() => new Set([0, 1]))
   const atRef = useRef(0)
   atRef.current = at
 
@@ -89,14 +95,20 @@ export function Hero() {
   const show = useCallback(async (i: number) => {
     const token = ++pending.current
     const img = imgs.current[i]
-    if (img && !img.complete) img.loading = 'eager'
-    if (img) {
+    // Decoded off to the side, so the frame's copy is ready the moment its
+    // src is set: the browser serves it from cache.
+    const src = img?.dataset.src
+    if (src) {
+      const probe = new Image()
+      probe.src = src
       await Promise.race([
-        img.decode().catch(() => undefined),
+        probe.decode().catch(() => undefined),
         new Promise((r) => window.setTimeout(r, DECODE_CAP_MS)),
       ])
     }
-    if (token === pending.current) setAt(i)
+    if (token !== pending.current) return
+    setWanted((w) => (w.has(i) && w.has((i + 1) % imgs.current.length) ? w : new Set([...w, i, (i + 1) % imgs.current.length])))
+    setAt(i)
   }, [])
 
   useEffect(() => {
@@ -146,7 +158,8 @@ export function Hero() {
               imgs.current[i] = el
             }}
             className={i === at ? 'is-on' : undefined}
-            src={`${base}cards/${s.card.image}`}
+            src={wanted.has(i) ? `${base}cards/${s.card.image}` : undefined}
+            data-src={`${base}cards/${s.card.image}`}
             onError={retryImage}
             alt=""
             width={800}

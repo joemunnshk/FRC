@@ -64,7 +64,14 @@ const { render, cardPagePayload, franchisePages } = await import(pathToFileURL(j
  * error of any kind.
  */
 async function page(url, head) {
-  const html = await render(`${BASE}${url}`.replace(/\/{2,}/g, '/'))
+  /* The router serves every page at its trailing-slash address and
+     redirects the bare one. A redirect renders as an empty string, so
+     /cards/x (no slash) shipped 1,898 card pages with nothing in them for a
+     day before anyone looked (12 Dec 2026). Always ask for the slash form. */
+  const path = url.split('?')[0]
+  const slashed = path.endsWith('/') ? url : url.replace(path, path + '/')
+  const html = await render(`${BASE}${slashed}`.replace(/\/{2,}/g, '/'))
+  if (html.length < 2000) throw new Error(`prerender: ${url} rendered almost nothing (${html.length} chars)`)
   // Every head here brings its own <title>. The shell's placeholder title,
   // which sits under the marker, came along as well, so every page had two
   // and a crawler could take the generic one.
