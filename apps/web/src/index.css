@@ -3630,6 +3630,10 @@ html.has-peek .to-top {
    that belongs on the entry where the grade can be named. */
 .price-none {
   color: var(--ink-faint);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0;
 }
 
 /* The eggs page */
@@ -7256,5 +7260,122 @@ body {
   .detail-layout .no-card-art {
     aspect-ratio: auto;
     min-height: 8rem;
+  }
+}
+
+/* Review round 3, 12 Dec. */
+.tab-caption {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .toolbar .tab-caption {
+    order: 0;
+    flex: 1 1 100%;
+    display: block;
+    margin: 0.55rem 0 0;
+    font: 400 0.8rem/1.45 var(--sans);
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink-faint);
+  }
+}
+
+/* Phone: the Include switches sit open inside the Filters panel, one tap
+   deep instead of two, rather than in a dropdown that opened off screen. */
+@media (max-width: 640px) {
+  .toolbar .ticks-wrap {
+    flex: 1 1 100%;
+    order: 5;
+  }
+
+  .toolbar .ticks-toggle {
+    display: none;
+  }
+
+  .toolbar .ticks,
+  .toolbar .ticks.is-open {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0.2rem 0.9rem 0.3rem;
+    border-radius: 12px;
+    box-shadow: none;
+  }
+
+  .toolbar .ticks .control.tick {
+    min-height: 2.6rem;
+  }
+}
+
+/* Desktop card page: the photograph stays in view while the facts beside it
+   scroll, rather than leaving the left column empty for a screen. Not in
+   the big view, which scrolls inside its own sheet. */
+@media (min-width: 721px) {
+  .detail-layout > :first-child {
+    position: sticky;
+    top: calc(var(--header-h) + 1.5rem);
+  }
+
+  .overlay-sheet .detail-layout > :first-child {
+    top: 1.5rem;
+  }
+}
+
+/* The set line names the card. It is an identifier, so it reads in the
+   body face, not the capitals-only mono. */
+.detail-info .meta {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+/* Franchise names and their counts on one baseline. */
+.franchise-list a {
+  align-items: baseline;
+}
+
+@media (max-width: 640px) {
+  /* The set detail that tells two cards apart was cut on most tiles. */
+  .card-tile .tile-set {
+    font-size: 0.75rem;
+    -webkit-line-clamp: 3;
+  }
+
+  /* Tap targets of at least 44px. */
+  .mast-burger,
+  .mast-search-btn {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .back-link {
+    display: inline-block;
+    padding: 0.8rem 0;
+  }
+
+  .photo-step {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .site-foot .foot-col a {
+    padding: 0.55rem 0;
+  }
+
+  .franchise-list li {
+    padding: 0;
+  }
+
+  .franchise-list a {
+    padding: 0.75rem 0;
+  }
+}
+
+@media (max-width: 640px) {
+  /* The "/" key hint is a desktop thing; its padding cut the placeholder. */
+  .toolbar .search-input {
+    padding-right: 0.85rem;
   }
 }

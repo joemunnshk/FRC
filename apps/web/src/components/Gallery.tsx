@@ -123,7 +123,7 @@ function DexTile({
           {d.region} · {d.types.join(' / ')}
         </div>
         <div className="tile-value">
-          <span className="price-none">—</span>
+          <span className="price-none">No recorded sales</span>
         </div>
       </div>
     </button>
@@ -295,10 +295,10 @@ function stripBase(pathname: string): string {
  * Pokemon list, so each one offers names that are actually in it.
  */
 const SEARCH_EXAMPLES: Record<Tab, string> = {
-  rookies: 'Mario, Scooby-Doo, SpongeBob…',
-  universe: 'Disney, Star Wars, Marvel…',
-  tcg: 'Magic, Yu-Gi-Oh!, One Piece…',
-  pokemon: 'Pikachu, Charizard, Mewtwo…',
+  rookies: 'Mario, Popeye…',
+  universe: 'Disney, Marvel…',
+  tcg: 'Magic, Yu-Gi-Oh!…',
+  pokemon: 'Pikachu, Mewtwo…',
 }
 
 
@@ -879,6 +879,7 @@ export function HomePage() {
                  focus, and the same element is the button's accessible
                  description. */
               aria-describedby={`tab-blurb-${c}`}
+              aria-label={`${TAB_LABELS[c]}, ${tabCounts[c]}`}
               className={`tab${tab === c ? ' active' : ''}`}
               onClick={(e) => {
                 /* A touch screen has no hover, so there the "i" is its own
@@ -977,6 +978,10 @@ export function HomePage() {
         </div>
         </div>
         </div>
+
+        {/* Phones hide the (i) on each tab, so the list on screen says what
+            it is in one line under them. */}
+        <p className="tab-caption">{TAB_BLURBS[tab]}</p>
 
         <div id="list-controls" className={`controls${showFilters ? '' : ' is-collapsed'}`}>
           {/* Universe and Sort carry visible mono labels; search carried only
@@ -1455,7 +1460,7 @@ export function HomePage() {
                       {listPrice(card)}
                     </>
                   ) : (
-                    <span className="price-none">—</span>
+                    <span className="price-none">No recorded sales</span>
                   )}
                 </div>
               </div>

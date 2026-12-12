@@ -41,7 +41,8 @@ console.log(`card-data: ${all.length} files; stats ${JSON.stringify(stats)}`)
   const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8'))
   const added = JSON.parse(readFileSync(join(root, 'src/data/added.json'), 'utf8'))
   const shown = cards
-    .filter((c) => (c.categories || []).some((k) => k === 'rookies' || k === 'pokemon'))
+    // The same cards the New page lists: characters with a photograph.
+    .filter((c) => !c.virtual && c.image && (c.categories || []).some((k) => k === 'rookies' || k === 'pokemon'))
     .map((c) => added[c.id])
     .filter(Boolean)
   const latest = shown.reduce((a, b) => (b > a ? b : a), '')

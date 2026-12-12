@@ -439,7 +439,19 @@ function HeaderSearch() {
         aria-label={open ? 'Close search' : 'Search'}
         aria-expanded={open}
         aria-controls="mast-search"
-        onClick={() => setOpen((o) => !o)}
+        onClick={() => {
+          /* On a list page the list already has a search box. Opening a
+             second one put two on the first screen, so the button goes to
+             the list's own box instead. */
+          const own = document.querySelector<HTMLInputElement>('.toolbar .search-input')
+          if (!open && own) {
+            const top = own.getBoundingClientRect().top + window.scrollY - 140
+            window.scrollTo({ top: Math.max(0, top) })
+            own.focus({ preventScroll: true })
+            return
+          }
+          setOpen((o) => !o)
+        }}
       >
         <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
           <circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" strokeWidth="1.6" />

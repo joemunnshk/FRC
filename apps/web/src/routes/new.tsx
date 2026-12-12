@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { cards, hasPicture, type Card } from '../lib/cards'
+import { cards, hasPicture, headSrc, type Card } from '../lib/cards'
 import added from '../data/added.json'
 import { NEW_TITLE, usePageTitle } from '../lib/pageTitle'
 
@@ -54,7 +54,7 @@ function NewPage() {
       {groups.map((g, gi) => (
         <section key={g.day} className="new-day">
           <h2 className="new-date">
-            {fmt(g.day)} <span className="new-count">{g.items.length}</span>
+            {fmt(g.day)} <span className="new-count">{g.items.length} {g.items.length === 1 ? 'card' : 'cards'}</span>
           </h2>
           <div className="card-grid">
             {g.items.map((card, i) => (
@@ -67,9 +67,12 @@ function NewPage() {
                     <span className="franchise-name">{card.franchise}</span>
                     <span className="tile-year tabular">{card.year}</span>
                   </div>
-                  <h3 className="tile-name">
+                  <h2 className="tile-name">
+                    {headSrc(card) && (
+                      <img className="head" src={headSrc(card)!} alt="" aria-hidden="true" width={28} height={28} loading="lazy" decoding="async" />
+                    )}
                     <span>{card.character}</span>
-                  </h3>
+                  </h2>
                   <div className="tile-set" translate="no">
                     {card.setInfo}
                   </div>
