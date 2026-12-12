@@ -60,90 +60,6 @@ function RootLayout() {
 
      Without JavaScript the logo simply sits large and centred and scrolls
      away with the header, which is a perfectly good page too. */
-  const headRef = useRef<HTMLElement>(null)
-  const logoRef = useRef<HTMLAnchorElement>(null)
-  const descRef = useRef<HTMLParagraphElement>(null)
-  useEffect(() => {
-    const head = headRef.current
-    const logo = logoRef.current
-    const desc = descRef.current
-    if (!head || !logo || !desc) return
-
-    /* Where the browser can, the movement is a CSS scroll-driven animation:
-       it runs on the compositor, in the same frame as the scroll itself. The
-       JavaScript version below paints in a requestAnimationFrame after the
-       scroll event, and on a phone, where scrolling happens off the main
-       thread, that put the logo a frame behind the page on every frame,
-       which read as a stutter. JavaScript now only measures, and hands the
-       numbers to the stylesheet as custom properties. The rAF painter stays
-       for browsers without scroll-driven animations. */
-    const driven = typeof CSS !== 'undefined' && CSS.supports('animation-timeline: scroll()')
-    head.classList.toggle('is-driven', driven)
-    const link = head.querySelector<HTMLElement>('.mast-bar .rule-link')
-
-    let geometry = { travel: 1, dx: 0, dy: 0, k: 1 }
-    const measure = () => {
-      const styles = getComputedStyle(head)
-      const expanded = head.offsetHeight
-      const compact = Number.parseFloat(styles.getPropertyValue('--hc')) || 60
-      const target = Number.parseFloat(styles.getPropertyValue('--logo-compact')) || 30
-      const inner = head.querySelector<HTMLElement>('.mast-inner')!
-      // The logo's laid-out box: large and centred. Transforms do not move
-      // offsets, so this is stable however far the page has scrolled.
-      const k = target / logo.offsetHeight
-      geometry = {
-        travel: Math.max(1, expanded - compact),
-        k,
-        // Both offsets are inside .mast-inner, which is the logo's offset
-        // parent. Adding the inner box's own offset as well put the logo 40px
-        // right of the toolbar's first pill on a wide screen.
-        dx: Number.parseFloat(getComputedStyle(inner).paddingLeft) - logo.offsetLeft,
-        dy: expanded - compact + (compact - logo.offsetHeight * k) / 2 - logo.offsetTop,
-      }
-      head.style.setProperty('--travel', String(geometry.travel))
-      head.style.setProperty('--mx', geometry.dx.toFixed(2))
-      head.style.setProperty('--my', geometry.dy.toFixed(2))
-      head.style.setProperty('--mk', geometry.k.toFixed(4))
-      if (!driven) paint()
-    }
-
-    let queued = false
-    const paint = () => {
-      queued = false
-      const p = Math.min(1, Math.max(0, window.scrollY / geometry.travel))
-      const { dx, dy, k } = geometry
-      logo.style.transform = `translate(${dx * p}px, ${dy * p}px) scale(${1 - (1 - k) * p})`
-      // The definition is for the top of the page. It is gone by the time the
-      // logo is a third of the way to the bar, so the two never overlap.
-      const fade = Math.max(0, 1 - p * 2.6)
-      desc.style.opacity = String(fade)
-      desc.style.transform = `translateY(${-10 * p}px)`
-      desc.style.visibility = fade === 0 ? 'hidden' : ''
-      // On a phone the bar is too narrow for the arriving logo and the link
-      // side by side, so the link gives way as the logo comes in, at the same
-      // rate. It is in the footer of every page as well.
-      if (link) {
-        const narrow = window.innerWidth <= 640
-        const lf = narrow ? Math.max(0, 1 - p * 1.7) : 1
-        link.style.opacity = String(lf)
-        link.style.visibility = lf === 0 ? 'hidden' : ''
-      }
-    }
-    const onScroll = () => {
-      if (driven || queued) return
-      queued = true
-      requestAnimationFrame(paint)
-    }
-
-    measure()
-    const observer = new ResizeObserver(measure)
-    observer.observe(head)
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => {
-      observer.disconnect()
-      window.removeEventListener('scroll', onScroll)
-    }
-  }, [])
 
   return (
     <>
@@ -155,28 +71,22 @@ function RootLayout() {
       <a href="#main" className="skip-link">
         Skip to content
       </a>
-      <header className="site-header" ref={headRef}>
-        <div className="mast-inner">
-          {/* One lockup, large and centred at the top of the page, carried
-              into the bar's left end as the page scrolls. See the effect
-              above. */}
-          <Link to="/" className="mast-logo" ref={logoRef}>
-            <LogoMark className="mast-mark" />
-            <span className="mast-wordmark">Fictional Rookie Cards</span>
+      {/* One floating bar on every page: the logo, a search box that is
+          always there, and the links. On a list page the box searches that
+          list as you type; anywhere else Enter takes the search to Rookies.
+          (Joe, 12 Dec 2026, layout 4C.) */}
+      <header className="topbar">
+        <div className="topbar-inner">
+          <Link to="/" className="topbar-logo" aria-label="Fictional Rookie Cards, home">
+            <LogoMark className="topbar-mark" />
+            <span className="topbar-wordmark">Fictional Rookie Cards</span>
           </Link>
-          <p className="mast-desc" ref={descRef}>
-            The database of every fictional character's rookie card.
-          </p>
-          {/* The bar: the strip of the header that stays on screen. */}
-          <div className="mast-bar">
+          <SiteSearch />
+          <nav className="topbar-links" aria-label="Site">
             <Link to="/method/" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
-              <span className="rule-long">Definition of a rookie card →</span>
-              <span className="rule-short">Definition →</span>
+              Definition →
             </Link>
-            <HeaderSearch />
             <Link to="/new/" className="rule-link new-link" activeProps={{ 'aria-current': 'page' }}>
-              {/* The latest day's additions, so a returning reader sees there
-                  is something new without opening the page. */}
               New <span className="new-count-badge">{SITE_STATS.latestCount}</span>
             </Link>
             {SUBMISSIONS_OPEN && (
@@ -186,12 +96,11 @@ function RootLayout() {
                 className="fix-link"
                 activeProps={{ 'aria-current': 'page' }}
               >
-                <span className="fix-long">Send correction/suggestion</span>
-                <span className="fix-short">Suggest edit</span>
+                Send correction
               </Link>
             )}
-            <MastMenu cardId={cardId} />
-          </div>
+          </nav>
+          <MastMenu cardId={cardId} />
         </div>
       </header>
       {/* The gallery, the toolbar, the h1 and all 320 card pages used to sit
@@ -335,23 +244,12 @@ function MastMenu({ cardId }: { cardId?: string }) {
     }
   }, [open])
   const close = () => setOpen(false)
-  const navigate = useNavigate()
   /* Once the page is scrolled the toolbar is far above, and the compact bar
      has no room for a search box. This takes you to the list's own search,
      going to the home page first on a page that has none. */
   const search = () => {
     close()
-    const focus = () => {
-      const input = document.querySelector<HTMLInputElement>('.toolbar .search-input')
-      if (!input) return false
-      const top = input.getBoundingClientRect().top + window.scrollY - 140
-      window.scrollTo({ top: Math.max(0, top) })
-      input.focus({ preventScroll: true })
-      return true
-    }
-    if (!focus()) {
-      void navigate({ to: '/' }).then(() => setTimeout(focus, 50))
-    }
+    document.querySelector<HTMLInputElement>('#site-search-input')?.focus()
   }
   return (
     <div className="mast-menu-wrap" ref={box}>
@@ -405,81 +303,117 @@ function MastMenu({ cardId }: { cardId?: string }) {
   )
 }
 
-function HeaderSearch() {
-  const [open, setOpen] = useState(false)
-  const [q, setQ] = useState('')
-  const input = useRef<HTMLInputElement>(null)
+function SiteSearch() {
   const navigate = useNavigate()
   const path = useRouterState({ select: (state) => state.location.pathname })
+  const urlQ = useRouterState({
+    select: (state) => {
+      const q = (state.location.search as Record<string, unknown>).q
+      return typeof q === 'string' ? q.slice(0, 100) : ''
+    },
+  })
+  const onList = LIST_PATH.test(path)
+  const [q, setQ] = useState(onList ? urlQ : '')
+  const input = useRef<HTMLInputElement>(null)
 
+  // Back, forward, a pasted link or Reset all filters changed the query.
   useEffect(() => {
-    if (open) input.current?.focus()
-  }, [open])
+    setQ(onList ? urlQ : '')
+  }, [urlQ, onList])
+
+  // On a list, the list filters as you type.
+  useEffect(() => {
+    if (!onList || q === urlQ) return
+    const timer = setTimeout(() => {
+      navigate({
+        to: path,
+        search: (prev: Record<string, unknown>) => ({ ...prev, q: q.trim() ? q.slice(0, 100) : undefined, card: undefined }),
+        replace: true,
+        resetScroll: false,
+      } as never)
+    }, 200)
+    return () => clearTimeout(timer)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [q])
+
+  // "/" jumps to the box, the way it does in every database UI.
+  useEffect(() => {
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return
+      const el = document.activeElement
+      if (el instanceof HTMLInputElement || el instanceof HTMLSelectElement || el instanceof HTMLTextAreaElement) return
+      if (el instanceof HTMLElement && el.isContentEditable) return
+      e.preventDefault()
+      input.current?.focus()
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [])
 
   function submit(e: React.FormEvent) {
     e.preventDefault()
     const query = q.trim().slice(0, 100)
+    if (onList) {
+      // Bring the results up under the bar.
+      const grid = document.querySelector<HTMLElement>('.card-grid')
+      const pin = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--toolbar-h')) || 0
+      if (grid && grid.getBoundingClientRect().top > window.innerHeight * 0.6) {
+        window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - pin - 90 })
+      }
+      input.current?.blur()
+      return
+    }
     if (!query) return
-    const onList = LIST_PATH.test(path)
-    navigate({
-      to: onList ? path : '/',
-      search: (prev: Record<string, unknown>) => (onList ? { ...prev, q: query, card: undefined } : { q: query }),
-    } as never)
-    setOpen(false)
-    setQ('')
-    // Bring the results up: the gallery's search box, with the grid under it.
-    setTimeout(() => document.querySelector('.search-control')?.scrollIntoView({ block: 'center' }), 400)
+    void navigate({ to: '/', search: { q: query } } as never).then(() =>
+      setTimeout(() => {
+        const grid = document.querySelector<HTMLElement>('.card-grid')
+        const pin = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--toolbar-h')) || 0
+        if (grid) window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - pin - 90 })
+      }, 60),
+    )
   }
 
   return (
-    <>
-      <button
-        type="button"
-        className={`mast-search-btn${open ? ' on' : ''}`}
-        aria-label={open ? 'Close search' : 'Search'}
-        aria-expanded={open}
-        aria-controls="mast-search"
-        onClick={() => {
-          /* On a list page the list already has a search box. Opening a
-             second one put two on the first screen, so the button goes to
-             the list's own box instead. */
-          const own = document.querySelector<HTMLInputElement>('.toolbar .search-input')
-          if (!open && own) {
-            const top = own.getBoundingClientRect().top + window.scrollY - 140
-            window.scrollTo({ top: Math.max(0, top) })
-            own.focus({ preventScroll: true })
-            return
-          }
-          setOpen((o) => !o)
-        }}
-      >
-        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
-          <circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" strokeWidth="1.6" />
-          <path d="M10.6 10.6 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-        </svg>
-      </button>
-      {open && (
-        <form id="mast-search" className="mast-search" role="search" onSubmit={submit}>
-          <label className="sr-only" htmlFor="mast-search-input">
-            Search the collection
-          </label>
-          <input
-            id="mast-search-input"
-            ref={input}
-            type="search"
-            enterKeyHint="search"
-            autoComplete="off"
-            placeholder="A character, franchise or set…"
-            value={q}
-            maxLength={100}
-            onChange={(e) => setQ(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === 'Escape') setOpen(false)
-            }}
-          />
-          <button type="submit">Search</button>
-        </form>
+    <form className="topbar-search" role="search" onSubmit={submit}>
+      <label className="sr-only" htmlFor="site-search-input">
+        Search the collection
+      </label>
+      <svg className="topbar-search-icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" strokeWidth="1.6" />
+        <path d="M10.6 10.6 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+      </svg>
+      <input
+        id="site-search-input"
+        ref={input}
+        type="search"
+        enterKeyHint="search"
+        autoComplete="off"
+        autoCorrect="off"
+        spellCheck={false}
+        placeholder="Search characters, franchises, sets"
+        value={q}
+        maxLength={100}
+        onChange={(e) => setQ(e.target.value)}
+      />
+      {q ? (
+        <button
+          type="button"
+          className="topbar-search-clear"
+          aria-label="Clear search"
+          onClick={() => {
+            setQ('')
+            input.current?.focus()
+          }}
+        >
+          <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true">
+            <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+          </svg>
+        </button>
+      ) : (
+        <kbd className="topbar-search-hint" aria-hidden="true">
+          /
+        </kbd>
       )}
-    </>
+    </form>
   )
 }

@@ -303,6 +303,25 @@ const SEARCH_EXAMPLES: Record<Tab, string> = {
 }
 
 
+/** The panel heading's count noun and order, in words. */
+const GRID_NOUN: Record<string, string> = {
+  rookies: 'characters',
+  universe: 'franchises',
+  tcg: 'games',
+  pokemon: 'Pokémon',
+}
+const SORT_NAME: Record<string, string> = {
+  dex: 'Pokédex order',
+  revenue: 'by franchise revenue',
+  oldest: 'oldest first',
+  newest: 'newest first',
+  name: 'A to Z',
+  'price-high': 'highest price first',
+  'price-low': 'lowest price first',
+  'pop-high': 'most graded first',
+  'pop-low': 'fewest graded first',
+}
+
 export function HomePage() {
   /* Not Route.useSearch(): this component is the page for four routes now
      (/, /$list, /$list/checklist and the legacy query-string form), and a
@@ -458,21 +477,7 @@ export function HomePage() {
   }, [search, urlQuery])
 
   // "/" jumps to the search box, the way it does in every database UI.
-  useEffect(() => {
-    function onKeyDown(e: KeyboardEvent) {
-      if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return
-      const el = document.activeElement
-      if (el instanceof HTMLInputElement || el instanceof HTMLSelectElement || el instanceof HTMLTextAreaElement) return
-      // A single-character shortcut must not fire while the user is typing.
-      // The three element checks above miss contenteditable, which is the
-      // remaining way to be typing without being in a form control.
-      if (el instanceof HTMLElement && el.isContentEditable) return
-      e.preventDefault()
-      searchRef.current?.focus()
-    }
-    window.addEventListener('keydown', onKeyDown)
-    return () => window.removeEventListener('keydown', onKeyDown)
-  }, [])
+  // "/" focuses the search box in the top bar (routes/__root.tsx).
 
   /* The checklist's column headers are sticky at the top of the viewport,
      which on a desktop is behind the sticky toolbar: scroll two rows and
@@ -649,7 +654,7 @@ export function HomePage() {
     if (!overlayOpen) return
     const active = document.activeElement
     returnFocus.current = active instanceof HTMLElement && active !== document.body ? active : null
-    const behind = document.querySelectorAll<HTMLElement>('.site-header, .hero, .toolbar, .card-grid, .site-foot, .back-top')
+    const behind = document.querySelectorAll<HTMLElement>('.topbar, .hero, .toolbar, .card-grid, .site-foot, .back-top')
     behind.forEach((el) => el.setAttribute('inert', ''))
     sheetRef.current?.focus({ preventScroll: true })
     return () => {
@@ -1404,6 +1409,16 @@ export function HomePage() {
           filtered.length === 0 ? 'card-grid is-hidden' : 'card-grid'
         }
       >
+        {/* The list sits in one framed panel with its own heading row:
+            what this is, how many, in what order. */}
+        <div className="grid-head">
+          <h2>{TAB_LABELS[tab]}</h2>
+          <span>
+            {universe !== 'All' && !isPokemon ? `${universe}, ` : ''}
+            {filtered.length.toLocaleString('en-GB')} {GRID_NOUN[tab]}
+            {SORT_NAME[sort] ? `, ${SORT_NAME[sort]}` : ''}
+          </span>
+        </div>
         {filtered.map((card) => {
           if (card.virtual) {
             return (
