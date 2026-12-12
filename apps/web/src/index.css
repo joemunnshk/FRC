@@ -6028,3 +6028,22 @@ html.has-peek body {
     color: var(--bg-page);
   }
 }
+
+/* How many cards the latest day added, beside the header's New link. */
+.new-count-badge {
+  display: inline-block;
+  margin-left: 0.3rem;
+  padding: 0.05rem 0.35rem;
+  border-radius: 999px;
+  background: var(--accent, #e8b84b);
+  color: var(--bg-page);
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+}
+.rule-link[aria-current='page'] .new-count-badge {
+  background: var(--ink-faint);
+}
+.new-link {
+  white-space: nowrap;
+}

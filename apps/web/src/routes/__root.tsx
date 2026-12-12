@@ -5,6 +5,7 @@ import { ViewCounter } from '../components/ViewCounter'
 import { cards, EBAY_DISCLOSURE } from '../lib/cards'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LEGAL_READY } from '../lib/legal'
+import ADDED_LATEST from '../data/added-latest.json'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createRootRoute({
@@ -179,7 +180,9 @@ function RootLayout() {
               Definition of a rookie card →
             </Link>
             <Link to="/new/" className="rule-link new-link" activeProps={{ 'aria-current': 'page' }}>
-              New
+              {/* The latest day's additions, so a returning reader sees there
+                  is something new without opening the page. */}
+              New <span className="new-count-badge">{ADDED_LATEST.count}</span>
             </Link>
             {SUBMISSIONS_OPEN && (
               <Link
