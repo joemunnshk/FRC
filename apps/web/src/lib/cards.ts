@@ -233,15 +233,20 @@ function swapHidden(list: Card[], hide: Hidden): Card[] {
 export const hasPicture = (card: Card): boolean => !card.virtual && !!card.image
 
 /**
- * "Hide cards without pictures": a sticker with no photograph gives way to the
- * same character's first non-sticker card if that one has been photographed,
+ * "Hide cards without pictures": a sticker or oddball with no photograph gives
+ * way to the same character's next card of the other kind if that one has
+ * been photographed,
  * so the character stays in the list. A card swapped in by one of the other
  * boxes stays too, photographed or not, for the same reason.
  */
 export function withPictures(list: Card[], hide: Hidden = {}): Card[] {
   return list.flatMap((c) => {
     if (hasPicture(c) || (isStandIn(c) && !c.dex)) return [c]
-    const instead = c.sticker ? cards.find((x) => x.id === c.cardInstead) : undefined
+    /* An oddball with no photograph gives way the same way a sticker does.
+       It used to just drop out, so Dorothy (1925 arcade card, no photo yet)
+       was in the list only with "Hide oddballs" ticked (Joe, 12 Dec 2026). */
+    const next = c.sticker ? c.cardInstead : c.oddball ? c.ordinaryInstead : undefined
+    const instead = next ? cards.find((x) => x.id === next) : undefined
     if (instead && isHidden(instead, hide)) return [standInFor(instead, hide) ?? instead]
     return instead && hasPicture(instead) && !list.includes(instead)
       ? [c.dex ? { ...instead, dex: c.dex } : instead]
