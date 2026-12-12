@@ -73,9 +73,10 @@
     "file": "Iron_Man_(circa_2018).png"
   },
   "harry-potter-2001-wotc": {
-    "source": "wikipedia",
-    "article": "Harry Potter (character)",
-    "file": "Daniel_Radcliffe_as_Harry_Potter.jpg"
+    "source": "fandom",
+    "wiki": "harrypotter",
+    "article": "Harry Potter",
+    "file": "https://static.wikia.nocookie.net/harrypotter/images/c/ce/Harry_Potter_DHF1.jpg"
   },
   "hello-kitty-1976-sanrio": {
     "source": "wikipedia",
@@ -201,9 +202,10 @@
     "source": "card"
   },
   "dragon-ball-1988-carddass": {
-    "source": "wikipedia",
+    "source": "fandom",
+    "wiki": "dragonball",
     "article": "Goku",
-    "file": "GokumangaToriyama.png"
+    "file": "https://static.wikia.nocookie.net/dragonball/images/b/ba/Goku_anime_profile.png"
   },
   "street-fighter-1992-carddass": {
     "source": "supplied",
@@ -266,9 +268,10 @@
     "file": "Cyclops_(Scott_Summers_circa_2019).png"
   },
   "superman-1940-gum-inc": {
-    "source": "wikipedia",
-    "article": "Superman",
-    "file": "Supermanflying.png"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Superman (Clark Kent)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/0/08/Summer_of_Superman_Special_Vol_1_1_Textless.jpg"
   },
   "dceu-1940-superman-12": {
     "source": "wikipedia",
@@ -411,9 +414,10 @@
     "file": "Hulk_(circa_2019).png"
   },
   "thor-1966-donruss": {
-    "source": "wikipedia",
-    "article": "Thor",
-    "file": "A_painting_by_Max_Friedrich_Koch_-_Donar-Thor.jpg"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Thor Odinson (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/f/f2/Immortal_Thor_Vol_1_4_D%C3%A1vila_Variant_Textless.jpg"
   },
   "robin-1966-topps": {
     "source": "wikipedia",
@@ -426,9 +430,10 @@
     "file": "Batman_Three_Jokers.jpg"
   },
   "catwoman-1966-topps": {
-    "source": "wikipedia",
-    "article": "Catwoman",
-    "file": "Catwoman_Infobox.jpg"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Catwoman (Selina Kyle)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/d/d1/Catwoman_Vol_5_85_Textless.jpg"
   },
   "riddler-1966-topps": {
     "source": "wikipedia",
@@ -521,9 +526,10 @@
     "file": "RoboCop_(Peter_Weller).png"
   },
   "rocky-1979-topps": {
-    "source": "wikipedia",
+    "source": "fandom",
+    "wiki": "rocky",
     "article": "Rocky Balboa",
-    "file": "Rocky_vs._Thunderlips_(cropped_to_Rocky).jpg"
+    "file": "https://static.wikia.nocookie.net/rocky/images/2/2a/Sylvester-Stallone-Rocky-II-Color-8x10-Photo.webp"
   },
   "road-runner-1990-comic-ball": {
     "source": "wikipedia",
@@ -641,9 +647,10 @@
     "file": "Thing_(Marvel_Comics).png"
   },
   "doctor-doom-1975-topps": {
-    "source": "wikipedia",
-    "article": "Doctor Doom",
-    "file": "Doctor_Doom_(circa_2019).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Victor von Doom (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Victor_von_Doom_%28Earth-616%29_from_Captain_America_Vol_14_16_001.jpg"
   },
   "human-torch-1967-phila": {
     "source": "wikipedia",
@@ -651,9 +658,10 @@
     "file": "Human_Torch_(Johnny_Storm).png"
   },
   "hawkeye-1975-topps": {
-    "source": "wikipedia",
-    "article": "Hawkeye (Clint Barton)",
-    "file": "Hawkeye_(circa_2022).webp"
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Hawkeye",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5b/Hawkeye_Infobox.jpg"
   },
   "godzilla-1950s-menko": {
     "source": "wikipedia",
@@ -661,14 +669,16 @@
     "file": "Godzilla_(1954)_(cropped).jpg"
   },
   "falcon-1975-topps": {
-    "source": "wikipedia",
-    "article": "Falcon (comics)",
-    "file": "Falcon_(Samuel_Thomas_\"Sam\"_Wilson).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Samuel Wilson (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/4/44/Captain_America_Vol_13_6_Black_History_Month_Variant_Textless.jpg"
   },
   "mr-fantastic-1967-phila": {
-    "source": "wikipedia",
-    "article": "Mister Fantastic",
-    "file": "Mister_Fantastic.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Reed Richards (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/b5/Fantastic_Four_Vol_6_24_Mister_Fantastic_Timeless_Variant.jpg"
   },
   "sailor-moon-1992-carddass": {
     "source": "wikipedia",
@@ -735,9 +745,10 @@
     "file": "Kuririn.png"
   },
   "bulma-1988-carddass": {
-    "source": "wikipedia",
+    "source": "fandom",
+    "wiki": "dragonball",
     "article": "Bulma",
-    "file": "BulmaToriyama.png"
+    "file": "https://static.wikia.nocookie.net/dragonball/images/a/a6/Bulma_anime_profile.png"
   },
   "roshi-1988-carddass": {
     "source": "wikipedia",
@@ -765,19 +776,22 @@
     "file": "SakuraKishimoto.jpg"
   },
   "doctor-strange-1967-phila": {
-    "source": "wikipedia",
-    "article": "Doctor Strange",
-    "file": "Doctor_Strange_Vol_4_2_Ross_Variant_Textless.jpg"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Stephen Strange (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/c/c9/Doctor_Strange_Vol_8_1_Magic_Connecting_Variant_Textless.jpg"
   },
   "loki-1966-donruss": {
-    "source": "wikipedia",
-    "article": "Loki",
-    "file": "Processed_SAM_loki.jpg"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Loki Laufeyson (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/a/a2/Loki_Laufeyson_%28Earth-616%29_from_Thor_Vol_3_12_0001.jpg"
   },
   "punisher-1976-topps": {
-    "source": "wikipedia",
-    "article": "Punisher",
-    "file": "Punisher_(circa_2026).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Francis Castle (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e0/Punisher_Vol_15_1_Virgin_Variant.jpg"
   },
   "magneto-1984-leaf": {
     "source": "wikipedia",
@@ -785,14 +799,16 @@
     "file": "Magneto_(Marvel_Comics_character).jpg"
   },
   "storm-1984-leaf": {
-    "source": "wikipedia",
-    "article": "Storm (Marvel Comics)",
-    "file": "Storm_(Ororo_Munroe).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Ororo Munroe (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Storm_Vol_5_1_Lee_Virgin_Variant.jpg"
   },
   "silver-surfer-1987-ci": {
-    "source": "wikipedia",
-    "article": "Silver Surfer",
-    "file": "Silver_Surfer.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Norrin Radd (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/8c/Silver_Surfer_The_Best_Defense_Vol_1_1_Skan_Variant_Textless.jpg"
   },
   "professor-x-1987-ci": {
     "source": "wikipedia",
@@ -800,9 +816,10 @@
     "file": "Professor_X.png"
   },
   "nick-fury-1987-ci": {
-    "source": "wikipedia",
-    "article": "Nick Fury",
-    "file": "Nick_Fury_I.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Nicholas Fury (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/5/5f/Nicholas_Fury_%28Earth-616%29_from_Avengers_Armageddon_Vol_1_5_001.jpg"
   },
   "black-panther-1987-ci": {
     "source": "wikipedia",
@@ -810,14 +827,16 @@
     "file": "Black_Panther_(T'Challa).png"
   },
   "ghost-rider-1975-topps": {
-    "source": "wikipedia",
-    "article": "Ghost Rider",
-    "file": "Ghost_Rider_first_issue_cover.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Johnathon Blaze (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/89/Ghost_Rider_Vol_10_1_Virgin_Exclusive_Variant.jpg"
   },
   "black-widow-1975-topps": {
-    "source": "wikipedia",
-    "article": "Black Widow (Natasha Romanova)",
-    "file": "Natasha_Romanova_incarnations.jpg"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Natalia Romanova (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/7/7f/Thunderbolts_Doomstrike_Vol_1_5_Talavera_Variant_Textless.jpg"
   },
   "doc-ock-1975-topps": {
     "source": "wikipedia",
@@ -825,9 +844,10 @@
     "file": "Dr._Octopus_Marvel.jpg"
   },
   "luke-cage-1975-topps": {
-    "source": "wikipedia",
-    "article": "Luke Cage",
-    "file": "Luke_Cage_by_Stuart_Immonen.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Lucas Cage (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/82/Luke_Cage_Gang_War_Vol_1_1_Textless.jpg"
   },
   "iron-fist-1975-topps": {
     "source": "wikipedia",
@@ -840,9 +860,10 @@
     "file": "Shang-Chi_Vol_1_,1.jpg"
   },
   "aladdin-1993-skybox": {
-    "source": "wikipedia",
-    "article": "Aladdin",
-    "file": "Alad.jpg"
+    "source": "fandom",
+    "wiki": "disney",
+    "article": "Aladdin (character)",
+    "file": "https://static.wikia.nocookie.net/disney/images/b/bb/Profile_-_Aladdin.png"
   },
   "jafar-1993-skybox": {
     "source": "wikipedia",
@@ -885,19 +906,22 @@
     "image": "https://upload.wikimedia.org/wikipedia/en/0/01/Timon_%28The_Lion_King%29.png"
   },
   "iceman-1976-topps": {
-    "source": "wikipedia",
-    "article": "Iceman (Marvel Comics)",
-    "file": "Iceman.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Robert Drake (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/86/Astonishing_X-Men_Annual_Vol_2_1_Hyung_Variant_Textless.jpg"
   },
   "invisible-girl-1967-phila": {
-    "source": "wikipedia",
-    "article": "Invisible Woman",
-    "file": "Invisible_Woman.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Susan Storm (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/ed/Invisible_Woman_Vol_1_1_Textless.jpg"
   },
   "red-skull-1976-topps": {
-    "source": "wikipedia",
-    "article": "Red Skull",
-    "file": "Red_Skull_(Johann_Shmidt).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Johann Shmidt (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e8/Captain_America_Symbol_of_Truth_Vol_1_11_Timeless_Variant.jpg"
   },
   "kakashi-2002-bandai": {
     "source": "wikipedia",
@@ -975,9 +999,10 @@
     "file": "Mega_Man_11_Artwork.png"
   },
   "tails-1993-topps": {
-    "source": "wikipedia",
-    "article": "Tails (Sonic the Hedgehog)",
-    "file": "Miles_\"Tails\"_Prower_Sonic_and_All-Stars_Racing_Transformed.png"
+    "source": "fandom",
+    "wiki": "sonic",
+    "article": "Miles \"Tails\" Prower",
+    "file": "https://static.wikia.nocookie.net/sonic/images/a/a8/SRCTails.png"
   },
   "dragoon-2001-beyblade-ccg": {
     "source": "supplied",
@@ -1219,9 +1244,10 @@
     "file": "Pink_Panther.png"
   },
   "wonderwoman-1966-foldees": {
-    "source": "wikipedia",
-    "article": "Wonder Woman",
-    "file": "Wonder_Woman_750.jpg"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Wonder Woman (Diana Prince)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/c/c6/Wonder_Woman_Vol_6_1_Textless.jpg"
   },
   "aquaman-1966-foldees": {
     "source": "wikipedia",
@@ -1229,14 +1255,16 @@
     "file": "Aquaman_Rebirth_1.png"
   },
   "theflash-1966-foldees": {
-    "source": "wikipedia",
-    "article": "The Flash",
-    "file": "The_Flash_Family.jpg"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Flash (Barry Allen)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/7/74/Flash_0006.jpg"
   },
   "greenlantern-1966-foldees": {
-    "source": "wikipedia",
-    "article": "Green Lantern",
-    "file": "Green_Lantern_Rebirth_6.jpg"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Green Lantern (Hal Jordan)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/2/2d/The_Green_Lantern_Vol_1_1_Textless.jpg"
   },
   "chewbacca-1977-topps": {
     "source": "wikipedia",
@@ -1254,9 +1282,10 @@
     "file": "Star_Wars_Special_C-3PO_(Robinson,_Harris,_and_Moore_2016).jpg"
   },
   "harleyquinn-1993-topps": {
-    "source": "wikipedia",
-    "article": "Harley Quinn",
-    "file": "HarleyQuinn_Various_incarnations.jpg"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Harleen Quinzel (Prime Earth)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/8/8a/Harley_Quinn_Vol_3_1_Textless.jpg"
   },
   "venom-1988-comicimages": {
     "source": "wikipedia",
@@ -1274,9 +1303,10 @@
     "file": "Lex_Luthor_(comic_book_supervillain)_infobox_image.png"
   },
   "knuckles-1994-panini": {
-    "source": "wikipedia",
+    "source": "fandom",
+    "wiki": "sonic",
     "article": "Knuckles the Echidna",
-    "file": "Knuckles_the_Echidna.png"
+    "file": "https://static.wikia.nocookie.net/sonic/images/2/2c/SRCKnuckles.png"
   },
   "shadow-2004-sonic-x": {
     "source": "wikipedia",
@@ -1284,7 +1314,10 @@
     "file": "ShadowTheHedgehogSA2.png"
   },
   "anakin-1999-topps": {
-    "source": "card"
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Anakin Skywalker",
+    "file": "https://static.wikia.nocookie.net/starwars/images/6/6f/Anakin_Skywalker_RotS.png"
   },
   "quigon-1999-topps": {
     "source": "wikipedia",
@@ -1375,9 +1408,10 @@
     "file": "Kryptoross.PNG"
   },
   "supergirl-1966-foldees": {
-    "source": "wikipedia",
-    "article": "Supergirl",
-    "file": "The_Supergirls.jpg"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Kara Zor-El (Prime Earth)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/a/a6/Supergirl_Vol_8_1_Textless.jpg"
   },
   "hawkgirl-1966-foldees": {
     "source": "wikipedia",
@@ -1385,14 +1419,16 @@
     "file": "The_Hawkgirls_DC_Comics.png"
   },
   "bizarro-1966-foldees": {
-    "source": "wikipedia",
-    "article": "Bizarro",
-    "file": "Bizarro.png"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Subject B-0 (Prime Earth)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/5/5a/Superman_Vol_3_23.1_Bizarro_Textless.jpg"
   },
   "hawkman-1966-foldees": {
-    "source": "wikipedia",
-    "article": "Hawkman",
-    "file": "Hawkman_(DC_Comics)_001.png"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Carter Hall (Prime Earth)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/2/25/Hawkman_Vol_5_1_Textless.jpg"
   },
   "plastic-man-1966-foldees": {
     "source": "wikipedia",
@@ -1400,9 +1436,10 @@
     "file": "PoliceComicNo15.jpg"
   },
   "green-arrow-1966-foldees": {
-    "source": "wikipedia",
-    "article": "Green Arrow",
-    "file": "Green_Arrow_-_Infobox_image.png"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Green Arrow (Oliver Queen)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/2/29/Green_Arrow_Vol_6_1_Textless_Variant.jpg"
   },
   "martian-manhunter-1966-foldees": {
     "source": "wikipedia",
@@ -1410,9 +1447,10 @@
     "file": "Martian_Manhunter_Alex_Ross.png"
   },
   "alfred-1966-foldees": {
-    "source": "wikipedia",
-    "article": "Alfred Pennyworth",
-    "file": "Alfred_Pennyworth_(Alex_Ross).jpg"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Alfred Pennyworth (Prime Earth)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/7/78/Batman_Pennyworth_R.I.P._Vol_1_1_Textless.jpg"
   },
   "blackhawk-1966-foldees": {
     "source": "wikipedia",
@@ -1420,9 +1458,10 @@
     "file": "Blackhawk-crandall.jpg"
   },
   "metamorpho-1966-foldees": {
-    "source": "wikipedia",
-    "article": "Metamorpho",
-    "file": "Metamorpho_(DC_Comics_character).png"
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Rex Mason (Prime Earth)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/b/bd/Metamorpho_The_Element_Man_Vol_1_6_Textless_Variant.jpg"
   },
   "spectre-1966-foldees": {
     "source": "wikipedia",
@@ -1495,9 +1534,10 @@
     "file": "Digimon_Mini.jpg"
   },
   "avengers-1966-donruss": {
-    "source": "supplied",
-    "page": "https://en.wikipedia.org/wiki/Captain_America",
-    "image": "https://upload.wikimedia.org/wikipedia/en/f/f4/Captain_America.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Steven Rogers (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/b1/Captain_America_Vol_6_2_Textless.jpg"
   },
   "kid-flash-1966-foldees": {
     "source": "supplied",
@@ -1580,9 +1620,10 @@
     "file": "Nami_(One_Piece_Odyssey).jpg"
   },
   "harry-potter-2000-mystery-at-hogwarts": {
-    "source": "wikipedia",
-    "article": "Harry Potter (character)",
-    "file": "Daniel_Radcliffe_as_Harry_Potter.jpg"
+    "source": "fandom",
+    "wiki": "harrypotter",
+    "article": "Harry Potter",
+    "file": "https://static.wikia.nocookie.net/harrypotter/images/c/ce/Harry_Potter_DHF1.jpg"
   },
   "hermione-granger-2000-mystery-at-hogwarts": {
     "source": "wikipedia",
@@ -1623,12 +1664,16 @@
     "note": "same headshot as rubeus-hagrid-2000-mystery-at-hogwarts"
   },
   "minerva-mcgonagall-2001-quidditch-cup": {
-    "source": "supplied",
-    "note": "same headshot as minerva-mcgonagall-2000-mystery-at-hogwarts"
+    "source": "fandom",
+    "wiki": "harrypotter",
+    "article": "Minerva McGonagall",
+    "file": "https://static.wikia.nocookie.net/harrypotter/images/6/65/ProfessorMcGonagall-HBP.jpg"
   },
   "draco-malfoy-2001-wotc": {
-    "source": "supplied",
-    "note": "cut by hand from the upright listing photo, since the card file is turned"
+    "source": "fandom",
+    "wiki": "harrypotter",
+    "article": "Draco Malfoy",
+    "file": "https://static.wikia.nocookie.net/harrypotter/images/7/7e/Draco_Malfoy_TDH.png"
   },
   "link-1986-lotte-famicom-card": {
     "source": "supplied",
@@ -1984,9 +2029,10 @@
     "file": "Doctor_EggmanSDT.png"
   },
   "hawkeye-1977-fx-schmid": {
-    "source": "wikipedia",
-    "article": "Hawkeye (Clint Barton)",
-    "file": "Hawkeye_(circa_2022).webp"
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Hawkeye",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5b/Hawkeye_Infobox.jpg"
   },
   "sub-mariner-1977-jotastar": {
     "source": "supplied",
@@ -1999,39 +2045,46 @@
     "file": "Godzilla_(1954)_(cropped).jpg"
   },
   "falcon-1977-fx-schmid": {
-    "source": "wikipedia",
-    "article": "Falcon (comics)",
-    "file": "Falcon_(Samuel_Thomas_\"Sam\"_Wilson).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Samuel Wilson (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/4/44/Captain_America_Vol_13_6_Black_History_Month_Variant_Textless.jpg"
   },
   "doctor-strange-1977-jotastar": {
-    "source": "wikipedia",
-    "article": "Doctor Strange",
-    "file": "Doctor_Strange_Vol_4_2_Ross_Variant_Textless.jpg"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Stephen Strange (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/c/c9/Doctor_Strange_Vol_8_1_Magic_Connecting_Variant_Textless.jpg"
   },
   "punisher-1987-comic-images": {
-    "source": "wikipedia",
-    "article": "Punisher",
-    "file": "Punisher_(circa_2026).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Francis Castle (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e0/Punisher_Vol_15_1_Virgin_Variant.jpg"
   },
   "silver-surfer-1977-jotastar": {
-    "source": "wikipedia",
-    "article": "Silver Surfer",
-    "file": "Silver_Surfer.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Norrin Radd (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/8c/Silver_Surfer_The_Best_Defense_Vol_1_1_Skan_Variant_Textless.jpg"
   },
   "nick-fury-1980-terrabusi": {
-    "source": "wikipedia",
-    "article": "Nick Fury",
-    "file": "Nick_Fury_I.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Nicholas Fury (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/5/5f/Nicholas_Fury_%28Earth-616%29_from_Avengers_Armageddon_Vol_1_5_001.jpg"
   },
   "ghost-rider-1977-fx-schmid": {
-    "source": "wikipedia",
-    "article": "Ghost Rider",
-    "file": "Ghost_Rider_first_issue_cover.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Johnathon Blaze (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/89/Ghost_Rider_Vol_10_1_Virgin_Exclusive_Variant.jpg"
   },
   "black-widow-1977-fx-schmid": {
-    "source": "wikipedia",
-    "article": "Black Widow (Natasha Romanova)",
-    "file": "Natasha_Romanova_incarnations.jpg"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Natalia Romanova (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/7/7f/Thunderbolts_Doomstrike_Vol_1_5_Talavera_Variant_Textless.jpg"
   },
   "doctor-octopus-1977-jotastar": {
     "source": "wikipedia",
@@ -2039,24 +2092,28 @@
     "file": "Dr._Octopus_Marvel.jpg"
   },
   "luke-cage-1980-terrabusi": {
-    "source": "wikipedia",
-    "article": "Luke Cage",
-    "file": "Luke_Cage_by_Stuart_Immonen.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Lucas Cage (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/82/Luke_Cage_Gang_War_Vol_1_1_Textless.jpg"
   },
   "invisible-girl-1975-topps-puzzle": {
-    "source": "wikipedia",
-    "article": "Invisible Woman",
-    "file": "Invisible_Woman.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Susan Storm (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/ed/Invisible_Woman_Vol_1_1_Textless.jpg"
   },
   "red-skull-1977-jotastar": {
-    "source": "wikipedia",
-    "article": "Red Skull",
-    "file": "Red_Skull_(Johann_Shmidt).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Johann Shmidt (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e8/Captain_America_Symbol_of_Truth_Vol_1_11_Timeless_Variant.jpg"
   },
   "tails-1993-topps-prism": {
-    "source": "wikipedia",
-    "article": "Tails (Sonic the Hedgehog)",
-    "file": "Miles_\"Tails\"_Prower_Sonic_and_All-Stars_Racing_Transformed.png"
+    "source": "fandom",
+    "wiki": "sonic",
+    "article": "Miles \"Tails\" Prower",
+    "file": "https://static.wikia.nocookie.net/sonic/images/a/a8/SRCTails.png"
   },
   "steve-2017-mattel-uno": {
     "source": "wikipedia",
@@ -2074,9 +2131,10 @@
     "file": "Venom_(Marvel_Comics_character).png"
   },
   "knuckles-1996-sega-phone-card": {
-    "source": "wikipedia",
+    "source": "fandom",
+    "wiki": "sonic",
     "article": "Knuckles the Echidna",
-    "file": "Knuckles_the_Echidna.png"
+    "file": "https://static.wikia.nocookie.net/sonic/images/2/2c/SRCKnuckles.png"
   },
   "amy-rose-1996-sega-phone-card": {
     "source": "supplied",
@@ -2089,9 +2147,10 @@
     "file": "Web_of_Spider-Man_Vol_1_129-1.png"
   },
   "hawkeye-1980-terrabusi-74": {
-    "source": "wikipedia",
-    "article": "Hawkeye (Clint Barton)",
-    "file": "Hawkeye_(circa_2022).webp"
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Hawkeye",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5b/Hawkeye_Infobox.jpg"
   },
   "namor-1980-terrabusi-67": {
     "source": "supplied",
@@ -2099,14 +2158,16 @@
     "image": "https://upload.wikimedia.org/wikipedia/en/f/f2/Namor_the_Sub-Mariner.png"
   },
   "falcon-1980-terrabusi-57": {
-    "source": "wikipedia",
-    "article": "Falcon (comics)",
-    "file": "Falcon_(Samuel_Thomas_\"Sam\"_Wilson).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Samuel Wilson (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/4/44/Captain_America_Vol_13_6_Black_History_Month_Variant_Textless.jpg"
   },
   "silver-surfer-1980-terrabusi-55": {
-    "source": "wikipedia",
-    "article": "Silver Surfer",
-    "file": "Silver_Surfer.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Norrin Radd (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/8c/Silver_Surfer_The_Best_Defense_Vol_1_1_Skan_Variant_Textless.jpg"
   },
   "black-panther-1980-terrabusi-52": {
     "source": "wikipedia",
@@ -2114,24 +2175,28 @@
     "file": "Black_Panther_(T'Challa).png"
   },
   "ghost-rider-1980-terrabusi-71": {
-    "source": "wikipedia",
-    "article": "Ghost Rider",
-    "file": "Ghost_Rider_first_issue_cover.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Johnathon Blaze (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/89/Ghost_Rider_Vol_10_1_Virgin_Exclusive_Variant.jpg"
   },
   "black-widow-1980-terrabusi-91": {
-    "source": "wikipedia",
-    "article": "Black Widow (Natasha Romanova)",
-    "file": "Natasha_Romanova_incarnations.jpg"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Natalia Romanova (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/7/7f/Thunderbolts_Doomstrike_Vol_1_5_Talavera_Variant_Textless.jpg"
   },
   "iceman-1980-terrabusi-90": {
-    "source": "wikipedia",
-    "article": "Iceman (Marvel Comics)",
-    "file": "Iceman.png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Robert Drake (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/86/Astonishing_X-Men_Annual_Vol_2_1_Hyung_Variant_Textless.jpg"
   },
   "red-skull-1980-terrabusi-148": {
-    "source": "wikipedia",
-    "article": "Red Skull",
-    "file": "Red_Skull_(Johann_Shmidt).png"
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Johann Shmidt (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e8/Captain_America_Symbol_of_Truth_Vol_1_11_Timeless_Variant.jpg"
   },
   "winnie-the-pooh-1971-anglo-45": {
     "source": "wikipedia",
@@ -2262,13 +2327,16 @@
     "note": "same headshot as rubeus-hagrid-2000-mystery-at-hogwarts"
   },
   "minerva-mcgonagall-2000-mystery-at-hogwarts": {
-    "source": "supplied",
-    "note": "same headshot as minerva-mcgonagall-2000-mystery-at-hogwarts"
+    "source": "fandom",
+    "wiki": "harrypotter",
+    "article": "Minerva McGonagall",
+    "file": "https://static.wikia.nocookie.net/harrypotter/images/6/65/ProfessorMcGonagall-HBP.jpg"
   },
   "bulma-1988-amada-28": {
-    "source": "wikipedia",
+    "source": "fandom",
+    "wiki": "dragonball",
     "article": "Bulma",
-    "file": "BulmaToriyama.png"
+    "file": "https://static.wikia.nocookie.net/dragonball/images/a/a6/Bulma_anime_profile.png"
   },
   "luffy-2000-grand-box-c69": {
     "source": "wikipedia",
@@ -2340,5 +2408,53 @@
     "source": "wikipedia",
     "article": "Space Invaders",
     "file": "Space_Invaders_flyer,_1978.jpg"
+  },
+  "pavi-2026-nycc-promo": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Pavi",
+    "file": "https://static.wikia.nocookie.net/avatar/images/d/de/Pavi.png"
+  },
+  "suki-2006-upperdeck": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Suki",
+    "file": "https://static.wikia.nocookie.net/avatar/images/1/14/Suki.png"
+  },
+  "doctor-doom-1975-topps-puzzle": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Victor von Doom (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/8a/Victor_von_Doom_%28Earth-616%29_from_Captain_America_Vol_14_16_001.jpg"
+  },
+  "mr-fantastic-1975-topps-puzzle": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Reed Richards (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/b5/Fantastic_Four_Vol_6_24_Mister_Fantastic_Timeless_Variant.jpg"
+  },
+  "goku-1988-amada-1": {
+    "source": "fandom",
+    "wiki": "dragonball",
+    "article": "Goku",
+    "file": "https://static.wikia.nocookie.net/dragonball/images/b/ba/Goku_anime_profile.png"
+  },
+  "doctor-strange-1980-terrabusi-51": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Stephen Strange (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/c/c9/Doctor_Strange_Vol_8_1_Magic_Connecting_Variant_Textless.jpg"
+  },
+  "iceman-1977-fx-schmid": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Robert Drake (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/86/Astonishing_X-Men_Annual_Vol_2_1_Hyung_Variant_Textless.jpg"
+  },
+  "knuckles-2004-score-66": {
+    "source": "fandom",
+    "wiki": "sonic",
+    "article": "Knuckles the Echidna",
+    "file": "https://static.wikia.nocookie.net/sonic/images/2/2c/SRCKnuckles.png"
   }
 }

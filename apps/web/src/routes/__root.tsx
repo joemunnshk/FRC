@@ -36,13 +36,6 @@ function NotFound() {
 }
 
 function RootLayout() {
-  /* The footer used to offer "How this was built" on every page including
-     that page, where it is a link to where you already are — and the method
-     page's own way back was a single button at the end of a long read. The
-     footer now always points at the other one of the two. */
-  const onMethod = useRouterState({
-    select: (state) => state.location.pathname.replace(/\/$/, '').endsWith('/method'),
-  })
   const path = useRouterState({ select: (state) => state.location.pathname })
   /* On a card page the bar's correction link carries the card, so the form
      opens already knowing which entry is being questioned. */
@@ -208,51 +201,49 @@ function RootLayout() {
       </main>
       <BackToTop />
       <footer className="site-foot">
-        <span>Fictional Rookie Cards {new Date().getFullYear()}</span>
-        {onMethod ? (
-          <Link to="/" className="foot-link">
-            Back to all cards
-          </Link>
-        ) : (
-          <Link to="/method/" className="foot-link">
-            Definition of a rookie card
-          </Link>
-        )}
-        <Link to="/new/" className="foot-link">
-          Recently added
-        </Link>
-        <Link to="/franchises/" className="foot-link">
-          Franchises
-        </Link>
-        <Link to="/history/" className="foot-link">
-          Before the first card
-        </Link>
-        {LEGAL_READY && (
-          <>
-            <Link to="/terms/" className="foot-link">
-              Terms
+        {/* Laid out after octagon.cards: the name and what the site is, then
+            the links in labelled columns, then one quiet line of small print. */}
+        <div className="foot-top">
+          <div className="foot-brand">
+            <Link to="/" className="foot-home" aria-label="Fictional Rookie Cards, all cards">
+              <LogoMark className="foot-mark" />
+              <span>Fictional Rookie Cards</span>
             </Link>
-            <Link to="/privacy/" className="foot-link">
-              Privacy
-            </Link>
-          </>
-        )}
-        {/* The only link to it anywhere. */}
-        <Link to="/eggs/" className="foot-link">
-          Hidden things
-        </Link>
-        {SUBMISSIONS_OPEN && (
-          <Link to="/contribute/" className="foot-link">
-            Send correction/suggestion
-          </Link>
-        )}
-        {/* The one collection total. The toolbar used to print a second,
-            different number under the same word. */}
-        <span className="foot-total">{SITE_STATS.total} cards in all</span>
-        <ViewCounter path={path} />
+            <p>The database of every fictional character's rookie card.</p>
+            <p className="foot-total">{SITE_STATS.total} cards in all</p>
+          </div>
+          <nav className="foot-cols" aria-label="Footer">
+            <div className="foot-col">
+              <h2>Lists</h2>
+              <Link to="/">All cards</Link>
+              <Link to="/$list/" params={{ list: 'rookies' }}>Rookies</Link>
+              <Link to="/$list/" params={{ list: 'pokemon' }}>Pokémon</Link>
+              <Link to="/$list/" params={{ list: 'tcg' }}>Trading card games</Link>
+              <Link to="/new/">Recently added</Link>
+            </div>
+            <div className="foot-col">
+              <h2>Learn</h2>
+              <Link to="/method/">Definition of a rookie card</Link>
+              <Link to="/franchises/">Franchises</Link>
+              <Link to="/history/">Before the first card</Link>
+              {/* The only link to it anywhere. */}
+              <Link to="/eggs/">Hidden things</Link>
+            </div>
+            <div className="foot-col">
+              <h2>Help</h2>
+              {SUBMISSIONS_OPEN && <Link to="/contribute/">Suggest an edit</Link>}
+              {LEGAL_READY && <Link to="/terms/">Terms</Link>}
+              {LEGAL_READY && <Link to="/privacy/">Privacy</Link>}
+            </div>
+          </nav>
+        </div>
+        <div className="foot-base">
+          <span>© {new Date().getFullYear()} Fictional Rookie Cards</span>
+          <ViewCounter path={path} />
+        </div>
         {/* Affiliate disclosure (eBay Partner Network terms, FTC guidance).
             Also printed under every eBay button. */}
-        <span>{EBAY_DISCLOSURE}</span>
+        <p className="foot-fine">{EBAY_DISCLOSURE}</p>
       </footer>
     </>
   )

@@ -150,10 +150,13 @@ function PeekPanel({
   onClose,
   onOpenFull,
   onBack,
+  onRandom,
 }: {
   card: Card | null
   onClose: () => void
   onOpenFull?: (id: string) => void
+  /** Rolls again from inside the pane, so a reader can keep rolling. */
+  onRandom?: () => void
   /** Only passed once Random has somewhere to go back to. */
   onBack?: () => void
 }) {
@@ -187,6 +190,18 @@ function PeekPanel({
           {card.franchise}
         </span>
         {first && <span className="peek-badge">Franchise first</span>}
+        {onRandom && (
+          <button type="button" className="peek-icon" onClick={onRandom} aria-label="Random card" title="Random card">
+            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="currentColor">
+              <rect x="1.5" y="1.5" width="13" height="13" rx="3" fill="none" stroke="currentColor" strokeWidth="1.5" />
+              <circle cx="5.2" cy="5.2" r="1.1" />
+              <circle cx="10.8" cy="5.2" r="1.1" />
+              <circle cx="8" cy="8" r="1.1" />
+              <circle cx="5.2" cy="10.8" r="1.1" />
+              <circle cx="10.8" cy="10.8" r="1.1" />
+            </svg>
+          </button>
+        )}
         {!card.virtual && (
           <Link
             to="/cards/$cardId/"
@@ -1697,6 +1712,7 @@ export function HomePage() {
       <PeekPanel
         card={peek}
         onBack={trail.length > 0 ? goBack : undefined}
+        onRandom={openRandom}
         onClose={closePeek}
         /* The peek is deliberately left open. Closing it first took the
            360px back off the page, which re-columned all 298 tiles a frame

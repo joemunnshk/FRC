@@ -51,16 +51,16 @@ function NewPage() {
       </Link>
       <h1>Recently added</h1>
       <p className="new-lede">The characters most recently added to the collection, newest first.</p>
-      {groups.map((g) => (
+      {groups.map((g, gi) => (
         <section key={g.day} className="new-day">
           <h2 className="new-date">
             {fmt(g.day)} <span className="new-count">{g.items.length}</span>
           </h2>
           <div className="card-grid">
-            {g.items.map((card) => (
+            {g.items.map((card, i) => (
               <Link key={card.id} to="/cards/$cardId/" params={{ cardId: card.id }} className="card-tile">
                 <div className="tile-thumb">
-                  <img src={thumbSrc(card.image)} alt={card.character} width={480} height={672} loading="lazy" decoding="async" />
+                  <img src={thumbSrc(card.image)} alt={card.character} width={480} height={672} loading={gi === 0 && i < 4 ? 'eager' : 'lazy'} decoding="async" />
                 </div>
                 <div className="card-tile-info">
                   <div className="franchise">

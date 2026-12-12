@@ -6885,3 +6885,120 @@ body {
     color: var(--accent);
   }
 }
+
+/* Footer, laid out after octagon.cards: the name and a line on what the site
+   is, the links in labelled columns, a hairline, then the small print. It
+   replaces the single mono strip above; these rules come last so they win. */
+.site-foot {
+  display: block;
+  padding: 3rem var(--gutter) 2rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  letter-spacing: 0;
+  text-transform: none;
+  text-align: left;
+  color: var(--ink-faint);
+}
+
+.site-foot .foot-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 2fr);
+  gap: 2.5rem;
+}
+
+.site-foot .foot-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 1.5rem;
+}
+
+.site-foot .foot-mark {
+  width: 2.2rem;
+  height: auto;
+}
+
+.site-foot .foot-brand p {
+  margin: 0.75rem 0 0;
+  max-width: 30ch;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.site-foot .foot-brand .foot-total {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--ink-faint);
+}
+
+.site-foot .foot-cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.site-foot .foot-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.site-foot .foot-col h2 {
+  margin: 0 0 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.site-foot .foot-col a {
+  color: var(--ink-soft);
+  transition: color var(--ease);
+}
+
+.site-foot .foot-col a:hover {
+  color: var(--ink);
+}
+
+.site-foot .foot-base {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+}
+
+.site-foot .foot-fine {
+  margin: 0.6rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 860px) {
+  .site-foot .foot-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .site-foot {
+    padding: 2.25rem 1rem 1.5rem;
+    text-align: left;
+  }
+
+  .site-foot .foot-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 2rem;
+  }
+
+  .site-foot .foot-col a {
+    padding: 0.15rem 0;
+  }
+}
