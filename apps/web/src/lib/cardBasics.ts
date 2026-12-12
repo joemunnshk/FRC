@@ -287,6 +287,14 @@ export function compareChronologically(a: Card, b: Card, newestFirst = false): n
  * year, set, card number. The set's long explanatory tail is dropped, because
  * "— card number unestablished" matches nothing on any marketplace.
  */
+/**
+ * The character's name as sellers write it: "Zuko", not "Prince Zuko". A
+ * title comes off only when a name is left after it.
+ */
+export function shopName(name: string): string {
+  return name.replace(/^(?:Prince|Princess|Uncle|Lord|Emperor|Director|Professor|Prof\.)\s+(?=\S)/, '')
+}
+
 export function buyQuery(card: Card): string {
   /* The set line is written for readers: dates, countries, print runs,
      notes like "red and green versions". eBay returns only listings that
@@ -342,15 +350,42 @@ export function buyQuery(card: Card): string {
   // to keep the search short.
   const at = s.toLowerCase().indexOf(name.toLowerCase())
   if (at >= 0) s = `${s.slice(0, at)} ${s.slice(at + name.length)}`
-  const year = !/Pokemon/.test(s) && !s.includes(String(card.year)) ? `${card.year} ` : ''
+  // Modern cards (1993 on, the TCG era) are listed loosely: sellers write
+  // "Upper Deck Avatar Zuko AME171", rarely the year, "TCG" or a "#". eBay
+  // needs every word to match, so each extra word risks finding nothing; the
+  // full search for Zuko's 2006 card found 0 listings on 12 Dec 2026, and
+  // "Upper Deck Avatar Zuko" found 13. Older cards are listed by year and
+  // number almost without exception, so they keep both.
+  const modern = card.year >= 1993 && !/Pokemon/.test(s) && !/Pok[eé]mon/i.test(`${card.franchise} ${card.setInfo}`)
+  if (modern) {
+    s = s
+      .replace(/\b(?:Trading|Collectible|Customizable)?\s*Card Game\b|\bTrading Cards?\b|\b(?:TCG|CCG|OCG)\b/gi, ' ')
+      .replace(/\b(?:Entertainment|Co\.|Inc\.?|Ltd\.?)(?=\s|$)/g, ' ')
+      .replace(/(?:^|\s)(?:#\S+|\d{1,3}\/[\w-]+)(?=\s|$)/g, ' ')
+      // The five words go to the game and the set, not to the maker's long
+      // name: "Riot Games / UVS Games" left no room for "Riftbound".
+      .replace(/\bWizards of the Coast\b/g, ' ')
+      .replace(/\s\/\s\S+(?:\s(?:Games|Soft))?/g, ' ')
+      .replace(/\b(?:19|20)\d\d\b|\b(?:Games|Official)\b/g, ' ')
+      .replace(/(?:^|\s)(?:the|of|and|a|&|\/)(?=\s|$)/gi, ' ')
+  }
+  const year = !modern && !/Pokemon/.test(s) && !s.includes(String(card.year)) ? `${card.year} ` : ''
   const words = s.split(/\s+/).filter((w, i, all) => w && w !== all[i - 1])
-  // Seven words of set, but never at the cost of the card number.
-  const kept = words.slice(0, 7)
-  const num = words.slice(7).find((w) => /^#|^\d{1,3}\/[\w-]+$/.test(w))
-  while (kept.length && /^(?:the|of|and|a|to|in|for)$/i.test(kept[kept.length - 1])) kept.pop()
+  // Seven words of set (five for modern cards), but never at the cost of the
+  // card number on an older card.
+  const kept = words.slice(0, modern ? 5 : 7)
+  const num = modern ? undefined : words.slice(7).find((w) => /^#|^\d{1,3}\/[\w-]+$/.test(w))
+  while (kept.length && /^(?:the|of|and|a|to|in|for|\/|&)$/i.test(kept[kept.length - 1])) kept.pop()
   if (num) kept.push(num)
+  // A set line that is only the maker ("Riot Games / UVS Games — Riftbound")
+  // leaves one word; the franchise goes back in so eBay knows the game.
+  if (modern && kept.length < 2) {
+    const have = new Set(kept.map((w) => w.toLowerCase()))
+    for (const w of card.franchise.replace(/[:,]/g, ' ').split(/\s+/))
+      if (w && !/^(?:the|of|and|a|&)$/i.test(w) && !have.has(w.toLowerCase())) kept.push(w)
+  }
   const set = kept.join(' ')
-  return `${year}${set} ${name}`.replace(/\s+/g, ' ').trim()
+  return `${year}${set} ${shopName(name)}`.replace(/\s+/g, ' ').trim()
 }
 
 const MONTH_DATE =

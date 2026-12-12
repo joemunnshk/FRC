@@ -55,7 +55,8 @@ function HistoryPage() {
         ))}
       </ol>
       <p className="history-next">
-        Collectible cards in series began in the 1800s. The oldest fictional character’s card on this site is{' '}
+        A card on this site has to picture a fictional character. These show suit signs, real people and allegories.
+        The oldest card here that pictures a fictional character is{' '}
         <Link to="/cards/$cardId/" params={{ cardId: 'don-quixote-1819-cartes-a-rire-knave-diamonds' }}>
           Don Quixote on an 1819 French playing card
         </Link>

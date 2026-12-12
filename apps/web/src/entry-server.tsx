@@ -9,7 +9,7 @@ import { routeTree } from './routeTree.gen'
 export { cardPagePayload } from './lib/cardContext'
 export { franchisePages } from './lib/franchises'
 // For scripts/audit.js, which checks the shop searches every card gets.
-export { buyQuery, EBAY_SEARCH } from './lib/cardBasics'
+export { buyQuery, shopName, EBAY_SEARCH } from './lib/cardBasics'
 
 /**
  * The same app, rendered to HTML at build time.

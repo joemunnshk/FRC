@@ -385,7 +385,7 @@ async function shopSearches() {
     add('shop search: not checked', 'no build yet (run npm run build:web first)')
     return
   }
-  const { buyQuery } = await import(require('url').pathToFileURL(ssr).href)
+  const { buyQuery, shopName } = await import(require('url').pathToFileURL(ssr).href)
   if (!buyQuery) {
     add('shop search: not checked', 'the build does not export buyQuery; rebuild')
     return
@@ -397,7 +397,7 @@ async function shopSearches() {
     if (c.virtual || !c.setInfo || /^(No trading card release|No card identified)/.test(c.setInfo)) continue
     const q = buyQuery(c)
     const words = q.split(/\s+/).length
-    const name = c.character.replace(/\s*\(.*?\)/g, '').trim()
+    const name = shopName(c.character.replace(/\s*\(.*?\)/g, '').trim())
     const why = []
     // Long names are fine (Exodia the Forbidden One); a long set part is not.
     if (words - name.split(/\s+/).length > 9) why.push(`${words} words`)
@@ -407,7 +407,9 @@ async function shopSearches() {
     if (NOISE.test(q) || (q.includes(':') && !name.includes(':'))) why.push('reader-only wording')
     if (!q.toLowerCase().includes(name.toLowerCase())) why.push('no character name')
     // A printed number in the set line should survive into the search.
-    const n = /shown:/i.test(c.setInfo) ? null : c.setInfo.match(/#\s*([\w/-]+)|\bNo\.\s*(\d+)|\b(\d{2,3}\/[\w-]+)/)
+    // Modern non-Pokémon cards leave the number out on purpose (see buyQuery).
+    const loose = c.year >= 1993 && !/Pok[eé]mon/i.test(c.setInfo + c.franchise)
+    const n = loose || /shown:/i.test(c.setInfo) ? null : c.setInfo.match(/#\s*([\w/-]+)|\bNo\.\s*(\d+)|\b(\d{2,3}\/[\w-]+)/)
     if (n) {
       const norm = (t) => t.toLowerCase().replace(/(^|[^\d])0+(?=\d)/g, '$1')
       if (!norm(q).includes(norm(n[1] || n[2] || n[3]))) why.push(`card number ${n[0].trim()} dropped`)
