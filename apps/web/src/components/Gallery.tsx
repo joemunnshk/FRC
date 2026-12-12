@@ -166,26 +166,19 @@ function PeekPanel({
   const pop = popValue(card)
   const first = isUniverseFirst(card)
 
-  /* The panel came in from the right, so what sends it back is an arrow
-     pointing right — not a cross, which says "destroy" rather than "put
-     away". There are two because the panel is tall: one where you arrived
-     and one where you finish reading, so the way out is never a scroll
-     away. */
-  const dismiss = (where: string) => (
-    <button
-      type="button"
-      className={`peek-dismiss peek-dismiss-${where}`}
-      onClick={onClose}
-      aria-label="Close summary"
-    >
+  /* The way out is the panel's whole left edge: a tall strip that pushes
+     it back to the right. It used to be two small arrows, one at the top
+     and one at the bottom, so closing meant aiming for a corner (Joe, 12 Dec
+     2026). The strip runs the full height of the window, shows its arrow on
+     hover, and is one button for a keyboard. It is a sibling of the panel,
+     not inside it, so it does not scroll away with the panel's content. */
+  return (
+    <>
+    <button type="button" className="peek-edge" onClick={onClose} aria-label="Close summary">
       <span aria-hidden="true">→</span>
     </button>
-  )
-
-  return (
     <aside className="peek" aria-label={`${card.character}, summary`}>
       <header className="peek-bar">
-        {dismiss('top')}
         {first && <span className="peek-badge">Franchise first</span>}
       </header>
 
@@ -379,7 +372,6 @@ card.dex ? (
       </div>
 
       <footer className="peek-foot">
-        {dismiss('bottom')}
         {card.virtual ? (
           <span className="peek-open peek-open-none">No entry yet</span>
         ) : (
@@ -400,6 +392,7 @@ card.dex ? (
         )}
       </footer>
     </aside>
+    </>
   )
 }
 
