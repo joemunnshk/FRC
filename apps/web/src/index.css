@@ -4798,6 +4798,9 @@ html.has-peek .to-top {
   }
 
   @media (max-width: 640px) {
+    /* The search button goes with the links: in the condensed bar the
+       wordmark needs the room. It is back as soon as the page is at the top. */
+    .site-header.is-driven .mast-bar .mast-search-btn,
     .site-header.is-driven .mast-bar .rule-link {
       animation: mast-fade linear both;
       animation-timeline: scroll(root block);
@@ -6187,4 +6190,83 @@ html.has-peek body {
   font-family: var(--mono);
   font-size: 0.8rem;
   color: var(--ink-faint);
+}
+
+/* --- Search in the header bar ------------------------------------------ */
+
+.mast-search-btn {
+  pointer-events: auto;
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.mast-search-btn:hover,
+.mast-search-btn.on {
+  color: var(--ink);
+  border-color: var(--ink-faint);
+}
+
+.mast-search {
+  pointer-events: auto;
+  position: absolute;
+  top: calc(100% + 1px);
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.6rem 1.5rem;
+  background: var(--bg-page);
+  border-bottom: 1px solid var(--border);
+  z-index: 5;
+}
+
+.mast-search input {
+  flex: 1;
+  min-width: 0;
+  height: 2.5rem;
+  padding: 0 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--ctl-fill, var(--bg-subtle));
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.mast-search button {
+  height: 2.5rem;
+  padding: 0 1.1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg-page);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.rule-short {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .mast-bar .rule-long {
+    display: none;
+  }
+  .mast-bar .rule-short {
+    display: inline;
+  }
+  .mast-search {
+    padding: 0.6rem 1rem;
+  }
 }

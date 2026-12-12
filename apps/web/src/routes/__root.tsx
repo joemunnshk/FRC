@@ -1,4 +1,4 @@
-import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-router'
+import { createRootRoute, Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
 import { LogoMark } from '../components/Logo'
 import { ViewCounter } from '../components/ViewCounter'
@@ -177,8 +177,10 @@ function RootLayout() {
           {/* The bar: the strip of the header that stays on screen. */}
           <div className="mast-bar">
             <Link to="/method/" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
-              Definition of a rookie card →
+              <span className="rule-long">Definition of a rookie card →</span>
+              <span className="rule-short">Definition →</span>
             </Link>
+            <HeaderSearch />
             <Link to="/new/" className="rule-link new-link" activeProps={{ 'aria-current': 'page' }}>
               {/* The latest day's additions, so a returning reader sees there
                   is something new without opening the page. */}
@@ -298,5 +300,84 @@ function BackToTop() {
       </svg>
       <span className="to-top-label">Back to top</span>
     </button>
+  )
+}
+
+/** The lists the gallery serves, as paths. */
+const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/
+
+/**
+ * Search from anywhere.
+ *
+ * The gallery's own search box sits under the hero, a screen and a half down
+ * a phone, and card pages had none at all (UI review, 12 Dec 2026). This one
+ * lives in the header bar on every page. It searches the list you are on, or
+ * the Rookies list from anywhere else; a name on another list is offered from
+ * there. It needs no card data of its own, so it adds nothing to a card page.
+ */
+function HeaderSearch() {
+  const [open, setOpen] = useState(false)
+  const [q, setQ] = useState('')
+  const input = useRef<HTMLInputElement>(null)
+  const navigate = useNavigate()
+  const path = useRouterState({ select: (state) => state.location.pathname })
+
+  useEffect(() => {
+    if (open) input.current?.focus()
+  }, [open])
+
+  function submit(e: React.FormEvent) {
+    e.preventDefault()
+    const query = q.trim().slice(0, 100)
+    if (!query) return
+    const onList = LIST_PATH.test(path)
+    navigate({
+      to: onList ? path : '/',
+      search: (prev: Record<string, unknown>) => (onList ? { ...prev, q: query, card: undefined } : { q: query }),
+    } as never)
+    setOpen(false)
+    setQ('')
+    // Bring the results up: the gallery's search box, with the grid under it.
+    setTimeout(() => document.querySelector('.search-control')?.scrollIntoView({ block: 'center' }), 400)
+  }
+
+  return (
+    <>
+      <button
+        type="button"
+        className={`mast-search-btn${open ? ' on' : ''}`}
+        aria-label={open ? 'Close search' : 'Search'}
+        aria-expanded={open}
+        aria-controls="mast-search"
+        onClick={() => setOpen((o) => !o)}
+      >
+        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+          <circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" strokeWidth="1.6" />
+          <path d="M10.6 10.6 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+        </svg>
+      </button>
+      {open && (
+        <form id="mast-search" className="mast-search" role="search" onSubmit={submit}>
+          <label className="sr-only" htmlFor="mast-search-input">
+            Search the collection
+          </label>
+          <input
+            id="mast-search-input"
+            ref={input}
+            type="search"
+            enterKeyHint="search"
+            autoComplete="off"
+            placeholder="A character, franchise or set…"
+            value={q}
+            maxLength={100}
+            onChange={(e) => setQ(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape') setOpen(false)
+            }}
+          />
+          <button type="submit">Search</button>
+        </form>
+      )}
+    </>
   )
 }
