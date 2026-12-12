@@ -178,12 +178,40 @@ function PeekPanel({
     <button type="button" className="peek-edge" onClick={onClose} aria-label="Close summary">
       <span aria-hidden="true">→</span>
     </button>
-    {/* The blur is set here as well as in the stylesheet: the CSS build
-        rewrites backdrop-filter to the -webkit- spelling only, which Chrome
-        ignores, so on Chrome the glass had no frost at all. */}
-    <aside className="peek" style={{ backdropFilter: 'blur(40px)' }} aria-label={`${card.character}, summary`}>
+    <aside className="peek" aria-label={`${card.character}, summary`}>
+      {/* A pane's title bar, the way the Claude app's side pane has one
+          (Joe, 12 Dec 2026): what this is on the left, the two things you
+          can do to the pane on the right, expand and close. */}
       <header className="peek-bar">
+        <span className="peek-title" translate="no">
+          {card.franchise}
+        </span>
         {first && <span className="peek-badge">Franchise first</span>}
+        {!card.virtual && (
+          <Link
+            to="/cards/$cardId/"
+            params={{ cardId: card.id }}
+            className="peek-icon"
+            aria-label="Open full entry"
+            title="Open full entry"
+            viewTransition
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+              if (!onOpenFull) return
+              e.preventDefault()
+              onOpenFull(card.id)
+            }}
+          >
+            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M9.5 2.5h4v4M13.5 2.5 9 7M6.5 13.5h-4v-4M2.5 13.5 7 9" />
+            </svg>
+          </Link>
+        )}
+        <button type="button" className="peek-icon" onClick={onClose} aria-label="Close summary" title="Close">
+          <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round">
+            <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" />
+          </svg>
+        </button>
       </header>
 
       <div className="peek-stage">
