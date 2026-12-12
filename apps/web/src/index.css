@@ -6564,3 +6564,22 @@ html.has-peek body {
     animation: none;
   }
 }
+
+/* The arrow's strip is part of the pane, not a band beside it: the same
+   colour, no dividing line, and the arrow sits further in (Joe, 12 Dec 2026). */
+.peek-edge {
+  background: var(--pane-bg);
+  border-right: 0;
+}
+
+.peek-edge span {
+  transform: translateX(6px);
+}
+
+.peek-edge:hover {
+  background: var(--pane-bg);
+}
+
+.peek-edge:hover span {
+  transform: translateX(9px);
+}
