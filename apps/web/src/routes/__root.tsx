@@ -217,7 +217,7 @@ function RootLayout() {
               <h2>Lists</h2>
               <Link to="/">All cards</Link>
               <Link to="/$list/" params={{ list: 'rookies' }}>Rookies</Link>
-              <Link to="/$list/" params={{ list: 'universe' }}>Franchise Firsts</Link>
+              <Link to="/$list/" params={{ list: 'franchise' }}>Franchise Firsts</Link>
               <Link to="/$list/" params={{ list: 'pokemon' }}>Pokémon</Link>
               <Link to="/$list/" params={{ list: 'tcg' }}>Trading card games</Link>
               <Link to="/new/">New additions</Link>
