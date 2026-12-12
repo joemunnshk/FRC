@@ -1,5 +1,4 @@
 import RULES from '../data/method-rules.json'
-import { mercariQuery } from '../lib/mercari'
 import {
   Link,
   useNavigate,
@@ -18,7 +17,6 @@ import {
   TAB_BLURBS,
   compareChronologically,
   PRICE_BASIS_LABEL,
-  CATEGORY_LABELS_SHORT,
   priceValue,
   listPrice,
   headSrc,
@@ -33,12 +31,6 @@ import {
   dexNumber,
   fold,
   matchesSearch,
-  buyQuery,
-  EBAY_SEARCH,
-  EBAY_DISCLOSURE,
-  MERCARI_SEARCH,
-  isJapaneseIssue,
-  hasOpenQuestion,
   type Tab,
   type View,
   type Card,
@@ -58,9 +50,18 @@ import {
 } from '../lib/gallerySearch'
 import { CardDetail } from './CardDetail'
 import { Hero } from './Hero'
-import { PriceLadder } from './PriceLadder'
 import { retryImage } from '../lib/retryImage'
-import type { CardDetail as CardDetailData, FullCard } from '../lib/cardDetails'
+import type { FullCard } from '../lib/cardDetails'
+/** A tile's thumbnail. */
+const thumbSrc = (image: string) =>
+  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
+
+const NO_CARD_LABEL: Record<CardStatus, string> = {
+  named: 'Photograph still to come',
+  unidentified: 'No card identified yet',
+  none: 'No card ever released',
+}
+
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 import { listTitle, NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
@@ -70,379 +71,6 @@ import { listTitle, NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
    not got is a photograph of it. Totoro has neither — but Ghibli did licence
    telephone cards, so "never released" would be false of him too. Calvin and
    Hobbes is the only kind this collection can state flatly. */
-/** How far Random can be walked back. Longer than anyone reaches for. */
-const MAX_TRAIL = 30
-
-/** The thumbnail the peek panel shows. */
-const thumbSrc = (image: string) =>
-  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
-
-/**
- * Resolves once an image is decoded and ready to paint in the same frame it
- * is assigned — or after `cap` ms, whichever comes first.
- *
- * The cap is the point. Waiting on the network before honouring a click is a
- * trade: a few frames buys a clean swap, half a second buys a button that
- * feels broken. A cached thumbnail resolves immediately; a cold one on a bad
- * line gives up and swaps anyway, which is no worse than before.
- */
-function decoded(src: string, cap = 260): Promise<void> {
-  return new Promise((resolve) => {
-    const img = new Image()
-    const done = () => resolve()
-    const timer = setTimeout(done, cap)
-    const finish = () => {
-      clearTimeout(timer)
-      done()
-    }
-    img.src = src
-    img.decode().then(finish, finish)
-  })
-}
-
-const NO_CARD_LABEL: Record<CardStatus, string> = {
-  named: 'Photograph still to come',
-  unidentified: 'No card identified yet',
-  none: 'No card ever released',
-}
-
-/**
- * The handful of facts you want before deciding whether to open a card.
- *
- * Not the card page in a drawer: that is an article. This is the year, the
- * set line in full rather than clamped to two lines, what it sells for, and
- * whether the entry has an open question — then a way in.
- */
-/* One card's prose, fetched on its own (see lib/cardDetails). The panel asks
-   for it the moment it opens, so it usually arrives before anyone reads that
-   far, and every card already opened is cached for the rest of the visit. */
-function usePeekDetail(id: string | undefined): CardDetailData | undefined {
-  const [detail, setDetail] = useState<CardDetailData | undefined>(undefined)
-  useEffect(() => {
-    if (!id) {
-      setDetail(undefined)
-      return
-    }
-    let live = true
-    void import('../lib/cardDetails').then(async (m) => {
-      const hit = m.cachedDetail(id)
-      if (hit) {
-        if (live) setDetail(hit)
-        return
-      }
-      if (live) setDetail(undefined)
-      try {
-        const d = await m.loadDetail(id)
-        if (live) setDetail(d)
-      } catch {
-        /* The panel still has everything from cards.json; only the prose is missing. */
-      }
-    })
-    return () => {
-      live = false
-    }
-  }, [id])
-  return detail
-}
-
-function PeekPanel({
-  card,
-  onClose,
-  onOpenFull,
-  onBack,
-  onRandom,
-}: {
-  card: Card | null
-  onClose: () => void
-  onOpenFull?: (id: string) => void
-  /** Rolls again from inside the pane, so a reader can keep rolling. */
-  onRandom?: () => void
-  /** Only passed once Random has somewhere to go back to. */
-  onBack?: () => void
-}) {
-  const heading = useRef<HTMLHeadingElement>(null)
-  useEffect(() => {
-    if (card) heading.current?.focus()
-  }, [card])
-  const detail = usePeekDetail(card?.virtual ? undefined : card?.id)
-
-  if (!card) return null
-  const pop = popValue(card)
-  const first = isUniverseFirst(card)
-
-  /* The way out is the panel's whole left edge: a tall strip that pushes
-     it back to the right. It used to be two small arrows, one at the top
-     and one at the bottom, so closing meant aiming for a corner (Joe, 12 Dec
-     2026). The strip runs the full height of the window, shows its arrow on
-     hover, and is one button for a keyboard. It is a sibling of the panel,
-     not inside it, so it does not scroll away with the panel's content. */
-  return (
-    <>
-    <button type="button" className="peek-edge" onClick={onClose} aria-label="Close summary">
-      <span aria-hidden="true">→</span>
-    </button>
-    <aside className="peek" aria-label={`${card.character}, summary`}>
-      {/* A pane's title bar, the way the Claude app's side pane has one
-          (Joe, 12 Dec 2026): what this is on the left, the two things you
-          can do to the pane on the right, expand and close. */}
-      <header className="peek-bar">
-        <span className="peek-title" translate="no">
-          {card.franchise}
-        </span>
-        {first && <span className="peek-badge">Franchise first</span>}
-        {onRandom && (
-          <button type="button" className="peek-icon" onClick={onRandom} aria-label="Random card" title="Random card">
-            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="currentColor">
-              <rect x="1.5" y="1.5" width="13" height="13" rx="3" fill="none" stroke="currentColor" strokeWidth="1.5" />
-              <circle cx="5.2" cy="5.2" r="1.1" />
-              <circle cx="10.8" cy="5.2" r="1.1" />
-              <circle cx="8" cy="8" r="1.1" />
-              <circle cx="5.2" cy="10.8" r="1.1" />
-              <circle cx="10.8" cy="10.8" r="1.1" />
-            </svg>
-          </button>
-        )}
-        {!card.virtual && (
-          <Link
-            to="/cards/$cardId/"
-            params={{ cardId: card.id }}
-            className="peek-icon"
-            aria-label="Open full entry"
-            title="Open full entry"
-            viewTransition
-            onClick={(e) => {
-              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
-              if (!onOpenFull) return
-              e.preventDefault()
-              onOpenFull(card.id)
-            }}
-          >
-            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M9.5 2.5h4v4M13.5 2.5 9 7M6.5 13.5h-4v-4M2.5 13.5 7 9" />
-            </svg>
-          </Link>
-        )}
-        <button type="button" className="peek-icon" onClick={onClose} aria-label="Close summary" title="Close">
-          <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round">
-            <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" />
-          </svg>
-        </button>
-      </header>
-
-      <div className="peek-stage">
-        {/* The strip this sits in is reserved whether the button is there or
-            not, so the photo does not move the first time Random is rolled
-            twice. It is above the art rather than on it: on a slab scan the
-            top of the picture is the PSA label, which is the part of the
-            photograph a reader most wants unobstructed. */}
-        {onBack && (
-          <button type="button" className="peek-back" onClick={onBack}>
-            <span aria-hidden="true">←</span> Back
-          </button>
-        )}
-        {/* The peek does not step through photographs — it has one arrow for
-            Back already, and a second pair on the picture would read as a
-            card pager. It says how many there are, which is the thing a
-            reader needs in order to know the full entry is worth opening. */}
-        {card.extraImages && card.extraImages.length > 0 && (
-          <span className="peek-photo-count">{card.extraImages.length + 1} photographs</span>
-        )}
-        {card.virtual ? (
-          <div className="peek-art dex-peek-art">
-            <img src={dexArt(card)!} alt={card.character} width={240} height={240} />
-            <span className="dex-uncarded">First card not yet identified</span>
-          </div>
-        ) : card.image ? (
-          <img
-            className="peek-art"
-            src={thumbSrc(card.image)}
-                    onError={retryImage}
-            alt={card.character}
-            width={480}
-            height={672}
-          />
-        ) : (
-card.dex ? (
-          <div className="peek-art dex-peek-art">
-            <img src={dexArt(card)!} alt={card.character} width={240} height={240} />
-            <span className="dex-uncarded">Photograph still to come</span>
-          </div>
-        ) : (
-                    <div className="peek-art no-card-art">
-            <span className="no-card-mark">?</span>
-            <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
-          </div>
-        )
-        )}
-      </div>
-
-      <div className="peek-body">
-        <div className="franchise">
-          <span className="franchise-name">
-            {card.dex ? `Pokémon ${dexNumber(card.dex)}` : getUniverse(card.franchise)}
-          </span>
-          <span className="tile-year">{card.virtual ? `Gen ${card.dex!.gen}` : card.year}</span>
-        </div>
-        <h2 tabIndex={-1} ref={heading}>
-          {card.character}
-        </h2>
-        <p className="peek-set" translate="no">
-          {card.virtual ? 'No card identified yet.' : card.setInfo}
-        </p>
-
-        {/* Everything measurable about the card, on its own rules. The panel
-            used to end after the button and leave a third of itself empty;
-            these are the facts a reader was opening the entry to check. */}
-        <dl className="peek-facts">
-          {card.dex && (
-            <>
-              <div>
-                <dt>Region</dt>
-                <dd>{card.dex.region}</dd>
-              </div>
-              <div>
-                <dt>Type</dt>
-                <dd>{card.dex.types.join(' / ')}</dd>
-              </div>
-            </>
-          )}
-          <div>
-            <dt>{listPrice(card) ? PRICE_BASIS_LABEL[card.priceBasis] || 'Value' : 'Value'}</dt>
-            <dd className="peek-price">{listPrice(card) ?? '—'}</dd>
-          </div>
-          {pop !== null && (
-            <div>
-              <dt>PSA graded</dt>
-              <dd>{pop.toLocaleString()}</dd>
-            </div>
-          )}
-          {/* The franchise's place on Wikipedia's list of the highest-grossing
-              media franchises, with the lifetime revenue that puts it there.
-              "Franchise rank" alone read as a rank within this site. */}
-          {card.mediaRank !== null && (
-            <div>
-              <dt>Highest-grossing franchises</dt>
-              <dd>
-                #{card.mediaRank} of all time
-                {card.revenueBillions !== null && (
-                  <span className="peek-sub">
-                    {' '}
-                    · ${card.revenueBillions >= 10 ? Math.round(card.revenueBillions) : card.revenueBillions.toFixed(1)}bn
-                  </span>
-                )}
-              </dd>
-            </div>
-          )}
-          <div>
-            <dt>Appears in</dt>
-            <dd className="peek-lists">
-              {[
-                ...card.categories.map((c) => CATEGORY_LABELS_SHORT[c]),
-                ...(first ? ['Franchise firsts'] : []),
-              ].join(' · ') || '—'}
-            </dd>
-          </div>
-          {hasOpenQuestion(card) && (
-            <div className="peek-fact-wide">
-              <dt>Still unresolved</dt>
-              <dd className="peek-open-question">This entry has an open question</dd>
-            </div>
-          )}
-        </dl>
-
-        {/* The rest of what a reader opens the entry for, in the room the
-            panel had left over: what is on the card, where to find one, and
-            where the claims come from. The full entry still has the notes,
-            the graded prices and the pager. */}
-        {!card.virtual && (card.rawMedian || (detail?.gradedPrices?.length ?? 0) > 0) && (
-          <section className="peek-section">
-            <h3 className="field-label">Price by grade</h3>
-            <PriceLadder card={card} graded={detail?.gradedPrices} />
-          </section>
-        )}
-
-        {detail?.description && (
-          <section className="peek-section">
-            <h3 className="field-label">The card</h3>
-            {detail.description.split('\n\n').map((para, i) => (
-              <p key={i} className="peek-prose">
-                {para}
-              </p>
-            ))}
-          </section>
-        )}
-
-        {card.image && !card.virtual && (
-          <section className="peek-section">
-            <h3 className="field-label">Find one</h3>
-            <p className="buy-row">
-              <a className="buy-link" href={EBAY_SEARCH(buyQuery(card), 'frc-peek')} target="_blank" rel="sponsored noreferrer nofollow">
-                Search eBay
-              </a>
-              {isJapaneseIssue(card) && (
-                <a className="buy-link" href={MERCARI_SEARCH(mercariQuery(card))} target="_blank" rel="noreferrer nofollow">
-                  Search Mercari Japan
-                </a>
-              )}
-            </p>
-            <p className="buy-disclosure">{EBAY_DISCLOSURE}</p>
-          </section>
-        )}
-
-        {detail?.credit && (
-          <section className="peek-section">
-            <h3 className="field-label">Credit</h3>
-            <p className="peek-prose">
-              {detail.credit.what}{' '}
-              <a href={detail.credit.url} target="_blank" rel="noreferrer">
-                {detail.credit.name}
-              </a>
-              , used with permission.
-            </p>
-          </section>
-        )}
-
-        {detail?.sources && detail.sources.length > 0 && (
-          <section className="peek-section">
-            <h3 className="field-label">Sources</h3>
-            <ul className="source-list">
-              {detail.sources.map((source) => (
-                <li key={source.url}>
-                  <a href={source.url} target="_blank" rel="noreferrer">
-                    {source.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-      </div>
-
-      <footer className="peek-foot">
-        {card.virtual ? (
-          <span className="peek-open peek-open-none">No entry yet</span>
-        ) : (
-        <Link
-          to="/cards/$cardId/"
-          params={{ cardId: card.id }}
-          className="peek-open"
-          viewTransition
-          onClick={(e) => {
-            if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
-            if (!onOpenFull) return
-            e.preventDefault()
-            onOpenFull(card.id)
-          }}
-        >
-          Open full entry
-        </Link>
-        )}
-      </footer>
-    </aside>
-    </>
-  )
-}
-
 /**
  * A Pokémon whose first card has not been found yet.
  *
@@ -452,25 +80,23 @@ card.dex ? (
  * been identified; the line that carries a set name on every other tile
  * carries its region and types instead, and the price reads as nothing.
  *
- * There is no page to open, so on a desktop it opens the summary panel and
+ * There is no page to open, so on a desktop it opens the big view and
  * on a phone it does nothing: everything it knows is already on the tile.
  */
 function DexTile({
   card,
-  peeked,
   onOpen,
 }: {
   card: Card
-  peeked: boolean
-  onOpen: (el: HTMLElement) => void
+  onOpen: () => void
 }) {
   const d = card.dex!
   return (
     <button
       type="button"
-      className={`card-tile dex-tile${peeked ? ' is-peeked' : ''}`}
-      onClick={(e) => {
-        if (window.matchMedia('(min-width: 1024px)').matches) onOpen(e.currentTarget)
+      className="card-tile dex-tile"
+      onClick={() => {
+        if (window.matchMedia('(min-width: 1024px)').matches) onOpen()
       }}
     >
       <div className="tile-thumb">
@@ -909,124 +535,30 @@ export function HomePage() {
       ).id,
   })
 
-  /* The peek panel. See eggs.ts for the other keyboard listener on this page.
-
-     A card page is two screens of reading on a desktop and three and a half
-     on a phone, so it is an article and does not belong in a panel. This is
-     deliberately not that: the handful of facts you want when deciding
-     whether to open a card at all. Clicking another tile swaps it, which is
-     the thing the gallery could not do before — you can go through twenty
-     cards without leaving the grid.
-
-     Desktop only, and not modal. The grid stays live behind it and the page
-     simply narrows, so nothing is covered. Below 1024px a tile navigates the
-     way it always has, because a panel holding anything useful would be the
-     whole screen, which is the page we already have. */
-  const [peek, setPeek] = useState<Card | null>(null)
-  const peekedTile = useRef<HTMLElement | null>(null)
-
-  /* Where Random has been, newest last. Only Random fills it: clicking a tile
-     is a deliberate move somewhere else, so it starts the trail again. */
-  const [trail, setTrail] = useState<Card[]>([])
-
-  /* Clicks come faster than images decode. Without this, three quick rolls
-     can resolve out of order and leave the panel on the second card. */
-  const roll = useRef(0)
-
-  /** A tile or checklist row opening the panel, which is not a roll. */
-  const showPeek = useCallback((card: Card, from: HTMLElement | null) => {
-    roll.current++
-    peekedTile.current = from
-    setTrail([])
-    setPeek(card)
-  }, [])
-
   /**
-   * Random: one card out of the whole database, every entry equally likely.
-   *
-   * Deliberately NOT drawn from the tab you are looking at, and not weighted
-   * by how many lists a card belongs to. Mario sits in Icons, Universe Firsts
-   * and Media; if the draw ran over the lists he would come up three times as
-   * often as a card that sits in one. The pool is the card table itself, so
-   * each entry is one ticket. It is also the only way to reach the handful of
-   * entries that no tab currently lists.
-   *
-   * Re-rolling with the panel open never hands back the card already open —
-   * a button that looks like it did nothing reads as broken.
+   * Random: one card from the list on screen, every entry equally likely,
+   * and blind to the search box and filters, because Random is for finding
+   * something you were not looking for. It never hands back the card already
+   * open. On a desktop it opens the card's big view, which has its own URL
+   * (?card=), so the browser's Back button walks back through the rolls.
+   * On a phone it opens the card's page; a Pokémon with no first card has
+   * no page, so the phone draw skips those.
    */
-  const openRandom = useCallback(async () => {
-    const open = peek?.id ?? openCardId
-    /* The list on screen, not the whole table. On Pokemon a roll is a
-       Pokemon; on trading card games it is a game's first card. Still one
-       ticket per entry in that list, and deliberately blind to the search
-       box and the filters: Random is for finding something you were not
-       looking for, so narrowing it to what you typed would defeat it. */
-    /* On a phone a roll opens the card's own page rather than the side
-       panel, and a Pokémon with no first card identified has no page: drawing
-       one led to a 404. There, the draw is from the entries that have one. */
+  const openRandom = useCallback(() => {
     const wide = window.matchMedia('(min-width: 1024px)').matches
     const all = cardsInTab(tab, hide)
     const list = picturesOnly ? withPictures(all, hide) : all
     const pool = wide ? list : list.filter((c) => !c.virtual)
     let card = pool[Math.floor(Math.random() * pool.length)]
-    if (open && pool.length > 1) {
-      while (card.id === open) card = pool[Math.floor(Math.random() * pool.length)]
+    if (openCardId && pool.length > 1) {
+      while (card.id === openCardId) card = pool[Math.floor(Math.random() * pool.length)]
     }
     if (!wide) {
       navigate({ to: '/cards/$cardId/', params: { cardId: card.id } })
       return
     }
-    const token = ++roll.current
-    /* The <img> element survives the swap, so changing its src re-lays the
-       panel out at once while the pixels still show the old card: you watch
-       the card you were reading jump to the next one's size and only then
-       become the next one. Decoding first makes the change a single frame.
-       It is capped, so a cold image on a slow line delays the click by a
-       quarter second rather than swallowing it. */
-    if (card.image) await decoded(thumbSrc(card.image))
-    /* A later click already won. Drop this one rather than overwriting it. */
-    if (token !== roll.current) return
-    /* No tile to come back to — focus stays on the button, so you can hit it
-       again and again without reaching for the mouse. */
-    peekedTile.current = null
-    if (peek) setTrail((t) => [...t, peek].slice(-MAX_TRAIL))
-    setPeek(card)
-  }, [peek, openCardId, navigate, tab, hide, picturesOnly])
-
-  /** Back to the card the last roll replaced. Already decoded, so instant. */
-  const goBack = useCallback(() => {
-    roll.current++
-    const previous = trail[trail.length - 1]
-    if (!previous) return
-    setTrail((t) => t.slice(0, -1))
-    setPeek(previous)
-  }, [trail])
-
-  const closePeek = useCallback(() => {
-    roll.current++
-    setPeek(null)
-    setTrail([])
-    peekedTile.current?.focus()
-    peekedTile.current = null
-  }, [])
-
-  useEffect(() => {
-    if (!peek) return
-    /* The entry this panel is summarising is the one most likely to be
-       opened next, and its prose is a separate 130KB chunk. Fetching it now
-       means the overlay has nothing to wait for later. */
-    void import('../lib/cardDetails').then((m) => m.loadDetail(peek.id).catch(() => {}))
-    document.documentElement.classList.add('has-peek')
-    const onKey = (e: KeyboardEvent) => {
-      // The overlay is on top, so Escape belongs to it first.
-      if (e.key === 'Escape' && !document.querySelector('.overlay-sheet')) closePeek()
-    }
-    window.addEventListener('keydown', onKey)
-    return () => {
-      document.documentElement.classList.remove('has-peek')
-      window.removeEventListener('keydown', onKey)
-    }
-  }, [peek, closePeek])
+    update({ card: card.id })
+  }, [openCardId, navigate, tab, hide, picturesOnly])
 
   /* The overlay: a whole card entry, over the grid, without leaving it.
 
@@ -1045,7 +577,12 @@ export function HomePage() {
       return
     }
     const card = cards.find((c) => c.id === openCardId)
-    if (!card) return
+    /* A link to a card that is not in the database would leave an empty,
+       dimmed screen. Drop the stale id and show the list. */
+    if (!card) {
+      update({ card: undefined }, { replace: true })
+      return
+    }
     /* A ?card= link shared to a phone would otherwise land on the gallery
        with the overlay suppressed and no sign of what was meant. Below the
        width where the overlay exists, the link resolves to the card's own
@@ -1720,18 +1257,6 @@ export function HomePage() {
         </div>
       )}
 
-      <PeekPanel
-        card={peek}
-        onBack={trail.length > 0 ? goBack : undefined}
-        onRandom={openRandom}
-        onClose={closePeek}
-        /* The peek is deliberately left open. Closing it first took the
-           360px back off the page, which re-columned all 298 tiles a frame
-           before the overlay arrived to cover them — the flash. It sits
-           under the scrim instead, and is still there when the overlay
-           closes, which is also where you were. */
-        onOpenFull={(id) => update({ card: id })}
-      />
 
       {openCardId && (
         <div className="overlay-scrim" onClick={closeCard}>
@@ -1749,6 +1274,13 @@ export function HomePage() {
               aria-label="Close entry"
             >
               ✕
+            </button>
+            <button type="button" className="overlay-random" onClick={openRandom}>
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+                <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                <circle cx="4.6" cy="4.6" r="1.25" /><circle cx="11.4" cy="4.6" r="1.25" /><circle cx="8" cy="8" r="1.25" /><circle cx="4.6" cy="11.4" r="1.25" /><circle cx="11.4" cy="11.4" r="1.25" />
+              </svg>
+              Random
             </button>
             {/* The list card draws the sheet immediately — photograph, name,
                 set line, open question, price — and the prose fills in under
@@ -1780,8 +1312,7 @@ export function HomePage() {
               <DexTile
                 key={card.id}
                 card={card}
-                peeked={peek?.id === card.id}
-                onOpen={(el) => showPeek(card, el)}
+                onOpen={() => update({ card: card.id })}
               />
             )
           }
@@ -1799,7 +1330,7 @@ export function HomePage() {
                  exactly one carries it: the one being opened. The class comes
                  off on the way back. */
               viewTransition
-              className={`card-tile${peek?.id === card.id ? ' is-peeked' : ''}`}
+              className="card-tile"
               onClick={(e) => {
                 /* Anything that means "open this somewhere else" is left
                    alone: a modifier click, a middle click, a click with the
@@ -1807,8 +1338,9 @@ export function HomePage() {
                    ours. */
                 if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
                 if (window.matchMedia('(min-width: 1024px)').matches) {
+                  /* Straight to the big view, which has its own URL. */
                   e.preventDefault()
-                  showPeek(card, e.currentTarget)
+                  update({ card: card.id })
                   return
                 }
                 document

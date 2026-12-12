@@ -210,22 +210,23 @@ function RootLayout() {
               <span>Fictional Rookie Cards</span>
             </Link>
             <p>The database of every fictional character's rookie card.</p>
-            <p className="foot-total">{SITE_STATS.total} cards in all</p>
+            <p className="foot-total">{SITE_STATS.total.toLocaleString('en-GB')} cards in all</p>
           </div>
           <nav className="foot-cols" aria-label="Footer">
             <div className="foot-col">
               <h2>Lists</h2>
               <Link to="/">All cards</Link>
               <Link to="/$list/" params={{ list: 'rookies' }}>Rookies</Link>
+              <Link to="/$list/" params={{ list: 'universe' }}>Franchise Firsts</Link>
               <Link to="/$list/" params={{ list: 'pokemon' }}>Pokémon</Link>
               <Link to="/$list/" params={{ list: 'tcg' }}>Trading card games</Link>
-              <Link to="/new/">Recently added</Link>
+              <Link to="/new/">New additions</Link>
             </div>
             <div className="foot-col">
               <h2>Learn</h2>
               <Link to="/method/">Definition of a rookie card</Link>
               <Link to="/franchises/">Franchises</Link>
-              <Link to="/history/">Before the first card</Link>
+              <Link to="/history/">History of cards</Link>
               {/* The only link to it anywhere. */}
               <Link to="/eggs/">Hidden things</Link>
             </div>

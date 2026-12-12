@@ -116,18 +116,6 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
                   {card.franchise.trim() !== universe && ` · ${card.franchise.trim()}`}
                 </div>
               )}
-              {/* Up beside the universe, where a reader who doubts the entry
-                  sees it before reading on. It carries the card, so the form
-                  opens already knowing which entry is being questioned. */}
-              {SUBMISSIONS_OPEN && (
-                <Link
-                  to="/contribute/"
-                  search={{ card: card.id, kind: 'correction' }}
-                  className="fix-link"
-                >
-                  Send correction/suggestion
-                </Link>
-              )}
             </div>
           )}
           {/* A set name is an identifier, not prose: "Gum Inc." and "No.006

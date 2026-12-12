@@ -540,8 +540,8 @@ main:focus {
 /* On the page it points at, the link is a self-link. Say so rather than
    inviting a click that goes nowhere. */
 .rule-link[aria-current='page'] {
-  color: var(--ink-faint);
-  border-bottom-color: transparent;
+  color: var(--ink);
+  border-bottom-color: var(--accent);
   pointer-events: none;
 }
 
@@ -1292,11 +1292,12 @@ main:focus {
 /* Still quiet — no badge, no box — but set in the brand's money colour, the
    same as the value on a tile, so the two pages agree. */
 .detail-info .value-badge {
-  display: inline-block;
-  margin-top: 0.6rem;
-  font-family: var(--mono);
-  font-size: 0.9rem;
-  color: var(--value);
+  display: block;
+  margin-top: 0.75rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
   font-variant-numeric: tabular-nums;
 }
 
@@ -6077,9 +6078,6 @@ html.has-peek body {
   letter-spacing: 0.04em;
   line-height: 1.3;
 }
-.rule-link[aria-current='page'] .new-count-badge {
-  background: var(--ink-faint);
-}
 .new-link {
   white-space: nowrap;
 }
@@ -7098,4 +7096,52 @@ body {
   .toolbar .ticks.is-open {
     flex-direction: column;
   }
+}
+
+/* Review fixes, 12 Dec. */
+.card-tile:focus-visible {
+  outline-offset: -2px;
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 640px) {
+  /* iOS zooms into any text field under 16px. */
+  .toolbar .search-input,
+  .toolbar .pill-select select,
+  .mast-search input {
+    font-size: 16px;
+  }
+
+  /* The tips are hidden on a phone, but their boxes still widened the
+     swipeable tabs row into empty space. */
+  .toolbar .tabs .tab-tip {
+    display: none;
+  }
+}
+
+/* Random inside the big view, beside the close button: roll again without
+   closing. Each roll is its own ?card= URL, so Back walks the rolls. */
+.overlay-random {
+  position: absolute;
+  top: 1rem;
+  right: 3.9rem;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 2.2rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--border-control);
+  border-radius: 999px;
+  background: var(--bg-surface);
+  color: var(--ink-soft);
+  font: 500 0.82rem var(--sans);
+  cursor: pointer;
+  transition: color var(--ease), border-color var(--ease);
+}
+
+.overlay-random:hover {
+  color: var(--accent);
+  border-color: var(--accent);
 }
