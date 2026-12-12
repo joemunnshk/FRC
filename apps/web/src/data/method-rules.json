@@ -22,19 +22,19 @@
   "filters": [
     {
       "id": "stickers",
-      "term": "Hide stickers",
-      "body": "Swaps each sticker for the same character’s first card that is not a sticker."
+      "term": "Stickers",
+      "body": "Turn off to swap each sticker for the same character’s first card that is not a sticker."
     },
     {
       "id": "oddballs",
-      "term": "Hide oddballs",
-      "body": "Swaps menko, phone cards, Carddass, playing cards, giveaways and other non-standard cards for the character’s first standard trading card. We’re open to feedback on what counts as an oddball.",
+      "term": "Oddballs",
+      "body": "Turn off to swap menko, phone cards, Carddass, playing cards, giveaways and other non-standard cards for the character’s first standard trading card. We’re open to feedback on what counts as an oddball.",
       "link": "Tell us what you think"
     },
     {
       "id": "cameos",
-      "term": "Hide cameos",
-      "body": "Swaps each cameo for the first card the character is the subject of. A cameo is a card where the character is there but is not what the card is about: small or in the background, cut off, seen from behind, one face in a group, or shown only as a logo, a silhouette or a toy. Where no such card has been found yet, the cameo stays."
+      "term": "Cameos",
+      "body": "Turn off to swap each cameo for the first card the character is the subject of. A cameo is a card where the character is there but is not what the card is about: small or in the background, cut off, seen from behind, one face in a group, or shown only as a logo, a silhouette or a toy. Where no such card has been found yet, the cameo stays."
     },
     {
       "id": "tcg",
@@ -43,7 +43,7 @@
     },
     {
       "id": "pictures",
-      "term": "Hide cards without pictures",
+      "term": "Cards without pictures",
       "body": "If you have a photo of one of them, or know where to find a photo, please send it in.",
       "link": "Send a photo or suggestion"
     }

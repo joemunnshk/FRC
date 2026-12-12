@@ -589,11 +589,13 @@ function EggStage({ egg }: { egg: Egg | null }) {
 /** A tickbox with an (i) that explains it, in the definition page's words. */
 function TickRow({
   id,
+  label,
   open,
   onToggle,
   children,
 }: {
   id: string
+  label: string
   open: boolean
   onToggle: (id: string | null) => void
   children: React.ReactNode
@@ -603,12 +605,12 @@ function TickRow({
      wrapped to the left of the window and it would run off the screen. */
   const [fromLeft, setFromLeft] = useState(false)
   return (
-    <div className="tick-row">
+    <div className={`tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`}>
       {children}
       <button
         type="button"
         className="tick-info"
-        aria-label={`About “${help.term}”`}
+        aria-label={`About “${label}”`}
         aria-expanded={open}
         aria-controls={`tick-tip-${id}`}
         onClick={(e) => {
@@ -1567,9 +1569,10 @@ export function HomePage() {
             </select>
           </label>
 
-          {/* The tickboxes, one above another at the end of the row, so the
-              dropdowns before them line up from list to list. On a phone the
-              button shows them as a dropdown. */}
+          {/* The switches: their own row under the dropdowns on a desktop,
+              an "Include" list in a dropdown on a phone. Each one says what
+              is shown, so on means "in the list". The URL still records the
+              hide flags, so old links keep working. */}
           <div className="ticks-wrap" ref={ticksRef}>
           <button
             type="button"
@@ -1585,12 +1588,68 @@ export function HomePage() {
               <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </button>
-          <div id="tick-options" className={`ticks${showTicks ? ' is-open' : ''}`}>
-            {isPokemon && (
-              <TickRow id="tcg" open={tickTip === 'tcg'} onToggle={setTickTip}>
+          <div id="tick-options" className={`ticks${showTicks ? ' is-open' : ''}`} role="group" aria-labelledby="ticks-label">
+            <span id="ticks-label" className="ticks-label">Include</span>
+            {/* Stickers are graded and count as firsts here, but some
+                collectors want cardboard only. */}
+            {hasStickers && (
+              <TickRow id="stickers" label="Stickers" open={tickTip === 'stickers'} onToggle={setTickTip}>
                 <label className="control tick">
                   <input
                     type="checkbox"
+                    role="switch"
+                    checked={!cardsOnly}
+                    onChange={(e) => update({ cards: e.target.checked ? undefined : true })}
+                  />
+                  <span>Stickers</span>
+                </label>
+              </TickRow>
+            )}
+            {hasOddballs && (
+              <TickRow id="oddballs" label="Oddballs" open={tickTip === 'oddballs'} onToggle={setTickTip}>
+                <label className="control tick">
+                  <input
+                    type="checkbox"
+                    role="switch"
+                    checked={!noOddballs}
+                    onChange={(e) => update({ odd: e.target.checked ? undefined : true })}
+                  />
+                  <span>Oddballs</span>
+                </label>
+              </TickRow>
+            )}
+            {hasCameos && (
+              <TickRow id="cameos" label="Cameos" open={tickTip === 'cameos'} onToggle={setTickTip}>
+                <label className="control tick">
+                  <input
+                    type="checkbox"
+                    role="switch"
+                    checked={!noCameos}
+                    onChange={(e) => update({ cameo: e.target.checked ? undefined : true })}
+                  />
+                  <span>Cameos</span>
+                </label>
+              </TickRow>
+            )}
+            <TickRow id="pictures" label="Cards without pictures" open={tickTip === 'pictures'} onToggle={setTickTip}>
+              <label className="control tick">
+                <input
+                  type="checkbox"
+                  role="switch"
+                  checked={!picturesOnly}
+                  onChange={(e) => update({ nopics: e.target.checked ? true : undefined })}
+                />
+                <span>Cards without pictures</span>
+              </label>
+            </TickRow>
+            {/* Not an include: it swaps each Pokémon's card for its first
+                game card, so it sits apart at the end of the row. */}
+            {isPokemon && (
+              <TickRow id="tcg" label="Pokémon TCG only" open={tickTip === 'tcg'} onToggle={setTickTip}>
+                <label className="control tick tick-apart">
+                  <input
+                    type="checkbox"
+                    role="switch"
                     checked={tcgOnly}
                     onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
                   />
@@ -1598,54 +1657,6 @@ export function HomePage() {
                 </label>
               </TickRow>
             )}
-            {/* Stickers are graded and count as firsts here, but some
-                collectors want cardboard only. */}
-            {hasStickers && (
-              <TickRow id="stickers" open={tickTip === 'stickers'} onToggle={setTickTip}>
-                <label className="control tick">
-                  <input
-                    type="checkbox"
-                    checked={cardsOnly}
-                    onChange={(e) => update({ cards: e.target.checked ? true : undefined })}
-                  />
-                  <span>Hide stickers</span>
-                </label>
-              </TickRow>
-            )}
-            {hasOddballs && (
-              <TickRow id="oddballs" open={tickTip === 'oddballs'} onToggle={setTickTip}>
-                <label className="control tick">
-                  <input
-                    type="checkbox"
-                    checked={noOddballs}
-                    onChange={(e) => update({ odd: e.target.checked ? true : undefined })}
-                  />
-                  <span>Hide oddballs</span>
-                </label>
-              </TickRow>
-            )}
-            {hasCameos && (
-              <TickRow id="cameos" open={tickTip === 'cameos'} onToggle={setTickTip}>
-                <label className="control tick">
-                  <input
-                    type="checkbox"
-                    checked={noCameos}
-                    onChange={(e) => update({ cameo: e.target.checked ? true : undefined })}
-                  />
-                  <span>Hide cameos</span>
-                </label>
-              </TickRow>
-            )}
-            <TickRow id="pictures" open={tickTip === 'pictures'} onToggle={setTickTip}>
-              <label className="control tick">
-                <input
-                  type="checkbox"
-                  checked={picturesOnly}
-                  onChange={(e) => update({ nopics: e.target.checked ? undefined : true })}
-                />
-                <span>Hide cards without pictures</span>
-              </label>
-            </TickRow>
           </div>
           </div>
 
