@@ -223,6 +223,9 @@ function RootLayout() {
         <Link to="/franchises/" className="foot-link">
           Franchises
         </Link>
+        <Link to="/history/" className="foot-link">
+          Before the first card
+        </Link>
         {LEGAL_READY && (
           <>
             <Link to="/terms/" className="foot-link">

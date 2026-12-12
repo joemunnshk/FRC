@@ -6303,3 +6303,85 @@ html.has-peek body {
     padding: 0.6rem 1rem;
   }
 }
+
+/* --- History: the cards before the cards ------------------------------- */
+
+.history-list {
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 2.5rem;
+}
+
+.history-item {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.history-art img,
+.history-none {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 380px;
+  object-fit: contain;
+  border-radius: 4px;
+  background: var(--bg-subtle);
+}
+
+.history-none {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 5 / 7;
+  color: var(--ink-faint);
+  font-size: 0.86rem;
+}
+
+.history-date {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.history-body h2 {
+  margin: 0.35rem 0 0.6rem;
+}
+
+.history-body p {
+  max-width: 38rem;
+}
+
+.history-credit {
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+}
+
+.history-credit a,
+.history-next a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+.history-next {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 640px) {
+  .history-item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .history-art img {
+    max-height: 320px;
+  }
+}

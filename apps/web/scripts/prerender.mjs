@@ -523,6 +523,20 @@ writeFileSync(
 )
 console.log(`franchise pages: ${franchisePages.length}`)
 
+/* The history page: the oldest cards, before any rookie card. */
+mkdirSync(join(dist, 'history'), { recursive: true })
+writeFileSync(
+  join(dist, 'history', 'index.html'),
+  await page(
+    '/history/',
+    franchiseHead(
+      'Before the first rookie card: the oldest playing cards | Fictional Rookie Cards',
+      'The oldest cards that survive, from a Chinese card of about 1400 and the hunting packs of the 1430s to the Cloisters deck and the 1679 Popish Plot pack.',
+      '/history/',
+    ),
+  ),
+)
+
 const today = new Date().toISOString().slice(0, 10)
 const urls = [
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
@@ -532,6 +546,7 @@ const urls = [
   `  <url><loc>${SITE}/franchise/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/tcg/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/pokemon/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
+  `  <url><loc>${SITE}/history/</loc><lastmod>${today}</lastmod><priority>0.6</priority></url>`,
   `  <url><loc>${SITE}/franchises/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,
   ...franchisePages.map((f) => `  <url><loc>${SITE}/franchise/${f.slug}/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`),
   `  <url><loc>${SITE}/eggs/</loc><lastmod>${today}</lastmod><priority>0.4</priority></url>`,

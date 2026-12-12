@@ -51,3 +51,4 @@ export function usePageTitle(title: string) {
 
 export const franchiseTitle = (name: string) => `${name} first cards: every character’s rookie card | ${SITE}`
 export const FRANCHISES_TITLE = `Franchises | ${SITE}`
+export const HISTORY_TITLE = `Before the first rookie card: the oldest playing cards | ${SITE}`
