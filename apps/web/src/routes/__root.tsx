@@ -335,6 +335,24 @@ function MastMenu({ cardId }: { cardId?: string }) {
     }
   }, [open])
   const close = () => setOpen(false)
+  const navigate = useNavigate()
+  /* Once the page is scrolled the toolbar is far above, and the compact bar
+     has no room for a search box. This takes you to the list's own search,
+     going to the home page first on a page that has none. */
+  const search = () => {
+    close()
+    const focus = () => {
+      const input = document.querySelector<HTMLInputElement>('.toolbar .search-input')
+      if (!input) return false
+      const top = input.getBoundingClientRect().top + window.scrollY - 140
+      window.scrollTo({ top: Math.max(0, top) })
+      input.focus({ preventScroll: true })
+      return true
+    }
+    if (!focus()) {
+      void navigate({ to: '/' }).then(() => setTimeout(focus, 50))
+    }
+  }
   return (
     <div className="mast-menu-wrap" ref={box}>
       <button
@@ -351,6 +369,19 @@ function MastMenu({ cardId }: { cardId?: string }) {
       </button>
       {open && (
         <nav id="mast-menu" className="mast-menu" aria-label="Menu">
+          <button type="button" className="mast-menu-search" onClick={search}>
+            Search cards
+            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
+              <circle cx="7" cy="7" r="4.6" />
+              <path d="M10.5 10.5L14 14" />
+            </svg>
+          </button>
+          <div className="mast-menu-lists">
+            <Link to="/" onClick={close}>Rookies</Link>
+            <Link to="/$list/" params={{ list: 'franchise' }} onClick={close}>Franchise Firsts</Link>
+            <Link to="/$list/" params={{ list: 'tcg' }} onClick={close}>TCGs</Link>
+            <Link to="/$list/" params={{ list: 'pokemon' }} onClick={close}>Pokémon</Link>
+          </div>
           {SUBMISSIONS_OPEN && (
             <Link to="/contribute/" search={cardId ? { card: cardId, kind: 'correction' } : {}} onClick={close}>
               Suggest an edit

@@ -6879,8 +6879,47 @@ body {
     background: rgba(255, 255, 255, 0.06);
   }
 
-  .mast-menu a:first-child {
+  .mast-menu > a[href*='contribute'] {
     color: var(--accent);
+  }
+
+  .mast-menu a,
+  .mast-menu-search {
+    min-height: 2.75rem;
+  }
+
+  .mast-menu-search {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0.75rem 0.85rem;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--ink);
+    font: 500 0.95rem var(--sans);
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .mast-menu-search:hover {
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  /* The four lists, two by two, set apart from the pages below them. */
+  .mast-menu-lists {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0.2rem 0;
+    padding: 0.2rem 0;
+    border-block: 1px solid var(--border);
+  }
+
+  .mast-menu-lists a {
+    padding: 0.65rem 0.85rem;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
   }
 }
 
@@ -7144,4 +7183,78 @@ body {
 .overlay-random:hover {
   color: var(--accent);
   border-color: var(--accent);
+}
+
+/* ---------------------------------------------------------------------------
+   Review round 2, 12 Dec. */
+
+/* Desktop: the list starts on the first screen. The header loses the empty
+   band under the tagline, and the hero card is sized from the window's
+   height so the tabs and search clear an 800px window. */
+@media (min-width: 641px) {
+  :root {
+    --he: 184px;
+  }
+}
+
+.hero-set {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  letter-spacing: 0;
+}
+
+@media (min-width: 861px) {
+  .hero {
+    padding-top: 1.25rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .hero-card {
+    width: min(100%, 360px, calc((100svh - 420px) * 5 / 7));
+  }
+
+  .hero-title {
+    font-size: clamp(2.2rem, 3.6vw, 3.3rem);
+  }
+
+  .hero-stage {
+    margin-top: 1.1rem;
+  }
+
+  .hero-year {
+    font-size: clamp(3rem, 4.6vw, 4.4rem);
+  }
+
+  .hero-picker {
+    margin-top: 1.1rem;
+  }
+
+  /* One left edge for the header, hero, toolbar, grid and footer. */
+  .mast-inner,
+  .hero,
+  .toolbar > *,
+  .card-grid,
+  .site-foot {
+    box-sizing: border-box;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+/* Phone card pages: the photograph no longer fills the first screen, so the
+   card's name is on it. */
+@media (max-width: 640px) {
+  .detail-layout .card-photos .photo-stage {
+    aspect-ratio: auto;
+    height: 44svh;
+    padding: 0.75rem;
+  }
+
+  .detail-layout .no-card-art {
+    aspect-ratio: auto;
+    min-height: 8rem;
+  }
 }
