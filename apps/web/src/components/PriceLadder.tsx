@@ -1,4 +1,4 @@
-import { sortedGradedPrices, type Card, type GradedPrice } from '../lib/cards'
+import { sortedGradedPrices, type Card, type GradedPrice } from '../lib/cardBasics'
 
 /**
  * What the card sells for, one row per grade.

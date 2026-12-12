@@ -1,18 +1,18 @@
 import { createFileRoute, notFound } from '@tanstack/react-router'
-import { cards } from '../lib/cards'
 import { CardDetail } from '../components/CardDetail'
 import { cardTitle, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createFileRoute('/cards/$cardId')({
   loader: async ({ params }) => {
-    const card = cards.find((c) => c.id === params.cardId)
-    if (!card) throw notFound()
     /* Imported here rather than at the top of the file, and that is the whole
-       point of it: the module is small, and it fetches only this card's own
-       detail file (public/card-data/<id>.json), never the whole collection's
-       prose. */
-    const { loadFullCard } = await import('../lib/cardDetails')
-    return loadFullCard(card)
+       point of it: the page fetches one small file, public/card-data/<id>.json,
+       which holds the card, its prose and the cards it links to. It used to
+       look the card up in the whole collection first, which made every card
+       page download all 1,900 entries to draw one. */
+    const { loadCardPage } = await import('../lib/cardDetails')
+    const page = await loadCardPage(params.cardId)
+    if (!page) throw notFound()
+    return page
   },
   component: CardDetailPage,
 })
@@ -27,7 +27,7 @@ export const Route = createFileRoute('/cards/$cardId')({
  * photographs that had been replaced.
  */
 function CardDetailPage() {
-  const card = Route.useLoaderData()
+  const { card, context } = Route.useLoaderData()
   usePageTitle(cardTitle(card.character, card.year))
-  return <CardDetail card={card} />
+  return <CardDetail card={card} context={context} />
 }

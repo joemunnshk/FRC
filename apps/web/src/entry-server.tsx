@@ -3,6 +3,12 @@ import { renderToString } from 'react-dom/server'
 import { createMemoryHistory, createRouter, RouterProvider } from '@tanstack/react-router'
 import { routeTree } from './routeTree.gen'
 
+/* For prerender.mjs: what each card-data file carries, and the franchise
+   pages to write. Computed here because the build script cannot import
+   TypeScript, and this bundle can. */
+export { cardPagePayload } from './lib/cardContext'
+export { franchisePages } from './lib/franchises'
+
 /**
  * The same app, rendered to HTML at build time.
  *

@@ -53,7 +53,7 @@ globalThis.window ??= {
    is rendered through this and written into the shell, so a deployed page is
    the real page rather than an empty div waiting for 132KB of JavaScript.
    The browser hydrates what is already there. */
-const { render } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
+const { render, cardPagePayload, franchisePages } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
 
 /**
  * The rendered app, in the shell, with the page's own head.
@@ -461,6 +461,61 @@ writeFileSync(
   ),
 )
 
+
+/* Each card's data file gets the card itself and the cards it links to, so a
+   card page fetches this one file and never the whole collection. */
+{
+  const dataDir = join(dist, 'card-data')
+  let n = 0
+  for (const c of cards) {
+    const file = join(dataDir, `${c.id}.json`)
+    if (!existsSync(file)) continue
+    const payload = cardPagePayload(c.id)
+    if (!payload) continue
+    const detail = JSON.parse(readFileSync(file, 'utf8'))
+    writeFileSync(file, JSON.stringify({ ...detail, card: payload.card, context: payload.context }))
+    n++
+  }
+  console.log(`card-data: ${n} files now carry their card and context`)
+}
+
+/* A page per franchise, and the index of them. */
+const franchiseHead = (title, desc, url) =>
+  [
+    `<title>${esc(title)}</title>`,
+    `<meta name="description" content="${esc(desc)}" />`,
+    `<link rel="canonical" href="${SITE}${url}" />`,
+    `<meta property="og:type" content="website" />`,
+    `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
+    `<meta property="og:title" content="${esc(title)}" />`,
+    `<meta property="og:description" content="${esc(desc)}" />`,
+    `<meta property="og:url" content="${SITE}${url}" />`,
+    `<meta property="og:image" content="${SITE}/og.jpg" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+  ].join('\n    ')
+for (const f of franchisePages) {
+  const first = f.cards[0]
+  const names = f.cards.slice(0, 4).map((c) => c.character).join(', ')
+  const title = `${f.name} first cards: every character’s rookie card | Fictional Rookie Cards`
+  const desc = `The first trading card ever printed for ${f.cards.length} ${f.name} characters, oldest first, from ${first.character} in ${first.year}. Including ${names}.`
+  const url = `/franchise/${f.slug}/`
+  mkdirSync(join(dist, 'franchise', f.slug), { recursive: true })
+  writeFileSync(join(dist, 'franchise', f.slug, 'index.html'), await page(url, franchiseHead(title, desc, url)))
+}
+mkdirSync(join(dist, 'franchises'), { recursive: true })
+writeFileSync(
+  join(dist, 'franchises', 'index.html'),
+  await page(
+    '/franchises/',
+    franchiseHead(
+      'Franchises | Fictional Rookie Cards',
+      `First trading cards by franchise: ${franchisePages.length} franchises, from Marvel and Star Wars to Disney, each with every character’s first card.`,
+      '/franchises/',
+    ),
+  ),
+)
+console.log(`franchise pages: ${franchisePages.length}`)
+
 const today = new Date().toISOString().slice(0, 10)
 const urls = [
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
@@ -470,6 +525,8 @@ const urls = [
   `  <url><loc>${SITE}/franchise/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/tcg/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/pokemon/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
+  `  <url><loc>${SITE}/franchises/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,
+  ...franchisePages.map((f) => `  <url><loc>${SITE}/franchise/${f.slug}/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`),
   `  <url><loc>${SITE}/eggs/</loc><lastmod>${today}</lastmod><priority>0.4</priority></url>`,
 ]
   .concat(

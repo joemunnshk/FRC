@@ -1,4 +1,5 @@
-import type { Card, ExampleCert, GradedPrice, Source } from './cards'
+import type { Card, ExampleCert, GradedPrice, Source } from './cardBasics'
+import type { CardContext } from './cardContext'
 
 /**
  * Everything about a card that only its own page shows.
@@ -50,6 +51,12 @@ export type FullCard = Card & CardDetail
  * the browser's bundle entirely.
  */
 const cache = new Map<string, CardDetail>()
+/** What a built card-data file carries beyond the prose (see prerender.mjs). */
+interface CardPageExtra {
+  card: Card
+  context: CardContext
+}
+const pages = new Map<string, CardPageExtra>()
 const pending = new Map<string, Promise<CardDetail>>()
 
 export function cachedDetail(id: string): CardDetail | undefined {
@@ -72,7 +79,9 @@ export function loadDetail(id: string): Promise<CardDetail> {
     } else {
       const res = await fetch(`${import.meta.env.BASE_URL}card-data/${id}.json`)
       if (!res.ok) throw new Error(`Card detail ${id}: HTTP ${res.status}`)
-      detail = (await res.json()) as CardDetail
+      const { card: listCard, context, ...rest } = (await res.json()) as CardDetail & Partial<CardPageExtra>
+      detail = rest as CardDetail
+      if (listCard && context) pages.set(id, { card: listCard, context })
     }
     cache.set(id, detail)
     pending.delete(id)
@@ -85,4 +94,30 @@ export function loadDetail(id: string): Promise<CardDetail> {
 
 export async function loadFullCard(card: Card): Promise<FullCard> {
   return { ...card, ...(await loadDetail(card.id)) }
+}
+
+/**
+ * Everything a card's own page needs, without the collection.
+ *
+ * The built card-data/<id>.json carries the card's list fields and its
+ * context (neighbours, pairs, related cards) beside the prose, so the page
+ * fetches one small file. In development, where nothing has been built, the
+ * context is worked out from the collection instead. Null for an id that is
+ * not a card.
+ */
+export async function loadCardPage(id: string): Promise<{ card: FullCard; context: CardContext } | null> {
+  if (!/^[a-z0-9-]+$/.test(id)) return null
+  if (!import.meta.env.SSR) {
+    try {
+      const detail = await loadDetail(id)
+      const page = pages.get(id)
+      if (page) return { card: { ...page.card, ...detail }, context: page.context }
+    } catch {
+      return null
+    }
+  }
+  const { cardPagePayload } = await import('./cardContext')
+  const payload = cardPagePayload(id)
+  if (!payload) return null
+  return { card: { ...payload.card, ...(await loadDetail(id)) }, context: payload.context }
 }

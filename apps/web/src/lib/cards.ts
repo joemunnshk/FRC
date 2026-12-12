@@ -2,227 +2,10 @@ import raw from '../data/cards.json'
 import HEAD_IDS from '../data/heads.json'
 import POKEDEX from '../data/pokedex.json'
 import { getUniverse } from './universes'
-
-/**
- * 'pokemon-tcg' holds a Pokémon's first Pokémon Card Game card when its first
- * card of any kind is something else (a Bandai Carddass, say). Those entries
- * appear only in the Pokémon list with "Pokémon TCG only" ticked.
- *
- * 'cards-only' holds a character's first card that is not a sticker, when the
- * first of any kind is one. Those appear only with "Hide stickers" ticked.
- *
- * 'ordinary-only' does the same for menko and telephone cards.
- */
-export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg' | 'cards-only' | 'ordinary-only'
-
-/** A reference backing up the claims in a card's entry. */
-export interface Source {
-  /** What the reader sees, e.g. "PSA CardFacts" — not a bare URL. */
-  label: string
-  url: string
-}
-
-/**
- * Not every card has a raw single's price. A few only ever trade sealed, as a
- * complete set, or at an asking price nobody has met — and the ones that were
- * never printed have no price at all. The grid says which, rather than passing
- * a graded figure off as a raw one.
- */
-export type PriceBasis = 'raw' | 'mixed' | 'graded' | 'sealed' | 'set' | 'asking' | 'none'
-
-/** The chip shown before the figure. 'raw' and 'none' get none. */
-export const PRICE_BASIS_LABEL: Record<PriceBasis, string> = {
-  raw: '',
-  mixed: 'all grades',
-  graded: 'graded',
-  sealed: 'sealed',
-  set: 'set',
-  asking: 'asking',
-  none: '',
-}
-
-/**
- * How many of this card PSA has graded, and at what grades.
- *
- * Read from PSA's own population report, which is the only published count of
- * how many copies of a card exist in certified holders. It is not how many
- * exist: most cards were never sent in, and a population of 48 for a 1998
- * title card says the card is rarely graded as much as it says it is rare.
- *
- * It also moves. Every figure carries the date it was read.
- */
-export interface PsaPop {
-  /** The card number as PSA's report lists it, which is how the row was found. */
-  cardNo: string
-  /** Every certified copy, all grades. */
-  total: number
-  /** Grade to count, highest first in the report. Grades with none are left out. */
-  byGrade: Record<string, number>
-  /** The day the report was read, ISO. These counts rise over time. */
-  checked: string
-  /** The report itself. */
-  source: string
-}
-
-export interface GradedPrice {
-  /** As the grading company writes it, e.g. "PSA 8" or "CGC NM 7". */
-  grade: string
-  /** A sold price, already formatted: "$2,375". */
-  price: string
-  /**
-   * How many sold listings the figure is a median of. Shown to the reader,
-   * because a rung resting on one sale deserves less weight than one resting
-   * on five, and hiding that would make a thin ladder look authoritative.
-   */
-  sales?: number
-}
-
-/**
- * The graders actually represented in this collection. Most slabs are PSA, but
- * the photographs include CGC, SGC, BGS, MGC, MVP and GMA holders, and naming
- * the real one is more useful than pretending every slab is a PSA.
- */
-export type Grader = 'PSA' | 'CGC' | 'SGC' | 'BGS' | 'MGC' | 'MVP' | 'GMA' | 'VGS'
-
-export interface ExampleCert {
-  grader: Grader
-  grade: string
-  /**
-   * The number printed on the label. Optional: a photograph can show the grade
-   * plainly while the cert line is too small to read, and inventing one would
-   * publish a lookup that leads nowhere.
-   */
-  cert?: string
-}
-
-/**
- * Graders that publish a cert lookup keyed on the number printed on the label.
- * The smaller companies have no public lookup, so their certs are shown as
- * plain text rather than as a link that would go nowhere.
- */
-export const CERT_LOOKUP: Partial<Record<Grader, (cert: string) => string>> = {
-  PSA: (c) => `https://www.psacard.com/cert/${c}`,
-  CGC: (c) => `https://www.cgccards.com/certlookup/${c}/`,
-  SGC: (c) => `https://gosgc.com/cert/${c}`,
-  BGS: (c) => `https://www.beckett.com/grading/card-lookup?certnum=${c}`,
-}
-
-/**
- * A card as the gallery and the checklist need it.
- *
- * Six fields live in card-details.json instead — description, funFacts,
- * estimatedValue, gradedPrices, exampleCert and sources. They are 85% of the
- * data by weight and nothing outside a card's own page reads them, and the
- * home page was downloading all of it to draw a grid of names and prices.
- * See lib/cardDetails.ts, which only the card and method routes import.
- */
-export interface Card {
-  id: string
-  /** The entry is a sticker, so the "Hide stickers" box takes it off the lists. */
-  sticker?: true
-  /** On a sticker: the id of the character's first card that is not one. */
-  cardInstead?: string
-  /** Not a standard trading card (see Hidden), so "Hide oddballs" swaps it. */
-  oddball?: true
-  /** On one of those: the id of the character's first ordinary card, if it has one. */
-  ordinaryInstead?: string
-  franchise: string
-  character: string
-  year: number
-  setInfo: string
-  /**
-   * The one-line price for the grid, always in US dollars: "$25 – $140",
-   * "Under $1", "—". Derived from estimatedValue but authored, not parsed, so
-   * no tile ever shows a truncated sentence or a foreign currency symbol.
-   */
-  rawPriceUsd: string
-  /** What rawPriceUsd is a price for. Most are ungraded singles. */
-  priceBasis: PriceBasis
-  /**
-   * The one price the list shows: the median of ungraded sold copies, in
-   * whatever condition they sold in (lightly played counts; it is not a mint
-   * price). rawPriceUsd stays as the spread behind it, shown when the card is
-   * opened. Where the price notes give no median, it is the midpoint of the
-   * spread (rawMedianFromRange), until the card is re-priced.
-   */
-  rawMedian?: string
-  /** How many sold copies rawMedian rests on, where the notes say. */
-  rawSales?: number
-  rawMedianFromRange?: boolean
-  /**
-   * Filename in public/cards. Empty when this franchise never had a trading
-   * card.
-   *
-   * This is always the FIRST picture shown, and it is always the best
-   * photograph of the card itself — the graded slab where one exists. Keeping
-   * it a separate field from the ones below is what makes that structural
-   * rather than a convention someone has to remember: there is no array to
-   * get the order of, and no card can accidentally lead with a photograph of
-   * its own packaging.
-   */
-  image: string
-  /**
-   * Further photographs of the same object, in the order they should be
-   * read, shown after `image`.
-   *
-   * Most entries have none and want none: one card, one picture. It is for
-   * the few where the evidence is not all on the card — a promotional folder
-   * that dates the set, a magazine page that proves how it was given away,
-   * the thing still sealed in its bag. Those are the entries where a reader
-   * has to take the database's word for it, and now does not have to.
-   *
-   * Each caption says what the picture SHOWS, not what it proves; the
-   * argument belongs in the entry's prose.
-   */
-  extraImages?: { file: string; caption: string }[]
-  /**
-   * Where this character sits in the National Pokédex. Only Pokémon have one;
-   * it drives the Generation, Region and Type filters on that list.
-   */
-  dex?: DexEntry
-  /**
-   * An entry that exists only so the Pokémon list is complete: a Pokémon
-   * whose first card has not been identified yet. It has no page of its own,
-   * no price and no photograph, is never counted as a card, and never
-   * appears outside the Pokémon list.
-   */
-  virtual?: boolean
-  /** Why no card exists. Empty when the franchise does have one. */
-  noCardReason: string
-  /** Position on Wikipedia's highest-grossing media franchises list, or null. */
-  mediaRank: number | null
-  /** Lifetime franchise revenue in US$ billions, or null for TCG-only entries. */
-  revenueBillions: number | null
-  /** Which tabs this card appears in. A card can belong to both. */
-  categories: Category[]
-  /**
-   * What this entry is unsure about, in its own words: a card number that may
-   * not be the lowest, a date that rests on one source, a claim that could not
-   * be checked. Shown to the reader rather than kept in a tracker, because a
-   * database of "firsts" that never admits doubt is asking to be believed on
-   * faith. Empty when nothing is outstanding.
-   */
-  note: string
-  /**
-   * 'info' when the note explains a choice that has been settled (why this
-   * number and not another, a card shared with someone else) rather than
-   * asking something. Those were all labelled "Still unresolved", which told
-   * a reader that a settled entry was in doubt. Absent means an open question.
-   */
-  noteKind?: 'info'
-  /** A card worth knowing about that the rules leave out, with a link to read more. */
-  mention?: { title: string; text: string; link: string; url: string }
-  /** PSA's population figures, where they have been read for this card. */
-  psaPop?: PsaPop
-  /**
-   * The day this card was released, ISO, where it is known and matters.
-   *
-   * Almost no set is dated finer than a year, and almost nothing needs it.
-   * It is here for the cases where two cards from one year compete to be
-   * their universe's first and only a date can separate them.
-   */
-  released?: string
-}
+export * from './cardBasics'
+import type { Card, Category, DexEntry, Tab, View } from './cardBasics'
+import { TAB_IDS } from './cardBasics'
+import { dexArt } from './cardBasics'
 
 export const cards = raw as Card[]
 
@@ -604,10 +387,7 @@ export const cardsWithPop = cards.filter((c) => c.psaPop).length
  * franchise appears on the highest-grossing list, which is what gives the
  * entry a revenue figure at all.
  */
-export type Tab = 'rookies' | 'universe' | 'tcg' | 'pokemon'
 
-/** The lists, in the order their pills appear. */
-export const TAB_IDS: Tab[] = ['rookies', 'universe', 'tcg', 'pokemon']
 
 export const TAB_LABELS: Record<Tab, string> = {
   pokemon: 'Pokémon',
@@ -665,112 +445,6 @@ export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
   rookies: 'Rookies',
 }
 
-/**
- * A card's set, reduced to the part that is shared by every card in it.
- *
- * `setInfo` is prose, and the tail of it is per-card: "Donruss Marvel Super
- * Heroes #12 — Iron Man run", "Topps Comic Book Heroes sticker 'The Thing-1'".
- * Cutting at the first card number, dash or quote leaves the set itself, which
- * is what two cards from one set actually have in common. Commas are kept on
- * purpose — "PlayStation Collectible Cards, Series 2" and "Series 3" are
- * different sets and must not collapse into one.
- */
-export function getSetKey(setInfo: string): string {
-  return setInfo
-    .split(/[#\u2014\u2013'\u2018\u2019"\u201c\u201d]/)[0]
-    .trim()
-    .replace(/[\s,;:-]+$/, '')
-    .toLowerCase()
-}
-
-/**
- * Chronological order, with a deliberate tiebreak. Plenty of years are busy —
- * 2001 has 16 cards, 1975 has 15 — and left unsorted they arrive in whatever
- * order the data file happens to hold, so a year's Marvel cards scatter among
- * its Pokémon ones.
- *
- * Inside a year the set comes first, because a set is the thing two cards most
- * concretely share: Nathan Drake and Sly Cooper were printed on the same 2012
- * GameStop Italia deck, and sorting by universe split them apart — "Sly
- * Cooper" and "Uncharted" are different universes, with "The Hunger Games"
- * landing between them. Set first keeps a deck, a series or a sticker run
- * consecutive no matter how many franchises it spans; universe and franchise
- * then order the cards within it.
- */
-export function compareChronologically(a: Card, b: Card, newestFirst = false): number {
-  const byYear = newestFirst ? b.year - a.year : a.year - b.year
-  if (byYear !== 0) return byYear
-
-  const setA = getSetKey(a.setInfo)
-  const setB = getSetKey(b.setInfo)
-  if (setA !== setB) return setA.localeCompare(setB)
-
-  const universeA = getUniverse(a.franchise)
-  const universeB = getUniverse(b.franchise)
-  if (universeA !== universeB) return universeA.localeCompare(universeB)
-
-  // Inside a universe, the exact franchise still separates Spider-Man from X-Men.
-  if (a.franchise !== b.franchise) return a.franchise.localeCompare(b.franchise)
-
-  return a.character.localeCompare(b.character)
-}
-
-/**
- * A search string for the card, shaped the way sellers title their listings:
- * year, set, card number. The set's long explanatory tail is dropped, because
- * "— card number unestablished" matches nothing on any marketplace.
- */
-export function buyQuery(card: Card): string {
-  const head = card.setInfo.split(/shown:/i)[0]
-  const core = head
-    .split(/\s+[—–]\s+/)[0]
-    .replace(/[‘’'"“”()]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-  const withYear = core.includes(String(card.year)) ? core : `${card.year} ${core}`
-  return withYear.slice(0, 120)
-}
-
-/**
- * Japanese-market cards are barely traded on eBay and are thick on Mercari, so
- * those entries get a second link. Detected from the set rather than a flag,
- * so it stays right when a set is re-described.
- */
-export function isJapaneseIssue(card: Card): boolean {
-  return /japan|carddass|menko|banpresto|bandai|sanrio|san-x|amada|takara|konami|[぀-ヿ一-鿿]/i.test(
-    `${card.setInfo} ${card.franchise}`,
-  )
-}
-
-/**
- * eBay Partner Network search link. A search rather than a listing: listings
- * end within days, and EPN pays on anything bought in the tracking window, not
- * just the linked item. campid is the FRC campaign; customid tells the reports
- * which page earned it (one per surface, so a link posted on X gets its own).
- * The disclosure that has to sit with these links is EBAY_DISCLOSURE below.
- */
-const EPN_CAMPAIGN_ID = '5339272604'
-export const EBAY_SEARCH = (q: string, customid = 'frc') =>
-  `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(q)}` +
-  `&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=${EPN_CAMPAIGN_ID}` +
-  `&customid=${encodeURIComponent(customid)}&toolid=10001&mkevt=1`
-
-export const EBAY_DISCLOSURE = 'We may earn a commission from eBay links.'
-
-export const MERCARI_SEARCH = (q: string) =>
-  `https://jp.mercari.com/search?keyword=${encodeURIComponent(q)}`
-
-/**
- * Every photograph for a card, primary first.
- *
- * The primary is `image`, always — see the field's own note. A card with no
- * extras returns one entry, which is the case for all but a handful, and the
- * viewer shows no controls for a list of one.
- */
-export function cardImages(card: Card): { file: string; caption: string }[] {
-  if (!card.image) return []
-  return [{ file: card.image, caption: 'The card' }, ...(card.extraImages ?? [])]
-}
 
 /* ---------------------------------------------------------------------------
    Lists as paths
@@ -784,7 +458,6 @@ export function cardImages(card: Card): { file: string; caption: string }[] {
    "/rookies" is accepted and resolves to the same thing.
    --------------------------------------------------------------------------- */
 
-export type View = 'gallery' | 'checklist'
 
 /** The path for a list and a view. */
 /**
@@ -852,31 +525,6 @@ export function listPrice(card: Card): string | null {
   return card.rawMedian ?? card.rawPriceUsd
 }
 
-/** PSA first, then BGS, then SGC, then CGC. Anything else sorts after. */
-const GRADER_ORDER = ['PSA', 'BGS', 'SGC', 'CGC']
-
-/**
- * Graded prices, best grade first.
- *
- * They were stored and printed ascending, so the figure a reader is looking
- * for, the top grade, was last. Highest grade first, and inside one grade the
- * graders in the order collectors rank them, whatever order the data happens
- * to be in.
- */
-export function sortedGradedPrices<T extends { grade: string }>(prices: T[]): T[] {
-  const parse = (g: string) => {
-    const [grader = '', ...rest] = g.split(/\s+/)
-    const n = Number.parseFloat(rest.join(' ').replace(/[^\d.]/g, ''))
-    const rank = GRADER_ORDER.indexOf(grader.toUpperCase())
-    return { n: Number.isFinite(n) ? n : -1, rank: rank === -1 ? GRADER_ORDER.length : rank }
-  }
-  return [...prices].sort((a, b) => {
-    const x = parse(a.grade)
-    const y = parse(b.grade)
-    return y.n - x.n || x.rank - y.rank
-  })
-}
-
 /* ---------------------------------------------------------------------------
    Headshots
    --------------------------------------------------------------------------- */
@@ -914,13 +562,6 @@ export function headSrc(card: Card): string | null {
    have no page, and never leave this list.
    --------------------------------------------------------------------------- */
 
-export interface DexEntry {
-  no: number
-  name: string
-  gen: string
-  region: string
-  types: string[]
-}
 
 export const DEX: DexEntry[] = POKEDEX as DexEntry[]
 
@@ -1045,10 +686,6 @@ export function cardPairs(card: Card): { label: string; card: Card }[] {
 export const hasOpenQuestion = (c: Pick<Card, 'note' | 'noteKind'>) =>
   Boolean(c.note) && c.noteKind !== 'info'
 
-/** The official artwork for a Pokémon, or null for anything else. */
-export function dexArt(card: Card): string | null {
-  return card.dex ? `${import.meta.env.BASE_URL}cards/pokemon/${card.dex.no}.webp` : null
-}
 
 /** "#025", the way the Pokédex prints it. */
 export const dexNumber = (d: DexEntry) => `#${String(d.no).padStart(3, '0')}`

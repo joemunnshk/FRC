@@ -27,11 +27,4 @@ for i in ids:
     have.setdefault(i, today)
 have = {i: have[i] for i in ids}
 json.dump(have, open(OUT, 'w'), indent=1); open(OUT, 'a').write('\n')
-# The header's New link shows the latest day and how many were added on it.
-# A separate tiny file, so every page does not carry the whole date list.
-import collections
-cats = {c['id']: c.get('categories') or [] for c in json.load(open(P))}
-shown = [d for i, d in have.items() if any(k in ('rookies', 'pokemon') for k in cats.get(i, []))]
-latest = max(shown) if shown else today
-json.dump({'date': latest, 'count': sum(1 for d in shown if d == latest)}, open(os.path.join(os.path.dirname(OUT), 'added-latest.json'), 'w'))
 print(len(have), 'entries;', sum(1 for v in have.values() if v == today), 'dated today')

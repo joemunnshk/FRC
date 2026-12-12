@@ -33,3 +33,18 @@ const stats = {
 }
 writeFileSync(join(root, 'src/data/detail-stats.json'), JSON.stringify(stats, null, 2) + '\n')
 console.log(`card-data: ${all.length} files; stats ${JSON.stringify(stats)}`)
+
+// The header and footer show the collection's size and the latest day's
+// additions. Written here, small, so those two numbers do not make every
+// page import the whole of cards.json.
+{
+  const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8'))
+  const added = JSON.parse(readFileSync(join(root, 'src/data/added.json'), 'utf8'))
+  const shown = cards
+    .filter((c) => (c.categories || []).some((k) => k === 'rookies' || k === 'pokemon'))
+    .map((c) => added[c.id])
+    .filter(Boolean)
+  const latest = shown.reduce((a, b) => (b > a ? b : a), '')
+  const site = { total: cards.length, latest, latestCount: shown.filter((d) => d === latest).length }
+  writeFileSync(join(root, 'src/data/site-stats.json'), JSON.stringify(site) + '\n')
+}

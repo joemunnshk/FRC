@@ -1,20 +1,17 @@
 import { Link, useNavigate } from '@tanstack/react-router'
 import { useEffect, useMemo, useState } from 'react'
 import {
-  cards,
   cardImages,
   CERT_LOOKUP,
-  compareChronologically,
   type Card,
   buyQuery,
   isJapaneseIssue,
   EBAY_SEARCH,
   EBAY_DISCLOSURE,
   MERCARI_SEARCH,
-  pokemonList,
-  cardPairs,
   dexArt,
-} from '../lib/cards'
+} from '../lib/cardBasics'
+import type { CardContext, CardRef } from '../lib/cardContext'
 import type { CardDetail as CardDetailData } from '../lib/cardDetails'
 import { getCardDisplay } from '../lib/cardDisplay'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
@@ -41,27 +38,21 @@ export interface CardDetailProps {
    * rather than assume.
    */
   onOpenCard?: (id: string) => void
+  /** The other cards this entry points to. See lib/cardContext. */
+  context: CardContext
 }
 
-function neighbours(card: Card) {
-  const tab = card.categories.includes('rookies') ? 'rookies' : card.categories[0]
-  const run = cards
-    .filter((c) => c.categories.includes(tab))
-    .sort((a, b) => compareChronologically(a, b))
-  const i = run.findIndex((c) => c.id === card.id)
-  return { prev: run[i - 1], next: run[i + 1], position: i + 1, total: run.length }
-}
 /** The note's first sentence, for the closed summary of a long note. */
 const firstSentence = (t: string) => {
   const m = t.match(/^.{20,220}?[.?!](?=\s)/)
   return m ? m[0] : `${t.slice(0, 160)}…`
 }
 
-export function CardDetail({ card, onOpenCard }: CardDetailProps) {
+export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
   const display = getCardDisplay(card)
   const universe = getUniverse(card.franchise)
   const navigate = useNavigate()
-  const { prev, next, position, total } = useMemo(() => neighbours(card), [card])
+  const { prev, next, position, total } = context
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
@@ -78,8 +69,8 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [prev, next, navigate])
 
-  const pairs = cardPairs(card)
-  const dexEntry = card.image ? undefined : pokemonList.find((p) => p.id === card.id && p.dex)
+  const pairs = context.pairs
+  const dexEntry = context.dex ? { ...card, dex: context.dex } : undefined
 
   return (
     <div className="detail-page">
@@ -374,6 +365,26 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
         </div>
       </div>
 
+      {/* Where to go next from here: the other characters on this very card,
+          then more first cards from the franchise, with a link to all of
+          them. Card pages are where search engines land, and without this
+          each one was a dead end (UI review, 12 Dec 2026). */}
+      {context.sameCard.length > 0 && (
+        <RelatedRow
+          title={`Also on this card`}
+          cards={context.sameCard}
+          onOpenCard={onOpenCard}
+        />
+      )}
+      {context.related.length > 0 && (
+        <RelatedRow
+          title={`More first cards from ${context.franchise?.name ?? universe}`}
+          cards={context.related}
+          onOpenCard={onOpenCard}
+          more={context.franchise}
+        />
+      )}
+
       <nav className="card-pager" aria-label="Browse cards">
         {/* Inside the overlay these swap the card under it rather than
             navigating; on the card's own page they navigate. Modifier and
@@ -561,5 +572,58 @@ function CardPhotos({ card }: { card: Card }) {
         </>
       )}
     </div>
+  )
+}
+
+const thumbSrc = (image: string) =>
+  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
+
+function RelatedRow({
+  title,
+  cards,
+  onOpenCard,
+  more,
+}: {
+  title: string
+  cards: CardRef[]
+  onOpenCard?: (id: string) => void
+  more?: { name: string; slug: string; count: number }
+}) {
+  return (
+    <section className="related-row" aria-label={title}>
+      <div className="related-head">
+        <h2 className="field-label">{title}</h2>
+        {more && (
+          <Link to="/franchise/$slug/" params={{ slug: more.slug }} className="related-all">
+            All {more.count} →
+          </Link>
+        )}
+      </div>
+      <ul className="related-list">
+        {cards.map((c) => (
+          <li key={c.id}>
+            <Link
+              to="/cards/$cardId/"
+              params={{ cardId: c.id }}
+              className="related-card"
+              onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+                if (!onOpenCard) return
+                e.preventDefault()
+                onOpenCard(c.id)
+              }}
+            >
+              {c.image ? (
+                <img src={thumbSrc(c.image)} alt="" loading="lazy" width={480} height={672} />
+              ) : (
+                <span className="related-blank" aria-hidden="true">?</span>
+              )}
+              <span className="related-name">{c.character}</span>
+              <span className="related-year">{c.year}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   )
 }

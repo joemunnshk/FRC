@@ -48,3 +48,6 @@ export function usePageTitle(title: string) {
     document.title = title
   }, [title])
 }
+
+export const franchiseTitle = (name: string) => `${name} first cards: every character’s rookie card | ${SITE}`
+export const FRANCHISES_TITLE = `Franchises | ${SITE}`

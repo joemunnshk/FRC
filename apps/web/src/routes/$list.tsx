@@ -1,5 +1,5 @@
-import { createFileRoute } from '@tanstack/react-router'
-import { HomePage, gallerySearch } from './index'
+import { createFileRoute, lazyRouteComponent } from '@tanstack/react-router'
+import { gallerySearch } from '../lib/gallerySearch'
 
 /**
  * /universe, /tcg, /pokemon, /rookies, /checklist.
@@ -18,5 +18,8 @@ import { HomePage, gallerySearch } from './index'
  */
 export const Route = createFileRoute('/$list')({
   validateSearch: gallerySearch,
-  component: HomePage,
+  /* Loaded lazily, like every other page's component. A static import of
+     ./index put the whole gallery, and the collection with it, into the
+     script every page loads, card pages included. */
+  component: lazyRouteComponent(() => import('../components/Gallery'), 'HomePage'),
 })

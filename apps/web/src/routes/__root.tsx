@@ -2,10 +2,10 @@ import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-r
 import { useEffect, useRef, useState } from 'react'
 import { LogoMark } from '../components/Logo'
 import { ViewCounter } from '../components/ViewCounter'
-import { cards, EBAY_DISCLOSURE } from '../lib/cards'
+import { EBAY_DISCLOSURE } from '../lib/cardBasics'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LEGAL_READY } from '../lib/legal'
-import ADDED_LATEST from '../data/added-latest.json'
+import SITE_STATS from '../data/site-stats.json'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createRootRoute({
@@ -29,7 +29,7 @@ function NotFound() {
         Everything in the collection is reachable from the gallery.
       </p>
       <Link to="/" className="not-found-link">
-        Browse all {cards.length} cards
+        Browse all {SITE_STATS.total} cards
       </Link>
     </div>
   )
@@ -182,7 +182,7 @@ function RootLayout() {
             <Link to="/new/" className="rule-link new-link" activeProps={{ 'aria-current': 'page' }}>
               {/* The latest day's additions, so a returning reader sees there
                   is something new without opening the page. */}
-              New <span className="new-count-badge">{ADDED_LATEST.count}</span>
+              New <span className="new-count-badge">{SITE_STATS.latestCount}</span>
             </Link>
             {SUBMISSIONS_OPEN && (
               <Link
@@ -218,6 +218,9 @@ function RootLayout() {
         <Link to="/new/" className="foot-link">
           Recently added
         </Link>
+        <Link to="/franchises/" className="foot-link">
+          Franchises
+        </Link>
         {LEGAL_READY && (
           <>
             <Link to="/terms/" className="foot-link">
@@ -239,7 +242,7 @@ function RootLayout() {
         )}
         {/* The one collection total. The toolbar used to print a second,
             different number under the same word. */}
-        <span className="foot-total">{cards.length} cards in all</span>
+        <span className="foot-total">{SITE_STATS.total} cards in all</span>
         <ViewCounter path={path} />
         {/* Affiliate disclosure (eBay Partner Network terms, FTC guidance).
             Also printed under every eBay button. */}
