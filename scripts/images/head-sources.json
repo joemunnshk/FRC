@@ -2456,5 +2456,876 @@
     "wiki": "sonic",
     "article": "Knuckles the Echidna",
     "file": "https://static.wikia.nocookie.net/sonic/images/2/2c/SRCKnuckles.png"
+  },
+  "arya-stark-2002-fantasy-flight-21": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Arya Stark",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/b/be/AryaShipIronThrone.PNG/revision/latest?cb=20190520174300"
+  },
+  "eddard-stark-2002-fantasy-flight-24": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Eddard Stark",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/3/34/Eddard_Stark.jpg/revision/latest?cb=20190701140812"
+  },
+  "robb-stark-2002-fantasy-flight-30": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Robb Stark",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/5/50/S3E9_Robb_Stark_main.jpg/revision/latest?cb=20160718071203"
+  },
+  "sansa-stark-2002-fantasy-flight-31": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Sansa Stark",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/6/63/QueenSansa.PNG/revision/latest?cb=20210215100224"
+  },
+  "cersei-lannister-2002-fantasy-flight-117": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Cersei Lannister",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/b/b0/CERSEIBATTLEOFKINGSLANDING.PNG/revision/latest?cb=20190906021534"
+  },
+  "jaime-lannister-2002-fantasy-flight-122": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Jaime Lannister",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/5/51/JaimeLannisterSeason8.PNG/revision/latest?cb=20190207112813"
+  },
+  "sandor-clegane-2002-fantasy-flight-123": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Sandor Clegane",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/b/b5/SandorConfrontsGregor.PNG/revision/latest?cb=20210722093812"
+  },
+  "tywin-lannister-2002-fantasy-flight-155": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Tywin Lannister",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/7/71/Tywin_Lannister_4x08.jpg/revision/latest?cb=20170830015346"
+  },
+  "jon-snow-2002-fantasy-flight-174": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Jon Snow",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/d/d0/JonSnow8x06.PNG/revision/latest?cb=20190714094440"
+  },
+  "tyrion-lannister-2002-fantasy-flight-1": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Tyrion Lannister",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/9/95/HandoftheKingTyrionLannister.PNG/revision/latest?cb=20190520175204"
+  },
+  "khal-drogo-2002-fantasy-flight-67": {
+    "source": "fandom",
+    "wiki": "gameofthrones",
+    "article": "Drogo",
+    "file": "https://static.wikia.nocookie.net/gameofthrones/images/2/21/Khal_Drogo_infobox_promo.jpg/revision/latest?cb=20190427051349"
+  },
+  "paul-atreides-1984-fleer-dune-s2": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Paul Atreides",
+    "file": "https://static.wikia.nocookie.net/dune/images/9/9f/Paul_Atreides_1984.jpg/revision/latest?cb=20240318021957"
+  },
+  "paul-atreides-1984-fleer-dune-9": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Paul Atreides",
+    "file": "https://static.wikia.nocookie.net/dune/images/9/9f/Paul_Atreides_1984.jpg/revision/latest?cb=20240318021957"
+  },
+  "lady-jessica-1984-fleer-dune-s2": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Jessica Atreides",
+    "file": "https://static.wikia.nocookie.net/dune/images/5/5b/Lady_Jessica_1984.jpg/revision/latest?cb=20240313113306"
+  },
+  "lady-jessica-1984-fleer-dune-11": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Jessica Atreides",
+    "file": "https://static.wikia.nocookie.net/dune/images/5/5b/Lady_Jessica_1984.jpg/revision/latest?cb=20240313113306"
+  },
+  "shaddam-iv-1984-fleer-dune-s2": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Shaddam Corrino IV",
+    "file": "https://static.wikia.nocookie.net/dune/images/2/2c/Shaddam_IV_played_by_Jos%C3%A9_Ferrer_%28Dune%2C_1984%29.jpeg/revision/latest?cb=20060829032711"
+  },
+  "shaddam-iv-1984-fleer-dune-3": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Shaddam Corrino IV",
+    "file": "https://static.wikia.nocookie.net/dune/images/2/2c/Shaddam_IV_played_by_Jos%C3%A9_Ferrer_%28Dune%2C_1984%29.jpeg/revision/latest?cb=20060829032711"
+  },
+  "princess-irulan-1984-fleer-dune-2": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Irulan Corrino",
+    "file": "https://static.wikia.nocookie.net/dune/images/0/02/Irulan-RoadtoDune.jpg/revision/latest?cb=20250314012630"
+  },
+  "glossu-rabban-1984-fleer-dune-s1": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Glossu Rabban",
+    "file": "https://static.wikia.nocookie.net/dune/images/1/19/Eye_of_the_Storm_-_Glossu_Rabban_-_Count_of_Lankiveil.jpg/revision/latest?cb=20251008062806"
+  },
+  "glossu-rabban-1984-fleer-dune-24": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Glossu Rabban",
+    "file": "https://static.wikia.nocookie.net/dune/images/1/19/Eye_of_the_Storm_-_Glossu_Rabban_-_Count_of_Lankiveil.jpg/revision/latest?cb=20251008062806"
+  },
+  "feyd-rautha-1984-fleer-dune-s4": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Feyd-Rautha Harkonnen",
+    "file": "https://static.wikia.nocookie.net/dune/images/a/aa/Feyd-Rautha_Dune_1984.jpg/revision/latest?cb=20250820140617"
+  },
+  "feyd-rautha-1984-fleer-dune-24": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Feyd-Rautha Harkonnen",
+    "file": "https://static.wikia.nocookie.net/dune/images/a/aa/Feyd-Rautha_Dune_1984.jpg/revision/latest?cb=20250820140617"
+  },
+  "baron-harkonnen-1984-fleer-dune-s13": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Vladimir Harkonnen",
+    "file": "https://static.wikia.nocookie.net/dune/images/c/c3/Baron_Harkonnen_1984.jpg/revision/latest?cb=20240317153926"
+  },
+  "baron-harkonnen-1984-fleer-dune-22": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Vladimir Harkonnen",
+    "file": "https://static.wikia.nocookie.net/dune/images/c/c3/Baron_Harkonnen_1984.jpg/revision/latest?cb=20240317153926"
+  },
+  "chani-1984-fleer-dune-s21": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Chani Kynes",
+    "file": "https://static.wikia.nocookie.net/dune/images/4/49/Chani.jpg/revision/latest?cb=20150809145517"
+  },
+  "chani-1984-fleer-dune-66": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Chani Kynes",
+    "file": "https://static.wikia.nocookie.net/dune/images/4/49/Chani.jpg/revision/latest?cb=20150809145517"
+  },
+  "gurney-halleck-1984-fleer-dune-12": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Gurney Halleck",
+    "file": "https://static.wikia.nocookie.net/dune/images/a/ad/Patrick_Stewart_as_Gurney_Halleck_%281984_Dune_film%29.jpg/revision/latest?cb=20060824040423"
+  },
+  "stilgar-1984-fleer-dune-64": {
+    "source": "fandom",
+    "wiki": "dune",
+    "article": "Stilgar",
+    "file": "https://static.wikia.nocookie.net/dune/images/3/38/Stilgar_%281984_Dune_film%29.jpg/revision/latest?cb=20251007045704"
+  },
+  "aragorn-1977-spi-publications-unnumbered": {
+    "source": "fandom",
+    "wiki": "lotr",
+    "article": "Aragorn II",
+    "file": "https://static.wikia.nocookie.net/lotr/images/d/de/Viggo_Mortensen_as_Aragorn_in-chainmail-waist_up.jpg/revision/latest?cb=20240829043758"
+  },
+  "aragorn-1995-iron-crown-unnumbered": {
+    "source": "fandom",
+    "wiki": "lotr",
+    "article": "Aragorn II",
+    "file": "https://static.wikia.nocookie.net/lotr/images/d/de/Viggo_Mortensen_as_Aragorn_in-chainmail-waist_up.jpg/revision/latest?cb=20240829043758"
+  },
+  "legolas-1977-spi-publications-unnumbered": {
+    "source": "fandom",
+    "wiki": "lotr",
+    "article": "Legolas",
+    "file": "https://static.wikia.nocookie.net/lotr/images/c/c0/Legolas.jpg/revision/latest?cb=20070802171850"
+  },
+  "legolas-1995-iron-crown-unnumbered": {
+    "source": "fandom",
+    "wiki": "lotr",
+    "article": "Legolas",
+    "file": "https://static.wikia.nocookie.net/lotr/images/c/c0/Legolas.jpg/revision/latest?cb=20070802171850"
+  },
+  "gimli-1977-spi-publications-unnumbered": {
+    "source": "fandom",
+    "wiki": "lotr",
+    "article": "Gimli",
+    "file": "https://static.wikia.nocookie.net/lotr/images/2/2e/Forty-Two.jpg/revision/latest?cb=20230510233809"
+  },
+  "gimli-1995-iron-crown-unnumbered": {
+    "source": "fandom",
+    "wiki": "lotr",
+    "article": "Gimli",
+    "file": "https://static.wikia.nocookie.net/lotr/images/2/2e/Forty-Two.jpg/revision/latest?cb=20230510233809"
+  },
+  "saruman-1977-spi-publications-unnumbered": {
+    "source": "fandom",
+    "wiki": "lotr",
+    "article": "Saruman",
+    "file": "https://static.wikia.nocookie.net/lotr/images/1/11/Saruman_MattStewart.png/revision/latest?cb=20230602171506"
+  },
+  "saruman-1995-iron-crown-unnumbered": {
+    "source": "fandom",
+    "wiki": "lotr",
+    "article": "Saruman",
+    "file": "https://static.wikia.nocookie.net/lotr/images/1/11/Saruman_MattStewart.png/revision/latest?cb=20230602171506"
+  },
+  "ellie-sattler-1993-topps-jurassic-12": {
+    "source": "fandom",
+    "wiki": "jurassicpark",
+    "article": "Ellie Sattler",
+    "file": "https://static.wikia.nocookie.net/jurassicpark/images/5/54/Ellie_Sattler_JWD_.png/revision/latest?cb=20241205230202"
+  },
+  "john-hammond-1993-topps-jurassic-13": {
+    "source": "fandom",
+    "wiki": "jurassicpark",
+    "article": "John Hammond",
+    "file": "https://static.wikia.nocookie.net/jurassicpark/images/3/33/John_Hammond_in_1997.png/revision/latest?cb=20261001061958"
+  },
+  "dennis-nedry-1993-topps-jurassic-18": {
+    "source": "fandom",
+    "wiki": "jurassicpark",
+    "article": "Dennis Nedry",
+    "file": "https://static.wikia.nocookie.net/jurassicpark/images/b/bf/Dennis_Nedry_%28Jurassic_Park%29.png/revision/latest?cb=20261003072226"
+  },
+  "alan-grant-1993-topps-jurassic-19": {
+    "source": "fandom",
+    "wiki": "jurassicpark",
+    "article": "Alan Grant",
+    "file": "https://static.wikia.nocookie.net/jurassicpark/images/0/04/Alan_Grant_2022_4p.jpg/revision/latest?cb=20250705175943"
+  },
+  "walter-white-2013-cryptozoic-breaking-p1": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Walter White",
+    "file": "https://static.wikia.nocookie.net/breakingbad/images/e/e7/BB-S5B-Walt-590.jpg/revision/latest?cb=20250728222301"
+  },
+  "jesse-pinkman-2013-cryptozoic-breaking-p1": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Jesse Pinkman",
+    "file": "https://static.wikia.nocookie.net/breakingbad/images/c/ca/Jesse_Season_5B.jpg/revision/latest?cb=20220611094739"
+  },
+  "jesse-pinkman-2014-cryptozoic-breaking-4": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Jesse Pinkman",
+    "file": "https://static.wikia.nocookie.net/breakingbad/images/c/ca/Jesse_Season_5B.jpg/revision/latest?cb=20220611094739"
+  },
+  "saul-goodman-2014-cryptozoic-breaking-7": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Jimmy McGill",
+    "file": "https://static.wikia.nocookie.net/breakingbad/images/8/8e/BCS_S6_Portrait_Jimmy.jpg/revision/latest?cb=20220802210840"
+  },
+  "gus-fring-2014-cryptozoic-breaking-8": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Gustavo Fring",
+    "file": "https://static.wikia.nocookie.net/breakingbad/images/5/5e/Gus_Fring_2002.jpg/revision/latest?cb=20210608130942"
+  },
+  "mike-ehrmantraut-2014-cryptozoic-breaking-9": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Mike Ehrmantraut",
+    "file": "https://static.wikia.nocookie.net/breakingbad/images/4/46/BCS_S6_Portrait_Mike.jpg/revision/latest?cb=20220522174959"
+  },
+  "rick-grimes-2011-cryptozoic-the-p2": {
+    "source": "fandom",
+    "wiki": "walkingdead",
+    "article": "Rick Grimes (TV Universe)",
+    "file": "https://static.wikia.nocookie.net/walkingdead/images/5/58/Season_one_rick_grimes_towl_%282%29.png/revision/latest?cb=20240421154052"
+  },
+  "rick-grimes-2011-cryptozoic-the-unnumbered": {
+    "source": "fandom",
+    "wiki": "walkingdead",
+    "article": "Rick Grimes (TV Universe)",
+    "file": "https://static.wikia.nocookie.net/walkingdead/images/5/58/Season_one_rick_grimes_towl_%282%29.png/revision/latest?cb=20240421154052"
+  },
+  "carl-grimes-2011-cryptozoic-the-p2": {
+    "source": "fandom",
+    "wiki": "walkingdead",
+    "article": "Carl Grimes (TV Series)",
+    "file": "https://static.wikia.nocookie.net/walkingdead/images/6/67/Season_eight_carl_grimes.png/revision/latest?cb=20221020001422"
+  },
+  "carl-grimes-2011-cryptozoic-the-4": {
+    "source": "fandom",
+    "wiki": "walkingdead",
+    "article": "Carl Grimes (TV Series)",
+    "file": "https://static.wikia.nocookie.net/walkingdead/images/6/67/Season_eight_carl_grimes.png/revision/latest?cb=20221020001422"
+  },
+  "shane-walsh-2011-cryptozoic-the-p2": {
+    "source": "fandom",
+    "wiki": "walkingdead",
+    "article": "Shane Walsh (TV Universe)",
+    "file": "https://static.wikia.nocookie.net/walkingdead/images/a/a8/Season-two_shane_walsh.png/revision/latest?cb=20221017051657"
+  },
+  "shane-walsh-2011-cryptozoic-the-5": {
+    "source": "fandom",
+    "wiki": "walkingdead",
+    "article": "Shane Walsh (TV Universe)",
+    "file": "https://static.wikia.nocookie.net/walkingdead/images/a/a8/Season-two_shane_walsh.png/revision/latest?cb=20221017051657"
+  },
+  "glenn-2011-cryptozoic-the-p2": {
+    "source": "fandom",
+    "wiki": "walkingdead",
+    "article": "Glenn Rhee (TV Series)",
+    "file": "https://static.wikia.nocookie.net/walkingdead/images/a/a2/Season_six_glenn_rhee.png/revision/latest?cb=20210308013809"
+  },
+  "glenn-2011-cryptozoic-the-8": {
+    "source": "fandom",
+    "wiki": "walkingdead",
+    "article": "Glenn Rhee (TV Series)",
+    "file": "https://static.wikia.nocookie.net/walkingdead/images/a/a2/Season_six_glenn_rhee.png/revision/latest?cb=20210308013809"
+  },
+  "chunk-1985-topps-the-1": {
+    "source": "fandom",
+    "wiki": "goonies",
+    "article": "Lawrence Cohen",
+    "file": "https://static.wikia.nocookie.net/goonies/images/e/ec/Chunk.png/revision/latest?cb=20181008003150"
+  },
+  "chunk-1985-topps-the-3": {
+    "source": "fandom",
+    "wiki": "goonies",
+    "article": "Lawrence Cohen",
+    "file": "https://static.wikia.nocookie.net/goonies/images/e/ec/Chunk.png/revision/latest?cb=20181008003150"
+  },
+  "sam-witwicky-2007-topps-transformers-19": {
+    "source": "fandom",
+    "wiki": "transformers",
+    "article": "Samuel James Witwicky",
+    "file": "https://static.wikia.nocookie.net/transformers/images/3/39/Sam_Witwicky.jpg/revision/latest?cb=20161205224711"
+  },
+  "tony-soprano-2005-inkworks-the-s1-1": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Tony Soprano",
+    "file": "https://static.wikia.nocookie.net/sopranos/images/c/c2/Tony_Soprano.jpg/revision/latest?cb=20211117185559"
+  },
+  "tony-soprano-2005-inkworks-the-s1-sd": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Tony Soprano",
+    "file": "https://static.wikia.nocookie.net/sopranos/images/c/c2/Tony_Soprano.jpg/revision/latest?cb=20211117185559"
+  },
+  "james-gordon-1966-topps-batman-4": {
+    "source": "fandom",
+    "wiki": "batman",
+    "article": "James Gordon",
+    "file": "https://static.wikia.nocookie.net/batman/images/6/6d/James_Gordon_DCnU.jpg/revision/latest?cb=20120225201127"
+  },
+  "scarecrow-1993-topps-batman-28": {
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Jonathan Crane (Dark Knight Trilogy)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/f/f9/Jonathan_Crane_%28Dark_Knight_Trilogy%29.jpg/revision/latest?cb=20080817022417"
+  },
+  "ra-s-al-ghul-1993-topps-batman-29": {
+    "source": "fandom",
+    "wiki": "dc",
+    "article": "Ra's al Ghul (Prime Earth)",
+    "file": "https://static.wikia.nocookie.net/marvel_dc/images/3/32/Batman_One_Bad_Day_Ra%27s_al_Ghul_Textless.png/revision/latest?cb=20230323212039"
+  },
+  "lucius-fox-1993-topps-batman-141": {
+    "source": "wikipedia",
+    "article": "Lucius Fox",
+    "file": "Lucius_Fox_(Batman_307_1979).png"
+  },
+  "lucius-fox-2005-topps-batman-6": {
+    "source": "wikipedia",
+    "article": "Lucius Fox",
+    "file": "Lucius_Fox_(Batman_307_1979).png"
+  },
+  "bane-1994-skybox-batman-70": {
+    "source": "wikipedia",
+    "article": "Bane (DC Comics)",
+    "file": "Bane_(DC_Comics_character).png"
+  },
+  "bucky-barnes-1966-donruss-marvel-4": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "James Buchanan Barnes (Earth-199999)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/f/fc/Thunderbolts%2A_poster_014_textless.jpg/revision/latest?cb=20260220224510"
+  },
+  "peggy-carter-2011-upper-deck-11": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Peggy Carter",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6b/Peggy_Carter_Infobox.png/revision/latest?cb=20250209154948"
+  },
+  "odin-1978-dimensao-cultural-88": {
+    "source": "wikipedia",
+    "article": "Odin (Marvel Comics)",
+    "file": "Odin_(Marvel_Comics_character).png"
+  },
+  "odin-1994-fleer-marvel-87": {
+    "source": "wikipedia",
+    "article": "Odin (Marvel Comics)",
+    "file": "Odin_(Marvel_Comics_character).png"
+  },
+  "krusty-the-clown-1990-diamond-the-89": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Krusty the Clown",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/a/a2/Profile_-_Krusty_the_clown.png/revision/latest?cb=20250326064943"
+  },
+  "krusty-the-clown-1990-diamond-the-93": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Krusty the Clown",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/a/a2/Profile_-_Krusty_the_clown.png/revision/latest?cb=20250326064943"
+  },
+  "krusty-the-clown-1991-ass-altenburger": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Krusty the Clown",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/a/a2/Profile_-_Krusty_the_clown.png/revision/latest?cb=20250326064943"
+  },
+  "krusty-the-clown-1993-skybox-the-s20": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Krusty the Clown",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/a/a2/Profile_-_Krusty_the_clown.png/revision/latest?cb=20250326064943"
+  },
+  "milhouse-van-houten-1991-panini-the-95": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Milhouse Van Houten",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/5/59/S22E20_Homer_Scissorhands_-_Milhouse.png/revision/latest?cb=20250719232847"
+  },
+  "milhouse-van-houten-1993-skybox-the-s18": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Milhouse Van Houten",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/5/59/S22E20_Homer_Scissorhands_-_Milhouse.png/revision/latest?cb=20250719232847"
+  },
+  "edna-krabappel-1991-panini-the-78": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Edna Krabappel",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/c/c1/Profile_-_Edna_Krabappel.png/revision/latest?cb=20250318010620"
+  },
+  "edna-krabappel-1993-skybox-the-s12": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Edna Krabappel",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/c/c1/Profile_-_Edna_Krabappel.png/revision/latest?cb=20250318010620"
+  },
+  "barney-gumble-1991-panini-the-128": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Barney Gumble",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/c/c8/S29e05_3_%289%29.PNG/revision/latest?cb=20171108074145"
+  },
+  "barney-gumble-1993-skybox-the-s38": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Barney Gumble",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/c/c8/S29e05_3_%289%29.PNG/revision/latest?cb=20171108074145"
+  },
+  "chief-wiggum-1993-skybox-the-s6": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Clancy Wiggum",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/7/73/S36E14_P.S._I_Hate_You_-_Chief_Wiggum.png/revision/latest?cb=20250622220622"
+  },
+  "kent-brockman-1993-skybox-the-s7": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Kent Brockman",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/4/4a/Profile_-_Kent_Brockman.png/revision/latest?cb=20250306073915"
+  },
+  "sideshow-bob-1993-skybox-the-s9": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Sideshow Bob",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/7/73/Profile_-_Sideshow_Bob_%28Prison%29.png/revision/latest?cb=20250426192251"
+  },
+  "apu-nahasapeemapetilon-1993-skybox-the-s10": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Apu Nahasapeemapetilon",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/6/6e/Profile_-_Apu_Nahasapeemapetilon.png/revision/latest?cb=20250307004048"
+  },
+  "nelson-muntz-1993-skybox-the-s15": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Nelson Muntz",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/0/0c/S35E03_McMansion_%26_Wife_-_Nelson.png/revision/latest?cb=20250722150507"
+  },
+  "groundskeeper-willie-1993-skybox-the-s22": {
+    "source": "fandom",
+    "wiki": "simpsons",
+    "article": "Groundskeeper Willie",
+    "file": "https://static.wikia.nocookie.net/simpsons/images/d/dd/S32E05_The_7_Beer_Itch_-_Willie.png/revision/latest?cb=20260130075316"
+  },
+  "lois-griffin-2005-inkworks-family-p1": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Lois Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/7/7c/FamilyGuy_Single_LoisPose_R7.jpg/revision/latest?cb=20231118212131"
+  },
+  "lois-griffin-2005-inkworks-family-1": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Lois Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/7/7c/FamilyGuy_Single_LoisPose_R7.jpg/revision/latest?cb=20231118212131"
+  },
+  "lois-griffin-2005-inkworks-family-3": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Lois Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/7/7c/FamilyGuy_Single_LoisPose_R7.jpg/revision/latest?cb=20231118212131"
+  },
+  "meg-griffin-2005-inkworks-family-p1": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Meg Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/1/1b/FamilyGuy_Single_MegMakeup_R7.jpg/revision/latest?cb=20200526171840"
+  },
+  "meg-griffin-2005-inkworks-family-1": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Meg Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/1/1b/FamilyGuy_Single_MegMakeup_R7.jpg/revision/latest?cb=20200526171840"
+  },
+  "meg-griffin-2005-inkworks-family-4": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Meg Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/1/1b/FamilyGuy_Single_MegMakeup_R7.jpg/revision/latest?cb=20200526171840"
+  },
+  "chris-griffin-2005-inkworks-family-p1": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Chris Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/e/ee/FamilyGuy_Single_ChrisText_R7.jpg/revision/latest?cb=20230815202356"
+  },
+  "chris-griffin-2005-inkworks-family-1": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Chris Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/e/ee/FamilyGuy_Single_ChrisText_R7.jpg/revision/latest?cb=20230815202356"
+  },
+  "chris-griffin-2005-inkworks-family-5": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Chris Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/e/ee/FamilyGuy_Single_ChrisText_R7.jpg/revision/latest?cb=20230815202356"
+  },
+  "brian-griffin-2005-inkworks-family-p1": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Brian Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/c/c2/FamilyGuy_Single_BrianWriter_R7.jpg/revision/latest?cb=20230807152447"
+  },
+  "brian-griffin-2005-inkworks-family-1": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Brian Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/c/c2/FamilyGuy_Single_BrianWriter_R7.jpg/revision/latest?cb=20230807152447"
+  },
+  "brian-griffin-2005-inkworks-family-6": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Brian Griffin",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/c/c2/FamilyGuy_Single_BrianWriter_R7.jpg/revision/latest?cb=20230807152447"
+  },
+  "glen-quagmire-2005-inkworks-family-10": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Glenn Quagmire",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/1/1f/Quagmire.PNG/revision/latest?cb=20221004124745"
+  },
+  "cleveland-brown-2005-inkworks-family-11": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Cleveland Brown",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/1/1f/Cleveland.png/revision/latest?cb=20100121115548"
+  },
+  "joe-swanson-2005-inkworks-family-13": {
+    "source": "fandom",
+    "wiki": "familyguy",
+    "article": "Joe Swanson",
+    "file": "https://static.wikia.nocookie.net/familyguy/images/9/9c/190px-Joe_Swanson.png/revision/latest?cb=20100326012234"
+  },
+  "wendy-testaburger-1998-comic-images-7": {
+    "source": "fandom",
+    "wiki": "southpark",
+    "article": "Wendy Testaburger",
+    "file": "https://static.wikia.nocookie.net/southpark/images/9/9e/Wendyy.png/revision/latest?cb=20211125042014"
+  },
+  "chef-1998-comic-images-8": {
+    "source": "fandom",
+    "wiki": "southpark",
+    "article": "Jerome \"Chef\" McElroy",
+    "file": "https://static.wikia.nocookie.net/southpark/images/3/38/JeromeChef.png/revision/latest?cb=20160402120214"
+  },
+  "mr-garrison-1998-comic-images-9": {
+    "source": "fandom",
+    "wiki": "southpark",
+    "article": "Herbert Garrison",
+    "file": "https://static.wikia.nocookie.net/southpark/images/7/79/Mr._Herbert_Garrison.png/revision/latest?cb=20181024214515"
+  },
+  "morty-smith-2016-cryptozoic-rick": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Morty Smith",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/e/ee/Morty501.png/revision/latest?cb=20210827150137"
+  },
+  "morty-smith-2018-cryptozoic-rick-01": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Morty Smith",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/e/ee/Morty501.png/revision/latest?cb=20210827150137"
+  },
+  "beth-smith-2016-cryptozoic-rick": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Beth Smith",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/5/58/Beth_Smith.png/revision/latest?cb=20231221010211"
+  },
+  "beth-smith-2018-cryptozoic-rick-09": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Beth Smith",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/5/58/Beth_Smith.png/revision/latest?cb=20231221010211"
+  },
+  "beth-smith-2018-cryptozoic-rick-11": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Beth Smith",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/5/58/Beth_Smith.png/revision/latest?cb=20231221010211"
+  },
+  "jerry-smith-2016-cryptozoic-rick": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Jerry Smith",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/f/f1/Jerry_Smith.png/revision/latest?cb=20261031191342"
+  },
+  "jerry-smith-2018-cryptozoic-rick-09": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Jerry Smith",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/f/f1/Jerry_Smith.png/revision/latest?cb=20261031191342"
+  },
+  "summer-smith-2016-cryptozoic-rick": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Summer Smith",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/a/ad/Summer_is_cool.jpeg/revision/latest?cb=20160919183158"
+  },
+  "summer-smith-2018-cryptozoic-rick-06": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Summer Smith",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/a/ad/Summer_is_cool.jpeg/revision/latest?cb=20160919183158"
+  },
+  "jessica-2018-cryptozoic-rick-22": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Jessica (C-131)",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/7/74/Mean_Jessica.jpg/revision/latest?cb=20210624152056"
+  },
+  "squanchy-2018-cryptozoic-rick-cb08": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Squanchy",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/e/e9/NewSquanchyImage.jpg/revision/latest?cb=20230525152727"
+  },
+  "mr-goldenfold-2018-cryptozoic-rick-04": {
+    "source": "fandom",
+    "wiki": "rickandmorty",
+    "article": "Mr. Goldenfold",
+    "file": "https://static.wikia.nocookie.net/rickandmorty/images/2/25/MrGoldenfold-render.png/revision/latest?cb=20250927130100"
+  },
+  "ahsoka-tano-2008-topps-star-p1": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Ahsoka Tano",
+    "file": "https://static.wikia.nocookie.net/starwars/images/2/27/Ahsoka-Tano-AG-2023.png/revision/latest?cb=20231009063143"
+  },
+  "asajj-ventress-2004-topps-star-8": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Asajj Ventress",
+    "file": "https://static.wikia.nocookie.net/starwars/images/f/fb/AsajjVentress-2024Base.png/revision/latest?cb=20251026185311"
+  },
+  "captain-rex-2008-topps-star-1": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Rex",
+    "file": "https://static.wikia.nocookie.net/starwars/images/8/89/Captain_Rex_old.png/revision/latest?cb=20250413205834"
+  },
+  "captain-rex-2008-topps-star-6": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Rex",
+    "file": "https://static.wikia.nocookie.net/starwars/images/8/89/Captain_Rex_old.png/revision/latest?cb=20250413205834"
+  },
+  "cad-bane-2009-topps-star-76": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Cad Bane",
+    "file": "https://static.wikia.nocookie.net/starwars/images/9/9a/CadBane-Bravura.png/revision/latest?cb=20260214050607"
+  },
+  "jyn-erso-2016-topps-star-101": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Jyn Erso",
+    "file": "https://static.wikia.nocookie.net/starwars/images/b/b3/JynErsoPromo.png/revision/latest?cb=20180211063950"
+  },
+  "cassian-andor-2016-topps-star-103": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Cassian Jeron Andor",
+    "file": "https://static.wikia.nocookie.net/starwars/images/3/31/CassianAndor-Fathead.png/revision/latest?cb=20161108051806"
+  },
+  "chirrut-imwe-2016-topps-star-108": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Chirrut Îmwe",
+    "file": "https://static.wikia.nocookie.net/starwars/images/b/b2/ChirrutImwe-2024ToppsSWHighTek.png/revision/latest?cb=20251224200512"
+  },
+  "baze-malbus-2016-topps-star-109": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Baze Malbus",
+    "file": "https://static.wikia.nocookie.net/starwars/images/f/f9/BazeMalbus-Heroes2023.png/revision/latest?cb=20251117063606"
+  },
+  "saw-gerrera-2013-topps-star-95": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Saw Gerrera",
+    "file": "https://static.wikia.nocookie.net/starwars/images/0/06/SawGerrera-Platinum2025.png/revision/latest?cb=20251228041951"
+  },
+  "bo-katan-kryze-2012-topps-star-101": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Bo-Katan Kryze",
+    "file": "https://static.wikia.nocookie.net/starwars/images/e/ec/BoKatanKryze-TTG2024.png/revision/latest?cb=20251118053437"
+  },
+  "fennec-shand-2019-topps-now-22": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Fennec Shand",
+    "file": "https://static.wikia.nocookie.net/starwars/images/0/03/FennecShandHeadshot-BOBFCE.png/revision/latest?cb=20250524021217"
+  },
+  "moff-gideon-2019-topps-now-5": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Gideon",
+    "file": "https://static.wikia.nocookie.net/starwars/images/1/16/Gideon_Armored.png/revision/latest?cb=20251102175525"
+  },
+  "ezra-bridger-2014-disney-store": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Ezra Bridger",
+    "file": "https://static.wikia.nocookie.net/starwars/images/a/ad/Ezra_Bridger_character_poster.png/revision/latest?cb=20260201003755"
+  },
+  "ezra-bridger-2015-topps-star-1": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Ezra Bridger",
+    "file": "https://static.wikia.nocookie.net/starwars/images/a/ad/Ezra_Bridger_character_poster.png/revision/latest?cb=20260201003755"
+  },
+  "kanan-jarrus-2014-disney-store": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Kanan Jarrus",
+    "file": "https://static.wikia.nocookie.net/starwars/images/f/f6/Kanan-JediNight.png/revision/latest?cb=20241231035454"
+  },
+  "kanan-jarrus-2015-topps-star-2": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Kanan Jarrus",
+    "file": "https://static.wikia.nocookie.net/starwars/images/f/f6/Kanan-JediNight.png/revision/latest?cb=20241231035454"
+  },
+  "sabine-wren-2014-disney-store": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Sabine Wren",
+    "file": "https://static.wikia.nocookie.net/starwars/images/c/cc/Sabine_Wren-AG.png/revision/latest?cb=20241217034612"
+  },
+  "sabine-wren-2015-topps-star-3": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Sabine Wren",
+    "file": "https://static.wikia.nocookie.net/starwars/images/c/cc/Sabine_Wren-AG.png/revision/latest?cb=20241217034612"
+  },
+  "garazeb-orrelios-2014-disney-store": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Garazeb Orrelios",
+    "file": "https://static.wikia.nocookie.net/starwars/images/5/59/ZebOrrelios-TMGPremiere.png/revision/latest?cb=20260523150814"
+  },
+  "garazeb-orrelios-2015-topps-star-4": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Garazeb Orrelios",
+    "file": "https://static.wikia.nocookie.net/starwars/images/5/59/ZebOrrelios-TMGPremiere.png/revision/latest?cb=20260523150814"
+  },
+  "chopper-2014-disney-store": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "C1-10P",
+    "file": "https://static.wikia.nocookie.net/starwars/images/b/bb/Chopper_Live_Action.png/revision/latest?cb=20230620225311"
+  },
+  "chopper-2015-topps-star-5": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "C1-10P",
+    "file": "https://static.wikia.nocookie.net/starwars/images/b/bb/Chopper_Live_Action.png/revision/latest?cb=20230620225311"
+  },
+  "hera-syndulla-2014-disney-store": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Hera Syndulla",
+    "file": "https://static.wikia.nocookie.net/starwars/images/c/cc/MaryElizabethWinsteadasHeraSyndulla-ToppsChoice2025.png/revision/latest?cb=20251206225907"
+  },
+  "hera-syndulla-2015-topps-star-6": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Hera Syndulla",
+    "file": "https://static.wikia.nocookie.net/starwars/images/c/cc/MaryElizabethWinsteadasHeraSyndulla-ToppsChoice2025.png/revision/latest?cb=20251206225907"
+  },
+  "count-dooku-2002-topps-star-7": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Dooku",
+    "file": "https://static.wikia.nocookie.net/starwars/images/5/5f/Dooku-SWBC61.png/revision/latest?cb=20241118020049"
+  },
+  "general-grievous-2004-topps-star-72": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Grievous",
+    "file": "https://static.wikia.nocookie.net/starwars/images/4/45/GrievousStand-SWHC821.png/revision/latest?cb=20241118020627"
+  },
+  "grand-admiral-thrawn-1995-topps-star-307": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Mitth'raw'nuruodo",
+    "file": "https://static.wikia.nocookie.net/starwars/images/f/fe/Thrawn_Character_poster.png/revision/latest?cb=20260325022606"
+  },
+  "grand-moff-tarkin-1977-topps-star-8": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Wilhuff Tarkin",
+    "file": "https://static.wikia.nocookie.net/starwars/images/c/c1/Tarkininfobox.jpg/revision/latest?cb=20100620213033"
+  },
+  "jawas-1977-topps-star-11": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Jawa",
+    "file": "https://static.wikia.nocookie.net/starwars/images/b/bd/Jawas-SWApp.png/revision/latest?cb=20251014234834"
+  },
+  "mon-mothma-1983-topps-return-63": {
+    "source": "fandom",
+    "wiki": "starwars",
+    "article": "Mon Mothma",
+    "file": "https://static.wikia.nocookie.net/starwars/images/2/22/Mon_Mothma_Ahsoka_poster.png/revision/latest?cb=20230904071259"
   }
 }

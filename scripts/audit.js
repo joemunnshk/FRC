@@ -346,7 +346,7 @@ const seen = {}
 cards.forEach((c) => {
   // The same goes for the card that stands in for a sticker (9 Dec 2026).
   const cats = c.categories || []
-  const tcgAlt = cats.includes('ordinary-only') ? ' | ordinary' : cats.includes('cards-only') ? ' | card' : cats.includes('pokemon-tcg') ? ' | tcg' : ''
+  const tcgAlt = cats.includes('ordinary-only') ? ' | ordinary' : cats.includes('cards-only') ? ' | card' : cats.includes('pokemon-tcg') ? ' | tcg' : cats.includes('starring-only') ? ' | starring' : ''
   const k = c.character.toLowerCase().trim() + ' | ' + c.year + tcgAlt
   ;(seen[k] = seen[k] || []).push(c.id)
 })

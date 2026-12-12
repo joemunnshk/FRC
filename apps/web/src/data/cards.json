@@ -37600,5 +37600,2668 @@
     "note": "W404 is an arcade vending card, so it is an oddball. The Metropolitan Museum describes it as a postcard-sized thick card dispensed from arcade machines, and its small preview shows Dorothy Dwan in the centre between Larry Semon and Oliver Hardy, so she is a subject, not a cameo. Its back is not shown, so a postcard back (which some Exhibit cards have, and which would rule it out) is not yet excluded. Her first standard card is Gallaher’s 1939 Judy Garland card.",
     "oddball": true,
     "ordinaryInstead": "dorothy-gale-1939-gallaher-13"
+  },
+  {
+    "id": "arya-stark-2002-fantasy-flight-21",
+    "franchise": "Game of Thrones",
+    "character": "Arya Stark",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #21 ‘Arya Stark’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "arya-stark-2002-fantasy-flight-21.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the 1996 novel. The card number is printed on the front (U 21).",
+    "noteKind": "info"
+  },
+  {
+    "id": "eddard-stark-2002-fantasy-flight-24",
+    "franchise": "Game of Thrones",
+    "character": "Eddard Stark",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #24 ‘Eddard Stark’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "eddard-stark-2002-fantasy-flight-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #2 ‘Hand of the King’ shows a dark-haired man wearing the Hand's pin, who may be meant as Ned; he is not named, so #24 is used. Fantasy Flight's CCG is the first card game for the 1996 novels; no earlier licensed card was found."
+  },
+  {
+    "id": "robb-stark-2002-fantasy-flight-30",
+    "franchise": "Game of Thrones",
+    "character": "Robb Stark",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #30 ‘Robb Stark’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "robb-stark-2002-fantasy-flight-30.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the 1996 novel. The card number is printed on the front (R 30).",
+    "noteKind": "info"
+  },
+  {
+    "id": "sansa-stark-2002-fantasy-flight-31",
+    "franchise": "Game of Thrones",
+    "character": "Sansa Stark",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #31 ‘Sansa Stark’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "sansa-stark-2002-fantasy-flight-31.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the 1996 novel. The card number is printed on the front (U 31).",
+    "noteKind": "info"
+  },
+  {
+    "id": "cersei-lannister-2002-fantasy-flight-117",
+    "franchise": "Game of Thrones",
+    "character": "Cersei Lannister",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #117 ‘Cersei Lannister’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cersei-lannister-2002-fantasy-flight-117.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the 1996 novel. The card number is printed on the front (U 117).",
+    "noteKind": "info"
+  },
+  {
+    "id": "jaime-lannister-2002-fantasy-flight-122",
+    "franchise": "Game of Thrones",
+    "character": "Jaime Lannister",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #122 ‘Ser Jaime Lannister’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jaime-lannister-2002-fantasy-flight-122.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the 1996 novel. The card number is printed on the front (U 122).",
+    "noteKind": "info"
+  },
+  {
+    "id": "sandor-clegane-2002-fantasy-flight-123",
+    "franchise": "Game of Thrones",
+    "character": "Sandor Clegane",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #123 ‘The Hound’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "sandor-clegane-2002-fantasy-flight-123.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card is titled ‘The Hound’, his nickname.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tywin-lannister-2002-fantasy-flight-155",
+    "franchise": "Game of Thrones",
+    "character": "Tywin Lannister",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #155 ‘Tywin Lannister’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "tywin-lannister-2002-fantasy-flight-155.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the 1996 novel. The card number is printed on the front (R 155).",
+    "noteKind": "info"
+  },
+  {
+    "id": "jon-snow-2002-fantasy-flight-174",
+    "franchise": "Game of Thrones",
+    "character": "Jon Snow",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #174 ‘Jon Snow’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jon-snow-2002-fantasy-flight-174.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Jon is a neutral character in this set, so he sits far down the numbering at #174.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tyrion-lannister-2002-fantasy-flight-1",
+    "franchise": "Game of Thrones",
+    "character": "Tyrion Lannister",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #1 ‘Taken Hostage’ (USA, August 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "tyrion-lannister-2002-fantasy-flight-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The art on card #1 ‘Taken Hostage’ shows Tyrion being taken hostage, though he is not named on it. His first card under his own name is #124 ‘Tyrion Lannister’ in the same set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "khal-drogo-2002-fantasy-flight-67",
+    "franchise": "Game of Thrones",
+    "character": "Khal Drogo",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #67 ‘Khal Drogo’ (USA, 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "khal-drogo-2002-fantasy-flight-67.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "House Targaryen first appeared in A Flight of Dragons, the fourth Westeros-block set, so Drogo is not in the base set. Card Guide dates the set to 2002; the exact month, and whether it slipped into early 2003, is not confirmed."
+  },
+  {
+    "id": "paul-atreides-1984-fleer-dune-s2",
+    "franchise": "Dune",
+    "character": "Paul Atreides",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune sticker #2, ‘Paul and Lady Jessica’ (back: Emperor Shaddam IV) (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Fleer's one-per-pack stickers are numbered 1 to 44, and sticker #2 shows Paul with Jessica, a lower number than his first base card, #9. Parker Brothers' 1984 Dune board game, in shops by 10 December 1984, has a character card with an actor photo of him, and whether it came before the Fleer packs is not known.",
+    "sticker": true,
+    "cardInstead": "paul-atreides-1984-fleer-dune-9"
+  },
+  {
+    "id": "paul-atreides-1984-fleer-dune-9",
+    "franchise": "Dune",
+    "character": "Paul Atreides",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #9 ‘Paul Atreides’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Shown when stickers are hidden: the first Fleer base card named for him. Cards #1 to #8 are throne-room and Guild scenes.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lady-jessica-1984-fleer-dune-s2",
+    "franchise": "Dune",
+    "character": "Lady Jessica",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune sticker #2, ‘Paul and Lady Jessica’ (back: Emperor Shaddam IV) (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sticker #2 shows Jessica with Paul, ahead of her base card #11. She is the one main character without a card in Parker Brothers' 1984 board game.",
+    "sticker": true,
+    "cardInstead": "lady-jessica-1984-fleer-dune-11",
+    "noteKind": "info"
+  },
+  {
+    "id": "lady-jessica-1984-fleer-dune-11",
+    "franchise": "Dune",
+    "character": "Lady Jessica",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #11 ‘Lady Jessica’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "shaddam-iv-1984-fleer-dune-s2",
+    "franchise": "Dune",
+    "character": "Shaddam IV",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune sticker #2, ‘Paul and Lady Jessica’ (back: Emperor Shaddam IV) (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Fleer's sticker backs carry a character drawing, and the back of sticker #2 is Emperor Shaddam IV. Base cards #1 ‘The 3rd Stage Navigator Has Arrived’ and #2 ‘Princess Irulan Must Leave’ are throne-room scenes that may show him; if #1 does, it is his first, and if only #2 does, the card beats the sticker on the same number. Parker Brothers' 1984 Dune board game, in shops by 10 December 1984, has a character card with an actor photo of him, and whether it came before the Fleer packs is not known.",
+    "sticker": true,
+    "cardInstead": "shaddam-iv-1984-fleer-dune-3"
+  },
+  {
+    "id": "shaddam-iv-1984-fleer-dune-3",
+    "franchise": "Dune",
+    "character": "Shaddam IV",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #3 ‘The Emperor and Reverend Mother Mohiam’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Earliest base card whose title names him; #1 or #2 may picture him too."
+  },
+  {
+    "id": "princess-irulan-1984-fleer-dune-2",
+    "franchise": "Dune",
+    "character": "Princess Irulan",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #2 ‘Princess Irulan Must Leave’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #1, the Guild navigator's arrival, is set in the same throne-room scene and may also show her, which would make it her first. Parker Brothers' 1984 Dune board game, in shops by 10 December 1984, has a character card with an actor photo of her, and whether it came before the Fleer packs is not known."
+  },
+  {
+    "id": "glossu-rabban-1984-fleer-dune-s1",
+    "franchise": "Dune",
+    "character": "Glossu Rabban",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune sticker #1, ‘A Spicescout’ (back: Beast Rabban) (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is the character drawing on the back of sticker #1, and card backs count. His first base card is #24 ‘Rabban and Feyd, an Evil Pair’. Parker Brothers' 1984 Dune board game, in shops by 10 December 1984, has a character card with an actor photo of him, and whether it came before the Fleer packs is not known.",
+    "sticker": true,
+    "cardInstead": "glossu-rabban-1984-fleer-dune-24"
+  },
+  {
+    "id": "glossu-rabban-1984-fleer-dune-24",
+    "franchise": "Dune",
+    "character": "Glossu Rabban",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #24 ‘Rabban and Feyd, an Evil Pair’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "feyd-rautha-1984-fleer-dune-s4",
+    "franchise": "Dune",
+    "character": "Feyd-Rautha",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune sticker #4, ‘Feyd Rabban’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Played by Sting. Sticker #4 shows him on the front and back, ahead of base card #24. Parker Brothers' 1984 Dune board game, in shops by 10 December 1984, has a character card with an actor photo of him, and whether it came before the Fleer packs is not known.",
+    "sticker": true,
+    "cardInstead": "feyd-rautha-1984-fleer-dune-24"
+  },
+  {
+    "id": "feyd-rautha-1984-fleer-dune-24",
+    "franchise": "Dune",
+    "character": "Feyd-Rautha",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #24 ‘Rabban and Feyd, an Evil Pair’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "baron-harkonnen-1984-fleer-dune-s13",
+    "franchise": "Dune",
+    "character": "Baron Harkonnen",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune sticker #13, ‘The Baron Harkonnen’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sticker #13 is a lower number than his first base card, #22 ‘Baron Harkonnen Receives His Treatment’. Parker Brothers' 1984 Dune board game, in shops by 10 December 1984, has a character card with an actor photo of him, and whether it came before the Fleer packs is not known.",
+    "sticker": true,
+    "cardInstead": "baron-harkonnen-1984-fleer-dune-22"
+  },
+  {
+    "id": "baron-harkonnen-1984-fleer-dune-22",
+    "franchise": "Dune",
+    "character": "Baron Harkonnen",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #22 ‘Baron Harkonnen Receives His Treatment’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "chani-1984-fleer-dune-s21",
+    "franchise": "Dune",
+    "character": "Chani",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune sticker #21, ‘Chani’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sticker #21 comes before her named base card, #66 ‘Paul Meets Chani’, and card #63 ‘The First Meeting with the Fremen’ may show her before that. Parker Brothers' 1984 Dune board game, in shops by 10 December 1984, has a character card with an actor photo of her, and whether it came before the Fleer packs is not known.",
+    "sticker": true,
+    "cardInstead": "chani-1984-fleer-dune-66"
+  },
+  {
+    "id": "chani-1984-fleer-dune-66",
+    "franchise": "Dune",
+    "character": "Chani",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #66 ‘Paul Meets Chani’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Card #63 ‘The First Meeting with the Fremen’ has not been checked by eye and may show her first."
+  },
+  {
+    "id": "gurney-halleck-1984-fleer-dune-12",
+    "franchise": "Dune",
+    "character": "Gurney Halleck",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #12 ‘Gurney Halleck’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His Fleer sticker, #24, is a higher number than this card. Parker Brothers' 1984 Dune board game, in shops by 10 December 1984, has a character card with an actor photo of him, and whether it came before the Fleer packs is not known."
+  },
+  {
+    "id": "stilgar-1984-fleer-dune-64",
+    "franchise": "Dune",
+    "character": "Stilgar",
+    "year": 1984,
+    "setInfo": "1984 Fleer Dune #64 ‘Stilgar…Leader of Sietch Tabr’ (USA, December 1984)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #63 ‘The First Meeting with the Fremen’ probably shows him too and would then be his first. He has no Fleer sticker. Parker Brothers' 1984 Dune board game, in shops by 10 December 1984, has a character card with an actor photo of him, and whether it came before the Fleer packs is not known."
+  },
+  {
+    "id": "aragorn-1977-spi-publications-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Aragorn",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Aragorn II’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball, from the same game as the site's Frodo and Gandalf entries. The rulebook (section C.3) puts the nine Fellowship members on character cards #1 to #9 (yellow) and covers Aragorn II in section E.4, but those numbers may not be printed on the cards.",
+    "oddball": true,
+    "ordinaryInstead": "aragorn-1995-iron-crown-unnumbered"
+  },
+  {
+    "id": "aragorn-1995-iron-crown-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Aragorn",
+    "year": 1995,
+    "setInfo": "Iron Crown Enterprises Middle-earth: The Wizards (Limited, black border) ‘Aragorn II’, unnumbered (USA, December 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "aragorn-1995-iron-crown-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first collectible card game card for the character, with art by Angus McBride, four years before Topps' 2001 film cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "legolas-1977-spi-publications-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Legolas",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Legolas’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball, from the same game as the site's Frodo and Gandalf entries. The rulebook (section C.3) puts the nine Fellowship members, Legolas among them, on character cards #1 to #9 (yellow), but those numbers may not be printed on the cards.",
+    "oddball": true,
+    "ordinaryInstead": "legolas-1995-iron-crown-unnumbered"
+  },
+  {
+    "id": "legolas-1995-iron-crown-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Legolas",
+    "year": 1995,
+    "setInfo": "Iron Crown Enterprises Middle-earth: The Wizards (Limited, black border) ‘Legolas’, unnumbered (USA, December 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "legolas-1995-iron-crown-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first collectible card game card for the character, with art by Quinton Hoover, four years before Topps' 2001 film cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gimli-1977-spi-publications-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Gimli",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Gimli’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball, from the same game as the site's Frodo and Gandalf entries. The rulebook (section C.3) puts the nine Fellowship members, Gimli among them, on character cards #1 to #9 (yellow), but those numbers may not be printed on the cards.",
+    "oddball": true,
+    "ordinaryInstead": "gimli-1995-iron-crown-unnumbered"
+  },
+  {
+    "id": "gimli-1995-iron-crown-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Gimli",
+    "year": 1995,
+    "setInfo": "Iron Crown Enterprises Middle-earth: The Wizards (Limited, black border) ‘Gimli’, unnumbered (USA, December 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "gimli-1995-iron-crown-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first collectible card game card for the character, with art by Lori Deitrick, four years before Topps' 2001 film cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "saruman-1977-spi-publications-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Saruman",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Saruman’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball, from the same game as the site's Frodo and Gandalf entries. The rulebook (section C.3) gives the Dark Power player character cards #24 to #34 (orange), Saruman among them, but those numbers may not be printed on the cards.",
+    "oddball": true,
+    "ordinaryInstead": "saruman-1995-iron-crown-unnumbered"
+  },
+  {
+    "id": "saruman-1995-iron-crown-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Saruman",
+    "year": 1995,
+    "setInfo": "Iron Crown Enterprises Middle-earth: The Wizards (Limited, black border) ‘Saruman’, unnumbered (USA, December 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "saruman-1995-iron-crown-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first collectible card game card for the character, with art by Angus McBride, four years before Topps' 2001 film cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ellie-sattler-1993-topps-jurassic-12",
+    "franchise": "Jurassic Park",
+    "character": "Ellie Sattler",
+    "year": 1993,
+    "setInfo": "Topps Jurassic Park #12 ‘Dr. Ellie Sattler’ (USA, June 1993)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "ellie-sattler-1993-topps-jurassic-12.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kenner's 1993 toy line packed cards in with its figures, with Ellie Sattler as Kenner card #15. These pack-in cards are oddballs, and whether they came before the Topps packs (both around the June 1993 film) is not known."
+  },
+  {
+    "id": "john-hammond-1993-topps-jurassic-13",
+    "franchise": "Jurassic Park",
+    "character": "John Hammond",
+    "year": 1993,
+    "setInfo": "Topps Jurassic Park #13 ‘John Hammond’ (USA, June 1993)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "john-hammond-1993-topps-jurassic-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kenner made no Hammond figure for its 1993 toy line, so there is no Kenner pack-in card for him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dennis-nedry-1993-topps-jurassic-18",
+    "franchise": "Jurassic Park",
+    "character": "Dennis Nedry",
+    "year": 1993,
+    "setInfo": "Topps Jurassic Park #18 ‘Dennis Nedry’ (USA, June 1993)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "dennis-nedry-1993-topps-jurassic-18.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kenner's 1993 toy line packed cards in with its figures, with Dennis Nedry as Kenner card #14. These pack-in cards are oddballs, and whether they came before the Topps packs (both around the June 1993 film) is not known."
+  },
+  {
+    "id": "alan-grant-1993-topps-jurassic-19",
+    "franchise": "Jurassic Park",
+    "character": "Alan Grant",
+    "year": 1993,
+    "setInfo": "Topps Jurassic Park #19 ‘Dr. Alan Grant’ (USA, June 1993)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "alan-grant-1993-topps-jurassic-19.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kenner's 1993 toy line packed cards in with its figures, with Alan Grant as Kenner card #11. These pack-in cards are oddballs, and whether they came before the Topps packs (both around the June 1993 film) is not known."
+  },
+  {
+    "id": "walter-white-2013-cryptozoic-breaking-p1",
+    "franchise": "Breaking Bad",
+    "character": "Walter White",
+    "year": 2013,
+    "setInfo": "Cryptozoic Breaking Bad promo #P1 (Walter and Jesse, test tubes), Non-Sport Update magazine Dec 2013/Jan 2014 issue (USA)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "walter-white-2013-cryptozoic-breaking-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The magazine promo came out ahead of the 2014 set, whose #1 is ‘Walter White’. The issue is dated Dec 2013/Jan 2014, so the year could be given as either."
+  },
+  {
+    "id": "jesse-pinkman-2013-cryptozoic-breaking-p1",
+    "franchise": "Breaking Bad",
+    "character": "Jesse Pinkman",
+    "year": 2013,
+    "setInfo": "Cryptozoic Breaking Bad promo #P1 (Walter and Jesse, test tubes), Non-Sport Update magazine Dec 2013/Jan 2014 issue (USA)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jesse-pinkman-2013-cryptozoic-breaking-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Jesse is half cut off at the right edge behind Walt, so this is tagged a cameo; his first card as the subject is #4 in the 2014 set.",
+    "cameo": true,
+    "starringInstead": "jesse-pinkman-2014-cryptozoic-breaking-4",
+    "noteKind": "info"
+  },
+  {
+    "id": "jesse-pinkman-2014-cryptozoic-breaking-4",
+    "franchise": "Breaking Bad",
+    "character": "Jesse Pinkman",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #4 ‘Jesse Pinkman’ (USA, 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "saul-goodman-2014-cryptozoic-breaking-7",
+    "franchise": "Breaking Bad",
+    "character": "Saul Goodman",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #7 ‘Saul Goodman’ (USA, 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The only promo, P1, shows Walt and Jesse, and cards #1 to #6 are portraits of other characters.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gus-fring-2014-cryptozoic-breaking-8",
+    "franchise": "Breaking Bad",
+    "character": "Gus Fring",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #8 ‘Gustavo ‘Gus’ Fring’ (USA, 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The only promo, P1, shows Walt and Jesse, and cards #1 to #6 are portraits of other characters.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mike-ehrmantraut-2014-cryptozoic-breaking-9",
+    "franchise": "Breaking Bad",
+    "character": "Mike Ehrmantraut",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #9 ‘Mike Ehrmantraut’ (USA, 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The only promo, P1, shows Walt and Jesse, and cards #1 to #6 are portraits of other characters.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rick-grimes-2011-cryptozoic-the-p2",
+    "franchise": "The Walking Dead",
+    "character": "Rick Grimes",
+    "year": 2011,
+    "setInfo": "Cryptozoic The Walking Dead Season 1 promo P2 (main cast), Philly Non-Sports Show, Allentown PA (USA, April 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The P2 promo, a group shot of eight cast members given out at the April 2011 Philly Non-Sports Show, is the earliest dated card for the TV show; the base set followed on 16 December 2011, and which eight actors P2 shows is not confirmed. Promo P4 (Rick aiming at a girl), packed with the Season 1 DVD set in March 2011 according to the Walking Dead Wiki, may be earlier. No card for the 2003 comic before 2011 is known.",
+    "cameo": true,
+    "starringInstead": "rick-grimes-2011-cryptozoic-the-unnumbered"
+  },
+  {
+    "id": "rick-grimes-2011-cryptozoic-the-unnumbered",
+    "franchise": "The Walking Dead",
+    "character": "Rick Grimes",
+    "year": 2011,
+    "setInfo": "Cryptozoic The Walking Dead Season 1 unnumbered promo (Rick aiming a rifle), AMC booth, San Diego Comic-Con (USA, July 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Shown when cameos are hidden: the first card with Rick alone, from July 2011. Promo P3 (Rick with an axe, October 2011) and base card #2 (December 2011) came later.",
+    "noteKind": "info"
+  },
+  {
+    "id": "carl-grimes-2011-cryptozoic-the-p2",
+    "franchise": "The Walking Dead",
+    "character": "Carl Grimes",
+    "year": 2011,
+    "setInfo": "Cryptozoic The Walking Dead Season 1 promo P2 (main cast), Philly Non-Sports Show, Allentown PA (USA, April 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The P2 promo, a group shot of eight cast members given out at the April 2011 Philly Non-Sports Show, is the earliest card known for the TV show; the base set followed on 16 December 2011. Which eight actors it shows is not confirmed, so Carl's place on it is still open. No card for the 2003 comic before 2011 is known.",
+    "cameo": true,
+    "starringInstead": "carl-grimes-2011-cryptozoic-the-4"
+  },
+  {
+    "id": "carl-grimes-2011-cryptozoic-the-4",
+    "franchise": "The Walking Dead",
+    "character": "Carl Grimes",
+    "year": 2011,
+    "setInfo": "Cryptozoic The Walking Dead Season 1 #4 ‘Carl Grimes’ (USA, December 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "shane-walsh-2011-cryptozoic-the-p2",
+    "franchise": "The Walking Dead",
+    "character": "Shane Walsh",
+    "year": 2011,
+    "setInfo": "Cryptozoic The Walking Dead Season 1 promo P2 (main cast), Philly Non-Sports Show, Allentown PA (USA, April 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The P2 promo, a group shot of eight cast members given out at the April 2011 Philly Non-Sports Show, is the earliest card known for the TV show; the base set followed on 16 December 2011. Which eight actors it shows is not confirmed, so Shane's place on it is still open. No card for the 2003 comic before 2011 is known.",
+    "cameo": true,
+    "starringInstead": "shane-walsh-2011-cryptozoic-the-5"
+  },
+  {
+    "id": "shane-walsh-2011-cryptozoic-the-5",
+    "franchise": "The Walking Dead",
+    "character": "Shane Walsh",
+    "year": 2011,
+    "setInfo": "Cryptozoic The Walking Dead Season 1 #5 ‘Shane Walsh’ (USA, December 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "shane-walsh-2011-cryptozoic-the-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "glenn-2011-cryptozoic-the-p2",
+    "franchise": "The Walking Dead",
+    "character": "Glenn",
+    "year": 2011,
+    "setInfo": "Cryptozoic The Walking Dead Season 1 promo P2 (main cast), Philly Non-Sports Show, Allentown PA (USA, April 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The P2 promo, a group shot of eight cast members given out at the April 2011 Philly Non-Sports Show, is the earliest card known for the TV show; the base set followed on 16 December 2011. Which eight actors it shows is not confirmed, so Glenn's place on it is still open. No card for the 2003 comic before 2011 is known.",
+    "cameo": true,
+    "starringInstead": "glenn-2011-cryptozoic-the-8"
+  },
+  {
+    "id": "glenn-2011-cryptozoic-the-8",
+    "franchise": "The Walking Dead",
+    "character": "Glenn",
+    "year": 2011,
+    "setInfo": "Cryptozoic The Walking Dead Season 1 #8 ‘Glenn’ (USA, December 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": ""
+  },
+  {
+    "id": "chunk-1985-topps-the-1",
+    "franchise": "The Goonies",
+    "character": "Chunk",
+    "year": 1985,
+    "setInfo": "Topps The Goonies #1 title card (USA, 1985)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "chunk-1985-topps-the-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The title card's painting shows Sloth over the four Goonies boys, Chunk among them, so he is a small figure in a group. His own card, ‘Meet the Goonies: Chunk’, is #3 on the checklists, though one source gives it as #4.",
+    "cameo": true,
+    "starringInstead": "chunk-1985-topps-the-3",
+    "noteKind": "info"
+  },
+  {
+    "id": "chunk-1985-topps-the-3",
+    "franchise": "The Goonies",
+    "character": "Chunk",
+    "year": 1985,
+    "setInfo": "Topps The Goonies #3 ‘Meet the Goonies: Chunk’ (USA, 1985)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "chunk-1985-topps-the-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "A Ziploc promotional Goonies sticker with Sloth and Chunk also exists from 1985; its date is unknown."
+  },
+  {
+    "id": "sam-witwicky-2007-topps-transformers-19",
+    "franchise": "Transformers (film)",
+    "character": "Sam Witwicky",
+    "year": 2007,
+    "setInfo": "Topps Transformers (movie) #19 ‘Shia LaBeouf as Sam Witwicky’ (USA, 2007)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cards #1 to #18 are the robots, but Bumblebee's cards may show Sam beside the car: #4 ‘Bumblebee: Sam's Bodyguard’ may show him earlier, and #3 and #18 might too. Topps' UK arm Merlin also made a 2007 film sticker album whose date and numbering are not known. Sam is a separate character from the cartoon's Spike Witwicky."
+  },
+  {
+    "id": "tony-soprano-2005-inkworks-the-s1-1",
+    "franchise": "The Sopranos",
+    "character": "Tony Soprano",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season 1 promo S1-1 (Silvio, Paulie, Tony, Christopher, Big Pussy) (USA, 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Inkworks issued its promos before the August 2005 set. S1-1 shows Tony in a group of five, so it is tagged a cameo, but its exact issue date was not found. The San Diego Comic-Con promo S1-SD (July 2005) shows Tony alone, and base card #2 is ‘Anthony Soprano’. No Sopranos card before 2005 was found.",
+    "cameo": true,
+    "starringInstead": "tony-soprano-2005-inkworks-the-s1-sd",
+    "noteKind": "info"
+  },
+  {
+    "id": "tony-soprano-2005-inkworks-the-s1-sd",
+    "franchise": "The Sopranos",
+    "character": "Tony Soprano",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season 1 promo S1-SD ‘Tony Soprano’, San Diego Comic-Con (USA, July 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "tony-soprano-2005-inkworks-the-s1-sd.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Promo S1-2 (Tony and Carmela) may have come out earlier, but no date was found for it."
+  },
+  {
+    "id": "james-gordon-1966-topps-batman-4",
+    "franchise": "Batman",
+    "character": "James Gordon",
+    "year": 1966,
+    "setInfo": "1966 Topps Batman \"Black Bat\" #4 \"Midnight Conference\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "james-gordon-1966-topps-batman-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Gordon hands Batman a paper across his desk while Robin looks on. Cards #1 to #3 show only Batman and Robin, and he is not in the 1966 Comic Book Foldees; his named cards come later in 1966 Bat Laffs (#28, #30, #31).",
+    "noteKind": "info"
+  },
+  {
+    "id": "scarecrow-1993-topps-batman-28",
+    "franchise": "Batman",
+    "character": "Scarecrow",
+    "year": 1993,
+    "setInfo": "1993 Topps Batman: The Animated Series #28 \"Scarecrow\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "scarecrow-1993-topps-batman-28.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "No earlier English-language card turned up: he is not in the 1966 Topps sets, the 1970s DC bread and stamp issues or 1992 DC Cosmic Cards. He was a Legion of Doom villain on TV's Challenge of the Superfriends (1978), so a Latin American Super Amigos sticker could be earlier and was not ruled out."
+  },
+  {
+    "id": "ra-s-al-ghul-1993-topps-batman-29",
+    "franchise": "Batman",
+    "character": "Ra's al Ghul",
+    "year": 1993,
+    "setInfo": "1993 Topps Batman: The Animated Series #29 \"Ra's al Ghul\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "ra-s-al-ghul-1993-topps-batman-29.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest card found, 22 years after his comic debut. DC's 1992 Cosmic Cards left out the Batman characters; 1970s and 1980s Latin American comic sticker albums were not fully checked.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lucius-fox-1993-topps-batman-141",
+    "franchise": "Batman",
+    "character": "Lucius Fox",
+    "year": 1993,
+    "setInfo": "1993 Topps Batman: The Animated Series 2 #141 \"As armed gunmen stand ready to fire, Lucius...\" (Feat of Clay)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lucius-fox-1993-topps-batman-141.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Lucius is the small figure with a briefcase on the walkway while two gunmen in the foreground take aim, the opening of the episode Feat of Clay. The listing does not print the number; #141 comes from the checklist caption, which names him.",
+    "cameo": true,
+    "starringInstead": "lucius-fox-2005-topps-batman-6",
+    "noteKind": "info"
+  },
+  {
+    "id": "lucius-fox-2005-topps-batman-6",
+    "franchise": "Batman",
+    "character": "Lucius Fox",
+    "year": 2005,
+    "setInfo": "2005 Topps Batman Begins #6 \"Lucius Fox\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lucius-fox-2005-topps-batman-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "First card found with Lucius as its subject (Morgan Freeman). No comic-art card of him turned up before Cryptozoic's 2012 Batman: The Legend #23.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bane-1994-skybox-batman-70",
+    "franchise": "Batman",
+    "character": "Bane",
+    "year": 1994,
+    "setInfo": "1994 SkyBox Batman: Saga of the Dark Knight #70 \"Birth\" (Vengeance of Bane)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "bane-1994-skybox-batman-70.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came out in April 1994; Bane is unmasked here, in the prison where he grew up. A Comics Buyer's Guide promo, CBC1 'Knightfall' by Kelley Jones, shows him masked breaking Batman and may have come out earlier, but no date was found. The 1993 Knightfall SkyCaps are milk caps, not cards."
+  },
+  {
+    "id": "bucky-barnes-1966-donruss-marvel-4",
+    "franchise": "Marvel",
+    "character": "Bucky Barnes",
+    "year": 1966,
+    "setInfo": "1966 Donruss Marvel Super Heroes #4 \"You're Going To Love Our Steam Room!\", Captain America run, cards 1 to 11",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "bucky-barnes-1966-donruss-marvel-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bucky in his wartime costume stands strapped into a machine beside Captain America; he is also on #6 and #9. His first card named for him is the 1976 Topps Marvel Super Heroes sticker 'How'd you like a knuckle sandwich?'.",
+    "noteKind": "info"
+  },
+  {
+    "id": "peggy-carter-2011-upper-deck-11",
+    "franchise": "Marvel",
+    "character": "Peggy Carter",
+    "year": 2011,
+    "setInfo": "2011 Upper Deck Captain America: The First Avenger #11 \"Peggy Carter is as tough as she is beautiful\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "peggy-carter-2011-upper-deck-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "No card of the comic-book Peggy turned up before the film set, whose Hayley Atwell cast card is #90. The card is landscape.",
+    "noteKind": "info"
+  },
+  {
+    "id": "odin-1978-dimensao-cultural-88",
+    "franchise": "Marvel",
+    "character": "Odin",
+    "year": 1978,
+    "setInfo": "1978 Dimensão Cultural Figurinhas Super Heróis sticker #88, Odin and Thor (Brazil, 252 stickers)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "odin-1978-dimensao-cultural-88.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The 1978 date is the licence date given by First Ever Marvel. If it does not hold, sticker #88 of the 1980 Venezuelan Reyauca printing, with the same artwork and numbers, is still his first. He is not in the 1966 Donruss Thor cards.",
+    "sticker": true,
+    "cardInstead": "odin-1994-fleer-marvel-87"
+  },
+  {
+    "id": "odin-1994-fleer-marvel-87",
+    "franchise": "Marvel",
+    "character": "Odin",
+    "year": 1994,
+    "setInfo": "1994 Fleer Marvel Masterpieces #87 \"Odin\", art by Greg and Tim Hildebrandt",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "odin-1994-fleer-marvel-87.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Shown when stickers are hidden: the first card named for him in the checklists, after his 1984 Leaf Secret Wars sticker (#47). Whether the 1980 Argentine Terrabusi cards include him is not known."
+  },
+  {
+    "id": "krusty-the-clown-1990-diamond-the-89",
+    "franchise": "The Simpsons",
+    "character": "Krusty the Clown",
+    "year": 1990,
+    "setInfo": "Diamond The Simpsons Sticker Activity Album sticker #089, the Krusty the Clown Show sign (USA, 1990, 150 stickers)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "krusty-the-clown-1990-diamond-the-89.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Diamond's 1990 sticker album used scenes from the Tracey Ullman Show shorts, including 'The Krusty the Clown Show'. #089 shows the show's sign with Krusty's face on it, so it is a cameo; he appears in person from #093. Topps' 1990 sticker #12 reads 'Krusty the Clown is not God' but shows Bart, not Krusty.",
+    "sticker": true,
+    "cameo": true,
+    "starringInstead": "krusty-the-clown-1990-diamond-the-93",
+    "cardInstead": "krusty-the-clown-1991-ass-altenburger",
+    "noteKind": "info"
+  },
+  {
+    "id": "krusty-the-clown-1990-diamond-the-93",
+    "franchise": "The Simpsons",
+    "character": "Krusty the Clown",
+    "year": 1990,
+    "setInfo": "Diamond The Simpsons Sticker Activity Album sticker #093, Krusty talking to the camera (USA, 1990, 150 stickers)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Shown when cameos are hidden: the first sticker where Krusty himself is the subject (\"Hi boys and girls! C'mon aboard 'The Krusty the Clown Show'!\").",
+    "sticker": true,
+    "cardInstead": "krusty-the-clown-1991-ass-altenburger",
+    "noteKind": "info"
+  },
+  {
+    "id": "krusty-the-clown-1991-ass-altenburger",
+    "franchise": "The Simpsons",
+    "character": "Krusty the Clown",
+    "year": 1991,
+    "setInfo": "ASS Altenburger Bart Simpson Kartenspiel, Krusty card, unnumbered (Germany, 1991, 110 cards and 6 jokers)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only",
+      "starring-only"
+    ],
+    "note": "His first card that isn't a sticker: a German rummy-style family card game whose only non-family cards are Grampa, Otto and Krusty. As a family card game, it is an oddball.",
+    "oddball": true,
+    "ordinaryInstead": "krusty-the-clown-1993-skybox-the-s20",
+    "noteKind": "info"
+  },
+  {
+    "id": "krusty-the-clown-1993-skybox-the-s20",
+    "franchise": "The Simpsons",
+    "character": "Krusty the Clown",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S20 ‘Krusty the Clown’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "krusty-the-clown-1993-skybox-the-s20.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card, in place of the 1991 card-game card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "milhouse-van-houten-1991-panini-the-95",
+    "franchise": "The Simpsons",
+    "character": "Milhouse Van Houten",
+    "year": 1991,
+    "setInfo": "Panini The Simpsons sticker #095, Bart's old friends reject him, from 'Bart the Genius' (Europe, 1991, 204 stickers)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Panini's 1991 stickers, sold in Germany, Spain, Italy and Portugal, show scenes from ‘Bart the Genius’, including Milhouse shooting marbles with Richard and Lewis as they turn Bart away. Sticker #095 is that scene; whether Milhouse is in frame, and whether #068, the schoolyard, also shows him, is not confirmed.",
+    "sticker": true,
+    "cameo": true,
+    "cardInstead": "milhouse-van-houten-1993-skybox-the-s18",
+    "starringInstead": "milhouse-van-houten-1993-skybox-the-s18"
+  },
+  {
+    "id": "milhouse-van-houten-1993-skybox-the-s18",
+    "franchise": "The Simpsons",
+    "character": "Milhouse Van Houten",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S18 ‘Milhouse Van Houten’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "milhouse-van-houten-1993-skybox-the-s18.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only",
+      "starring-only"
+    ],
+    "note": "First card (not a sticker) and first where he is the subject. Also his main pick if the 1991 Panini sticker turns out not to show him."
+  },
+  {
+    "id": "edna-krabappel-1991-panini-the-78",
+    "franchise": "The Simpsons",
+    "character": "Edna Krabappel",
+    "year": 1991,
+    "setInfo": "Panini The Simpsons sticker #078, Bart switches test papers behind Mrs. Krabappel's back, from 'Bart the Genius' (Europe, 1991, 204 stickers)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Simpsons Archive's sticker guide names her on #078. Classroom stickers #070 and #071, from the same test scene, may also show her and would come first.",
+    "sticker": true,
+    "cardInstead": "edna-krabappel-1993-skybox-the-s12"
+  },
+  {
+    "id": "edna-krabappel-1993-skybox-the-s12",
+    "franchise": "The Simpsons",
+    "character": "Edna Krabappel",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S12 ‘Mrs. Krabappel’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "edna-krabappel-1993-skybox-the-s12.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "First card that is not a sticker.",
+    "noteKind": "info"
+  },
+  {
+    "id": "barney-gumble-1991-panini-the-128",
+    "franchise": "The Simpsons",
+    "character": "Barney Gumble",
+    "year": 1991,
+    "setInfo": "Panini The Simpsons sticker #128, Homer at Moe's bar, from 'There's No Disgrace Like Home' (Europe, 1991, 204 stickers)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "In this episode Homer sits at Moe's with Moe and Barney, and #128 is that bar scene, though whether Barney is in frame is not confirmed. Stickers #009 and #010 (Moe's, from ‘Some Enchanted Evening’) show Moe; Barney only speaks in that episode.",
+    "sticker": true,
+    "cameo": true,
+    "cardInstead": "barney-gumble-1993-skybox-the-s38",
+    "starringInstead": "barney-gumble-1993-skybox-the-s38"
+  },
+  {
+    "id": "barney-gumble-1993-skybox-the-s38",
+    "franchise": "The Simpsons",
+    "character": "Barney Gumble",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S38 ‘Barney Gumble’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "barney-gumble-1993-skybox-the-s38.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only",
+      "starring-only"
+    ],
+    "note": "First card that is not a sticker. The same set's wiggle insert W5 'Barney Belch' also shows him. This is his main pick if the 1991 sticker doesn't show him."
+  },
+  {
+    "id": "chief-wiggum-1993-skybox-the-s6",
+    "franchise": "The Simpsons",
+    "character": "Chief Wiggum",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S6 ‘Chief Wiggum’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "chief-wiggum-1993-skybox-the-s6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Not in the 1990 Topps set, the 1990 Diamond sticker album (Tracey Ullman shorts only) or the 1991 Panini stickers (four Season 1 episodes he isn't in), so SkyBox's 1993 set is his first. The 1993 SkyBox promos (7 Radioactive Man, 18 Otto, B1 Homer, C1 family) don't show him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kent-brockman-1993-skybox-the-s7",
+    "franchise": "The Simpsons",
+    "character": "Kent Brockman",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S7 ‘Kent Brockman’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "kent-brockman-1993-skybox-the-s7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Not in the 1990 Topps set, the 1990 Diamond sticker album (Tracey Ullman shorts only) or the 1991 Panini stickers (four Season 1 episodes he isn't in), so SkyBox's 1993 set is his first. The 1993 SkyBox promos (7 Radioactive Man, 18 Otto, B1 Homer, C1 family) don't show him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sideshow-bob-1993-skybox-the-s9",
+    "franchise": "The Simpsons",
+    "character": "Sideshow Bob",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S9 ‘Sideshow Bob’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "sideshow-bob-1993-skybox-the-s9.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Not in the 1990 Topps set, the 1990 Diamond sticker album (Tracey Ullman shorts only) or the 1991 Panini stickers (four Season 1 episodes he isn't in), so SkyBox's 1993 set is his first. The 1993 SkyBox promos (7 Radioactive Man, 18 Otto, B1 Homer, C1 family) don't show him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "apu-nahasapeemapetilon-1993-skybox-the-s10",
+    "franchise": "The Simpsons",
+    "character": "Apu Nahasapeemapetilon",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S10 ‘Apu Nahasapeemapetilon’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "apu-nahasapeemapetilon-1993-skybox-the-s10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Not in the 1990 Topps set, the 1990 Diamond sticker album (Tracey Ullman shorts only) or the 1991 Panini stickers (four Season 1 episodes he isn't in), so SkyBox's 1993 set is his first. The 1993 SkyBox promos (7 Radioactive Man, 18 Otto, B1 Homer, C1 family) don't show him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "nelson-muntz-1993-skybox-the-s15",
+    "franchise": "The Simpsons",
+    "character": "Nelson Muntz",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S15 ‘Nelson Muntz’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "nelson-muntz-1993-skybox-the-s15.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Not in the 1990 Topps set, the 1990 Diamond sticker album (Tracey Ullman shorts only) or the 1991 Panini stickers (four Season 1 episodes he isn't in), so SkyBox's 1993 set is his first. The 1993 SkyBox promos (7 Radioactive Man, 18 Otto, B1 Homer, C1 family) don't show him. The cards before it in the run appear to be single-character portraits.",
+    "noteKind": "info"
+  },
+  {
+    "id": "groundskeeper-willie-1993-skybox-the-s22",
+    "franchise": "The Simpsons",
+    "character": "Groundskeeper Willie",
+    "year": 1993,
+    "setInfo": "SkyBox The Simpsons Series 1 #S22 ‘Groundskeeper Willie’ (USA, 1993, 80-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "groundskeeper-willie-1993-skybox-the-s22.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Not in the 1990 Topps set, the 1990 Diamond sticker album (Tracey Ullman shorts only) or the 1991 Panini stickers (four Season 1 episodes he isn't in), so SkyBox's 1993 set is his first. The 1993 SkyBox promos (7 Radioactive Man, 18 Otto, B1 Homer, C1 family) don't show him. The cards before it in the run appear to be single-character portraits.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lois-griffin-2005-inkworks-family-p1",
+    "franchise": "Family Guy",
+    "character": "Lois Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lois-griffin-2005-inkworks-family-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Same card as the site's Peter and Stewie entries: Lois is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "lois-griffin-2005-inkworks-family-1",
+    "starringInstead": "lois-griffin-2005-inkworks-family-3",
+    "noteKind": "info"
+  },
+  {
+    "id": "lois-griffin-2005-inkworks-family-1",
+    "franchise": "Family Guy",
+    "character": "Lois Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #1, title card (USA, April 2005, 72-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lois-griffin-2005-inkworks-family-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card, the title card with the same group picture as P1.",
+    "cameo": true,
+    "starringInstead": "lois-griffin-2005-inkworks-family-3",
+    "noteKind": "info"
+  },
+  {
+    "id": "lois-griffin-2005-inkworks-family-3",
+    "franchise": "Family Guy",
+    "character": "Lois Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #3 ‘Lois Griffin’ (USA, April 2005, 72-card base set, Meet the Griffins)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lois-griffin-2005-inkworks-family-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Shown when cameos are hidden: the first card with Lois as the subject.",
+    "noteKind": "info"
+  },
+  {
+    "id": "meg-griffin-2005-inkworks-family-p1",
+    "franchise": "Family Guy",
+    "character": "Meg Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "meg-griffin-2005-inkworks-family-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Same card as the site's Peter and Stewie entries: Meg is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "meg-griffin-2005-inkworks-family-1",
+    "starringInstead": "meg-griffin-2005-inkworks-family-4",
+    "noteKind": "info"
+  },
+  {
+    "id": "meg-griffin-2005-inkworks-family-1",
+    "franchise": "Family Guy",
+    "character": "Meg Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #1, title card (USA, April 2005, 72-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "meg-griffin-2005-inkworks-family-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card, the title card with the same group picture as P1.",
+    "cameo": true,
+    "starringInstead": "meg-griffin-2005-inkworks-family-4",
+    "noteKind": "info"
+  },
+  {
+    "id": "meg-griffin-2005-inkworks-family-4",
+    "franchise": "Family Guy",
+    "character": "Meg Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #4 ‘Meg Griffin’ (USA, April 2005, 72-card base set, Meet the Griffins)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "meg-griffin-2005-inkworks-family-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Shown when cameos are hidden: the first card with Meg as the subject.",
+    "noteKind": "info"
+  },
+  {
+    "id": "chris-griffin-2005-inkworks-family-p1",
+    "franchise": "Family Guy",
+    "character": "Chris Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "chris-griffin-2005-inkworks-family-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Same card as the site's Peter and Stewie entries: Chris is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "chris-griffin-2005-inkworks-family-1",
+    "starringInstead": "chris-griffin-2005-inkworks-family-5",
+    "noteKind": "info"
+  },
+  {
+    "id": "chris-griffin-2005-inkworks-family-1",
+    "franchise": "Family Guy",
+    "character": "Chris Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #1, title card (USA, April 2005, 72-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "chris-griffin-2005-inkworks-family-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card, the title card with the same group picture as P1.",
+    "cameo": true,
+    "starringInstead": "chris-griffin-2005-inkworks-family-5",
+    "noteKind": "info"
+  },
+  {
+    "id": "chris-griffin-2005-inkworks-family-5",
+    "franchise": "Family Guy",
+    "character": "Chris Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #5 ‘Chris Griffin’ (USA, April 2005, 72-card base set, Meet the Griffins)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "chris-griffin-2005-inkworks-family-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Shown when cameos are hidden: the first card with Chris as the subject.",
+    "noteKind": "info"
+  },
+  {
+    "id": "brian-griffin-2005-inkworks-family-p1",
+    "franchise": "Family Guy",
+    "character": "Brian Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "brian-griffin-2005-inkworks-family-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Same card as the site's Peter and Stewie entries: Brian is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "brian-griffin-2005-inkworks-family-1",
+    "starringInstead": "brian-griffin-2005-inkworks-family-6",
+    "noteKind": "info"
+  },
+  {
+    "id": "brian-griffin-2005-inkworks-family-1",
+    "franchise": "Family Guy",
+    "character": "Brian Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #1, title card (USA, April 2005, 72-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "brian-griffin-2005-inkworks-family-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card, the title card with the same group picture as P1.",
+    "cameo": true,
+    "starringInstead": "brian-griffin-2005-inkworks-family-6",
+    "noteKind": "info"
+  },
+  {
+    "id": "brian-griffin-2005-inkworks-family-6",
+    "franchise": "Family Guy",
+    "character": "Brian Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #6 ‘Brian Griffin’ (USA, April 2005, 72-card base set, Meet the Griffins)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "brian-griffin-2005-inkworks-family-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Shown when cameos are hidden: the first card with Brian as the subject.",
+    "noteKind": "info"
+  },
+  {
+    "id": "glen-quagmire-2005-inkworks-family-10",
+    "franchise": "Family Guy",
+    "character": "Glen Quagmire",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #10 ‘Glen Quagmire’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "glen-quagmire-2005-inkworks-family-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed."
+  },
+  {
+    "id": "cleveland-brown-2005-inkworks-family-11",
+    "franchise": "Family Guy",
+    "character": "Cleveland Brown",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #11 ‘Cleveland’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cleveland-brown-2005-inkworks-family-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed."
+  },
+  {
+    "id": "joe-swanson-2005-inkworks-family-13",
+    "franchise": "Family Guy",
+    "character": "Joe Swanson",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #13 ‘Joe Swanson’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "joe-swanson-2005-inkworks-family-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed. Card #12, Loretta, may also show Joe and would then come first."
+  },
+  {
+    "id": "wendy-testaburger-1998-comic-images-7",
+    "franchise": "South Park",
+    "character": "Wendy Testaburger",
+    "year": 1998,
+    "setInfo": "Comic Images South Park, 1998, 70-card base set #7 ‘Wendy Testaburger’",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "wendy-testaburger-1998-comic-images-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Comic Images’ promo 2 of 2 (‘South Park Citizens’, a crowd of about 60 townspeople) also shows Wendy. Its release date against the base set is not established, as with the site’s other South Park entries; if it went out first it would be the first card, as a cameo."
+  },
+  {
+    "id": "chef-1998-comic-images-8",
+    "franchise": "South Park",
+    "character": "Chef",
+    "year": 1998,
+    "setInfo": "Comic Images South Park, 1998, 70-card base set #8 ‘Chef’",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "chef-1998-comic-images-8.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Comic Images' promo 2 of 2, ‘South Park Citizens’, a crowd of about 60 townspeople, also shows Chef, in the middle. Its release date against the base set is not known; if it came out first, it would be his first card, as a cameo."
+  },
+  {
+    "id": "mr-garrison-1998-comic-images-9",
+    "franchise": "South Park",
+    "character": "Mr. Garrison",
+    "year": 1998,
+    "setInfo": "Comic Images South Park, 1998, 70-card base set #9 ‘Mr. Garrison & Mr. Hat’",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "mr-garrison-1998-comic-images-9.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Comic Images' promo 2 of 2, ‘South Park Citizens’, a crowd of about 60 townspeople, also shows Mr. Garrison with Mr. Hat. Its release date against the base set is not known; if it came out first, it would be his first card, as a cameo."
+  },
+  {
+    "id": "morty-smith-2016-cryptozoic-rick",
+    "franchise": "Rick and Morty",
+    "character": "Morty Smith",
+    "year": 2016,
+    "setInfo": "Cryptozoic Rick and Morty: Total Rickall Card Game, ’Morty’ Action card, unnumbered (USA, 2016, 60 Action, 30 Identity and 24 Character cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "morty-smith-2016-cryptozoic-rick.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Board-game cards are oddballs, and these are unnumbered and came out together. The ‘Morty’ Action card is the one with Morty as its subject, holding a gadget beside Rick.",
+    "oddball": true,
+    "ordinaryInstead": "morty-smith-2018-cryptozoic-rick-01",
+    "noteKind": "info"
+  },
+  {
+    "id": "morty-smith-2018-cryptozoic-rick-01",
+    "franchise": "Rick and Morty",
+    "character": "Morty Smith",
+    "year": 2018,
+    "setInfo": "Cryptozoic Rick and Morty Season 1 #01 ‘Trading Cards Season 1’ (USA, 2018, 45-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden. The title card, the same card as Rick's entry, shows Morty full face in the space cruiser's passenger seat with Rick pointing at him, so he is a subject, not a cameo. The P1 promo (Philly Non-Sports Card Show, October 2017) also shows Rick and Morty and is earlier, but promos count as oddballs here.",
+    "noteKind": "info"
+  },
+  {
+    "id": "beth-smith-2016-cryptozoic-rick",
+    "franchise": "Rick and Morty",
+    "character": "Beth Smith",
+    "year": 2016,
+    "setInfo": "Cryptozoic Rick and Morty: Total Rickall Card Game, ’Beth’ Action card, unnumbered (USA, 2016, 60 Action, 30 Identity and 24 Character cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "beth-smith-2016-cryptozoic-rick.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The ‘Beth’ Action card shows Beth firing a laser rifle. Board-game cards are oddballs, and the set is unnumbered.",
+    "oddball": true,
+    "ordinaryInstead": "beth-smith-2018-cryptozoic-rick-09",
+    "noteKind": "info"
+  },
+  {
+    "id": "beth-smith-2018-cryptozoic-rick-09",
+    "franchise": "Rick and Morty",
+    "character": "Beth Smith",
+    "year": 2018,
+    "setInfo": "Cryptozoic Rick and Morty Season 1 #09 ‘Human Holiday’ (USA, 2018, 45-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "beth-smith-2018-cryptozoic-rick-09.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Beth is only the blonde figure in the armchair at the right edge, seen from behind, so this is a cameo; #11 is her starring card. None of the 2017 to 2018 promos, P1 to P7, show her.",
+    "cameo": true,
+    "starringInstead": "beth-smith-2018-cryptozoic-rick-11",
+    "noteKind": "info"
+  },
+  {
+    "id": "beth-smith-2018-cryptozoic-rick-11",
+    "franchise": "Rick and Morty",
+    "character": "Beth Smith",
+    "year": 2018,
+    "setInfo": "Cryptozoic Rick and Morty Season 1 #11 ‘Open Relationship’ (USA, 2018, 45-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "beth-smith-2018-cryptozoic-rick-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Shown when cameos are hidden: Beth sits front and centre at the Christmas dinner table.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jerry-smith-2016-cryptozoic-rick",
+    "franchise": "Rick and Morty",
+    "character": "Jerry Smith",
+    "year": 2016,
+    "setInfo": "Cryptozoic Rick and Morty: Total Rickall Card Game, ’Jerry’ Action card, unnumbered (USA, 2016, 60 Action, 30 Identity and 24 Character cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jerry-smith-2016-cryptozoic-rick.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The ‘Jerry’ Action card shows Jerry with a gun to his head. Board-game cards are oddballs, and the set is unnumbered.",
+    "oddball": true,
+    "ordinaryInstead": "jerry-smith-2018-cryptozoic-rick-09",
+    "noteKind": "info"
+  },
+  {
+    "id": "jerry-smith-2018-cryptozoic-rick-09",
+    "franchise": "Rick and Morty",
+    "character": "Jerry Smith",
+    "year": 2018,
+    "setInfo": "Cryptozoic Rick and Morty Season 1 #09 ‘Human Holiday’ (USA, 2018, 45-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jerry-smith-2018-cryptozoic-rick-09.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Jerry, in a Christmas sweater, hands out presents at the centre of the card. Cards #01 to #08 don't show him, and no earlier promo does.",
+    "noteKind": "info"
+  },
+  {
+    "id": "summer-smith-2016-cryptozoic-rick",
+    "franchise": "Rick and Morty",
+    "character": "Summer Smith",
+    "year": 2016,
+    "setInfo": "Cryptozoic Rick and Morty: Total Rickall Card Game, ’Bitch of a Sister’ Action card, unnumbered (USA, 2016, 60 Action, 30 Identity and 24 Character cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "summer-smith-2016-cryptozoic-rick.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Summer is on two cards in this unnumbered game: the ‘Summer’ Action card, where she dances among the parasites, and ‘Bitch of a Sister’, where she kicks Morty and is larger and clearer. Board-game cards are oddballs.",
+    "oddball": true,
+    "ordinaryInstead": "summer-smith-2018-cryptozoic-rick-06",
+    "noteKind": "info"
+  },
+  {
+    "id": "summer-smith-2018-cryptozoic-rick-06",
+    "franchise": "Rick and Morty",
+    "character": "Summer Smith",
+    "year": 2018,
+    "setInfo": "Cryptozoic Rick and Morty Season 1 #06 ‘Canine Intelligence’ (USA, 2018, 45-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "summer-smith-2018-cryptozoic-rick-06.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Summer sits up in bed at the left edge as the armoured Snuffles walks in; she is cut off by the frame but her face is clear, so she counts as a subject, not a cameo. Card #09 shows her more fully.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jessica-2018-cryptozoic-rick-22",
+    "franchise": "Rick and Morty",
+    "character": "Jessica",
+    "year": 2018,
+    "setInfo": "Cryptozoic Rick and Morty Season 1 #22 ‘Languager’ (USA, 2018, 45-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jessica-2018-cryptozoic-rick-22.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Jessica stands with Brad and Morty at the school lockers. She also has her own insert card, CB07, in the same set, but base numbers come first. Card #21 ‘Flu Season’ has only tiny figures outside the dance, none plainly her.",
+    "noteKind": "info"
+  },
+  {
+    "id": "squanchy-2018-cryptozoic-rick-cb08",
+    "franchise": "Rick and Morty",
+    "character": "Squanchy",
+    "year": 2018,
+    "setInfo": "Cryptozoic Rick and Morty Season 1 Characters #CB08 ‘Squanchy’ (USA, 2018, 10-card insert set, 1 in 6 packs)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "squanchy-2018-cryptozoic-rick-cb08.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Squanchy isn’t on any of the 45 base cards (the Ricksy Business cards #41 to #43 show Birdperson, not him) or on the earlier Cryptozoic games, so the Characters insert is his first card. A same-day Tom Kenny autograph card also shows him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mr-goldenfold-2018-cryptozoic-rick-04",
+    "franchise": "Rick and Morty",
+    "character": "Mr. Goldenfold",
+    "year": 2018,
+    "setInfo": "Cryptozoic Rick and Morty Season 1 #04 ‘Daydreaming in Class’ (USA, 2018, 45-card base set)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "mr-goldenfold-2018-cryptozoic-rick-04.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mr. Goldenfold stands in his classroom while a sleeping Morty clings to him. He also has his own insert card, CB09, in the same set; the base card has the lower number.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ahsoka-tano-2008-topps-star-p1",
+    "franchise": "Star Wars",
+    "character": "Ahsoka Tano",
+    "year": 2008,
+    "setInfo": "2008 Topps Star Wars The Clone Wars promo #P1, \"Star Wars The Clone Wars\" (Ahsoka, Anakin, Obi-Wan and Yoda)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "ahsoka-tano-2008-topps-star-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The back of P1 reads ‘On sale July 26, 2008’, so this promo was out before the set, and Ahsoka is plainly one of the four figures on the front; the exact date it was given out is not known. P2 (San Diego Comic-Con 2008, poster art) also shows her. Her first card in the set itself is #3 ‘Ahsoka Tano’, as base card #1 does not show her."
+  },
+  {
+    "id": "asajj-ventress-2004-topps-star-8",
+    "franchise": "Star Wars",
+    "character": "Asajj Ventress",
+    "year": 2004,
+    "setInfo": "2004 Topps Star Wars Clone Wars #8, \"Asajj Ventress\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "asajj-ventress-2004-topps-star-8.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Cartoon Network Clone Wars set came out at the end of April 2004, and #8 is her character card (#1 to #7 are other characters). The 2004 P1 promo does not show her, and her 2003 Wizards of the Coast and Dark Horse appearances are comics, not cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "captain-rex-2008-topps-star-1",
+    "franchise": "Star Wars",
+    "character": "Captain Rex",
+    "year": 2008,
+    "setInfo": "2008 Topps Star Wars The Clone Wars #1, \"The Clone Wars: An Animated Adventure\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "captain-rex-2008-topps-star-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A cameo: a blue-marked clone with a raised pistol at the right edge of the title card, very likely Rex from his armour and twin pistols, but small and unnamed. The P1 promo shows no clones, and the markings on the background clones of the P2 Comic-Con poster card can't be made out. His starring card is #6.",
+    "cameo": true,
+    "starringInstead": "captain-rex-2008-topps-star-6",
+    "noteKind": "info"
+  },
+  {
+    "id": "captain-rex-2008-topps-star-6",
+    "franchise": "Star Wars",
+    "character": "Captain Rex",
+    "year": 2008,
+    "setInfo": "2008 Topps Star Wars The Clone Wars #6, \"Captain Rex\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "captain-rex-2008-topps-star-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Shown when cameos are hidden: his starring card, in place of the #1 title card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cad-bane-2009-topps-star-76",
+    "franchise": "Star Wars",
+    "character": "Cad Bane",
+    "year": 2009,
+    "setInfo": "2009 Topps Star Wars The Clone Wars Widevision #76, \"Attack on the Senate\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cad-bane-2009-topps-star-76.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released late November 2009. Bane and Aurra Sing are large and clear on the front (season 1 finale 'Hostage Crisis'). #1 and #75 do not show him. Next is Force Attax Series 1 (2010) #81 and 2010 Topps Rainbow #10. Open: his own name card in this Widevision set, if any, sits after #76."
+  },
+  {
+    "id": "jyn-erso-2016-topps-star-101",
+    "franchise": "Star Wars",
+    "character": "Jyn Erso",
+    "year": 2016,
+    "setInfo": "2016 Topps Star Wars Mission Briefing #101, \"Jyn Erso\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jyn-erso-2016-topps-star-101.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "2016 Topps Star Wars Road to Rogue One: Mission Briefing, released 30 September 2016, ends with a Rogue One preview subset, #101 to #110, ahead of December's Rogue One Series 1. Undated Lucasfilm Rogue One promo cards and Topps Europe Rogue One items are thought to be later."
+  },
+  {
+    "id": "cassian-andor-2016-topps-star-103",
+    "franchise": "Star Wars",
+    "character": "Cassian Andor",
+    "year": 2016,
+    "setInfo": "2016 Topps Star Wars Mission Briefing #103, \"Captain Cassian Andor\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cassian-andor-2016-topps-star-103.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "2016 Topps Star Wars Road to Rogue One: Mission Briefing, released 30 September 2016, ends with a Rogue One preview subset, #101 to #110, ahead of December's Rogue One Series 1. Undated Lucasfilm Rogue One promo cards and Topps Europe Rogue One items are thought to be later."
+  },
+  {
+    "id": "chirrut-imwe-2016-topps-star-108",
+    "franchise": "Star Wars",
+    "character": "Chirrut Îmwe",
+    "year": 2016,
+    "setInfo": "2016 Topps Star Wars Mission Briefing #108, \"Chirrut vs. the Stormtroopers\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "chirrut-imwe-2016-topps-star-108.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "2016 Topps Star Wars Road to Rogue One: Mission Briefing, released 30 September 2016, ends with a Rogue One preview subset, #101 to #110, ahead of December's Rogue One Series 1. Undated Lucasfilm Rogue One promo cards and Topps Europe Rogue One items are thought to be later. Card #104 ‘Rebel Pilots Depart’ may have figures at the right, but they can't be identified."
+  },
+  {
+    "id": "baze-malbus-2016-topps-star-109",
+    "franchise": "Star Wars",
+    "character": "Baze Malbus",
+    "year": 2016,
+    "setInfo": "2016 Topps Star Wars Mission Briefing #109, \"Baze Malbus Attacks!\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "baze-malbus-2016-topps-star-109.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "2016 Topps Star Wars Road to Rogue One: Mission Briefing, released 30 September 2016, ends with a Rogue One preview subset, #101 to #110, ahead of December's Rogue One Series 1. Undated Lucasfilm Rogue One promo cards and Topps Europe Rogue One items are thought to be later. He may also be on #108 with Chirrut, which would then be his first."
+  },
+  {
+    "id": "saw-gerrera-2013-topps-star-95",
+    "franchise": "Star Wars",
+    "character": "Saw Gerrera",
+    "year": 2013,
+    "setInfo": "2013 Topps Star Wars Force Attax Series 4 #95, \"Saw Gerrera\" (Rebel Leader)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "saw-gerrera-2013-topps-star-95.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His animated Clone Wars (season 5) version. nslists spells it 'Saw Cerrera'; the card reads Saw Gerrera. Star Card #208 is later in the set. 2013 Topps Galactic Files 2 #572 (on sale about 7 August 2013) is the rival; the Force Attax Series 4 month is not confirmed, so if Galactic Files 2 came first it wins. Topps Force Attax is treated as a standard card game, like TCG cards."
+  },
+  {
+    "id": "bo-katan-kryze-2012-topps-star-101",
+    "franchise": "Star Wars",
+    "character": "Bo-Katan Kryze",
+    "year": 2012,
+    "setInfo": "2012 Topps Star Wars Force Attax Series 3 #101, \"Bo-Katan\" (Mandalorian, Separatists)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "bo-katan-kryze-2012-topps-star-101.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She debuted in Clone Wars season 4 (2012). Her Force Master #235 and Star Card #208 come later in the same set, and 2013 Galactic Files 2 #580 is later still. The exact month Force Attax Series 3 came out is not known."
+  },
+  {
+    "id": "fennec-shand-2019-topps-now-22",
+    "franchise": "Star Wars",
+    "character": "Fennec Shand",
+    "year": 2019,
+    "setInfo": "2019 Topps Now Star Wars The Mandalorian #22, \"The Mark - Assassin Fennec Shand\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "fennec-shand-2019-topps-now-22.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps Now card for Chapter 5 (on sale 9 December 2019, print run 1,179). Topps Now counts as standard. #21 is Peli Motto.",
+    "noteKind": "info"
+  },
+  {
+    "id": "moff-gideon-2019-topps-now-5",
+    "franchise": "Star Wars",
+    "character": "Moff Gideon",
+    "year": 2019,
+    "setInfo": "2019 Topps Now Star Wars The Mandalorian Trailer Set #5, \"Moff Gideon\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "moff-gideon-2019-topps-now-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Trailer set sold on Topps Now in 2019, before the series aired. Close-up of Giancarlo Esposito. Later episodic Topps Now #33-34.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ezra-bridger-2014-disney-store",
+    "franchise": "Star Wars",
+    "character": "Ezra Bridger",
+    "year": 2014,
+    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Ezra\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the first pack, given out on 27 September 2014 with the password ‘Ezra’. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
+    "oddball": true,
+    "ordinaryInstead": "ezra-bridger-2015-topps-star-1"
+  },
+  {
+    "id": "ezra-bridger-2015-topps-star-1",
+    "franchise": "Star Wars",
+    "character": "Ezra Bridger",
+    "year": 2015,
+    "setInfo": "2015 Topps Star Wars Rebels #1, \"Ezra\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "ezra-bridger-2015-topps-star-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. The matching Topps Rebels sticker has the same number, and the card beats it."
+  },
+  {
+    "id": "kanan-jarrus-2014-disney-store",
+    "franchise": "Star Wars",
+    "character": "Kanan Jarrus",
+    "year": 2014,
+    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Kanan\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the second pack, given out on 4 October 2014. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
+    "oddball": true,
+    "ordinaryInstead": "kanan-jarrus-2015-topps-star-2"
+  },
+  {
+    "id": "kanan-jarrus-2015-topps-star-2",
+    "franchise": "Star Wars",
+    "character": "Kanan Jarrus",
+    "year": 2015,
+    "setInfo": "2015 Topps Star Wars Rebels #2, \"Kanan\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. The matching Topps Rebels sticker has the same number, and the card beats it."
+  },
+  {
+    "id": "sabine-wren-2014-disney-store",
+    "franchise": "Star Wars",
+    "character": "Sabine Wren",
+    "year": 2014,
+    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Sabine\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the fourth pack, given out around 18 October 2014. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
+    "oddball": true,
+    "ordinaryInstead": "sabine-wren-2015-topps-star-3"
+  },
+  {
+    "id": "sabine-wren-2015-topps-star-3",
+    "franchise": "Star Wars",
+    "character": "Sabine Wren",
+    "year": 2015,
+    "setInfo": "2015 Topps Star Wars Rebels #3, \"Sabine\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. The matching Topps Rebels sticker has the same number, and the card beats it."
+  },
+  {
+    "id": "garazeb-orrelios-2014-disney-store",
+    "franchise": "Star Wars",
+    "character": "Garazeb Orrelios",
+    "year": 2014,
+    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Zeb\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the first pack, with Ezra and the Phantom, given out on 27 September 2014. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
+    "oddball": true,
+    "ordinaryInstead": "garazeb-orrelios-2015-topps-star-4"
+  },
+  {
+    "id": "garazeb-orrelios-2015-topps-star-4",
+    "franchise": "Star Wars",
+    "character": "Garazeb Orrelios",
+    "year": 2015,
+    "setInfo": "2015 Topps Star Wars Rebels #4, \"Zeb\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. The matching Topps Rebels sticker has the same number, and the card beats it."
+  },
+  {
+    "id": "chopper-2014-disney-store",
+    "franchise": "Star Wars",
+    "character": "Chopper",
+    "year": 2014,
+    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Chopper\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the third pack, given out around 11 October 2014. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
+    "oddball": true,
+    "ordinaryInstead": "chopper-2015-topps-star-5"
+  },
+  {
+    "id": "chopper-2015-topps-star-5",
+    "franchise": "Star Wars",
+    "character": "Chopper",
+    "year": 2015,
+    "setInfo": "2015 Topps Star Wars Rebels #5, \"Chopper\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. The matching Topps Rebels sticker has the same number, and the card beats it."
+  },
+  {
+    "id": "hera-syndulla-2014-disney-store",
+    "franchise": "Star Wars",
+    "character": "Hera Syndulla",
+    "year": 2014,
+    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Hera\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the second pack, given out around 4 October 2014. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
+    "oddball": true,
+    "ordinaryInstead": "hera-syndulla-2015-topps-star-6"
+  },
+  {
+    "id": "hera-syndulla-2015-topps-star-6",
+    "franchise": "Star Wars",
+    "character": "Hera Syndulla",
+    "year": 2015,
+    "setInfo": "2015 Topps Star Wars Rebels #6, \"Hera\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "hera-syndulla-2015-topps-star-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. One checklist lists her Topps Rebels sticker as #4, which would come before card #6."
+  },
+  {
+    "id": "count-dooku-2002-topps-star-7",
+    "franchise": "Star Wars",
+    "character": "Count Dooku",
+    "year": 2002,
+    "setInfo": "2002 Topps Star Wars Attack of the Clones #7, \"Count Dooku\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "count-dooku-2002-topps-star-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came out on 23 April 2002, the same day as Wizards of the Coast's Attack of the Clones card game (Darth Tyranus #14), and the lower number wins. The #1 title card and the P1 promo (Diamond Previews, March 2002) show a small dark figure with a red lightsaber that could be Dooku but is not plainly him, so they don't count."
+  },
+  {
+    "id": "general-grievous-2004-topps-star-72",
+    "franchise": "Star Wars",
+    "character": "General Grievous",
+    "year": 2004,
+    "setInfo": "2004 Topps Star Wars Clone Wars #72, \"General Grievous\" (Episode III Sneak Peek)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "general-grievous-2004-topps-star-72.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came out at the end of April 2004, after his debut in Clone Wars chapter 20 (March 2004). The card shows four turnaround views of his Episode III design; episode cards #10 to #71 cover only chapters 1 to 10, so none show him earlier. Promo P3, a Starwarsshop.com exclusive, may show him, and the 2004 Heritage preview #6 is later."
+  },
+  {
+    "id": "grand-admiral-thrawn-1995-topps-star-307",
+    "franchise": "Star Wars",
+    "character": "Grand Admiral Thrawn",
+    "year": 1995,
+    "setInfo": "1995 Topps Star Wars Galaxy Series 3 #307, \"Grand Moff Tarkin\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "grand-admiral-thrawn-1995-topps-star-307.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Galaxy 3 (November 1995) art shows Thrawn prominently with Tarkin and Daala. #306 does not show him, and #276-287 are novel covers without him. Next is #312 (Nick Choles, Thrawn and Rukh), later in the same set. Galaxy 1 and 2 have nothing. Beats 1996 Finest #23.",
+    "noteKind": "info"
+  },
+  {
+    "id": "grand-moff-tarkin-1977-topps-star-8",
+    "franchise": "Star Wars",
+    "character": "Grand Moff Tarkin",
+    "year": 1977,
+    "setInfo": "1977 Topps Star Wars Series 1 (blue) #8, \"Grand Moff Tarkin\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "grand-moff-tarkin-1977-topps-star-8.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cards #2 to #7 do not show him (#3 is R2 alone, #7 Vader alone). Series 1 sticker #8 also shows Tarkin, and the card beats the sticker on the same number.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jawas-1977-topps-star-11",
+    "franchise": "Star Wars",
+    "character": "Jawas",
+    "year": 1977,
+    "setInfo": "1977 Topps Star Wars Series 1 (blue) #11, \"Artoo is imprisoned by the Jawas\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jawas-1977-topps-star-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Jawas are carrying R2-D2 on the front. #1-10 do not show them. Topps #16 'Jawas of Tatooine' and O-Pee-Chee #16 are later numbers in the same 1977 set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mon-mothma-1983-topps-return-63",
+    "franchise": "Star Wars",
+    "character": "Mon Mothma",
+    "year": 1983,
+    "setInfo": "1983 Topps Return of the Jedi Series 1 (red) #63, \"Mission: Destroy the Death Star!\"",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "mon-mothma-1983-topps-return-63.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is centre frame with General Madine. #60 'The Allies Meet' shows the briefing room from too far away to pick her out; #61-62 do not show her. #64 is her name card. Topps ROTJ album stickers 106-107 also show her; their release relative to the cards is unknown, and the card is taken."
   }
 ]
