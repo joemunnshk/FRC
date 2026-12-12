@@ -6598,3 +6598,290 @@ html.has-peek body {
 body {
   max-width: 100%;
 }
+
+/* ---------------------------------------------------------------------------
+   The phone toolbar, two slim rows (Joe, 12 Dec 2026, from a marketplace
+   screenshot: "filters take up too much space on mobile"). Row one is the
+   lists as underlined text tabs, no pills, counts or (i) marks. Row two is
+   one line: an outlined Filters button with a sliders icon, the search
+   field, and Random as a die. Everything else opens under Filters.
+   --------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  .toolbar {
+    gap: 0;
+    padding: 0 1rem 0.6rem;
+  }
+
+  .toolbar .tabs-row-end {
+    display: contents;
+  }
+
+  .toolbar .tabs-row .tabs,
+  .toolbar .tabs {
+    order: 0;
+    flex: 1 1 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin: 0 0 0.6rem;
+    padding: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    border-bottom: 1px solid var(--border);
+    grid-template-columns: none;
+  }
+
+  .toolbar .tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .toolbar .tabs .tab,
+  .toolbar .tabs > .tab {
+    flex: none;
+    width: auto;
+    height: 2.75rem;
+    padding: 0 0.1rem;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: var(--ink-faint);
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+  }
+
+  .toolbar .tabs .tab.active {
+    background: transparent;
+    color: var(--ink);
+    font-weight: 600;
+    box-shadow: inset 0 -2px 0 var(--accent);
+  }
+
+  .toolbar .tabs .tab-count,
+  .toolbar .tabs .tab-info-hit {
+    display: none;
+  }
+
+  .toolbar .result-count-tabs {
+    display: none;
+  }
+
+  .toolbar .view-toggle {
+    order: 1;
+    flex: none;
+    margin: 0 0.5rem 0 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  .toolbar .view-toggle::before {
+    display: none;
+  }
+
+  .toolbar .view-toggle .filters-btn,
+  .toolbar .view-toggle.filters-open .filters-btn {
+    height: 2.5rem;
+    padding: 0 0.85rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    background: transparent;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 0.92rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .toolbar .view-toggle.filters-open .filters-btn {
+    border-color: var(--ink);
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .toolbar .search-control {
+    order: 2;
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .toolbar .search-control .search-field {
+    height: 2.5rem;
+    border-radius: 8px;
+  }
+
+  .toolbar .search-hint {
+    display: none;
+  }
+
+  .toolbar .random-btn {
+    order: 3;
+    flex: none;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-left: 0.5rem;
+    padding: 0;
+    justify-content: center;
+    gap: 0;
+    font-size: 0;
+    border-radius: 8px;
+  }
+
+  .toolbar .random-btn .random-die svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .toolbar .controls .pill-select,
+  .toolbar .ticks-wrap {
+    margin-top: 0.5rem;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   The phone hero fits above the fold (Joe, 12 Dec 2026: "a new user coming
+   to the site needs to see all the pertinent info, explaining FRC at
+   once"). Stacked, it ran to about 1,000px on a 375x812 phone and the
+   picker and the cards started below the first screen. Now the card sits
+   beside its story instead of above it, the headline takes two lines, and
+   the thumbnails are smaller: about 520px, header included.
+   --------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  .hero {
+    padding: 0.9rem 1rem 1rem;
+    grid-template-columns: 9.25rem minmax(0, 1fr);
+    grid-template-areas:
+      'title title'
+      'card stage'
+      'pick pick';
+    column-gap: 1rem;
+    row-gap: 0.9rem;
+    align-items: center;
+    justify-items: stretch;
+    text-align: left;
+  }
+
+  .hero-title {
+    max-width: none;
+    font-size: clamp(1.7rem, 7.4vw, 2.2rem);
+    text-align: center;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+
+  .hero-stage {
+    max-width: none;
+    align-self: center;
+  }
+
+  .hero-year {
+    justify-content: flex-start;
+    font-size: 2.1rem;
+  }
+
+  .hero-year::before {
+    display: none;
+  }
+
+  .hero-name {
+    margin-top: 0.35rem;
+    font-size: 1rem;
+  }
+
+  .hero-story {
+    margin: 0.3rem 0 0;
+    max-width: none;
+    font-size: 0.84rem;
+    line-height: 1.45;
+  }
+
+  .hero-set {
+    font-size: 0.66rem;
+    line-height: 1.4;
+  }
+
+  .hero-picker {
+    justify-self: center;
+    gap: 0.45rem;
+  }
+
+  .hero-pick {
+    width: 2.6rem;
+  }
+}
+
+/* The phone menu. On wider screens every link fits the bar, so it is hidden. */
+.mast-menu-wrap {
+  display: none;
+  position: relative;
+  pointer-events: auto;
+}
+
+@media (max-width: 640px) {
+  .mast-bar .fix-link {
+    display: none;
+  }
+
+  .mast-menu-wrap {
+    display: block;
+  }
+
+  .mast-burger {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .mast-burger.on {
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .mast-menu {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+    z-index: 50;
+    min-width: 14.5rem;
+    display: flex;
+    flex-direction: column;
+    padding: 0.35rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 12px;
+    background: var(--bg-surface);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+  }
+
+  .mast-menu a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.75rem 0.85rem;
+    border-radius: 8px;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    text-decoration: none;
+  }
+
+  .mast-menu a:active,
+  .mast-menu a:hover {
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .mast-menu a:first-child {
+    color: var(--accent);
+  }
+}

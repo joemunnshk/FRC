@@ -1410,6 +1410,11 @@ export function HomePage() {
             aria-controls="list-controls"
             onClick={() => setShowFilters((open) => !open)}
           >
+            <svg className="filters-icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
+              <path d="M2 4.5h6M11 4.5h3M2 11.5h2M7 11.5h7" />
+              <circle cx="9.5" cy="4.5" r="1.5" />
+              <circle cx="5.5" cy="11.5" r="1.5" />
+            </svg>
             Filters
             {/* Says a filter is on while they are put away. */}
             {!showFilters && filtersChanged && <span className="filters-dot" aria-hidden="true" />}

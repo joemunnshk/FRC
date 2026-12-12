@@ -172,7 +172,7 @@ function RootLayout() {
             <span className="mast-wordmark">Fictional Rookie Cards</span>
           </Link>
           <p className="mast-desc" ref={descRef}>
-            An FRC is the first licensed trading card ever printed for a fictional character.
+            The database of every fictional character's rookie card.
           </p>
           {/* The bar: the strip of the header that stays on screen. */}
           <div className="mast-bar">
@@ -197,6 +197,7 @@ function RootLayout() {
                 <span className="fix-short">Suggest edit</span>
               </Link>
             )}
+            <MastMenu cardId={cardId} />
           </div>
         </div>
       </header>
@@ -318,6 +319,69 @@ const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/
  * the Rookies list from anywhere else; a name on another list is offered from
  * there. It needs no card data of its own, so it adds nothing to a card page.
  */
+/**
+ * Phones only: the links that do not fit the bar, behind a menu button
+ * (Joe, 12 Dec 2026: "use a burger menu on mobile to have suggest edit
+ * there"). It closes on a choice, on Escape and on a tap outside.
+ */
+function MastMenu({ cardId }: { cardId?: string }) {
+  const [open, setOpen] = useState(false)
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (!open) return
+    const away = (e: PointerEvent) => {
+      if (box.current && !box.current.contains(e.target as Node)) setOpen(false)
+    }
+    const key = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(false)
+    }
+    document.addEventListener('pointerdown', away)
+    document.addEventListener('keydown', key)
+    return () => {
+      document.removeEventListener('pointerdown', away)
+      document.removeEventListener('keydown', key)
+    }
+  }, [open])
+  const close = () => setOpen(false)
+  return (
+    <div className="mast-menu-wrap" ref={box}>
+      <button
+        type="button"
+        className={`mast-burger${open ? ' on' : ''}`}
+        aria-label={open ? 'Close menu' : 'Menu'}
+        aria-expanded={open}
+        aria-controls="mast-menu"
+        onClick={() => setOpen((o) => !o)}
+      >
+        <svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
+          {open ? <path d="M4 4l10 10M14 4L4 14" /> : <path d="M3 5h12M3 9h12M3 13h12" />}
+        </svg>
+      </button>
+      {open && (
+        <nav id="mast-menu" className="mast-menu" aria-label="Menu">
+          {SUBMISSIONS_OPEN && (
+            <Link to="/contribute/" search={cardId ? { card: cardId, kind: 'correction' } : {}} onClick={close}>
+              Suggest an edit
+            </Link>
+          )}
+          <Link to="/method/" onClick={close}>
+            Definition of a rookie card
+          </Link>
+          <Link to="/new/" onClick={close}>
+            New additions <span className="new-count-badge">{SITE_STATS.latestCount}</span>
+          </Link>
+          <Link to="/franchises/" onClick={close}>
+            Franchises
+          </Link>
+          <Link to="/history/" onClick={close}>
+            History of cards
+          </Link>
+        </nav>
+      )}
+    </div>
+  )
+}
+
 function HeaderSearch() {
   const [open, setOpen] = useState(false)
   const [q, setQ] = useState('')
