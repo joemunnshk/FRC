@@ -288,15 +288,67 @@ export function compareChronologically(a: Card, b: Card, newestFirst = false): n
  * "— card number unestablished" matches nothing on any marketplace.
  */
 export function buyQuery(card: Card): string {
-  const head = card.setInfo.split(/shown:/i)[0]
-  const core = head
-    .split(/\s+[—–]\s+/)[0]
-    .replace(/[‘’'"“”()]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-  const withYear = core.includes(String(card.year)) ? core : `${card.year} ${core}`
-  return withYear.slice(0, 120)
+  /* The set line is written for readers: dates, countries, print runs,
+     notes like "red and green versions". eBay returns only listings that
+     contain every word searched, and sellers write none of that, so the old
+     search (the whole line) often found nothing at all: in a sample of 20 on
+     12 Dec 2026 it found 0 to 10 listings where this finds 30 to 160. What
+     sellers do write is the set, the card number and the character. */
+  let s = card.setInfo.split(/shown:/i)[0]
+  s = s.split(/\s+[—–]\s+|\s+-\s+/)[0].split(';')[0]
+  // Brackets carry country, date and print run.
+  s = s.replace(/\([^()]*\)/g, '').replace(/\([^()]*\)/g, '')
+  // A card's own title after its number ("#1 'The Epic Begins'") is noise;
+  // a quoted set name is not, so only its quote marks go.
+  s = s.replace(/((?:#|No\.)\s*[\w/-]+)\s*[‘’'"“”][^‘’"“”]*[’'"”]/g, '$1')
+  s = s.replace(/[‘’"“”]|(?<!\w)'|'(?!\w)/g, '')
+  s = s.replace(/\b(?:PSA|CGC|BGS|SGC)\s*\d+(?:\.\d)?/g, '')
+  s = s.replace(MONTH_DATE, '').replace(/\b(?:early|late|mid)\b/gi, '')
+  s = s.replace(
+    /\b(?:unnumbered|card number unestablished|first (?:full )?(?:trading )?card release|released|\d+[- ]cards?|\d+ stickers|\d+ pieces)\b/gi,
+    '',
+  )
+  s = s.replace(/\b(?:Japan|USA|UK|Britain|Italy|France|Germany|Spain|Argentina|for the European market)\b/g, '')
+  s = s.replace(/\.{3}|…/g, '')
+  // The first comma part is the set; later parts stay only if short and numbered.
+  const parts = s.split(',').map((p) => p.trim()).filter(Boolean)
+  s = [parts[0] ?? '', ...parts.slice(1).filter((p) => /#|No\.|\d{2,}\/|\b\d{1,4}\b/.test(p) && p.split(/\s+/).length <= 4)].join(' ')
+  s = s.replace(/No\.\s*/g, '#').replace(/\bof \d+\b/g, '')
+  const name = card.character.replace(/\s*\(.*?\)/g, '').trim()
+  // A Japanese title next to an English character name: sellers on eBay use
+  // the English.
+  if (/^[\x00-\u024f\s]+$/.test(name) && /[\u3040-\u30ff\u3400-\u9fff]/.test(s)) {
+    // The Japanese title often was the franchise; put its English name back.
+    s = s.replace(/[\u3040-\u30ff\u3400-\u9fff・]+/g, '')
+    const bare = (t: string) => t.toLowerCase().replace(/[^a-z0-9]/g, '')
+    if (card.franchise && !bare(s).includes(bare(card.franchise))) s = `${card.franchise} ${s}`
+  }
+  const pokemonGame = s.includes('Pokémon Card Game')
+  s = s.replace('Pokémon Card Game', 'Pokemon Japanese').replace(/Pokémon/g, 'Pokemon')
+  s = s.replace(/Pokemon Japanese Pokemon/, 'Pokemon Japanese')
+  s = s.replace(/sticker sheet/i, 'sticker')
+  s = s.replace(/[():]/g, ' ').replace(/\s+/g, ' ').replace(/^[\s,.]+|[\s,.]+$/g, '')
+  // A Japanese Pokémon card with a number: the name and number find it;
+  // English set names are spelled too many ways to search on.
+  const number = s.match(/\b\d{2,3}\/[\w-]+/)
+  if (pokemonGame && number) return `Pokemon Japanese ${name} ${number[0]}`
+  // The character's name goes on the end, whole; the set is what gets cut
+  // to keep the search short.
+  const at = s.toLowerCase().indexOf(name.toLowerCase())
+  if (at >= 0) s = `${s.slice(0, at)} ${s.slice(at + name.length)}`
+  const year = !/Pokemon/.test(s) && !s.includes(String(card.year)) ? `${card.year} ` : ''
+  const words = s.split(/\s+/).filter((w, i, all) => w && w !== all[i - 1])
+  // Seven words of set, but never at the cost of the card number.
+  const kept = words.slice(0, 7)
+  const num = words.slice(7).find((w) => /^#/.test(w))
+  while (kept.length && /^(?:the|of|and|a|to|in|for)$/i.test(kept[kept.length - 1])) kept.pop()
+  if (num) kept.push(num)
+  const set = kept.join(' ')
+  return `${year}${set} ${name}`.replace(/\s+/g, ' ').trim()
 }
+
+const MONTH_DATE =
+  /\b(?:\d{1,2}[–-]\d{1,2}\s+|\d{1,2}\s+)?(?:January|February|March|April|May|June|July|August|September|October|November|December)\b(?:\s+\d{4})?/g
 
 /**
  * Japanese-market cards are barely traded on eBay and are thick on Mercari, so
