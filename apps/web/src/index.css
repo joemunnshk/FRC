@@ -3040,17 +3040,15 @@ html.has-peek body {
 }
 
 .overlay-close {
-  position: absolute;
-  top: 1rem;
-  right: 1.1rem;
-  z-index: 1;
+  pointer-events: auto;
   width: 2.2rem;
   height: 2.2rem;
   border: 1px solid var(--border-control);
   border-radius: 50%;
   background: var(--bg-surface);
   color: var(--ink-soft);
-  font-size: 0.75rem;
+  display: inline-grid;
+  place-items: center;
   cursor: pointer;
   transition: color var(--ease), border-color var(--ease);
 }
@@ -7168,10 +7166,7 @@ body {
 /* Random inside the big view, beside the close button: roll again without
    closing. Each roll is its own ?card= URL, so Back walks the rolls. */
 .overlay-random {
-  position: absolute;
-  top: 1rem;
-  right: 3.9rem;
-  z-index: 1;
+  pointer-events: auto;
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -7379,5 +7374,53 @@ body {
   /* The "/" key hint is a desktop thing; its padding cut the placeholder. */
   .toolbar .search-input {
     padding-right: 0.85rem;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Review round 4, 12 Dec. */
+
+/* Random and Close stay in reach however far down the entry you scroll:
+   a zero-height sticky strip, so it takes no room in the layout. */
+.overlay-actions {
+  position: sticky;
+  top: 1rem;
+  z-index: 2;
+  height: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1rem 1.1rem 0;
+  pointer-events: none;
+}
+
+.overlay-sheet:focus {
+  outline: none;
+}
+
+/* The year rule stops short of the buttons instead of running under them. */
+.overlay-sheet .year-line {
+  padding-right: 9rem;
+}
+
+/* main is a column flexbox, so an auto-margined page shrinks to its
+   grid's width and pushes the window sideways. */
+.new-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* The sentinel sits just above the toolbar; Gallery marks the toolbar
+   is-stuck once it has scrolled up under the header. */
+.toolbar-sentinel {
+  height: 1px;
+  margin-bottom: -1px;
+}
+
+@media (min-width: 641px) and (max-width: 1279px) {
+  .toolbar.is-stuck .ticks-wrap,
+  .toolbar.is-stuck .result-count-controls:empty {
+    display: none;
   }
 }

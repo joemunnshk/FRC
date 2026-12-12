@@ -37,7 +37,7 @@ import {
   type CardStatus,
 } from '../lib/cards'
 import { useEasterEggs, type Egg } from '../lib/eggs'
-import { cardContext } from '../lib/cardContext'
+import { cardContext, ref as cardRef } from '../lib/cardContext'
 import {
   DEFAULT_SORT,
   DEFAULT_TAB,
@@ -65,6 +65,7 @@ const NO_CARD_LABEL: Record<CardStatus, string> = {
 import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 import { listTitle, NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
+import { rememberList } from '../lib/backToList'
 
 /* Three absences, and saying the wrong one is a lie about the franchise.
    Knuckles has a 1994 Panini sticker named in his own set line; what he has
@@ -554,6 +555,7 @@ export function HomePage() {
       while (card.id === openCardId) card = pool[Math.floor(Math.random() * pool.length)]
     }
     if (!wide) {
+      rememberList()
       navigate({ to: '/cards/$cardId/', params: { cardId: card.id } })
       return
     }
@@ -606,6 +608,70 @@ export function HomePage() {
   const closeCard = useCallback(() => {
     update({ card: undefined })
   }, [])
+
+  /* Once the toolbar pins under the header, the Include switches and an
+     empty count slot fold away below 1280px wide: pinned, they took up to
+     41% of a 1024 x 768 window. They come back at the top of the list. */
+  const sentinelRef = useRef<HTMLDivElement | null>(null)
+  const [stuck, setStuck] = useState(false)
+  useEffect(() => {
+    const el = sentinelRef.current
+    const bar = toolbarRef.current
+    if (!el || !bar) return
+    let frame = 0
+    const check = () => {
+      frame = 0
+      /* Pinned once the toolbar has reached its sticky offset, the
+         header's height, which is what its own `top` resolves to. */
+      const pinAt = parseFloat(getComputedStyle(bar).top) || 0
+      setStuck(el.getBoundingClientRect().top < pinAt - 1)
+    }
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(check)
+    }
+    check()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+      if (frame) cancelAnimationFrame(frame)
+    }
+  }, [])
+
+  /* Keyboard focus belongs to the open entry: Tab must not walk the grid
+     behind it (and scroll the hidden page), and closing returns focus to
+     the tile that opened it. */
+  const returnFocus = useRef<HTMLElement | null>(null)
+  const sheetRef = useRef<HTMLDivElement | null>(null)
+  const overlayOpen = Boolean(openCardId)
+  useEffect(() => {
+    if (!overlayOpen) return
+    const active = document.activeElement
+    returnFocus.current = active instanceof HTMLElement && active !== document.body ? active : null
+    const behind = document.querySelectorAll<HTMLElement>('.site-header, .hero, .toolbar, .card-grid, .site-foot, .back-top')
+    behind.forEach((el) => el.setAttribute('inert', ''))
+    sheetRef.current?.focus({ preventScroll: true })
+    return () => {
+      behind.forEach((el) => el.removeAttribute('inert'))
+      const id = new URLSearchParams(location.search).get('card')
+      const tile = returnFocus.current?.closest('a.card-tile') ? returnFocus.current : null
+      const target =
+        (id && document.querySelector<HTMLElement>(`a.card-tile[href="/cards/${CSS.escape(id)}/"]`)) || tile || returnFocus.current
+      target?.focus({ preventScroll: true })
+    }
+  }, [overlayOpen])
+
+  useEffect(() => {
+    if (!openCardId) return
+    const c = cards.find((x) => x.id === openCardId)
+    if (!c) return
+    const before = document.title
+    document.title = `${c.character} (${c.year}) | Fictional Rookie Cards`
+    return () => {
+      document.title = before
+    }
+  }, [openCardId])
 
   useEffect(() => {
     if (!openCardId) return
@@ -743,6 +809,26 @@ export function HomePage() {
     })
   }, [inTab, matches, sort])
 
+  /* The open entry's Previous and Next walk the list on screen (this tab,
+     these filters, this order), so the pager count matches the tab count
+     and Next from the last Marvel card does not leave Marvel. A card opened
+     from outside the list (a shared link, Random) falls back to its own
+     list. */
+  const overlayCard = openCard ?? (openCardId ? cards.find((c) => c.id === openCardId) : undefined)
+  const overlayContext = useMemo(() => {
+    if (!overlayCard) return null
+    const base = cardContext(overlayCard)
+    const i = filtered.findIndex((c) => c.id === overlayCard.id)
+    if (i < 0) return base
+    return {
+      ...base,
+      prev: i > 0 ? cardRef(filtered[i - 1]) : undefined,
+      next: i < filtered.length - 1 ? cardRef(filtered[i + 1]) : undefined,
+      position: i + 1,
+      total: filtered.length,
+    }
+  }, [overlayCard, filtered])
+
   /* A search that only finds entries with no photograph says so, rather than
      claiming the character is not here. */
   const hiddenMatches = filtered.length === 0 && picturesOnly ? everyInTab.filter(matches).length : 0
@@ -855,7 +941,8 @@ export function HomePage() {
       {/* Where the toolbar sits in the page before it sticks. Switching list
           scrolls back to here, and no further. */}
       <div ref={toolbarAnchor} aria-hidden="true" />
-      <div className="toolbar" ref={toolbarRef}>
+      <div className="toolbar-sentinel" ref={sentinelRef} aria-hidden="true" />
+      <div className={`toolbar${stuck ? ' is-stuck' : ''}`} ref={toolbarRef}>
         {/* These were role="tablist" / role="tab" / aria-selected, but the
             pattern was only half built: no tabpanel, no aria-controls, no
             roving tabindex and no arrow-key handler, so a screen reader
@@ -1267,19 +1354,14 @@ export function HomePage() {
         <div className="overlay-scrim" onClick={closeCard}>
           <div
             className="overlay-sheet"
+            ref={sheetRef}
+            tabIndex={-1}
             role="dialog"
             aria-modal="true"
             aria-label={openCard ? `${openCard.character}, full entry` : 'Loading entry'}
             onClick={(e) => e.stopPropagation()}
           >
-            <button
-              type="button"
-              className="overlay-close"
-              onClick={closeCard}
-              aria-label="Close entry"
-            >
-              ✕
-            </button>
+            <div className="overlay-actions">
             <button type="button" className="overlay-random" onClick={openRandom}>
               <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
                 <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
@@ -1287,14 +1369,25 @@ export function HomePage() {
               </svg>
               Random
             </button>
+            <button
+              type="button"
+              className="overlay-close"
+              onClick={closeCard}
+              aria-label="Close entry"
+            >
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+              </svg>
+            </button>
+            </div>
             {/* The list card draws the sheet immediately — photograph, name,
                 set line, open question, price — and the prose fills in under
                 it when its chunk lands. An empty sheet that fills a beat
                 later is the flicker; this has nothing empty in it. */}
-            {(openCard ?? cards.find((c) => c.id === openCardId)) && (
+            {overlayCard && (
               <CardDetail
-                card={openCard ?? cards.find((c) => c.id === openCardId)!}
-                context={cardContext(openCard ?? cards.find((c) => c.id === openCardId)!)}
+                card={overlayCard}
+                context={overlayContext!}
                 onOpenCard={(id) => update({ card: id })}
               />
             )}
@@ -1348,6 +1441,7 @@ export function HomePage() {
                   update({ card: card.id })
                   return
                 }
+                rememberList()
                 document
                   .querySelectorAll('.card-tile.is-opening')
                   .forEach((el) => el.classList.remove('is-opening'))

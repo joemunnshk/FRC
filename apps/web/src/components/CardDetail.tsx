@@ -19,6 +19,7 @@ import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { getUniverse } from '../lib/universes'
 import { retryImage } from '../lib/retryImage'
 import { PriceLadder } from './PriceLadder'
+import { goBackToList, savedList } from '../lib/backToList'
 
 export interface CardDetailProps {
   /**
@@ -75,7 +76,23 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
 
   return (
     <div className="detail-page">
-      <Link to="/" className="back-link" viewTransition>
+      <Link
+        to="/"
+        className="back-link"
+        viewTransition
+        onClick={(e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
+          if (goBackToList()) {
+            e.preventDefault()
+            return
+          }
+          const saved = savedList()
+          if (saved && saved.href !== '/') {
+            e.preventDefault()
+            navigate({ href: saved.href })
+          }
+        }}
+      >
         ← Back to all cards
       </Link>
 
@@ -342,7 +359,7 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
                   {card.sources!.map((source) => (
                     <li key={source.url}>
                       <a href={source.url} target="_blank" rel="noreferrer">
-                        {source.label}
+                        {source.label.replace(' — ', ': ')}
                       </a>
                     </li>
                   ))}
@@ -475,7 +492,7 @@ function CardPhotos({ card }: { card: Card }) {
            object-fit, so the box never changes size between pictures. */
         src={`${import.meta.env.BASE_URL}cards/${photo.file}`}
         onError={retryImage}
-        alt={show === 0 ? `${card.character}’s first card: ${card.setInfo}` : `${card.character} — ${photo.caption}`}
+        alt={show === 0 ? `${card.character}’s first card: ${card.setInfo}` : `${card.character}: ${photo.caption}`}
         width={800}
         height={1120}
         /* The hint belongs to the first photograph only: it is the LCP

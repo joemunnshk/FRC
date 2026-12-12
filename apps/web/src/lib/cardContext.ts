@@ -43,7 +43,7 @@ export interface CardContext {
   dex?: DexEntry
 }
 
-const ref = (c: Card): CardRef => ({ id: c.id, character: c.character, year: c.year, image: c.image ?? null })
+export const ref = (c: Card): CardRef => ({ id: c.id, character: c.character, year: c.year, image: c.image ?? null })
 
 const RELATED = 6
 

@@ -68,7 +68,7 @@ function ContributePage() {
        it carries the two things that decide whether it gets opened today. */
     body.set(
       '_subject',
-      `FRC ${kind}${prefilled ? ` — ${prefilled.character} (${prefilled.year})` : ''}`,
+      `FRC ${kind}${prefilled ? `: ${prefilled.character} (${prefilled.year})` : ''}`,
     )
     body.set('page', typeof window === 'undefined' ? '' : window.location.href)
     try {
@@ -108,7 +108,7 @@ function ContributePage() {
 
       <p className="method-lede">
         Every entry here is sourced, and plenty of them are sourced thinly. Dozens carry a note
-        saying what is still unresolved — a set with no checklist, a card number nobody has
+        saying what is still unresolved: a set with no checklist, a card number nobody has
         photographed, a price resting on two sales. Those get closed by people who own the object,
         not by more reading.
       </p>
@@ -116,13 +116,13 @@ function ContributePage() {
       <p className="method-lede">
         One rule, the same one the database is held to: a correction without evidence is not a
         correction. A link to a listing, a scan, a page of a magazine, or a photograph of the card
-        in your hand — any of those will do. A claim on its own will not.
+        in your hand. Any of those will do. A claim on its own will not.
       </p>
 
       {SUBMIT_MODE === 'tally' ? (
         <TallyForm
           card={cardId}
-          entry={prefilled ? `${prefilled.character} — ${prefilled.franchise} (${prefilled.year})` : undefined}
+          entry={prefilled ? `${prefilled.character}, ${prefilled.franchise} (${prefilled.year})` : undefined}
           kind={kindParam}
         />
       ) : status === 'sent' ? (
@@ -162,9 +162,9 @@ function ContributePage() {
                 type="text"
                 name="entry"
                 defaultValue={
-                  prefilled ? `${prefilled.character} — ${prefilled.franchise} (${prefilled.year})` : ''
+                  prefilled ? `${prefilled.character}, ${prefilled.franchise} (${prefilled.year})` : ''
                 }
-                placeholder="Pikachu — Pokémon (1996)"
+                placeholder="Pikachu, Pokémon (1996)"
                 required
               />
             </label>
@@ -214,7 +214,7 @@ function ContributePage() {
             <textarea
               name="evidence"
               rows={3}
-              placeholder="Links to a listing, a scan, a wiki page, an auction record — one per line."
+              placeholder="Links to a listing, a scan, a wiki page, an auction record. One per line."
               required={needsEvidence}
             />
           </label>

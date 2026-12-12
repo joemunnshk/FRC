@@ -62,8 +62,8 @@ function MethodPage() {
         The fourth test assumes a number, and plenty of sets never printed one. Magic’s 1993 Alpha
         has 295 cards and no collector numbers; Decipher’s Star Wars and Lord of the Rings sets,
         Sorcery, and most album stickers are the same. Where a set numbers nothing, the rule cannot
-        pick a card, so the entry names the one the set is known by — Black Lotus, Darth Vader, the
-        One Ring — and says in its own set line that no number exists. That is a judgement, not a
+        pick a card, so the entry names the one the set is known by (Black Lotus, Darth Vader, the
+        One Ring) and says in its own set line that no number exists. That is a judgement, not a
         measurement, and it is marked as one rather than dressed up as a checklist position.
       </p>
       <p>
