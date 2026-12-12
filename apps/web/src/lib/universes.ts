@@ -43,6 +43,8 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'Finding Nemo': 'Disney',
   'The Incredibles': 'Disney',
   'Pirates of the Caribbean': 'Disney',
+  'Lilo & Stitch': 'Disney',
+  'The Nightmare Before Christmas': 'Disney',
 
   // Nintendo, minus its two giants.
   //
@@ -63,6 +65,10 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'Animal Crossing': 'Nintendo',
 
   'Wizarding World': 'Harry Potter',
+
+  // The Avatar world's later series belong with the first (Joe, 12 Dec 2026).
+  'The Legend of Korra': 'Avatar: The Last Airbender',
+  'Avatar: Seven Havens': 'Avatar: The Last Airbender',
 
   // Card games named after the world they draw on — Luffy is an icon of One
   // Piece, not of the card game that happens to hold his first card.
