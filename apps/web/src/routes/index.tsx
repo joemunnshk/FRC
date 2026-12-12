@@ -1292,6 +1292,20 @@ export function HomePage() {
   /* A search that only finds entries with no photograph says so, rather than
      claiming the character is not here. */
   const hiddenMatches = filtered.length === 0 && picturesOnly ? everyInTab.filter(matches).length : 0
+  /* A search that finds nothing here may find the character on another
+     list: "Bulbasaur" typed on Rookies is on Pokémon. Counted only when the
+     gallery is empty and there is a query, so it costs nothing otherwise
+     (UI review, 12 Dec 2026). */
+  const otherTabMatches = useMemo(() => {
+    const query = fold(search.trim())
+    if (filtered.length > 0 || query === '') return []
+    return TABS.filter((t) => t !== tab)
+      .map((t) => {
+        const list = cardsInTab(t, hide)
+        return [t, (picturesOnly ? withPictures(list, hide) : list).filter((c) => matchesSearch(c, query)).length] as const
+      })
+      .filter(([, n]) => n > 0)
+  }, [filtered.length, search, tab, hide, picturesOnly])
 
   /* Said only when a filter has actually narrowed the list; the tab pill
      already gives the full count. Empty otherwise, in a slot that stays. */
@@ -1747,6 +1761,11 @@ export function HomePage() {
               ? `${hiddenMatches === 1 ? '1 match has' : `${hiddenMatches} matches have`} no picture yet.`
               : 'No cards match your search.'}
           </p>
+          {otherTabMatches.map(([t, n]) => (
+            <button key={t} className="reset-filters" onClick={() => goTo(t, 'gallery', { q: params.q })}>
+              {n === 1 ? '1 match' : `${n} matches`} in {TAB_LABELS[t]} →
+            </button>
+          ))}
           {hiddenMatches > 0 && (
             <button className="reset-filters" onClick={() => update({ nopics: true })}>
               Show cards without pictures
