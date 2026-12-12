@@ -7877,3 +7877,110 @@ body {
     column-gap: clamp(2.5rem, 5vw, 5rem);
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Phone bottom bar, 12 Dec (option A): search, Filters and Random in one
+   pill pinned under the thumb. The top bar keeps the logo and the menu. */
+
+.bottombar {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .bottombar {
+    display: block;
+    position: fixed;
+    left: 10px;
+    right: 10px;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    z-index: 35;
+  }
+
+  .bottombar-pill {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    background: color-mix(in srgb, var(--bg-page) 90%, #2a2a30);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+  }
+
+  .bottombar .topbar-search {
+    height: 46px;
+    border-radius: 13px;
+    padding-left: 0.85rem;
+  }
+
+  .bottombar-slot {
+    display: contents;
+  }
+
+  .bottombar-btn {
+    position: relative;
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-width: 46px;
+    height: 46px;
+    padding: 0 0.8rem;
+    border: 1px solid transparent;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.07);
+    color: var(--ink);
+    font: 500 0.9rem var(--sans);
+    cursor: pointer;
+  }
+
+  .bottombar-btn:active {
+    transform: scale(0.96);
+  }
+
+  .bottombar-btn.on {
+    border-color: var(--ink);
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  .bottombar-dot {
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  /* Search lives in the bottom bar on a phone; the top bar has the room
+     for the name again. */
+  .topbar .topbar-search {
+    display: none;
+  }
+
+  .topbar-inner {
+    justify-content: space-between;
+  }
+
+  .topbar-wordmark {
+    display: inline;
+    font-size: 1.25rem;
+  }
+
+  /* Filters and Random moved down into the bar. */
+  .toolbar .view-toggle,
+  .toolbar .random-btn {
+    display: none !important;
+  }
+
+  /* Nothing at the end of a page sits under the bar. */
+  body {
+    padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .back-top {
+    bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}

@@ -6,6 +6,7 @@ import {
   useSearch,
 } from '@tanstack/react-router'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import {
   cards,
   cardsInTab,
@@ -402,6 +403,11 @@ export function HomePage() {
    * this does nothing.
    */
   const [showFilters, setShowFilters] = useState(false)
+  /* The phone bottom bar's slot (routes/__root.tsx), for Filters and Random. */
+  const [bottomSlot, setBottomSlot] = useState<HTMLElement | null>(null)
+  useEffect(() => {
+    setBottomSlot(document.getElementById('bottombar-slot'))
+  }, [])
 
   /* On a phone the tickboxes are a dropdown beside Sort: stacked on the page
      they pushed the cards down by a row each. */
@@ -1384,6 +1390,45 @@ export function HomePage() {
           </div>
         </div>
       )}
+
+      {bottomSlot &&
+        createPortal(
+          <>
+            <button
+              type="button"
+              className={`bottombar-btn${showFilters ? ' on' : ''}`}
+              aria-expanded={showFilters}
+              aria-controls="list-controls"
+              aria-label={filtersChanged ? 'Filters (filters applied)' : 'Filters'}
+              onClick={() => {
+                const open = !showFilters
+                setShowFilters(open)
+                if (open) {
+                  // The panel opens in the toolbar: bring it into view.
+                  requestAnimationFrame(() => {
+                    const bar = toolbarRef.current
+                    if (bar) window.scrollTo({ top: Math.max(0, bar.getBoundingClientRect().top + window.scrollY - 70) })
+                  })
+                }
+              }}
+            >
+              <svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
+                <path d="M2 4.5h6M11 4.5h3M2 11.5h2M7 11.5h7" />
+                <circle cx="9.5" cy="4.5" r="1.5" />
+                <circle cx="5.5" cy="11.5" r="1.5" />
+              </svg>
+              {filtersChanged && <span className="bottombar-dot" aria-hidden="true" />}
+            </button>
+            <button type="button" className="bottombar-btn bottombar-random" onClick={openRandom}>
+              <svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                <circle cx="4.6" cy="4.6" r="1.25" /><circle cx="11.4" cy="4.6" r="1.25" /><circle cx="8" cy="8" r="1.25" /><circle cx="4.6" cy="11.4" r="1.25" /><circle cx="11.4" cy="11.4" r="1.25" />
+              </svg>
+              Random
+            </button>
+          </>,
+          bottomSlot,
+        )}
 
       <EggStage egg={egg} />
 

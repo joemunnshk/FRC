@@ -108,6 +108,15 @@ function RootLayout() {
       <main id="main" tabIndex={-1}>
         <Outlet />
       </main>
+      {/* Phones: search, and on a list Filters and Random, pinned to the
+          bottom of the screen under the thumb (Joe, 12 Dec 2026, option A).
+          The list puts its two buttons into the slot. */}
+      <div className="bottombar">
+        <div className="bottombar-pill">
+          <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
+          <div id="bottombar-slot" className="bottombar-slot" />
+        </div>
+      </div>
       <BackToTop />
       <footer className="site-foot">
         {/* Laid out after octagon.cards: the name and what the site is, then
@@ -249,7 +258,7 @@ function MastMenu({ cardId }: { cardId?: string }) {
      going to the home page first on a page that has none. */
   const search = () => {
     close()
-    document.querySelector<HTMLInputElement>('#site-search-input')?.focus()
+    document.querySelector<HTMLInputElement>(window.matchMedia('(max-width: 640px)').matches ? '#site-search-m' : '#site-search-input')?.focus()
   }
   return (
     <div className="mast-menu-wrap" ref={box}>
@@ -303,7 +312,15 @@ function MastMenu({ cardId }: { cardId?: string }) {
   )
 }
 
-function SiteSearch() {
+function SiteSearch({
+  id = 'site-search-input',
+  placeholder = 'Search characters, franchises, sets',
+  shortcut = true,
+}: {
+  id?: string
+  placeholder?: string
+  shortcut?: boolean
+}) {
   const navigate = useNavigate()
   const path = useRouterState({ select: (state) => state.location.pathname })
   const urlQ = useRouterState({
@@ -338,6 +355,7 @@ function SiteSearch() {
 
   // "/" jumps to the box, the way it does in every database UI.
   useEffect(() => {
+    if (!shortcut) return
     function onKeyDown(e: KeyboardEvent) {
       if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return
       const el = document.activeElement
@@ -348,7 +366,7 @@ function SiteSearch() {
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [])
+  }, [shortcut])
 
   function submit(e: React.FormEvent) {
     e.preventDefault()
@@ -375,7 +393,7 @@ function SiteSearch() {
 
   return (
     <form className="topbar-search" role="search" onSubmit={submit}>
-      <label className="sr-only" htmlFor="site-search-input">
+      <label className="sr-only" htmlFor={id}>
         Search the collection
       </label>
       <svg className="topbar-search-icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
@@ -383,14 +401,14 @@ function SiteSearch() {
         <path d="M10.6 10.6 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
       </svg>
       <input
-        id="site-search-input"
+        id={id}
         ref={input}
         type="search"
         enterKeyHint="search"
         autoComplete="off"
         autoCorrect="off"
         spellCheck={false}
-        placeholder="Search characters, franchises, sets"
+        placeholder={placeholder}
         value={q}
         maxLength={100}
         onChange={(e) => setQ(e.target.value)}
