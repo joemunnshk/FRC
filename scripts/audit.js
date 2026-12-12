@@ -451,6 +451,26 @@ function builtSite() {
 }
 builtSite()
 
+// ---- faces ----
+// Every card on a list gets the round face beside its name (Joe, 12 Dec
+// 2026: "when we add a new addition ... add a new icon"). A new entry is
+// flagged until it has one, made with scripts/images/heads.sh and checked by
+// eye, or until heads.tsv says "none" because no face in the photo is usable.
+// Pokémon are exempt: their face is the official Pokédex artwork.
+function faces() {
+  const heads = new Set(JSON.parse(fs.readFileSync(ROOT + '/src/data/heads.json', 'utf8')))
+  const tsv = require('path').join(__dirname, 'images', 'heads.tsv')
+  const none = new Set(
+    fs.readFileSync(tsv, 'utf8').split('\n').filter((l) => /\tnone\s*$/.test(l)).map((l) => l.split('\t')[0]),
+  )
+  const sources = JSON.parse(fs.readFileSync(require('path').join(__dirname, 'images', 'head-sources.json'), 'utf8'))
+  for (const c of cards) {
+    if (c.virtual || /Pok[eé]mon/i.test(c.franchise) || heads.has(c.id) || none.has(c.id) || sources[c.id]) continue
+    add('face: no headshot', `${c.id}${c.image ? '' : '  (no photo yet)'}`)
+  }
+}
+faces()
+
 // ---- report ----
 shopSearches().then(report)
 function report() {
