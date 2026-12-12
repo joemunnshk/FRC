@@ -1,4 +1,5 @@
 import { Link, useNavigate } from '@tanstack/react-router'
+import { mercariQuery } from '../lib/mercari'
 import { useEffect, useMemo, useState } from 'react'
 import {
   cardImages,
@@ -321,7 +322,7 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
                   {isJapaneseIssue(card) && (
                     <a
                       className="buy-link"
-                      href={MERCARI_SEARCH(buyQuery(card))}
+                      href={MERCARI_SEARCH(mercariQuery(card))}
                       target="_blank"
                       rel="noreferrer nofollow"
                     >

@@ -1,4 +1,5 @@
 import RULES from '../data/method-rules.json'
+import { mercariQuery } from '../lib/mercari'
 import {
   Link,
   useNavigate,
@@ -333,7 +334,7 @@ card.dex ? (
                 Search eBay
               </a>
               {isJapaneseIssue(card) && (
-                <a className="buy-link" href={MERCARI_SEARCH(buyQuery(card))} target="_blank" rel="noreferrer nofollow">
+                <a className="buy-link" href={MERCARI_SEARCH(mercariQuery(card))} target="_blank" rel="noreferrer nofollow">
                   Search Mercari Japan
                 </a>
               )}
