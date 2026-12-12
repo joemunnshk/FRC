@@ -558,6 +558,42 @@ export function HomePage() {
    * On a phone it opens the card's page; a Pokémon with no first card has
    * no page, so the phone draw skips those.
    */
+  /* Full entries already fetched, by id. The big view switches card only
+     once the next one's full entry is here, so it draws in one go: switching
+     first and filling in after drew a bare card that jumped a few frames
+     later, which read as a flash (Joe, 13 Dec). A slow fetch falls back to
+     switching anyway after 400ms. */
+  const fullCache = useRef(new Map<string, FullCard>())
+  const showToken = useRef(0)
+  const showCard = useCallback(
+    (id: string) => {
+      const token = ++showToken.current
+      if (fullCache.current.has(id)) {
+        update({ card: id })
+        return
+      }
+      const card = cards.find((c) => c.id === id)
+      let done = false
+      const go = () => {
+        if (done || token !== showToken.current) return
+        done = true
+        update({ card: id })
+      }
+      if (card) {
+        import('../lib/cardDetails')
+          .then(({ loadFullCard }) => loadFullCard(card))
+          .then((full) => {
+            fullCache.current.set(id, full)
+            go()
+          })
+          .catch(go)
+      }
+      setTimeout(go, card ? 400 : 0)
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [],
+  )
+
   const openRandom = useCallback(() => {
     const wide = window.matchMedia('(min-width: 1024px)').matches
     const all = cardsInTab(tab, hide)
@@ -572,8 +608,8 @@ export function HomePage() {
       navigate({ to: '/cards/$cardId/', params: { cardId: card.id } })
       return
     }
-    update({ card: card.id })
-  }, [openCardId, navigate, tab, hide, picturesOnly])
+    showCard(card.id)
+  }, [openCardId, navigate, tab, hide, picturesOnly, showCard])
 
   /* The overlay: a whole card entry, over the grid, without leaving it.
 
@@ -610,6 +646,7 @@ export function HomePage() {
     import('../lib/cardDetails')
       .then(({ loadFullCard }) => loadFullCard(card))
       .then((full) => {
+        fullCache.current.set(full.id, full)
         if (live) setOpenCard(full)
       })
       .catch(() => {})
@@ -843,7 +880,11 @@ export function HomePage() {
      the list card stands in. Showing the previous card's full entry under
      the new id was the flash of the wrong card on Random and Next. */
   const overlayCard =
-    openCard && openCard.id === openCardId ? openCard : openCardId ? cards.find((c) => c.id === openCardId) : undefined
+    openCard && openCard.id === openCardId
+      ? openCard
+      : openCardId
+        ? (fullCache.current.get(openCardId) ?? cards.find((c) => c.id === openCardId))
+        : undefined
   const overlayContext = useMemo(() => {
     if (!overlayCard) return null
     const base = cardContext(overlayCard)
@@ -1417,7 +1458,7 @@ export function HomePage() {
               <CardDetail
                 card={overlayCard}
                 context={overlayContext!}
-                onOpenCard={(id) => update({ card: id })}
+                onOpenCard={(id) => showCard(id)}
               />
             )}
           </div>
@@ -1478,7 +1519,7 @@ export function HomePage() {
               <DexTile
                 key={card.id}
                 card={card}
-                onOpen={() => update({ card: card.id })}
+                onOpen={() => showCard(card.id)}
               />
             )
           }
@@ -1506,7 +1547,7 @@ export function HomePage() {
                 if (window.matchMedia('(min-width: 1024px)').matches) {
                   /* Straight to the big view, which has its own URL. */
                   e.preventDefault()
-                  update({ card: card.id })
+                  showCard(card.id)
                   return
                 }
                 rememberList()
