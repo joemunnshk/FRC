@@ -33,6 +33,7 @@ import {
   fold,
   matchesSearch,
   type Tab,
+  universeFirsts,
   type View,
   type Card,
   type CardStatus,
@@ -1516,6 +1517,7 @@ export function HomePage() {
               }}
             >
               <div className="tile-thumb">
+                <TileTags card={card} tab={tab} />
                 {/* The gallery draws these at about 300px wide, so it loads the
                     480px thumbnail rather than the 800px original — a third of
                     the bytes for a tile nobody can tell apart. The card's own
@@ -1630,5 +1632,27 @@ export function HomePage() {
         })}
       </div>
     </>
+  )
+}
+
+const FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
+
+/** What kind of entry a tile is, in small tags on the photo's corner:
+ *  a sticker, an oddball, a cameo, or (outside that list) a franchise first. */
+function TileTags({ card, tab }: { card: Card; tab: Tab }) {
+  const tags: [string, string][] = []
+  if (tab !== 'universe' && FIRST_IDS.has(card.id)) tags.push(['first', 'Franchise first'])
+  if (card.sticker) tags.push(['sticker', 'Sticker'])
+  if (card.oddball) tags.push(['oddball', 'Oddball'])
+  if (card.cameo) tags.push(['cameo', 'Cameo'])
+  if (!tags.length) return null
+  return (
+    <span className="tile-tags">
+      {tags.map(([k, label]) => (
+        <span key={k} className={`tile-tag tag-${k}`}>
+          {label}
+        </span>
+      ))}
+    </span>
   )
 }
