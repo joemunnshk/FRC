@@ -8,6 +8,8 @@ import { routeTree } from './routeTree.gen'
    TypeScript, and this bundle can. */
 export { cardPagePayload } from './lib/cardContext'
 export { franchisePages } from './lib/franchises'
+// For scripts/audit.js, which checks the shop searches every card gets.
+export { buyQuery, EBAY_SEARCH } from './lib/cardBasics'
 
 /**
  * The same app, rendered to HTML at build time.

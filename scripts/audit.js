@@ -372,13 +372,62 @@ Object.entries(seen).forEach(([k, v]) => {
   }
 }
 
+// ---- shop searches ----
+// The eBay and Mercari links are built from the set line, not stored, so no
+// field check above ever looks at them. Until 12 Dec 2026 they used the whole
+// line, dates, countries and print runs included; eBay needs every word to
+// match, and many searches found almost nothing. Nobody noticed because a
+// search that finds nothing fails silently. This checks what the site
+// actually builds, using the compiled buyQuery from the last build.
+async function shopSearches() {
+  const ssr = ROOT + '/dist-ssr/entry-server.js'
+  if (!fs.existsSync(ssr)) {
+    add('shop search: not checked', 'no build yet (run npm run build:web first)')
+    return
+  }
+  const { buyQuery } = await import(require('url').pathToFileURL(ssr).href)
+  if (!buyQuery) {
+    add('shop search: not checked', 'the build does not export buyQuery; rebuild')
+    return
+  }
+  const MONTH = /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/
+  const COUNTRY = /\b(Japan|USA|UK|Britain|Italy|France|Germany|Spain|Argentina)\b/
+  const NOISE = /\b(unnumbered|released|PSA \d|CGC \d|BGS \d|cards?\s*$)|[()\[\];…「」]/i
+  for (const c of cards) {
+    if (c.virtual || !c.setInfo || /^(No trading card release|No card identified)/.test(c.setInfo)) continue
+    const q = buyQuery(c)
+    const words = q.split(/\s+/).length
+    const name = c.character.replace(/\s*\(.*?\)/g, '').trim()
+    const why = []
+    // Long names are fine (Exodia the Forbidden One); a long set part is not.
+    if (words - name.split(/\s+/).length > 9) why.push(`${words} words`)
+    if (words < 3) why.push('under 3 words')
+    if (MONTH.test(q)) why.push('a month')
+    if (COUNTRY.test(q)) why.push('a country')
+    if (NOISE.test(q) || (q.includes(':') && !name.includes(':'))) why.push('reader-only wording')
+    if (!q.toLowerCase().includes(name.toLowerCase())) why.push('no character name')
+    // A printed number in the set line should survive into the search.
+    const n = /shown:/i.test(c.setInfo) ? null : c.setInfo.match(/#\s*([\w/-]+)|\bNo\.\s*(\d+)|\b(\d{2,3}\/[\w-]+)/)
+    if (n) {
+      const norm = (t) => t.toLowerCase().replace(/(^|[^\d])0+(?=\d)/g, '$1')
+      if (!norm(q).includes(norm(n[1] || n[2] || n[3]))) why.push(`card number ${n[0].trim()} dropped`)
+    }
+    if (why.length) add(`shop search: ${why[0].replace(/^\d+ words$/, 'too long').replace(/^card number .*/, 'card number dropped')}`, `${c.id}  [${why.join(', ')}]  "${q}"`)
+  }
+}
+
 // ---- report ----
+shopSearches().then(report)
+function report() {
 let total = 0
 for (const k of Object.keys(F).sort()) {
   const v = F[k]
   total += v.length
   console.log(`\n### ${k}  (${v.length})`)
-  v.slice(0, 12).forEach((l) => console.log('   ' + l))
-  if (v.length > 12) console.log(`   ...and ${v.length - 12} more`)
+  // AUDIT_ALL=1 lists every finding, not the first twelve.
+  const shown = process.env.AUDIT_ALL ? v.length : 12
+  v.slice(0, shown).forEach((l) => console.log('   ' + l))
+  if (v.length > shown) console.log(`   ...and ${v.length - shown} more`)
 }
 console.log(`\n==== ${total} findings in ${Object.keys(F).length} categories, across ${cards.length} cards ====`)
+}

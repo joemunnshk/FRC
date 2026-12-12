@@ -295,12 +295,15 @@ export function buyQuery(card: Card): string {
      12 Dec 2026 it found 0 to 10 listings where this finds 30 to 160. What
      sellers do write is the set, the card number and the character. */
   let s = card.setInfo.split(/shown:/i)[0]
+  // The card number is often after the dash ("— #21 クリリン"), which the
+  // cut below drops, so it is found first and put back if it went.
+  const printed = s.match(/#\s*[\w/-]+|\bNo\.\s*\d+|\b\d{1,3}\/[\w-]+/)?.[0].replace(/^No\.\s*/, '#').replace(/\s+/g, '')
   s = s.split(/\s+[—–]\s+|\s+-\s+/)[0].split(';')[0]
   // Brackets carry country, date and print run.
   s = s.replace(/\([^()]*\)/g, '').replace(/\([^()]*\)/g, '')
   // A card's own title after its number ("#1 'The Epic Begins'") is noise;
   // a quoted set name is not, so only its quote marks go.
-  s = s.replace(/((?:#|No\.)\s*[\w/-]+)\s*[‘’'"“”][^‘’"“”]*[’'"”]/g, '$1')
+  s = s.replace(/((?:#|No\.)\s*[\w/-]+)\s*[‘’'"“”].*?[’'"”](?!\w)/g, '$1')
   s = s.replace(/[‘’"“”]|(?<!\w)'|'(?!\w)/g, '')
   s = s.replace(/\b(?:PSA|CGC|BGS|SGC)\s*\d+(?:\.\d)?/g, '')
   s = s.replace(MONTH_DATE, '').replace(/\b(?:early|late|mid)\b/gi, '')
@@ -327,7 +330,10 @@ export function buyQuery(card: Card): string {
   s = s.replace('Pokémon Card Game', 'Pokemon Japanese').replace(/Pokémon/g, 'Pokemon')
   s = s.replace(/Pokemon Japanese Pokemon/, 'Pokemon Japanese')
   s = s.replace(/sticker sheet/i, 'sticker')
-  s = s.replace(/[():]/g, ' ').replace(/\s+/g, ' ').replace(/^[\s,.]+|[\s,.]+$/g, '')
+  s = s.replace(/[():「」『』]/g, ' ').replace(/(^|\s)#(?=\s|$)/g, ' ')
+  s = s.replace(/\s+/g, ' ').replace(/^[\s,.]+|[\s,.]+$/g, '')
+  const bareNum = (t: string) => t.toLowerCase().replace(/(^|[^\d])0+(?=\d)/g, '$1')
+  if (printed && !bareNum(s).includes(bareNum(printed.replace(/^#/, '')))) s = `${s} ${printed}`
   // A Japanese Pokémon card with a number: the name and number find it;
   // English set names are spelled too many ways to search on.
   const number = s.match(/\b\d{2,3}\/[\w-]+/)
@@ -340,7 +346,7 @@ export function buyQuery(card: Card): string {
   const words = s.split(/\s+/).filter((w, i, all) => w && w !== all[i - 1])
   // Seven words of set, but never at the cost of the card number.
   const kept = words.slice(0, 7)
-  const num = words.slice(7).find((w) => /^#/.test(w))
+  const num = words.slice(7).find((w) => /^#|^\d{1,3}\/[\w-]+$/.test(w))
   while (kept.length && /^(?:the|of|and|a|to|in|for)$/i.test(kept[kept.length - 1])) kept.pop()
   if (num) kept.push(num)
   const set = kept.join(' ')
