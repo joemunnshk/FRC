@@ -6583,3 +6583,18 @@ html.has-peek body {
 .peek-edge:hover span {
   transform: translateX(9px);
 }
+
+/* No sideways page on any phone (Joe, 12 Dec 2026). `overflow-x: clip` on
+   html is the main guard, but Safari before iOS 16 does not know `clip`, so
+   there it did nothing and any element a few pixels too wide let the page
+   slide. Those browsers get `hidden` on both html and body instead. */
+@supports not (overflow-x: clip) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+}
+
+body {
+  max-width: 100%;
+}
