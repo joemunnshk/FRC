@@ -2705,8 +2705,13 @@ html.has-peek body {
 }
 
 .peek-edge span {
-  opacity: 0.45;
-  transition: opacity var(--ease), transform var(--ease);
+  /* White and heavy at rest, so the way out reads without hunting for it
+     (Joe, 12 Dec 2026: the faint grey arrow was easy to miss). */
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 700;
+  -webkit-text-stroke: 0.6px currentColor;
+  transition: transform var(--ease);
 }
 
 .peek-edge:hover {
@@ -2715,7 +2720,6 @@ html.has-peek body {
 }
 
 .peek-edge:hover span {
-  opacity: 1;
   transform: translateX(3px);
 }
 
