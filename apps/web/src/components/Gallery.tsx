@@ -303,25 +303,6 @@ const SEARCH_EXAMPLES: Record<Tab, string> = {
 }
 
 
-/** The panel heading's count noun and order, in words. */
-const GRID_NOUN: Record<string, string> = {
-  rookies: 'characters',
-  universe: 'franchises',
-  tcg: 'games',
-  pokemon: 'Pokémon',
-}
-const SORT_NAME: Record<string, string> = {
-  dex: 'Pokédex order',
-  revenue: 'by franchise revenue',
-  oldest: 'oldest first',
-  newest: 'newest first',
-  name: 'A to Z',
-  'price-high': 'highest price first',
-  'price-low': 'lowest price first',
-  'pop-high': 'most graded first',
-  'pop-low': 'fewest graded first',
-}
-
 export function HomePage() {
   /* Not Route.useSearch(): this component is the page for four routes now
      (/, /$list, /$list/checklist and the legacy query-string form), and a
@@ -1409,16 +1390,6 @@ export function HomePage() {
           filtered.length === 0 ? 'card-grid is-hidden' : 'card-grid'
         }
       >
-        {/* The list sits in one framed panel with its own heading row:
-            what this is, how many, in what order. */}
-        <div className="grid-head">
-          <h2>{TAB_LABELS[tab]}</h2>
-          <span>
-            {universe !== 'All' && !isPokemon ? `${universe}, ` : ''}
-            {filtered.length.toLocaleString('en-GB')} {GRID_NOUN[tab]}
-            {SORT_NAME[sort] ? `, ${SORT_NAME[sort]}` : ''}
-          </span>
-        </div>
         {filtered.map((card) => {
           if (card.virtual) {
             return (
