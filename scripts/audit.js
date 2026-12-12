@@ -416,6 +416,39 @@ async function shopSearches() {
   }
 }
 
+// ---- the built site ----
+// Things that break without any error: a sitemap entry with no page behind
+// it, a redirect to a card that was renamed, a link inside a page that leads
+// nowhere, a card page with no data file for the client to load. These need
+// the last build (dist); they are skipped if there isn't one.
+function builtSite() {
+  const D = ROOT + '/dist'
+  if (!fs.existsSync(D + '/sitemap.xml')) return
+  const ids = new Set(cards.map((c) => c.id))
+  const page = (u) => fs.existsSync(D + u + (u.endsWith('/') ? 'index.html' : '')) || fs.existsSync(D + u + '/index.html')
+  for (const [, u] of fs.readFileSync(D + '/sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/fictionalrookiecards\.com([^<]*)<\/loc>/g))
+    if (!page(u)) add('built site: sitemap page missing', u)
+  for (const line of fs.readFileSync(ROOT + '/public/_redirects', 'utf8').split('\n')) {
+    const to = line.trim().split(/\s+/)[1] || ''
+    const m = to.match(/^\/cards\/([^/]+)\//)
+    if (m && !ids.has(m[1])) add('built site: redirect to a missing card', line.trim())
+  }
+  for (const c of cards)
+    if (!fs.existsSync(`${D}/card-data/${c.id}.json`)) add('built site: card data file missing', c.id)
+  const bad = new Map()
+  const walk = (dir) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (e.isDirectory()) walk(dir + '/' + e.name)
+      else if (e.name === 'index.html')
+        for (const [, h] of fs.readFileSync(dir + '/' + e.name, 'utf8').matchAll(/href="(\/[^"#?]*)"/g))
+          if (!h.startsWith('/assets') && !/\.\w+$/.test(h) && !page(h)) bad.set(h, dir.slice(D.length) + '/')
+    }
+  }
+  walk(D)
+  for (const [h, from] of bad) add('built site: link to a page that does not exist', `${h}  (from ${from})`)
+}
+builtSite()
+
 // ---- report ----
 shopSearches().then(report)
 function report() {
