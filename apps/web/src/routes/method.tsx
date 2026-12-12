@@ -168,7 +168,7 @@ function Definitions({ items }: { items: { term: string; body: string; link?: st
             {item.link && (
               <>
                 {' '}
-                <Link to="/contribute">{item.link}</Link>.
+                <Link to="/contribute/">{item.link}</Link>.
               </>
             )}
           </dd>

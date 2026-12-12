@@ -133,7 +133,7 @@ export function Hero() {
       </h1>
 
       <Link
-        to="/cards/$cardId"
+        to="/cards/$cardId/"
         params={{ cardId: card.id }}
         className="hero-card"
         aria-label={`${card.character}'s first card, ${card.year}`}
@@ -174,7 +174,7 @@ export function Hero() {
               <span className="tabular">{s.card.year}</span>
             </p>
             <h2 className="hero-name">
-              <Link to="/cards/$cardId" params={{ cardId: s.card.id }}>
+              <Link to="/cards/$cardId/" params={{ cardId: s.card.id }}>
                 {s.card.character}
               </Link>
             </h2>

@@ -5982,3 +5982,49 @@ html.has-peek body {
     padding: 1.1rem 1rem 2rem;
   }
 }
+
+/* A long research note, closed behind its first sentence. */
+.card-note-long summary {
+  cursor: pointer;
+  list-style: none;
+}
+.card-note-long summary::-webkit-details-marker {
+  display: none;
+}
+.card-note-long .card-note-lead {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--ink-soft);
+}
+.card-note-long .card-note-lead::after {
+  content: ' Read more';
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.card-note-long[open] .card-note-lead {
+  display: none;
+}
+
+/* Phones: the switch holds only Filters now, so it is one button that
+   lights up while the filters are open. */
+@media (max-width: 640px) {
+  .toolbar .view-toggle {
+    grid-template-columns: 1fr;
+  }
+  .toolbar .view-toggle::before {
+    width: calc(100% - 6px);
+    opacity: 0;
+    transition: opacity 200ms ease;
+  }
+  .toolbar .view-toggle.filters-open::before {
+    transform: none;
+    opacity: 1;
+  }
+  /* The hover colour is for an unlit button; once lit, the label stays
+     dark on the light thumb even under the pointer that opened it. */
+  .toolbar .view-toggle.filters-open .filters-btn,
+  .toolbar .view-toggle.filters-open .filters-btn:hover {
+    color: var(--bg-page);
+  }
+}

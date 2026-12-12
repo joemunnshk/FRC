@@ -58,7 +58,7 @@ function NewPage() {
           </h2>
           <div className="card-grid">
             {g.items.map((card) => (
-              <Link key={card.id} to="/cards/$cardId" params={{ cardId: card.id }} className="card-tile">
+              <Link key={card.id} to="/cards/$cardId/" params={{ cardId: card.id }} className="card-tile">
                 <div className="tile-thumb">
                   <img src={thumbSrc(card.image)} alt={card.character} width={480} height={672} loading="lazy" decoding="async" />
                 </div>

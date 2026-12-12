@@ -305,7 +305,7 @@ const LISTS = [
   },
   {
     path: '/pokemon',
-    title: 'Every Pokemon card first | Fictional Rookie Cards',
+    title: 'The first card of every Pokémon | Fictional Rookie Cards',
     desc: 'The first card for each Pokemon in the database, from the 1996 CoroCoro Pikachu onward, with dates and sold prices.',
   },
   {

@@ -375,7 +375,7 @@ card.dex ? (
           <span className="peek-open peek-open-none">No entry yet</span>
         ) : (
         <Link
-          to="/cards/$cardId"
+          to="/cards/$cardId/"
           params={{ cardId: card.id }}
           className="peek-open"
           viewTransition
@@ -600,7 +600,7 @@ function TickRow({
       <div id={`tick-tip-${id}`} className={`tick-tip${fromLeft ? ' from-left' : ''}`} hidden={!open}>
         {help.body}
         {help.link && (
-          <Link to="/contribute" className="tick-tip-link">
+          <Link to="/contribute/" className="tick-tip-link">
             {help.link}
           </Link>
         )}
@@ -1057,7 +1057,7 @@ export function HomePage() {
       while (card.id === open) card = pool[Math.floor(Math.random() * pool.length)]
     }
     if (!wide) {
-      navigate({ to: '/cards/$cardId', params: { cardId: card.id } })
+      navigate({ to: '/cards/$cardId/', params: { cardId: card.id } })
       return
     }
     const token = ++roll.current
@@ -1135,7 +1135,7 @@ export function HomePage() {
        width where the overlay exists, the link resolves to the card's own
        page — which is the canonical URL for it anyway. */
     if (!window.matchMedia('(min-width: 1024px)').matches) {
-      navigate({ to: '/cards/$cardId', params: { cardId: card.id }, replace: true })
+      navigate({ to: '/cards/$cardId/', params: { cardId: card.id }, replace: true })
       return
     }
     let live = true
@@ -1484,22 +1484,11 @@ export function HomePage() {
         <div
           className={`view-toggle${showFilters ? ' filters-open' : ''}`}
           role="group"
-          aria-label="View"
-          data-view={view}
+          aria-label="Filters"
         >
-          <button
-            type="button"
-            className={view === 'gallery' ? 'on' : ''}
-            aria-pressed={view === 'gallery'}
-            onClick={() => {
-              setShowFilters(false)
-              if (view !== 'gallery') goTo(tab, 'gallery')
-            }}
-          >
-            Gallery
-          </button>
-          {/* Phones only: the gallery and the filters share this control.
-              The checklist view was removed (Joe, 12 Dec 2026). */}
+          {/* Phones only: one button that opens and closes the filters.
+              It shared a switch with a Gallery button until the checklist
+              view was removed (Joe, 12 Dec 2026). */}
           <button
             type="button"
             className="filters-btn"
@@ -1836,7 +1825,7 @@ export function HomePage() {
           return (
             <Link
               key={card.id}
-              to="/cards/$cardId"
+              to="/cards/$cardId/"
               params={{ cardId: card.id }}
               /* Only read by the "first" easter egg, which stamps them. */
               data-first={isUniverseFirst(card) ? '' : undefined}

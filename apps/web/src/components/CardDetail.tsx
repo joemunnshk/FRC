@@ -51,6 +51,12 @@ function neighbours(card: Card) {
   const i = run.findIndex((c) => c.id === card.id)
   return { prev: run[i - 1], next: run[i + 1], position: i + 1, total: run.length }
 }
+/** The note's first sentence, for the closed summary of a long note. */
+const firstSentence = (t: string) => {
+  const m = t.match(/^.{20,220}?[.?!](?=\s)/)
+  return m ? m[0] : `${t.slice(0, 160)}…`
+}
+
 export function CardDetail({ card, onOpenCard }: CardDetailProps) {
   const display = getCardDisplay(card)
   const universe = getUniverse(card.franchise)
@@ -66,7 +72,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
       if (!to) return
       e.preventDefault()
       if (onOpenCard) onOpenCard(to.id)
-      else navigate({ to: '/cards/$cardId', params: { cardId: to.id } })
+      else navigate({ to: '/cards/$cardId/', params: { cardId: to.id } })
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
@@ -123,7 +129,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                   opens already knowing which entry is being questioned. */}
               {SUBMISSIONS_OPEN && (
                 <Link
-                  to="/contribute"
+                  to="/contribute/"
                   search={{ card: card.id, kind: 'correction' }}
                   className="fix-link"
                 >
@@ -141,15 +147,6 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
 
           {card.noCardReason && <div className="no-card-note">{card.noCardReason}</div>}
 
-          {card.note && (
-            <aside className="card-note">
-              <span className="card-note-label">
-                {card.noteKind === 'info' ? 'Note' : 'Still unresolved'}
-              </span>
-              <p>{card.note}</p>
-            </aside>
-          )}
-
           {card.mention && (
             <aside className="card-note">
               <span className="card-note-label">{card.mention.title}</span>
@@ -166,7 +163,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
             <aside className="card-note" key={pair.card.id}>
               <span className="card-note-label">{pair.label}</span>
               <p>
-                <Link to="/cards/$cardId" params={{ cardId: pair.card.id }}>
+                <Link to="/cards/$cardId/" params={{ cardId: pair.card.id }}>
                   {pair.card.setInfo}
                 </Link>
               </p>
@@ -197,6 +194,31 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
                 </ul>
               </>
             )}
+
+          {/* The research note follows the card's story rather than leading
+              it: a reader meets the card first and the open question after.
+              A long one sits closed behind its first sentence (UI review,
+              12 Dec 2026). */}
+          {card.note && (
+            card.note.length > 280 ? (
+              <details className="card-note card-note-long">
+                <summary>
+                  <span className="card-note-label">
+                    {card.noteKind === 'info' ? 'Note' : 'Open question'}
+                  </span>
+                  <span className="card-note-lead">{firstSentence(card.note)}</span>
+                </summary>
+                <p>{card.note}</p>
+              </details>
+            ) : (
+              <aside className="card-note">
+                <span className="card-note-label">
+                  {card.noteKind === 'info' ? 'Note' : 'Open question'}
+                </span>
+                <p>{card.note}</p>
+              </aside>
+            )
+          )}
 
             <h2 className="field-label">{card.image ? 'Estimated value' : 'Collectibility'}</h2>
             {/* One row per grade: the median ungraded sale the list quotes,
@@ -358,7 +380,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
             middle clicks are left to the browser either way. */}
         {prev ? (
           <Link
-            to="/cards/$cardId"
+            to="/cards/$cardId/"
             params={{ cardId: prev.id }}
             className="pager-link prev"
             onClick={(e) => {
@@ -383,7 +405,7 @@ export function CardDetail({ card, onOpenCard }: CardDetailProps) {
 
         {next ? (
           <Link
-            to="/cards/$cardId"
+            to="/cards/$cardId/"
             params={{ cardId: next.id }}
             className="pager-link next"
             onClick={(e) => {

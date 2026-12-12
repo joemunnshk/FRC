@@ -6,6 +6,10 @@ import './eggs.css'
 import { routeTree } from './routeTree.gen'
 
 const router = createRouter({
+  /* Every page is served at a trailing-slash address (that is where the
+     prerendered files live and what the canonicals say), so links are built
+     that way too. Without it each tile linked to /cards/x and paid a 308. */
+  trailingSlash: 'always',
   routeTree,
   basepath: import.meta.env.BASE_URL,
   /* The pages arrive already rendered, so say so.

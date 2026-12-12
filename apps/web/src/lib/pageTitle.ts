@@ -30,7 +30,7 @@ const LIST_TITLES: Record<string, string> = {
   rookies: HOME_TITLE,
   universe: `Franchise firsts | ${SITE}`,
   tcg: `First cards of every trading card game | ${SITE}`,
-  pokemon: `Every Pokemon card first | ${SITE}`,
+  pokemon: `The first card of every Pokémon | ${SITE}`,
 }
 
 export function listTitle(tab: string, view: string) {

@@ -175,15 +175,15 @@ function RootLayout() {
           </p>
           {/* The bar: the strip of the header that stays on screen. */}
           <div className="mast-bar">
-            <Link to="/method" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
+            <Link to="/method/" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
               Definition of a rookie card →
             </Link>
-            <Link to="/new" className="rule-link new-link" activeProps={{ 'aria-current': 'page' }}>
+            <Link to="/new/" className="rule-link new-link" activeProps={{ 'aria-current': 'page' }}>
               New
             </Link>
             {SUBMISSIONS_OPEN && (
               <Link
-                to="/contribute"
+                to="/contribute/"
                 search={cardId ? { card: cardId, kind: 'correction' } : {}}
                 className="fix-link"
                 activeProps={{ 'aria-current': 'page' }}
@@ -208,29 +208,29 @@ function RootLayout() {
             Back to all cards
           </Link>
         ) : (
-          <Link to="/method" className="foot-link">
+          <Link to="/method/" className="foot-link">
             Definition of a rookie card
           </Link>
         )}
-        <Link to="/new" className="foot-link">
+        <Link to="/new/" className="foot-link">
           Recently added
         </Link>
         {LEGAL_READY && (
           <>
-            <Link to="/terms" className="foot-link">
+            <Link to="/terms/" className="foot-link">
               Terms
             </Link>
-            <Link to="/privacy" className="foot-link">
+            <Link to="/privacy/" className="foot-link">
               Privacy
             </Link>
           </>
         )}
         {/* The only link to it anywhere. */}
-        <Link to="/eggs" className="foot-link">
+        <Link to="/eggs/" className="foot-link">
           Hidden things
         </Link>
         {SUBMISSIONS_OPEN && (
-          <Link to="/contribute" className="foot-link">
+          <Link to="/contribute/" className="foot-link">
             Send correction/suggestion
           </Link>
         )}
