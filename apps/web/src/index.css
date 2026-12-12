@@ -903,8 +903,10 @@ main:focus {
 }
 
 @media (hover: hover) and (pointer: fine) {
+  /* Inset, so the toolbar above the first row and the neighbouring tiles
+     cannot paint over any side of it. */
   .card-tile:hover {
-    box-shadow: 0 0 0 1px var(--accent);
+    box-shadow: inset 0 0 0 1px var(--accent);
   }
 
   .card-tile:hover .tile-thumb img {
