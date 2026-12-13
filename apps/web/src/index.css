@@ -8200,3 +8200,74 @@ body {
   transform: none;
   transition: none;
 }
+
+/* --- octagon.cards look (Joe, 13 Dec) ----------------------------------- */
+
+/* The search sits in a well pressed into the bar rather than on a raised
+   fill: darker than its surround, shadowed along the top edge and lit
+   along the bottom, round-ended. */
+.topbar-search,
+.bottombar .topbar-search {
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.28);
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.55),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.topbar-search:focus-within {
+  border: 0;
+  background: rgba(0, 0, 0, 0.34);
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.55),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06),
+    0 0 0 1px var(--accent);
+}
+
+/* Square-cornered controls: 5px corners, a 1px border and a flat card fill,
+   where the pills were round and borderless. */
+.toolbar .tab,
+.toolbar .random-btn,
+.toolbar .pill-select {
+  border-radius: 5px;
+}
+
+.toolbar .pill-select,
+.toolbar .random-btn {
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+}
+
+.toolbar .pill-select:hover,
+.toolbar .random-btn:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-surface);
+}
+
+/* On a wide screen the list tabs become one segmented control: a framed
+   strip, the chosen tab filled white inside it. */
+@media (min-width: 641px) {
+  .tabs-row .tabs {
+    gap: 2px;
+    padding: 3px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--bg-surface);
+  }
+
+  .toolbar .tab {
+    height: calc(var(--ctl-h) - 8px);
+    background: transparent;
+  }
+
+  .toolbar .tab:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .toolbar .tab.active,
+  .toolbar .tab.active:hover {
+    background: var(--ink);
+    color: var(--bg-page);
+  }
+}
