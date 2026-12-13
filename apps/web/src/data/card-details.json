@@ -58001,31 +58001,6 @@
       }
     ]
   },
-  "inkling-2016-bandai-splatoon": {
-    "description": "A sticker from Bandai's first Splatoon Sticker Wafer series, a run of 24 'Ikasu' stickers. The wrappers show an Inkling Boy and an Inkling Girl in action; which sticker in the series first shows an Inkling is not confirmed.",
-    "funFacts": [
-      "Each wafer came with one sticker, and the wrappers name the set as 24 types",
-      "Bandai followed it the same year with a Kodawari Coordinate sticker series",
-      "Nintendo's team first designed Splatoon around the Inkling Girl, and almost left out the Inkling Boy"
-    ],
-    "estimatedValue": null,
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Inkipedia: List of Splatoon merchandise",
-        "url": "https://splatoonwiki.org/wiki/List_of_Splatoon_merchandise"
-      },
-      {
-        "label": "Inkipedia: Bandai Splatoon sticker wafer",
-        "url": "https://splatoonwiki.org/wiki/File:Bandai_-_Splatoon_sticker_wafer_1.jpg"
-      },
-      {
-        "label": "Inkipedia: Inkling",
-        "url": "https://splatoonwiki.org/wiki/Inkling"
-      }
-    ]
-  },
   "inkling-2016-nintendo-splatoon": {
     "description": "Nintendo's Splatoon Trump 01 Standard deck of playing cards, in a clear case with a paint-splat back design in pink, green, blue and purple. Nintendo says the deck swaps the usual suits for gear abilities and brand logos, with the game's characters making appearances.",
     "funFacts": [
@@ -58116,7 +58091,12 @@
         "label": "Wikipedia: Arthur Morgan",
         "url": "https://en.wikipedia.org/wiki/Arthur_Morgan"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Photograph from",
+      "name": "Red Dead Wiki",
+      "url": "https://reddead.fandom.com/wiki/Arthur_Morgan/Gallery"
+    }
   },
   "commander-shepard-2011-dark-horse-ks": {
     "description": "The King of Spades from Dark Horse Deluxe's Mass Effect playing cards. The default male Shepard stands in black N7 armour with a rifle, on a pale grey background, with 'Commander Shepard' printed down both sides. The other spades court cards are Jack, Miranda Lawson and the Illusive Man.",
@@ -58167,7 +58147,12 @@
         "label": "Wikipedia: Marcus Fenix",
         "url": "https://en.wikipedia.org/wiki/Marcus_Fenix"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Photograph by",
+      "name": "boardgames-blog.ro",
+      "url": "https://boardgames-blog.ro/"
+    }
   },
   "chell-2015-cryptozoic-valve": {
     "description": "Chell's Character Card from Portal: The Uncooperative Cake Acquisition Game. Her portrait, in a white Aperture Laboratories vest, fills the lower half of an orange card, under her ability to move one Portal token each turn and a GLaDOS line about '[subject name here]'.",
@@ -58501,7 +58486,12 @@
         "label": "Wikipedia: Cuphead",
         "url": "https://en.wikipedia.org/wiki/Cuphead"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Photograph from a video by",
+      "name": "Mangetsuu",
+      "url": "https://www.youtube.com/watch?v=nms3-rM2CvY"
+    }
   },
   "mugman-2022-studio-mdhr": {
     "description": "One of the six 'Cuphead Funnies' comic cards packed with the boxed edition of Cuphead, each a one-panel comic starring Mugman and his brother Cuphead.",
@@ -58526,7 +58516,12 @@
         "label": "Wikipedia: Cuphead",
         "url": "https://en.wikipedia.org/wiki/Cuphead"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Photograph from a video by",
+      "name": "Mangetsuu",
+      "url": "https://www.youtube.com/watch?v=nms3-rM2CvY"
+    }
   },
   "freddy-fazbear-2016-just-toys": {
     "description": "A Freddy Fazbear card from Just Toys' Five Nights at Freddy's trading cards. The card pictured shows Freddy as a plush toy, sitting in his black top hat and bow tie on a gold sunburst; the lowest-numbered Freddy card is not confirmed.",
@@ -60909,7 +60904,12 @@
         "label": "Angry Birds Wiki: Chuck",
         "url": "https://angrybirds.fandom.com/wiki/Chuck"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Scan from",
+      "name": "Paninimania",
+      "url": "https://www.paninimania.com/"
+    }
   },
   "bomb-2012-e-max-rovio-037": {
     "description": "Card #037, 'Bomb', the Face Forward portrait that opens the black bird's run of nine cards in E-Max's 2012 Angry Birds set. The card is described here from its set listing.",

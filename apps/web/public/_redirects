@@ -94,3 +94,7 @@
 # Super Mario was folded into Nintendo (Joe, 13 Dec 2026).
 /franchise/super-mario   /franchise/nintendo/   301
 /franchise/super-mario/  /franchise/nintendo/   301
+
+# The Splatoon sticker wafer came after the playing cards (13 Dec 2026).
+/cards/inkling-2016-bandai-splatoon   /cards/inkling-2016-nintendo-splatoon/   301
+/cards/inkling-2016-bandai-splatoon/  /cards/inkling-2016-nintendo-splatoon/   301
