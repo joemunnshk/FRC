@@ -3327,5 +3327,887 @@
     "wiki": "starwars",
     "article": "Mon Mothma",
     "file": "https://static.wikia.nocookie.net/starwars/images/2/22/Mon_Mothma_Ahsoka_poster.png/revision/latest?cb=20230904071259"
+  },
+  "ross-geller-2025-kakawow-phantom-pfr-b-01": {
+    "source": "fandom",
+    "wiki": "friends",
+    "article": "Ross Geller",
+    "file": "RossGeller.jpg"
+  },
+  "joey-tribbiani-2025-kakawow-phantom-pfr-b-01": {
+    "source": "fandom",
+    "wiki": "friends",
+    "article": "Joey Tribbiani",
+    "file": "10joey.png"
+  },
+  "rachel-green-2025-kakawow-phantom-pfr-b-02": {
+    "source": "fandom",
+    "wiki": "friends",
+    "article": "Rachel Greene",
+    "file": "Rachel_Greene.jpg"
+  },
+  "monica-geller-2025-kakawow-phantom-pfr-b-02": {
+    "source": "fandom",
+    "wiki": "friends",
+    "article": "Monica Geller",
+    "file": "Monica_Geller-Bing_Season_10.png"
+  },
+  "phoebe-buffay-2025-kakawow-phantom-pfr-b-02": {
+    "source": "fandom",
+    "wiki": "friends",
+    "article": "Phoebe Buffay",
+    "file": "10phoebe.png"
+  },
+  "chandler-bing-2025-kakawow-phantom-pfr-b-03": {
+    "source": "fandom",
+    "wiki": "friends",
+    "article": "Chandler Bing",
+    "file": "10chandler.png"
+  },
+  "jerry-seinfeld-2011-topps-american-162": {
+    "source": "fandom",
+    "wiki": "seinfeld",
+    "article": "Jerry Seinfeld",
+    "file": "340px-Jerryseinfe.jpg"
+  },
+  "george-costanza-2011-topps-american-162": {
+    "source": "fandom",
+    "wiki": "seinfeld",
+    "article": "George Costanza",
+    "file": "George-costanza.jpg"
+  },
+  "elaine-benes-2011-topps-american-162": {
+    "source": "fandom",
+    "wiki": "seinfeld",
+    "article": "Elaine Benes",
+    "file": "Elaine.jpg"
+  },
+  "cosmo-kramer-2011-topps-american-162": {
+    "source": "fandom",
+    "wiki": "seinfeld",
+    "article": "Cosmo Kramer",
+    "file": "Kramer.jpg"
+  },
+  "fox-mulder-1995-topps-the-p2": {
+    "source": "fandom",
+    "wiki": "x-files",
+    "article": "Fox Mulder",
+    "file": "Fox.jpg"
+  },
+  "dana-scully-1995-topps-the-p2": {
+    "source": "fandom",
+    "wiki": "x-files",
+    "article": "Dana Scully",
+    "file": "Dana_Scully_S3.jpg"
+  },
+  "walter-skinner-1995-topps-the-8": {
+    "source": "fandom",
+    "wiki": "x-files",
+    "article": "Walter Skinner",
+    "file": "Walter-skinner-xfiles-portrait.png"
+  },
+  "cigarette-smoking-man-1995-topps-the-7": {
+    "source": "fandom",
+    "wiki": "x-files",
+    "article": "Cigarette Smoking Man",
+    "file": "Cigarette-smoking-man-xfiles-portrait.png"
+  },
+  "deep-throat-1995-topps-the-6": {
+    "source": "fandom",
+    "wiki": "x-files",
+    "article": "Deep Throat",
+    "file": "Deep-throat-xfiles-portrait.png"
+  },
+  "buffy-summers-1998-inkworks-buffy-bp1": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Buffy Summers",
+    "file": "C1.jpg"
+  },
+  "willow-rosenberg-1998-inkworks-buffy-bp2": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Willow Rosenberg",
+    "file": "B4_Willow_09.jpg"
+  },
+  "xander-harris-1998-inkworks-buffy-bp2": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Alexander Harris",
+    "file": "Xander_season_4.jpg"
+  },
+  "rupert-giles-1998-inkworks-buffy-bp2": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Rupert Giles",
+    "file": "1rupert_giles.jpg"
+  },
+  "cordelia-chase-1998-inkworks-buffy-bp2": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Cordelia Chase",
+    "file": "AS2_017_Cordelia.jpg"
+  },
+  "willow-rosenberg-1998-inkworks-buffy-8": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Willow Rosenberg",
+    "file": "B4_Willow_09.jpg"
+  },
+  "rupert-giles-1998-inkworks-buffy-8": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Rupert Giles",
+    "file": "1rupert_giles.jpg"
+  },
+  "xander-harris-1998-inkworks-buffy-49": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Alexander Harris",
+    "file": "Xander_season_4.jpg"
+  },
+  "cordelia-chase-1998-inkworks-buffy-37": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Cordelia Chase",
+    "file": "AS2_017_Cordelia.jpg"
+  },
+  "angel-1998-inkworks-buffy-50": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Angel",
+    "file": "A2_Angel_02.jpg"
+  },
+  "spike-1999-inkworks-buffy-74": {
+    "source": "fandom",
+    "wiki": "buffy",
+    "article": "Spike",
+    "file": "Spike_buffy_season_six_3.jpg"
+  },
+  "dale-cooper-1991-star-pics-4": {
+    "source": "fandom",
+    "wiki": "twinpeaks",
+    "article": "Dale Cooper",
+    "file": "Dale_Cooper_(2010s).jpg"
+  },
+  "harry-s-truman-1991-star-pics-9": {
+    "source": "fandom",
+    "wiki": "twinpeaks",
+    "article": "Harry S. Truman",
+    "file": "HarryNew.jpg"
+  },
+  "laura-palmer-1991-star-pics-13": {
+    "source": "fandom",
+    "wiki": "twinpeaks",
+    "article": "Laura Palmer",
+    "file": "Laura_Palmer_(2010s).jpg"
+  },
+  "donna-hayward-1991-star-pics-20": {
+    "source": "fandom",
+    "wiki": "twinpeaks",
+    "article": "Donna Hayward",
+    "file": "Donna_LFB.jpg"
+  },
+  "the-log-lady-1991-star-pics-41": {
+    "source": "fandom",
+    "wiki": "twinpeaks",
+    "article": "Margaret Lanterman",
+    "file": "Margaret_Lanterman_(2010s).jpg"
+  },
+  "audrey-horne-1991-star-pics-47": {
+    "source": "fandom",
+    "wiki": "twinpeaks",
+    "article": "Audrey Horne",
+    "file": "AudreyHorne2014.jpg"
+  },
+  "bob-1991-star-pics-58": {
+    "source": "fandom",
+    "wiki": "twinpeaks",
+    "article": "BOB",
+    "file": "KillerBob.jpg"
+  },
+  "leland-palmer-1991-star-pics-59": {
+    "source": "fandom",
+    "wiki": "twinpeaks",
+    "article": "Leland Palmer",
+    "file": "Leland2017.png"
+  },
+  "jack-shephard-2004-inkworks-lost-lp2": {
+    "source": "fandom",
+    "wiki": "lostpedia",
+    "article": "Jack Shephard",
+    "file": "Jack-jack-shep.jpg"
+  },
+  "kate-austen-2004-inkworks-lost-lp3": {
+    "source": "fandom",
+    "wiki": "lostpedia",
+    "article": "Kate Austen",
+    "file": "Season6Katepromo.jpg"
+  },
+  "charlie-pace-2004-inkworks-lost-lp4": {
+    "source": "fandom",
+    "wiki": "lostpedia",
+    "article": "Charlie Pace",
+    "file": "CharlieS3.jpg"
+  },
+  "james-sawyer-ford-2004-inkworks-lost-lp5": {
+    "source": "fandom",
+    "wiki": "lostpedia",
+    "article": "James \"Sawyer\" Ford",
+    "file": "Ac2JF.jpg"
+  },
+  "john-locke-2004-inkworks-lost-lp6": {
+    "source": "fandom",
+    "wiki": "lostpedia",
+    "article": "John Locke",
+    "file": "Lockeseason5.jpg"
+  },
+  "hugo-hurley-reyes-2004-inkworks-lost-lp7": {
+    "source": "fandom",
+    "wiki": "lostpedia",
+    "article": "Hugo \"Hurley\" Reyes",
+    "file": "315hr.jpg"
+  },
+  "sayid-jarrah-2004-inkworks-lost-lp8": {
+    "source": "fandom",
+    "wiki": "lostpedia",
+    "article": "Sayid Jarrah",
+    "file": "Lost_naveen_andrews.jpg"
+  },
+  "ben-linus-2006-inkworks-lost-41": {
+    "source": "fandom",
+    "wiki": "lostpedia",
+    "article": "Benjamin Linus",
+    "file": "Ben-linus.jpg"
+  },
+  "jack-bauer-2003-comic-images-p1": {
+    "source": "fandom",
+    "wiki": "24",
+    "article": "Jack Bauer",
+    "file": "Jack_Bauer_(Day_9).jpg"
+  },
+  "teri-bauer-2003-comic-images-3": {
+    "source": "fandom",
+    "wiki": "24",
+    "article": "Teri Bauer",
+    "file": "Teri_Bauer_Day_1.jpg"
+  },
+  "kim-bauer-2003-comic-images-4": {
+    "source": "fandom",
+    "wiki": "24",
+    "article": "Kim Bauer",
+    "file": "KimBauerS7.jpg"
+  },
+  "nina-myers-2003-comic-images-5": {
+    "source": "fandom",
+    "wiki": "24",
+    "article": "Nina Myers",
+    "file": "Ninamyers.jpg"
+  },
+  "tony-almeida-2003-comic-images-6": {
+    "source": "fandom",
+    "wiki": "24",
+    "article": "Tony Almeida",
+    "file": "TonyLegacyInfobox.jpg"
+  },
+  "david-palmer-2003-comic-images-13": {
+    "source": "fandom",
+    "wiki": "24",
+    "article": "David Palmer",
+    "file": "PalmerS5.jpg"
+  },
+  "chloe-o-brian-2005-comic-images-9": {
+    "source": "fandom",
+    "wiki": "24",
+    "article": "Chloe O'Brian",
+    "file": "Day_9-_Chloe_O'Brian_(Mary_Lynn_Rajskub).jpg"
+  },
+  "dexter-morgan-2008-breygent-dexter": {
+    "source": "fandom",
+    "wiki": "dexter",
+    "article": "Dexter Morgan",
+    "file": "Season_7_Photo_Promo.jpg"
+  },
+  "rita-bennett-2009-breygent-dexter-3": {
+    "source": "fandom",
+    "wiki": "dexter",
+    "article": "Rita Morgan",
+    "file": "HQ_Rita_Bennett.jpg"
+  },
+  "debra-morgan-2009-breygent-dexter-4": {
+    "source": "fandom",
+    "wiki": "dexter",
+    "article": "Debra Morgan",
+    "file": "Debra_Morgan_Promo_444.jpg"
+  },
+  "maria-laguerta-2009-breygent-dexter-5": {
+    "source": "fandom",
+    "wiki": "dexter",
+    "article": "Maria LaGuerta",
+    "file": "Maria_LaGuerta_222.jpg"
+  },
+  "james-doakes-2009-breygent-dexter-6": {
+    "source": "fandom",
+    "wiki": "dexter",
+    "article": "James Doakes",
+    "file": "S1_Sergeant_James_Doakes_Better_image.png"
+  },
+  "angel-batista-2009-breygent-dexter-7": {
+    "source": "fandom",
+    "wiki": "dexter",
+    "article": "Angel Batista",
+    "file": "Angel_705.jpg"
+  },
+  "harry-morgan-2009-breygent-dexter-8": {
+    "source": "fandom",
+    "wiki": "dexter",
+    "article": "Harry Morgan",
+    "file": "HarryFace.jpg"
+  },
+  "christopher-moltisanti-2005-inkworks-the-s1-1": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Christopher Moltisanti",
+    "file": "CMoltisanti.webp"
+  },
+  "christopher-moltisanti-2005-inkworks-the-5": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Christopher Moltisanti",
+    "file": "CMoltisanti.webp"
+  },
+  "paulie-gualtieri-2005-inkworks-the-s1-1": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Paulie Gualtieri",
+    "file": "Paulie\"Walnuts\"Gualtieri.png"
+  },
+  "paulie-gualtieri-2005-inkworks-the-9": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Paulie Gualtieri",
+    "file": "Paulie\"Walnuts\"Gualtieri.png"
+  },
+  "silvio-dante-2005-inkworks-the-s1-1": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Silvio Dante",
+    "file": "Silviodante.png"
+  },
+  "silvio-dante-2005-inkworks-the-8": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Silvio Dante",
+    "file": "Silviodante.png"
+  },
+  "big-pussy-bonpensiero-2005-inkworks-the-s1-1": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Salvatore Bonpensiero",
+    "file": "Salvatore_Bonpensiero.jpg"
+  },
+  "big-pussy-bonpensiero-2005-inkworks-the-10": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Salvatore Bonpensiero",
+    "file": "Salvatore_Bonpensiero.jpg"
+  },
+  "carmela-soprano-2005-inkworks-the-s1-2": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Carmela Soprano",
+    "file": "CarmelaSoprano.png"
+  },
+  "dr-jennifer-melfi-2005-inkworks-the-3": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Jennifer Melfi",
+    "file": "JenniferMelfi.jpg"
+  },
+  "corrado-junior-soprano-2005-inkworks-the-7": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Junior Soprano",
+    "file": "Junior_Soprano_Main.png"
+  },
+  "meadow-soprano-2005-inkworks-the-11": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Meadow Soprano",
+    "file": "Meadow_Soprano_Profile.png"
+  },
+  "a-j-soprano-2005-inkworks-the-12": {
+    "source": "fandom",
+    "wiki": "sopranos",
+    "article": "Anthony Soprano, Jr.",
+    "file": "AJ_soprano-publicitystill.png"
+  },
+  "skyler-white-2014-cryptozoic-breaking-2": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Skyler White",
+    "file": "Skyler_S5b.jpg"
+  },
+  "walter-white-jr-2014-cryptozoic-breaking-3": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Walter White Jr.",
+    "file": "WaltJrS5.jpg"
+  },
+  "hank-schrader-2014-cryptozoic-breaking-5": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Hank Schrader",
+    "file": "Hank_S5b.jpg"
+  },
+  "marie-schrader-2014-cryptozoic-breaking-6": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Marie Schrader",
+    "file": "Marie_S5b.jpg"
+  },
+  "tuco-salamanca-2014-cryptozoic-breaking-23": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Tuco Salamanca",
+    "file": "Cast_bb_800x600_tuco-salamanca.jpg"
+  },
+  "jane-margolis-2014-cryptozoic-breaking-30": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Jane Margolis",
+    "file": "Cast_bb_800x600_jane-margolis.jpg"
+  },
+  "lydia-rodarte-quayle-2014-cryptozoic-breaking-95": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Lydia Rodarte-Quayle",
+    "file": "Lydia_S5b.jpg"
+  },
+  "todd-alquist-2014-cryptozoic-breaking-102": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Todd Alquist",
+    "file": "Todd_S5b.jpg"
+  },
+  "chuck-mcgill-2016-amc-better-bcs3": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Chuck McGill",
+    "file": "BCS_S3_ChuckMcGill.jpg"
+  },
+  "kim-wexler-2016-amc-better-bcs4": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Kim Wexler",
+    "file": "BCS_S6_Portrait_Kim.jpg"
+  },
+  "howard-hamlin-2016-amc-better-bcs5": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Howard Hamlin",
+    "file": "BCS_S6_Portrait_Howard.jpg"
+  },
+  "nacho-varga-2016-amc-better-bcs6": {
+    "source": "fandom",
+    "wiki": "breakingbad",
+    "article": "Nacho Varga",
+    "file": "Nacho_S6_infobox.jpg"
+  },
+  "eleven-2017-loot-crate-1": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Eleven",
+    "file": "Eleven_-_Sorcerer.png"
+  },
+  "eleven-2017-loot-crate": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Eleven",
+    "file": "Eleven_-_Sorcerer.png"
+  },
+  "eleven-2018-topps-stranger-11a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Eleven",
+    "file": "Eleven_-_Sorcerer.png"
+  },
+  "lucas-sinclair-2017-loot-crate-1": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Lucas Sinclair",
+    "file": "Lucas_Sinclair_Finale.png"
+  },
+  "lucas-sinclair-2017-loot-crate": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Lucas Sinclair",
+    "file": "Lucas_Sinclair_Finale.png"
+  },
+  "lucas-sinclair-2018-topps-stranger-4a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Lucas Sinclair",
+    "file": "Lucas_Sinclair_Finale.png"
+  },
+  "dustin-henderson-2017-loot-crate-1": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Dustin Henderson",
+    "file": "Dustin_Henderson_1989.png"
+  },
+  "dustin-henderson-2017-loot-crate": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Dustin Henderson",
+    "file": "Dustin_Henderson_1989.png"
+  },
+  "dustin-henderson-2018-topps-stranger-3a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Dustin Henderson",
+    "file": "Dustin_Henderson_1989.png"
+  },
+  "mike-wheeler-2017-loot-crate-1": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Mike Wheeler",
+    "file": "Mike_Wheeler_Finale.png"
+  },
+  "mike-wheeler-2018-topps-stranger-2a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Mike Wheeler",
+    "file": "Mike_Wheeler_Finale.png"
+  },
+  "jim-hopper-2017-loot-crate": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Jim Hopper",
+    "file": "Jim_Hopper_Finale.png"
+  },
+  "jim-hopper-2018-topps-stranger-6a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Jim Hopper",
+    "file": "Jim_Hopper_Finale.png"
+  },
+  "max-mayfield-2017-loot-crate": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Max Mayfield",
+    "file": "1989.png"
+  },
+  "max-mayfield-2018-topps-stranger-15a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Max Mayfield",
+    "file": "1989.png"
+  },
+  "will-byers-2018-topps-stranger-1a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Will Byers",
+    "file": "Will's_graduation_-_The_Rightside_Up.jpeg"
+  },
+  "joyce-byers-2018-topps-stranger-5a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Joyce Byers",
+    "file": "Joyce_Byers_1989.png"
+  },
+  "nancy-wheeler-2018-topps-stranger-10a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Nancy Wheeler",
+    "file": "Nancy_Wheeler_Finale.png"
+  },
+  "steve-harrington-2018-topps-stranger-9a": {
+    "source": "fandom",
+    "wiki": "strangerthings",
+    "article": "Steve Harrington",
+    "file": "Steve_Harrington_1989.png"
+  },
+  "seong-gi-hun-2022-funko-games": {
+    "source": "fandom",
+    "wiki": "squid-game",
+    "article": "Seong Gi-hun",
+    "file": "Seong_Gi-hun_Season_2_Photobooth_MP.png"
+  },
+  "kang-sae-byeok-2022-funko-games": {
+    "source": "fandom",
+    "wiki": "squid-game",
+    "article": "Kang Sae-byeok",
+    "file": "Sae-byeok_player_MP.png"
+  },
+  "oh-il-nam-2022-funko-games": {
+    "source": "fandom",
+    "wiki": "squid-game",
+    "article": "Oh Il-nam",
+    "file": "Oh-ll-nam_2020.png"
+  },
+  "the-front-man-2022-funko-games": {
+    "source": "fandom",
+    "wiki": "squid-game",
+    "article": "Hwang In-ho",
+    "file": "Hwang_In-ho_2025_MP.png"
+  },
+  "hwang-jun-ho-2022-funko-games": {
+    "source": "fandom",
+    "wiki": "squid-game",
+    "article": "Hwang Jun-ho",
+    "file": "HwanJun-ho2025.png"
+  },
+  "enid-sinclair-2023-panini-wednesday": {
+    "source": "fandom",
+    "wiki": "addamsfamily",
+    "article": "Enid Sinclair",
+    "file": "Enid_Sinclair_(2022)_001.jpg"
+  },
+  "enid-sinclair-2023-panini-wednesday-2": {
+    "source": "fandom",
+    "wiki": "addamsfamily",
+    "article": "Enid Sinclair",
+    "file": "Enid_Sinclair_(2022)_001.jpg"
+  },
+  "bianca-barclay-2024-cardsmiths-wednesday": {
+    "source": "fandom",
+    "wiki": "addamsfamily",
+    "article": "Bianca Barclay",
+    "file": "Bianca_Barclay_(2022)_001.jpg"
+  },
+  "tyler-galpin-2024-cardsmiths-wednesday": {
+    "source": "fandom",
+    "wiki": "addamsfamily",
+    "article": "Tyler Galpin",
+    "file": "Tyler_Galpin_(2022)_001.jpg"
+  },
+  "thomas-shelby-2021-steamforged-games": {
+    "source": "fandom",
+    "wiki": "peaky-blinders",
+    "article": "Thomas Shelby",
+    "file": "Thomas_The_Immortal_Man_.jpg"
+  },
+  "arthur-shelby-2021-steamforged-games": {
+    "source": "fandom",
+    "wiki": "peaky-blinders",
+    "article": "Arthur Shelby",
+    "file": "Arthur-shelby-peaky2-.jpg"
+  },
+  "ada-thorne-2021-steamforged-games": {
+    "source": "fandom",
+    "wiki": "peaky-blinders",
+    "article": "Ada Thorne",
+    "file": "MV5BYjdlYTZlYzMtNzlkYS00NGUyLWE1MDAtY2NjODQ0YTAxOTdjXkEyXkFqcGc@._V1_.jpg"
+  },
+  "ted-lasso-2014-topps-nbcsn": {
+    "source": "fandom",
+    "wiki": "ted-lasso",
+    "article": "Ted Lasso",
+    "file": "TL.jpg"
+  },
+  "homelander-2023-upper-deck-boy-032": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Homelander",
+    "file": "The_Homelander_S5.png"
+  },
+  "homelander-2025-upper-deck-c-2": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Homelander",
+    "file": "The_Homelander_S5.png"
+  },
+  "billy-butcher-2023-upper-deck": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Billy Butcher",
+    "file": "Billy_Butcher_S5.png"
+  },
+  "billy-butcher-2025-upper-deck-c-3": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Billy Butcher",
+    "file": "Billy_Butcher_S5.png"
+  },
+  "hughie-campbell-2023-upper-deck": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Hughie Campbell",
+    "file": "Hughie_Campbell_S5.png"
+  },
+  "hughie-campbell-2025-upper-deck-c-1": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Hughie Campbell",
+    "file": "Hughie_Campbell_S5.png"
+  },
+  "starlight-2023-upper-deck": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Starlight",
+    "file": "Starlight_S5.png"
+  },
+  "starlight-2025-upper-deck-c-4": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Starlight",
+    "file": "Starlight_S5.png"
+  },
+  "queen-maeve-2023-upper-deck-boy-049": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Queen Maeve",
+    "file": "Queen-Maeve-S3.png"
+  },
+  "queen-maeve-2025-upper-deck-1": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Queen Maeve",
+    "file": "Queen-Maeve-S3.png"
+  },
+  "frenchie-2023-upper-deck": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Frenchie",
+    "file": "Frenchie_S5.png"
+  },
+  "frenchie-2025-upper-deck-c-11": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Frenchie",
+    "file": "Frenchie_S5.png"
+  },
+  "a-train-2025-upper-deck-c-5": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "A-Train",
+    "file": "A-Train_S5.png"
+  },
+  "the-deep-2025-upper-deck-c-7": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "The Deep",
+    "file": "The_Deep_S5.png"
+  },
+  "black-noir-2025-upper-deck-c-12": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Black Noir",
+    "file": "Black-Noire-S3.png"
+  },
+  "kimiko-2025-upper-deck-c-10": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Kimiko Miyashiro",
+    "file": "Kimiko_S5.png"
+  },
+  "mother-s-milk-2025-upper-deck-c-8": {
+    "source": "fandom",
+    "wiki": "the-boys",
+    "article": "Mother's Milk",
+    "file": "Mother's_Milk_S5.png"
+  },
+  "sheldon-cooper-2012-cryptozoic-the-2": {
+    "source": "fandom",
+    "wiki": "bigbangtheory",
+    "article": "Sheldon Cooper",
+    "file": "Memoir_05.jpg"
+  },
+  "leonard-hofstadter-2012-cryptozoic-the-2": {
+    "source": "fandom",
+    "wiki": "bigbangtheory",
+    "article": "Leonard Hofstadter",
+    "file": "Verb32.jpg"
+  },
+  "penny-2012-cryptozoic-the-3": {
+    "source": "fandom",
+    "wiki": "bigbangtheory",
+    "article": "Penny",
+    "file": "Penny_Hofstadter.webp"
+  },
+  "howard-wolowitz-2012-cryptozoic-the-4": {
+    "source": "fandom",
+    "wiki": "bigbangtheory",
+    "article": "Howard Wolowitz",
+    "file": "Vill51.jpg"
+  },
+  "rajesh-koothrappali-2012-cryptozoic-the-4": {
+    "source": "fandom",
+    "wiki": "bigbangtheory",
+    "article": "Rajesh Koothrappali",
+    "file": "Raj_looks_on.jpg"
+  },
+  "bernadette-rostenkowski-2013-cryptozoic-the-62": {
+    "source": "fandom",
+    "wiki": "bigbangtheory",
+    "article": "Bernadette Rostenkowski-Wolowitz",
+    "file": "TMC-4.jpg"
+  },
+  "amy-farrah-fowler-2013-cryptozoic-the-49": {
+    "source": "fandom",
+    "wiki": "bigbangtheory",
+    "article": "Amy Farrah Fowler",
+    "file": "Aged_Amy.jpg"
+  },
+  "sam-winchester-2006-inkworks-supernatural-sn-sd2006": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "Sam Winchester",
+    "file": "Halt_&_Catch_Fire_10.jpg"
+  },
+  "dean-winchester-2006-inkworks-supernatural-sn-sd2006": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "Dean Winchester",
+    "file": "Gimme_Shelter_12.jpg"
+  },
+  "john-winchester-2006-inkworks-supernatural-27": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "John Winchester",
+    "file": "Lebanon_06.jpg"
+  },
+  "mary-winchester-2006-inkworks-supernatural-26": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "Mary Winchester",
+    "file": "Game_Night_12.jpg"
+  },
+  "bobby-singer-2007-inkworks-supernatural-61": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "Bobby Singer",
+    "file": "Best--supernatural---0.jpg"
+  },
+  "bobby-singer-2007-inkworks-supernatural-h-5": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "Bobby Singer",
+    "file": "Best--supernatural---0.jpg"
+  },
+  "ellen-harvelle-2007-inkworks-supernatural-15": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "Ellen Harvelle",
+    "file": "EllenSeason6-Ep17.jpg"
+  },
+  "jo-harvelle-2007-inkworks-supernatural-16": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "Jo Harvelle",
+    "file": "Jogun.jpg"
+  },
+  "castiel-2016-cryptozoic-supernatural-3": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "Castiel",
+    "file": "Gimme_Shelter_01.jpg"
+  },
+  "crowley-2016-cryptozoic-supernatural-33": {
+    "source": "fandom",
+    "wiki": "supernatural",
+    "article": "Crowley",
+    "file": "MS12x23.png"
   }
 }

@@ -47,10 +47,6 @@
       {
         "file": "pikachu-marketing-standard-copy.jpg",
         "caption": "The standard CoroCoro copy, given away with the November issue on 15 October 1996. PSA 7."
-      },
-      {
-        "file": "pikachu-marketing-compare.jpg",
-        "caption": "Two standard copies side by side, from an Elite Fourum comparison thread. Both carry the Ken Sugimori credit."
       }
     ],
     "released": "1996-09-10",
@@ -5987,14 +5983,20 @@
     "id": "peach-1989-carddass",
     "character": "Princess Peach",
     "year": 1985,
-    "setInfo": "Amada Super Mario Bros. round menko (Japan, unnumbered), Mario with Princess Peach, © 1985 Nintendo",
+    "setInfo": "Amada / Nintendo Super Mario Bros. menko, rectangular (Japan, 1985), unnumbered: Bowser holding Peach, © 1985 Nintendo Co., Ltd. printed on the front",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "peach-1989-carddass-audit.jpg",
-    "note": "The menko are unnumbered: each carries its own long serial rather than a checklist number. Peach is on at least two designs, Mario with Peach and Mario facing Bowser with Peach beside them, and a larger winner menko shows Bowser holding her, so which one stands as her first card is a choice.",
+    "image": "peach-1989-carddass-rect.jpg",
+    "note": "Peach is also on two of Amada's round 1985 menko, one where she stands at Mario's shoulder and one with Mario facing Bowser. Round discs don't count as cards here, so this rectangular menko, with Bowser carrying her at the castle wall, is her first. Menko are unnumbered.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "peach-1989-topps-scratch-off"
+    "ordinaryInstead": "peach-1989-topps-scratch-off",
+    "extraImages": [
+      {
+        "file": "peach-1989-carddass-audit.jpg",
+        "caption": "Amada's round 1985 menko of Peach at Mario's shoulder. Round discs don't count as cards on this site."
+      }
+    ]
   },
   {
     "mediaRank": null,
@@ -39023,11 +39025,12 @@
     "categories": [
       "rookies"
     ],
-    "note": "In this episode Homer sits at Moe's with Moe and Barney, and #128 is that bar scene, though whether Barney is in frame is not confirmed. Stickers #009 and #010 (Moe's, from ‘Some Enchanted Evening’) show Moe; Barney only speaks in that episode.",
+    "note": "Barney sits at Moe's bar beside Homer, one of five figures in the scene, so this is a cameo. SkyBox's 1993 card #S38 is the first with him alone.",
     "sticker": true,
     "cameo": true,
     "cardInstead": "barney-gumble-1993-skybox-the-s38",
-    "starringInstead": "barney-gumble-1993-skybox-the-s38"
+    "starringInstead": "barney-gumble-1993-skybox-the-s38",
+    "noteKind": "info"
   },
   {
     "id": "barney-gumble-1993-skybox-the-s38",
@@ -39045,7 +39048,7 @@
       "cards-only",
       "starring-only"
     ],
-    "note": "First card that is not a sticker. The same set's wiggle insert W5 'Barney Belch' also shows him. This is his main pick if the 1991 sticker doesn't show him."
+    "note": "Shown when stickers or cameos are hidden: the first card with Barney alone. The same set's wiggle insert W5 'Barney Belch' also shows him."
   },
   {
     "id": "chief-wiggum-1993-skybox-the-s6",
@@ -40271,5 +40274,2722 @@
       "rookies"
     ],
     "note": "She is centre frame with General Madine. #60 'The Allies Meet' shows the briefing room from too far away to pick her out; #61-62 do not show her. #64 is her name card. Topps ROTJ album stickers 106-107 also show her; their release relative to the cards is unknown, and the card is taken."
+  },
+  {
+    "id": "ross-geller-2025-kakawow-phantom-pfr-b-01",
+    "franchise": "Friends",
+    "character": "Ross Geller",
+    "year": 2025,
+    "setInfo": "Kakawow Phantom Friends #PFR-B-01 'Ross & Joey' (Hong Kong and Asian markets, 26 November 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-01 is the lowest-numbered base card with Ross Geller on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture him.",
+    "noteKind": "open"
+  },
+  {
+    "id": "joey-tribbiani-2025-kakawow-phantom-pfr-b-01",
+    "franchise": "Friends",
+    "character": "Joey Tribbiani",
+    "year": 2025,
+    "setInfo": "Kakawow Phantom Friends #PFR-B-01 'Ross & Joey' (Hong Kong and Asian markets, 26 November 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-01 is the lowest-numbered base card with Joey Tribbiani on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture him.",
+    "noteKind": "open"
+  },
+  {
+    "id": "rachel-green-2025-kakawow-phantom-pfr-b-02",
+    "franchise": "Friends",
+    "character": "Rachel Green",
+    "year": 2025,
+    "setInfo": "Kakawow Phantom Friends #PFR-B-02 'Rachel & Monica & Phoebe' (Hong Kong and Asian markets, 26 November 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-02 is the lowest-numbered base card with Rachel Green on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture her.",
+    "noteKind": "open"
+  },
+  {
+    "id": "monica-geller-2025-kakawow-phantom-pfr-b-02",
+    "franchise": "Friends",
+    "character": "Monica Geller",
+    "year": 2025,
+    "setInfo": "Kakawow Phantom Friends #PFR-B-02 'Rachel & Monica & Phoebe' (Hong Kong and Asian markets, 26 November 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-02 is the lowest-numbered base card with Monica Geller on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture her.",
+    "noteKind": "open"
+  },
+  {
+    "id": "phoebe-buffay-2025-kakawow-phantom-pfr-b-02",
+    "franchise": "Friends",
+    "character": "Phoebe Buffay",
+    "year": 2025,
+    "setInfo": "Kakawow Phantom Friends #PFR-B-02 'Rachel & Monica & Phoebe' (Hong Kong and Asian markets, 26 November 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-02 is the lowest-numbered base card with Phoebe Buffay on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture her.",
+    "noteKind": "open"
+  },
+  {
+    "id": "chandler-bing-2025-kakawow-phantom-pfr-b-03",
+    "franchise": "Friends",
+    "character": "Chandler Bing",
+    "year": 2025,
+    "setInfo": "Kakawow Phantom Friends #PFR-B-03 'Rachel & Chandler & Monica' (Hong Kong and Asian markets, 26 November 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-03 is the lowest-numbered base card with Chandler Bing on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture him.",
+    "noteKind": "open"
+  },
+  {
+    "id": "jerry-seinfeld-2011-topps-american-162",
+    "franchise": "Seinfeld",
+    "character": "Jerry Seinfeld",
+    "year": 2011,
+    "setInfo": "Topps American Pie #162 'Seinfeld Premieres' (USA, 14 December 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Seinfeld has never had its own trading card set. This card in Topps' 200-card pop culture set marks the 1989 premiere and shows Jerry, George, Elaine and Kramer together, so it is a cameo; no later card with Jerry as the subject has been found apart from licensed Aquarius playing cards, which are undated.",
+    "cameo": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "george-costanza-2011-topps-american-162",
+    "franchise": "Seinfeld",
+    "character": "George Costanza",
+    "year": 2011,
+    "setInfo": "Topps American Pie #162 'Seinfeld Premieres' (USA, 14 December 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Seinfeld has never had its own trading card set. This card in Topps' 200-card pop culture set marks the 1989 premiere and shows Jerry, George, Elaine and Kramer together, so it is a cameo; no later card with George as the subject has been found apart from licensed Aquarius playing cards, which are undated.",
+    "cameo": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "elaine-benes-2011-topps-american-162",
+    "franchise": "Seinfeld",
+    "character": "Elaine Benes",
+    "year": 2011,
+    "setInfo": "Topps American Pie #162 'Seinfeld Premieres' (USA, 14 December 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Seinfeld has never had its own trading card set. This card in Topps' 200-card pop culture set marks the 1989 premiere and shows Jerry, George, Elaine and Kramer together, so it is a cameo; no later card with Elaine as the subject has been found apart from licensed Aquarius playing cards, which are undated.",
+    "cameo": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "cosmo-kramer-2011-topps-american-162",
+    "franchise": "Seinfeld",
+    "character": "Cosmo Kramer",
+    "year": 2011,
+    "setInfo": "Topps American Pie #162 'Seinfeld Premieres' (USA, 14 December 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Seinfeld has never had its own trading card set. This card in Topps' 200-card pop culture set marks the 1989 premiere and shows Jerry, George, Elaine and Kramer together, so it is a cameo; no later card with Kramer as the subject has been found apart from licensed Aquarius playing cards, which are undated.",
+    "cameo": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "fox-mulder-1995-topps-the-p2",
+    "franchise": "The X-Files",
+    "character": "Fox Mulder",
+    "year": 1995,
+    "setInfo": "Topps The X-Files Season One promo #P2, Mulder and Scully with a blue light, WonderCon (USA, 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps handed out promo P2 at WonderCon 1995, ahead of the 72-card Season One set, and it shows Mulder and Scully together. Promo P1 went to trade shows and advertised the Topps X-Files comic; what it shows and when it came out were not found, so it could be earlier. If the promos are set aside, his first set card is Season One #4 'Mulder, Fox'.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dana-scully-1995-topps-the-p2",
+    "franchise": "The X-Files",
+    "character": "Dana Scully",
+    "year": 1995,
+    "setInfo": "Topps The X-Files Season One promo #P2, Mulder and Scully with a blue light, WonderCon (USA, 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps handed out promo P2 at WonderCon 1995, ahead of the 72-card Season One set, and it shows Scully beside Mulder. Promo P1, a trade-show card advertising the Topps X-Files comic, is undated and its picture is not known. Her first set card is Season One #5 'Scully, Dana Katherine'.",
+    "noteKind": "open"
+  },
+  {
+    "id": "walter-skinner-1995-topps-the-8",
+    "franchise": "The X-Files",
+    "character": "Walter Skinner",
+    "year": 1995,
+    "setInfo": "Topps The X-Files Season One #8 'Skinner, Walter S.' (USA, 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Season One was Topps' first X-Files set, and #8 is Skinner's profile card. Cards #1 to #3 are the title and two introduction cards, and it is not known whether he appears on them. No X-Files card earlier than Topps' 1995 cards is known.",
+    "noteKind": "open"
+  },
+  {
+    "id": "cigarette-smoking-man-1995-topps-the-7",
+    "franchise": "The X-Files",
+    "character": "Cigarette Smoking Man",
+    "year": 1995,
+    "setInfo": "Topps The X-Files Season One #7 'The Cigarette Smoking Man' (USA, 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Season One was Topps' first X-Files set, and #7 is his profile card. It is not known whether he appears on cards #1 to #3 (the title and introductions) or on the 1995 promo cards drawn from the comic.",
+    "noteKind": "open"
+  },
+  {
+    "id": "deep-throat-1995-topps-the-6",
+    "franchise": "The X-Files",
+    "character": "Deep Throat",
+    "year": 1995,
+    "setInfo": "Topps The X-Files Season One #6 'Deep Throat' (USA, 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Season One was Topps' first X-Files set, and #6 is Deep Throat's profile card, ahead of episode card #11 named after him. It is not known whether he appears on cards #1 to #3.",
+    "noteKind": "open"
+  },
+  {
+    "id": "buffy-summers-1998-inkworks-buffy-bp1",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Buffy Summers",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One promo #BP1, Buffy alone (USA, summer 1998, issued with Non-Sport Update magazine)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "buffy-summers-1998-inkworks-buffy-bp1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Inkworks sent this Buffy portrait out with Non-Sport Update to announce the Season One set due in September 1998. The San Diego Comic-Con promo BP2 (August 1998) and video-store promo MS1 also show her, in a group, and the exact issue month of the magazine card was not confirmed. No Buffy card from the 1992 film or from before 1998 was found.",
+    "noteKind": "open"
+  },
+  {
+    "id": "willow-rosenberg-1998-inkworks-buffy-bp2",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Willow Rosenberg",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One promo #BP2, cast group shot (USA, August 1998, San Diego Comic-Con)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "BP2 was handed out at San Diego Comic-Con (13 to 17 August 1998) and shows Xander, Giles, Buffy, Cordelia and Willow together, a month before the Season One set came out in September 1998. Promo MS1 for video stores uses the same group photo and its exact release date was not found, so it may be the true first. It is a group shot, so it is tagged a cameo.",
+    "cameo": true,
+    "starringInstead": "willow-rosenberg-1998-inkworks-buffy-8",
+    "noteKind": "open"
+  },
+  {
+    "id": "xander-harris-1998-inkworks-buffy-bp2",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Xander Harris",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One promo #BP2, cast group shot (USA, August 1998, San Diego Comic-Con)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "xander-harris-1998-inkworks-buffy-bp2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "BP2 was handed out at San Diego Comic-Con (13 to 17 August 1998) and shows Xander, Giles, Buffy, Cordelia and Willow together, a month before the Season One set came out in September 1998. Promo MS1 for video stores uses the same group photo and its exact release date was not found, so it may be the true first. It is a group shot, so it is tagged a cameo.",
+    "cameo": true,
+    "starringInstead": "xander-harris-1998-inkworks-buffy-49",
+    "noteKind": "open"
+  },
+  {
+    "id": "rupert-giles-1998-inkworks-buffy-bp2",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Rupert Giles",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One promo #BP2, cast group shot (USA, August 1998, San Diego Comic-Con)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "rupert-giles-1998-inkworks-buffy-bp2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "BP2 was handed out at San Diego Comic-Con (13 to 17 August 1998) and shows Xander, Giles, Buffy, Cordelia and Willow together, a month before the Season One set came out in September 1998. Promo MS1 for video stores uses the same group photo and its exact release date was not found, so it may be the true first. It is a group shot, so it is tagged a cameo.",
+    "cameo": true,
+    "starringInstead": "rupert-giles-1998-inkworks-buffy-8",
+    "noteKind": "open"
+  },
+  {
+    "id": "cordelia-chase-1998-inkworks-buffy-bp2",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Cordelia Chase",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One promo #BP2, cast group shot (USA, August 1998, San Diego Comic-Con)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cordelia-chase-1998-inkworks-buffy-bp2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "BP2 was handed out at San Diego Comic-Con (13 to 17 August 1998) and shows Xander, Giles, Buffy, Cordelia and Willow together, a month before the Season One set came out in September 1998. Promo MS1 for video stores uses the same group photo and its exact release date was not found, so it may be the true first. It is a group shot, so it is tagged a cameo.",
+    "cameo": true,
+    "starringInstead": "cordelia-chase-1998-inkworks-buffy-37",
+    "noteKind": "open"
+  },
+  {
+    "id": "willow-rosenberg-1998-inkworks-buffy-8",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Willow Rosenberg",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One #8 'The Prophecy' (USA, September 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Willow and Giles share this scene card from 'The Harvest'. It is the earliest Season One card known to feature her, but cards #2 to #7 may show her too. Her cast card is #48.",
+    "noteKind": "open"
+  },
+  {
+    "id": "rupert-giles-1998-inkworks-buffy-8",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Rupert Giles",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One #8 'The Prophecy' (USA, September 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Giles leans over Willow on this scene card from 'The Harvest'. It is the earliest Season One card known to feature him, but cards #2 to #7 may show him too. His cast card is #47.",
+    "noteKind": "open"
+  },
+  {
+    "id": "xander-harris-1998-inkworks-buffy-49",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Xander Harris",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One #49 'Xander Harris (Nicholas Brendon)' (USA, September 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His cast card is the first card known to be about Xander alone. Earlier scene cards in the set may also show him.",
+    "noteKind": "open"
+  },
+  {
+    "id": "cordelia-chase-1998-inkworks-buffy-37",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Cordelia Chase",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One #37 'Queen Cordelia' (USA, September 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Cordelia is crowned May Queen on this card from 'Out of Mind, Out of Sight'. It is the earliest Season One card known to be about her, though some earlier scene cards may show her. Her cast card is #51.",
+    "noteKind": "open"
+  },
+  {
+    "id": "angel-1998-inkworks-buffy-50",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Angel",
+    "year": 1998,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season One #50 'Angel (David Boreanaz)' (USA, September 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Angel is not on the 1998 promos BP1, BP2 or MS1, so his first card is in the September 1998 Season One set. #50 is his cast card; scene cards #4 'Who Are You?' and #22 to #26 from the episode 'Angel' probably show him and would win if confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "spike-1999-inkworks-buffy-74",
+    "franchise": "Buffy the Vampire Slayer",
+    "character": "Spike",
+    "year": 1999,
+    "setInfo": "Inkworks Buffy the Vampire Slayer Season Two #74 'Spike' (USA, early 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Spike first appeared in Season Two, so the 1998 Season One set does not include him. #74 is his Immortals and Beasts card; scene card #8 'New in Town', from his first episode 'School Hard', may show him and would take over if so. The Season One box loader BL1 and the Season Two promos from late 1998 could also show him.",
+    "noteKind": "open"
+  },
+  {
+    "id": "dale-cooper-1991-star-pics-4",
+    "franchise": "Twin Peaks",
+    "character": "Dale Cooper",
+    "year": 1991,
+    "setInfo": "Star Pics Twin Peaks #4 'Agent Cooper' (USA, April 1991, 76 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "dale-cooper-1991-star-pics-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Star Pics' Twin Peaks set came out in April 1991, licensed by David Lynch and Mark Frost, and no earlier licensed Twin Peaks card was found. He is the first character card in the set, after the title, checklist and a bird. He also appears on #6, talking into his tape recorder in the car.",
+    "noteKind": "info"
+  },
+  {
+    "id": "harry-s-truman-1991-star-pics-9",
+    "franchise": "Twin Peaks",
+    "character": "Harry S. Truman",
+    "year": 1991,
+    "setInfo": "Star Pics Twin Peaks #9 'Sheriff Truman' (USA, April 1991, 76 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "harry-s-truman-1991-star-pics-9.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Star Pics' Twin Peaks set came out in April 1991, licensed by David Lynch and Mark Frost, and no earlier licensed Twin Peaks card was found. Card #8 shows only the sheriff's station building, so #9 is his first. The back gives his full name, Harry S. Truman.",
+    "noteKind": "info"
+  },
+  {
+    "id": "laura-palmer-1991-star-pics-13",
+    "franchise": "Twin Peaks",
+    "character": "Laura Palmer",
+    "year": 1991,
+    "setInfo": "Star Pics Twin Peaks #13 'Corpse' (USA, April 1991, 76 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "laura-palmer-1991-star-pics-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Star Pics' Twin Peaks set came out in April 1991, licensed by David Lynch and Mark Frost, and no earlier licensed Twin Peaks card was found. #13 shows Laura wrapped in plastic, her face visible, the scene from the pilot; her portrait card is #14. A 1991 National Sports Collectors Convention promo sheet reprinted #14, but that came out in July, after the set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "donna-hayward-1991-star-pics-20",
+    "franchise": "Twin Peaks",
+    "character": "Donna Hayward",
+    "year": 1991,
+    "setInfo": "Star Pics Twin Peaks #20 'Donna Hayward' (USA, April 1991, 76 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "donna-hayward-1991-star-pics-20.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Star Pics' Twin Peaks set came out in April 1991, licensed by David Lynch and Mark Frost, and no earlier licensed Twin Peaks card was found. Her portrait card; no lower-numbered card in the set shows her.",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-log-lady-1991-star-pics-41",
+    "franchise": "Twin Peaks",
+    "character": "The Log Lady",
+    "year": 1991,
+    "setInfo": "Star Pics Twin Peaks #41 'One day my Log will have something to say...' (USA, April 1991, 76 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "the-log-lady-1991-star-pics-41.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Star Pics' Twin Peaks set came out in April 1991, licensed by David Lynch and Mark Frost, and no earlier licensed Twin Peaks card was found. #41 is her famous line, with the Log Lady standing with her log between Cooper and Truman at the diner. Her own portrait card is #42 'The Log Lady'.",
+    "noteKind": "info"
+  },
+  {
+    "id": "audrey-horne-1991-star-pics-47",
+    "franchise": "Twin Peaks",
+    "character": "Audrey Horne",
+    "year": 1991,
+    "setInfo": "Star Pics Twin Peaks #47 'Audrey Horne' (USA, April 1991, 76 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "audrey-horne-1991-star-pics-47.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Star Pics' Twin Peaks set came out in April 1991, licensed by David Lynch and Mark Frost, and no earlier licensed Twin Peaks card was found. Her portrait card. #45 One-Eyed Jack's shows only the club's sign.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bob-1991-star-pics-58",
+    "franchise": "Twin Peaks",
+    "character": "BOB",
+    "year": 1991,
+    "setInfo": "Star Pics Twin Peaks #58 'Killer BOB' (USA, April 1991, 76 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "bob-1991-star-pics-58.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Star Pics' Twin Peaks set came out in April 1991, licensed by David Lynch and Mark Frost, and no earlier licensed Twin Peaks card was found. #56 'He is BOB...' shows the One-Armed Man, not BOB, so #58 is BOB's first. The back lists his alias as Leland Palmer.",
+    "noteKind": "info"
+  },
+  {
+    "id": "leland-palmer-1991-star-pics-59",
+    "franchise": "Twin Peaks",
+    "character": "Leland Palmer",
+    "year": 1991,
+    "setInfo": "Star Pics Twin Peaks #59 'Leland Palmer' (USA, April 1991, 76 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "leland-palmer-1991-star-pics-59.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Star Pics' Twin Peaks set came out in April 1991, licensed by David Lynch and Mark Frost, and no earlier licensed Twin Peaks card was found. His portrait card. BOB's card #58 names Leland on the back but shows only BOB, so it does not count for Leland.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jack-shephard-2004-inkworks-lost-lp2",
+    "franchise": "Lost",
+    "character": "Jack Shephard",
+    "year": 2004,
+    "setInfo": "Inkworks Lost Preview Set #LP2 'Jack' (USA, 2004, 15 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the Preview Set, numbered LP2. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "kate-austen-2004-inkworks-lost-lp3",
+    "franchise": "Lost",
+    "character": "Kate Austen",
+    "year": 2004,
+    "setInfo": "Inkworks Lost Preview Set #LP3 'Kate' (USA, 2004, 15 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her own card in the Preview Set, numbered LP3. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "charlie-pace-2004-inkworks-lost-lp4",
+    "franchise": "Lost",
+    "character": "Charlie Pace",
+    "year": 2004,
+    "setInfo": "Inkworks Lost Preview Set #LP4 'Charlie' (USA, 2004, 15 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the Preview Set, numbered LP4. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "james-sawyer-ford-2004-inkworks-lost-lp5",
+    "franchise": "Lost",
+    "character": "James \"Sawyer\" Ford",
+    "year": 2004,
+    "setInfo": "Inkworks Lost Preview Set #LP5 'Sawyer' (USA, 2004, 15 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the Preview Set, numbered LP5. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "john-locke-2004-inkworks-lost-lp6",
+    "franchise": "Lost",
+    "character": "John Locke",
+    "year": 2004,
+    "setInfo": "Inkworks Lost Preview Set #LP6 'John' (USA, 2004, 15 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the Preview Set, numbered LP6. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "hugo-hurley-reyes-2004-inkworks-lost-lp7",
+    "franchise": "Lost",
+    "character": "Hugo \"Hurley\" Reyes",
+    "year": 2004,
+    "setInfo": "Inkworks Lost Preview Set #LP7 'Hurley' (USA, 2004, 15 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the Preview Set, numbered LP7. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "sayid-jarrah-2004-inkworks-lost-lp8",
+    "franchise": "Lost",
+    "character": "Sayid Jarrah",
+    "year": 2004,
+    "setInfo": "Inkworks Lost Preview Set #LP8 'Sayid' (USA, 2004, 15 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the Preview Set, numbered LP8. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "ben-linus-2006-inkworks-lost-41",
+    "franchise": "Lost",
+    "character": "Ben Linus",
+    "year": 2006,
+    "setInfo": "Inkworks Lost Revelations #41 'Henry Gale' (USA, August 2006, 81 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Ben first appeared in Season 2 calling himself Henry Gale, and Lost Revelations (August 2006) has a card under that name, ahead of the Season 2 set (#72 'Henry Gale', December 2006). Revelations card #38 'Terrorized' and Inkworks' 2006 Comic-Con promos may also show him.",
+    "noteKind": "open"
+  },
+  {
+    "id": "jack-bauer-2003-comic-images-p1",
+    "franchise": "24",
+    "character": "Jack Bauer",
+    "year": 2003,
+    "setInfo": "Comic Images 24 Seasons 1 and 2 promo #P1 'Jack Bauer', Non-Sport Update variant cover exclusive (USA, 2003)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Comic Images made the first 24 cards in 2003, a 90-card set covering the first two seasons; it was solicited in Diamond's July 2003 catalogue. P1 came with a variant cover of Non-Sport Update magazine, which normally ran ahead of a set's release, but its exact issue was not confirmed. If the base set came first, his card is #2 'Jack Bauer' (or #1 'Introduction' if that card shows him).",
+    "noteKind": "open"
+  },
+  {
+    "id": "teri-bauer-2003-comic-images-3",
+    "franchise": "24",
+    "character": "Teri Bauer",
+    "year": 2003,
+    "setInfo": "Comic Images 24 Seasons 1 and 2 #3 'Teri Bauer' (USA, 2003)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Teri's character card is #3 in the first 24 set. Promo P3 shows her in a group, but no date was found for it.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kim-bauer-2003-comic-images-4",
+    "franchise": "24",
+    "character": "Kim Bauer",
+    "year": 2003,
+    "setInfo": "Comic Images 24 Seasons 1 and 2 #4 'Kim Bauer' (USA, 2003)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kim's character card is #4 in the first 24 set. Promo P3 is listed either as Kim alone or as a group with Kim, Teri, Jack, Palmer and Nina; no issue date was found, so if it came out first it would be her rookie.",
+    "noteKind": "info"
+  },
+  {
+    "id": "nina-myers-2003-comic-images-5",
+    "franchise": "24",
+    "character": "Nina Myers",
+    "year": 2003,
+    "setInfo": "Comic Images 24 Seasons 1 and 2 #5 'Nina Meyers' (USA, 2003)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Nina's character card is #5 in the first 24 set (the checklist spells her name Meyers). She may also be in the group on promo P3, which has no known date.",
+    "noteKind": "open"
+  },
+  {
+    "id": "tony-almeida-2003-comic-images-6",
+    "franchise": "24",
+    "character": "Tony Almeida",
+    "year": 2003,
+    "setInfo": "Comic Images 24 Seasons 1 and 2 #6 'Tony Almeida' (USA, 2003)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Tony's character card is #6 in the first 24 set, which also has a Carlos Bernard autograph card (A3).",
+    "noteKind": "info"
+  },
+  {
+    "id": "david-palmer-2003-comic-images-13",
+    "franchise": "24",
+    "character": "David Palmer",
+    "year": 2003,
+    "setInfo": "Comic Images 24 Seasons 1 and 2 #13 'David Palmer' (USA, 2003)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Palmer's character card is #13 in the first 24 set. Promo P2 (Palmer, with Sherry on one checklist) has no known date and would be his rookie if it came out before the set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "chloe-o-brian-2005-comic-images-9",
+    "franchise": "24",
+    "character": "Chloe O'Brian",
+    "year": 2005,
+    "setInfo": "Comic Images 24 Season 3 #9 'Chloe O'Brian' (USA, 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Chloe joined in Season 3, and her first named card is #9 in the 2005 Season 3 set. The 2003 set ends with three Season 3 sneak peek cards, and #86 'Two New Faces' may show her.",
+    "noteKind": "open"
+  },
+  {
+    "id": "dexter-morgan-2008-breygent-dexter",
+    "franchise": "Dexter",
+    "character": "Dexter Morgan",
+    "year": 2008,
+    "setInfo": "Breygent Dexter Seasons 1 and 2 promo, Dexter behind blood-streaked glass, Philly Non-Sports Card Show foil (USA, 2008)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "dexter-morgan-2008-breygent-dexter.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Breygent's 2008 promos came before the first Dexter set in 2009. This Philly show promo shows Dexter alone; Promo 1, a seven-cast card, is also dated 2008, and which came first is not known. In the 2009 set he is #1 'Dexter' and #2 'Dexter Morgan'.",
+    "noteKind": "open"
+  },
+  {
+    "id": "rita-bennett-2009-breygent-dexter-3",
+    "franchise": "Dexter",
+    "character": "Rita Bennett",
+    "year": 2009,
+    "setInfo": "Breygent Dexter Seasons 1 and 2 #3 'Rita Bennett' (USA, 2009)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rita's character card is #3 in the first Dexter set. Promo 1 (2008) shows seven cast members and may be earlier, but the people on it were not confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "debra-morgan-2009-breygent-dexter-4",
+    "franchise": "Dexter",
+    "character": "Debra Morgan",
+    "year": 2009,
+    "setInfo": "Breygent Dexter Seasons 1 and 2 #4 'Debra Morgan' (USA, 2009)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Debra's character card is #4 in the first Dexter set. Promo 1 (2008) shows seven cast members and may be earlier, but the people on it were not confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "maria-laguerta-2009-breygent-dexter-5",
+    "franchise": "Dexter",
+    "character": "Maria LaGuerta",
+    "year": 2009,
+    "setInfo": "Breygent Dexter Seasons 1 and 2 #5 'Lt. Maria LaGuerta' (USA, 2009)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "LaGuerta's character card is #5 in the first Dexter set. Promo 1 (2008) shows seven cast members and may be earlier, but the people on it were not confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "james-doakes-2009-breygent-dexter-6",
+    "franchise": "Dexter",
+    "character": "James Doakes",
+    "year": 2009,
+    "setInfo": "Breygent Dexter Seasons 1 and 2 #6 'Sgt. James Doakes' (USA, 2009)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Doakes's character card is #6 in the first Dexter set. Promo 1 (2008) shows seven cast members and may be earlier, but the people on it were not confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "angel-batista-2009-breygent-dexter-7",
+    "franchise": "Dexter",
+    "character": "Angel Batista",
+    "year": 2009,
+    "setInfo": "Breygent Dexter Seasons 1 and 2 #7 'Angel Batista' (USA, 2009)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Batista's character card is #7 in the first Dexter set. Promo 1 (2008) shows seven cast members and may be earlier, but the people on it were not confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "harry-morgan-2009-breygent-dexter-8",
+    "franchise": "Dexter",
+    "character": "Harry Morgan",
+    "year": 2009,
+    "setInfo": "Breygent Dexter Seasons 1 and 2 #8 'Harry Morgan' (USA, 2009)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Harry's character card is #8 in the first Dexter set. Promo 1 (2008) shows seven cast members and may be earlier, but the people on it were not confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "christopher-moltisanti-2005-inkworks-the-s1-1",
+    "franchise": "The Sopranos",
+    "character": "Christopher Moltisanti",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season 1 promo #S1-1 (Silvio, Paulie, Tony, Christopher, Big Pussy) (USA, 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Inkworks sent out its promos ahead of the Season One set, and S1-1 is the lowest-numbered one; it shows five of the crew in dark suits, so it is a cameo. His own portrait card in the set is #5. No Sopranos card before 2005 has been confirmed.",
+    "cameo": true,
+    "starringInstead": "christopher-moltisanti-2005-inkworks-the-5",
+    "noteKind": "info"
+  },
+  {
+    "id": "christopher-moltisanti-2005-inkworks-the-5",
+    "franchise": "The Sopranos",
+    "character": "Christopher Moltisanti",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season One #5 'Christopher Moltisanti' (USA, July 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His portrait card in the 72-card Season One set, the first card where he is the subject. The set was on sale from July 2005.",
+    "noteKind": "info"
+  },
+  {
+    "id": "paulie-gualtieri-2005-inkworks-the-s1-1",
+    "franchise": "The Sopranos",
+    "character": "Paulie Gualtieri",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season 1 promo #S1-1 (Silvio, Paulie, Tony, Christopher, Big Pussy) (USA, 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Inkworks sent out its promos ahead of the Season One set, and S1-1 is the lowest-numbered one; it shows five of the crew in dark suits, so it is a cameo. His own portrait card in the set is #9. No Sopranos card before 2005 has been confirmed.",
+    "cameo": true,
+    "starringInstead": "paulie-gualtieri-2005-inkworks-the-9",
+    "noteKind": "info"
+  },
+  {
+    "id": "paulie-gualtieri-2005-inkworks-the-9",
+    "franchise": "The Sopranos",
+    "character": "Paulie Gualtieri",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season One #9 '\"Paulie Walnuts\" Gualtieri' (USA, July 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His portrait card in the 72-card Season One set, the first card where he is the subject. The set was on sale from July 2005.",
+    "noteKind": "info"
+  },
+  {
+    "id": "silvio-dante-2005-inkworks-the-s1-1",
+    "franchise": "The Sopranos",
+    "character": "Silvio Dante",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season 1 promo #S1-1 (Silvio, Paulie, Tony, Christopher, Big Pussy) (USA, 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Inkworks sent out its promos ahead of the Season One set, and S1-1 is the lowest-numbered one; it shows five of the crew in dark suits, so it is a cameo. His own portrait card in the set is #8. No Sopranos card before 2005 has been confirmed.",
+    "cameo": true,
+    "starringInstead": "silvio-dante-2005-inkworks-the-8",
+    "noteKind": "info"
+  },
+  {
+    "id": "silvio-dante-2005-inkworks-the-8",
+    "franchise": "The Sopranos",
+    "character": "Silvio Dante",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season One #8 'Silvio Dante' (USA, July 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His portrait card in the 72-card Season One set, the first card where he is the subject. The set was on sale from July 2005.",
+    "noteKind": "info"
+  },
+  {
+    "id": "big-pussy-bonpensiero-2005-inkworks-the-s1-1",
+    "franchise": "The Sopranos",
+    "character": "Big Pussy Bonpensiero",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season 1 promo #S1-1 (Silvio, Paulie, Tony, Christopher, Big Pussy) (USA, 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Inkworks sent out its promos ahead of the Season One set, and S1-1 is the lowest-numbered one; it shows five of the crew in dark suits, so it is a cameo. His own portrait card in the set is #10. No Sopranos card before 2005 has been confirmed.",
+    "cameo": true,
+    "starringInstead": "big-pussy-bonpensiero-2005-inkworks-the-10",
+    "noteKind": "info"
+  },
+  {
+    "id": "big-pussy-bonpensiero-2005-inkworks-the-10",
+    "franchise": "The Sopranos",
+    "character": "Big Pussy Bonpensiero",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season One #10 '\"Big Pussy\" Bonpensiero' (USA, July 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His portrait card in the 72-card Season One set, the first card where he is the subject. The set was on sale from July 2005.",
+    "noteKind": "info"
+  },
+  {
+    "id": "carmela-soprano-2005-inkworks-the-s1-2",
+    "franchise": "The Sopranos",
+    "character": "Carmela Soprano",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season 1 promo #S1-2 'Tony and Carmela' (USA, 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Carmela is not on promo S1-1, so S1-2, a picture of her with Tony, is her first card. Inkworks issued the promos before the set, which reached shops in July 2005; her portrait card there is #4.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dr-jennifer-melfi-2005-inkworks-the-3",
+    "franchise": "The Sopranos",
+    "character": "Dr. Jennifer Melfi",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season One #3 'Dr. Jennifer Melfi' (USA, July 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her portrait card in the Season One set (on sale from July 2005). Promo S1-UK shows Tony with Dr Melfi, but its date is unknown; if it came out before the set it would be her first card.",
+    "noteKind": "open"
+  },
+  {
+    "id": "corrado-junior-soprano-2005-inkworks-the-7",
+    "franchise": "The Sopranos",
+    "character": "Corrado 'Junior' Soprano",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season One #7 'Corrado \"Junior\" Soprano' (USA, July 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His portrait card in the Season One set (on sale from July 2005); he is not on any of the promos as far as the checklists show. A licensed Cardinal Sopranos playing-card tin pictures him as the ace of hearts, but its date is not known.",
+    "noteKind": "open"
+  },
+  {
+    "id": "meadow-soprano-2005-inkworks-the-11",
+    "franchise": "The Sopranos",
+    "character": "Meadow Soprano",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season One #11 'Meadow Soprano' (USA, July 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her portrait card in the Season One set (on sale from July 2005). She is not on any of the seven promos, and #1 is a title card of Tony.",
+    "noteKind": "info"
+  },
+  {
+    "id": "a-j-soprano-2005-inkworks-the-12",
+    "franchise": "The Sopranos",
+    "character": "A.J. Soprano",
+    "year": 2005,
+    "setInfo": "Inkworks The Sopranos Season One #12 'A.J. Soprano' (USA, July 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His portrait card in the Season One set (on sale from July 2005). He is not on any of the seven promos, and #1 is a title card of Tony.",
+    "noteKind": "info"
+  },
+  {
+    "id": "skyler-white-2014-cryptozoic-breaking-2",
+    "franchise": "Breaking Bad",
+    "character": "Skyler White",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #2 'Skyler White' (USA, June 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "skyler-white-2014-cryptozoic-breaking-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The 2014 set opens with nine character portraits, and #2 is Skyler White's. Card #1 is Walter White and the only earlier card, the P1 magazine promo, shows Walt and Jesse with the RV on the back. The set came out on 11 June 2014.",
+    "noteKind": "info"
+  },
+  {
+    "id": "walter-white-jr-2014-cryptozoic-breaking-3",
+    "franchise": "Breaking Bad",
+    "character": "Walter White Jr.",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #3 'Walter White Jr.' (USA, June 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "walter-white-jr-2014-cryptozoic-breaking-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The 2014 set opens with nine character portraits, and #3 is Walter White Jr.'s. Card #1 is Walter White and the only earlier card, the P1 magazine promo, shows Walt and Jesse with the RV on the back. The set came out on 11 June 2014.",
+    "noteKind": "info"
+  },
+  {
+    "id": "hank-schrader-2014-cryptozoic-breaking-5",
+    "franchise": "Breaking Bad",
+    "character": "Hank Schrader",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #5 'Hank Schrader' (USA, June 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "hank-schrader-2014-cryptozoic-breaking-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The 2014 set opens with nine character portraits, and #5 is Hank Schrader's. Card #1 is Walter White and the only earlier card, the P1 magazine promo, shows Walt and Jesse with the RV on the back. The set came out on 11 June 2014.",
+    "noteKind": "info"
+  },
+  {
+    "id": "marie-schrader-2014-cryptozoic-breaking-6",
+    "franchise": "Breaking Bad",
+    "character": "Marie Schrader",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #6 'Marie Schrader' (USA, June 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "marie-schrader-2014-cryptozoic-breaking-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The 2014 set opens with nine character portraits, and #6 is Marie Schrader's. Card #1 is Walter White and the only earlier card, the P1 magazine promo, shows Walt and Jesse with the RV on the back. The set came out on 11 June 2014.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tuco-salamanca-2014-cryptozoic-breaking-23",
+    "franchise": "Breaking Bad",
+    "character": "Tuco Salamanca",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #23 'Meeting Tuco', photo on the card back (USA, June 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "tuco-salamanca-2014-cryptozoic-breaking-23.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The front of #23 shows Jesse, but the photo on the back is Tuco at his desk, and card backs count. #27 'Tuco's Madness' shows Walt and Jesse on the front, so Tuco never got a front of his own in the 2014 set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jane-margolis-2014-cryptozoic-breaking-30",
+    "franchise": "Breaking Bad",
+    "character": "Jane Margolis",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #30 'Jesse and Jane' (USA, June 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jane-margolis-2014-cryptozoic-breaking-30.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Jane sits on the step beside Jesse on #30, the first card from her episodes. Cards #28 and #29 cover episodes before she appears, though their back photos are still unconfirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "lydia-rodarte-quayle-2014-cryptozoic-breaking-95",
+    "franchise": "Breaking Bad",
+    "character": "Lydia Rodarte-Quayle",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #95 'Dealing With Lydia' (USA, June 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lydia-rodarte-quayle-2014-cryptozoic-breaking-95.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mike holds a gun to Lydia's head on #95. The Season 5 cards before it, #91 to #94, show Walt, Jesse, Mike, Hank and Gomez front and back; her Blue Sky insert HSBG-03 is in the same set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "todd-alquist-2014-cryptozoic-breaking-102",
+    "franchise": "Breaking Bad",
+    "character": "Todd Alquist",
+    "year": 2014,
+    "setInfo": "Cryptozoic Breaking Bad Seasons 1-5 #102 'Buyout' (USA, June 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "todd-alquist-2014-cryptozoic-breaking-102.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Todd stands between Walt and Mike taking apart the dirt bike on #102. The cards from his first episodes, #96 to #101, show only Walt, Jesse, Mike, Lydia, Skyler and Hank front and back.",
+    "noteKind": "info"
+  },
+  {
+    "id": "chuck-mcgill-2016-amc-better-bcs3",
+    "franchise": "Better Call Saul",
+    "character": "Chuck McGill",
+    "year": 2016,
+    "setInfo": "AMC Better Call Saul Season 2 TV promo set #BCS3 'Chuck McGill' (USA, early 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "AMC's six-card portrait set came sealed in a cello pack with a title card reading 'Returns Feb 15', so it was out before the Season 2 premiere on 15 February 2016. It is the only licensed Better Call Saul card set; no trading card company has made one, so Chuck has no other card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kim-wexler-2016-amc-better-bcs4",
+    "franchise": "Better Call Saul",
+    "character": "Kim Wexler",
+    "year": 2016,
+    "setInfo": "AMC Better Call Saul Season 2 TV promo set #BCS4 'Kim Wexler' (USA, early 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "AMC's six-card portrait set came sealed in a cello pack with a title card reading 'Returns Feb 15', so it was out before the Season 2 premiere on 15 February 2016. It is the only licensed Better Call Saul card set; no trading card company has made one, so Kim has no other card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "howard-hamlin-2016-amc-better-bcs5",
+    "franchise": "Better Call Saul",
+    "character": "Howard Hamlin",
+    "year": 2016,
+    "setInfo": "AMC Better Call Saul Season 2 TV promo set #BCS5 'Howard Hamlin' (USA, early 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "AMC's six-card portrait set came sealed in a cello pack with a title card reading 'Returns Feb 15', so it was out before the Season 2 premiere on 15 February 2016. It is the only licensed Better Call Saul card set; no trading card company has made one, so Howard has no other card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "nacho-varga-2016-amc-better-bcs6",
+    "franchise": "Better Call Saul",
+    "character": "Nacho Varga",
+    "year": 2016,
+    "setInfo": "AMC Better Call Saul Season 2 TV promo set #BCS6 'Nacho Varga' (USA, early 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "AMC's six-card portrait set came sealed in a cello pack with a title card reading 'Returns Feb 15', so it was out before the Season 2 premiere on 15 February 2016. It is the only licensed Better Call Saul card set; no trading card company has made one, so Nacho has no other card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "eleven-2017-loot-crate-1",
+    "franchise": "Stranger Things",
+    "character": "Eleven",
+    "year": 2017,
+    "setInfo": "Loot Crate Stranger Things exclusive wax pack #1 'Late Night Hideout' (USA, December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "eleven-2017-loot-crate-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Netflix's 11-card wax pack came only in Loot Crate's Stranger Things crate, and card #1 shows Eleven hiding with Lucas, Mike and Dustin. Hasbro's Stranger Things Eggo Card Game (fall 2017) has photo character cards, but they are round waffle discs, so they don't count.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "eleven-2018-topps-stranger-11a",
+    "starringInstead": "eleven-2017-loot-crate",
+    "noteKind": "info"
+  },
+  {
+    "id": "eleven-2017-loot-crate",
+    "franchise": "Stranger Things",
+    "character": "Eleven",
+    "year": 2017,
+    "setInfo": "Loot Crate Stranger Things exclusive wax pack 'Pooling Our Resources' (USA, December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Eleven floats alone in the sensory-deprivation pool on this Season One card from the same pack; its number is not confirmed.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "eleven-2018-topps-stranger-11a"
+  },
+  {
+    "id": "eleven-2018-topps-stranger-11a",
+    "franchise": "Stranger Things",
+    "character": "Eleven",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #11a 'Breakfast at ELEVEN' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Topps' Netflix-licensed Garbage Pail Kids parody set came out at New York Comic Con on 4 October 2018 and then on Topps' website, ahead of the main Season 1 set on 31 October 2018.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lucas-sinclair-2017-loot-crate-1",
+    "franchise": "Stranger Things",
+    "character": "Lucas Sinclair",
+    "year": 2017,
+    "setInfo": "Loot Crate Stranger Things exclusive wax pack #1 'Late Night Hideout' (USA, December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lucas-sinclair-2017-loot-crate-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #1 of the Loot Crate pack shows Lucas with Mike, Eleven and the others in the dark. Hasbro's Stranger Things Eggo Card Game (fall 2017) has photo character cards, but they are round waffle discs, so they don't count.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "lucas-sinclair-2018-topps-stranger-4a",
+    "starringInstead": "lucas-sinclair-2017-loot-crate",
+    "noteKind": "info"
+  },
+  {
+    "id": "lucas-sinclair-2017-loot-crate",
+    "franchise": "Stranger Things",
+    "character": "Lucas Sinclair",
+    "year": 2017,
+    "setInfo": "Loot Crate Stranger Things exclusive wax pack 'Lucas on the Lookout' (USA, December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Lucas has this Season One card to himself in the same pack; its number is not confirmed.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "lucas-sinclair-2018-topps-stranger-4a"
+  },
+  {
+    "id": "lucas-sinclair-2018-topps-stranger-4a",
+    "franchise": "Stranger Things",
+    "character": "Lucas Sinclair",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #4a 'Mucas LUCAS' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card: Topps' Netflix-licensed Stranger Kids set, released at New York Comic Con on 4 October 2018.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dustin-henderson-2017-loot-crate-1",
+    "franchise": "Stranger Things",
+    "character": "Dustin Henderson",
+    "year": 2017,
+    "setInfo": "Loot Crate Stranger Things exclusive wax pack #1 'Late Night Hideout' (USA, December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "dustin-henderson-2017-loot-crate-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #1 of the Loot Crate pack shows Dustin with Mike, Eleven and the others in the dark. Hasbro's Stranger Things Eggo Card Game (fall 2017) has photo character cards, but they are round waffle discs, so they don't count.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "dustin-henderson-2018-topps-stranger-3a",
+    "starringInstead": "dustin-henderson-2017-loot-crate",
+    "noteKind": "info"
+  },
+  {
+    "id": "dustin-henderson-2017-loot-crate",
+    "franchise": "Stranger Things",
+    "character": "Dustin Henderson",
+    "year": 2017,
+    "setInfo": "Loot Crate Stranger Things exclusive wax pack 'Trust in Dustin' (USA, December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Dustin has this Season One card to himself in the same pack; its number is not confirmed.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "dustin-henderson-2018-topps-stranger-3a"
+  },
+  {
+    "id": "dustin-henderson-2018-topps-stranger-3a",
+    "franchise": "Stranger Things",
+    "character": "Dustin Henderson",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #3a 'Devoted DUSTIN' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card: Topps' Netflix-licensed Stranger Kids set, released at New York Comic Con on 4 October 2018.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mike-wheeler-2017-loot-crate-1",
+    "franchise": "Stranger Things",
+    "character": "Mike Wheeler",
+    "year": 2017,
+    "setInfo": "Loot Crate Stranger Things exclusive wax pack #1 'Late Night Hideout' (USA, December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "mike-wheeler-2017-loot-crate-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mike is front and centre in the group on card #1 of the Loot Crate pack, but he shares it with Lucas, Eleven and Dustin and has no card of his own in the pack. Hasbro's Stranger Things Eggo Card Game (fall 2017) has photo character cards, but they are round waffle discs, so they don't count.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "mike-wheeler-2018-topps-stranger-2a",
+    "starringInstead": "mike-wheeler-2018-topps-stranger-2a",
+    "noteKind": "info"
+  },
+  {
+    "id": "mike-wheeler-2018-topps-stranger-2a",
+    "franchise": "Stranger Things",
+    "character": "Mike Wheeler",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #2a 'Bike MIKE' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "The first standard card, and the first where Mike is the subject: Topps' Stranger Kids set of 4 October 2018.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jim-hopper-2017-loot-crate",
+    "franchise": "Stranger Things",
+    "character": "Jim Hopper",
+    "year": 2017,
+    "setInfo": "Loot Crate Stranger Things exclusive wax pack 'Hopper's Got a Hunch' (USA, December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jim-hopper-2017-loot-crate.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hopper shines his torch into the dark on this Season One card from the Loot Crate pack; its number is not confirmed but #1 is 'Late Night Hideout'. Hasbro's Stranger Things Eggo Card Game (fall 2017) has photo character cards, but they are round waffle discs, so they don't count.",
+    "oddball": true,
+    "ordinaryInstead": "jim-hopper-2018-topps-stranger-6a",
+    "noteKind": "open"
+  },
+  {
+    "id": "jim-hopper-2018-topps-stranger-6a",
+    "franchise": "Stranger Things",
+    "character": "Jim Hopper",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #6a 'Jittery JIM' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card: Topps' Netflix-licensed Stranger Kids set, released at New York Comic Con on 4 October 2018.",
+    "noteKind": "info"
+  },
+  {
+    "id": "max-mayfield-2017-loot-crate",
+    "franchise": "Stranger Things",
+    "character": "Max Mayfield",
+    "year": 2017,
+    "setInfo": "Loot Crate Stranger Things exclusive wax pack 'To the Max!' (USA, December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Max skates past the boys on this Season Two card from the Loot Crate pack, two months after her first episode aired.",
+    "oddball": true,
+    "ordinaryInstead": "max-mayfield-2018-topps-stranger-15a",
+    "noteKind": "info"
+  },
+  {
+    "id": "max-mayfield-2018-topps-stranger-15a",
+    "franchise": "Stranger Things",
+    "character": "Max Mayfield",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #15a 'MAX Splat' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card: Topps' Netflix-licensed Stranger Kids set, released at New York Comic Con on 4 October 2018.",
+    "noteKind": "info"
+  },
+  {
+    "id": "will-byers-2018-topps-stranger-1a",
+    "franchise": "Stranger Things",
+    "character": "Will Byers",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #1a 'WILL Hurl' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first standard card: Topps' Netflix-licensed Stranger Kids set, released at New York Comic Con on 4 October 2018. The Loot Crate pack of December 2017 may hold an earlier card of him, 'Byers Remorse!'.",
+    "noteKind": "open"
+  },
+  {
+    "id": "joyce-byers-2018-topps-stranger-5a",
+    "franchise": "Stranger Things",
+    "character": "Joyce Byers",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #5a 'Jumbled JOYCE' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps' Netflix-licensed Stranger Kids set came out on 4 October 2018, before the main Season 1 set. The December 2017 Loot Crate pack may show Joyce in a group scene or on its poster card, which would make that the first card, but this is still open.",
+    "noteKind": "open"
+  },
+  {
+    "id": "nancy-wheeler-2018-topps-stranger-10a",
+    "franchise": "Stranger Things",
+    "character": "Nancy Wheeler",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #10a 'Unfancy NANCY' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps' Netflix-licensed Stranger Kids set came out on 4 October 2018, before the main Season 1 set. The December 2017 Loot Crate pack may show Nancy in a group scene or on its poster card, which would make that the first card, but this is still open.",
+    "noteKind": "open"
+  },
+  {
+    "id": "steve-harrington-2018-topps-stranger-9a",
+    "franchise": "Stranger Things",
+    "character": "Steve Harrington",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #9a 'Stylin' STEVE' (USA, October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps' Netflix-licensed Stranger Kids set came out on 4 October 2018, before the main Season 1 set. The December 2017 Loot Crate pack may show Steve in a group scene or on its poster card, which would make that the first card, but this is still open.",
+    "noteKind": "open"
+  },
+  {
+    "id": "seong-gi-hun-2022-funko-games",
+    "franchise": "Squid Game",
+    "character": "Seong Gi-hun",
+    "year": 2022,
+    "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 100 4-Pack, character card 'Gi-Hun' (USA, late 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board game character card showing Seong Gi-hun as a Funko Pop figure, packed with the Funkoverse Squid Game 4-Pack. Funko announced the set in August 2022 for release later that year. No standard Squid Game trading card has turned up, so there is no stand-in yet.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "kang-sae-byeok-2022-funko-games",
+    "franchise": "Squid Game",
+    "character": "Kang Sae-byeok",
+    "year": 2022,
+    "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 100 4-Pack, character card 'Sae-Byeok' (USA, late 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board game character card showing Kang Sae-byeok as a Funko Pop figure, packed with the Funkoverse Squid Game 4-Pack. Funko announced the set in August 2022 for release later that year. No standard Squid Game trading card has turned up, so there is no stand-in yet.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "oh-il-nam-2022-funko-games",
+    "franchise": "Squid Game",
+    "character": "Oh Il-nam",
+    "year": 2022,
+    "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 100 4-Pack, character card 'Il-Nam' (USA, late 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board game character card showing Oh Il-nam as a Funko Pop figure, packed with the Funkoverse Squid Game 4-Pack. Funko announced the set in August 2022 for release later that year. No standard Squid Game trading card has turned up, so there is no stand-in yet.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "the-front-man-2022-funko-games",
+    "franchise": "Squid Game",
+    "character": "The Front Man",
+    "year": 2022,
+    "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 100 4-Pack, character card 'Front Man' (USA, late 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board game character card showing the Front Man as a Funko Pop figure, packed with the Funkoverse Squid Game 4-Pack. Funko announced the set in August 2022 for release later that year. No standard Squid Game trading card has turned up, so there is no stand-in yet.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "hwang-jun-ho-2022-funko-games",
+    "franchise": "Squid Game",
+    "character": "Hwang Jun-ho",
+    "year": 2022,
+    "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 101 1-Pack, character card 'Jun-Ho' (USA, late 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The 1-Pack expansion comes with two character cards, one for the detective Jun-ho and one for the Masked Manager, sharing a single figure with a removable mask. It was due out on 30 November 2022. No standard Squid Game trading card is known, so there is no stand-in yet.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "enid-sinclair-2023-panini-wednesday",
+    "franchise": "Wednesday",
+    "character": "Enid Sinclair",
+    "year": 2023,
+    "setInfo": "Panini Wednesday Sticker Collection (Italy, October 2023; Brazil 27 October 2023), sticker number not yet confirmed",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Panini's 180 sticker album for the Netflix series came out in October 2023. Enid is in it (sticker 72 shows her with Wednesday), but the number of her first solo sticker is still open.",
+    "sticker": true,
+    "cardInstead": "enid-sinclair-2023-panini-wednesday-2",
+    "noteKind": "info"
+  },
+  {
+    "id": "enid-sinclair-2023-panini-wednesday-2",
+    "franchise": "Wednesday",
+    "character": "Enid Sinclair",
+    "year": 2023,
+    "setInfo": "Panini Wednesday Nevermore Welcome Kit, 'Special Student' card (Europe, November 2023)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Panini's Nevermore Welcome Kit holds 50 collectible cards, including a 'Special Student' portrait card of Enid. It was on sale by November 2023, but the exact release month is not confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "bianca-barclay-2024-cardsmiths-wednesday",
+    "franchise": "Wednesday",
+    "character": "Bianca Barclay",
+    "year": 2024,
+    "setInfo": "Cardsmiths Wednesday Trading Cards Series One 2024 Convention Preview Pack, Bianca portrait card (USA, San Diego Comic-Con, July 2024)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "bianca-barclay-2024-cardsmiths-wednesday.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cardsmiths sold five card preview packs (nine designs) at San Diego Comic-Con in July 2024, including a Bianca portrait card. Panini's November 2023 Welcome Kit cards may include her earlier, which is still open. She is probably in Panini's October 2023 sticker album, which would come first, but that is not confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "tyler-galpin-2024-cardsmiths-wednesday",
+    "franchise": "Wednesday",
+    "character": "Tyler Galpin",
+    "year": 2024,
+    "setInfo": "Cardsmiths Wednesday Trading Cards Series One 2024 Convention Preview Pack, Hyde card (USA, San Diego Comic-Con, July 2024)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "tyler-galpin-2024-cardsmiths-wednesday.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This preview card shows Tyler only in his Hyde monster form. A card of Tyler in human form has not been confirmed yet, and Panini's November 2023 Welcome Kit cards may include him earlier. He is probably in Panini's October 2023 sticker album, which would come first, but that is not confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "thomas-shelby-2021-steamforged-games",
+    "franchise": "Peaky Blinders",
+    "character": "Thomas Shelby",
+    "year": 2021,
+    "setInfo": "Steamforged Games Peaky Blinders: Faster Than Truth, Intrigue card 'Unfolding Schemes' (UK, 26 February 2021)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Steamforged's official card game uses stills from the show on its Intrigue cards. Tommy appears on several, including Unfolding Schemes and Shady Politician. No standard Peaky Blinders trading card has turned up, so there is no stand-in.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "arthur-shelby-2021-steamforged-games",
+    "franchise": "Peaky Blinders",
+    "character": "Arthur Shelby",
+    "year": 2021,
+    "setInfo": "Steamforged Games Peaky Blinders: Faster Than Truth, Intrigue card 'Show and Tell' (UK, 26 February 2021)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Show and Tell Intrigue card carries a still of Arthur at a table; the card itself names no character. No standard Peaky Blinders trading card is known, so there is no stand-in.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "ada-thorne-2021-steamforged-games",
+    "franchise": "Peaky Blinders",
+    "character": "Ada Thorne",
+    "year": 2021,
+    "setInfo": "Steamforged Games Peaky Blinders: Faster Than Truth, Intrigue card 'Union Backers' (UK, 26 February 2021)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Union Backers Intrigue card carries a still of Ada; the card itself names no character. No standard Peaky Blinders trading card is known, so there is no stand-in.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "ted-lasso-2014-topps-nbcsn",
+    "franchise": "Ted Lasso",
+    "character": "Ted Lasso",
+    "year": 2014,
+    "setInfo": "Topps NBCSN Premier League promo 'Ted Lasso, Tottenham Hotspur, Manager' (USA, August 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "ted-lasso-2014-topps-nbcsn.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps made this card for NBC's 2014 Premier League ads, where Jason Sudeikis first played Ted Lasso as a short-lived Tottenham manager, six years before the Apple TV+ series. It came in bar promo kits alongside cards of NBC's commentators, and most copies were thrown away. No Ted Lasso trading card set has followed; the only other official card is an art card packed with the McFarlane figure.",
+    "noteKind": "info"
+  },
+  {
+    "id": "homelander-2023-upper-deck-boy-032",
+    "franchise": "The Boys",
+    "character": "Homelander",
+    "year": 2023,
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-032 'Homelander' (USA, April 2023)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. The card number BOY-032 is not yet confirmed against a full checklist.",
+    "oddball": true,
+    "ordinaryInstead": "homelander-2025-upper-deck-c-2",
+    "noteKind": "info"
+  },
+  {
+    "id": "homelander-2025-upper-deck-c-2",
+    "franchise": "The Boys",
+    "character": "Homelander",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-2 'Antony Starr as Homelander' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "This is the first standard trading card set for the show, released 20 August 2025 after a long delay from its planned 2023 launch. Lower-numbered episode cards in the same set may also picture the character, which would take precedence.",
+    "noteKind": "open"
+  },
+  {
+    "id": "billy-butcher-2023-upper-deck",
+    "franchise": "The Boys",
+    "character": "Billy Butcher",
+    "year": 2023,
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys 'Billy Butcher' (USA, April 2023)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. Butcher is named on the box and in Upper Deck's announcement, but his card number is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "billy-butcher-2025-upper-deck-c-3",
+    "noteKind": "info"
+  },
+  {
+    "id": "billy-butcher-2025-upper-deck-c-3",
+    "franchise": "The Boys",
+    "character": "Billy Butcher",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-3 'Karl Urban as Billy Butcher' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "This is the first standard trading card set for the show, released 20 August 2025 after a long delay from its planned 2023 launch. Lower-numbered episode cards in the same set may also picture the character, which would take precedence.",
+    "noteKind": "open"
+  },
+  {
+    "id": "hughie-campbell-2023-upper-deck",
+    "franchise": "The Boys",
+    "character": "Hughie Campbell",
+    "year": 2023,
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys 'Hughie Campbell' (USA, April 2023)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. Hughie is named on the box and in Upper Deck's announcement, but his card number is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "hughie-campbell-2025-upper-deck-c-1",
+    "noteKind": "info"
+  },
+  {
+    "id": "hughie-campbell-2025-upper-deck-c-1",
+    "franchise": "The Boys",
+    "character": "Hughie Campbell",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-1 'Jack Quaid as Hughie Campbell' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "This is the first standard trading card set for the show, released 20 August 2025 after a long delay from its planned 2023 launch. Lower-numbered episode cards in the same set may also picture the character, which would take precedence.",
+    "noteKind": "open"
+  },
+  {
+    "id": "starlight-2023-upper-deck",
+    "franchise": "The Boys",
+    "character": "Starlight",
+    "year": 2023,
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys 'Starlight' (USA, April 2023)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. Starlight is named on the box and in Upper Deck's announcement, but her card number is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "starlight-2025-upper-deck-c-4",
+    "noteKind": "info"
+  },
+  {
+    "id": "starlight-2025-upper-deck-c-4",
+    "franchise": "The Boys",
+    "character": "Starlight",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-4 'Erin Moriarty as Starlight' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "This is the first standard trading card set for the show, released 20 August 2025 after a long delay from its planned 2023 launch. Lower-numbered episode cards in the same set may also picture the character, which would take precedence.",
+    "noteKind": "open"
+  },
+  {
+    "id": "queen-maeve-2023-upper-deck-boy-049",
+    "franchise": "The Boys",
+    "character": "Queen Maeve",
+    "year": 2023,
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-049 'Queen Maeve' (USA, April 2023)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. The card number BOY-049 is not yet confirmed against a full checklist.",
+    "oddball": true,
+    "ordinaryInstead": "queen-maeve-2025-upper-deck-1",
+    "noteKind": "info"
+  },
+  {
+    "id": "queen-maeve-2025-upper-deck-1",
+    "franchise": "The Boys",
+    "character": "Queen Maeve",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 #1 'Maeve Saves' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #1 of the first standard set for the show shows Queen Maeve's rescue from the first episode; her portrait card is #C-9. The set came out on 20 August 2025 after a long delay from its planned 2023 launch.",
+    "noteKind": "info"
+  },
+  {
+    "id": "frenchie-2023-upper-deck",
+    "franchise": "The Boys",
+    "character": "Frenchie",
+    "year": 2023,
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys 'Frenchie' (USA, April 2023)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. Frenchie is among the game's characters, but his card number is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "frenchie-2025-upper-deck-c-11",
+    "noteKind": "info"
+  },
+  {
+    "id": "frenchie-2025-upper-deck-c-11",
+    "franchise": "The Boys",
+    "character": "Frenchie",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-11 'Tomer Capone as Frenchie' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "This is the first standard trading card set for the show, released 20 August 2025 after a long delay from its planned 2023 launch. Lower-numbered episode cards in the same set may also picture the character, which would take precedence.",
+    "noteKind": "open"
+  },
+  {
+    "id": "a-train-2025-upper-deck-c-5",
+    "franchise": "The Boys",
+    "character": "A-Train",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-5 'Jessie T. Usher as A-Train' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "a-train-2025-upper-deck-c-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the earliest card confirmed so far, from the first standard set for the show (20 August 2025). The 2023 Vs. System card game has about 36 characters from the series and very likely includes this one, which would make that game card the first; lower-numbered episode cards in this set may also picture the character.",
+    "noteKind": "open"
+  },
+  {
+    "id": "the-deep-2025-upper-deck-c-7",
+    "franchise": "The Boys",
+    "character": "The Deep",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-7 'Chace Crawford as The Deep' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the earliest card confirmed so far, from the first standard set for the show (20 August 2025). The 2023 Vs. System card game has about 36 characters from the series and very likely includes this one, which would make that game card the first; lower-numbered episode cards in this set may also picture the character.",
+    "noteKind": "open"
+  },
+  {
+    "id": "black-noir-2025-upper-deck-c-12",
+    "franchise": "The Boys",
+    "character": "Black Noir",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-12 'Nathan Mitchell as Black Noir' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the earliest card confirmed so far, from the first standard set for the show (20 August 2025). The 2023 Vs. System card game has about 36 characters from the series and very likely includes this one, which would make that game card the first; lower-numbered episode cards in this set may also picture the character.",
+    "noteKind": "open"
+  },
+  {
+    "id": "kimiko-2025-upper-deck-c-10",
+    "franchise": "The Boys",
+    "character": "Kimiko",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-10 'Karen Fukuhara as Kimiko' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the earliest card confirmed so far, from the first standard set for the show (20 August 2025). The 2023 Vs. System card game has about 36 characters from the series and very likely includes this one, which would make that game card the first; lower-numbered episode cards in this set may also picture the character.",
+    "noteKind": "open"
+  },
+  {
+    "id": "mother-s-milk-2025-upper-deck-c-8",
+    "franchise": "The Boys",
+    "character": "Mother's Milk",
+    "year": 2025,
+    "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-8 'Laz Alonso as Mother's Milk' (USA, August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the earliest card confirmed so far, from the first standard set for the show (20 August 2025). The 2023 Vs. System card game has about 36 characters from the series and very likely includes this one, which would make that game card the first; lower-numbered episode cards in this set may also picture the character.",
+    "noteKind": "open"
+  },
+  {
+    "id": "sheldon-cooper-2012-cryptozoic-the-2",
+    "franchise": "The Big Bang Theory",
+    "character": "Sheldon Cooper",
+    "year": 2012,
+    "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #2 'Genetic Fraud' (USA, March 2012)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #1 is a text-only checklist, so the first picture card is #2, a sperm bank scene from the pilot showing Sheldon and Leonard side by side. The set came out on 23 March 2012. A P1 promo showing the five leads came with the April/May 2012 issue of Non-Sport Update, but it is not shown to predate the set. A Cardinal trivia game, The Big Bang Theory: Fact or Fiction (listed as 2011), had character cards that would be an earlier oddball if they show photos; that has not been confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "leonard-hofstadter-2012-cryptozoic-the-2",
+    "franchise": "The Big Bang Theory",
+    "character": "Leonard Hofstadter",
+    "year": 2012,
+    "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #2 'Genetic Fraud' (USA, March 2012)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #1 is a text-only checklist, so the first picture card is #2, a pilot scene with Leonard and Sheldon at the sperm bank. The set came out on 23 March 2012. A P1 promo showing the five leads came with the April/May 2012 issue of Non-Sport Update, but it is not shown to predate the set. A Cardinal trivia game, The Big Bang Theory: Fact or Fiction (listed as 2011), had character cards that would be an earlier oddball if they show photos; that has not been confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "penny-2012-cryptozoic-the-3",
+    "franchise": "The Big Bang Theory",
+    "character": "Penny",
+    "year": 2012,
+    "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #3 'String Theory Doodling' (USA, March 2012)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Penny first turns up on #3, where Sheldon shows her his whiteboard in the pilot. Cards #1 and #2 don't show her. A P1 promo showing the five leads came with the April/May 2012 issue of Non-Sport Update, but it is not shown to predate the set. A Cardinal trivia game, The Big Bang Theory: Fact or Fiction (listed as 2011), had character cards that would be an earlier oddball if they show photos; that has not been confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "howard-wolowitz-2012-cryptozoic-the-4",
+    "franchise": "The Big Bang Theory",
+    "character": "Howard Wolowitz",
+    "year": 2012,
+    "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #4 'Bon Douche' (USA, March 2012)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Howard is on the front of #4, trying his charm on Penny, who is wrapped in a towel. No earlier card in the set shows him. A P1 promo showing the five leads came with the April/May 2012 issue of Non-Sport Update, but it is not shown to predate the set. A Cardinal trivia game, The Big Bang Theory: Fact or Fiction (listed as 2011), had character cards that would be an earlier oddball if they show photos; that has not been confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rajesh-koothrappali-2012-cryptozoic-the-4",
+    "franchise": "The Big Bang Theory",
+    "character": "Rajesh Koothrappali",
+    "year": 2012,
+    "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #4 'Bon Douche' (USA, March 2012), back photo",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Raj first appears in the small photo on the back of #4, where he stands with Sheldon. His first front appearance comes later in the set. A P1 promo showing the five leads came with the April/May 2012 issue of Non-Sport Update, but it is not shown to predate the set. A Cardinal trivia game, The Big Bang Theory: Fact or Fiction (listed as 2011), had character cards that would be an earlier oddball if they show photos; that has not been confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bernadette-rostenkowski-2013-cryptozoic-the-62",
+    "franchise": "The Big Bang Theory",
+    "character": "Bernadette Rostenkowski",
+    "year": 2013,
+    "setInfo": "Cryptozoic The Big Bang Theory Seasons 3 & 4 #62 'Now when you say 'look after', you mean...' (USA, February 2013)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "bernadette-rostenkowski-2013-cryptozoic-the-62.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bernadette joined in season 3, so her first cards are in the Seasons 3 and 4 set, released 13 February 2013. She kisses Howard on #62, the lowest number known to show her, but cards #17, 20, 21, 32, 41 and 44 could still show her earlier.",
+    "noteKind": "info"
+  },
+  {
+    "id": "amy-farrah-fowler-2013-cryptozoic-the-49",
+    "franchise": "The Big Bang Theory",
+    "character": "Amy Farrah Fowler",
+    "year": 2013,
+    "setInfo": "Cryptozoic The Big Bang Theory Seasons 3 & 4 #49 'Excuse me, madam.' (USA, February 2013)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "amy-farrah-fowler-2013-cryptozoic-the-49.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Amy joined at the end of season 3, so her first cards are in the Seasons 3 and 4 set, released 13 February 2013. She meets Sheldon on #49, the lowest number known to show her, but cards #17, 20, 21, 32, 41 and 44 could still show her earlier.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sam-winchester-2006-inkworks-supernatural-sn-sd2006",
+    "franchise": "Supernatural",
+    "character": "Sam Winchester",
+    "year": 2006,
+    "setInfo": "Inkworks Supernatural Season One promo #SN-SD2006 (USA, San Diego Comic-Con, July 2006)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "sam-winchester-2006-inkworks-supernatural-sn-sd2006.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This Comic-Con promo of Sam and Dean was handed out in July 2006, four months before the Season One set came out in November 2006. The general SN-1, trade SN-T and web-only SN-i promos also show the brothers, but their release dates are unknown, so one of them could be earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "dean-winchester-2006-inkworks-supernatural-sn-sd2006",
+    "franchise": "Supernatural",
+    "character": "Dean Winchester",
+    "year": 2006,
+    "setInfo": "Inkworks Supernatural Season One promo #SN-SD2006 (USA, San Diego Comic-Con, July 2006)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "dean-winchester-2006-inkworks-supernatural-sn-sd2006.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This Comic-Con promo of Dean and Sam was handed out in July 2006, four months before the Season One set came out in November 2006. The general SN-1, trade SN-T and web-only SN-i promos also show the brothers, but their release dates are unknown, so one of them could be earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "john-winchester-2006-inkworks-supernatural-27",
+    "franchise": "Supernatural",
+    "character": "John Winchester",
+    "year": 2006,
+    "setInfo": "Inkworks Supernatural Season One #27 'Ramblin' Man' (USA, November 2006)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "John stays offscreen for most of season 1. His first card is #27, from the end of the episode Home. The BL-1 boxloader and his costume cards came out the same day but have higher numbers.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mary-winchester-2006-inkworks-supernatural-26",
+    "franchise": "Supernatural",
+    "character": "Mary Winchester",
+    "year": 2006,
+    "setInfo": "Inkworks Supernatural Season One #26 'Protector' (USA, November 2006)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "#26 shows Mary's spirit from the episode Home. The burning woman on #3 is Jessica, not Mary, and the Left Behind card #76 has a higher number.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bobby-singer-2007-inkworks-supernatural-61",
+    "franchise": "Supernatural",
+    "character": "Bobby Singer",
+    "year": 2007,
+    "setInfo": "Inkworks Supernatural Season Two #61 'Disaster' (USA, October 2007)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bobby is in the background behind Dean on #61. Season One has no card of him, even though he debuted in its finale. He is central in a group on #64, and his own card, Hunters H-5, came out the same day.",
+    "cameo": true,
+    "starringInstead": "bobby-singer-2007-inkworks-supernatural-h-5",
+    "noteKind": "info"
+  },
+  {
+    "id": "bobby-singer-2007-inkworks-supernatural-h-5",
+    "franchise": "Supernatural",
+    "character": "Bobby Singer",
+    "year": 2007,
+    "setInfo": "Inkworks Supernatural Season Two Hunters H-5 'Bobby Singer' (USA, October 2007)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "This Hunters insert is named for Bobby and came out the same day as the base set, so it is his first card where he is the subject.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ellen-harvelle-2007-inkworks-supernatural-15",
+    "franchise": "Supernatural",
+    "character": "Ellen Harvelle",
+    "year": 2007,
+    "setInfo": "Inkworks Supernatural Season Two #15 'No Secrets' (USA, October 2007)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Ellen debuted in the episode Everybody Loves a Clown, but its two cards, #5 and #6, show only the brothers. Her first picture is #15, in the Roadhouse.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jo-harvelle-2007-inkworks-supernatural-16",
+    "franchise": "Supernatural",
+    "character": "Jo Harvelle",
+    "year": 2007,
+    "setInfo": "Inkworks Supernatural Season Two #16 'In the Walls' (USA, October 2007)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "#16 shows Jo with Dean from the episode No Exit. Her Hunters card H-3 and autograph came out the same day.",
+    "noteKind": "info"
+  },
+  {
+    "id": "castiel-2016-cryptozoic-supernatural-3",
+    "franchise": "Supernatural",
+    "character": "Castiel",
+    "year": 2016,
+    "setInfo": "Cryptozoic Supernatural Seasons 4-6 #3 'Contacting Castiel' (USA, March 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Castiel debuted in September 2008, after Inkworks' last Supernatural set, so his first card is in Cryptozoic's Seasons 4-6 set of 2 March 2016. Its #1 title card shows only Sam and Dean and #2 is about Dean's resurrection, so #3 'Contacting Castiel' should be his first, though the picture on its front is still unconfirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "crowley-2016-cryptozoic-supernatural-33",
+    "franchise": "Supernatural",
+    "character": "Crowley",
+    "year": 2016,
+    "setInfo": "Cryptozoic Supernatural Seasons 4-6 #33 'Crowley Enters the Game' (USA, March 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Crowley debuted in season 5, and his first card is in the 2016 Seasons 4-6 set. #33 is the first card named for him; no earlier card in the set is known to show him. Mark Sheppard also has an autograph in the set.",
+    "noteKind": "info"
   }
 ]
