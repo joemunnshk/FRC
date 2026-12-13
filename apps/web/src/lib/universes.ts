@@ -81,6 +81,16 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'The Lord of the Rings TCG': 'The Lord of the Rings',
 }
 
+/**
+ * The universe a franchise counts under when picking each universe's first
+ * card. Pokémon Characters (Ash, Misty, Team Rocket...) is its own shelf in
+ * the Franchise filter (Joe, 13 Dec), but they are the Pokémon world's
+ * people, so Pokémon keeps a single franchise first.
+ */
+export function firstsUniverse(franchise: string): string {
+  return franchise.trim() === 'Pokémon Characters' ? 'Pokémon' : getUniverse(franchise)
+}
+
 /** The universe a franchise sits in. Unmapped franchises stand on their own. */
 export function getUniverse(franchise: string): string {
   const name = franchise.trim()

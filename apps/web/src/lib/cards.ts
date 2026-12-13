@@ -2,7 +2,7 @@ import raw from '../data/cards.json'
 import HEAD_IDS from '../data/heads.json'
 import POKEDEX from '../data/pokedex.json'
 import CONCEPTS from '../data/search-concepts.json'
-import { getUniverse } from './universes'
+import { firstsUniverse, getUniverse } from './universes'
 export * from './cardBasics'
 import type { Card, Category, DexEntry, Tab, View } from './cardBasics'
 import { TAB_IDS } from './cardBasics'
@@ -133,7 +133,7 @@ function firstPerUniverse(pool: Card[]): Card[] {
   const best = new Map<string, Card>()
   for (const card of pool) {
     if (!cardExists(card)) continue
-    const universe = getUniverse(card.franchise)
+    const universe = firstsUniverse(card.franchise)
     const held = best.get(universe)
     if (!held) {
       best.set(universe, card)
