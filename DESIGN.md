@@ -248,10 +248,13 @@ alone.
 ## Easter eggs
 
 The reference database has one piece of play in it, and it is kept on a short
-lead. Nineteen typed words set off an effect for a second or two: `mario`,
-`007`, `drake`, `joel`, `yugioh`, `pokemon`, `disney`, `dc`, `marvel`,
-`first`, `shiny`, `psa 10`, `sold`, `menko`, `xyzzy`, `tattoo`, `konami`,
-`holy grail` and `joe`. Each rests on something true about the collection —
+lead. Typed words set off an effect for a second or two: `mario`, `007`,
+`drake`, `joel`, `yugioh`, `pokemon`, `disney`, `dc`, `marvel`, `first`,
+`shiny`, `psa 10`, `sold`, `menko`, `carddass`, `corocoro`, `black lotus`,
+`1931`, `centering`, `misprint`, `unnumbered`, `wax`, `xyzzy`, `tattoo`,
+`konami`, `holy grail`, `batman`, `the force`, `barrel roll`, `upside down`,
+`sticker`, `rookie` and `joe`. The eggs page lists them all from
+`src/lib/eggs.ts`. Each rests on something true about the collection —
 Mario's ramp is the overworld because his first card is two years older than
 the game those colours come from; `dc` folds a tile down the middle because
 DC's strangest entry here is a Comic Book Foldee.

@@ -509,6 +509,27 @@ function vocabulary() {
 }
 vocabulary()
 
+/* Pages decide what to draw from the router's rendered match, not from the
+   address bar, which runs ahead of or behind the page during a page change
+   and flashed the wrong page for a frame (Joe, 13 Dec). Only the search box
+   and the header may read the address, for behaviour, not for drawing. */
+function addressReads() {
+  const path = require('path')
+  const ALLOWED = new Set(['components/SiteSearch.tsx', 'routes/__root.tsx'])
+  const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(path.join(dir, e.name)) : /\.tsx?$/.test(e.name) ? [path.join(dir, e.name)] : [])
+  for (const file of walk(ROOT + '/src')) {
+    const rel = path.relative(ROOT + '/src', file)
+    if (ALLOWED.has(rel)) continue
+    const text = fs.readFileSync(file, 'utf8')
+    text.split('\n').forEach((line, i) => {
+      if (/resolvedLocation|\bs\.location\b|state\.location\b|useLocation\(|window\.location\.pathname/.test(line) && !/^\s*(\/\/|\*|\/\*)/.test(line))
+        add('code: page drawn from the address bar', `${rel}:${i + 1}`)
+    })
+  }
+}
+addressReads()
+
 // ---- report ----
 shopSearches().then(report)
 function report() {

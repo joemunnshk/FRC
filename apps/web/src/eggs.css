@@ -641,3 +641,99 @@
     transform: none;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Six more (13 Dec): batman, the force, barrel roll, upside down, sticker,
+   rookie. Transform, filter and pseudo-elements only, like the rest.
+   --------------------------------------------------------------------------- */
+
+/* batman: the page goes dark under a spotlight. */
+.egg-batman::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 30%, transparent 0 14vmin, rgba(0, 0, 0, 0.82) 30vmin);
+  animation: egg-fade-in-out 2.6s var(--ease) both;
+}
+
+@keyframes egg-fade-in-out {
+  0%, 100% { opacity: 0; }
+  20%, 75% { opacity: 1; }
+}
+
+/* the force: the grid tips back like the opening crawl, then returns. */
+.egg-force .card-grid {
+  transform-origin: 50% 0;
+  animation: egg-crawl 2.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes egg-crawl {
+  0%, 100% { transform: perspective(900px) rotateX(0deg); }
+  30%, 70% { transform: perspective(900px) rotateX(28deg); }
+}
+
+/* barrel roll: one full turn. */
+.egg-roll .card-grid {
+  animation: egg-roll 1.2s cubic-bezier(0.45, 0, 0.25, 1);
+}
+
+@keyframes egg-roll {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* upside down: flipped, and lit red. */
+.egg-upside .card-grid {
+  animation: egg-upside 2.8s var(--ease);
+}
+
+@keyframes egg-upside {
+  0%, 100% { transform: rotate(0deg); filter: none; }
+  25%, 75% { transform: rotate(180deg); filter: sepia(0.6) hue-rotate(-30deg) saturate(2.2) brightness(0.7); }
+}
+
+/* sticker: every picture lifts at a corner. */
+.egg-sticker .card-tile .tile-thumb img {
+  transform-origin: 0 100%;
+  animation: egg-peel 2.4s var(--ease);
+}
+
+@keyframes egg-peel {
+  0%, 100% { transform: none; }
+  35%, 70% { transform: perspective(500px) rotateX(12deg) rotateY(-18deg) skewY(-2deg); }
+}
+
+/* rookie: an RC stamp on every card. */
+.egg-rookie .card-tile .tile-thumb::before {
+  content: 'RC';
+  position: absolute;
+  top: 10%;
+  right: 8%;
+  z-index: 3;
+  padding: 0.2rem 0.45rem;
+  border: 2px solid var(--accent);
+  border-radius: 4px;
+  color: var(--accent);
+  font: 700 0.9rem/1 var(--mono);
+  letter-spacing: 0.06em;
+  transform: rotate(-12deg);
+  animation: egg-stamp 400ms cubic-bezier(0.2, 1.4, 0.4, 1) backwards;
+}
+
+@keyframes egg-stamp {
+  from { transform: rotate(-12deg) scale(2.2); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .egg-batman::before,
+  .egg-force .card-grid,
+  .egg-roll .card-grid,
+  .egg-upside .card-grid,
+  .egg-sticker .card-tile .tile-thumb img,
+  .egg-rookie .card-tile .tile-thumb::before {
+    animation: none;
+  }
+  .egg-batman::before { display: none; }
+}

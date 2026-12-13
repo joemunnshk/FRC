@@ -9450,3 +9450,14 @@ body {
     flex-basis: clamp(170px, 15vw, 215px);
   }
 }
+
+/* Random FRC sits inside the bar, after Suggest Changes, and the bar is only
+   as wide as what it holds (Joe, 13 Dec). */
+@media (min-width: 641px) {
+  .topbar-inner { flex: 0 1 auto; width: fit-content; max-width: 100%; }
+  .topbar-random {
+    height: auto; padding: 0.35rem 0.2rem; border: 0; border-radius: 6px;
+    background: none; box-shadow: none; white-space: nowrap;
+  }
+  .topbar-random:hover { border-color: transparent; color: #fff; }
+}

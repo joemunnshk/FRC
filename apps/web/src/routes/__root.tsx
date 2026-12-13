@@ -8,8 +8,21 @@ import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LEGAL_READY } from '../lib/legal'
 import SITE_STATS from '../data/site-stats.json'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
+import { warmBeforeLeaving } from '../lib/warmPage'
+
+/* The address shown last. A page change waits for the next page's first
+   pictures (lib/warmPage.ts), so no page arrives as empty boxes; a change
+   to the query string alone, a filter or a card panel, never waits. */
+let shownPath: string | null = null
 
 export const Route = createRootRoute({
+  beforeLoad: async ({ location, cause }) => {
+    if (typeof window === 'undefined' || cause === 'preload') return
+    const from = shownPath
+    shownPath = location.pathname
+    if (from === null || from === location.pathname) return
+    await warmBeforeLeaving(location.pathname)
+  },
   component: RootLayout,
   notFoundComponent: NotFound,
 })
@@ -101,9 +114,9 @@ function RootLayout() {
               </Link>
             )}
           </nav>
+          <TopRandom />
           <MastMenu cardId={cardId} />
         </div>
-        <TopRandom />
       </header>
       {/* The gallery, the toolbar, the h1 and all 320 card pages used to sit
           outside every landmark: the page had only a header and a footer. */}
@@ -241,7 +254,7 @@ function BackToTop() {
  * (Joe, 12 Dec 2026: "use a burger menu on mobile to have suggest edit
  * there"). It closes on a choice, on Escape and on a tap outside.
  */
-/* Random, in its own box beside the bar on a desktop (Joe, 13 Dec). On a
+/* Random FRC, at the end of the bar on a desktop (Joe, 13 Dec). On a
    list it opens a card over the list, as the list's own button did; on any
    other page it goes to a random card's page. */
 function TopRandom() {
@@ -264,7 +277,7 @@ function TopRandom() {
         <circle cx="4.6" cy="11.4" r="1.25" />
         <circle cx="11.4" cy="11.4" r="1.25" />
       </svg>
-      Random
+      Random FRC
     </button>
   )
 }

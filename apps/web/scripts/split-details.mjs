@@ -34,7 +34,7 @@ const stats = {
 writeFileSync(join(root, 'src/data/detail-stats.json'), JSON.stringify(stats, null, 2) + '\n')
 console.log(`card-data: ${all.length} files; stats ${JSON.stringify(stats)}`)
 
-// The header and footer show the collection's size and the latest day's
+// The header and footer show the collection's size and the past week's
 // additions. Written here, small, so those two numbers do not make every
 // page import the whole of cards.json.
 {
@@ -46,6 +46,8 @@ console.log(`card-data: ${all.length} files; stats ${JSON.stringify(stats)}`)
     .map((c) => added[c.id])
     .filter(Boolean)
   const latest = shown.reduce((a, b) => (b > a ? b : a), '')
-  const site = { total: cards.length, latest, latestCount: shown.filter((d) => d === latest).length }
+  // New counts the last seven days, up to the day of the build (Joe, 13 Dec).
+  const since = new Date(Date.now() - 6 * 86400000).toISOString().slice(0, 10)
+  const site = { total: cards.length, latest, since, latestCount: shown.filter((d) => d >= since).length }
   writeFileSync(join(root, 'src/data/site-stats.json'), JSON.stringify(site) + '\n')
 }

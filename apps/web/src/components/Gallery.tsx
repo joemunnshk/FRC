@@ -417,11 +417,13 @@ export function HomePage() {
      this is "/universe", not "/FRC/universe". The base is stripped anyway
      when it is there, because a prerendered page hydrates from the real
      document location before the router has normalised it. */
-  /* The address the list was drawn for. While the router loads the next
-     page (a card, say) the location already says /cards/..., and reading
-     that here flashed the "No list by that name" 404 for a frame. The
-     resolved location only moves once the new page is ready. */
-  const pathname = useRouterState({ select: (s) => (s.resolvedLocation ?? s.location).pathname })
+  /* The list comes from the page the router is actually drawing, never from
+     the address bar. The address runs ahead of the page or lags behind it
+     while a page change is under way: leaving for a card it already said
+     /cards/..., and arriving from the Definition page it still said
+     /method/, and both times this drew "No list by that name" for a frame
+     (Joe, 13 Dec). The rendered match is the page on screen, always. */
+  const pathname = useRouterState({ select: (s) => s.matches[s.matches.length - 1]?.pathname ?? '/' })
   const fromPath = listFromPath(stripBase(pathname))
   /* A name that is not a list: /FRC/nonsense matched the /$list route. This
      was the route's loader until the loader cost the page its server-rendered
