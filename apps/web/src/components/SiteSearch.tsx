@@ -12,16 +12,6 @@ const loadLib = () => (libPromise ??= import('../lib/cards'))
 const thumbSrc = (image: string) =>
   `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
-/** Names that start with what was typed come first, then names that hold
-    it, then cards that match on set or franchise. */
-function rank(card: Card, q: string): number {
-  const name = card.character.toLowerCase()
-  if (name.startsWith(q)) return 0
-  if (name.split(/[\s-]+/).some((w) => w.startsWith(q))) return 1
-  if (name.includes(q)) return 2
-  return 3
-}
-
 /** The lists the gallery serves, as paths. */
 const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/
 
@@ -57,21 +47,37 @@ export function SiteSearch({
 
   const query = q.trim().toLowerCase()
   const matches = useMemo(() => {
-    if (!suggest || !lib || query.length < 2) return { list: [] as Card[], total: 0 }
-    const seen = new Set<string>()
-    const all = lib.cards.filter((c) => {
+    const none = { list: [] as Card[], total: 0, groups: [] as { name: string; count: number }[] }
+    if (!suggest || !lib || query.length < 2) return none
+    const scored: { card: Card; tier: number }[] = []
+    const byUniverse = new Map<string, number>()
+    for (const c of lib.cards) {
       // Only the cards the lists show by default: stand-ins (the first
       // non-sticker, ordinary or starring card) appear when a switch is off.
-      if (!c.categories.some((k) => k === 'rookies' || k === 'media' || k === 'tcg' || k === 'pokemon')) return false
-      const key = c.id
-      if (seen.has(key) || !lib.matchesSearch(c, query)) return false
-      seen.add(key)
-      return true
-    })
-    all.sort((a, b) => rank(a, query) - rank(b, query) || a.year - b.year)
-    return { list: all.slice(0, 6), total: all.length }
+      if (!c.categories.some((k) => k === 'rookies' || k === 'media' || k === 'tcg' || k === 'pokemon')) continue
+      const tier = lib.searchTier(c, query)
+      if (tier < 0) continue
+      scored.push({ card: c, tier })
+      const u = lib.getUniverse(c.franchise)
+      byUniverse.set(u, (byUniverse.get(u) ?? 0) + 1)
+    }
+    scored.sort((a, b) => a.tier - b.tier || a.card.year - b.card.year)
+    /* A franchise whose name holds what was typed gets its own row on top,
+       which opens that franchise's list: "marvel" wants Marvel, not the
+       oldest card that mentions it. */
+    const q = lib.normaliseQuery(query)
+    const groups = [...byUniverse.entries()]
+      .filter(([u]) => {
+        const n = lib.normaliseQuery(u)
+        return n.startsWith(q) || n.split(' ').some((w) => w.startsWith(q))
+      })
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 3)
+      .map(([name, count]) => ({ name, count }))
+    return { list: scored.slice(0, groups.length ? 5 : 6).map((x) => x.card), total: scored.length, groups }
   }, [suggest, lib, query])
-  const showList = open && matches.list.length > 0
+  const showList = open && (matches.list.length > 0 || matches.groups.length > 0)
+  const rows = matches.groups.length + matches.list.length
 
   useEffect(() => setActive(-1), [query])
 
@@ -105,17 +111,33 @@ export function SiteSearch({
     }
   }
 
+  function pickGroup(universe: string) {
+    setOpen(false)
+    setQ('')
+    input.current?.blur()
+    // Pokémon has no franchise filter, so a franchise opens on Rookies there.
+    const to = onList && !path.startsWith('/pokemon') ? path : '/'
+    navigate({ to, search: { universe } } as never).then(() =>
+      setTimeout(() => {
+        const bar = document.querySelector<HTMLElement>('.toolbar')
+        const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76
+        if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - top })
+      }, 60),
+    )
+  }
+
   function onKey(e: React.KeyboardEvent) {
     if (!showList) return
     if (e.key === 'ArrowDown') {
       e.preventDefault()
-      setActive((i) => (i + 1) % matches.list.length)
+      setActive((i) => (i + 1) % rows)
     } else if (e.key === 'ArrowUp') {
       e.preventDefault()
-      setActive((i) => (i <= 0 ? matches.list.length - 1 : i - 1))
+      setActive((i) => (i <= 0 ? rows - 1 : i - 1))
     } else if (e.key === 'Enter' && active >= 0) {
       e.preventDefault()
-      pick(matches.list[active])
+      if (active < matches.groups.length) pickGroup(matches.groups[active].name)
+      else pick(matches.list[active - matches.groups.length])
     } else if (e.key === 'Escape') {
       setOpen(false)
     }
@@ -241,8 +263,30 @@ export function SiteSearch({
       ) : null}
       {showList && (
         <div className="search-suggest" id={`${id}-list`} role="listbox" aria-label="Matching cards">
-          <p className="search-suggest-head" aria-hidden="true">Cards</p>
-          {matches.list.map((card, i) => (
+          {matches.groups.length > 0 && (
+            <p className="search-suggest-head" aria-hidden="true">Franchises</p>
+          )}
+          {matches.groups.map((g, i) => (
+            <button
+              key={g.name}
+              id={`${id}-opt-${i}`}
+              type="button"
+              role="option"
+              aria-selected={i === active}
+              className={`search-suggest-row search-suggest-group${i === active ? ' is-active' : ''}`}
+              onPointerEnter={() => setActive(i)}
+              onClick={() => pickGroup(g.name)}
+            >
+              <span className="search-suggest-name">{g.name}</span>
+              <span className="search-suggest-set">{g.count} {g.count === 1 ? 'card' : 'cards'}</span>
+            </button>
+          ))}
+          {matches.list.length > 0 && (
+            <p className="search-suggest-head" aria-hidden="true">Cards</p>
+          )}
+          {matches.list.map((card, j) => {
+            const i = j + matches.groups.length
+            return (
             <button
               key={card.id}
               id={`${id}-opt-${i}`}
@@ -264,7 +308,8 @@ export function SiteSearch({
                 <span className="search-suggest-meta">{card.franchise}</span>
               </span>
             </button>
-          ))}
+            )
+          })}
           {matches.total > matches.list.length && (
             <button type="submit" className="search-suggest-all">
               See all {matches.total} matches

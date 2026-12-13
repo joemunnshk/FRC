@@ -384,6 +384,34 @@ export function matchesSearch(card: Card, query: string): boolean {
   return q.split(' ').every((token) => h.words.some((word) => wordMatches(token, word)))
 }
 
+/**
+ * How well a card matches, for ordering search suggestions. Lower is better;
+ * -1 is no match. A card found only by the typo-tolerant comparison comes
+ * last (Joe, 13 Dec), after every card that holds the words as typed.
+ *   0 the name starts with it, 1 a word of the name starts with it,
+ *   2 the name holds it, 3 the franchise, set or Pokédex details hold it,
+ *   4 found only by allowing for a typo.
+ */
+export function searchTier(card: Card, query: string): number {
+  if (!matchesSearch(card, query)) return -1
+  const q = normalise(query)
+  const name = normalise(card.character)
+  if (name.startsWith(q)) return 0
+  if (name.split(' ').some((w) => w.startsWith(q))) return 1
+  if (name.includes(q) || name.replace(/ /g, '').includes(q.replace(/ /g, ''))) return 2
+  const h = haystack(card)
+  if (/^[0-9]+$/.test(q) || h.plain.includes(q)) return 3
+  const compact = q.replace(/ /g, '')
+  if (compact.length >= 2 && h.compact.includes(compact)) return 3
+  if (q.split(' ').every((t) => h.words.some((w) => w.startsWith(t)))) return 3
+  return 4
+}
+
+export { getUniverse }
+
+/** Search text in the same normal form the matcher uses. */
+export const normaliseQuery = normalise
+
 /** Every certified copy of this card, or null where PSA's report has not been read. */
 export function popValue(card: Card): number | null {
   return card.psaPop ? card.psaPop.total : null

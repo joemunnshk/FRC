@@ -9349,3 +9349,5 @@ body {
   border-top: 1px solid #262a31; font: 500 0.8125rem 'Geist', var(--sans); color: var(--accent); cursor: pointer;
 }
 .search-suggest-all:hover { text-decoration: underline; text-underline-offset: 3px; }
+.search-suggest-group { justify-content: space-between; padding-top: 0.6rem; padding-bottom: 0.6rem; }
+.search-suggest-head:not(:first-child) { margin-top: 0.5rem; }
