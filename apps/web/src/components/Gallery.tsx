@@ -5,7 +5,7 @@ import {
   useRouterState,
   useSearch,
 } from '@tanstack/react-router'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import {
   cards,
@@ -230,21 +230,57 @@ function TickRow({
   children: React.ReactNode
 }) {
   const help = RULES.filters.find((f) => f.id === id)!
-  /* The text hangs from the row's right edge, unless the tickboxes have
-     wrapped to the left of the window and it would run off the screen. */
-  const [fromLeft, setFromLeft] = useState(false)
+  /* Shown while the pointer is over the (i) or the text, and kept open by a
+     click until the next click elsewhere (Joe, 13 Dec). The text is placed
+     against the window, not the row: the switch strip folds away by
+     clipping its overflow, and a box hanging below it was clipped with it,
+     so pressing the (i) appeared to do nothing. */
+  const [hover, setHover] = useState(false)
+  const leaveTimer = useRef<number | undefined>(undefined)
+  const btnRef = useRef<HTMLButtonElement>(null)
+  const [pos, setPos] = useState<{ top: number; left: number } | null>(null)
+  const shown = open || hover
+  useLayoutEffect(() => {
+    if (!shown) return
+    const place = () => {
+      const b = btnRef.current?.getBoundingClientRect()
+      if (!b) return
+      const width = Math.min(304, window.innerWidth - 16)
+      const left = Math.max(8, Math.min(b.left + b.width / 2 - width / 2, window.innerWidth - width - 8))
+      setPos({ top: b.bottom + 8, left })
+    }
+    place()
+    window.addEventListener('scroll', place, { passive: true })
+    window.addEventListener('resize', place)
+    return () => {
+      window.removeEventListener('scroll', place)
+      window.removeEventListener('resize', place)
+    }
+  }, [shown])
+  const enter = () => {
+    window.clearTimeout(leaveTimer.current)
+    if (window.matchMedia('(hover: hover)').matches) setHover(true)
+  }
+  const leave = () => {
+    window.clearTimeout(leaveTimer.current)
+    leaveTimer.current = window.setTimeout(() => setHover(false), 120)
+  }
   return (
     <div className={`tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`}>
       {children}
       <button
+        ref={btnRef}
         type="button"
-        className="tick-info"
+        className={`tick-info${open ? ' is-pinned' : ''}`}
         aria-label={`About “${label}”`}
-        aria-expanded={open}
+        aria-expanded={shown}
         aria-controls={`tick-tip-${id}`}
-        onClick={(e) => {
-          const row = e.currentTarget.parentElement!.getBoundingClientRect()
-          setFromLeft(row.right < 330)
+        onPointerEnter={enter}
+        onPointerLeave={leave}
+        onFocus={enter}
+        onBlur={leave}
+        onClick={() => {
+          setHover(false)
           onToggle(open ? null : id)
         }}
       >
@@ -254,7 +290,15 @@ function TickRow({
           <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
         </svg>
       </button>
-      <div id={`tick-tip-${id}`} className={`tick-tip${fromLeft ? ' from-left' : ''}`} hidden={!open}>
+      <div
+        id={`tick-tip-${id}`}
+        role="tooltip"
+        className="tick-tip"
+        hidden={!shown || !pos}
+        style={pos ? { position: 'fixed', top: pos.top, left: pos.left, right: 'auto' } : undefined}
+        onPointerEnter={enter}
+        onPointerLeave={leave}
+      >
         {help.body}
         {help.link && (
           <Link to="/contribute/" className="tick-tip-link">
@@ -1042,10 +1086,7 @@ export function HomePage() {
                 /* A touch screen has no hover, so there the "i" is its own
                    target: a tap on it opens the definition and leaves the
                    list alone. Anywhere else on the pill switches list. */
-                if (
-                  (e.target as Element).closest('.tab-info-hit') &&
-                  window.matchMedia('(hover: none)').matches
-                ) {
+                if ((e.target as Element).closest('.tab-info-hit')) {
                   setTipOpen((open) => (open === c ? null : c))
                   return
                 }

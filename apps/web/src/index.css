@@ -8184,3 +8184,19 @@ body {
     background: var(--bg-page);
   }
 }
+
+/* The (i) text sits against the window now, so it is never clipped by the
+   folding switch strip. Its width is set here; its place comes from script. */
+.tick-tip {
+  width: min(19rem, calc(100vw - 16px));
+  z-index: 60;
+}
+
+/* A click on a tab's (i) keeps its text open until the next click
+   elsewhere, on every screen, not only touch (Joe, 13 Dec). */
+.toolbar .tab .tab-tip.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: none;
+}
