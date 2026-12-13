@@ -29,8 +29,10 @@ export interface CardDetail {
   exampleCert: ExampleCert | null
   /** References for this entry's claims. */
   sources: Source[]
-  /** A collector whose photographs or research the entry uses, with permission. */
-  credit?: { what: string; name: string; url: string }
+  /** Whose photograph or research the entry uses. `permission` is set only
+      where the owner has given it (Satoshi Finds, mariomenko.com,
+      batmanmenko.com, The World of Playing Cards). */
+  credit?: { what: string; name: string; url: string; permission?: boolean }
 }
 
 /** A card with its detail folded back in, as a card's own page wants it. */

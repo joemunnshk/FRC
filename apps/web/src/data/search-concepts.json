@@ -1766,5 +1766,62 @@
  "mario world": [
   "@Super Mario",
   "@Donkey Kong"
+ ],
+ "bandicoots": [
+  "Crash Bandicoot",
+  "Coco Bandicoot"
+ ],
+ "crash villains": [
+  "Doctor Neo Cortex",
+  "N. Gin",
+  "Doctor N. Tropy",
+  "Tiny Tiger",
+  "Dingodile",
+  "Doctor Nitrus Brio",
+  "Ripper Roo",
+  "Komodo Brothers"
+ ],
+ "cortex minions": [
+  "N. Gin",
+  "Tiny Tiger",
+  "Dingodile",
+  "Ripper Roo",
+  "Komodo Brothers",
+  "Doctor N. Tropy"
+ ],
+ "crash bosses": [
+  "Doctor Neo Cortex",
+  "N. Gin",
+  "Doctor N. Tropy",
+  "Tiny Tiger",
+  "Dingodile",
+  "Doctor Nitrus Brio",
+  "Ripper Roo",
+  "Komodo Brothers"
+ ],
+ "crash allies": [
+  "Aku Aku",
+  "Coco Bandicoot",
+  "Polar",
+  "Pura"
+ ],
+ "uncharted villains": [
+  "Harry Flynn",
+  "Zoran Lazarević",
+  "Karl Schäfer"
+ ],
+ "drake crew": [
+  "Nathan Drake",
+  "Victor Sullivan",
+  "Elena Fisher",
+  "Chloe Frazer"
+ ],
+ "precursor legacy": [
+  "Jak",
+  "Daxter"
+ ],
+ "jak and daxter": [
+  "Jak",
+  "Daxter"
  ]
 }

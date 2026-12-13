@@ -759,7 +759,8 @@
     "credit": {
       "what": "Menko photographs and research by",
       "name": "batmanmenko.com",
-      "url": "https://batmanmenko.com/"
+      "url": "https://batmanmenko.com/",
+      "permission": true
     }
   },
   "spiderman-1966-donruss": {
@@ -1370,7 +1371,8 @@
     "credit": {
       "what": "Photographs and research by",
       "name": "mariomenko.com",
-      "url": "https://mariomenko.com/"
+      "url": "https://mariomenko.com/",
+      "permission": true
     }
   },
   "warcraft-2006-upper-deck": {
@@ -2242,52 +2244,6 @@
       }
     ]
   },
-  "ellie-2025-secret-lair": {
-    "description": "The Last of Us went twelve years without a trading card of its own characters. Ellie’s first is a Magic card: Wizards of the Coast put Joel, Ellie and Abby into a Secret Lair drop in October 2025, each of them a Legendary Creature — Human Survivor. Ellie is a 2/1 for two mana whose ability, Distract the Horde, turns an attacking creature into a Cordyceps Infected token pointed at its own side. Art by Irvin Rodriguez.",
-    "funFacts": [
-      "A 2/1 for two, with Partner—Survivors, so she and Joel can lead a deck together",
-      "Her ability is named Distract the Horde and makes the attacker’s own zombie",
-      "She is the first card of the character, twelve years after the game. Ellie first appeared in the comic American Dreams in April 2013, not on cardboard"
-    ],
-    "estimatedValue": "Measured on this card: ungraded singles run $1.75 to $4.99, clustering around $2 to $5, from sold listings of the non-foil. The rainbow foil of the same card is a separate market at roughly three times that.",
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "MTGStocks: Secret Lair x The Last of Us prints",
-        "url": "https://www.mtgstocks.com/prints/133859"
-      },
-      {
-        "label": "Wikipedia: The Last of Us",
-        "url": "https://en.wikipedia.org/wiki/The_Last_of_Us"
-      },
-      {
-        "label": "Wikipedia: The Last of Us: American Dreams",
-        "url": "https://en.wikipedia.org/wiki/The_Last_of_Us:_American_Dreams"
-      }
-    ]
-  },
-  "joel-2025-secret-lair": {
-    "description": "Joel’s first card, and like Ellie’s it is a Magic card rather than anything from the game itself. A 4/4 for five with menace, who grows and draws a card whenever a creature token dies, which in this deck means whenever one of the infected does. Art by Yongjae Choi, showing him on the overgrown motorway outside the quarantine zone.",
-    "funFacts": [
-      "A 4/4 with menace for five mana, and he grows every time a token creature dies",
-      "Partner—Survivors pairs him with Ellie, which is the whole joke of the drop",
-      "The Secret Lair went on sale on 27 October 2025 at $39.99 non-foil"
-    ],
-    "estimatedValue": "Measured on this card: ungraded singles run $2.76 to $4.69, clustering between $3 and $4.50. The foil is a separate market.",
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "MTGStocks: Secret Lair x The Last of Us prints",
-        "url": "https://www.mtgstocks.com/prints/133859"
-      },
-      {
-        "label": "Wikipedia: The Last of Us",
-        "url": "https://en.wikipedia.org/wiki/The_Last_of_Us"
-      }
-    ]
-  },
   "abby-2025-secret-lair": {
     "description": "Abby arrived in 2020 and reached cardboard in 2025, in the Part II half of the same Secret Lair drop. A 4/4 who makes Cordyceps Infected tokens equal to the mana spent on her, and then enters under an opponent’s control. It is a card that joins the other side, the most on-the-nose piece of design in the drop.",
     "funFacts": [
@@ -2568,7 +2524,8 @@
     "credit": {
       "what": "Research by",
       "name": "mariomenko.com",
-      "url": "https://mariomenko.com/"
+      "url": "https://mariomenko.com/",
+      "permission": true
     }
   },
   "yoshi-1991-carddass": {
@@ -2631,7 +2588,8 @@
     "credit": {
       "what": "Research by",
       "name": "mariomenko.com",
-      "url": "https://mariomenko.com/"
+      "url": "https://mariomenko.com/",
+      "permission": true
     }
   },
   "darth-vader-1977-topps": {
@@ -3008,7 +2966,8 @@
     "credit": {
       "what": "Menko photograph and research by",
       "name": "batmanmenko.com",
-      "url": "https://batmanmenko.com/"
+      "url": "https://batmanmenko.com/",
+      "permission": true
     }
   },
   "joker-1966-topps": {
@@ -3064,7 +3023,8 @@
     "credit": {
       "what": "Menko photograph and research by",
       "name": "batmanmenko.com",
-      "url": "https://batmanmenko.com/"
+      "url": "https://batmanmenko.com/",
+      "permission": true
     }
   },
   "catwoman-1966-topps": {
@@ -4127,7 +4087,8 @@
     "credit": {
       "what": "Research by",
       "name": "mariomenko.com",
-      "url": "https://mariomenko.com/"
+      "url": "https://mariomenko.com/",
+      "permission": true
     }
   },
   "vegeta-1989-carddass": {
@@ -6274,7 +6235,8 @@
     "credit": {
       "what": "Research by",
       "name": "mariomenko.com",
-      "url": "https://mariomenko.com/"
+      "url": "https://mariomenko.com/",
+      "permission": true
     }
   },
   "kirby-1993-carddass": {
@@ -9371,7 +9333,8 @@
     "credit": {
       "what": "Research by",
       "name": "mariomenko.com",
-      "url": "https://mariomenko.com/"
+      "url": "https://mariomenko.com/",
+      "permission": true
     }
   },
   "daisy-1990-carddass": {
@@ -40559,7 +40522,8 @@
     "credit": {
       "what": "Research by",
       "name": "mariomenko.com",
-      "url": "https://mariomenko.com/"
+      "url": "https://mariomenko.com/",
+      "permission": true
     }
   },
   "luigi-1983-amada-mario-bros-menko": {
@@ -40608,7 +40572,8 @@
     "credit": {
       "what": "Photographs and research by",
       "name": "Ben Gilmore, mariomenko.com",
-      "url": "https://mariomenko.com/"
+      "url": "https://mariomenko.com/",
+      "permission": true
     }
   },
   "igglybuff-2000-crossing-the-ruins": {
@@ -46344,7 +46309,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/luffy-files"
+      "url": "https://www.satoshifinds.org/luffy-files",
+      "permission": true
     }
   },
   "zoro-1998-shonen-jump": {
@@ -46378,7 +46344,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/luffy-files"
+      "url": "https://www.satoshifinds.org/luffy-files",
+      "permission": true
     }
   },
   "nami-1998-shonen-jump": {
@@ -46412,7 +46379,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/luffy-files"
+      "url": "https://www.satoshifinds.org/luffy-files",
+      "permission": true
     }
   },
   "krillin-1988-amada-21": {
@@ -46941,7 +46909,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001",
+      "permission": true
     }
   },
   "hermione-granger-2000-mystery-at-hogwarts": {
@@ -46974,7 +46943,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001",
+      "permission": true
     }
   },
   "ron-weasley-2000-mystery-at-hogwarts": {
@@ -47007,7 +46977,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001",
+      "permission": true
     }
   },
   "severus-snape-2000-mystery-at-hogwarts": {
@@ -47040,7 +47011,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001",
+      "permission": true
     }
   },
   "shrek-2001-dart-promo-p1": {
@@ -47066,7 +47038,8 @@
     "credit": {
       "what": "Photograph by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart"
+      "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart",
+      "permission": true
     }
   },
   "donkey-2001-dart-promo-p1": {
@@ -47091,7 +47064,8 @@
     "credit": {
       "what": "Photograph by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart"
+      "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart",
+      "permission": true
     }
   },
   "princess-fiona-2001-dart-promo-p1": {
@@ -47116,7 +47090,8 @@
     "credit": {
       "what": "Photograph by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart"
+      "url": "https://www.satoshifinds.org/blog/shrek-trading-cards-2001-dart",
+      "permission": true
     }
   },
   "albus-dumbledore-2000-mystery-at-hogwarts": {
@@ -47145,7 +47120,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001",
+      "permission": true
     }
   },
   "albus-dumbledore-2001-wotc": {
@@ -47194,7 +47170,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001",
+      "permission": true
     }
   },
   "rubeus-hagrid-2001-wotc": {
@@ -47243,7 +47220,8 @@
     "credit": {
       "what": "Found through research by",
       "name": "Satoshi Finds",
-      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+      "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001",
+      "permission": true
     }
   },
   "minerva-mcgonagall-2001-quidditch-cup": {
@@ -47660,7 +47638,8 @@
     "credit": {
       "what": "Photographs and research by",
       "name": "Ben Gilmore, mariomenko.com",
-      "url": "https://mariomenko.com/"
+      "url": "https://mariomenko.com/",
+      "permission": true
     }
   },
   "marge-simpson-1990-topps": {
@@ -48557,7 +48536,8 @@
     "credit": {
       "what": "Photo by",
       "name": "The World of Playing Cards",
-      "url": "https://wopc.co.uk/games/spears/flintstones-happy-families"
+      "url": "https://wopc.co.uk/games/spears/flintstones-happy-families",
+      "permission": true
     }
   },
   "barney-rubble-1960-spears-happy-families": {
@@ -48579,7 +48559,8 @@
     "credit": {
       "what": "Photo by",
       "name": "The World of Playing Cards",
-      "url": "https://wopc.co.uk/games/spears/flintstones-happy-families"
+      "url": "https://wopc.co.uk/games/spears/flintstones-happy-families",
+      "permission": true
     }
   },
   "betty-rubble-1960-spears-happy-families": {
@@ -48601,7 +48582,8 @@
     "credit": {
       "what": "Photo by",
       "name": "The World of Playing Cards",
-      "url": "https://wopc.co.uk/games/spears/flintstones-happy-families"
+      "url": "https://wopc.co.uk/games/spears/flintstones-happy-families",
+      "permission": true
     }
   },
   "grogu-2019-topps-now-11": {
@@ -49138,38 +49120,6 @@
       {
         "label": "Ultraman (1966 TV series), Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ultraman_(1966_TV_series)"
-      }
-    ]
-  },
-  "crash-bandicoot-2000-jr-sense-cc-01": {
-    "description": "Crash in his blue jeans and red sneakers, grinning on a swirling green crystal background, with the Crash logo at top left. It is CC-01, the first of Jr. Sense’s 24 Crystal Crash cards.",
-    "funFacts": [
-      "Crash and PaRappa were two of Sony’s unofficial mascots for the PlayStation in Japan.",
-      "The game on the television looks like Everybody’s Golf, which came out in Japan in July 1997."
-    ],
-    "estimatedValue": "No sold data has been gathered for this card yet.",
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Yahoo! Auctions: PlayStation PaRappa and Crash Bandicoot telephone card (photo)",
-        "url": "https://auctions.yahoo.co.jp/jp/auction/q1254415981"
-      },
-      {
-        "label": "Yahoo! Auctions: Famitsu Crash Bandicoot 2 telephone card",
-        "url": "https://auctions.yahoo.co.jp/jp/auction/k1242155149"
-      },
-      {
-        "label": "Yahoo! Auctions: Crash Bandicoot 2 Sealdass, 6 types, 1998",
-        "url": "https://auctions.yahoo.co.jp/jp/auction/s1235002850"
-      },
-      {
-        "label": "Crashmania, Stationery: Kabaya Trading Cards (box photo)",
-        "url": "https://www.crashmania.net/en/collectibles/stationery/assorted/"
-      },
-      {
-        "label": "Retro Dodo, the history of the Jr. Sense Crash cards (complete set photo)",
-        "url": "https://retrododo.com/the-history-behind-insanely-rare-crash-bandicoot-trading-cards-you-never-heard-of/"
       }
     ]
   },
@@ -50307,7 +50257,8 @@
     "credit": {
       "what": "Photo by",
       "name": "The World of Playing Cards",
-      "url": "https://www.wopc.co.uk/transformation/cartes-a-rire"
+      "url": "https://www.wopc.co.uk/transformation/cartes-a-rire",
+      "permission": true
     }
   },
   "green-goblin-1990-impel-74": {
@@ -58125,7 +58076,8 @@
     "credit": {
       "what": "Photograph from",
       "name": "The World of Playing Cards",
-      "url": "https://www.wopc.co.uk/usa/mass-effect-playing-cards"
+      "url": "https://www.wopc.co.uk/usa/mass-effect-playing-cards",
+      "permission": true
     }
   },
   "marcus-fenix-2011-fantasy-flight": {
@@ -61172,52 +61124,6 @@
       }
     ]
   },
-  "doctor-neo-cortex-2000-jr-sense-cc-03": {
-    "description": "Crystal Crash card CC-03 from Jr. Sense's 2000 Crash Bandicoot set. Cortex, with the N on his huge yellow forehead, scowls against a crackling grey and white background, under the Crash Bandicoot logo.",
-    "funFacts": [
-      "The set's 24 Crystal Crash cards each carry a gem showing rarity: Ruby, Sapphire, Diamond, Emerald or Warped, the rarest",
-      "Jr. Sense was a South Korean company with a New York office, and the cards bear Universal branding",
-      "PSA returned some copies ungraded, saying it could find no official trace of the set"
-    ],
-    "estimatedValue": null,
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Retro Dodo: the history behind rare Crash Bandicoot trading cards",
-        "url": "https://retrododo.com/the-history-behind-insanely-rare-crash-bandicoot-trading-cards-you-never-heard-of/"
-      },
-      {
-        "label": "Retro Dodo: Crash Bandicoot Jr. Sense cards are so rare PSA won't grade them",
-        "url": "https://retrododo.com/crash-bandicoot-jr-sense-trading-cards-are-so-rare-psa-wont-grade-them/"
-      },
-      {
-        "label": "Wikipedia: Doctor Neo Cortex",
-        "url": "https://en.wikipedia.org/wiki/Doctor_Neo_Cortex"
-      }
-    ]
-  },
-  "coco-bandicoot-2000-jr-sense-cc-02": {
-    "description": "Crystal Crash card CC-02, Coco Bandicoot, from Jr. Sense's 2000 Crash Bandicoot set. The card is described here from its set listing.",
-    "funFacts": [
-      "The Crystal Crash cards run CC-01 to CC-24, with extra art cards whose backs join into larger pictures",
-      "Only one booster box of the set is known to have been opened",
-      "Coco is Crash's younger sister, also mutated by Cortex and N. Brio"
-    ],
-    "estimatedValue": null,
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Retro Dodo: the history behind rare Crash Bandicoot trading cards",
-        "url": "https://retrododo.com/the-history-behind-insanely-rare-crash-bandicoot-trading-cards-you-never-heard-of/"
-      },
-      {
-        "label": "Crash Bandicoot Wiki (Fandom): Coco Bandicoot",
-        "url": "https://crashbandicoot.fandom.com/wiki/Coco_Bandicoot"
-      }
-    ]
-  },
   "glados-2015-cryptozoic-valve": {
     "description": "Caroline's Character Card from Cryptozoic's Portal board game: a painted portrait of a dark-haired woman in a white blouse and red neck scarf, under her ability text and the quote 'Sir, the testing?'. Caroline was Cave Johnson's assistant at Aperture Science, and Portal 2 reveals that her mind was used to create GLaDOS.",
     "funFacts": [
@@ -61893,6 +61799,589 @@
       {
         "label": "Minecraft Wiki: Alex",
         "url": "https://minecraft.wiki/w/Alex"
+      }
+    ]
+  },
+  "harry-flynn-2012-bandai": {
+    "credit": {
+      "what": "Photograph from",
+      "name": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/122891/uncharted-the-board-game"
+    },
+    "description": "Harry Flynn, Drake's treacherous partner from Uncharted 2, has a character card in Bandai's Uncharted board game of 8 June 2012. His ability lets him steal victory points from whoever is ahead, which suits him. Board-game cards are oddballs, and Winning Moves' later Top Trumps pack also gives him a card.",
+    "funFacts": [
+      "The game is 190 cards in a box, most of them actions and adventures; the character cards are the handful dealt at the start",
+      "Designed by Hayato Kisaragi with art by Keita Komiyama",
+      "The rulebook lists eight character cards, CH-001 to CH-008, without saying which character is which number"
+    ],
+    "estimatedValue": "No price is published for this card. Character cards from the board game are not sold as singles; complete boxed copies change hands, but a figure for a box is not a figure for a card.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "BoardGameGeek scan of four character cards (pic1353122)",
+        "url": "https://cf.geekdo-images.com/C8N_4zqu78O-8QA590nhHQ__opengraph/img/WtgoDPrfcI2Qh5iPbwx_z2CRPFE=/fit-in/1200x630/filters:strip_icc()/pic1353122.jpg"
+      },
+      {
+        "label": "Official English rulebook (Harry Flynn's effect text in the Deathmatch and Survival variants)",
+        "url": "https://www.goblins.net/files/downloads/Uncharted_Rules_ENG.pdf"
+      }
+    ]
+  },
+  "zoran-lazarevic-2012-bandai": {
+    "credit": {
+      "what": "Photograph from",
+      "name": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/122891/uncharted-the-board-game"
+    },
+    "description": "Zoran Lazarević, the war criminal hunting for Shambhala in Uncharted 2, has a character card in Bandai's Uncharted board game of 8 June 2012. His card lets him come back with 5 life once instead of dropping out, which fits a villain who survives nearly everything. Board-game cards are oddballs, and no standard card of Lazarević has been found.",
+    "funFacts": [
+      "The game is 190 cards in a box, most of them actions and adventures; the character cards are the handful dealt at the start",
+      "Designed by Hayato Kisaragi with art by Keita Komiyama",
+      "The rulebook lists eight character cards, CH-001 to CH-008, without saying which character is which number"
+    ],
+    "estimatedValue": "No price is published for this card. Character cards from the board game are not sold as singles; complete boxed copies change hands, but a figure for a box is not a figure for a card.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "BoardGameGeek scan of four character cards (pic1353122)",
+        "url": "https://cf.geekdo-images.com/C8N_4zqu78O-8QA590nhHQ__opengraph/img/WtgoDPrfcI2Qh5iPbwx_z2CRPFE=/fit-in/1200x630/filters:strip_icc()/pic1353122.jpg"
+      },
+      {
+        "label": "BoardGameGeek photo of a full retail copy (Lazarević card among the eight)",
+        "url": "https://cf.geekdo-images.com/O6XPg-ROnJJn1L54SSsB9A__original/img/z6i66OH5CE03k81mpRsl2wAV28E=/0x0/filters:format(jpeg)/pic1521598.jpg"
+      },
+      {
+        "label": "Uncharted Wiki names Lazarevic among the character cards",
+        "url": "https://uncharted.fandom.com/wiki/Uncharted:_The_Board_Game"
+      }
+    ]
+  },
+  "n-tropy-2000-jr-sense-cc-07": {
+    "credit": {
+      "what": "Photograph by Stephen Jerzak, via",
+      "name": "Retro Dodo",
+      "url": "https://retrododo.com/the-history-behind-insanely-rare-crash-bandicoot-trading-cards-you-never-heard-of/"
+    },
+    "description": "Doctor N. Tropy, the master of time from Crash Bandicoot: Warped, stands in his tuning-fork helmet on the seventh card of Jr. Sense's Crystal Crash set, sold in the United States in 2000. The set has 24 cards, and N. Tropy appears again with Cortex and N. Gin on CC-16.",
+    "funFacts": [
+      "Crystal Crash ran to 24 cards numbered CC-01 to CC-24",
+      "N. Tropy made his debut in Crash Bandicoot: Warped in 1998",
+      "He shares CC-16 with Cortex and N. Gin"
+    ],
+    "estimatedValue": "No price is published for this card. Crystal Crash cards are rare and sell mostly as complete or near-complete sets, so there is no reliable single-card figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Retro Dodo: Jr. Sense Crash Bandicoot cards (full CC-01 to CC-24 set photo, credited to Stephen Jerzak; backs carry © 2000 Universal Interactive Studios)",
+        "url": "https://retrododo.com/the-history-behind-insanely-rare-crash-bandicoot-trading-cards-you-never-heard-of/"
+      },
+      {
+        "label": "Set photo",
+        "url": "https://storage.ghost.io/c/58/fd/58fdc82a-ad84-44e2-ad58-166d1b419bc4/content/images/2026/06/516519949_24861914780075789_8940818856869902970_n.jpg"
+      }
+    ]
+  },
+  "dingodile-2000-jr-sense-cc-08": {
+    "credit": {
+      "what": "Photograph by Stephen Jerzak, via",
+      "name": "Retro Dodo",
+      "url": "https://retrododo.com/the-history-behind-insanely-rare-crash-bandicoot-trading-cards-you-never-heard-of/"
+    },
+    "description": "Dingodile, half dingo and half crocodile, carries his flamethrower on CC-08 of Jr. Sense's Crystal Crash set from 2000. He was a boss in Crash Bandicoot: Warped two years earlier, and this is the first card of him found.",
+    "funFacts": [
+      "Crystal Crash ran to 24 cards numbered CC-01 to CC-24",
+      "Dingodile made his debut in Crash Bandicoot: Warped in 1998",
+      "The set's backs carry a 2000 Universal Interactive Studios copyright"
+    ],
+    "estimatedValue": "No price is published for this card. Crystal Crash cards are rare and sell mostly as complete or near-complete sets, so there is no reliable single-card figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Retro Dodo: Jr. Sense Crash Bandicoot cards (full CC-01 to CC-24 set photo, credited to Stephen Jerzak; backs carry © 2000 Universal Interactive Studios)",
+        "url": "https://retrododo.com/the-history-behind-insanely-rare-crash-bandicoot-trading-cards-you-never-heard-of/"
+      },
+      {
+        "label": "Set photo",
+        "url": "https://storage.ghost.io/c/58/fd/58fdc82a-ad84-44e2-ad58-166d1b419bc4/content/images/2026/06/516519949_24861914780075789_8940818856869902970_n.jpg"
+      }
+    ]
+  },
+  "pura-2000-jr-sense-cc-18": {
+    "credit": {
+      "what": "Photograph by Stephen Jerzak, via",
+      "name": "Retro Dodo",
+      "url": "https://retrododo.com/the-history-behind-insanely-rare-crash-bandicoot-trading-cards-you-never-heard-of/"
+    },
+    "description": "Pura, the tiger cub Coco rides along the Great Wall in Crash Bandicoot: Warped, takes up half the picture on CC-18 of Jr. Sense's Crystal Crash set from 2000, with Coco on his back. It is the first card of Pura found.",
+    "funFacts": [
+      "Crystal Crash ran to 24 cards numbered CC-01 to CC-24",
+      "Pura is Coco's mount in Warped, as Polar is Crash's in Crash Bandicoot 2",
+      "Coco's own first card is Kabaya's 1998 gummy card"
+    ],
+    "estimatedValue": "No price is published for this card. Crystal Crash cards are rare and sell mostly as complete or near-complete sets, so there is no reliable single-card figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Retro Dodo: Jr. Sense Crash Bandicoot cards (full CC-01 to CC-24 set photo, credited to Stephen Jerzak; backs carry © 2000 Universal Interactive Studios)",
+        "url": "https://retrododo.com/the-history-behind-insanely-rare-crash-bandicoot-trading-cards-you-never-heard-of/"
+      },
+      {
+        "label": "Set photo",
+        "url": "https://storage.ghost.io/c/58/fd/58fdc82a-ad84-44e2-ad58-166d1b419bc4/content/images/2026/06/516519949_24861914780075789_8940818856869902970_n.jpg"
+      }
+    ]
+  },
+  "joel-2025-panini-ps30": {
+    "credit": {
+      "what": "Picture from",
+      "name": "PlayStation Italia",
+      "url": "https://blog.it.playstation.com/2025/09/11/playstation-e-panini-insieme-per-celebrare-30-anni-di-gaming/"
+    },
+    "description": "Joel and Ellie share the The Last of Us base card in Panini's PlayStation 30th anniversary box, which uses the game's key art of the two of them. Panini sold the box only in Italy, from 29 September 2025, four weeks before the Magic: The Gathering Secret Lair cards that were thought to be Joel's first. The picture is PlayStation Italia's own image of the card.",
+    "funFacts": [
+      "Sold only in Italy, through Gamelife, from 29 September 2025, and limited to 4,000 boxes",
+      "Each box holds all 28 base cards, one of five rares and one numbered PS5 Pro card",
+      "None of the cards carries a number; a checklist insert names them"
+    ],
+    "estimatedValue": "No price is published for this card. The cards were sold only inside the 4,000 boxes, and boxes, not single cards, are what change hands.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "PlayStation Italia blog announcement, 11 Sept 2025 (launch 29 Sept, 4,000 boxes, contents)",
+        "url": "https://blog.it.playstation.com/2025/09/11/playstation-e-panini-insieme-per-celebrare-30-anni-di-gaming/"
+      },
+      {
+        "label": "Checklist insert seen in the CHAOS ET HARMONY unboxing at 6:06 ('The Last of Us' among the 28 base cards)",
+        "url": "https://www.youtube.com/watch?v=8fewgT9Da-w&t=366s"
+      },
+      {
+        "label": "The Last of Us Collector blog on the box",
+        "url": "https://thelastofuscollector.com/2025/10/21/the-last-of-us-collectible-card-from-panini-x-playstation-italy-30th-anniversary-collection/"
+      }
+    ]
+  },
+  "ellie-2025-panini-ps30": {
+    "credit": {
+      "what": "Picture from",
+      "name": "PlayStation Italia",
+      "url": "https://blog.it.playstation.com/2025/09/11/playstation-e-panini-insieme-per-celebrare-30-anni-di-gaming/"
+    },
+    "description": "Ellie shares the The Last of Us base card with Joel in Panini's PlayStation 30th anniversary box, sold only in Italy from 29 September 2025. The same box also hides a rarer silver The Last of Us Part II card with Ellie alone, but every box has the base card, and both came out the same day. Either way, it is four weeks before the Secret Lair cards that were thought to be her first.",
+    "funFacts": [
+      "Sold only in Italy, through Gamelife, from 29 September 2025, and limited to 4,000 boxes",
+      "Each box holds all 28 base cards, one of five rares and one numbered PS5 Pro card",
+      "None of the cards carries a number; a checklist insert names them"
+    ],
+    "estimatedValue": "No price is published for this card. The cards were sold only inside the 4,000 boxes, and boxes, not single cards, are what change hands.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "PlayStation Italia blog announcement, 11 Sept 2025",
+        "url": "https://blog.it.playstation.com/2025/09/11/playstation-e-panini-insieme-per-celebrare-30-anni-di-gaming/"
+      },
+      {
+        "label": "Checklist insert in the CHAOS ET HARMONY unboxing at 6:06",
+        "url": "https://www.youtube.com/watch?v=8fewgT9Da-w&t=366s"
+      },
+      {
+        "label": "Real copy of the Part II rare (Ellie), The Last of Us Collector blog",
+        "url": "https://i0.wp.com/thelastofuscollector.com/wp-content/uploads/2025/10/img_1617.jpg"
+      }
+    ]
+  },
+  "jak-2025-panini-ps30": {
+    "credit": {
+      "what": "Photograph from a video by",
+      "name": "CHAOS ET HARMONY",
+      "url": "https://www.youtube.com/watch?v=8fewgT9Da-w"
+    },
+    "description": "Jak, with Daxter on his shoulder, stands in front of a Precursor egg on this base card from Panini's PlayStation 30th anniversary box. Jak and Daxter: The Precursor Legacy came out in 2001, so Jak waited 24 years for a card. Panini sold the box only in Italy, from 29 September 2025, in 4,000 copies.",
+    "funFacts": [
+      "Sold only in Italy, through Gamelife, from 29 September 2025, and limited to 4,000 boxes",
+      "Each box holds all 28 base cards, one of five rares and one numbered PS5 Pro card",
+      "None of the cards carries a number; a checklist insert names them"
+    ],
+    "estimatedValue": "No price is published for this card. The cards were sold only inside the 4,000 boxes, and boxes, not single cards, are what change hands.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "CHAOS ET HARMONY unboxing, card shown at 8:30",
+        "url": "https://www.youtube.com/watch?v=8fewgT9Da-w&t=510s"
+      },
+      {
+        "label": "PlayStation Italia blog announcement",
+        "url": "https://blog.it.playstation.com/2025/09/11/playstation-e-panini-insieme-per-celebrare-30-anni-di-gaming/"
+      }
+    ]
+  },
+  "daxter-2025-panini-ps30": {
+    "credit": {
+      "what": "Photograph from a video by",
+      "name": "CHAOS ET HARMONY",
+      "url": "https://www.youtube.com/watch?v=8fewgT9Da-w"
+    },
+    "description": "Daxter rides on Jak's shoulder on this base card from Panini's PlayStation 30th anniversary box, the first card of either of them found. The Precursor Legacy came out in 2001, and the box was sold only in Italy, from 29 September 2025, in 4,000 copies.",
+    "funFacts": [
+      "Sold only in Italy, through Gamelife, from 29 September 2025, and limited to 4,000 boxes",
+      "Each box holds all 28 base cards, one of five rares and one numbered PS5 Pro card",
+      "None of the cards carries a number; a checklist insert names them"
+    ],
+    "estimatedValue": "No price is published for this card. The cards were sold only inside the 4,000 boxes, and boxes, not single cards, are what change hands.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "CHAOS ET HARMONY unboxing, card shown at 8:30",
+        "url": "https://www.youtube.com/watch?v=8fewgT9Da-w&t=510s"
+      },
+      {
+        "label": "PlayStation Italia blog announcement",
+        "url": "https://blog.it.playstation.com/2025/09/11/playstation-e-panini-insieme-per-celebrare-30-anni-di-gaming/"
+      }
+    ]
+  },
+  "crash-bandicoot-1998-kabaya-gummy": {
+    "description": "Crash runs across his card from Kabaya's 1998 Crash Bandicoot gummies, a Japanese sweet that came with one card in every box. His first card of all is a 1997 PlayStation telephone card shared with PaRappa, and telephone cards are oddballs, so this is the card that stands in for it when oddballs are hidden. It is two years older than the Jr. Sense Crystal Crash card that used to fill that place.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture",
+      "The cards are printed with a 1998 Universal Interactive Studios copyright, from the year Crash Bandicoot 2 was selling in Japan"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "coco-bandicoot-1998-kabaya-gummy": {
+    "description": "Coco, Crash's younger sister, made her debut in Crash Bandicoot 2 in 1997, and Kabaya put her on one of the ten cards packed with its Crash gummies in Japan the next year. She stands with her laptop under her name in pink. The card is two years older than her Jr. Sense Crystal Crash card from the United States, which was thought to be her first.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "doctor-neo-cortex-1998-kabaya-gummy": {
+    "description": "Doctor Neo Cortex, the series' villain from the very first game, holds a globe on his card from Kabaya's 1998 Crash gummies. Kabaya packed one of ten cards in every box of the Japanese sweets. It comes two years before the Jr. Sense Crystal Crash card that was thought to be his first.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "aku-aku-1998-kabaya-gummy": {
+    "description": "Aku Aku, the floating witch doctor mask who shields Crash from harm, has his own card among the ten Kabaya packed with its Crash Bandicoot gummies in Japan in 1998. His name runs down the card in green beside him. No earlier card of Aku Aku has been found.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "n-gin-1998-kabaya-gummy": {
+    "description": "N. Gin, Cortex's henchman with a missile lodged in his head, is one of the ten characters on Kabaya's 1998 Crash Bandicoot gummy cards. The card names him Dr. N. Gin in large purple letters. No earlier card of him has been found.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "n-brio-1998-kabaya-gummy": {
+    "description": "Doctor Nitrus Brio, the nervous scientist who built Cortex's machines in the first game, has a card of his own in Kabaya's 1998 Crash Bandicoot gummy set. His name runs down the side in red. No earlier card of Brio has been found.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "polar-1998-kabaya-gummy": {
+    "description": "Polar, the polar bear cub Crash rides through the snow levels of Crash Bandicoot 2, waves from his card in Kabaya's 1998 gummy set. His name is printed down the side in blue. No earlier card of Polar has been found.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "tiny-tiger-1998-kabaya-gummy": {
+    "description": "Tiny Tiger, the hulking boss from the first two games, flexes on his card from Kabaya's 1998 Crash Bandicoot gummies. His name is printed along the foot in green. No earlier card of Tiny has been found.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "komodo-brothers-1998-kabaya-gummy": {
+    "description": "The Komodo Brothers, Joe and Moe, share one card in Kabaya's 1998 Crash Bandicoot gummy set, both drawn with their swords out. They are a boss pair from Crash Bandicoot 2. No earlier card of either brother has been found.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "ripper-roo-1998-kabaya-gummy": {
+    "description": "Ripper Roo, the manic kangaroo boss of the first game, bounds across his card from Kabaya's 1998 Crash Bandicoot gummies. His name runs along the top in red. No earlier card of Ripper Roo has been found.",
+    "funFacts": [
+      "Kabaya packed one card in each box of apple-flavoured Crash Bandicoot gummies, and the box promised ten different cards",
+      "Each card's back is a numbered sheet of small peel-off stickers, so the card itself stays whole when the stickers are used",
+      "The fronts carry each character's name in large letters in English, with a short Japanese caption beside the picture"
+    ],
+    "estimatedValue": "No price is published for this card. Kabaya's Crash cards turn up on Japanese auction sites, usually as part of a set of all ten, and single sales are too rare to give a figure.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions JP c918901287, all ten card fronts (クラッシュ・バンディクー シール カード セット カバヤ)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/c918901287"
+      },
+      {
+        "label": "Photo of the ten fronts",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/91bbb69faa2fbec2bdce1dd0484553aa9d442ca0/i-img1200x900-16250237341a8vck106827.jpg"
+      },
+      {
+        "label": "Yahoo! Auctions JP m1057424713, Kabaya Crash Bandicoot Gummy boxes: 'シール付きカード1枚入り！全10種', TM & ©1998 Universal Interactive Studios; sticker sheets No.3 and No.5",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1057424713"
+      },
+      {
+        "label": "Box photo",
+        "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0307/users/49801502a62d55fa37322bd35670196fa3d1f4a9/i-img898x1198-165769732828tudm71312.jpg"
+      }
+    ]
+  },
+  "elena-fisher-2012-bandai": {
+    "description": "Elena Fisher, the journalist at Nathan Drake's side from the first game, is one of the characters on the double-sided character cards in Bandai's Uncharted board game of 8 June 2012. Uncharted had no trading card set, so this boxed game is where most of its cast first reached cardboard. Board-game cards are oddballs, and no standard card of Elena has been found.",
+    "funFacts": [
+      "The game is 190 cards in a box, most of them actions and adventures; the character cards are the handful dealt at the start",
+      "Designed by Hayato Kisaragi with art by Keita Komiyama",
+      "The rulebook lists eight character cards, CH-001 to CH-008, without saying which character is which number"
+    ],
+    "estimatedValue": "No price is published for this card. Character cards from the board game are not sold as singles; complete boxed copies change hands, but a figure for a box is not a figure for a card.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "BoardGameGeek user photo of the full card contents (pic1521598)",
+        "url": "https://cf.geekdo-images.com/O6XPg-ROnJJn1L54SSsB9A__original/img/z6i66OH5CE03k81mpRsl2wAV28E=/0x0/filters:format(jpeg)/pic1521598.jpg"
+      },
+      {
+        "label": "Official English rulebook (character list: Nathan Drake, Elena Fisher, Chloe Frazer, Victor Sullivan, Harry Flynn, Karl Schäfer, Tenzin)",
+        "url": "https://www.goblins.net/files/downloads/Uncharted_Rules_ENG.pdf"
+      },
+      {
+        "label": "Uncharted Wiki: Uncharted: The Board Game (Bandai, June 2012)",
+        "url": "https://uncharted.fandom.com/wiki/Uncharted:_The_Board_Game"
+      }
+    ]
+  },
+  "karl-schafer-2012-bandai": {
+    "description": "Karl Schäfer, the old German officer who guards the secret of Shambhala in Uncharted 2, has a character card in Bandai's Uncharted board game of 8 June 2012. His card gains a victory point each round while his life is low. Board-game cards are oddballs, and no standard card of Schäfer has been found.",
+    "funFacts": [
+      "The game is 190 cards in a box, most of them actions and adventures; the character cards are the handful dealt at the start",
+      "Designed by Hayato Kisaragi with art by Keita Komiyama",
+      "The rulebook lists eight character cards, CH-001 to CH-008, without saying which character is which number"
+    ],
+    "estimatedValue": "No price is published for this card. Character cards from the board game are not sold as singles; complete boxed copies change hands, but a figure for a box is not a figure for a card.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "BoardGameGeek user photo of the full card contents (pic1521598)",
+        "url": "https://cf.geekdo-images.com/O6XPg-ROnJJn1L54SSsB9A__original/img/z6i66OH5CE03k81mpRsl2wAV28E=/0x0/filters:format(jpeg)/pic1521598.jpg"
+      },
+      {
+        "label": "Official English rulebook (Karl Schäfer card effect and character list)",
+        "url": "https://www.goblins.net/files/downloads/Uncharted_Rules_ENG.pdf"
       }
     ]
   }

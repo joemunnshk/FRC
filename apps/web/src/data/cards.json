@@ -2084,47 +2084,6 @@
       "rookies"
     ],
     "noCardReason": "",
-    "id": "ellie-2025-secret-lair",
-    "franchise": "The Last of Us",
-    "character": "Ellie",
-    "year": 2025,
-    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x The Last of Us Part I #SLD 2197 ‘Ellie, Brick Master’ (2025)",
-    "rawPriceUsd": "$2 – $5",
-    "rawMedian": "$3",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "tlou-ellie-sld2197.jpg",
-    "note": "Two possible earlier cards are unconfirmed. A 2013 Dark Horse promo card for the American Dreams comic has been reported but no copy is known, and the PlayStation Experience 2014 playing-card deck gives each character a suit and may include Ellie. The 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters.",
-    "released": "2025-10-27",
-    "noteKind": "open"
-  },
-  {
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "noCardReason": "",
-    "id": "joel-2025-secret-lair",
-    "franchise": "The Last of Us",
-    "character": "Joel",
-    "year": 2025,
-    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x The Last of Us Part I #SLD 2198 ‘Joel, Resolute Survivor’ (2025)",
-    "rawPriceUsd": "$3 – $4.50",
-    "rawMedian": "$4",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "tlou-joel-sld2198.jpg",
-    "note": "Dark Horse issued an American Dreams promo trading card in 2013, which would be earlier. No copy of it could be found for sale at any price, and the 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters. Recorded in TLOU-UNCHARTED-CARDS.md rather than indexed on a guess.",
-    "released": "2025-10-27"
-  },
-  {
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "noCardReason": "",
     "id": "abby-2025-secret-lair",
     "franchise": "The Last of Us",
     "character": "Abby",
@@ -36815,23 +36774,6 @@
     "ordinaryInstead": "ultraman-1971-marusho-1"
   },
   {
-    "id": "crash-bandicoot-2000-jr-sense-cc-01",
-    "franchise": "Crash Bandicoot",
-    "character": "Crash Bandicoot",
-    "year": 2000,
-    "setInfo": "Jr. Sense Crash Bandicoot ’Crystal Crash’ #CC-01 ’Crash Bandicoot’ (USA, 2000, 24 cards)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "crash-bandicoot-2000-jr-sense-cc-01.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "ordinary-only"
-    ],
-    "note": ""
-  },
-  {
     "id": "crash-bandicoot-1997-sce-parappa-telephone-card",
     "franchise": "Crash Bandicoot",
     "character": "Crash Bandicoot",
@@ -36848,7 +36790,7 @@
     ],
     "note": "Telephone cards are oddballs. Dated only by its 1997 copyright; no Crash card from 1996 was found, but promotional telephone cards for the first game may exist. Later candidates: a Famitsu Crash Bandicoot 2 telephone card (Japanese release of Crash 2 was December 1997, so it may also be 1997); the Bluebird (New Zealand) Crash Bandicoot 2 snack cards, undated, sold as 1997 or 1998; Bandai’s 1998 Crash Bandicoot 2 Sealdass (6 stickers); and Kabaya’s 1998 gummy sticker-cards, whose #1 is Crash. Stand-in: Jr. Sense CC-01 shows Crash standing on a green swirl background; it is first in a complete CC-01 to CC-24 set photo. The CC-01 number cannot be read at that size, but CC-02 (Coco) is legible in the next spot. The stand-in photo is a small crop from that set photo (credited to Stephen Jerzak on Retro Dodo) and is low resolution.",
     "oddball": true,
-    "ordinaryInstead": "crash-bandicoot-2000-jr-sense-cc-01"
+    "ordinaryInstead": "crash-bandicoot-1998-kabaya-gummy"
   },
   {
     "id": "ash-ketchum-1999-topps-tv1",
@@ -45947,42 +45889,6 @@
     "noteKind": "info"
   },
   {
-    "id": "doctor-neo-cortex-2000-jr-sense-cc-03",
-    "franchise": "Crash Bandicoot",
-    "character": "Doctor Neo Cortex",
-    "year": 2000,
-    "setInfo": "Jr. Sense Crash Bandicoot 'Crystal Crash' #CC-03, Dr. Neo Cortex (USA, 2000, 24 cards)",
-    "rawPriceUsd": "",
-    "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "Cortex snarls against a crackling background on the third card of Jr. Sense's rare Crystal Crash set. Earlier Japanese and New Zealand items may show him first: Bandai's 1998 Crash Bandicoot 2 Sealdass stickers, Kabaya's 1998 gummy cards and Bluebird's Crash 2 snack cards.",
-    "noteKind": "open"
-  },
-  {
-    "id": "coco-bandicoot-2000-jr-sense-cc-02",
-    "franchise": "Crash Bandicoot",
-    "character": "Coco Bandicoot",
-    "year": 2000,
-    "setInfo": "Jr. Sense Crash Bandicoot 'Crystal Crash' #CC-02, Coco Bandicoot (USA, 2000, 24 cards)",
-    "rawPriceUsd": "",
-    "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "Coco, Crash's younger sister from Crash Bandicoot 2, is the second card of Jr. Sense's rare Crystal Crash set. Japanese Crash 2 stickers and gummy cards from 1998 may show her earlier.",
-    "noteKind": "open"
-  },
-  {
     "id": "glados-2015-cryptozoic-valve",
     "franchise": "Portal",
     "character": "GLaDOS",
@@ -46493,5 +46399,450 @@
     ],
     "note": "The panorama card the site already uses for Steve, where Alex leaps with a sword beside him, a wolf and a pig. Some countries had the set in 2020.",
     "noteKind": "info"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "id": "elena-fisher-2012-bandai",
+    "franchise": "Uncharted",
+    "character": "Elena Fisher",
+    "year": 2012,
+    "setInfo": "Bandai Uncharted: The Board Game (8 June 2012), Elena Fisher character card, which carries no number",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "",
+    "note": "Elena is one of eight playable characters in Bandai's Uncharted board game, each with her own double-sided character card that tracks life. The rulebook's card list numbers the character cards CH-001 to CH-008 without saying which is which. Board-game cards are oddballs, and no standard card of Elena has been found yet.",
+    "released": "2012-06-08",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "harry-flynn-2012-bandai",
+    "franchise": "Uncharted",
+    "character": "Harry Flynn",
+    "year": 2012,
+    "setInfo": "Bandai Uncharted: The Board Game (8 June 2012), Harry Flynn character card, which carries no number",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "harry-flynn-2012-bandai.jpg",
+    "note": "Flynn, Drake's double-crossing partner from Uncharted 2, is one of eight playable characters in Bandai's Uncharted board game. His card lets him steal victory points from the leading player. Board-game cards are oddballs; the 2018 Top Trumps Uncharted pack also includes him.",
+    "released": "2012-06-08",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "zoran-lazarevic-2012-bandai",
+    "franchise": "Uncharted",
+    "character": "Zoran Lazarević",
+    "year": 2012,
+    "setInfo": "Bandai Uncharted: The Board Game (8 June 2012), Zoran Lazarević character card, which carries no number",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "zoran-lazarevic-2012-bandai.jpg",
+    "note": "The scarred war criminal from Uncharted 2 is a playable character in Bandai's Uncharted board game. Once per game his card lets him return with 5 life instead of dropping out. Board-game cards are oddballs, and no standard card of Lazarević has been found.",
+    "released": "2012-06-08",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "id": "karl-schafer-2012-bandai",
+    "franchise": "Uncharted",
+    "character": "Karl Schäfer",
+    "year": 2012,
+    "setInfo": "Bandai Uncharted: The Board Game (8 June 2012), Karl Schäfer character card, which carries no number",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "",
+    "note": "Schäfer, the old German explorer who guides Drake in Uncharted 2, is a playable character in Bandai's Uncharted board game; his card gains a victory point each round when his life is low. Board-game cards are oddballs, and no standard card of Schäfer has been found.",
+    "released": "2012-06-08",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noCardReason": null,
+    "id": "crash-bandicoot-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "Crash Bandicoot",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'Crash Bandicoot' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "crash-bandicoot-1998-kabaya-gummy.jpg",
+    "note": "Crash runs mid-stride under his name on the first of Kabaya's ten Crash Bandicoot Gummy cards. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "coco-bandicoot-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "Coco Bandicoot",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'Coco Bandicoot' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "coco-bandicoot-1998-kabaya-gummy.jpg",
+    "note": "Coco, Crash's younger sister from Crash Bandicoot 2, stands with her laptop under her name in pink on one of Kabaya's ten Crash Bandicoot Gummy cards. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "doctor-neo-cortex-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "Doctor Neo Cortex",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'Doctor Neo Cortex' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "doctor-neo-cortex-1998-kabaya-gummy.jpg",
+    "note": "Cortex grins over a glowing globe under the words DR. NEO CORTEX on one of Kabaya's ten Crash Bandicoot Gummy cards. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "aku-aku-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "Aku Aku",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'Aku Aku' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "aku-aku-1998-kabaya-gummy.jpg",
+    "note": "The feathered witch-doctor mask that protects Crash fills one of Kabaya's ten Crash Bandicoot Gummy cards, with a Japanese caption describing him. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "n-gin-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "N. Gin",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'N. Gin' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "n-gin-1998-kabaya-gummy.jpg",
+    "note": "Cortex's henchman, the missile still lodged in his head, is billed as DR. N. GIN on one of Kabaya's ten Crash Bandicoot Gummy cards. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "n-brio-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "Doctor Nitrus Brio",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'Dr. Nitrus Brio' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "n-brio-1998-kabaya-gummy.jpg",
+    "note": "Cortex's former partner and Crash Bandicoot 2 boss is billed as DR. NITRUS BRIO on one of Kabaya's ten Crash Bandicoot Gummy cards. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "polar-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "Polar",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'Polar' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "polar-1998-kabaya-gummy.jpg",
+    "note": "Crash's pet polar bear cub from Crash Bandicoot 2 waves from one of Kabaya's ten Crash Bandicoot Gummy cards. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "tiny-tiger-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "Tiny Tiger",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'Tiny Tiger' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "tiny-tiger-1998-kabaya-gummy.jpg",
+    "note": "The hulking boss Tiny Tiger flexes his claws above his name in green on one of Kabaya's ten Crash Bandicoot Gummy cards. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "komodo-brothers-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "Komodo Brothers",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'Komodo Brothers' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "komodo-brothers-1998-kabaya-gummy.jpg",
+    "note": "Komodo Moe and Komodo Joe, the sword-swinging lizard bosses of Crash Bandicoot 2, share one of Kabaya's ten Crash Bandicoot Gummy cards. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "ripper-roo-1998-kabaya-gummy",
+    "franchise": "Crash Bandicoot",
+    "character": "Ripper Roo",
+    "year": 1998,
+    "setInfo": "Kabaya Crash Bandicoot Gummy sticker-backed card 'Ripper Roo' (Japan, 1998, one card per box, 10 kinds, unnumbered fronts)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "ripper-roo-1998-kabaya-gummy.jpg",
+    "note": "The crazed kangaroo Ripper Roo bounds across one of Kabaya's ten Crash Bandicoot Gummy cards. Kabaya packed one of these cards in each box of its apple-flavoured Crash Bandicoot gummies in Japan in 1998; the other side of each card is a numbered sheet of small peel-off stickers.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "n-tropy-2000-jr-sense-cc-07",
+    "franchise": "Crash Bandicoot",
+    "character": "Doctor N. Tropy",
+    "year": 2000,
+    "setInfo": "Jr. Sense Crash Bandicoot 'Crystal Crash' #CC-07, Dr. N. Tropy (USA, 2000, 24 cards)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "n-tropy-2000-jr-sense-cc-07.jpg",
+    "note": "The time-bending Doctor N. Tropy from Crash Bandicoot: Warped stands tall in his tuning-fork helmet and clock chest on the seventh card of Jr. Sense's rare Crystal Crash set. He reappears with Cortex and N. Gin on CC-16.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "dingodile-2000-jr-sense-cc-08",
+    "franchise": "Crash Bandicoot",
+    "character": "Dingodile",
+    "year": 2000,
+    "setInfo": "Jr. Sense Crash Bandicoot 'Crystal Crash' #CC-08, Dingodile (USA, 2000, 24 cards)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "dingodile-2000-jr-sense-cc-08.jpg",
+    "note": "Dingodile, the flamethrower-toting boss of Crash Bandicoot: Warped, blasts fire on the eighth card of Jr. Sense's rare Crystal Crash set, and his figure also forms part of the artwork on the backs of the set's art cards.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "pura-2000-jr-sense-cc-18",
+    "franchise": "Crash Bandicoot",
+    "character": "Pura",
+    "year": 2000,
+    "setInfo": "Jr. Sense Crash Bandicoot 'Crystal Crash' #CC-18, Coco riding Pura (USA, 2000, 24 cards)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "pura-2000-jr-sense-cc-18.jpg",
+    "note": "Coco rides her pet tiger cub Pura, from Crash Bandicoot: Warped, on card CC-18 of Jr. Sense's rare Crystal Crash set. Pura is the mount but takes up half the picture.",
+    "released": null,
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "joel-2025-panini-ps30",
+    "franchise": "The Last of Us",
+    "character": "Joel",
+    "year": 2025,
+    "setInfo": "Panini PlayStation 30th Anniversary Collector's Box, 'PlayStation 3: The Last of Us' base card (Italy, 2025, 28 base cards, 4,000 boxes)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "joel-2025-panini-ps30.jpg",
+    "note": "Panini made this box for PlayStation's 30th anniversary and sold it only in Italy, through Gamelife, from 29 September 2025. It was limited to 4,000 boxes. Each box holds all 28 base cards, one of five rares and one numbered PS5 Pro card. The Last of Us base card uses the game's key art of Joel and Ellie. The cards are unnumbered. The box came out four weeks before the Secret Lair cards.",
+    "released": "2025-09-29",
+    "noteKind": "info"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "ellie-2025-panini-ps30",
+    "franchise": "The Last of Us",
+    "character": "Ellie",
+    "year": 2025,
+    "setInfo": "Panini PlayStation 30th Anniversary Collector's Box, 'PlayStation 3: The Last of Us' base card (Italy, 2025, 28 base cards, 4,000 boxes)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "ellie-2025-panini-ps30.jpg",
+    "note": "Panini made this box for PlayStation's 30th anniversary and sold it only in Italy, through Gamelife, from 29 September 2025. It was limited to 4,000 boxes. The Last of Us base card uses the game's key art of Joel and Ellie. The same box has a chance at a silver The Last of Us Part II rare with a close-up of the older Ellie. That rare is one of five, and each box has only one of them.",
+    "released": "2025-09-29",
+    "noteKind": "info"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "jak-2025-panini-ps30",
+    "franchise": "Jak and Daxter",
+    "character": "Jak",
+    "year": 2025,
+    "setInfo": "Panini PlayStation 30th Anniversary Collector's Box, 'PlayStation 2: Jak and Daxter: The Precursor Legacy' base card (Italy, 2025, 28 base cards, 4,000 boxes)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "jak-2025-panini-ps30.jpg",
+    "note": "Jak, with Daxter on his shoulder, stands in front of a Precursor egg on this base card from Panini's PlayStation 30th anniversary box. Panini sold the box only in Italy, through Gamelife, from 29 September 2025, and limited it to 4,000 copies. The card carries the Naughty Dog logo and is unnumbered.",
+    "released": "2025-09-29",
+    "noteKind": "open"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": null,
+    "id": "daxter-2025-panini-ps30",
+    "franchise": "Jak and Daxter",
+    "character": "Daxter",
+    "year": 2025,
+    "setInfo": "Panini PlayStation 30th Anniversary Collector's Box, 'PlayStation 2: Jak and Daxter: The Precursor Legacy' base card (Italy, 2025, 28 base cards, 4,000 boxes)",
+    "rawPriceUsd": "—",
+    "rawMedian": null,
+    "rawMedianFromRange": null,
+    "priceBasis": "none",
+    "image": "daxter-2025-panini-ps30.jpg",
+    "note": "Daxter rides on Jak's shoulder and waves on this base card from Panini's PlayStation 30th anniversary box. Panini sold the box only in Italy, through Gamelife, from 29 September 2025, and limited it to 4,000 copies. The card is unnumbered.",
+    "released": "2025-09-29",
+    "noteKind": "open"
   }
 ]

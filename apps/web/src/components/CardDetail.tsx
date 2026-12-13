@@ -360,7 +360,9 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
                   <a href={card.credit.url} target="_blank" rel="noreferrer">
                     {card.credit.name}
                   </a>
-                  , used with permission.
+                  {/* Only where the owner has said yes. Other credits name a
+                      photograph's source without claiming leave to use it. */}
+                  {card.credit.permission ? ', used with permission.' : '.'}
                 </p>
               </>
             )}

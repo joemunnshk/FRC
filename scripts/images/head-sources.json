@@ -318,16 +318,6 @@
     "page": "https://leagueoflegends.fandom.com/wiki/Tryndamere/LoL",
     "image": "https://static.wikia.nocookie.net/leagueoflegends/images/4/4e/Tryndamere_Render.png/revision/latest"
   },
-  "ellie-2025-secret-lair": {
-    "source": "wikipedia",
-    "article": "Ellie (The Last of Us)",
-    "file": "Ellie_in_The_Last_of_Us_Part_II.png"
-  },
-  "joel-2025-secret-lair": {
-    "source": "wikipedia",
-    "article": "Joel (The Last of Us)",
-    "file": "Joel_in_The_Last_of_Us.png"
-  },
   "abby-2025-secret-lair": {
     "source": "wikipedia",
     "article": "Abby (The Last of Us)",
@@ -1792,11 +1782,6 @@
     "source": "wikipedia",
     "article": "Chucky (Child's Play)",
     "file": "Chucky_Appearance_(TV_Series).jpeg"
-  },
-  "crash-bandicoot-2000-jr-sense-cc-01": {
-    "source": "wikipedia",
-    "article": "Crash Bandicoot (character)",
-    "file": "IAT_Crash_Bandicoot.png"
   },
   "deadpool-1991-comic-images-x-force-60": {
     "source": "wikipedia",
@@ -5134,18 +5119,6 @@
     "article": "Markus",
     "file": "Detroit-become-human-image-jp-character-detail-3-img-pc.png"
   },
-  "doctor-neo-cortex-2000-jr-sense-cc-03": {
-    "source": "fandom",
-    "wiki": "crashbandicoot.fandom.com",
-    "article": "Neo Cortex",
-    "file": "CortexCB1.png"
-  },
-  "coco-bandicoot-2000-jr-sense-cc-02": {
-    "source": "fandom",
-    "wiki": "crashbandicoot.fandom.com",
-    "article": "Coco Bandicoot",
-    "file": "Transparent_Crash_2_Coco.png"
-  },
   "glados-2015-cryptozoic-valve": {
     "source": "wiki",
     "wiki": "combineoverwiki.net",
@@ -5307,5 +5280,128 @@
     "wiki": "minecraft.wiki",
     "article": "Alex",
     "file": "Alex_(slim)_JE3.png"
+  },
+  "joel-2025-panini-ps30": {
+    "source": "wikipedia",
+    "article": "Joel (The Last of Us)",
+    "file": "Joel_in_The_Last_of_Us.png"
+  },
+  "ellie-2025-panini-ps30": {
+    "source": "wikipedia",
+    "article": "Ellie (The Last of Us)",
+    "file": "Ellie_in_The_Last_of_Us_Part_II.png"
+  },
+  "coco-bandicoot-1998-kabaya-gummy": {
+    "source": "fandom",
+    "wiki": "crashbandicoot.fandom.com",
+    "article": "Coco Bandicoot",
+    "file": "Transparent_Crash_2_Coco.png"
+  },
+  "doctor-neo-cortex-1998-kabaya-gummy": {
+    "source": "fandom",
+    "wiki": "crashbandicoot.fandom.com",
+    "article": "Neo Cortex",
+    "file": "CortexCB1.png"
+  },
+  "crash-bandicoot-1998-kabaya-gummy": {
+    "source": "wikipedia",
+    "article": "Crash Bandicoot (character)",
+    "file": "IAT_Crash_Bandicoot.png"
+  },
+  "aku-aku-1998-kabaya-gummy": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "Aku Aku",
+    "file": "Crash1_Aku_Aku.png"
+  },
+  "n-gin-1998-kabaya-gummy": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "N. Gin",
+    "file": "Crash_Bandicoot_2_Cortex_Strikes_Back_Doctor_N._Gin.png"
+  },
+  "n-brio-1998-kabaya-gummy": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "N. Brio",
+    "file": "Crash_Bandicoot_Doctor_Nitrus_Brio.png"
+  },
+  "polar-1998-kabaya-gummy": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "Polar",
+    "file": "Crash_Bandicoot_2_Cortex_Strikes_Back_Polar.png"
+  },
+  "tiny-tiger-1998-kabaya-gummy": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "Tiny Tiger",
+    "file": "Crash_2-CTR_Tiny_Tiger.png"
+  },
+  "komodo-brothers-1998-kabaya-gummy": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "Komodo Brothers",
+    "file": "Komodo_Joe_Crash_Bandicoot_2_Cortex_Strikes_Back.png"
+  },
+  "ripper-roo-1998-kabaya-gummy": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "Ripper Roo",
+    "file": "Crash_1_Ripper_Roo.png"
+  },
+  "n-tropy-2000-jr-sense-cc-07": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "N. Tropy",
+    "file": "Crash_3_Doctor_Nefarious_Tropy.png"
+  },
+  "dingodile-2000-jr-sense-cc-08": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "Dingodile",
+    "file": "Crash_3_Dingodile.png"
+  },
+  "pura-2000-jr-sense-cc-18": {
+    "source": "fandom",
+    "wiki": "crashbandicoot",
+    "article": "Pura",
+    "file": "CTR_Pura.png"
+  },
+  "elena-fisher-2012-bandai": {
+    "source": "fandom",
+    "wiki": "uncharted",
+    "article": "Elena Fisher",
+    "file": "Elena_Fisher_from_A_Thief's_End.png"
+  },
+  "harry-flynn-2012-bandai": {
+    "source": "fandom",
+    "wiki": "uncharted",
+    "article": "Harry Flynn",
+    "file": "Flynn-render.png"
+  },
+  "zoran-lazarevic-2012-bandai": {
+    "source": "fandom",
+    "wiki": "uncharted",
+    "article": "Zoran Lazarević",
+    "file": "Zoran_Lazarevic_Uncharted_2_render.jpg"
+  },
+  "karl-schafer-2012-bandai": {
+    "source": "fandom",
+    "wiki": "uncharted",
+    "article": "Karl Schäfer",
+    "file": "Karl_Schäfer_promo.webp"
+  },
+  "jak-2025-panini-ps30": {
+    "source": "fandom",
+    "wiki": "jakanddaxter",
+    "article": "Jak",
+    "file": "Jak_from_TPL_render.png"
+  },
+  "daxter-2025-panini-ps30": {
+    "source": "fandom",
+    "wiki": "jakanddaxter",
+    "article": "Daxter",
+    "file": "Daxter_from_Jak_3_render.png"
   }
 }
