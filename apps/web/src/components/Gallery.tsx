@@ -975,6 +975,7 @@ export function HomePage() {
         {/* Dropped on a phone, where the slot beside Sort is narrow. */}
         <span className="rc-word">Showing </span>
         {filtered.length} of {inTab.length}
+        <span className="rc-cards"> cards</span>
       </>
     ) : null
 
@@ -1120,6 +1121,11 @@ export function HomePage() {
               >
                 {TAB_BLURBS[c]}
               </span>
+              {/* The list heading names the franchise picked below, so
+                  "DC Rookies" says what is on screen (Joe, 13 Dec). */}
+              {tab === c && !isPokemon && universe !== 'All' && (
+                <span className="tab-uni">{universe} </span>
+              )}
               <span className="tab-label-full">{TAB_LABELS[c]}</span>
               <span className="tab-label-short">{TAB_LABELS_SHORT[c]}</span>
               <span className="tab-count">{tabCounts[c]}</span>
