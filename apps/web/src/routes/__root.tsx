@@ -1,6 +1,7 @@
-import { createRootRoute, Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
+import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
 import { LogoMark } from '../components/Logo'
+import { SiteSearch } from '../components/SiteSearch'
 import { ViewCounter } from '../components/ViewCounter'
 import { EBAY_DISCLOSURE } from '../lib/cardBasics'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
@@ -96,7 +97,7 @@ function RootLayout() {
                 className="fix-link"
                 activeProps={{ 'aria-current': 'page' }}
               >
-                Send correction
+                Suggest Changes
               </Link>
             )}
           </nav>
@@ -126,50 +127,60 @@ function RootLayout() {
       </div>
       <BackToTop />
       <footer className="site-foot">
-        {/* Laid out after octagon.cards: the name and what the site is, then
-            the links in labelled columns, then one quiet line of small print. */}
-        <div className="foot-top">
-          <div className="foot-brand">
-            <Link to="/" className="foot-home" aria-label="Fictional Rookie Cards, all cards">
-              <LogoMark className="foot-mark" />
-              <span>Fictional Rookie Cards</span>
-            </Link>
-            <p>The database of every fictional character's rookie card.</p>
-            <p className="foot-total">{SITE_STATS.total.toLocaleString('en-GB')} cards in all</p>
-          </div>
-          <nav className="foot-cols" aria-label="Footer">
-            <div className="foot-col">
+        {/* Laid out after octagon.cards (Joe, 13 Dec): the panel colour the
+            lists sit on, the brand ramp along the top edge, the name and a
+            line on what the site is, four labelled columns, then one row of
+            small print. */}
+        <div className="foot-inner">
+          <div className="foot-top">
+            <div className="foot-brand">
+              <Link to="/" className="foot-home" aria-label="Fictional Rookie Cards, all cards">
+                <LogoMark className="foot-mark" />
+                <span>Fictional Rookie Cards</span>
+              </Link>
+              <p>The database of every fictional character&rsquo;s rookie card.</p>
+              <p className="foot-total">{SITE_STATS.total.toLocaleString('en-GB')} cards in all</p>
+            </div>
+            <nav className="foot-col" aria-label="Lists">
               <h2>Lists</h2>
-              <Link to="/">All cards</Link>
               <Link to="/$list/" params={{ list: 'rookies' }}>Rookies</Link>
               <Link to="/$list/" params={{ list: 'franchise' }}>Franchise Firsts</Link>
+              <Link to="/$list/" params={{ list: 'tcg' }}>Trading Card Games</Link>
               <Link to="/$list/" params={{ list: 'pokemon' }}>Pokémon</Link>
-              <Link to="/$list/" params={{ list: 'tcg' }}>Trading card games</Link>
-              <Link to="/new/">New additions</Link>
-            </div>
-            <div className="foot-col">
+              <Link to="/new/">What&rsquo;s New</Link>
+            </nav>
+            <nav className="foot-col" aria-label="Famous firsts">
+              <h2>Famous firsts</h2>
+              <Link to="/cards/$cardId/" params={{ cardId: 'mickey-mouse-1935-gum-inc' }}>Mickey Mouse</Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'superman-1940-gum-inc' }}>Superman</Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'star-wars-1977-topps' }}>Luke Skywalker</Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'mario-1981-amada-donkey-kong-menko' }}>Mario</Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'yugioh-bandai-1998' }}>Blue-Eyes White Dragon</Link>
+            </nav>
+            <nav className="foot-col" aria-label="Learn">
               <h2>Learn</h2>
               <Link to="/method/">Definition of a rookie card</Link>
               <Link to="/franchises/">Franchises</Link>
               <Link to="/history/">History of cards</Link>
               {/* The only link to it anywhere. */}
               <Link to="/eggs/">Hidden things</Link>
-            </div>
-            <div className="foot-col">
+            </nav>
+            <nav className="foot-col" aria-label="Help">
               <h2>Help</h2>
-              {SUBMISSIONS_OPEN && <Link to="/contribute/">Suggest an edit</Link>}
+              {SUBMISSIONS_OPEN && <Link to="/contribute/">Suggest Changes</Link>}
               {LEGAL_READY && <Link to="/terms/">Terms</Link>}
               {LEGAL_READY && <Link to="/privacy/">Privacy</Link>}
-            </div>
-          </nav>
+            </nav>
+          </div>
+          <div className="foot-base">
+            <span>
+              © {new Date().getFullYear()} Fictional Rookie Cards <ViewCounter path={path} />
+            </span>
+            {/* Affiliate disclosure (eBay Partner Network terms, FTC guidance).
+                Also printed under every eBay button. */}
+            <p className="foot-fine">{EBAY_DISCLOSURE}</p>
+          </div>
         </div>
-        <div className="foot-base">
-          <span>© {new Date().getFullYear()} Fictional Rookie Cards</span>
-          <ViewCounter path={path} />
-        </div>
-        {/* Affiliate disclosure (eBay Partner Network terms, FTC guidance).
-            Also printed under every eBay button. */}
-        <p className="foot-fine">{EBAY_DISCLOSURE}</p>
       </footer>
     </>
   )
@@ -224,18 +235,6 @@ function BackToTop() {
   )
 }
 
-/** The lists the gallery serves, as paths. */
-const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/
-
-/**
- * Search from anywhere.
- *
- * The gallery's own search box sits under the hero, a screen and a half down
- * a phone, and card pages had none at all (UI review, 12 Dec 2026). This one
- * lives in the header bar on every page. It searches the list you are on, or
- * the Rookies list from anywhere else; a name on another list is offered from
- * there. It needs no card data of its own, so it adds nothing to a card page.
- */
 /**
  * Phones only: the links that do not fit the bar, behind a menu button
  * (Joe, 12 Dec 2026: "use a burger menu on mobile to have suggest edit
@@ -298,7 +297,7 @@ function MastMenu({ cardId }: { cardId?: string }) {
           </div>
           {SUBMISSIONS_OPEN && (
             <Link to="/contribute/" search={cardId ? { card: cardId, kind: 'correction' } : {}} onClick={close}>
-              Suggest an edit
+              Suggest Changes
             </Link>
           )}
           <Link to="/method/" onClick={close}>
@@ -316,138 +315,5 @@ function MastMenu({ cardId }: { cardId?: string }) {
         </nav>
       )}
     </div>
-  )
-}
-
-function SiteSearch({
-  id = 'site-search-input',
-  placeholder = 'Search characters, franchises, sets',
-  shortcut = true,
-}: {
-  id?: string
-  placeholder?: string
-  shortcut?: boolean
-}) {
-  const navigate = useNavigate()
-  const path = useRouterState({ select: (state) => state.location.pathname })
-  const urlQ = useRouterState({
-    select: (state) => {
-      const q = (state.location.search as Record<string, unknown>).q
-      return typeof q === 'string' ? q.slice(0, 100) : ''
-    },
-  })
-  const onList = LIST_PATH.test(path)
-  const [q, setQ] = useState(onList ? urlQ : '')
-  const input = useRef<HTMLInputElement>(null)
-
-  // Back, forward, a pasted link or Reset all filters changed the query.
-  useEffect(() => {
-    setQ(onList ? urlQ : '')
-  }, [urlQ, onList])
-
-  // On a list, the list filters as you type.
-  useEffect(() => {
-    if (!onList || q === urlQ) return
-    const timer = setTimeout(() => {
-      navigate({
-        to: path,
-        search: (prev: Record<string, unknown>) => ({ ...prev, q: q.trim() ? q.slice(0, 100) : undefined, card: undefined }),
-        replace: true,
-        resetScroll: false,
-      } as never)
-    }, 200)
-    return () => clearTimeout(timer)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [q])
-
-  // "/" jumps to the box, the way it does in every database UI.
-  useEffect(() => {
-    if (!shortcut) return
-    function onKeyDown(e: KeyboardEvent) {
-      if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return
-      const el = document.activeElement
-      if (el instanceof HTMLInputElement || el instanceof HTMLSelectElement || el instanceof HTMLTextAreaElement) return
-      if (el instanceof HTMLElement && el.isContentEditable) return
-      e.preventDefault()
-      input.current?.focus()
-    }
-    window.addEventListener('keydown', onKeyDown)
-    return () => window.removeEventListener('keydown', onKeyDown)
-  }, [shortcut])
-
-  function submit(e: React.FormEvent) {
-    e.preventDefault()
-    const query = q.trim().slice(0, 100)
-    if (onList) {
-      // Bring the results up under the bar.
-      const grid = document.querySelector<HTMLElement>('.card-grid')
-      const pin = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--toolbar-h')) || 0
-      if (grid && grid.getBoundingClientRect().top > window.innerHeight * 0.6) {
-        window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - pin - 90 })
-      }
-      input.current?.blur()
-      return
-    }
-    if (!query) return
-    void navigate({ to: '/', search: { q: query } } as never).then(() =>
-      setTimeout(() => {
-        // No Rookies match but another list has some: go to that list.
-        if (!document.querySelector('a.card-tile')) {
-          document.querySelector<HTMLButtonElement>('.empty-state button.reset-filters')?.click()
-        }
-        setTimeout(() => {
-          const bar = document.querySelector<HTMLElement>('.toolbar')
-          const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76
-          if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - top })
-        }, 80)
-      }, 60),
-    )
-  }
-
-  return (
-    <form className="topbar-search" role="search" onSubmit={submit}>
-      <label className="sr-only" htmlFor={id}>
-        Search the collection
-      </label>
-      <svg className="topbar-search-icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
-        <circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" strokeWidth="1.6" />
-        <path d="M10.6 10.6 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-      </svg>
-      <input
-        id={id}
-        ref={input}
-        type="search"
-        enterKeyHint="search"
-        autoComplete="off"
-        autoCorrect="off"
-        spellCheck={false}
-        placeholder={placeholder}
-        value={q}
-        maxLength={100}
-        onChange={(e) => setQ(e.target.value)}
-      />
-      {q ? (
-        <button
-          type="button"
-          className="topbar-search-clear"
-          aria-label="Clear search"
-          onClick={() => {
-            setQ('')
-            input.current?.focus()
-          }}
-        >
-          <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true">
-            <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-          </svg>
-        </button>
-      ) : (
-        /* A bare "/" read as decoration (Joe, 13 Dec): the word says it is a
-           key to press, the way octagon.cards labels its own shortcut. */
-        <span className="topbar-search-hint" aria-hidden="true" title="Press / to search">
-          <span className="topbar-search-hint-label">Press</span>
-          <kbd>/</kbd>
-        </span>
-      )}
-    </form>
   )
 }

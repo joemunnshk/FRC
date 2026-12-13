@@ -876,7 +876,12 @@ export function HomePage() {
   const filtered = useMemo(() => {
     const result = inTab.filter(matches)
 
+    /* Franchise revenue ranks franchises against each other, so inside one
+       franchise it orders nothing (Joe, 13 Dec): it gives way to oldest. */
+    const by = shownSort(sort, universe)
+
     return result.sort((a, b) => {
+      if (by === 'iconic') return compareIconic(a, b)
       if (sort === 'dex') return (a.dex?.no ?? 9999) - (b.dex?.no ?? 9999)
       if (sort === 'name') return getCardDisplay(a).title.localeCompare(getCardDisplay(b).title)
       if (sort === 'pop-high' || sort === 'pop-low') {
@@ -904,16 +909,17 @@ export function HomePage() {
         if (aValue === bValue) return compareChronologically(a, b)
         return sort === 'price-high' ? bValue - aValue : aValue - bValue
       }
-      if (sort === 'revenue') {
+      if (by === 'revenue') {
         // TCG-only entries have no media revenue figure — sort those last.
         if (a.revenueBillions === null && b.revenueBillions === null) return compareChronologically(a, b)
         if (a.revenueBillions === null) return 1
         if (b.revenueBillions === null) return -1
         return b.revenueBillions - a.revenueBillions
       }
+      if (by === 'oldest') return compareChronologically(a, b)
       return compareChronologically(a, b, sort === 'newest')
     })
-  }, [inTab, matches, sort])
+  }, [inTab, matches, sort, universe])
 
   /* The open entry's Previous and Next walk the list on screen (this tab,
      these filters, this order), so the pager count matches the tab count
@@ -1307,9 +1313,13 @@ export function HomePage() {
 
           <label className="control pill-select w-sort">
             <span className="pill-label">Sort</span>
-            <select value={sort} onChange={(e) => update({ sort: e.target.value as SortKey })}>
+            <select value={shownSort(sort, universe)} onChange={(e) => update({ sort: e.target.value as SortKey })}>
               {isPokemon && <option value="dex">Pokédex order</option>}
-              <option value="revenue">Franchise revenue</option>
+              {universe === 'All' ? (
+                <option value="revenue">Franchise revenue</option>
+              ) : (
+                <option value="iconic">Most iconic</option>
+              )}
               <option value="oldest">Oldest first</option>
               <option value="newest">Newest first</option>
               <option value="name">Name (A–Z)</option>
@@ -1690,7 +1700,7 @@ export function HomePage() {
                       belongs on the card's own page. */}
                   {tab !== 'universe' && (
                     <span className="tile-year tabular">
-                      {sort === 'revenue' && card.revenueBillions !== null
+                      {sort === 'revenue' && universe === 'All' && card.revenueBillions !== null
                         ? `$${card.revenueBillions}B`
                         : card.year}
                     </span>
@@ -1731,6 +1741,37 @@ export function HomePage() {
 }
 
 const FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
+
+/**
+ * "Most iconic", for a list narrowed to one franchise (Joe, 13 Dec). There is
+ * no single measure of fame, so it reads the signals the data has, in order:
+ * the site's own ranking of the most famous characters, then the franchise's
+ * first card, then how many copies collectors have sent to PSA, then what
+ * the card sells for. Release order settles anything left.
+ */
+/** Revenue only means something across franchises and "Most iconic" only
+    inside one, so each falls back to oldest first where it does not apply. */
+function shownSort(sort: SortKey, universe: string): SortKey {
+  if (sort === 'revenue' && universe !== 'All') return 'oldest'
+  if (sort === 'iconic' && universe === 'All') return 'oldest'
+  return sort
+}
+
+function compareIconic(a: Card, b: Card): number {
+  const ra = a.mediaRank ?? Infinity
+  const rb = b.mediaRank ?? Infinity
+  if (ra !== rb) return ra - rb
+  const fa = FIRST_IDS.has(a.id) ? 0 : 1
+  const fb = FIRST_IDS.has(b.id) ? 0 : 1
+  if (fa !== fb) return fa - fb
+  const pa = popValue(a) ?? -1
+  const pb = popValue(b) ?? -1
+  if (pa !== pb) return pb - pa
+  const va = priceValue(a) ?? -1
+  const vb = priceValue(b) ?? -1
+  if (va !== vb) return vb - va
+  return compareChronologically(a, b)
+}
 
 /** What kind of entry a tile is, in small tags on the photo's corner:
  *  a sticker, an oddball, a cameo, or (outside that list) a franchise first. */

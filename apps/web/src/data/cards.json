@@ -537,7 +537,8 @@
       "media",
       "rookies"
     ],
-    "note": "Banpresto ran てれびでんわ Anpanman cards as separate yearly series, each numbered from 1. The 1990 series is the earliest found: every card shows Anpanman on the telephone in its lower-left corner, and the backs print BANPRESTO 1990. The 1991 series, with Anpanman and Jam Ojisan in inset panels, came next. No.1 of the 1990 series has not been seen, so the card number is open. Banpresto 'POWER' game cards that one seller dates to 1989 may be earlier still; no date has been confirmed on them."
+    "note": "Banpresto issued its てれびでんわ Anpanman cards as separate yearly series, each numbered from 1. The 1990 series is the earliest known: every card shows Anpanman on the telephone in the lower-left corner and the backs print BANPRESTO 1990, while the 1991 series, with Anpanman and Jam Ojisan in inset panels, came next. It is not known which card is No.1 of the 1990 series, and Banpresto 'POWER' game cards sometimes dated to 1989 may be earlier, though no date is printed on them.",
+    "noteKind": "open"
   },
   {
     "id": "barbie-1990-mattel",
@@ -987,7 +988,7 @@
     "rawMedian": "$28",
     "priceBasis": "raw",
     "image": "yosemitesam-1964-primrose.jpg",
-    "note": "Sellers advertise #19 and #24 as the Yosemite Sam rookie, and one lists #24 as 'Yosemite Sam RC'. #17 is earlier and he is alone on it. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Yosemite Sam, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "#19 and #24 are often sold as the Yosemite Sam rookie, but #17 is earlier and shows him alone. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but that is a copyright line, not an issue date, and graders and dealers date the set 1964, as here. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' cut-out of Yosemite Sam from about 1960 (its three-cent stamp box dates it to 1958 to 1963), but it is a postcard rather than a trading card, so it does not count.",
     "psaPop": {
       "cardNo": "17",
       "total": 11,
@@ -1227,7 +1228,7 @@
     "categories": [
       "cards-only"
     ],
-    "note": "The card back is printed (c) 2016 Spin Master PAW Productions, so the deck is 2016. A seller listing that says 2014 is not backed by anything printed.",
+    "note": "The card back is printed © 2016 Spin Master PAW Productions, so the deck is 2016. Nothing printed supports the 2014 date it is sometimes given.",
     "oddball": true,
     "ordinaryInstead": "marshall-2022-panini-3",
     "noteKind": "info"
@@ -1312,7 +1313,7 @@
       "media",
       "rookies"
     ],
-    "note": "The photograph is a base card of this number, bought in from a seller’s listing rather than from a copy in hand. The series was open when this went in and is now settled: Anna’s #1, which a seller listing explicitly as Activity Cards sold, carries the same design: a points number top left, a card number bottom right, the same ornate border. It replaces a photograph that was plainly the wrong card.",
+    "note": "Anna’s #1 has the same design as this card: a points number top left, a card number bottom right and the same ornate border. That places both in the Activity Cards series.",
     "noteKind": "info"
   },
   {
@@ -1333,7 +1334,7 @@
       "media",
       "rookies"
     ],
-    "note": "The card has no printed year. mariomenko.com dates the set to 1978 because the box is marked 10 yen a pack, and says most boxes of this kind rose to 20 yen from 1980, the price on the second version. A sold eBay listing from another seller also calls the 10-yen box 1978. No catalogue or dated advert has been found, so 1979 is possible.",
+    "note": "The card has no printed year. mariomenko.com dates the set to 1978 because the box is marked 10 yen a pack, and most boxes of this kind rose to 20 yen from 1980, the price on the second version. No catalogue or dated advert is known, so 1979 is possible.",
     "extraImages": [
       {
         "file": "space-invaders-1978-amada-no1-back.jpg",
@@ -1341,7 +1342,8 @@
       }
     ],
     "oddball": true,
-    "ordinaryInstead": "space-invaders-1998-shinseisha-game-history-1"
+    "ordinaryInstead": "space-invaders-1998-shinseisha-game-history-1",
+    "noteKind": "open"
   },
   {
     "id": "warcraft-2006-upper-deck",
@@ -1423,9 +1425,10 @@
       "media",
       "rookies"
     ],
-    "note": "The month of issue is not known, and whether an earlier 1986 Dragon Ball card exists has not been checked. The only photograph found is a small dealer image. Amada’s undated Dragon Ball Mini Cards could be earlier. All 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and one seller calls them 1988.",
+    "note": "The month of issue is not known, and it is not known whether an earlier 1986 Dragon Ball card exists. Amada’s undated Dragon Ball Mini Cards could be earlier: all 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and they are sometimes dated 1988.",
     "oddball": true,
-    "ordinaryInstead": "goku-1988-amada-1"
+    "ordinaryInstead": "goku-1988-amada-1",
+    "noteKind": "open"
   },
   {
     "id": "dbz-ccg-2000-saiyan-saga",
@@ -1566,7 +1569,8 @@
       "media",
       "rookies"
     ],
-    "note": "No 2003 San-X trading card set could be documented anywhere reachable. Mercari listings show Rilakkuma cards in the second and third series of San-X’s あつめてカード (2026), and a Rilakkuma card numbered 21 whose code begins 25A, which points to the first series of October 2025, though no listing names its series outright. Bandai’s リラックマ カードウエハース came later, on 29 June 2026."
+    "note": "No 2003 San-X trading card set is documented. Rilakkuma appears in the second and third series of San-X’s あつめてカード (2026), and this card, numbered 21 with a code beginning 25A, points to the first series of October 2025, though which series it belongs to is not confirmed. Bandai’s リラックマ カードウエハース came later, on 29 June 2026.",
+    "noteKind": "open"
   },
   {
     "id": "monster-strike-wafer-cards",
@@ -1697,7 +1701,7 @@
       "media",
       "rookies"
     ],
-    "note": "Switched from the painted Gorenger menko shown before. Those may be unlicensed: a Yahoo! Auctions lot of them is titled \"Amada and unlicensed\". The Amada photo cards carry the official © Ishimori Pro / NET / Toei credit, and NET was renamed TV Asahi in April 1977, so they were printed during the original 1975–77 broadcast. One seller lists 20 of them as the complete first series and warns that 8 further look-alike cards are counterfeits. Not yet re-priced.",
+    "note": "These Amada photo cards carry the official © Ishimori Pro / NET / Toei credit, and NET was renamed TV Asahi in April 1977, so they were printed during the original 1975 to 1977 broadcast. Amada’s painted Gorenger menko may be unlicensed. The first series is reported as 20 cards, and 8 further look-alike cards are said to be counterfeits.",
     "extraImages": [
       {
         "file": "power-rangers-1975-amada-first-series-lot.jpg",
@@ -1709,7 +1713,8 @@
       }
     ],
     "oddball": true,
-    "ordinaryInstead": "akaranger-1975-yamakatsu-2"
+    "ordinaryInstead": "akaranger-1975-yamakatsu-2",
+    "noteKind": "info"
   },
   {
     "id": "akaranger-1975-yamakatsu-2",
@@ -1726,7 +1731,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "The number comes from the seller, who lists the cards one by one; the back was not seen. #1 shows Kiranger, the yellow member, alone. Neither these nor the Amada menko can be dated closer than the show's run, so which came first is not known."
+    "note": "#1 shows Kiranger, the yellow member, alone; the number #2 is not confirmed from the card back. Neither these nor the Amada menko can be dated more closely than the show's run, so it is not known which came first.",
+    "noteKind": "open"
   },
   {
     "id": "middle-earth-1995-meccg",
@@ -2088,8 +2094,9 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "tlou-ellie-sld2197.jpg",
-    "note": "Two possible earlier cards are unconfirmed. A 2013 Dark Horse promo card for the American Dreams comic has been reported, but no copy, photograph or listing of it could be found. The PlayStation Experience 2014 playing-card deck gives each game a rank and each character a suit, so it may include Ellie, but its Last of Us cards have not been seen. The 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters.",
-    "released": "2025-10-27"
+    "note": "Two possible earlier cards are unconfirmed. A 2013 Dark Horse promo card for the American Dreams comic has been reported but no copy is known, and the PlayStation Experience 2014 playing-card deck gives each character a suit and may include Ellie. The 47-card Society of Champions set packed with the 2024 Part II Remastered W.L.F. Edition is a set of in-game cards rather than cards of the characters.",
+    "released": "2025-10-27",
+    "noteKind": "open"
   },
   {
     "mediaRank": null,
@@ -2226,7 +2233,7 @@
     "rawSales": 38,
     "priceBasis": "raw",
     "image": "union-arena-2023-cgh-1-001-v2.jpg",
-    "note": "Starter deck cards from the same day are numbered higher in the same CGH-1 run. Whether any promo was handed out before launch has not been checked.",
+    "note": "Starter deck cards from the same day are numbered higher in the same CGH-1 run. It is not known whether any promo was handed out before launch.",
     "extraImages": [
       {
         "file": "unionarena.jpg",
@@ -2236,7 +2243,8 @@
         "file": "union-arena-2023-cgh-1-001.jpg",
         "caption": "A dealer’s scan of the same card."
       }
-    ]
+    ],
+    "noteKind": "open"
   },
   {
     "mediaRank": null,
@@ -3036,7 +3044,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "robotnik.jpg",
-    "note": "The stickers are numbered 1 to 33 on the back; ‘Flick It’ is the flip-book animation printed along the edge, not a second numbering. Stickers #2 and #3 are cut from the Sonic the Hedgehog 2 cover and show Robotnik only as a hand gripping the big 2 and part of his face, the same view as Foil Prism card #2 in the same packs. #18 Beat Robotnik is the first sticker that shows him in full. Sellers sometimes give other numbers, probably by mixing in Topps’s second Sonic set of 1993. #18 is used here, because on #2 and #3 he is too little of the picture to be plainly him.",
+    "note": "The stickers are numbered 1 to 33 on the back; ‘Flick It’ is the flip-book animation printed along the edge, not a second numbering. Stickers #2 and #3 are cut from the Sonic the Hedgehog 2 cover and show Robotnik only as a hand gripping the big 2 and part of his face (the same view as Foil Prism card #2 in the same packs), too little of the picture to be plainly him, so #18 Beat Robotnik, the first sticker to show him in full, is used. Other numbers sometimes given probably come from Topps’s second Sonic set of 1993.",
     "sticker": true,
     "cardInstead": "robotnik-1993-topps-prism",
     "noteKind": "info"
@@ -3404,7 +3412,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "He is small on this card, a purple crested head and yellow beak streaking past behind the car while the Coyote leaps after him, but he is there, and it is the same card as the Wile E. Coyote entry. The other 49 cards in the set were all checked in a seller's photographs of the full run and none shows him. It is ten years earlier than the 1974 Wonder Bread card. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964, which is used here. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Road Runner, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "He is small on this card, a purple crested head and yellow beak streaking past behind the car as the Coyote leaps after him, and it is the same card as the Wile E. Coyote entry. None of the other 49 cards in the set shows him, and it is ten years earlier than the 1974 Wonder Bread card. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but that is a copyright line, not an issue date, and graders and dealers date the set 1964, as here. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' cut-out of Road Runner from about 1960 (its three-cent stamp box dates it to 1958 to 1963), but it is a postcard rather than a trading card, so it does not count.",
     "rawMedian": "$36",
     "rawSales": 2,
     "psaPop": {
@@ -3439,7 +3447,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Every card in the set below #47 has now been seen in a seller's photographs of the full run, and none shows the Coyote. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but PSA, SGC and most dealers label the set 1964. 1964 is used here to match the slabs; the 1963 on the card is a copyright line, not an issue date. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' postcard of Wile E. Coyote, printed on cereal box backs to be cut out, around 1960 (its three-cent stamp box dates it to between 1958 and 1963). It is a postcard rather than a trading card, so it is not counted here.",
+    "note": "None of the cards below #47 shows the Coyote. The card backs print 'All characters © 1963 Warner Bros. Pictures Inc.', but that is a copyright line, not an issue date, and graders and dealers date the set 1964, as here. Earlier still is a Post Cereals 'Bugs Bunny Fun Post Cards' cut-out of Wile E. Coyote from about 1960 (its three-cent stamp box dates it to 1958 to 1963), but it is a postcard rather than a trading card, so it does not count.",
     "psaPop": {
       "cardNo": "47",
       "total": 14,
@@ -3933,7 +3941,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "The market disagrees with this entry and it is worth knowing why. Sellers list #2 as Shrek’s rookie and it sells for several times #1. Part of the confusion is that the set also carries an acetate chase card, AC-1 (one of the six clear “animation cel” cards the box advertises) which is itself sold as a Shrek rookie. Base #1 is the ordinary card stock title card, and Shrek is the picture on it, so by this collection’s fourth test it comes first.",
+    "note": "#2 is widely sold as Shrek’s rookie and sells for several times #1, and the set’s acetate chase card AC-1, one of six clear “animation cel” cards, is also sold as a Shrek rookie. Base #1 is the ordinary card-stock title card and Shrek is the picture on it, so under this site’s rules it comes first.",
     "noteKind": "info"
   },
   {
@@ -3991,7 +3999,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "#6 is his first card. The scene cards #1, #3, #4 and #5 were checked and he is not on them.",
+    "note": "#6 is his first card. The scene cards #1, #3, #4 and #5 do not show him.",
     "noteKind": "info"
   },
   {
@@ -4569,9 +4577,10 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "bulma-1988-carddass.jpg",
-    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them. Amada’s undated Dragon Ball Mini Cards could be earlier. All 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and one seller calls them 1988.",
+    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back: on the original the black band is thick and its corner sits over the P of JAPAN, on the File Book version the band is thinner and the print paler, and on the Expo version the corner sits over the A and the © is larger; PSA does not separate them. Amada’s undated Dragon Ball Mini Cards could be earlier: all 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and they are sometimes dated 1988.",
     "oddball": true,
-    "ordinaryInstead": "bulma-1988-amada-28"
+    "ordinaryInstead": "bulma-1988-amada-28",
+    "noteKind": "open"
   },
   {
     "mediaRank": null,
@@ -4590,9 +4599,10 @@
     "rawSales": 2,
     "priceBasis": "raw",
     "image": "roshi-1988-carddass.jpg",
-    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them. Amada’s undated Dragon Ball Mini Cards could be earlier. All 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and one seller calls them 1988.",
+    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back: on the original the black band is thick and its corner sits over the P of JAPAN, on the File Book version the band is thinner and the print paler, and on the Expo version the corner sits over the A and the © is larger; PSA does not separate them. Amada’s undated Dragon Ball Mini Cards could be earlier: all 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and they are sometimes dated 1988.",
     "oddball": true,
-    "ordinaryInstead": "roshi-1988-amada-5"
+    "ordinaryInstead": "roshi-1988-amada-5",
+    "noteKind": "open"
   },
   {
     "mediaRank": null,
@@ -4859,9 +4869,10 @@
     "rawSales": 20,
     "priceBasis": "raw",
     "image": "magneto-1984-leaf.jpg",
-    "note": "Sellers advertise #60, #61 and #62 all as the Magneto rookie. The rule takes the lowest. The 1980 Marvel Super Heroes sticker set from Venezuela was printed under licence from Marvel via Agencia Reyauca, so it qualifies. Its first 100 stickers do not include Magneto; the rest of its checklist could not be seen. If he is in it, that sticker is his first card. A 1975 Spanish album by Cropan lists him as piece #24. Those pieces are plastic rather than card, so they are not counted here.",
+    "note": "#60, #61 and #62 are all sold as the Magneto rookie; the lowest, #60, is used. The 1980 Venezuelan Marvel Super Heroes sticker set, licensed from Marvel through Agencia Reyauca, does not include him in its first 100 stickers, and it is not known whether he is in the rest; if he is, that sticker is his first card. A 1975 Spanish Cropan album lists him as piece #24, but those pieces are plastic rather than card, so they do not count.",
     "sticker": true,
-    "cardInstead": "magneto-1984-ftcc"
+    "cardInstead": "magneto-1984-ftcc",
+    "noteKind": "open"
   },
   {
     "id": "magneto-1984-ftcc",
@@ -4895,13 +4906,14 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "storm-1980-terrabusi-56.jpg",
-    "note": "Moved from the 1984 Leaf Secret Wars sticker #71 to this 1980 Argentine card, four years earlier. Terrabusi's set mixes round discs (about #1–48) with small rectangular cards (#49 on). Storm is in both: disc #8 and card #56. The card is used here because it is card-shaped; no scan of the disc has been found. A 1980 Venezuelan Marvel sticker set (Agencia Reyauca) is from the same year, and about seventy of its numbers could not be checked for Storm.",
+    "note": "This 1980 Argentine card is four years earlier than her 1984 Leaf Secret Wars sticker #71. Terrabusi's set mixes round discs (about #1 to #48) with small rectangular cards (#49 on), and Storm is in both, as disc #8 and card #56; the card is used because it is card-shaped. A 1980 Venezuelan Marvel sticker set (Agencia Reyauca) is from the same year, and it is not known whether she is in it.",
     "extraImages": [
       {
         "file": "storm-1984-leaf.jpg",
         "caption": "The 1984 Leaf Secret Wars sticker #71 this page showed before."
       }
-    ]
+    ],
+    "noteKind": "open"
   },
   {
     "id": "silver-surfer-1987-ci",
@@ -4918,9 +4930,10 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "silver-surfer-1976-topps-psa.jpg",
-    "note": "The 1976 stickers are unnumbered, so the sticker is named by character. The 1966 Donruss Marvel Super Heroes set has not been re-checked for him. A 1975 Spanish album by Cropan lists him as piece #76. Those pieces are plastic rather than card, so they are not counted here.",
+    "note": "The 1976 stickers are unnumbered, so the sticker is named by character. It is not confirmed whether he appears in the 1966 Donruss Marvel Super Heroes set. A 1975 Spanish Cropan album lists him as piece #76, but those pieces are plastic rather than card, so they do not count.",
     "sticker": true,
-    "cardInstead": "silver-surfer-1977-jotastar"
+    "cardInstead": "silver-surfer-1977-jotastar",
+    "noteKind": "open"
   },
   {
     "id": "silver-surfer-1977-jotastar",
@@ -5356,7 +5369,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "scar-1994-skybox-audit.jpg",
-    "note": "#6 is his first card. Cards #1 to #5 (the poster card and the presentation ceremony) were checked and do not show him.",
+    "note": "#6 is his first card. Cards #1 to #5 (the poster card and the presentation ceremony) do not show him.",
     "noteKind": "info"
   },
   {
@@ -5374,7 +5387,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "anna-2014-topps.jpg",
-    "note": "The photograph carries a dealer’s watermark across the skirt, as a handful of entries here do. The listing it came from called the card Elsa; it is Anna, in the green coronation gown, with a 1 in the corner. That is also what settles the set. This card and the Elsa #5 and Olaf #14 photographs share a design: a points number top left, a card number bottom right, an ornate border. They are the same series.",
+    "note": "This is Anna, in the green coronation gown, with a 1 in the corner, though she is sometimes sold as Elsa. It shares its design with Elsa #5 and Olaf #14 (a points number top left, a card number bottom right and an ornate border), which places them in the same series.",
     "noteKind": "info"
   },
   {
@@ -5651,11 +5664,12 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "kakashi-2002-bandai-ra.jpg",
-    "note": "Given away by Shueisha, Naruto's publisher, to visitors at Jump Festa 2001, held on 23 and 24 December 2000. The back is numbered No. 14 and printed ‘2000 MADE IN JAPAN’. The Bandai Naruto Card Game 忍-11, December 2002, was named here before. Listings also show a Naruto 2001 calendar card with Kakashi said to come from the same Jump Festa; if so it would tie on date.",
+    "note": "Given away by Shueisha, Naruto's publisher, to visitors at Jump Festa 2001, held on 23 and 24 December 2000. The back is numbered No. 14 and printed ‘2000 MADE IN JAPAN’. A Naruto 2001 calendar card with Kakashi is said to come from the same Jump Festa; if so, it would tie on date.",
     "oddball": true,
     "ordinaryInstead": "kakashi-2002-card-game-11",
     "cameo": true,
-    "starringInstead": "kakashi-2002-card-game-11"
+    "starringInstead": "kakashi-2002-card-game-11",
+    "noteKind": "open"
   },
   {
     "mediaRank": null,
@@ -5816,9 +5830,9 @@
     "rawSales": 1,
     "priceBasis": "raw",
     "image": "korra-2017-fye-lobby-card.jpg",
-    "note": "The card prints © 2017, so it is dated to that year. The day the tin went on sale is not known. The price rests on one sold listing.",
+    "note": "The card prints © 2017, so it is dated to that year. The day the tin went on sale is not known, and the price rests on a single sale.",
     "oddball": true,
-    "noteKind": "info"
+    "noteKind": "open"
   },
   {
     "id": "pavi-2026-nycc-promo",
@@ -6100,9 +6114,10 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "megaman-1992-carddass.jpg",
-    "note": "The 1992 series is Bandai's first Rockman Carddass series: listings title it ロックマン カードダス 1弾 (1992年). No Rockman card from before 1992 has been found; Lotte’s round Circle Attack cards and the menko seen are later, and count as discs. A Capcom telephone card with the Rockman 3 box art, which cannot be earlier than late 1990, carries no date and has not been placed.",
+    "note": "This is Bandai's first Rockman Carddass series, from 1992, and no earlier Rockman card is known; Lotte’s round Circle Attack cards and the menko are later, and count as discs. A Capcom telephone card with the Rockman 3 box art, which cannot be earlier than late 1990, carries no date, so it is not known where it falls.",
     "oddball": true,
-    "ordinaryInstead": "mega-man-2004-artbox-1"
+    "ordinaryInstead": "mega-man-2004-artbox-1",
+    "noteKind": "open"
   },
   {
     "mediaRank": null,
@@ -6210,7 +6225,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "draciel-2001-beyblade-ccg-013.jpg",
-    "note": "#013 is the first of the Draciel top cards (#013 Draciel Shield, #014 Draciel Metal Ball Defenser, #015 Kids Draciel, #016 Metal Draciel), each showing the turtle bit-beast on the chip medallion. Suruga-ya's scan shows the number 013 clearly. The full-art move card #182 フォートレスディフェンス came later: the card prints ‘Ver. 3.0’, and the Ver. 3.0 booster came out in 2002 (Suruga-ya’s listing says December 2001).",
+    "note": "#013 is the first of the Draciel top cards (#013 Draciel Shield, #014 Draciel Metal Ball Defenser, #015 Kids Draciel, #016 Metal Draciel), each showing the turtle bit-beast on the chip medallion. The full-art move card #182 フォートレスディフェンス came later: it prints ‘Ver. 3.0’, and the Ver. 3.0 booster came out in 2002 (one source says December 2001).",
     "noteKind": "info"
   },
   {
@@ -6228,13 +6243,14 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "donald-duck-1936-elah-10.jpg",
-    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Donald Duck is also in Whitman’s Mickey Mouse Old Maid card game from the USA. A museum dates that game 1935 and some sellers say 1937. If 1935 is right, it came first.",
+    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Donald Duck is also in Whitman’s Mickey Mouse Old Maid card game from the USA, which a museum dates 1935 and others 1937; if 1935 is right, it came first.",
     "extraImages": [
       {
         "file": "donald-duck-shuffled.jpg",
         "caption": "Donald Duck in the 1938 Castell Brothers card game ‘Shuffled Symphonies’, from Britain."
       }
-    ]
+    ],
+    "noteKind": "open"
   },
   {
     "mediaRank": null,
@@ -6332,7 +6348,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "Base cards #1 to #5 were checked and he is on none of them. He is on base card #6, seen from behind.",
+    "note": "He is on none of base cards #1 to #5. His first base card is #6, where he is seen from behind.",
     "psaPop": {
       "cardNo": "5",
       "total": 213,
@@ -6614,7 +6630,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Cards #1, #2 and #3 show Mickey with Pluto. #4 has not been checked here, so it may picture her before #5 does. She is also on #7, the first card to print her name, and on #67, which is the card the market knows."
+    "note": "Cards #1, #2 and #3 show Mickey with Pluto. It is not known whether #4 shows her, which would put it before #5. She is also on #7, the first card to print her name, and on #67, the card best known to collectors.",
+    "noteKind": "open"
   },
   {
     "id": "hungergames-2012-katniss",
@@ -6658,9 +6675,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Both P1 promos exist: one shows Sulley alone, in portrait, the other Mike and Sulley, in landscape. They share the number P1, so naming the landscape one is a choice rather than a finding, and that base #9 shows two other monsters has not been checked against a scan.",
+    "note": "There are two P1 promos: one shows Sulley alone, in portrait, the other Mike and Sulley, in landscape. They share the number P1, so naming the landscape one is a choice rather than a finding. It is not confirmed that base #9 shows two other monsters.",
     "oddball": true,
-    "ordinaryInstead": "sulley-2001-topps-1"
+    "ordinaryInstead": "sulley-2001-topps-1",
+    "noteKind": "open"
   },
   {
     "id": "findingnemo-2003-nemo",
@@ -6797,7 +6815,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Moved from sticker #10 in the same set, because #5 is the lower number. Waddingtons made a Real Ghostbusters card game in the UK that has Slimer on its box. Sellers date it anywhere from 1986 to 1989. If it came before 1988 and he is on a card, it would be his first."
+    "note": "He is also on sticker #10 in the same set, but #5 is the lower number. Waddingtons made a Real Ghostbusters card game in the UK with Slimer on its box, dated anywhere from 1986 to 1989; if it came before 1988 and he is on a card, it would be his first.",
+    "noteKind": "open"
   },
   {
     "id": "scoobydoo-1974-scooby",
@@ -6826,7 +6845,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Three cards in the set are Scooby subjects but only #23 draws Scooby himself: #6 is Shaggy and Velma, #12 is Fred. Those two have been checked rather than assumed.",
+    "note": "Three cards in the set are Scooby subjects, but only #23 shows Scooby himself: #6 is Shaggy and Velma, and #12 is Fred.",
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "scooby-doo-1994-cardz-46"
@@ -6886,9 +6905,10 @@
     "categories": [
       "cards-only"
     ],
-    "note": "UNO Minecraft is Mattel product FPD61, first listed by a retailer on 18 November 2017. Paladone's Minecraft playing cards with Steve are a later product. Mattel's earlier Minecraft Card Game? of 2015 has resource, craft, Creeper and TNT cards; whether Steve is on any of them has not been checked.",
+    "note": "UNO Minecraft is Mattel product FPD61, first listed by a retailer on 18 November 2017. Paladone's Minecraft playing cards with Steve are a later product. Mattel's earlier Minecraft Card Game? of 2015 has resource, craft, Creeper and TNT cards, and it is not known whether Steve is on any of them.",
     "oddball": true,
-    "ordinaryInstead": "steve-2021-panini-2"
+    "ordinaryInstead": "steve-2021-panini-2",
+    "noteKind": "open"
   },
   {
     "id": "marty-mcfly-1989-topps",
@@ -7260,9 +7280,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Moved from a 1985 Panini sticker, because this card is printed © 1983. The name of the game is inferred from its six bears, which match a seller’s listing. Parker Brothers sold at least two other Care Bears card games in 1983, 'Spell BEAR!' and 'How Many Bears?'. Which came first is not known.",
+    "note": "This card is printed © 1983, so it comes before his 1985 Panini sticker. The game's name, 'Which Bears Where?', is inferred from its six bears. Parker Brothers sold at least two other Care Bears card games in 1983, 'Spell BEAR!' and 'How Many Bears?', and it is not known which came first.",
     "oddball": true,
-    "ordinaryInstead": "tenderheart-bear-2024-panini-smashlings-cb5"
+    "ordinaryInstead": "tenderheart-bear-2024-panini-smashlings-cb5",
+    "noteKind": "open"
   },
   {
     "id": "popeye-1933-orbit",
@@ -7613,13 +7634,14 @@
     "categories": [
       "rookies"
     ],
-    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Goofy is also in Whitman’s Mickey Mouse Old Maid card game from the USA. A museum dates that game 1935 and some sellers say 1937. If 1935 is right, it came first.",
+    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Goofy is also in Whitman’s Mickey Mouse Old Maid card game from the USA, which a museum dates 1935 and others 1937; if 1935 is right, it came first.",
     "extraImages": [
       {
         "file": "goofy.jpg",
         "caption": "Goofy in the 1938 Castell Brothers card game ‘Shuffled Symphonies’, from Britain."
       }
-    ]
+    ],
+    "noteKind": "open"
   },
   {
     "id": "lex-luthor-1940-gum-inc",
@@ -7674,7 +7696,7 @@
     "character": "Knuckles the Echidna",
     "year": 1994,
     "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994) #97",
-    "note": "No price yet: loose 1994 Panini Sonic stickers rarely sell individually. #97 opens the album's 'Dr Robotnik and Knuckles' section and shows him beside Sonic on Angel Island, with Tails above. Stickers #1 to #96 were all checked on LastSticker's scans and none shows him.",
+    "note": "#97 opens the album's 'Dr Robotnik and Knuckles' section and shows him beside Sonic on Angel Island, with Tails above. None of stickers #1 to #96 shows him. There is no price yet, as loose 1994 Panini Sonic stickers rarely sell singly.",
     "sticker": true,
     "cardInstead": "knuckles-1996-sega-phone-card",
     "noteKind": "info",
@@ -7714,7 +7736,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "#64 is the lowest card that shows Knuckles, checked against small binder photos of #1 to #72. No photograph good enough to use has been found. Cards from before 2004 have not been ruled out."
+    "note": "#64 is the lowest card in the set that shows Knuckles. Cards from before 2004 have not been ruled out.",
+    "noteKind": "open"
   },
   {
     "franchise": "Sonic the Hedgehog",
@@ -7749,7 +7772,7 @@
     "year": 1994,
     "setInfo": "Panini Sonic Official Sega Sticker Album (UK/Europe, 1994, 228 stickers) #61",
     "noCardReason": "",
-    "note": "No price, because no sold single of #61 could be found. Stickers 1 to 60 were all checked against LastSticker's scans and none shows her; #61 is the first. LastSticker dates the album 1996, but Sonic Retro gives 1994 and records it as a free gift with Sonic the Comic No. 34, so 1994 is kept.",
+    "note": "None of stickers #1 to #60 shows her, so #61 is the first. The album is sometimes dated 1996, but Sonic Retro gives 1994 and records it as a free gift with Sonic the Comic No. 34, so 1994 is used. There is no price, as no sale of a single #61 is known.",
     "noteKind": "info",
     "sticker": true,
     "cardInstead": "amy-rose-1996-sega-phone-card"
@@ -7788,7 +7811,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "#64 is the lowest card that shows Amy, checked against small binder photos of #1 to #72. No photograph good enough to use has been found. Cards from before 2004 have not been ruled out."
+    "note": "#64 is the lowest card in the set that shows Amy. Cards from before 2004 have not been ruled out.",
+    "noteKind": "open"
   },
   {
     "franchise": "Star Wars",
@@ -7798,7 +7822,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Topps' only Episode I cards in 1999 were the two Widevision series, and this is #1 of the first. Other licensed Episode I cards appeared the same year outside the US, including BlueBird in New Zealand and Ikon in Australia, and none could be dated against the Topps release, so an earlier card in one of those cannot be ruled out.",
+    "note": "Topps' only Episode I cards in 1999 were the two Widevision series, and this is #1 of the first. Other licensed Episode I cards came out the same year outside the US, including BlueBird in New Zealand and Ikon in Australia, and it is not known whether any of them reached shops before the Topps cards.",
     "priceBasis": "raw",
     "id": "anakin-1999-topps",
     "character": "Anakin Skywalker",
@@ -7807,7 +7831,8 @@
     "image": "sw-anakin.jpg",
     "rawPriceUsd": "$2 – $4",
     "rawMedian": "$4",
-    "rawSales": 5
+    "rawSales": 5,
+    "noteKind": "open"
   },
   {
     "franchise": "Star Wars",
@@ -7817,7 +7842,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Topps' only Episode I cards in 1999 were the two Widevision series, and this is from the first. Other licensed Episode I cards appeared the same year outside the US, such as BlueBird in New Zealand, and none could be dated against the Topps release, so an earlier card in one of those cannot be ruled out.",
+    "note": "Topps' only Episode I cards in 1999 were the two Widevision series, and this is from the first. Other licensed Episode I cards came out the same year outside the US, such as BlueBird in New Zealand, and it is not known whether any of them reached shops before the Topps cards.",
     "priceBasis": "raw",
     "id": "quigon-1999-topps",
     "character": "Qui-Gon Jinn",
@@ -7825,7 +7850,8 @@
     "setInfo": "Topps Star Wars Episode I Widevision #3 'The Guardians of Peace'",
     "image": "sw-quigon.jpg",
     "rawPriceUsd": "$4",
-    "rawMedian": "$4"
+    "rawMedian": "$4",
+    "noteKind": "open"
   },
   {
     "franchise": "Star Wars",
@@ -7853,7 +7879,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Bluebird's gold cards and Topps' Episode I Widevision series both came out in 1999, and which reached shops first has not been established, so a Widevision card of her may come first.",
+    "note": "Bluebird's gold cards and Topps' Episode I Widevision series both came out in 1999. It is not known which reached shops first, so a Widevision card of her may come first.",
     "priceBasis": "raw",
     "id": "padme-1999-topps",
     "character": "Padmé Amidala",
@@ -7863,7 +7889,8 @@
     "rawPriceUsd": "$70",
     "rawMedian": "$70",
     "oddball": true,
-    "ordinaryInstead": "padme-1999-topps-widevision-24"
+    "ordinaryInstead": "padme-1999-topps-widevision-24",
+    "noteKind": "open"
   },
   {
     "franchise": "Star Wars",
@@ -7981,7 +8008,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The set is Marvel Universe, not a Spider-Man set: stickers #1 to #27 belong to other characters, and the Spider-Man run starts at #28. The black suit is on #28, #29 and #33; #30 to #32 show him in red and blue. Collectors who do not count stickers as cards name the 1987 Comic Images Marvel Universe card series instead, where #66 is his black-suit card; this collection counts stickers, so it takes the 1986 one. Panini's Secret Wars sticker album, given away with Marvel UK's Secret Wars II weekly in October 1986, may also show the black suit, and whether it or this set came first in 1986 has not been checked.",
+    "note": "The set is Marvel Universe, not a Spider-Man set: stickers #1 to #27 belong to other characters, and the Spider-Man run starts at #28. The black suit is on #28, #29 and #33, while #30 to #32 show him in red and blue; collectors who do not count stickers name the 1987 Comic Images Marvel Universe card #66 instead, but this site counts stickers. Panini's Secret Wars sticker album, given away with Marvel UK's Secret Wars II weekly in October 1986, may also show the black suit, and it is not known whether it or this set came first.",
     "priceBasis": "raw",
     "id": "spiderman-black-suit-1986",
     "franchise": "Spider-Man",
@@ -7993,7 +8020,8 @@
     "rawMedian": "$90",
     "rawSales": 15,
     "sticker": true,
-    "cardInstead": "spiderman-black-suit-1987-comic-images"
+    "cardInstead": "spiderman-black-suit-1987-comic-images",
+    "noteKind": "open"
   },
   {
     "id": "spiderman-black-suit-1987-comic-images",
@@ -8082,7 +8110,7 @@
     "rawSales": 2,
     "priceBasis": "raw",
     "image": "gonzo-1978-hai.jpg",
-    "note": "The market treats #29 as the Gonzo card and prices it higher. #12 is earlier and the card prints his name. Cards #1 to #11 have been checked: the only possible earlier appearance is #9, the cast photograph under the show's logo, where a tiny figure sits inside the 'O' of 'SHOW', the spot where Gonzo appears in the show's opening. It is too small on the scans available to name him with confidence.",
+    "note": "The market treats #29 as the Gonzo card and prices it higher, but #12 is earlier and prints his name. The only possible earlier appearance is #9, the cast photograph under the show's logo, where a tiny figure sits inside the 'O' of 'SHOW', the spot where Gonzo appears in the show's opening; it is too small to name him with confidence.",
     "psaPop": {
       "cardNo": "12",
       "total": 3,
@@ -8092,7 +8120,8 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1978/samlarbilder-muppet-show/237840"
-    }
+    },
+    "noteKind": "open"
   },
   {
     "id": "animal-1978-hai",
@@ -8109,7 +8138,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "animal-1978-hai-ra.jpg",
-    "note": "#9 is a group card: Animal is in the back row of the cast photograph under the show logo. His first card of his own is #22 'Animal'. Cards #1 to #8 were checked and do not show him.",
+    "note": "#9 is a group card: Animal is in the back row of the cast photograph under the show logo. His first card of his own is #22 'Animal'. Cards #1 to #8 do not show him.",
     "noteKind": "info",
     "cameo": true
   },
@@ -8128,7 +8157,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "scooter-1978-hai-ra.jpg",
-    "note": "#9 is a group card: Scooter is in the middle of the cast photograph, behind Kermit. The first card to name him is #34 'Scooter + J. P. Grosse'. Cards #1 to #8 were checked and do not show him.",
+    "note": "#9 is a group card: Scooter is in the middle of the cast photograph, behind Kermit. The first card to name him is #34 'Scooter + J. P. Grosse'. Cards #1 to #8 do not show him.",
     "noteKind": "info",
     "cameo": true
   },
@@ -8149,7 +8178,7 @@
     "rawMedianFromRange": true,
     "priceBasis": "raw",
     "image": "swedish-chef-1978-hai.jpg",
-    "note": "TCDB's archived checklist names 71 of the 78 cards, and only #51 and #54 are titled for him. Every lower card that could show a group was checked and he is not in them: #1, #3, #5, #9, #16, #20, #21 and #43, plus #26 and #38 (Pigs in Space: Link Hogthrob, Dr Strangepork and Miss Piggy) and #33 (Doglion).",
+    "note": "Of the 71 card titles known in this 78-card set, only #51 and #54 are titled for him. None of the lower cards that could show a group includes him: #1, #3, #5, #9, #16, #20, #21 and #43, plus #26 and #38 (Pigs in Space: Link Hogthrob, Dr Strangepork and Miss Piggy) and #33 (Doglion).",
     "psaPop": {
       "cardNo": "51",
       "total": 10,
@@ -8507,7 +8536,7 @@
     "rawMedian": "$150",
     "priceBasis": "asking",
     "image": "daisy-1990-carddass.jpg",
-    "note": "Priced on an asking price, not on sales. No sold single of this card could be found: the searches fill with 2022 Panini stickers and figures, and the 1990 Carddass turns up only as the graded copy offered at $150. Treat the figure as what one seller wants rather than what one has fetched.",
+    "note": "The price is an asking price for a graded copy at $150, not a sale price. No recorded sale of a single copy of this card is known.",
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "daisy-1993-skybox-11"
@@ -28004,7 +28033,7 @@
     "categories": [
       "pokemon"
     ],
-    "note": "The promo came with four packs of Black Collection or White Collection, which went on sale on 17 December 2010, as one of three cards marking Ash getting an Egg in a December 2010 episode of the anime. Bulbapedia gives no exact start date, so the site says December 2010. Axew’s first booster card came seven months later, in Red Collection.",
+    "note": "The promo came with four packs of Black Collection or White Collection, which went on sale on 17 December 2010, as one of three cards marking Ash getting an Egg in a December 2010 episode of the anime. No exact start date is known, so the date is given as December 2010. Axew’s first booster card came seven months later, in Red Collection.",
     "noteKind": "info",
     "released": "2010-12-01"
   },
@@ -29108,7 +29137,7 @@
     "categories": [
       "pokemon-tcg"
     ],
-    "note": "Crossing the Ruins... had six Unown cards (A, D, F, I, M and U), and Japanese cards of that era are unnumbered. The site takes Unown A, the lowest of them in the English printing (Neo Discovery 14/75).",
+    "note": "Crossing the Ruins... had six Unown cards (A, D, F, I, M and U), and Japanese cards of that era are unnumbered. Unown A is used, the lowest of them in the English printing (Neo Discovery 14/75).",
     "released": "2000-07-07",
     "noteKind": "info"
   },
@@ -33913,8 +33942,9 @@
     "categories": [
       "pokemon"
     ],
-    "note": "Darkrai 007/PPP was a Pokémon Players Club reward for EXP points, dated May 2007 by some sellers. That date is unconfirmed; if right, it came before this card.",
-    "released": "2007-07-05"
+    "note": "Darkrai 007/PPP was a Pokémon Players Club reward for EXP points, sometimes dated May 2007. That date is unconfirmed; if it is right, that card came before this one.",
+    "released": "2007-07-05",
+    "noteKind": "open"
   },
   {
     "id": "arceus-2009-advent-of-arceus",
@@ -34624,7 +34654,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "#45 is his first card. The other Hundred Acre Wood cards below it (#10 Rabbit, #12 Woozle, #19 Christopher Robin, #20 Tigger, #24 Owl, #35 Eeyore) were checked and show those characters alone.",
+    "note": "#45 is his first card. The other Hundred Acre Wood cards below it (#10 Rabbit, #12 Woozle, #19 Christopher Robin, #20 Tigger, #24 Owl, #35 Eeyore) show those characters alone.",
     "noteKind": "info"
   },
   {
@@ -34710,7 +34740,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "An earlier pack-sold card is possible. SNK and Capcom’s Japanese card game has not been checked for him."
+    "note": "An earlier pack-sold card is possible. It is not known whether he appears in SNK and Capcom’s Japanese card game.",
+    "noteKind": "open"
   },
   {
     "id": "solid-snake-1998-konami-1",
@@ -34948,7 +34979,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Card #1 shows Sailor Moon alone, but sellers describe the prisms in this set (#1 to #6 and #43 to #48) as peel-off stickers. This is the lowest ordinary card seen with her on it."
+    "note": "Card #1 shows Sailor Moon alone, but the prisms in this set (#1 to #6 and #43 to #48) are described as peel-off stickers. #8 is the lowest ordinary card known with her on it.",
+    "noteKind": "info"
   },
   {
     "id": "agumon-1999-starter-1",
@@ -35135,8 +35167,9 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "The number is worked out from Panini’s picture of four joined cards, where a seller lists the next one as #4. It has not been read off the card.",
-    "released": "2022-10-12"
+    "note": "The number is worked out from Panini’s picture of four joined cards, where the next card is #4. It is not confirmed from the card itself.",
+    "released": "2022-10-12",
+    "noteKind": "open"
   },
   {
     "id": "battle-bus-2022-secret-lair",
@@ -35187,7 +35220,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Cards below #46 were checked by title, not by picture."
+    "note": "No card below #46 is titled for Scooby, but it is not known whether any of them pictures him.",
+    "noteKind": "open"
   },
   {
     "id": "wallace-2026-iconic-cards",
@@ -35843,8 +35877,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "The number is not legible in the photograph. C88 is the only Koby card from C79 to C90 in the checklist, and the seller lists the lot as C79 to C90. Sources disagree on the month: a Japanese product list says January 2000 and Grand Line Wiki says March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
-    "noteKind": "info"
+    "note": "The number C88 is inferred: it is the only Koby card from C79 to C90 in the checklist. Sources disagree on the month, with a Japanese product list giving January 2000 and Grand Line Wiki March. The box carries the Carddass Hyper Battle name, but it was a boxed deck sold in shops, not a machine card.",
+    "noteKind": "open"
   },
   {
     "id": "koby-1998-shonen-jump",
@@ -35941,7 +35975,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "#22 ‘A Brave Little R2 Unit’ probably shows her too, cleaning R2-D2 in a red robe, but her back is to the camera. Cards #1 and #18 to #23 were checked and do not plainly show her."
+    "note": "#22 ‘A Brave Little R2 Unit’ probably shows her too, cleaning R2-D2 in a red robe, but her back is to the camera. Cards #1 and #18 to #23 do not plainly show her.",
+    "noteKind": "open"
   },
   {
     "id": "toph-2021-topps-on-demand-7",
@@ -35996,7 +36031,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Not every card from PDC001 to PDC032 has been checked, so a lower-numbered Jack card is possible. The game launched in June 2006."
+    "note": "It is not known whether every card from PDC001 to PDC032 lacks Jack, so a lower-numbered Jack card is possible. The game launched in June 2006.",
+    "noteKind": "open"
   },
   {
     "id": "dark-magician-girl-2000-g3-11",
@@ -36167,7 +36203,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "No card earlier than this Topps set was found, and no promo for it is listed. Not yet checked: European sticker albums from 1987 and 1988, which would only beat it if they came out first in 1987."
+    "note": "No card earlier than this Topps set is known, and no promo for it is listed. European sticker albums from 1987 and 1988 have not been ruled out, though they would only come first if issued earlier in 1987.",
+    "noteKind": "open"
   },
   {
     "id": "jack-skellington-1993-skybox-1",
@@ -36184,14 +36221,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "Jack is on #1 through the title logo, which is his face; his first photographed scene card comes a few numbers later. The S1 promo was checked by photo and does not show him. The copy shown is graded PSA 9.",
+    "note": "Jack is on #1 through the title logo, which is his face; his first photographed scene card comes a few numbers later. The S1 promo does not show him.",
     "extraImages": [
       {
         "file": "jack-skellington-1993-skybox-1-back.jpg",
         "caption": "The back of #1, ‘A Tale of a Well-Meaning Skeleton’s Dream’."
       }
     ],
-    "cameo": true
+    "cameo": true,
+    "noteKind": "info"
   },
   {
     "id": "thanos-1987-comic-images-colossal-conflicts-79",
@@ -36208,7 +36246,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Not on the 1966 Donruss, 1967 Philadelphia Gum, 1975 Topps Comic Book Heroes or 1976 Topps sticker sets, or on the 1986 Marvel Universe stickers. The 1980 Argentine Terrabusi set and the Brazilian sets of the late 1970s were not checked for him, and could beat this card if he is in them. The photograph is one card cropped from a binder page of a complete set."
+    "note": "He is not in the 1966 Donruss, 1967 Philadelphia Gum, 1975 Topps Comic Book Heroes or 1976 Topps sticker sets, or in the 1986 Marvel Universe stickers. It is not known whether he is in the 1980 Argentine Terrabusi set or the Brazilian sets of the late 1970s, which would come before this card if he is.",
+    "noteKind": "open"
   },
   {
     "id": "gambit-1991-impel-marvel-universe-ii-17",
@@ -36242,10 +36281,11 @@
     "categories": [
       "rookies"
     ],
-    "note": "Nothing earlier than this set was found for Family Guy, but a Fox promotional card from 1999 to 2002 has not been ruled out. The exact date P1 went out is not known, only that it came before the April 2005 set. The stand-in has no photograph yet, and the title card #1 should be checked in case it shows Peter and so becomes the stand-in.",
+    "note": "Nothing earlier than this set is known for Family Guy, but a Fox promotional card from 1999 to 2002 has not been ruled out. The exact date P1 went out is not known, only that it came before the April 2005 set.",
     "oddball": true,
     "ordinaryInstead": "peter-griffin-2005-inkworks-1",
-    "cameo": true
+    "cameo": true,
+    "noteKind": "open"
   },
   {
     "id": "deadpool-1991-comic-images-x-force-60",
@@ -36279,9 +36319,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "This card came inside a comic, so it is flagged as an oddball; the stand-in is the Comic Images X-Force card #60. X-Force #1 is cover-dated August 1991 and sources put its release in July or on 1 August. No release month was found for the Comic Images set, so if it reached shops first, #60 would be his first card outright. Cards #1 to #59 of the Comic Images set are scenes from the comics and were not all checked by eye for a glimpse of him.",
+    "note": "This card came inside a comic, so it is an oddball, and the standard stand-in is the Comic Images X-Force card #60. X-Force #1 is cover-dated August 1991 and came out in July or on 1 August, but the Comic Images set's release month is not known; if it reached shops first, #60 would be his first card outright. Cards #1 to #59 of the Comic Images set are scenes from the comics, and it is not known whether any of them glimpses him.",
     "oddball": true,
-    "ordinaryInstead": "deadpool-1991-comic-images-x-force-60"
+    "ordinaryInstead": "deadpool-1991-comic-images-x-force-60",
+    "noteKind": "open"
   },
   {
     "id": "mike-wazowski-2001-topps-1",
@@ -36353,9 +36394,10 @@
       "media",
       "rookies"
     ],
-    "note": "Open: Part 1’s release month was not found. An Epoch Barcode Battler Street Fighter II card listed as No.1 Ryu, 1992, and any 1991 Japanese PP cards could beat it and were not checked. The Topps stand-in is #10 only because #1 to #9 have not been seen; #1 ’In Your Face’ and #2 ’Fists of Fire’ may show him.",
+    "note": "Part 1’s release month is not known. An Epoch Barcode Battler Street Fighter II card listed as No.1 Ryu, 1992, and any 1991 Japanese PP cards could come first. The Topps stand-in is #10: none of Topps #1 to #8 shows him, and it is not known whether #9 ‘Tiger!’ does.",
     "oddball": true,
-    "ordinaryInstead": "ryu-1993-topps-10"
+    "ordinaryInstead": "ryu-1993-topps-10",
+    "noteKind": "open"
   },
   {
     "id": "wilma-flintstone-1960-spears-happy-families",
@@ -36448,7 +36490,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "The listing calls it the ’Meet the Griffins Title/Header #1’; TraderCracks calls #1 ’Title Card’. If Joe prefers a card where Peter is the only subject, use #2 ’Peter Griffin’ (eBay 227564210258). The set is dated April 2005; no exact day found.",
+    "note": "The title card is also known as ‘Meet the Griffins Title/Header’. The first card with Peter as the only subject is #2 ‘Peter Griffin’. The set is dated April 2005; the exact day is not known.",
     "noteKind": "info"
   },
   {
@@ -36568,7 +36610,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The card number is on the back, so ‘#1’ rests on the dealer’s order of the set (Wayne’s Comics, whose photos run 1 to 7). Release may have slipped to early 1998, though the copyright reads 1997. Checked and earlier, but not standard cards: a 1997 Eidos Tomb Raider II playing-card deck (oddball), a 1997 French Cart’Com postcard (not a card), Eidos fan ‘autograph cards’ (undated photo postcards) and Japanese phone cards (oddball). No 1996 trading card has been found. This is a boxed jumbo set sold in shops, so it counts as standard."
+    "note": "The card number #1 is not confirmed and follows the usual order of the set. The copyright reads 1997, though release may have slipped to early 1998. Earlier items are not standard cards: a 1997 Eidos Tomb Raider II playing-card deck (oddball), a 1997 French Cart’Com postcard (not a card), Eidos fan ‘autograph cards’ (undated photo postcards) and Japanese phone cards (oddball); no 1996 trading card is known, and this boxed jumbo set was sold in shops, so it counts as standard.",
+    "noteKind": "open"
   },
   {
     "id": "wednesday-1964-donruss-10",
@@ -36585,7 +36628,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Checked cards #1 to #35 by eye: #10 is the first with Wednesday clearly shown. The set is Gomez’s existing entry (addams-1964-gomez), so it’s the same set. Nothing earlier found: the show began on ABC in September 1964 and Charles Addams’ New Yorker cartoons had no cards. A scarcer Canadian printing exists; the US printing is the one pictured."
+    "note": "#10 is the first card that clearly shows Wednesday, in the same set as Gomez. Nothing earlier is known: the show began on ABC in September 1964 and Charles Addams’ New Yorker cartoons had no cards. A scarcer Canadian printing exists; the US printing is pictured.",
+    "noteKind": "info"
   },
   {
     "id": "rambo-1985-topps-1",
@@ -36619,8 +36663,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "Phone cards are oddballs, so the stand-in is the first standard card found: Upper Deck Disney Treasures Series 1 #75 (2003); no photo of #75 could be fetched (eBay, TCDB and COMC all return 403). The released date is not set because only the month (06/2002) is known. Other 2002 items seen: Telefónica CP-256 (6/2002) and CP-257 (7/2002) phone cards, and a Panini Lilo & Stitch sticker album (UK/Spain 2002, 180 + A-R = 198 stickers) whose exact date and lowest Stitch number could not be checked (LastSticker is behind Cloudflare). If the Panini album is shown to predate June 2002 it would be the earliest sticker, but it would still need this or another card alongside it. No US or Japanese trading card from 2002 was found; Japanese release was 2003. McDonald’s 2002 Happy Meal premiums were toys, not cards. The photo is landscape and will need turning upright via rotate.tsv. The first standard card is Upper Deck Disney Treasures Series 1 #75 ’Stitch’ (USA, 2003, 89-card Heroes and Villains base set plus subsets), still to be photographed.",
-    "oddball": true
+    "note": "Phone cards are oddballs, so the standard stand-in is Upper Deck Disney Treasures Series 1 #75 ’Stitch’ (USA, 2003). Only the month of issue, June 2002, is known; Telefónica's CP-256 (June 2002) and CP-257 (July 2002) phone cards followed, and no US or Japanese trading card from 2002 is known (the Japanese release was 2003), while McDonald’s 2002 Happy Meal premiums were toys, not cards. A Panini Lilo & Stitch sticker album (UK and Spain, 2002, 198 stickers) has an unknown date and lowest Stitch number; if it came out before June 2002, it would hold his earliest sticker.",
+    "oddball": true,
+    "noteKind": "open"
   },
   {
     "id": "sherlock-holmes-1902-ogdens-432",
@@ -36637,7 +36682,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Holmes is public domain, and this is the earliest card found of any version of him. Ogden’s issued several other William Gillette cards in 1901–02 (Guinea Gold Series C No. 34, New Series I No. 338, Tab Cigarettes C Series No. 17 and E Series No. 107), but No. 34 is a plain portrait and the others’ captions don’t name Holmes; No. 432 is the one whose caption says he is playing Holmes. The issue order of the Ogden’s series isn’t settled, so another Gillette-as-Holmes card from 1901 might come first, and Victorian Liebig and trade cards before 1901 have not been searched. Later cards include Gallaher’s 1913 Tricks & Puzzles No. 64 (a match puzzle that doesn’t show him), Turf’s 1923 ‘Conan Doyle Characters’ and Player’s 1933 ‘Characters from Fiction’ No. 21."
+    "note": "Holmes is in the public domain, and this is the earliest card known of any version of him. Ogden’s issued several other William Gillette cards in 1901 to 1902 (Guinea Gold Series C No. 34, New Series I No. 338, Tab Cigarettes C Series No. 17 and E Series No. 107), but No. 34 is a plain portrait and the others’ captions don’t name Holmes; the issue order of the series isn’t settled, so another Gillette-as-Holmes card from 1901 might come first, and Victorian Liebig and trade cards before 1901 have not been ruled out. Later cards include Gallaher’s 1913 Tricks & Puzzles No. 64 (a match puzzle that doesn’t show him), Turf’s 1923 ‘Conan Doyle Characters’ and Player’s 1933 ‘Characters from Fiction’ No. 21.",
+    "noteKind": "open"
   },
   {
     "id": "peter-pan-1911-international-card-co",
@@ -36654,8 +36700,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "Oddball because it is a card game (a ’happy families’ style game: collect all four cards of a character). Princeton (Cotsen Children’s Library) dates its International Card Co. copy to about 1911 and says Buchel drew the deck in 1910. The World of Playing Cards shows a reissue from c.1912 by H. P. Gibson & Sons, made by De La Rue, with the same art and Peter Pan on card 2. Earliest standard card found: Carreras Figures of Fiction #19 (April 1924). In the same year, J. Milhoff’s Men of Genius card for Barrie shows a pirate scene from the play. No stand-in photo was saved: t206cards.com, which lists an SGC 4 copy, is behind Cloudflare, and Delcampe had no listing. No Edwardian (1904-1910) cigarette card, Liebig chromo or theatre card showing Peter Pan turned up. Stage photos of Nina Boucicault and Pauline Chase as Peter exist, but only as postcards, which do not count. Disney film (1953): Rich’s coffee ’Never Land’ cards (Denmark, 1953, 196 cards, from one unverified eBay.de listing) are the best lead, and the 1953 Tobler items look like postcards. Upper Deck Disney Treasures (2003) #58 comes much later. His first standard card is Carreras Figures of Fiction #19 ’Peter Pan’ (UK, April 1924, 25 cards), still to be photographed.",
-    "oddball": true
+    "note": "This is a ’happy families’ style card game (collect all four cards of a character), so it is an oddball; Princeton’s Cotsen Children’s Library dates its copy to about 1911 and says Buchel drew the deck in 1910, and a reissue of about 1912 by H. P. Gibson & Sons, made by De La Rue, has the same art with Peter Pan on card 2. His first standard card is Carreras Figures of Fiction #19 ’Peter Pan’ (UK, April 1924, 25 cards), and in the same year J. Milhoff’s Men of Genius card for Barrie shows a pirate scene from the play. No Edwardian (1904 to 1910) cigarette card, Liebig chromo or theatre card of Peter Pan is known, stage photos of Nina Boucicault and Pauline Chase as Peter exist only as postcards, and for the 1953 Disney film there are Rich’s coffee ’Never Land’ cards (Denmark, 196 cards, not confirmed) and Tobler items that look like postcards, with Upper Deck Disney Treasures #58 (2003) much later.",
+    "oddball": true,
+    "noteKind": "info"
   },
   {
     "id": "elmo-1992-idolmaker-46",
@@ -36672,7 +36719,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Card #46 is the lowest-numbered card found that shows Elmo; he is also on #48 (named in the caption) and #53 (’That’s a great bubble, Elmo’). Cards #1-42 are number and letter cards whose captions name a single other character (checked #1, #28, #33, #36 by eye), and #43-45 and #47 show other characters. The card backs were not checked for Elmo. Before 1992, the Muppet Wiki lists no Sesame Street card with Elmo: the 1978-81 Muppet sets from Sweden, Australia, Israel, Argentina and Venezuela predate or omit him, the 1984-85 Wefo Sesamstrasse stickers have no Elmo, Panini’s Sesame Street stickers came in 2001, and the 1986 Golden ’Get Ready’ card game uses 1978 art. A 1980s board-game or flash card with Elmo is not ruled out. Exact 1992 release date not found. The photo is the Muppet Wiki scan of a real copy."
+    "note": "Card #46 is the lowest-numbered card known to show Elmo; he is also on #48 (named in the caption) and #53 (’That’s a great bubble, Elmo’). Cards #1 to #42 are number and letter cards whose captions name a single other character, #43 to #45 and #47 show other characters, and it is not known whether any card back shows him. No earlier Sesame Street card with Elmo is known (the 1978 to 1981 Muppet sets from Sweden, Australia, Israel, Argentina and Venezuela predate or omit him, the 1984 to 1985 Wefo Sesamstrasse stickers have no Elmo, Panini’s Sesame Street stickers came in 2001, and the 1986 Golden ’Get Ready’ card game uses 1978 art), but a 1980s board-game or flash card with him is not ruled out, and the exact 1992 release date is not known.",
+    "noteKind": "open"
   },
   {
     "id": "xenomorph-1979-topps-57",
@@ -36853,8 +36901,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Panini’s 2001 Philosopher’s Stone album has stickers #47 and #48 titled Lord Voldemort, but they show only his name with two red eyes in it, not a picture of him, so this card is his first. No earlier card names him in the WotC Sorcerer’s Stone movie cards or the TCG base set, Quidditch Cup or Diagon Alley; Japanese 2001 cards were not checked.",
-    "noteKind": "info"
+    "note": "Panini’s 2001 Philosopher’s Stone album has stickers #47 and #48 titled Lord Voldemort, but they show only his name with two red eyes in it, not a picture of him, so this card is his first. No earlier card names him in the Wizards of the Coast Sorcerer’s Stone movie cards or the TCG base set, Quidditch Cup or Diagon Alley. It is not known whether any Japanese 2001 card shows him.",
+    "noteKind": "open"
   },
   {
     "id": "astro-boy-1980-amada-mini-card",
@@ -36888,9 +36936,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Chosen as the first card with a licence credit (Mushi Production), dated by the 1963-66 anime; maker and exact year not printed. An earlier dated card exists but shows no licence: live-action TV menko (photo fronts) whose backs show a drawn Atom flying and read ’serialised in Shonen magazine, now on Mainichi TV, Tokyo Fuji TV, Kyushu Asahi Broadcasting and others’, which dates them to the live-action series of March 1959 - May 1960 (photo saved as astro-boy-1959-live-action-menko.jpg). If Joe treats that card as acceptable, it becomes the main entry (card backs count). The older manga-style menko on file is undated and probably unlicensed. Meiji Marble premiums of 1963 were stickers; round menko are discs and don’t count. Stand-in: Amada mini cards of the 1980 colour remake, (c) NTV / Tezuka Productions, seen still sealed on a dagashi display card; card number and exact year not confirmed. Photos are crops from sale listings (front cropped from an uncut sheet).",
+    "note": "This is the first card known with a licence credit (Mushi Production), dated by the 1963 to 1966 anime; neither maker nor year is printed. An earlier card without a licence credit exists: live-action TV menko with photo fronts, whose backs show a drawn Atom flying and name the Shonen magazine serial and Mainichi TV, Tokyo Fuji TV, Kyushu Asahi Broadcasting and others, dating them to the live-action series of March 1959 to May 1960, and it is not settled whether that card should count instead. Older manga-style menko are undated and probably unlicensed, the 1963 Meiji Marble premiums were stickers, and round menko are discs; the standard stand-in is the Amada mini cards of the 1980 colour remake, © NTV / Tezuka Productions, whose card number and exact year are not confirmed.",
     "oddball": true,
-    "ordinaryInstead": "astro-boy-1980-amada-mini-card"
+    "ordinaryInstead": "astro-boy-1980-amada-mini-card",
+    "noteKind": "open"
   },
   {
     "id": "dracula-1961-nu-cards-24",
@@ -36907,7 +36956,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Checked #21 ’Abbott and Costello Meet Frankenstein’ (two copies seen): it shows Glenn Strange’s Monster with Bud and Lou, and no Dracula, so #24 is the lowest Dracula card in the set. The Italian ’Anonymous Film Stars’ strip cards (PSA date 1948) include about ten cards from Abbott and Costello Meet Frankenstein. About 20 listings were seen: the Monster, the Wolf Man, Lou and others, but no Lugosi Dracula. A Dracula card in that series is still possible. The 1947 Hollywood Starstamps #X7 ’Lugosi’ is a stamp-sized caricature of Lugosi’s face with no cape or fangs, so it does not clearly show Dracula and wasn’t used. Photo: a PSA 8 copy from an eBay listing, cropped to the card."
+    "note": "#21 ’Abbott and Costello Meet Frankenstein’ shows Glenn Strange’s Monster with Bud and Lou but no Dracula, so #24 is the lowest Dracula card in the set. The Italian ’Anonymous Film Stars’ strip cards (dated 1948 by PSA) include about ten cards from Abbott and Costello Meet Frankenstein showing the Monster, the Wolf Man, Lou and others, and it is not known whether one shows Lugosi’s Dracula. The 1947 Hollywood Starstamps #X7 ’Lugosi’ is a stamp-sized caricature of Lugosi’s face with no cape or fangs, so it does not clearly show Dracula.",
+    "noteKind": "open"
   },
   {
     "id": "king-kong-1948-anonymous-film-stars",
@@ -36924,7 +36974,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Replaces Nu-Cards #3 (1961). The cards are unnumbered, so there is no lowest number. Two cards clearly show Kong: ’Il mostro scatenato’ (lightning) and ’King Kong nel suo...’ (Kong on the Empire State Building fighting biplanes). The lightning card was picked for the clearer picture. The ’natives with Fay Wray’ cards in the series don’t show Kong. Dating: PSA labels the series 1948, and it includes 1948’s Abbott and Costello Meet Frankenstein, so treat 1948 as the earliest possible year, not a firm date. Not ruled out: 1933-35 European chocolate or cromo cards of the original film (none turned up on eBay; a 1930s Bruguera ’Cromos Cinefoto’ card sold as ’Bruce Cabot of King Kong’ is only a portrait of the actor). The photo is cropped from a PSA 4 slab image (386x546), which is small."
+    "note": "These unnumbered Italian cards are earlier than Nu-Cards #3 (1961); two clearly show Kong, ’Il mostro scatenato’ (lightning) and ’King Kong nel suo...’ (Kong on the Empire State Building fighting biplanes), and the lightning card is used for its clearer picture, while the ’natives with Fay Wray’ cards don’t show him. PSA dates the series 1948 and it includes 1948’s Abbott and Costello Meet Frankenstein, so 1948 is the earliest possible year rather than a firm date. It is not known whether any 1933 to 1935 European chocolate or cromo card of the original film shows Kong; a 1930s Bruguera ’Cromos Cinefoto’ card of Bruce Cabot is only a portrait of the actor.",
+    "noteKind": "open"
   },
   {
     "id": "chucky-1991-childs-play-3-promo-1",
@@ -36941,8 +36992,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "Card 1 was confirmed with a photo of a real copy in a one-touch holder. It is a promo giveaway, so it is an oddball. The stand-in is still open: per Beckett the first pack-issued Chucky cards are 2018 Fright-Rags, but the lowest Chucky card number there wasn’t checked, and multi-film horror sets from 1991-2018 weren’t searched. Photo cropped from the eBay listing.",
-    "oddball": true
+    "note": "This is a promo giveaway, so it is an oddball. The standard stand-in is not yet settled: the first pack-issued Chucky cards are thought to be 2018 Fright-Rags, but the lowest Chucky number in that set is not known, and multi-film horror sets from 1991 to 2018 may hold an earlier card.",
+    "oddball": true,
+    "noteKind": "open"
   },
   {
     "id": "rick-sanchez-2016-total-rickall-morty",
@@ -36959,10 +37011,11 @@
     "categories": [
       "rookies"
     ],
-    "note": "The game’s cards are unnumbered and were all released together. The ’Rick’ Action card hasn’t been seen, but the ’Morty’ Action card clearly shows Rick at full height (seen in a BoardGameGeek photo of real cards), so it is used here. Swap in the Rick card if a photo turns up. Board-game cards are oddballs. Stand-in: Cryptozoic Season 1 (2018) base; the P1 promo (Oct 2017) is earlier but is also a promo. Not checked: any 2014-15 Adult Swim convention promo cards. The photo is cropped from a BoardGameGeek user photo (560x760).",
+    "note": "The game’s cards are unnumbered and were all released together. The ’Morty’ Action card clearly shows Rick at full height, so it is used here; the picture on the ’Rick’ Action card is not known. Board-game cards are oddballs, so the stand-in is Cryptozoic Season 1 (2018) base, as the P1 promo (October 2017) is earlier but also a promo, and it is not known whether any 2014 to 2015 Adult Swim convention promo cards show him.",
     "oddball": true,
     "released": "2016-06-22",
-    "ordinaryInstead": "rick-sanchez-2018-cryptozoic-season-1-01"
+    "ordinaryInstead": "rick-sanchez-2018-cryptozoic-season-1-01",
+    "noteKind": "open"
   },
   {
     "id": "kratos-2016-gamesmaster-legends",
@@ -36979,9 +37032,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "The card was seen on a real copy (eBay UK, 2016, ’Legends Combat Cards’). It was given away with a magazine and is a game-style stat card, so it’s marked oddball. His first standard card is the 2025 Magic: The Gathering Secret Lair card SLD 2207 (PSX 2017 #083 is a show giveaway, so an oddball). Still open: the 2012 PlayStation All-Stars GameStop Italia playing-card deck (Kratos not yet seen on it). Photo cropped from the eBay listing.",
+    "note": "This card was given away with GamesMaster #300 and is a game-style stat card, so it is an oddball. His first standard card is the 2025 Magic: The Gathering Secret Lair card SLD 2207, as PSX 2017 #083 is a show giveaway and also an oddball. It is not known whether Kratos is in the 2012 PlayStation All-Stars GameStop Italia playing-card deck.",
     "oddball": true,
-    "ordinaryInstead": "kratos-2025-secret-lair"
+    "ordinaryInstead": "kratos-2025-secret-lair",
+    "noteKind": "open"
   },
   {
     "id": "grinch-2000-dynamic-forces-promo-nno",
@@ -37033,9 +37087,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Sticker #1 shows Skeletor (seen on a real copy, front and numbered back). It is a sticker, so the first non-sticker card is the stand-in. Topps 1984: #2 ’Like Father, Like Daughter!’ is a title card with Teela; #3 ’Within These Walls of Evil...’ shows only Snake Mountain (’Skeletor’s lair’), with no Skeletor; #4 ’Monstrous Alliance!’ shows Skeletor and Trap Jaw at a stone table (’No! My command!’). So #4, not #5, is the first Topps Skeletor card. The album’s release month wasn’t found. The 1983 copyright and Filmation credit put it in late 1983, before the Topps set. The sticker photo is a seller’s shot through a toploader; a plastic stand covers the bottom edge slightly. Both pictures are landscape and need turning upright (rotate.tsv).",
+    "note": "Sticker #1 shows Skeletor, and as a sticker it has a non-sticker stand-in: in the 1984 Topps set, #2 ’Like Father, Like Daughter!’ is a title card with Teela, #3 ’Within These Walls of Evil...’ shows only Snake Mountain, and #4 ’Monstrous Alliance!’ shows Skeletor and Trap Jaw at a stone table, so #4 is the first Topps Skeletor card. The album’s release month is not known, but its 1983 copyright and Filmation credit put it in late 1983, before the Topps set.",
     "sticker": true,
-    "cardInstead": "skeletor-1984-topps-4"
+    "cardInstead": "skeletor-1984-topps-4",
+    "noteKind": "info"
   },
   {
     "id": "frankenstein-1948-anonymous-film-stars",
@@ -37106,8 +37161,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "How it was sold is not confirmed. Suruga-ya files the singles as trading cards, and the set has at least 75 cards and its own checklist cards (#45 リストカード1), which suggests packs; no pack or box was seen, though, and it could have been a Gamest bonus. Rejected: 1980 Reyauca (Venezuela) ‘Invasores del Espacio’ are paper stickers; 1982 Shredded Wheat scratch cards and 2003 Bandai Choco Vader cards are food inserts; 1992–95 Nintendo Super Power Club #158 and 1994 Nintendo Power Challenge cards came with the magazine or club; 1985 Amada Famicom menko and mini cards are oddballs; the GPK Game Over ‘Chase Invaders’ is an unlicensed parody.",
-    "noteKind": "info"
+    "note": "It is not known how the set was sold. The singles are filed as trading cards, and the set has at least 75 cards and its own checklist cards (#45 リストカード1), which suggests packs, but it could have been a Gamest magazine bonus. Earlier items do not count: 1980 Reyauca (Venezuela) ‘Invasores del Espacio’ are paper stickers, 1982 Shredded Wheat scratch cards and 2003 Bandai Choco Vader cards are food inserts, 1992 to 1995 Nintendo Super Power Club #158 and 1994 Nintendo Power Challenge cards came with the magazine or club, 1985 Amada Famicom menko and mini cards are oddballs, and the GPK Game Over ‘Chase Invaders’ is an unlicensed parody.",
+    "noteKind": "open"
   },
   {
     "id": "stormtrooper-1977-topps-9",
@@ -37124,8 +37179,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "Cards #2 to #8 and #10 to #23 were checked by eye and show no stormtrooper (#1 is Luke in borrowed stormtrooper armour, which does not count as the character). The first card with stormtroopers in its title is #24. No Star Wars card earlier than Topps Series 1 is known; the site’s Luke and Vader entries use the same set.",
-    "cameo": true
+    "note": "Cards #2 to #8 and #10 to #23 show no stormtrooper, and #1 is Luke in borrowed stormtrooper armour, which does not count as the character. The first card with stormtroopers in its title is #24. No Star Wars card earlier than Topps Series 1 is known; Luke and Vader come from the same set.",
+    "cameo": true,
+    "noteKind": "info"
   },
   {
     "id": "pluto-1935-gum-inc-1",
@@ -37142,7 +37198,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The site’s Minnie entry (same set, #5) already notes that cards #1, #2 and #3 show Mickey with Pluto; #1 is confirmed here, and #3 ’Fleas, go ’way’ was also seen with Pluto. Pluto is not named on #1; later cards such as #62 ’Like it, Pluto?’ name him. The pictured copy is the Canadian O-Pee-Chee (V303) printing, per the seller; its front is the same as the Gum, Inc. card. The site’s Mickey card (Wills Cinema Stars, 1931) shows a Mickey doll, not Pluto. No earlier licensed Pluto card was found, but European cards from 1931 to 1934 were not searched in depth."
+    "note": "Cards #1, #2 and #3 show Mickey with Pluto, including #3 ’Fleas, go ’way’; Pluto is not named on #1, but later cards such as #62 ’Like it, Pluto?’ name him. The pictured copy is the Canadian O-Pee-Chee (V303) printing, whose front is the same as the Gum, Inc. card, and Mickey's earlier 1931 Wills Cinema Stars card shows a Mickey doll, not Pluto. No earlier licensed Pluto card is known, but European cards from 1931 to 1934 have not been ruled out.",
+    "noteKind": "open"
   },
   {
     "id": "the-doctor-1964-cadet-1",
@@ -37179,7 +37236,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Cards #1 to #5 were checked by eye and are single-character portraits of Shang Tsung, Goro, Liu Kang, Kano and Rayden, so #6 is the first with Sub-Zero. This is the same set as the site’s Scorpion entry (#7). The set’s promo cards P1 to P4 (or P1 to P5) were not checked; if one shows Sub-Zero and came out before the set it would be an earlier oddball, and the same applies to Scorpion."
+    "note": "Cards #1 to #5 are single-character portraits of Shang Tsung, Goro, Liu Kang, Kano and Rayden, so #6 is the first with Sub-Zero; Scorpion is #7 in the same set. It is not known whether any of the set’s promo cards (P1 to P4, or P1 to P5) shows Sub-Zero; if one does and came out before the set, it would be an earlier oddball, and the same applies to Scorpion.",
+    "noteKind": "open"
   },
   {
     "id": "shaggy-1994-cardz-46",
@@ -37213,9 +37271,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same evidence base as the site’s Scooby-Doo entry: #6 (Shaggy and Velma) and #12 (Fred) are the other Scooby cards in the set, so #6 is the lowest with Shaggy. Bread inserts are oddballs. Stand-in is the 1994 Cardz #46 already used for Scooby; Shaggy is clearly on it (photo is the project’s own scan). The magic-trick title ’The Bottoms Up Glasses’ comes from an eBay listing for #6.",
+    "note": "#6 (Shaggy and Velma) and #12 (Fred) are the other Scooby cards in the set besides #23, so #6 is the lowest with Shaggy. Bread inserts are oddballs, so the stand-in is Cardz Hanna-Barbera Classics #46 (1994), the same card as Scooby-Doo's, where Shaggy is clearly shown.",
     "oddball": true,
-    "ordinaryInstead": "shaggy-1994-cardz-46"
+    "ordinaryInstead": "shaggy-1994-cardz-46",
+    "noteKind": "info"
   },
   {
     "id": "fonzie-1976-topps-happy-days-1",
@@ -37249,7 +37308,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The photo shows a real sealed set in its case with card #1 on top (card #10’s back shows through the other side). Topps Now cards are treated as standard, as with the site’s Grogu entry. Release date not pinned down: the trailer debuted at D23 on 23 August 2019 and the set was a limited-time Topps webstore release, so it falls between late August and November 2019; it is in any case earlier than the episodic Chapter 1 cards (13 November 2019). No earlier card of the character was found."
+    "note": "Topps Now cards count as standard, as with Grogu. The trailer debuted at D23 on 23 August 2019 and the set was a limited-time Topps webstore release, so it came out between late August and November 2019, in any case before the Chapter 1 cards of 13 November 2019. No earlier card of the character is known.",
+    "noteKind": "info"
   },
   {
     "id": "wicket-1983-topps-rotj-71",
@@ -37266,7 +37326,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Card titles #1 to #70 were checked on the House of Checklists list (none mentions an Ewok, Wicket or Endor before #68); #66, #67, #68 ’Forest of Endor’, #69 and #70 were checked by eye and show no Ewok. Cards #1 to #65 follow the story through Jabba’s palace and the rebel briefing and were not checked picture by picture. The O-Pee-Chee Canadian version (1983) has the same number and picture with bilingual captions. No earlier licensed Ewok card was found; ROTJ opened on 25 May 1983 and the Topps cards came out around then."
+    "note": "No card title from #1 to #70 mentions an Ewok, Wicket or Endor before #68 ’Forest of Endor’, cards #66 to #70 show no Ewok, and #1 to #65 follow the story through Jabba’s palace and the rebel briefing. The O-Pee-Chee Canadian version (1983) has the same number and picture with bilingual captions. No earlier licensed Ewok card is known; Return of the Jedi opened on 25 May 1983 and the Topps cards came out around then.",
+    "noteKind": "info"
   },
   {
     "id": "sephiroth-1997-carddass-masters-37",
@@ -37283,7 +37344,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same set as the site’s Cloud entry (#1), which treats Carddass Masters as a standard card, so this does too. Cards #1 to #36 are the nine playable characters four times over (eBay titles for most numbers confirm the pattern: e.g. #9 and #36 Cid, #10 and #19 Cloud, #17 and #35 Vincent); #2, #6, #11, #18, #21, #24 and #28 were not seen and are inferred to be party members from the pattern. #37 is the first Sephiroth card, followed by #38 and #39. Exact release date in 1997 not found. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "note": "Same set as #1, Cloud. Cards #1 to #36 are the nine playable characters four times over (for example #9 and #36 Cid, #10 and #19 Cloud, #17 and #35 Vincent), and #37 is the first Sephiroth card, followed by #38 and #39. The exact 1997 release date is not known. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
     "noteKind": "info"
   },
   {
@@ -37318,10 +37379,11 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same cards and evidence as the site’s Peter Griffin entries: nothing earlier was found for Family Guy, though a 1999-2002 Fox promotional card is not ruled out. Promo is an oddball, so the base #1 title card (Stewie bottom right) is the stand-in. Both photos are the project’s existing photos of real copies (peter-griffin-2005-inkworks-p1.jpg and -1.jpg), reused here.",
+    "note": "Same card as Peter’s promo: nothing earlier is known for Family Guy, though a 1999 to 2002 Fox promotional card has not been ruled out. The promo is an oddball, so the stand-in is base #1, the title card, with Stewie at the bottom right.",
     "oddball": true,
     "ordinaryInstead": "stewie-griffin-2005-inkworks-1",
-    "cameo": true
+    "cameo": true,
+    "noteKind": "open"
   },
   {
     "id": "picard-1991-impel-star-trek-25th-6",
@@ -37355,9 +37417,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "STICKER: needs the card-instead field. First non-sticker card: 1991 Impel Star Trek 25th Anniversary #6 ’Haven’ (Picard stands at the right of the scene; checked by eye). The set alternates TOS (odd numbers) and TNG (even) episode cards; #2 ’The Last Outpost’ and #4 ’Where No One Has Gone Before’ were checked and do not show him, so #6 is the lowest; his named portrait is #124. Card numbers from Trader Cracks’ checklist. The Panini sticker number is from the seller (eBay 820354671117, ’stickers #1, 35 and 58’); the same picture is first in another seller’s ordered complete set. No TNG card set before 1991 was found (Impel’s dedicated TNG set and SkyBox came in 1992).",
+    "note": "This is a sticker, and his first non-sticker card is the 1991 Impel Star Trek 25th Anniversary #6 ’Haven’, where Picard stands at the right of the scene. That set alternates original-series (odd numbers) and Next Generation (even) episode cards; #2 ’The Last Outpost’ and #4 ’Where No One Has Gone Before’ do not show him, and his named portrait is #124. No Next Generation card set before 1991 is known (Impel’s dedicated set and SkyBox came in 1992).",
     "sticker": true,
-    "cardInstead": "picard-1991-impel-star-trek-25th-6"
+    "cardInstead": "picard-1991-impel-star-trek-25th-6",
+    "noteKind": "info"
   },
   {
     "id": "ken-1993-topps-8",
@@ -37391,9 +37454,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Vending-machine Carddass cards are oddballs, following the site’s Ryu entry (same set, #1). Part 1 checked: #1 Ryu prism, #2 Chun-Li prism, #3 Ryu, Chun-Li and Guile prism, #4 Ryu vs Sagat, #6 Ryu Hadoken, #7 Ken; #5 was not seen and could show Ken. Release month not found; an Epoch Barcode Battler card and 1991 Japanese PP cards were not checked (same open question as Ryu). Topps stand-in: cards #1 to #8 were seen; #8 is the first with Ken (Zangief vs Ken, both names on the life bars). Useful for the Ryu entry: none of Topps #1 to #8 shows Ryu, so only #9 ’Tiger!’ is left unchecked below his #10.",
+    "note": "Vending-machine Carddass cards are oddballs, as with Ryu, #1 in the same set. In Part 1, #1 is a Ryu prism, #2 a Chun-Li prism, #3 Ryu, Chun-Li and Guile, #4 Ryu vs Sagat, #6 Ryu’s Hadoken and #7 Ken, and it is not known whether #5 shows Ken; the release month is also unknown, and an Epoch Barcode Battler card and 1991 Japanese PP cards could come first. The Topps stand-in is #8 (Zangief vs Ken, both names on the life bars), the first Topps card with Ken.",
     "oddball": true,
-    "ordinaryInstead": "ken-1993-topps-8"
+    "ordinaryInstead": "ken-1993-topps-8",
+    "noteKind": "open"
   },
   {
     "id": "spawn-1992-comic-images-shadowhawk-59",
@@ -37446,7 +37510,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same card as the site’s Gizmo entry (gizmo-1984-topps-1), whose note records Stripe at the bottom right; the photo is the project’s photo of that card. #1 is the lowest number, so nothing in the set can come earlier. No Gremlins card before the June 1984 Topps set was found."
+    "note": "Same card as Gizmo’s, with Stripe at the bottom right. #1 is the lowest number, so nothing in the set comes earlier, and no Gremlins card before the June 1984 Topps set is known.",
+    "noteKind": "info"
   },
   {
     "id": "tigger-1971-anglo-20",
@@ -37463,7 +37528,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The site’s Pooh note already checked this set: #20 shows Tigger alone and is the only Tigger card below #45. Tigger is not in the 1965 Pepys Winnie the Pooh card game (the site’s Pooh oddball), whose characters come from Disney’s 1966 featurette, made before Tigger’s Disney debut; the WOPC scans show Pooh, Piglet, Kanga and Roo, Christopher Robin, Eeyore, Rabbit and Owl but no Tigger. No card of Milne and Shepard’s book Tigger before the Disney era was found, and nothing from 1968-1970 turned up. The set is dated 1971 by most sellers and COMC; one seller says 1970. The photo is a COMC scan of a real copy."
+    "note": "#20 shows Tigger alone and is the only Tigger card below #45, Pooh’s first. Tigger is not in the 1965 Pepys Winnie the Pooh card game, whose characters (Pooh, Piglet, Kanga and Roo, Christopher Robin, Eeyore, Rabbit and Owl) come from Disney’s 1966 featurette, made before Tigger’s Disney debut, and no card of Milne and Shepard’s Tigger before the Disney era, or from 1968 to 1970, is known. The set is usually dated 1971, though it is sometimes given as 1970.",
+    "noteKind": "info"
   },
   {
     "id": "rick-sanchez-2018-cryptozoic-season-1-01",
@@ -37533,9 +37599,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "WOPC does not say whether its copy is an original or a later facsimile. A dealer listing mentions a Susse ‘Jeu des Caricatures’ (about 1820–25) with Don Quixote on the King of Diamonds, which is no earlier; no 18th-century Quixote deck has been found. His first standard card is Liebig’s ‘Histoire de Don Quichotte’ (S129, about 1884). That date is approximate, and earlier Liebig sets were checked by title only. The dedicated Liebig Don Quixote sets (S552, about 1898) are later.",
+    "note": "It is not known whether the surviving copy is an original or a later facsimile. A Susse ‘Jeu des Caricatures’ (about 1820 to 1825) with Don Quixote on the King of Diamonds is no earlier, and no 18th-century Quixote deck is known. His first standard card is Liebig’s ‘Histoire de Don Quichotte’ (S129, about 1884), though that date is approximate and an earlier Liebig set not titled for him is not ruled out; the dedicated Liebig Don Quixote sets (S552, about 1898) are later.",
     "oddball": true,
-    "ordinaryInstead": "don-quixote-1884-liebig-s129"
+    "ordinaryInstead": "don-quixote-1884-liebig-s129",
+    "noteKind": "open"
   },
   {
     "id": "green-goblin-1990-impel-74",
@@ -37569,9 +37636,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "The Cropan cards are plastic cromos given away in snack cakes (album text: ’Todos los cromos los encontrarás en los productos CROPAN’), so this is an oddball snack premium and not a sticker. The photo is cropped from a scan of a filled album page, so it shows a real copy with the ’2’ visible. Cropan’s year is 1975; the month is unknown. Checked and ruled out: 1966 Donruss (#34-44 show Spider-Man, Human Torch and Scorpion, no Goblin), 1967 Philadelphia, 1967 Kool Pops and 1975 Topps. Later Goblin items before 1990 are game cards (1977 Top Trumps UK, 1977 Momentum Super Quartettes, Australia) or stickers (1979 Ping Pong Brazil #13, 1982 Editorial Hermanos #5, 1981 Reyauca). No standard non-sticker card turned up before 1990 Impel #74. FirstEverMarvel lists only first appearances per set, though, so Latin American cromo albums such as Dimensão 1978 (Brazil), Fher 1980/81 (Mexico) and Terrabusi 1980 (Argentina, a biscuit premium) could hold an earlier Goblin. Impel’s lower cards (#2, #28-30 Spider-Man and Aunt May) are not known to show him. The stand-in photo is a small watermarked scan of the front from The Toy Box blog; the number is on the back and not visible. A better photo of a real copy is wanted (eBay, COMC and PriceCharting were blocked).",
+    "note": "The Cropan cards are plastic cromos given away in snack cakes, so this is an oddball snack premium rather than a sticker; the year is 1975 and the month is unknown. He is not in 1966 Donruss, 1967 Philadelphia, 1967 Kool Pops or 1975 Topps, later Goblin items before 1990 are game cards (1977 Top Trumps UK, 1977 Momentum Super Quartettes in Australia) or stickers (1979 Ping Pong Brazil #13, 1981 Reyauca, 1982 Editorial Hermanos #5), and his first standard card is 1990 Impel #74. Latin American cromo albums such as Dimensão 1978 (Brazil), Fher 1980/81 (Mexico) and Terrabusi 1980 (Argentina) could hold an earlier Goblin, and Impel’s lower cards (#2 and #28 to #30, Spider-Man and Aunt May) are not known to show him.",
     "oddball": true,
-    "ordinaryInstead": "green-goblin-1990-impel-74"
+    "ordinaryInstead": "green-goblin-1990-impel-74",
+    "noteKind": "open"
   },
   {
     "id": "dorothy-gale-1939-gallaher-13",
@@ -38074,7 +38142,8 @@
     "categories": [
       "cards-only"
     ],
-    "note": "Card #63 ‘The First Meeting with the Fremen’ has not been checked by eye and may show her first."
+    "note": "It is not known whether card #63 ‘The First Meeting with the Fremen’ shows her; if it does, it is her first.",
+    "noteKind": "open"
   },
   {
     "id": "gurney-halleck-1984-fleer-dune-12",
@@ -38125,7 +38194,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "A board-game card, so an oddball, from the same game as the site's Frodo and Gandalf entries. The number 001 is printed on the card's ratings side, and the rulebook (section C.3) puts the nine Fellowship members on cards #1 to #9 in yellow.",
+    "note": "A board-game card, so an oddball, from the same game as Frodo and Gandalf. The number 001 is printed on the card's ratings side, and the rulebook puts the nine Fellowship members on cards #1 to #9 in yellow.",
     "oddball": true,
     "ordinaryInstead": "aragorn-1995-iron-crown-unnumbered",
     "noteKind": "info"
@@ -38163,7 +38232,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "A board-game card, so an oddball, from the same game as the site's Frodo and Gandalf entries. The cards carry their numbers on the ratings side (Aragorn is 001, Frodo 003), and the rulebook (section C.3) puts the nine Fellowship members, Legolas among them, on cards #1 to #9 in yellow.",
+    "note": "A board-game card, so an oddball, from the same game as Frodo and Gandalf. The cards carry their numbers on the ratings side (Aragorn is 001, Frodo 003), and the rulebook puts the nine Fellowship members, Legolas among them, on cards #1 to #9 in yellow.",
     "oddball": true,
     "ordinaryInstead": "legolas-1995-iron-crown-unnumbered",
     "noteKind": "info"
@@ -38201,7 +38270,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "A board-game card, so an oddball, from the same game as the site's Frodo and Gandalf entries. The cards carry their numbers on the ratings side (Aragorn is 001, Frodo 003), and the rulebook (section C.3) puts the nine Fellowship members, Gimli among them, on cards #1 to #9 in yellow.",
+    "note": "A board-game card, so an oddball, from the same game as Frodo and Gandalf. The cards carry their numbers on the ratings side (Aragorn is 001, Frodo 003), and the rulebook puts the nine Fellowship members, Gimli among them, on cards #1 to #9 in yellow.",
     "oddball": true,
     "ordinaryInstead": "gimli-1995-iron-crown-unnumbered",
     "noteKind": "info"
@@ -38239,9 +38308,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "A board-game card, so an oddball, from the same game as the site's Frodo and Gandalf entries. Saruman's card is grey, grouped with Gollum and the Chief of the Dunlendings rather than the orange Dark Power cards the rulebook lists in section C.3. Its printed number is not yet known.",
+    "note": "A board-game card, so an oddball, from the same game as Frodo and Gandalf. Saruman's card is grey, grouped with Gollum and the Chief of the Dunlendings rather than with the orange Dark Power cards in the rulebook. Its printed number is not known.",
     "oddball": true,
-    "ordinaryInstead": "saruman-1995-iron-crown-unnumbered"
+    "ordinaryInstead": "saruman-1995-iron-crown-unnumbered",
+    "noteKind": "open"
   },
   {
     "id": "saruman-1995-iron-crown-unnumbered",
@@ -38724,8 +38794,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The earliest card found, 22 years after his comic debut. DC's 1992 Cosmic Cards left out the Batman characters; 1970s and 1980s Latin American comic sticker albums were not fully checked.",
-    "noteKind": "info"
+    "note": "The earliest card known, 22 years after his comic debut. DC's 1992 Cosmic Cards left out the Batman characters, and it is not known whether he appears in 1970s and 1980s Latin American comic sticker albums.",
+    "noteKind": "open"
   },
   {
     "id": "lucius-fox-1993-topps-batman-141",
@@ -38742,7 +38812,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Lucius is the small figure with a briefcase on the walkway while two gunmen in the foreground take aim, the opening of the episode Feat of Clay. The listing does not print the number; #141 comes from the checklist caption, which names him.",
+    "note": "Lucius is the small figure with a briefcase on the walkway while two gunmen in the foreground take aim, at the opening of the episode Feat of Clay. The number #141 comes from the checklist, whose caption names him.",
     "cameo": true,
     "starringInstead": "lucius-fox-2005-topps-batman-6",
     "noteKind": "info"
@@ -39179,7 +39249,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same card as the site's Peter and Stewie entries: Lois is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "Same card as Peter’s and Stewie’s: Lois is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
     "oddball": true,
     "cameo": true,
     "ordinaryInstead": "lois-griffin-2005-inkworks-family-1",
@@ -39239,7 +39309,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same card as the site's Peter and Stewie entries: Meg is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "Same card as Peter’s and Stewie’s: Meg is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
     "oddball": true,
     "cameo": true,
     "ordinaryInstead": "meg-griffin-2005-inkworks-family-1",
@@ -39299,7 +39369,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same card as the site's Peter and Stewie entries: Chris is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "Same card as Peter’s and Stewie’s: Chris is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
     "oddball": true,
     "cameo": true,
     "ordinaryInstead": "chris-griffin-2005-inkworks-family-1",
@@ -39359,7 +39429,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same card as the site's Peter and Stewie entries: Brian is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "Same card as Peter’s and Stewie’s: Brian is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
     "oddball": true,
     "cameo": true,
     "ordinaryInstead": "brian-griffin-2005-inkworks-family-1",
@@ -39419,7 +39489,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed."
+    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed.",
+    "noteKind": "open"
   },
   {
     "id": "cleveland-brown-2005-inkworks-family-11",
@@ -39436,7 +39507,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed."
+    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed.",
+    "noteKind": "open"
   },
   {
     "id": "joe-swanson-2005-inkworks-family-13",
@@ -39453,7 +39525,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed. Card #12, Loretta, may also show Joe and would then come first."
+    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed. It is not known whether card #12, Loretta, also shows Joe; if it does, it comes first.",
+    "noteKind": "open"
   },
   {
     "id": "wendy-testaburger-1998-comic-images-7",
@@ -39470,7 +39543,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Comic Images’ promo 2 of 2 (‘South Park Citizens’, a crowd of about 60 townspeople) also shows Wendy. Its release date against the base set is not established, as with the site’s other South Park entries; if it went out first it would be the first card, as a cameo."
+    "note": "Comic Images’ promo 2 of 2 (‘South Park Citizens’, a crowd of about 60 townspeople) also shows Wendy. As with the other South Park entries, it is not known whether it came out before the base set; if it did, it would be her first card, as a cameo.",
+    "noteKind": "open"
   },
   {
     "id": "chef-1998-comic-images-8",
@@ -39820,7 +39894,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Released late November 2009. Bane and Aurra Sing are large and clear on the front (season 1 finale 'Hostage Crisis'). #1 and #75 do not show him. Next is Force Attax Series 1 (2010) #81 and 2010 Topps Rainbow #10. Open: his own name card in this Widevision set, if any, sits after #76."
+    "note": "Released in late November 2009. Bane and Aurra Sing are large and clear on the front, from the season 1 finale 'Hostage Crisis', and #1 and #75 do not show him. His next cards are Force Attax Series 1 (2010) #81 and 2010 Topps Rainbow #10.",
+    "noteKind": "info"
   },
   {
     "id": "jyn-erso-2016-topps-star-101",
@@ -40289,14 +40364,14 @@
     "setInfo": "Kakawow Phantom Friends #PFR-B-01 'Ross & Joey' (Hong Kong and Asian markets, 26 November 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "ross-geller-2025-kakawow-phantom-pfr-b-01.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-01 is the lowest-numbered base card with Ross Geller on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture him.",
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-01 is the lowest-numbered base card with Ross Geller on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture him. The photograph shows the green parallel, which uses the same picture as the base card.",
     "noteKind": "open"
   },
   {
@@ -40307,14 +40382,14 @@
     "setInfo": "Kakawow Phantom Friends #PFR-B-01 'Ross & Joey' (Hong Kong and Asian markets, 26 November 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "joey-tribbiani-2025-kakawow-phantom-pfr-b-01.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-01 is the lowest-numbered base card with Joey Tribbiani on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture him.",
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-01 is the lowest-numbered base card with Joey Tribbiani on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could change if one of them turns out to be earlier and to picture him. The photograph shows the green parallel, which uses the same picture as the base card.",
     "noteKind": "open"
   },
   {
@@ -40325,14 +40400,14 @@
     "setInfo": "Kakawow Phantom Friends #PFR-B-02 'Rachel & Monica & Phoebe' (Hong Kong and Asian markets, 26 November 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "rachel-green-2025-kakawow-phantom-pfr-b-02.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-02 is the lowest-numbered base card with Rachel Green on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture her.",
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-02 is the lowest-numbered base card with Rachel Green on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture her. The photograph shows the refractor insert PFR-I-02, which uses the same picture as the base card.",
     "noteKind": "open"
   },
   {
@@ -40343,14 +40418,14 @@
     "setInfo": "Kakawow Phantom Friends #PFR-B-02 'Rachel & Monica & Phoebe' (Hong Kong and Asian markets, 26 November 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "monica-geller-2025-kakawow-phantom-pfr-b-02.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-02 is the lowest-numbered base card with Monica Geller on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture her.",
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-02 is the lowest-numbered base card with Monica Geller on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture her. The photograph shows the refractor insert PFR-I-02, which uses the same picture as the base card.",
     "noteKind": "open"
   },
   {
@@ -40361,14 +40436,14 @@
     "setInfo": "Kakawow Phantom Friends #PFR-B-02 'Rachel & Monica & Phoebe' (Hong Kong and Asian markets, 26 November 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "phoebe-buffay-2025-kakawow-phantom-pfr-b-02.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-02 is the lowest-numbered base card with Phoebe Buffay on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture her.",
+    "note": "Kakawow's 2025 set was sold as the first trading card set for Friends, and PFR-B-02 is the lowest-numbered base card with Phoebe Buffay on it. Earlier licensed Friends oddballs exist: Aquarius cast playing cards and Top Trumps Friends, both undated, and a 1996 Coca-Cola 'Friends on NBC' phone card whose picture is not known. This entry could move if one of them turns out to be earlier and to picture her. The photograph shows the refractor insert PFR-I-02, which uses the same picture as the base card.",
     "noteKind": "open"
   },
   {
@@ -40379,8 +40454,8 @@
     "setInfo": "Kakawow Phantom Friends #PFR-B-03 'Rachel & Chandler & Monica' (Hong Kong and Asian markets, 26 November 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "chandler-bing-2025-kakawow-phantom-pfr-b-03.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40397,8 +40472,8 @@
     "setInfo": "Topps American Pie #162 'Seinfeld Premieres' (USA, 14 December 2011)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "jerry-seinfeld-2011-topps-american-162.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40416,8 +40491,8 @@
     "setInfo": "Topps American Pie #162 'Seinfeld Premieres' (USA, 14 December 2011)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "george-costanza-2011-topps-american-162.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40435,8 +40510,8 @@
     "setInfo": "Topps American Pie #162 'Seinfeld Premieres' (USA, 14 December 2011)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "elaine-benes-2011-topps-american-162.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40454,8 +40529,8 @@
     "setInfo": "Topps American Pie #162 'Seinfeld Premieres' (USA, 14 December 2011)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "cosmo-kramer-2011-topps-american-162.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40473,8 +40548,8 @@
     "setInfo": "Topps The X-Files Season One promo #P2, Mulder and Scully with a blue light, WonderCon (USA, 1995)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "fox-mulder-1995-topps-the-p2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40491,8 +40566,8 @@
     "setInfo": "Topps The X-Files Season One promo #P2, Mulder and Scully with a blue light, WonderCon (USA, 1995)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "dana-scully-1995-topps-the-p2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40509,8 +40584,8 @@
     "setInfo": "Topps The X-Files Season One #8 'Skinner, Walter S.' (USA, 1995)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "walter-skinner-1995-topps-the-8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40527,8 +40602,8 @@
     "setInfo": "Topps The X-Files Season One #7 'The Cigarette Smoking Man' (USA, 1995)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "cigarette-smoking-man-1995-topps-the-7.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40545,8 +40620,8 @@
     "setInfo": "Topps The X-Files Season One #6 'Deep Throat' (USA, 1995)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "deep-throat-1995-topps-the-6.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40581,8 +40656,8 @@
     "setInfo": "Inkworks Buffy the Vampire Slayer Season One promo #BP2, cast group shot (USA, August 1998, San Diego Comic-Con)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "willow-rosenberg-1998-inkworks-buffy-bp2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40661,8 +40736,8 @@
     "setInfo": "Inkworks Buffy the Vampire Slayer Season One #8 'The Prophecy' (USA, September 1998)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "willow-rosenberg-1998-inkworks-buffy-8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40679,8 +40754,8 @@
     "setInfo": "Inkworks Buffy the Vampire Slayer Season One #8 'The Prophecy' (USA, September 1998)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "rupert-giles-1998-inkworks-buffy-8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40697,8 +40772,8 @@
     "setInfo": "Inkworks Buffy the Vampire Slayer Season One #49 'Xander Harris (Nicholas Brendon)' (USA, September 1998)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "xander-harris-1998-inkworks-buffy-49.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40715,8 +40790,8 @@
     "setInfo": "Inkworks Buffy the Vampire Slayer Season One #37 'Queen Cordelia' (USA, September 1998)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "cordelia-chase-1998-inkworks-buffy-37.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40733,8 +40808,8 @@
     "setInfo": "Inkworks Buffy the Vampire Slayer Season One #50 'Angel (David Boreanaz)' (USA, September 1998)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "angel-1998-inkworks-buffy-50.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40751,8 +40826,8 @@
     "setInfo": "Inkworks Buffy the Vampire Slayer Season Two #74 'Spike' (USA, early 1999)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "spike-1999-inkworks-buffy-74.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40913,8 +40988,8 @@
     "setInfo": "Inkworks Lost Preview Set #LP2 'Jack' (USA, 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "jack-shephard-2004-inkworks-lost-lp2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40931,8 +41006,8 @@
     "setInfo": "Inkworks Lost Preview Set #LP3 'Kate' (USA, 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "kate-austen-2004-inkworks-lost-lp3.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40949,8 +41024,8 @@
     "setInfo": "Inkworks Lost Preview Set #LP4 'Charlie' (USA, 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "charlie-pace-2004-inkworks-lost-lp4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40967,8 +41042,8 @@
     "setInfo": "Inkworks Lost Preview Set #LP5 'Sawyer' (USA, 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "james-sawyer-ford-2004-inkworks-lost-lp5.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -40982,11 +41057,11 @@
     "franchise": "Lost",
     "character": "John Locke",
     "year": 2004,
-    "setInfo": "Inkworks Lost Preview Set #LP6 'John' (USA, 2004, 15 cards)",
+    "setInfo": "Inkworks Lost Preview Set #LP6 'Locke' (USA, 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "john-locke-2004-inkworks-lost-lp6.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41003,8 +41078,8 @@
     "setInfo": "Inkworks Lost Preview Set #LP7 'Hurley' (USA, 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "hugo-hurley-reyes-2004-inkworks-lost-lp7.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41021,8 +41096,8 @@
     "setInfo": "Inkworks Lost Preview Set #LP8 'Sayid' (USA, 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "sayid-jarrah-2004-inkworks-lost-lp8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41039,8 +41114,8 @@
     "setInfo": "Inkworks Lost Revelations #41 'Henry Gale' (USA, August 2006, 81 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "ben-linus-2006-inkworks-lost-41.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41057,8 +41132,8 @@
     "setInfo": "Comic Images 24 Seasons 1 and 2 promo #P1 'Jack Bauer', Non-Sport Update variant cover exclusive (USA, 2003)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "jack-bauer-2003-comic-images-p1.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41075,8 +41150,8 @@
     "setInfo": "Comic Images 24 Seasons 1 and 2 #3 'Teri Bauer' (USA, 2003)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "teri-bauer-2003-comic-images-3.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41093,8 +41168,8 @@
     "setInfo": "Comic Images 24 Seasons 1 and 2 #4 'Kim Bauer' (USA, 2003)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "kim-bauer-2003-comic-images-4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41111,8 +41186,8 @@
     "setInfo": "Comic Images 24 Seasons 1 and 2 #5 'Nina Meyers' (USA, 2003)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "nina-myers-2003-comic-images-5.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41129,8 +41204,8 @@
     "setInfo": "Comic Images 24 Seasons 1 and 2 #6 'Tony Almeida' (USA, 2003)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "tony-almeida-2003-comic-images-6.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41147,8 +41222,8 @@
     "setInfo": "Comic Images 24 Seasons 1 and 2 #13 'David Palmer' (USA, 2003)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "david-palmer-2003-comic-images-13.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41165,8 +41240,8 @@
     "setInfo": "Comic Images 24 Season 3 #9 'Chloe O'Brian' (USA, 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "chloe-o-brian-2005-comic-images-9.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41201,8 +41276,8 @@
     "setInfo": "Breygent Dexter Seasons 1 and 2 #3 'Rita Bennett' (USA, 2009)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "rita-bennett-2009-breygent-dexter-3.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41219,8 +41294,8 @@
     "setInfo": "Breygent Dexter Seasons 1 and 2 #4 'Debra Morgan' (USA, 2009)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "debra-morgan-2009-breygent-dexter-4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41237,8 +41312,8 @@
     "setInfo": "Breygent Dexter Seasons 1 and 2 #5 'Lt. Maria LaGuerta' (USA, 2009)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "maria-laguerta-2009-breygent-dexter-5.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41255,8 +41330,8 @@
     "setInfo": "Breygent Dexter Seasons 1 and 2 #6 'Sgt. James Doakes' (USA, 2009)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "james-doakes-2009-breygent-dexter-6.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41273,8 +41348,8 @@
     "setInfo": "Breygent Dexter Seasons 1 and 2 #7 'Angel Batista' (USA, 2009)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "angel-batista-2009-breygent-dexter-7.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41291,8 +41366,8 @@
     "setInfo": "Breygent Dexter Seasons 1 and 2 #8 'Harry Morgan' (USA, 2009)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "harry-morgan-2009-breygent-dexter-8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41309,8 +41384,8 @@
     "setInfo": "Inkworks The Sopranos Season 1 promo #S1-1 (Silvio, Paulie, Tony, Christopher, Big Pussy) (USA, 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "christopher-moltisanti-2005-inkworks-the-s1-1.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41329,8 +41404,8 @@
     "setInfo": "Inkworks The Sopranos Season One #5 'Christopher Moltisanti' (USA, July 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "christopher-moltisanti-2005-inkworks-the-5.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41347,8 +41422,8 @@
     "setInfo": "Inkworks The Sopranos Season 1 promo #S1-1 (Silvio, Paulie, Tony, Christopher, Big Pussy) (USA, 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "paulie-gualtieri-2005-inkworks-the-s1-1.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41367,8 +41442,8 @@
     "setInfo": "Inkworks The Sopranos Season One #9 '\"Paulie Walnuts\" Gualtieri' (USA, July 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "paulie-gualtieri-2005-inkworks-the-9.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41385,8 +41460,8 @@
     "setInfo": "Inkworks The Sopranos Season 1 promo #S1-1 (Silvio, Paulie, Tony, Christopher, Big Pussy) (USA, 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "silvio-dante-2005-inkworks-the-s1-1.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41405,8 +41480,8 @@
     "setInfo": "Inkworks The Sopranos Season One #8 'Silvio Dante' (USA, July 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "silvio-dante-2005-inkworks-the-8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41423,8 +41498,8 @@
     "setInfo": "Inkworks The Sopranos Season 1 promo #S1-1 (Silvio, Paulie, Tony, Christopher, Big Pussy) (USA, 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "big-pussy-bonpensiero-2005-inkworks-the-s1-1.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41443,8 +41518,8 @@
     "setInfo": "Inkworks The Sopranos Season One #10 '\"Big Pussy\" Bonpensiero' (USA, July 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "big-pussy-bonpensiero-2005-inkworks-the-10.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41461,8 +41536,8 @@
     "setInfo": "Inkworks The Sopranos Season 1 promo #S1-2 'Tony and Carmela' (USA, 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "carmela-soprano-2005-inkworks-the-s1-2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41479,8 +41554,8 @@
     "setInfo": "Inkworks The Sopranos Season One #3 'Dr. Jennifer Melfi' (USA, July 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "dr-jennifer-melfi-2005-inkworks-the-3.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41497,8 +41572,8 @@
     "setInfo": "Inkworks The Sopranos Season One #7 'Corrado \"Junior\" Soprano' (USA, July 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "corrado-junior-soprano-2005-inkworks-the-7.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41515,8 +41590,8 @@
     "setInfo": "Inkworks The Sopranos Season One #11 'Meadow Soprano' (USA, July 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "meadow-soprano-2005-inkworks-the-11.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41533,8 +41608,8 @@
     "setInfo": "Inkworks The Sopranos Season One #12 'A.J. Soprano' (USA, July 2005)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "a-j-soprano-2005-inkworks-the-12.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41695,8 +41770,8 @@
     "setInfo": "AMC Better Call Saul Season 2 TV promo set #BCS3 'Chuck McGill' (USA, early 2016)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "chuck-mcgill-2016-amc-better-bcs3.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41713,8 +41788,8 @@
     "setInfo": "AMC Better Call Saul Season 2 TV promo set #BCS4 'Kim Wexler' (USA, early 2016)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "kim-wexler-2016-amc-better-bcs4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41731,8 +41806,8 @@
     "setInfo": "AMC Better Call Saul Season 2 TV promo set #BCS5 'Howard Hamlin' (USA, early 2016)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "howard-hamlin-2016-amc-better-bcs5.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41749,8 +41824,8 @@
     "setInfo": "AMC Better Call Saul Season 2 TV promo set #BCS6 'Nacho Varga' (USA, early 2016)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "nacho-varga-2016-amc-better-bcs6.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41789,8 +41864,8 @@
     "setInfo": "Loot Crate Stranger Things exclusive wax pack 'Pooling Our Resources' (USA, December 2017)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "eleven-2017-loot-crate.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41809,8 +41884,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #11a 'Breakfast at ELEVEN' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "eleven-2018-topps-stranger-11a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41849,8 +41924,8 @@
     "setInfo": "Loot Crate Stranger Things exclusive wax pack 'Lucas on the Lookout' (USA, December 2017)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "lucas-sinclair-2017-loot-crate.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41869,8 +41944,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #4a 'Mucas LUCAS' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "lucas-sinclair-2018-topps-stranger-4a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41909,8 +41984,8 @@
     "setInfo": "Loot Crate Stranger Things exclusive wax pack 'Trust in Dustin' (USA, December 2017)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "dustin-henderson-2017-loot-crate.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41929,8 +42004,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #3a 'Devoted DUSTIN' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "dustin-henderson-2018-topps-stranger-3a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -41969,8 +42044,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #2a 'Bike MIKE' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "mike-wheeler-2018-topps-stranger-2a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42008,8 +42083,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #6a 'Jittery JIM' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "jim-hopper-2018-topps-stranger-6a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42026,8 +42101,8 @@
     "setInfo": "Loot Crate Stranger Things exclusive wax pack 'To the Max!' (USA, December 2017)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "max-mayfield-2017-loot-crate.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42046,8 +42121,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #15a 'MAX Splat' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "max-mayfield-2018-topps-stranger-15a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42064,8 +42139,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #1a 'WILL Hurl' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "will-byers-2018-topps-stranger-1a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42082,8 +42157,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #5a 'Jumbled JOYCE' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "joyce-byers-2018-topps-stranger-5a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42100,8 +42175,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #10a 'Unfancy NANCY' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "nancy-wheeler-2018-topps-stranger-10a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42118,8 +42193,8 @@
     "setInfo": "Topps Stranger Things: Stranger Kids #9a 'Stylin' STEVE' (USA, October 2018)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "steve-harrington-2018-topps-stranger-9a.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42136,8 +42211,8 @@
     "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 100 4-Pack, character card 'Gi-Hun' (USA, late 2022)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "seong-gi-hun-2022-funko-games.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42155,8 +42230,8 @@
     "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 100 4-Pack, character card 'Sae-Byeok' (USA, late 2022)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "kang-sae-byeok-2022-funko-games.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42174,8 +42249,8 @@
     "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 100 4-Pack, character card 'Il-Nam' (USA, late 2022)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "oh-il-nam-2022-funko-games.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42193,8 +42268,8 @@
     "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 100 4-Pack, character card 'Front Man' (USA, late 2022)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "the-front-man-2022-funko-games.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42212,8 +42287,8 @@
     "setInfo": "Funko Games Funkoverse Strategy Game: Squid Game 101 1-Pack, character card 'Jun-Ho' (USA, late 2022)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "hwang-jun-ho-2022-funko-games.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42251,14 +42326,14 @@
     "setInfo": "Panini Wednesday Nevermore Welcome Kit, 'Special Student' card (Europe, November 2023)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "enid-sinclair-2023-panini-wednesday-2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "cards-only"
     ],
-    "note": "Panini's Nevermore Welcome Kit holds 50 collectible cards, including a 'Special Student' portrait card of Enid. It was on sale by November 2023, but the exact release month is not confirmed.",
+    "note": "Panini's Nevermore Welcome Kit holds 50 collectible cards, including a 'Special Student' portrait card of Enid. It was on sale by November 2023, but the exact release month is not confirmed. The picture is Panini’s own product image.",
     "noteKind": "open"
   },
   {
@@ -42305,8 +42380,8 @@
     "setInfo": "Steamforged Games Peaky Blinders: Faster Than Truth, Intrigue card 'Unfolding Schemes' (UK, 26 February 2021)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "thomas-shelby-2021-steamforged-games.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42324,8 +42399,8 @@
     "setInfo": "Steamforged Games Peaky Blinders: Faster Than Truth, Intrigue card 'Show and Tell' (UK, 26 February 2021)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "arthur-shelby-2021-steamforged-games.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42343,8 +42418,8 @@
     "setInfo": "Steamforged Games Peaky Blinders: Faster Than Truth, Intrigue card 'Union Backers' (UK, 26 February 2021)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "ada-thorne-2021-steamforged-games.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42380,17 +42455,17 @@
     "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-032 'Homelander' (USA, April 2023)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "homelander-2023-upper-deck-boy-032.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. The card number BOY-032 is not yet confirmed against a full checklist.",
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. The card number BOY-032 is not yet confirmed against a full checklist. A lower-numbered Homelander card, BOY-031, is in the same set, and may be the one to list.",
     "oddball": true,
     "ordinaryInstead": "homelander-2025-upper-deck-c-2",
-    "noteKind": "info"
+    "noteKind": "open"
   },
   {
     "id": "homelander-2025-upper-deck-c-2",
@@ -42418,8 +42493,8 @@
     "setInfo": "Upper Deck Vs. System 2PCG: The Boys 'Billy Butcher' (USA, April 2023)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "billy-butcher-2023-upper-deck.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42438,8 +42513,8 @@
     "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-3 'Karl Urban as Billy Butcher' (USA, August 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "billy-butcher-2025-upper-deck-c-3.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42456,8 +42531,8 @@
     "setInfo": "Upper Deck Vs. System 2PCG: The Boys 'Hughie Campbell' (USA, April 2023)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "hughie-campbell-2023-upper-deck.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42476,8 +42551,8 @@
     "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-1 'Jack Quaid as Hughie Campbell' (USA, August 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "hughie-campbell-2025-upper-deck-c-1.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42494,8 +42569,8 @@
     "setInfo": "Upper Deck Vs. System 2PCG: The Boys 'Starlight' (USA, April 2023)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "starlight-2023-upper-deck.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42514,8 +42589,8 @@
     "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-4 'Erin Moriarty as Starlight' (USA, August 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "starlight-2025-upper-deck-c-4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42532,17 +42607,17 @@
     "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-049 'Queen Maeve' (USA, April 2023)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "queen-maeve-2023-upper-deck-boy-049.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. The card number BOY-049 is not yet confirmed against a full checklist.",
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. The card number BOY-049 is not yet confirmed against a full checklist. A lower-numbered Queen Maeve card, BOY-033, is in the same set, and may be the one to list.",
     "oddball": true,
     "ordinaryInstead": "queen-maeve-2025-upper-deck-1",
-    "noteKind": "info"
+    "noteKind": "open"
   },
   {
     "id": "queen-maeve-2025-upper-deck-1",
@@ -42552,8 +42627,8 @@
     "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 #1 'Maeve Saves' (USA, August 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "queen-maeve-2025-upper-deck-1.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42570,8 +42645,8 @@
     "setInfo": "Upper Deck Vs. System 2PCG: The Boys 'Frenchie' (USA, April 2023)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "frenchie-2023-upper-deck.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42626,8 +42701,8 @@
     "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-7 'Chace Crawford as The Deep' (USA, August 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "the-deep-2025-upper-deck-c-7.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42662,8 +42737,8 @@
     "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-10 'Karen Fukuhara as Kimiko' (USA, August 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "kimiko-2025-upper-deck-c-10.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42680,8 +42755,8 @@
     "setInfo": "Upper Deck SkyBox The Boys Seasons 1 & 2 Characters #C-8 'Laz Alonso as Mother's Milk' (USA, August 2025)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "mother-s-milk-2025-upper-deck-c-8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42698,8 +42773,8 @@
     "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #2 'Genetic Fraud' (USA, March 2012)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "sheldon-cooper-2012-cryptozoic-the-2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42716,8 +42791,8 @@
     "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #2 'Genetic Fraud' (USA, March 2012)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "leonard-hofstadter-2012-cryptozoic-the-2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42734,8 +42809,8 @@
     "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #3 'String Theory Doodling' (USA, March 2012)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "penny-2012-cryptozoic-the-3.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42752,8 +42827,8 @@
     "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #4 'Bon Douche' (USA, March 2012)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "howard-wolowitz-2012-cryptozoic-the-4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42770,8 +42845,8 @@
     "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #4 'Bon Douche' (USA, March 2012), back photo",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "rajesh-koothrappali-2012-cryptozoic-the-4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42860,8 +42935,8 @@
     "setInfo": "Inkworks Supernatural Season One #27 'Ramblin' Man' (USA, November 2006)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "john-winchester-2006-inkworks-supernatural-27.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42878,8 +42953,8 @@
     "setInfo": "Inkworks Supernatural Season One #26 'Protector' (USA, November 2006)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "mary-winchester-2006-inkworks-supernatural-26.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42896,8 +42971,8 @@
     "setInfo": "Inkworks Supernatural Season Two #61 'Disaster' (USA, October 2007)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "bobby-singer-2007-inkworks-supernatural-61.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42916,8 +42991,8 @@
     "setInfo": "Inkworks Supernatural Season Two Hunters H-5 'Bobby Singer' (USA, October 2007)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "bobby-singer-2007-inkworks-supernatural-h-5.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42934,8 +43009,8 @@
     "setInfo": "Inkworks Supernatural Season Two #15 'No Secrets' (USA, October 2007)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "ellen-harvelle-2007-inkworks-supernatural-15.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42952,8 +43027,8 @@
     "setInfo": "Inkworks Supernatural Season Two #16 'In the Walls' (USA, October 2007)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "jo-harvelle-2007-inkworks-supernatural-16.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -42988,14 +43063,14 @@
     "setInfo": "Cryptozoic Supernatural Seasons 4-6 #33 'Crowley Enters the Game' (USA, March 2016)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "crowley-2016-cryptozoic-supernatural-33.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Crowley debuted in season 5, and his first card is in the 2016 Seasons 4-6 set. #33 is the first card named for him; no earlier card in the set is known to show him. Mark Sheppard also has an autograph in the set.",
+    "note": "Crowley debuted in season 5, and his first card is in the 2016 Seasons 4-6 set. #33 is the first card named for him; no earlier card in the set is known to show him. Mark Sheppard also has an autograph in the set. Crowley is seen from behind on this card, facing Sam and Dean.",
     "noteKind": "info"
   },
   {
@@ -43013,7 +43088,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Konami packed one Chara Card in each copy of Dracula II, the Japanese Castlevania II, released on 28 August 1987, and Simon is on all six known designs. The serial number is on the back and the order of the six has not been confirmed, so the lowest-numbered design may be a different one. No standard pack-sold card of Simon has been found yet, so his stand-in is still open.",
+    "note": "Konami packed one Chara Card in each copy of Dracula II, the Japanese Castlevania II, released on 28 August 1987, and Simon is on all six known designs. The serial number is on the back and the order of the six is not known, so the lowest-numbered design may be a different one. No standard pack-sold card of Simon is known, so he has no stand-in yet.",
     "oddball": true,
     "noteKind": "open"
   },
@@ -43798,7 +43873,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Sony handed out its first PlayStation Collectible Cards at PlayStation Experience 2015. Card 009, Ratchet & Clank, came as a bronze-foil common and a holographic rare (009*), and these cards carry the game's key art. No earlier licensed Ratchet card from the PlayStation 2 years has been found, and no pack-sold standard card of Ratchet has turned up yet, so the stand-in is still open.",
+    "note": "Sony handed out its first PlayStation Collectible Cards at PlayStation Experience 2015. Card 009, Ratchet & Clank, came as a bronze-foil common and a holographic rare (009*), and these cards carry the game's key art. No earlier licensed Ratchet card from the PlayStation 2 years and no pack-sold standard card of Ratchet are known, so he has no stand-in yet.",
     "oddball": true,
     "noteKind": "open"
   },
@@ -44987,8 +45062,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same Carddass Masters set as the site's Cloud (#1) and Sephiroth (#37) entries. The card spells his name Barett, as the Japanese game does. He is also #5 in Bandai's 1997 vending-machine Carddass set, whose release order against the Masters set is not established. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
-    "noteKind": "info"
+    "note": "Same Carddass Masters set as #1, Cloud, and #37, Sephiroth. The card spells his name Barett, as the Japanese game does, and he is also #5 in Bandai's 1997 vending-machine Carddass set; it is not known which of the two sets came out first. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "open"
   },
   {
     "id": "aerith-gainsborough-1997-bandai-carddass-3",
@@ -45023,7 +45098,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "A foil card from the same set as the site's Cloud entry. She is #4 in the 1997 vending-machine Carddass set as well. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "note": "A foil card from the same set as #1, Cloud. She is #4 in the 1997 vending-machine Carddass set as well. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
     "noteKind": "info"
   },
   {
@@ -45359,7 +45434,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "An Epic ally from the first World of Warcraft card set, the same set as the site's Thrall. Art by Carl Frank.",
+    "note": "An Epic ally from the first World of Warcraft card set, the same set as Thrall. Art by Carl Frank.",
     "noteKind": "info"
   },
   {
@@ -45683,7 +45758,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The first card of the yellow bird in E-Max's Angry Birds set, the same set as the site's Red entry. Each character gets a run of nine cards, starting with a face-forward portrait.",
+    "note": "The first card of the yellow bird in E-Max’s Angry Birds set, the same set as Red. Each character gets a run of nine cards, starting with a face-forward portrait.",
     "noteKind": "info"
   },
   {
@@ -45701,7 +45776,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The first card of the black bird in E-Max's Angry Birds set, the same set as the site's Red entry. Each character gets a run of nine cards, starting with a face-forward portrait.",
+    "note": "The first card of the black bird in E-Max’s Angry Birds set, the same set as Red. Each character gets a run of nine cards, starting with a face-forward portrait.",
     "noteKind": "info"
   },
   {
@@ -45719,7 +45794,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The first card of the pigs' crowned ruler in E-Max's Angry Birds set, the same set as the site's Red entry. Each character gets a run of nine cards, starting with a face-forward portrait.",
+    "note": "The first card of the pigs' crowned ruler in E-Max’s Angry Birds set, the same set as Red. Each character gets a run of nine cards, starting with a face-forward portrait.",
     "noteKind": "info"
   },
   {
@@ -45942,5 +46017,81 @@
     "note": "The card shows Caroline, Cave Johnson's assistant, whose mind became GLaDOS; this site counts her as GLaDOS at an earlier stage. GLaDOS herself appears in the game only as a cardboard standee. As a board-game card it is an oddball, and no standard trading card of her has been found.",
     "oddball": true,
     "noteKind": "info"
+  },
+  {
+    "id": "nisha-2026-nycc-promo",
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "franchise": "Avatar: Seven Havens",
+    "character": "Nisha",
+    "year": 2026,
+    "setInfo": "Paramount+ ‘Avatar Legends’ foil card, Nisha, New York Comic Con 2026 giveaway, unnumbered",
+    "rawPriceUsd": "$10",
+    "priceBasis": "asking",
+    "image": "nisha-2026-nycc-promo.jpg",
+    "note": "Nisha also rides on the Ruhi card from the same giveaway. The price is a share of a seller’s asking price for nine of these cards; none has sold on its own yet.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "ruhi-2026-nycc-promo",
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "franchise": "Avatar: Seven Havens",
+    "character": "Ruhi",
+    "year": 2026,
+    "setInfo": "Paramount+ ‘Avatar Legends’ foil card, Ruhi, New York Comic Con 2026 giveaway, unnumbered",
+    "rawPriceUsd": "$10",
+    "priceBasis": "asking",
+    "image": "ruhi-2026-nycc-promo.jpg",
+    "note": "Nisha rides on Ruhi’s back on this card. The price is a share of a seller’s asking price for nine of these cards; none has sold on its own yet.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "geet-2026-nycc-promo",
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "franchise": "Avatar: Seven Havens",
+    "character": "Geet",
+    "year": 2026,
+    "setInfo": "Paramount+ ‘Avatar Legends’ foil card, Geet, New York Comic Con 2026 giveaway, unnumbered",
+    "rawPriceUsd": "$37",
+    "priceBasis": "raw",
+    "image": "geet-2026-nycc-promo.jpg",
+    "note": "Pavi rides on Geet’s back on this card. The price is half of one sale of the Pavi and Geet cards as a pair ($74.99).",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "naga-2026-nycc-promo",
+    "categories": [
+      "rookies"
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "franchise": "The Legend of Korra",
+    "character": "Naga",
+    "year": 2026,
+    "setInfo": "Paramount+ ‘Avatar Legends’ foil card, Naga, New York Comic Con 2026 giveaway, unnumbered",
+    "rawPriceUsd": "$10",
+    "priceBasis": "asking",
+    "image": "naga-2026-nycc-promo.jpg",
+    "note": "Korra stands beside Naga on this card. No earlier card of Naga is known: there was never a Legend of Korra card set, and the Avatar Magic: The Gathering set covers only the original series. It is not known whether one of the two lobby cards in the 2017 FYE Korra tin, or the 2021 Blu-ray art cards, shows her. The price is a share of a seller’s asking price for nine of these cards.",
+    "oddball": true,
+    "noteKind": "open"
   }
 ]

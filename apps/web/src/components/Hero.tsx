@@ -3,6 +3,8 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { cards } from '../lib/cards'
 import { retryImage } from '../lib/retryImage'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
+import { LogoMark } from './Logo'
+import { SiteSearch } from './SiteSearch'
 
 /**
  * The front page's introduction, told through six of its most famous entries.
@@ -57,7 +59,8 @@ const SLIDES = [
 ] as const
 
 /** How long each card stays before the next, when nobody has touched it. */
-const DWELL_MS = 3900
+/* 30% shorter than the 3.9s it was (Joe, 13 Dec). */
+const DWELL_MS = 2730
 
 /** The longest a change waits for its picture to decode before going anyway. */
 const DECODE_CAP_MS = 600
@@ -141,116 +144,128 @@ export function Hero({ onRandom }: { onRandom?: () => void } = {}) {
         if (!root.current?.contains(e.relatedTarget as Node)) setPaused(false)
       }}
     >
-      <h1 id="hero-title" className="hero-title">
-        The first card ever printed, for every character.
-      </h1>
-
-      <Link
-        to="/cards/$cardId/"
-        params={{ cardId: card.id }}
-        className="hero-card"
-        aria-label={`${card.character}'s first card, ${card.year}`}
-        tabIndex={-1}
-      >
-        {slides.map((s, i) => (
-          <img
-            key={s.id}
-            ref={(el) => {
-              imgs.current[i] = el
-            }}
-            className={i === at ? 'is-on' : undefined}
-            src={wanted.has(i) ? `${base}cards/${s.card.image}` : undefined}
-            data-src={`${base}cards/${s.card.image}`}
-            onError={retryImage}
-            alt=""
-            width={800}
-            height={1120}
-            /* The first is the largest thing on the front page, so it is
-               fetched first. The rest wait their turn behind it. */
-            fetchPriority={i === 0 ? 'high' : 'low'}
-            loading={i === 0 ? 'eager' : 'lazy'}
-            decoding="async"
-          />
-        ))}
-      </Link>
-
-      <div className="hero-stage">
-        {slides.map((s, i) => (
-          <div
-            key={s.id}
-            className={`hero-specimen${i === at ? ' is-on' : ''}`}
-            aria-hidden={i === at ? undefined : true}
-            inert={i === at ? undefined : true}
-          >
-            {/* The recurring device of the whole catalogue: a year, and a
-                hairline running from it to the edge. */}
-            <p className="hero-year" aria-hidden="true">
-              <span className="tabular">{s.card.year}</span>
-            </p>
-            <h2 className="hero-name">
-              <Link to="/cards/$cardId/" params={{ cardId: s.card.id }}>
-                {s.card.character}
-              </Link>
-            </h2>
-            <p className="hero-story">{s.story}</p>
-            <p className="hero-set">{s.set}</p>
-          </div>
-        ))}
-      </div>
-
-      <div className="hero-picker" role="group" aria-label="Six first cards">
-        {slides.map((s, i) => (
-          <button
-            key={s.id}
-            type="button"
-            className={`hero-pick${i === at ? ' on' : ''}`}
-            aria-pressed={i === at}
-            aria-label={`${s.card.character}, ${s.card.year}`}
-            onClick={() => {
-              setChosen(true)
-              if (i !== at) void show(i)
-            }}
-          >
-            <img
-              src={`${base}cards/thumbs/${s.card.image.replace(/\.jpg$/, '.webp')}`}
-              alt=""
-              width={48}
-              height={67}
-              loading="lazy"
-              decoding="async"
-            />
-          </button>
-        ))}
-      </div>
-
-      {/* Shortcuts under the story, as octagon.cards sets its own under its
-          search (Joe, 13 Dec): a row of flat boxes, icon, label, arrow. */}
-      <nav className="hero-links" aria-label="Shortcuts">
-        <Link to="/method/" className="hero-link">
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M3 2.5h7.5L13 5v8.5H3z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" /><path d="M5.5 7h5M5.5 9.5h5M5.5 12h3" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" /></svg>
-          <span>Definition</span>
-          <span className="hero-link-arrow" aria-hidden="true">→</span>
-        </Link>
-        <Link to="/new/" className="hero-link">
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M8 2v3M8 11v3M2 8h3M11 8h3M3.8 3.8l2 2M10.2 10.2l2 2M3.8 12.2l2-2M10.2 5.8l2-2" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" /></svg>
-          <span>What&rsquo;s new</span>
-          <span className="hero-link-arrow" aria-hidden="true">→</span>
-        </Link>
-        {onRandom && (
-          <button type="button" className="hero-link" onClick={onRandom}>
-            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><rect x="2.5" y="2.5" width="11" height="11" rx="2.2" fill="none" stroke="currentColor" strokeWidth="1.3" /><circle cx="5.6" cy="5.6" r="1" fill="currentColor" /><circle cx="10.4" cy="10.4" r="1" fill="currentColor" /><circle cx="8" cy="8" r="1" fill="currentColor" /></svg>
-            <span>Random card</span>
-            <span className="hero-link-arrow" aria-hidden="true">→</span>
-          </button>
-        )}
-        {SUBMISSIONS_OPEN && (
-          <Link to="/contribute/" search={{ kind: 'correction' }} className="hero-link">
-            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M10.5 2.8l2.7 2.7-7.4 7.4H3.1v-2.7z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" /></svg>
-            <span>Send correction</span>
+      {/* Laid out after octagon.cards (Joe, 13 Dec): on the left the name
+          again, large, the line on what the site is, a search box and the
+          shortcuts; on the right one panel holding the card, its story and
+          the six to pick from. Shorter than the old stack by half. */}
+      <div className="hero-intro">
+        <p className="hero-brand" aria-hidden="true">
+          <LogoMark className="hero-brand-mark" />
+          <span className="hero-brand-word">Fictional Rookie Cards</span>
+        </p>
+        <h1 id="hero-title" className="hero-title">
+          The first card ever printed, for every character.
+        </h1>
+        <div className="hero-search">
+          <SiteSearch id="site-search-hero" placeholder="Search characters, franchises, sets" shortcut={false} />
+        </div>
+        <nav className="hero-links" aria-label="Shortcuts">
+          <Link to="/method/" className="hero-link">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M3 2.5h7.5L13 5v8.5H3z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" /><path d="M5.5 7h5M5.5 9.5h5M5.5 12h3" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" /></svg>
+            <span>Definition</span>
             <span className="hero-link-arrow" aria-hidden="true">→</span>
           </Link>
-        )}
-      </nav>
+          <Link to="/new/" className="hero-link">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M8 2v3M8 11v3M2 8h3M11 8h3M3.8 3.8l2 2M10.2 10.2l2 2M3.8 12.2l2-2M10.2 5.8l2-2" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" /></svg>
+            <span>What&rsquo;s New</span>
+            <span className="hero-link-arrow" aria-hidden="true">→</span>
+          </Link>
+          {onRandom && (
+            <button type="button" className="hero-link" onClick={onRandom}>
+              <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><rect x="2.5" y="2.5" width="11" height="11" rx="2.2" fill="none" stroke="currentColor" strokeWidth="1.3" /><circle cx="5.6" cy="5.6" r="1" fill="currentColor" /><circle cx="10.4" cy="10.4" r="1" fill="currentColor" /><circle cx="8" cy="8" r="1" fill="currentColor" /></svg>
+              <span>Random Card</span>
+              <span className="hero-link-arrow" aria-hidden="true">→</span>
+            </button>
+          )}
+          {SUBMISSIONS_OPEN && (
+            <Link to="/contribute/" search={{ kind: 'correction' }} className="hero-link">
+              <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M10.5 2.8l2.7 2.7-7.4 7.4H3.1v-2.7z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" /></svg>
+              <span>Suggest Changes</span>
+              <span className="hero-link-arrow" aria-hidden="true">→</span>
+            </Link>
+          )}
+        </nav>
+      </div>
+
+      <div className="hero-feature">
+        <Link
+          to="/cards/$cardId/"
+          params={{ cardId: card.id }}
+          className="hero-card"
+          aria-label={`${card.character}'s first card, ${card.year}`}
+          tabIndex={-1}
+        >
+          {slides.map((s, i) => (
+            <img
+              key={s.id}
+              ref={(el) => {
+                imgs.current[i] = el
+              }}
+              className={i === at ? 'is-on' : undefined}
+              src={wanted.has(i) ? `${base}cards/${s.card.image}` : undefined}
+              data-src={`${base}cards/${s.card.image}`}
+              onError={retryImage}
+              alt=""
+              width={800}
+              height={1120}
+              /* The first is the largest thing on the front page, so it is
+                 fetched first. The rest wait their turn behind it. */
+              fetchPriority={i === 0 ? 'high' : 'low'}
+              loading={i === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+            />
+          ))}
+        </Link>
+
+        <div className="hero-feature-text">
+          <div className="hero-stage">
+            {slides.map((s, i) => (
+              <div
+                key={s.id}
+                className={`hero-specimen${i === at ? ' is-on' : ''}`}
+                aria-hidden={i === at ? undefined : true}
+                inert={i === at ? undefined : true}
+              >
+                <p className="hero-year" aria-hidden="true">
+                  <span className="tabular">{s.card.year}</span>
+                </p>
+                <h2 className="hero-name">
+                  <Link to="/cards/$cardId/" params={{ cardId: s.card.id }}>
+                    {s.card.character}
+                  </Link>
+                </h2>
+                <p className="hero-story">{s.story}</p>
+                <p className="hero-set">{s.set}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hero-picker" role="group" aria-label="Six first cards">
+            {slides.map((s, i) => (
+              <button
+                key={s.id}
+                type="button"
+                className={`hero-pick${i === at ? ' on' : ''}`}
+                aria-pressed={i === at}
+                aria-label={`${s.card.character}, ${s.card.year}`}
+                onClick={() => {
+                  setChosen(true)
+                  if (i !== at) void show(i)
+                }}
+              >
+                <img
+                  src={`${base}cards/thumbs/${s.card.image.replace(/\.jpg$/, '.webp')}`}
+                  alt=""
+                  width={48}
+                  height={67}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
     </section>
   )
 }

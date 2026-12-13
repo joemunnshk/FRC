@@ -272,13 +272,38 @@ export function getSetKey(setInfo: string): string {
  * consecutive no matter how many franchises it spans; universe and franchise
  * then order the cards within it.
  */
+/** The franchise firsts, filled in by cards.ts once it has worked them out
+    (they are computed there, from every card, and this file sits below it). */
+let franchiseFirstIds: ReadonlySet<string> = new Set()
+export function setFranchiseFirstIds(ids: ReadonlySet<string>): void {
+  franchiseFirstIds = ids
+}
+
 export function compareChronologically(a: Card, b: Card, newestFirst = false): number {
   const byYear = newestFirst ? b.year - a.year : a.year - b.year
   if (byYear !== 0) return byYear
 
+  /* Inside a year, the day of release where both are known, then the usual
+     collecting order (Joe, 13 Dec): a franchise's first card ahead of the
+     rest of that franchise, so Fred Flintstone leads Barney and Betty, and
+     then the lower card number. */
+  if (a.released && b.released && a.released !== b.released) {
+    return newestFirst ? b.released.localeCompare(a.released) : a.released.localeCompare(b.released)
+  }
+  if (getUniverse(a.franchise) === getUniverse(b.franchise)) {
+    const firstA = franchiseFirstIds.has(a.id) ? 0 : 1
+    const firstB = franchiseFirstIds.has(b.id) ? 0 : 1
+    if (firstA !== firstB) return firstA - firstB
+  }
+
   const setA = getSetKey(a.setInfo)
   const setB = getSetKey(b.setInfo)
   if (setA !== setB) return setA.localeCompare(setB)
+
+  // One set: its own numbering decides, whatever the franchises.
+  const numA = cardNumberForOrder(a.setInfo)
+  const numB = cardNumberForOrder(b.setInfo)
+  if (numA !== numB) return numA - numB
 
   const universeA = getUniverse(a.franchise)
   const universeB = getUniverse(b.franchise)
@@ -288,6 +313,13 @@ export function compareChronologically(a: Card, b: Card, newestFirst = false): n
   if (a.franchise !== b.franchise) return a.franchise.localeCompare(b.franchise)
 
   return a.character.localeCompare(b.character)
+}
+
+/** The printed card number, for ordering only: "#012" is 12, and a card with
+    no number sorts after the numbered ones of its set. */
+function cardNumberForOrder(setInfo: string): number {
+  const m = setInfo.replace(/\bComic\s*#\s*\d+/gi, '').match(/#\s*(?:[A-Z]{1,4}\d*-)?0*(\d{1,4})\b/)
+  return m ? Number(m[1]) : 99999
 }
 
 /**

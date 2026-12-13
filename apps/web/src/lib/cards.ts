@@ -5,7 +5,7 @@ import { getUniverse } from './universes'
 export * from './cardBasics'
 import type { Card, Category, DexEntry, Tab, View } from './cardBasics'
 import { TAB_IDS } from './cardBasics'
-import { dexArt } from './cardBasics'
+import { dexArt, setFranchiseFirstIds } from './cardBasics'
 
 export const cards = raw as Card[]
 
@@ -216,6 +216,7 @@ function universeFirstsWithout(hide: Hidden): Card[] {
 }
 
 const UNIVERSE_FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
+setFranchiseFirstIds(UNIVERSE_FIRST_IDS)
 
 /** The cards a tab shows. Only `universe` is computed rather than tagged. */
 export function cardsInTab(tab: Tab, hide: Hidden = {}): Card[] {
