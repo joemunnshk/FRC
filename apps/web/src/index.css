@@ -10169,3 +10169,6 @@ html, body { overscroll-behavior-y: none; }
     .toolbar .controls .pill-select.w-universe { width: 15rem !important; }
   }
 }
+
+/* The bar between the dropdowns and the switches is white (Joe, 13 Dec). */
+.toolbar .ticks { border-left-color: #e8e9ec; }
