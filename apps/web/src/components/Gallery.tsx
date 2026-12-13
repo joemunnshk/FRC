@@ -1,11 +1,10 @@
-import RULES from '../data/method-rules.json'
 import {
   Link,
   useNavigate,
   useRouterState,
   useSearch,
 } from '@tanstack/react-router'
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import {
   cards,
@@ -216,98 +215,11 @@ function EggStage({ egg }: { egg: Egg | null }) {
 }
 
 /** A tickbox with an (i) that explains it, in the definition page's words. */
-function TickRow({
-  id,
-  label,
-  open,
-  onToggle,
-  children,
-}: {
-  id: string
-  label: string
-  open: boolean
-  onToggle: (id: string | null) => void
-  children: React.ReactNode
-}) {
-  const help = RULES.filters.find((f) => f.id === id)!
-  /* Shown while the pointer is over the (i) or the text, and kept open by a
-     click until the next click elsewhere (Joe, 13 Dec). The text is placed
-     against the window, not the row: the switch strip folds away by
-     clipping its overflow, and a box hanging below it was clipped with it,
-     so pressing the (i) appeared to do nothing. */
-  const [hover, setHover] = useState(false)
-  const leaveTimer = useRef<number | undefined>(undefined)
-  const btnRef = useRef<HTMLButtonElement>(null)
-  const [pos, setPos] = useState<{ top: number; left: number } | null>(null)
-  const shown = open || hover
-  useLayoutEffect(() => {
-    if (!shown) return
-    const place = () => {
-      const b = btnRef.current?.getBoundingClientRect()
-      if (!b) return
-      const width = Math.min(304, window.innerWidth - 16)
-      const left = Math.max(8, Math.min(b.left + b.width / 2 - width / 2, window.innerWidth - width - 8))
-      setPos({ top: b.bottom + 8, left })
-    }
-    place()
-    window.addEventListener('scroll', place, { passive: true })
-    window.addEventListener('resize', place)
-    return () => {
-      window.removeEventListener('scroll', place)
-      window.removeEventListener('resize', place)
-    }
-  }, [shown])
-  const enter = () => {
-    window.clearTimeout(leaveTimer.current)
-    if (window.matchMedia('(hover: hover)').matches) setHover(true)
-  }
-  const leave = () => {
-    window.clearTimeout(leaveTimer.current)
-    leaveTimer.current = window.setTimeout(() => setHover(false), 120)
-  }
-  return (
-    <div className={`tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`}>
-      {children}
-      <button
-        ref={btnRef}
-        type="button"
-        className={`tick-info${open ? ' is-pinned' : ''}`}
-        aria-label={`About “${label}”`}
-        aria-expanded={shown}
-        aria-controls={`tick-tip-${id}`}
-        onPointerEnter={enter}
-        onPointerLeave={leave}
-        onFocus={enter}
-        onBlur={leave}
-        onClick={() => {
-          setHover(false)
-          onToggle(open ? null : id)
-        }}
-      >
-        <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
-          <circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" strokeWidth="1.3" />
-          <path d="M8 7.2v4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-          <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
-        </svg>
-      </button>
-      <div
-        id={`tick-tip-${id}`}
-        role="tooltip"
-        className="tick-tip"
-        hidden={!shown || !pos}
-        style={pos ? { position: 'fixed', top: pos.top, left: pos.left, right: 'auto' } : undefined}
-        onPointerEnter={enter}
-        onPointerLeave={leave}
-      >
-        {help.body}
-        {help.link && (
-          <Link to="/contribute/" className="tick-tip-link">
-            {help.link}
-          </Link>
-        )}
-      </div>
-    </div>
-  )
+/* Each switch says what it shows in its own word. The (i) beside each one,
+   with a sentence on what it swaps, was taken out (Joe, 13 Dec): the rules
+   page explains them for anyone who wants it. */
+function TickRow(props: { id: string; children: React.ReactNode }) {
+  return <div className={`tick-row${props.id === 'tcg' ? ' tick-row-apart' : ''}`}>{props.children}</div>
 }
 
 /* A ?card= link is going to need the prose chunk, and asking for it from
@@ -480,24 +392,6 @@ export function HomePage() {
     }
   }, [showTicks])
 
-  /* The explanation opened by the (i) beside a tickbox. It holds a link, so
-     it opens on a press and stays until the next one. */
-  const [tickTip, setTickTip] = useState<string | null>(null)
-  useEffect(() => {
-    if (!tickTip) return
-    const away = (e: PointerEvent) => {
-      if (!(e.target as Element).closest?.('.tick-info, .tick-tip')) setTickTip(null)
-    }
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setTickTip(null)
-    }
-    document.addEventListener('pointerdown', away)
-    document.addEventListener('keydown', onKey)
-    return () => {
-      document.removeEventListener('pointerdown', away)
-      document.removeEventListener('keydown', onKey)
-    }
-  }, [tickTip])
 
   /* A search typed while scrolled far down shortens the list under you and
      leaves its results above the screen. Bring the top of the list up under
@@ -876,8 +770,6 @@ export function HomePage() {
   const filtered = useMemo(() => {
     const result = inTab.filter(matches)
 
-    /* Franchise revenue ranks franchises against each other, so inside one
-       franchise it orders nothing (Joe, 13 Dec): it gives way to oldest. */
     const by = shownSort(sort, universe)
 
     return result.sort((a, b) => {
@@ -1321,11 +1213,7 @@ export function HomePage() {
             <span className="pill-label">Sort</span>
             <select value={shownSort(sort, universe)} onChange={(e) => update({ sort: e.target.value as SortKey })}>
               {isPokemon && <option value="dex">Pokédex order</option>}
-              {universe === 'All' ? (
-                <option value="revenue">Franchise revenue</option>
-              ) : (
-                <option value="iconic">Most iconic</option>
-              )}
+              {universe !== 'All' && <option value="iconic">Most iconic</option>}
               <option value="oldest">Oldest first</option>
               <option value="newest">Newest first</option>
               <option value="name">Name (A–Z)</option>
@@ -1358,11 +1246,11 @@ export function HomePage() {
             </svg>
           </button>
           <div id="tick-options" className={`ticks${showTicks ? ' is-open' : ''}`} role="group" aria-labelledby="ticks-label">
-            <span id="ticks-label" className="ticks-label">Include</span>
+            <span id="ticks-label" className="ticks-label">Show</span>
             {/* Stickers are graded and count as firsts here, but some
                 collectors want cardboard only. */}
             {hasStickers && (
-              <TickRow id="stickers" label="Stickers" open={tickTip === 'stickers'} onToggle={setTickTip}>
+              <TickRow id="stickers">
                 <label className="control tick">
                   <input
                     type="checkbox"
@@ -1375,7 +1263,7 @@ export function HomePage() {
               </TickRow>
             )}
             {hasOddballs && (
-              <TickRow id="oddballs" label="Oddballs" open={tickTip === 'oddballs'} onToggle={setTickTip}>
+              <TickRow id="oddballs">
                 <label className="control tick">
                   <input
                     type="checkbox"
@@ -1388,7 +1276,7 @@ export function HomePage() {
               </TickRow>
             )}
             {hasCameos && (
-              <TickRow id="cameos" label="Cameos" open={tickTip === 'cameos'} onToggle={setTickTip}>
+              <TickRow id="cameos">
                 <label className="control tick">
                   <input
                     type="checkbox"
@@ -1400,7 +1288,7 @@ export function HomePage() {
                 </label>
               </TickRow>
             )}
-            <TickRow id="pictures" label="Cards without pictures" open={tickTip === 'pictures'} onToggle={setTickTip}>
+            <TickRow id="pictures">
               <label className="control tick">
                 <input
                   type="checkbox"
@@ -1408,13 +1296,13 @@ export function HomePage() {
                   checked={!picturesOnly}
                   onChange={(e) => update({ nopics: e.target.checked ? true : undefined })}
                 />
-                <span>Cards without pictures</span>
+                <span>No picture</span>
               </label>
             </TickRow>
             {/* Not an include: it swaps each Pokémon's card for its first
                 game card, so it sits apart at the end of the row. */}
             {isPokemon && (
-              <TickRow id="tcg" label="Pokémon TCG only" open={tickTip === 'tcg'} onToggle={setTickTip}>
+              <TickRow id="tcg">
                 <label className="control tick tick-apart">
                   <input
                     type="checkbox"
@@ -1706,9 +1594,7 @@ export function HomePage() {
                       belongs on the card's own page. */}
                   {tab !== 'universe' && (
                     <span className="tile-year tabular">
-                      {sort === 'revenue' && universe === 'All' && card.revenueBillions !== null
-                        ? `$${card.revenueBillions}B`
-                        : card.year}
+                      {card.year}
                     </span>
                   )}
                 </div>
@@ -1755,10 +1641,11 @@ const FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
  * first card, then how many copies collectors have sent to PSA, then what
  * the card sells for. Release order settles anything left.
  */
-/** Revenue only means something across franchises and "Most iconic" only
-    inside one, so each falls back to oldest first where it does not apply. */
+/** "Most iconic" only means something inside one franchise, so it falls
+    back to oldest first across them. Franchise revenue was taken out as a
+    sort (Joe, 13 Dec); old links that ask for it get oldest first. */
 function shownSort(sort: SortKey, universe: string): SortKey {
-  if (sort === 'revenue' && universe !== 'All') return 'oldest'
+  if (sort === 'revenue') return 'oldest'
   if (sort === 'iconic' && universe === 'All') return 'oldest'
   return sort
 }

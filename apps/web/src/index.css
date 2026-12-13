@@ -9214,3 +9214,83 @@ body {
 @media (min-width: 641px) and (max-width: 1000px) {
   .toolbar .ticks { border-left: 0; margin-left: 0; padding-left: 0; }
 }
+
+/* ===== Phone filters, in the toolbar's octagon style (Joe, 13 Dec 2026) =====
+   The same choices as the wide bar: condensed capitals for the lists with a
+   yellow bar under the one you are on, Geist for the controls, square 4px
+   corners, and switches as buttons that light yellow when on, two to a row.
+   Sized for a thumb: 40px rather than the wide bar's 30px. */
+@media (max-width: 640px) {
+  .toolbar { --tb-sans: 'Geist', var(--sans); --tb-mono: 'Geist Mono', var(--mono); }
+  .toolbar .tabs .tab {
+    font: 700 1.05rem/1 'Barlow Condensed', var(--sans); text-transform: uppercase; letter-spacing: 0.01em; white-space: nowrap;
+    color: #5a5e67;
+  }
+  .toolbar .tabs .tab.active { color: #e8e9ec; }
+  .toolbar .tabs .tab .tab-uni { color: var(--accent); }
+  .toolbar .tab-caption { font-family: var(--tb-sans); color: #8d929c; }
+
+  .toolbar .controls:not(.is-collapsed) .pill-select {
+    flex: 1 1 calc(50% - 0.25rem); min-width: 0; width: auto; box-sizing: border-box;
+    height: 40px; min-height: 40px; margin: 0 0 0.5rem; padding: 0 0 0 0.7rem;
+    border: 1px solid #262a31; border-radius: 4px; background: #16191e; box-shadow: none;
+    font-family: var(--tb-sans);
+  }
+  .toolbar:has(.controls:not(.is-collapsed)) { column-gap: 0.5rem; }
+  .toolbar .controls:not(.is-collapsed) .pill-select .pill-label {
+    font: 500 0.8125rem var(--tb-sans); color: #e8e9ec; text-transform: none; letter-spacing: 0;
+  }
+  .toolbar .controls:not(.is-collapsed) .pill-select select {
+    font: 400 0.8125rem var(--tb-sans); color: #8d929c; min-width: 0; text-overflow: ellipsis;
+  }
+  .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) {
+    background: rgba(247, 183, 13, 0.12); border-color: rgba(247, 183, 13, 0.55);
+  }
+  .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) .pill-label,
+  .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) select { color: var(--accent); }
+
+  /* The switches: a "Show" caption and a two-column grid of buttons. */
+  .toolbar .controls:not(.is-collapsed) .ticks-wrap { flex: 1 1 100%; }
+  .toolbar .ticks {
+    display: grid !important; grid-template-columns: 1fr 1fr; gap: 0.5rem;
+    padding: 0.35rem 0 0.25rem; border: 0; border-radius: 0; background: none; box-shadow: none;
+  }
+  .toolbar .ticks .ticks-label {
+    grid-column: 1 / -1; margin: 0; font: 600 0.8125rem/1 'Barlow Condensed', var(--sans);
+    letter-spacing: 0.08em; text-transform: uppercase; color: #6f7480;
+  }
+  .toolbar .ticks .tick-row {
+    min-width: 0; height: 40px; box-sizing: border-box; border: 1px solid #262a31; border-radius: 4px;
+    background: #16191e; color: #e8e9ec; padding: 0;
+  }
+  .toolbar .ticks .tick-row-apart { grid-column: 1 / -1; }
+  .toolbar .ticks .tick-row .tick {
+    display: flex; align-items: center; gap: 0.45rem; width: 100%; height: 100%; padding: 0 0.7rem;
+    box-sizing: border-box; cursor: pointer; min-height: 0;
+  }
+  .toolbar .ticks .tick-row .tick input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+  .toolbar .ticks .tick-row .tick span {
+    font: 500 0.8125rem/1.15 var(--tb-sans); color: inherit; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .toolbar .ticks .tick-row:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .toolbar .ticks .tick-row:has(input:checked) {
+    background: rgba(247, 183, 13, 0.12); border-color: rgba(247, 183, 13, 0.55); color: var(--accent);
+  }
+  .toolbar .ticks .tick-row:has(input:checked) .tick::before {
+    content: ''; flex: none; width: 9px; height: 5px; margin-top: -3px;
+    border: solid currentColor; border-width: 0 0 1.8px 1.8px; transform: rotate(-45deg);
+  }
+}
+@media (max-width: 640px) {
+  .toolbar .tab-caption { margin-bottom: 0.65rem; }
+  .toolbar .controls:not(.is-collapsed) .ticks-wrap { margin-top: -0.35rem; }
+}
+@media (max-width: 640px) {
+  .toolbar .controls:not(.is-collapsed) .pill-select.w-sort,
+  .toolbar .controls:not(.is-collapsed) .pill-select.w-dex,
+  .toolbar .controls:not(.is-collapsed) .pill-select.w-universe { order: 3; flex: 1 1 calc(50% - 0.25rem) !important; }
+}
+@media (min-width: 641px) {
+  .toolbar .ticks .tick-row { padding: 0; }
+  .toolbar .ticks .tick-row .tick { padding: 0 0.65rem; }
+}
