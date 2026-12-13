@@ -9083,3 +9083,35 @@ body {
     text-align: center;
   }
 }
+
+/* Mid widths (tablet, narrow window): the four list tabs stay on one line.
+   Below 1100px the per-tab info icons go, below 900px the long tab name
+   gives way to its short one (Trading Card Games becomes TCGs), and the
+   tab strip never wraps onto a second line. */
+@media (min-width: 641px) and (max-width: 1100px) {
+  .tabs-row {
+    flex-wrap: nowrap;
+  }
+  .tabs-row .tabs {
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+  .toolbar .tab {
+    white-space: nowrap;
+  }
+  .toolbar .tabs .tab-info-hit {
+    display: none;
+  }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  .toolbar .tabs .tab-label-full {
+    display: none;
+  }
+  .toolbar .tabs .tab-label-short {
+    display: inline;
+  }
+  .toolbar .tab {
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+  }
+}

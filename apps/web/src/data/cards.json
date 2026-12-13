@@ -43105,10 +43105,10 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "Konami's 57-card Symphony of the Night set came out in January 1999 in 10-card packs. Card #1, with its number on the back, is Alucard's key art. A telephone card set from March 1997 may show him earlier, but which card it is has not been pinned down.",
-    "noteKind": "open"
+    "note": "Konami's 57-card Symphony of the Night set came out in January 1999 in 10-card packs. Card #1, with its number on the back, is Alucard's key art, and his first standard card.",
+    "noteKind": "info"
   },
   {
     "id": "chris-redfield-1996-biohazard-telephone",
@@ -43819,7 +43819,8 @@
     ],
     "note": "Cuphead's first card is one of the six 'Cuphead Funnies' cards packed with the boxed Switch, PS4 and Xbox release in December 2022; each card is a one-panel comic starring Cuphead and Mugman. Which of the six is first is not settled, and the 2021 Cuphead dice game shows the brothers on player boards rather than cards.",
     "oddball": true,
-    "noteKind": "info"
+    "noteKind": "info",
+    "ordinaryInstead": "cuphead-2025-tomodachi-press-001"
   },
   {
     "id": "mugman-2022-studio-mdhr",
@@ -43838,7 +43839,8 @@
     ],
     "note": "Mugman shares his first card with his brother: the six 'Cuphead Funnies' comic cards packed with the December 2022 boxed release, which star both main characters. Which Funnies card shows him most clearly is still open.",
     "oddball": true,
-    "noteKind": "open"
+    "noteKind": "open",
+    "ordinaryInstead": "mugman-2025-tomodachi-press-001"
   },
   {
     "id": "freddy-fazbear-2016-just-toys",
@@ -46093,5 +46095,422 @@
     "note": "Korra stands beside Naga on this card. No earlier card of Naga is known: there was never a Legend of Korra card set, and the Avatar Magic: The Gathering set covers only the original series. It is not known whether one of the two lobby cards in the 2017 FYE Korra tin, or the 2021 Blu-ray art cards, shows her. The price is a share of a seller’s asking price for nine of these cards.",
     "oddball": true,
     "noteKind": "open"
+  },
+  {
+    "id": "leon-s-kennedy-1998-biohazard-2",
+    "franchise": "Resident Evil",
+    "character": "Leon S. Kennedy",
+    "year": 1998,
+    "setInfo": "Biohazard 2 promotional telephone card, Leon S. Kennedy and Claire Redfield in a ruined Raccoon City street, not for sale (Japan, 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": null,
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Leon debuted in Resident Evil 2 in January 1998, and his first cards were promotional telephone cards given away for the game. None of them has a known month, so which came first is not settled.",
+    "oddball": true,
+    "ordinaryInstead": "leon-s-kennedy-1998-bandai-carddass-109",
+    "noteKind": "open"
+  },
+  {
+    "id": "alucard-1997-konami-akumajo-unnumbered",
+    "franchise": "Castlevania",
+    "character": "Alucard",
+    "year": 1997,
+    "setInfo": "Konami Akumajo Dracula X: Gekka no Yasoukyoku telephone card set (CE043), Alucard card, unnumbered (Japan, 20 March 1997, framed set of four with Maria, Richter and Dracula)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "alucard-1997-konami-akumajo-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Konami's framed set of four Symphony of the Night telephone cards came out with the game on 20 March 1997, and the Alucard card shows him in full in his black cloak. Alucard first appeared in Akumajo Densetsu in 1989, but no card from that game has been found. A telephone card is an oddball, and no standard trading card of Alucard has been settled yet.",
+    "oddball": true,
+    "ordinaryInstead": "alucard-1999-konami-collection",
+    "noteKind": "info"
+  },
+  {
+    "id": "leon-s-kennedy-1998-bandai-carddass-109",
+    "franchise": "Resident Evil",
+    "character": "Leon S. Kennedy",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Masters All Capcom World '98 #109 'Leon S. Kennedy' (Japan, May 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "leon-s-kennedy-1998-bandai-carddass-109.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Leon's first standard card is #109 in Bandai's All Capcom World '98, a Carddass Masters set from May 1998 that gives Biohazard 2 cards #109 to #117, starting with Leon in his R.P.D. uniform. Carddass Masters is counted as a standard set on this site.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kazuya-mishima-1998-namco-official-001",
+    "franchise": "Tekken",
+    "character": "Kazuya Mishima",
+    "year": 1998,
+    "setInfo": "Namco Official Collection Card Vol. 1 #001 'Introduce' (Tekken), made by Epoch (Japan, mid-January 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "kazuya-mishima-1998-namco-official-001.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #001 of Namco's first Official Collection Card set introduces the original Tekken with Kazuya front and centre, fist raised, ahead of the rest of the cast. His own character card is #002. A Tokuma Shoten PlayStation magazine telephone card showing a crowd of Tekken fighters has no confirmed date and could be earlier.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jin-kazama-1998-namco-official-055",
+    "franchise": "Tekken",
+    "character": "Jin Kazama",
+    "year": 1998,
+    "setInfo": "Namco Official Collection Card Vol. 1 #055 'Introduce' (Tekken 3), made by Epoch (Japan, mid-January 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jin-kazama-1998-namco-official-055.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #055 opens the Tekken 3 section of Namco's first Official Collection Card set, and its picture is Jin crackling with lightning, with Eddy Gordo behind him. His own character card follows at #056. A Tokuma Shoten PlayStation magazine telephone card with a crowd of Tekken fighters has no confirmed date and could be earlier.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tracer-2022-upper-deck-v-4",
+    "franchise": "Overwatch",
+    "character": "Tracer",
+    "year": 2022,
+    "setInfo": "Upper Deck Blizzard 30th Anniversary, Blizzard Vault #V-4 '30 Years of Epic Entertainment', physical Blue or Silver Foil edition (USA, 23 March 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "tracer-2022-upper-deck-v-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Blizzard's 30th anniversary set was sold in digital packs, but its Blizzard Vault cards also came as physical Blue and Silver Foil cards. Vault #V-4 is a group picture of Blizzard heroes with Tracer at the left, goggles on and pistols drawn. The cards are printed 2021 but were released on 23 March 2022.",
+    "cameo": true,
+    "starringInstead": "tracer-2022-upper-deck-v-36",
+    "noteKind": "info"
+  },
+  {
+    "id": "tracer-2022-upper-deck-v-36",
+    "franchise": "Overwatch",
+    "character": "Tracer",
+    "year": 2022,
+    "setInfo": "Upper Deck Blizzard 30th Anniversary, Blizzard Vault #V-36 'Tracer and Widowmaker', physical Blue or Silver Foil edition (USA, 23 March 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "tracer-2022-upper-deck-v-36.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "A concept sketch of Tracer face to face with Widowmaker, the first card where Tracer is the subject. Vault #V-26 'Overwatch Heroes' also shows her in a crowd of heroes.",
+    "noteKind": "info"
+  },
+  {
+    "id": "winston-2022-upper-deck-v-50",
+    "franchise": "Overwatch",
+    "character": "Winston",
+    "year": 2022,
+    "setInfo": "Upper Deck Blizzard 30th Anniversary, Blizzard Vault #V-50 'Winston', physical Blue or Silver Foil edition (USA, 23 March 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "winston-2022-upper-deck-v-50.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A page of six expression sketches of Winston from Blizzard's 30th anniversary set, which also came as physical Blue and Silver Foil cards. His base card #12 in the same set was digital only. He is not one of the heroes that can be picked out in the group sketch on Vault #V-26.",
+    "noteKind": "info"
+  },
+  {
+    "id": "q-bert-1983-parker-brothers-unnumbered",
+    "franchise": "Q*bert",
+    "character": "Q*bert",
+    "year": 1983,
+    "setInfo": "Parker Brothers Q*bert Card Game (No. 0719), movement card showing Q*bert, unnumbered (USA, 1983)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "q-bert-1983-parker-brothers-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Parker Brothers' 1983 card game has Q*bert drawn on the cards themselves, flipping upside down between red direction arrows, with a 1983 D. Gottlieb copyright. It is a family card game, so it is an oddball, and no standard trading card of Q*bert has been found. Mark 1 sold Q*bert sticker sheets the same year.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "cuphead-2025-tomodachi-press-001",
+    "franchise": "Cuphead",
+    "character": "Cuphead",
+    "year": 2025,
+    "setInfo": "Tomodachi Press 'Cuphead: Out of the Cards' #001 'Cuphead' (Italy, 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cuphead-2025-tomodachi-press-001.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "'Out of the Cards' from the Italian publisher Tomodachi Press is the first Cuphead trading card set sold in booster packs, seven cards a pack. Card #001 shows Cuphead standing on a stack of casino chips. Preorders opened on 18 February 2025.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mugman-2025-tomodachi-press-001",
+    "franchise": "Cuphead",
+    "character": "Mugman",
+    "year": 2025,
+    "setInfo": "Tomodachi Press 'Cuphead: Out of the Cards' #001 'Cuphead' (Italy, 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "mugman-2025-tomodachi-press-001.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #001 of Tomodachi Press's 'Out of the Cards' is Cuphead's card, but a small Mugman tumbles across a poker chip at the bottom of the picture, which makes it his first standard card. Preorders opened on 18 February 2025.",
+    "cameo": true,
+    "starringInstead": "mugman-2025-tomodachi-press-002",
+    "noteKind": "info"
+  },
+  {
+    "id": "mugman-2025-tomodachi-press-002",
+    "franchise": "Cuphead",
+    "character": "Mugman",
+    "year": 2025,
+    "setInfo": "Tomodachi Press 'Cuphead: Out of the Cards' #002 'Mugman' (Italy, 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "mugman-2025-tomodachi-press-002.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Mugman's own card, standing on a stack of chips in front of a checkerboard.",
+    "noteKind": "info"
+  },
+  {
+    "id": "diddy-kong-1995-bandai-carddass-1",
+    "franchise": "Donkey Kong",
+    "character": "Diddy Kong",
+    "year": 1995,
+    "setInfo": "Bandai Carddass Super Donkey Kong part 1, No. 1 prism 'Totsugeki! Jungle Paradise!!' (Japan, 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "diddy-kong-1995-bandai-carddass-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card No. 1 of Bandai's first Super Donkey Kong Carddass set shows Diddy riding Rambi behind Donkey Kong. Nintendo Power's November 1994 Donkey Kong Country cards show only King K. Rool and his crew, with 'Wanted' posters on the backs. Amada also sold Super Donkey Kong cards in 1995, and which came first that year is not known.",
+    "oddball": true,
+    "ordinaryInstead": "diddy-kong-2008-enterplay-mario-17",
+    "noteKind": "open"
+  },
+  {
+    "id": "diddy-kong-2008-enterplay-mario-17",
+    "franchise": "Donkey Kong",
+    "character": "Diddy Kong",
+    "year": 2008,
+    "setInfo": "Enterplay Mario Kart Wii Trading Card Fun Pak #17 'Diddy Kong' (USA, 2008)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "diddy-kong-2008-enterplay-mario-17.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Diddy's driver card from Enterplay's Mario Kart Wii packs, released to go with the game in 2008. One retailer lists the packs in 2009.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cranky-kong-1995-bandai-carddass-5",
+    "franchise": "Donkey Kong",
+    "character": "Cranky Kong",
+    "year": 1995,
+    "setInfo": "Bandai Carddass Super Donkey Kong part 1, No. 5 prism 'Jiisan no oshaberi wa mou takusan!' (Japan, 1995)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cranky-kong-1995-bandai-carddass-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Prism card No. 5 of Bandai's first Super Donkey Kong Carddass set is titled 'Enough of the old man's chatter!' and shows Cranky waving his cane while Diddy and Donkey Kong look on. His solo card in the same set is No. 26. Card No. 3 has not been seen, and Amada also sold Super Donkey Kong cards in 1995.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "king-k-rool-1994-nintendo-power-unnumbered",
+    "franchise": "Donkey Kong",
+    "character": "King K. Rool",
+    "year": 1994,
+    "setInfo": "Nintendo Power Donkey Kong Country trading card, King K. Rool, unnumbered (USA, bound into Nintendo Power Vol. 66, November 1994)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "king-k-rool-1994-nintendo-power-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Nintendo Power bound a sheet of eight Donkey Kong Country cards into its November 1994 issue, and one shows King K. Rool in his crown and cape, with a 'Wanted' poster on the back. A magazine card is an oddball, and his standard card is still to be settled.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "creeper-2015-ucc-distributing-unnumbered",
+    "franchise": "Minecraft",
+    "character": "Creeper",
+    "year": 2015,
+    "setInfo": "UCC Distributing Minecraft Trading Card Sticker Pack, Creeper sticker, unnumbered (USA, July 2015)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "creeper-2015-ucc-distributing-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The same three-sticker packs as the site's Steve entry, out in July 2015, include a foil Creeper sticker.",
+    "sticker": true,
+    "cardInstead": "creeper-2015-mattel-minecraft-unnumbered",
+    "noteKind": "info"
+  },
+  {
+    "id": "creeper-2015-mattel-minecraft-unnumbered",
+    "franchise": "Minecraft",
+    "character": "Creeper",
+    "year": 2015,
+    "setInfo": "Mattel Minecraft Card Game? (DJY41), Creeper resource card, unnumbered (USA, 2015)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "creeper-2015-mattel-minecraft-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Mattel's Minecraft Card Game? has five Creeper cards among its 100, each showing the Creeper's green face. One retailer gives October 2015 for the release. It is a family card game, so it is an oddball.",
+    "oddball": true,
+    "ordinaryInstead": "creeper-2021-panini-minecraft-2",
+    "noteKind": "info"
+  },
+  {
+    "id": "creeper-2021-panini-minecraft-2",
+    "franchise": "Minecraft",
+    "character": "Creeper",
+    "year": 2021,
+    "setInfo": "Panini Minecraft Adventure Trading Cards #2 (Europe, 230 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "steve-2021-panini-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The panorama card the site already uses for Steve, with the Creeper standing in the lower half among the mobs. Some countries had the set in 2020.",
+    "noteKind": "info"
+  },
+  {
+    "id": "alex-2015-ucc-distributing-unnumbered",
+    "franchise": "Minecraft",
+    "character": "Alex",
+    "year": 2015,
+    "setInfo": "UCC Distributing Minecraft Trading Card Sticker Pack, Alex sticker, unnumbered (USA, July 2015)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "alex-2015-ucc-distributing-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The same three-sticker packs as the site's Steve entry, out in July 2015, include a sticker of Alex running.",
+    "sticker": true,
+    "cardInstead": "alex-2017-mattel-uno-unnumbered",
+    "noteKind": "info"
+  },
+  {
+    "id": "alex-2017-mattel-uno-unnumbered",
+    "franchise": "Minecraft",
+    "character": "Alex",
+    "year": 2017,
+    "setInfo": "Mattel UNO Minecraft, Wild card (USA, 112 cards, unnumbered)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "steve-2017-uno.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Alex holds a sword beside Steve on the UNO Minecraft Wild card, the same card as Steve's stand-in. UNO is a family card game, so it is an oddball.",
+    "oddball": true,
+    "ordinaryInstead": "alex-2021-panini-minecraft-2",
+    "noteKind": "info"
+  },
+  {
+    "id": "alex-2021-panini-minecraft-2",
+    "franchise": "Minecraft",
+    "character": "Alex",
+    "year": 2021,
+    "setInfo": "Panini Minecraft Adventure Trading Cards #2 (Europe, 230 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "steve-2021-panini-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The panorama card the site already uses for Steve, where Alex leaps with a sword beside him, a wolf and a pig. Some countries had the set in 2020.",
+    "noteKind": "info"
   }
 ]
