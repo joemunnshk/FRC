@@ -245,6 +245,21 @@ function swapHidden(list: Card[], hide: Hidden): Card[] {
 export const hasPicture = (card: Card): boolean => !card.virtual && !!card.image
 
 /**
+ * Whether a stand-in takes the place of an entry that would itself be shown
+ * with "No picture" off. If neither has a photograph, the character is out
+ * of the list either way, so ticking a hide box never adds a card: Jibanyan
+ * appeared only with "Hide oddballs" ticked, 753 against 754 (Joe, 13 Dec).
+ */
+function standsInForPictured(c: Card, depth = 0): boolean {
+  if (depth > 4) return false
+  return cards.some(
+    (o) =>
+      (o.cardInstead === c.id || o.ordinaryInstead === c.id || o.starringInstead === c.id) &&
+      (hasPicture(o) || standsInForPictured(o, depth + 1)),
+  )
+}
+
+/**
  * "Hide cards without pictures": a sticker or oddball with no photograph gives
  * way to the same character's next card of the other kind if that one has
  * been photographed,
@@ -253,7 +268,7 @@ export const hasPicture = (card: Card): boolean => !card.virtual && !!card.image
  */
 export function withPictures(list: Card[], hide: Hidden = {}): Card[] {
   return list.flatMap((c) => {
-    if (hasPicture(c) || (isStandIn(c) && !c.dex)) return [c]
+    if (hasPicture(c) || (isStandIn(c) && !c.dex && standsInForPictured(c))) return [c]
     /* An oddball with no photograph gives way the same way a sticker does.
        It used to just drop out, so Dorothy (1925 arcade card, no photo yet)
        was in the list only with "Hide oddballs" ticked (Joe, 12 Dec 2026). */
