@@ -38928,25 +38928,26 @@
     "noteKind": "info"
   },
   {
-    "id": "milhouse-van-houten-1991-panini-the-95",
+    "id": "milhouse-van-houten-1991-panini-the-68",
     "franchise": "The Simpsons",
     "character": "Milhouse Van Houten",
     "year": 1991,
-    "setInfo": "Panini The Simpsons sticker #095, Bart's old friends reject him, from 'Bart the Genius' (Europe, 1991, 204 stickers)",
+    "setInfo": "Panini The Simpsons sticker #068, Principal Skinner confronts Bart, Milhouse, Richard and Lewis, from 'Bart the Genius' (Europe, 1991, 204 stickers)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "milhouse-van-houten-1991-panini-the-95.jpg",
+    "image": "milhouse-van-houten-1991-panini-the-68.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Panini's 1991 stickers, sold in Germany, Spain, Italy and Portugal, show scenes from ‘Bart the Genius’, including Milhouse shooting marbles with Richard and Lewis as they turn Bart away. Sticker #095 is that scene; whether Milhouse is in frame, and whether #068, the schoolyard, also shows him, is not confirmed.",
+    "note": "Milhouse is one of four boys lined up against the school wall, so this is a cameo. He appears again on #095, as his friends turn Bart away; SkyBox's 1993 card #S18 is the first with him alone.",
     "sticker": true,
     "cameo": true,
     "cardInstead": "milhouse-van-houten-1993-skybox-the-s18",
-    "starringInstead": "milhouse-van-houten-1993-skybox-the-s18"
+    "starringInstead": "milhouse-van-houten-1993-skybox-the-s18",
+    "noteKind": "info"
   },
   {
     "id": "milhouse-van-houten-1993-skybox-the-s18",
@@ -38967,23 +38968,26 @@
     "note": "First card (not a sticker) and first where he is the subject. Also his main pick if the 1991 Panini sticker turns out not to show him."
   },
   {
-    "id": "edna-krabappel-1991-panini-the-78",
+    "id": "edna-krabappel-1991-panini-the-71",
     "franchise": "The Simpsons",
     "character": "Edna Krabappel",
     "year": 1991,
-    "setInfo": "Panini The Simpsons sticker #078, Bart switches test papers behind Mrs. Krabappel's back, from 'Bart the Genius' (Europe, 1991, 204 stickers)",
+    "setInfo": "Panini The Simpsons sticker #071, Mrs. Krabappel watches the class sit a test, from 'Bart the Genius' (Europe, 1991, 204 stickers)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "edna-krabappel-1991-panini-the-78.jpg",
+    "image": "edna-krabappel-1991-panini-the-71.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The Simpsons Archive's sticker guide names her on #078. Classroom stickers #070 and #071, from the same test scene, may also show her and would come first.",
+    "note": "Mrs. Krabappel is seen from behind, in her green jacket at the front of the class, so this is a cameo. She is named on #078 from the same scene; SkyBox's 1993 card #S12 is the first with her alone.",
     "sticker": true,
-    "cardInstead": "edna-krabappel-1993-skybox-the-s12"
+    "cardInstead": "edna-krabappel-1993-skybox-the-s12",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "edna-krabappel-1993-skybox-the-s12"
   },
   {
     "id": "edna-krabappel-1993-skybox-the-s12",
@@ -38998,7 +39002,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "cards-only",
+      "starring-only"
     ],
     "note": "First card that is not a sticker.",
     "noteKind": "info"
