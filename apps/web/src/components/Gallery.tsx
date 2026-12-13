@@ -68,6 +68,14 @@ const thumbSrc = (image: string) =>
  * for them (briefly, never more than a third of a second) so the new list
  * arrives with its pictures already in place.
  */
+/** How many characters each universe has on Rookies, for ordering Franchise Firsts. */
+const ROOKIES_PER_UNIVERSE = new Map<string, number>()
+for (const c of cards) {
+  if (!c.categories.includes('rookies')) continue
+  const u = getUniverse(c.franchise)
+  ROOKIES_PER_UNIVERSE.set(u, (ROOKIES_PER_UNIVERSE.get(u) ?? 0) + 1)
+}
+
 const WARM_TILES = 18
 const warmed = new Map<string, Promise<void>>()
 function warmList(path: string): Promise<void> {
@@ -579,7 +587,14 @@ export function HomePage() {
     const wide = window.matchMedia('(min-width: 1024px)').matches
     const all = cardsInTab(tab, hide)
     const list = picturesOnly ? withPictures(all, hide) : all
-    const pool = wide ? list : list.filter((c) => !c.virtual)
+    /* Pokémon are left out unless the reader is looking at them: with a
+       thousand of them, a roll would land on one most of the time (Joe,
+       13 Dec). */
+    const pokemonWanted = tab === 'pokemon' || requestedUniverse === 'Pokémon'
+    const pool = (wide ? list : list.filter((c) => !c.virtual)).filter(
+      (c) => pokemonWanted || (c.franchise !== 'Pokémon' && !c.categories.includes('pokemon')),
+    )
+    if (!pool.length) return
     let card = pool[Math.floor(Math.random() * pool.length)]
     if (openCardId && pool.length > 1) {
       while (card.id === openCardId) card = pool[Math.floor(Math.random() * pool.length)]
@@ -590,7 +605,7 @@ export function HomePage() {
       return
     }
     showCard(card.id)
-  }, [openCardId, navigate, tab, hide, picturesOnly, showCard])
+  }, [openCardId, navigate, tab, requestedUniverse, hide, picturesOnly, showCard])
 
   /* The overlay: a whole card entry, over the grid, without leaving it.
 
@@ -766,11 +781,15 @@ export function HomePage() {
       const name = getUniverse(card.franchise)
       counts.set(name, (counts.get(name) ?? 0) + 1)
     }
+    /* Biggest universes first, so Marvel and DC lead rather than hiding in
+       the A-Z. On Franchise Firsts every franchise has exactly one card, so
+       there the size is how many characters the franchise has on Rookies
+       (Joe, 13 Dec). */
+    const size = (name: string) => (tab === 'universe' ? (ROOKIES_PER_UNIVERSE.get(name) ?? 0) : counts.get(name)!)
     return [...counts.entries()].sort(
-      // Biggest universes first, so Marvel and DC lead rather than hiding in the A-Z.
-      ([aName, aCount], [bName, bCount]) => bCount - aCount || aName.localeCompare(bName),
+      ([aName], [bName]) => size(bName) - size(aName) || aName.localeCompare(bName),
     )
-  }, [inTab])
+  }, [inTab, tab])
 
   /**
    * A universe that is not on this tab's own list — a stale link, a value
@@ -1279,7 +1298,8 @@ export function HomePage() {
                 <option value="All">All ({inTab.length})</option>
                 {universes.map(([name, count]) => (
                   <option key={name} value={name}>
-                    {name} ({count})
+                    {/* Every franchise has one first, so a count there says nothing. */}
+                    {tab === 'universe' ? name : `${name} (${count})`}
                   </option>
                 ))}
               </select>

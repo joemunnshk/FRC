@@ -186,11 +186,14 @@ export function SiteSearch({
     setOpen(false)
     const query = q.trim().slice(0, 100)
     if (onList) {
-      // Bring the results up under the bar.
-      const grid = document.querySelector<HTMLElement>('.card-grid')
-      const pin = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--toolbar-h')) || 0
-      if (grid && grid.getBoundingClientRect().top > window.innerHeight * 0.6) {
-        window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - pin - 90 })
+      /* Bring the list up under the bar, with or without words typed: an
+         empty Enter is a reader asking to see the cards (Joe, 13 Dec). Only
+         ever down, never back up past where they already are. */
+      const bar = document.querySelector<HTMLElement>('.toolbar')
+      const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76
+      if (bar) {
+        const target = bar.getBoundingClientRect().top + window.scrollY - top
+        if (target > window.scrollY + 4) window.scrollTo({ top: target })
       }
       input.current?.blur()
       return

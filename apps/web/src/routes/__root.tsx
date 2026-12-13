@@ -250,7 +250,7 @@ function TopRandom() {
     const unhandled = window.dispatchEvent(new CustomEvent('frc-random', { cancelable: true }))
     if (!unhandled) return
     const { cards, hasPicture } = await import('../lib/cards')
-    const pool = cards.filter(hasPicture)
+    const pool = cards.filter((c) => hasPicture(c) && c.franchise !== 'Pokémon' && !c.categories.includes('pokemon'))
     const card = pool[Math.floor(Math.random() * pool.length)]
     navigate({ to: '/cards/$cardId/', params: { cardId: card.id } } as never)
   }

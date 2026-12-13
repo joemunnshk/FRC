@@ -318,6 +318,7 @@ const normalise = (text: string) =>
 interface Haystack {
   plain: string
   compact: string
+  nameWords: string[]
   words: string[]
 }
 
@@ -333,9 +334,31 @@ function haystack(card: Card): Haystack {
     parts.push(String(card.dex.no), String(card.dex.no).padStart(3, '0'), card.dex.region, ...card.dex.types)
   }
   const plain = normalise(parts.join(' '))
-  const built = { plain, compact: plain.replace(/ /g, ''), words: [...new Set(plain.split(' '))] }
+  /* Typos are forgiven only in names: a character's and a franchise's.
+     Against the whole set description, "iron" was a typo away from "wrong"
+     and "front", which put Porky Pig and Mario under it (Joe, 13 Dec). */
+  const named = normalise([card.character, card.franchise, getUniverse(card.franchise)].join(' '))
+  const built = {
+    plain,
+    compact: plain.replace(/ /g, ''),
+    words: [...new Set(plain.split(' '))],
+    nameWords: [...new Set(named.split(' '))],
+  }
   HAYSTACKS.set(card.id, built)
   return built
+}
+
+/* "spiderman" finds "Spider-Man": the query run together, matched against
+   the text with optional spaces between letters, but only from the start of
+   a word, so letters from the ends of neighbouring words never join up. */
+const RUN_TOGETHER = new Map<string, RegExp>()
+function runTogether(plain: string, compact: string): boolean {
+  let re = RUN_TOGETHER.get(compact)
+  if (!re) {
+    re = new RegExp('(?:^| )' + [...compact].map((ch) => ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join(' ?'))
+    RUN_TOGETHER.set(compact, re)
+  }
+  return re.test(plain)
 }
 
 /** Edit distance, with a swapped pair of letters counting as one edit. */
@@ -355,9 +378,11 @@ function distance(a: string, b: string, limit: number): number {
   return d[a.length][b.length]
 }
 
-function wordMatches(token: string, word: string): boolean {
+function wordMatches(token: string, word: string, fuzzy = true): boolean {
   if (word.startsWith(token)) return true
-  if (token.length < 4) return false
+  // A typo rarely changes the first letter, and allowing it lets almost any
+  // short word match: "iron" and "wrong".
+  if (!fuzzy || token.length < 4 || token[0] !== word[0]) return false
   const limit = token.length >= 8 ? 2 : 1
   // Against the whole word, and against its start, so a typo still matches
   // while the rest of the word has not been typed yet.
@@ -429,10 +454,14 @@ export function matchesSearch(card: Card, query: string): boolean {
     const n = String(Number(q))
     return h.words.some((w) => w === q || (/^[0-9]+$/.test(w) && String(Number(w)) === n))
   }
-  if (h.plain.includes(q)) return true
+  // Anywhere in a name ("chu" finds Pikachu); elsewhere only from the start
+  // of a word, so "iron" does not find "environment" in a set description.
+  if (normalise(card.character).includes(q) || ` ${h.plain}`.includes(` ${q}`)) return true
   const compact = q.replace(/ /g, '')
-  if (compact.length >= 2 && h.compact.includes(compact)) return true
-  return q.split(' ').every((token) => h.words.some((word) => wordMatches(token, word)))
+  if (compact.length >= 2 && runTogether(h.plain, compact)) return true
+  return q.split(' ').every(
+    (token) => h.words.some((word) => wordMatches(token, word, false)) || h.nameWords.some((word) => wordMatches(token, word)),
+  )
 }
 
 /**
@@ -460,9 +489,9 @@ export function searchTier(card: Card, query: string): number {
   const place = conceptFor(q)?.get(card.character)
   if (place !== undefined) return 2.5 + place / 1000
   const h = haystack(card)
-  if (/^[0-9]+$/.test(q) || h.plain.includes(q)) return 3
+  if (/^[0-9]+$/.test(q) || ` ${h.plain}`.includes(` ${q}`)) return 3
   const compact = q.replace(/ /g, '')
-  if (compact.length >= 2 && h.compact.includes(compact)) return 3
+  if (compact.length >= 2 && runTogether(h.plain, compact)) return 3
   if (q.split(' ').every((t) => h.words.some((w) => w.startsWith(t)))) return 3
   return 4
 }
