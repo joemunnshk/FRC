@@ -92,6 +92,7 @@ function RootLayout() {
           (Joe, 12 Dec 2026, layout 4C.) */}
       <Mesh />
       <header className="topbar">
+        <Mesh className="mesh mesh-header" scroll={false} />
         <div className="topbar-inner">
           <Link to="/" className="topbar-logo" aria-label="Fictional Rookie Cards, home">
             <LogoMark className="topbar-mark" />

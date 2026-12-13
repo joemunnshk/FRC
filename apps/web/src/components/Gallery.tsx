@@ -271,14 +271,19 @@ function TickRow({
   open,
   onToggle,
   children,
+  body,
+  rowClass,
 }: {
   id: string
   label: string
   open: boolean
   onToggle: (id: string | null) => void
   children: React.ReactNode
+  /** Text in place of the method page's filter rule, as on Collections. */
+  body?: React.ReactNode
+  rowClass?: string
 }) {
-  const help = RULES.filters.find((f) => f.id === id)!
+  const help = RULES.filters.find((f) => f.id === id) ?? { body: '', link: undefined as string | undefined }
   /* Shown while the pointer is over the (i) or the text, and kept open by a
      click until the next click elsewhere (Joe, 13 Dec). The text is placed
      against the window, not the row: the switch strip folds away by
@@ -315,7 +320,7 @@ function TickRow({
     leaveTimer.current = window.setTimeout(() => setHover(false), 120)
   }
   return (
-    <div className={`tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`}>
+    <div className={rowClass ?? `tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`}>
       {children}
       <button
         ref={btnRef}
@@ -348,8 +353,8 @@ function TickRow({
         onPointerEnter={enter}
         onPointerLeave={leave}
       >
-        {help.body}
-        {help.link && (
+        {body ?? help.body}
+        {!body && help.link && (
           <Link to="/contribute/" className="tick-tip-link">
             {help.link}
           </Link>
@@ -780,6 +785,29 @@ export function HomePage() {
     const ro = new ResizeObserver(set)
     ro.observe(row)
     return () => ro.disconnect()
+  }, [])
+
+  /* A click anywhere in a dropdown's pill, its label included, opens the
+     list, not only a click on the value (Joe, 13 Dec). */
+  useEffect(() => {
+    const bar = toolbarRef.current
+    if (!bar) return
+    const onClick = (e: MouseEvent) => {
+      const t = e.target as Element
+      if (t.closest('select')) return
+      const pill = t.closest('.pill-select')
+      const sel = pill?.querySelector('select')
+      if (!sel) return
+      e.preventDefault()
+      sel.focus()
+      try {
+        sel.showPicker?.()
+      } catch {
+        /* Older browsers: the focus above is the fallback. */
+      }
+    }
+    bar.addEventListener('click', onClick)
+    return () => bar.removeEventListener('click', onClick)
   }, [])
 
   const sentinelRef = useRef<HTMLDivElement | null>(null)
@@ -1373,17 +1401,27 @@ export function HomePage() {
             </span>
           </label>
 
-          {/* Collections: the four lists, from the pinned bar (Joe, 13 Dec). */}
-          <label className="control pill-select w-collections">
-            <span className="pill-label">Collections</span>
-            <select value={tab} onChange={(e) => switchTab(e.target.value as Tab)}>
-              {TABS.map((c) => (
-                <option key={c} value={c}>
-                  {TAB_LABELS[c]} ({tabCounts[c]})
-                </option>
-              ))}
-            </select>
-          </label>
+          {/* Collections: the four lists, from the pinned bar, with an (i)
+              that says what the chosen list is (Joe, 13 Dec). */}
+          <TickRow
+            id="collections"
+            label="Collections"
+            body={TAB_BLURBS[tab]}
+            rowClass="collections-row"
+            open={tickTip === 'collections'}
+            onToggle={setTickTip}
+          >
+            <label className="control pill-select w-collections">
+              <span className="pill-label">Collections</span>
+              <select value={tab} onChange={(e) => switchTab(e.target.value as Tab)}>
+                {TABS.map((c) => (
+                  <option key={c} value={c}>
+                    {TAB_LABELS[c]} ({tabCounts[c]})
+                  </option>
+                ))}
+              </select>
+            </label>
+          </TickRow>
 
           {/* The control filters by universe — Disney, Marvel — not by the
               franchise field, so the label says universe. */}

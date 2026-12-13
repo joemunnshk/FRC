@@ -54,7 +54,15 @@ const BASE = 0.075
 /* Rows alternate, so the pattern repeats every two rows. */
 const PERIOD = CELL_H * 2
 
-export function Mesh({ className = 'mesh' }: { className?: string }) {
+/* Where the glow stays off, so text over the mesh stays easy to read: the
+   hero's search box and its four shortcut buttons (Joe, 13 Dec). */
+const QUIET = '.hero-search, .hero-links a, .hero-links button'
+
+/**
+ * `scroll`: the pattern moves with the page (the layer behind the site).
+ * Off for the copy in the header strip, which stays put like the header.
+ */
+export function Mesh({ className = 'mesh', scroll = true }: { className?: string; scroll?: boolean }) {
   const ref = useRef<HTMLCanvasElement>(null)
 
   useEffect(() => {
@@ -111,7 +119,7 @@ export function Mesh({ className = 'mesh' }: { className?: string }) {
     function paint() {
       ctx!.setTransform(1, 0, 0, 1, 0, 0)
       ctx!.clearRect(0, 0, canvas!.width, canvas!.height)
-      const shift = -(window.scrollY % PERIOD)
+      const shift = scroll ? -(window.scrollY % PERIOD) : 0
       ctx!.drawImage(base, 0, Math.round(shift * dpr))
       if (glow < 0.01) return
       ctx!.setTransform(dpr, 0, 0, dpr, 0, 0)
@@ -140,19 +148,26 @@ export function Mesh({ className = 'mesh' }: { className?: string }) {
 
     function onMove(ev: PointerEvent) {
       if (ev.pointerType !== 'mouse') return
-      if (glow < 0.01) {
-        at.x = ev.clientX
-        at.y = ev.clientY
+      const r = canvas!.getBoundingClientRect()
+      const x = ev.clientX - r.left
+      const y = ev.clientY - r.top
+      const inside = x >= 0 && y >= 0 && x <= r.width && y <= r.height
+      const quiet = (ev.target as Element | null)?.closest?.(QUIET)
+      if (inside && !quiet) {
+        if (glow < 0.01) {
+          at.x = x
+          at.y = y
+        }
+        want.x = x
+        want.y = y
       }
-      want.x = ev.clientX
-      want.y = ev.clientY
-      wantGlow = 1
+      wantGlow = inside && !quiet ? 1 : 0
       wake()
     }
 
     let scrollFrame = 0
     function onScroll() {
-      if (frame || scrollFrame) return
+      if (!scroll || frame || scrollFrame) return
       scrollFrame = requestAnimationFrame(() => {
         scrollFrame = 0
         paint()
@@ -177,7 +192,7 @@ export function Mesh({ className = 'mesh' }: { className?: string }) {
       document.documentElement.removeEventListener('pointerleave', onLeave)
       if (frame) cancelAnimationFrame(frame)
     }
-  }, [])
+  }, [scroll])
 
   return <canvas ref={ref} className={className} aria-hidden="true" />
 }

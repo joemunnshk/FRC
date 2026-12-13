@@ -9505,3 +9505,54 @@ body { background: transparent; }
   .toolbar .tabs-row .tabs { display: none; }
   .toolbar .controls { padding-top: 0.9rem; }
 }
+
+/* The mesh in the strip round the header bar, top left and top right
+   (Joe, 13 Dec). The header keeps its solid ground, so the page does not
+   show through; this copy of the mesh is drawn on top of that ground, and
+   lines up with the page's own mesh at the top of the page. */
+.topbar { isolation: isolate; }
+.topbar > .mesh-header {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+}
+
+/* Collections and its (i), side by side in the filter bar. */
+.collections-row {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  flex: none;
+}
+.collections-row .tick-info {
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-faint);
+  cursor: pointer;
+}
+.collections-row .tick-info:hover,
+.collections-row .tick-info.is-pinned { color: var(--accent); }
+.collections-row .tick-info:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+@media (max-width: 640px) {
+  .collections-row { display: none; }
+}
+
+/* The whole pill opens its list, so the whole pill shows a pointer. */
+.toolbar .pill-select,
+.toolbar .pill-select .pill-label { cursor: pointer; }
+
+/* The hero's search box and shortcuts are solid, so the mesh never shows
+   through the words in them (Joe, 13 Dec). Same colours as before, mixed
+   onto the page colour instead of laid over whatever is behind. */
+.hero-link { background: color-mix(in srgb, #f7b70d 6%, var(--bg-page)); }
+.hero-link:hover { background: color-mix(in srgb, #f7b70d 11%, var(--bg-page)); }
+.hero-search .topbar-search { background: color-mix(in srgb, #000 28%, var(--bg-page)); }
