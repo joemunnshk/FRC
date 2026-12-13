@@ -477,6 +477,29 @@ function faces() {
 }
 faces()
 
+// ---- search vocabulary (Joe, 13 Dec) ----
+// Every franchise with more than five characters gets its teams, families
+// and places in src/data/search-concepts.json, so a search for a group finds
+// its members. A character in such a franchise that no group names is
+// flagged, and so is a name in the vocabulary that no card carries.
+function vocabulary() {
+  const concepts = JSON.parse(fs.readFileSync(ROOT + '/src/data/search-concepts.json', 'utf8'))
+  const named = new Set(Object.values(concepts).flat())
+  const all = new Set(cards.map((c) => c.character))
+  const byFranchise = new Map()
+  for (const c of cards) {
+    if (!c.categories.some((k) => k === 'rookies' || k === 'media' || k === 'tcg')) continue
+    if (!byFranchise.has(c.franchise)) byFranchise.set(c.franchise, new Set())
+    byFranchise.get(c.franchise).add(c.character)
+  }
+  for (const [f, people] of byFranchise) {
+    if (people.size <= 5) continue
+    for (const p of people) if (!named.has(p)) add('search: character in a big franchise with no group', `${f}: ${p}`)
+  }
+  for (const [k, v] of Object.entries(concepts)) for (const n of v) if (!all.has(n)) add('search: vocabulary name with no card', `${k}: ${n}`)
+}
+vocabulary()
+
 // ---- report ----
 shopSearches().then(report)
 function report() {

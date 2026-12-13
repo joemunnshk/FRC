@@ -160,7 +160,14 @@
   "Starlight",
   "Spawn",
   "Green Arrow",
-  "Hawkeye"
+  "Hawkeye",
+  "Ghost Rider",
+  "Namor the Sub-Mariner",
+  "Shang-Chi",
+  "Plastic Man",
+  "The Spectre",
+  "Metamorpho",
+  "Blackhawk"
  ],
  "villain": [
   "Darth Vader",
@@ -507,7 +514,8 @@
   "Spider-Man",
   "The Falcon",
   "Bucky Barnes",
-  "Nick Fury"
+  "Nick Fury",
+  "Shang-Chi"
  ],
  "guardians of the galaxy": [
   "Groot"
@@ -528,7 +536,9 @@
   "Daredevil",
   "Luke Cage",
   "Iron Fist",
-  "The Punisher"
+  "The Punisher",
+  "Namor the Sub-Mariner",
+  "Ghost Rider"
  ],
  "asgard": [
   "Thor",
@@ -813,7 +823,8 @@
   "Toph",
   "Prince Zuko",
   "Appa",
-  "Momo"
+  "Momo",
+  "Suki"
  ],
  "fire nation": [
   "Prince Zuko",
@@ -868,7 +879,8 @@
   "M. Bison",
   "Balrog",
   "Vega",
-  "Sagat"
+  "Sagat",
+  "Cammy"
  ],
  "horde": [
   "Warchief Thrall",
@@ -975,7 +987,9 @@
   "Morty Smith",
   "Summer Smith",
   "Beth Smith",
-  "Jerry Smith"
+  "Jerry Smith",
+  "Jessica",
+  "Mr. Goldenfold"
  ],
  "flintstones": [
   "Fred Flintstone",
@@ -1022,5 +1036,557 @@
  "smurfs": [
   "Papa Smurf",
   "Smurfette"
+ ],
+ "ewoks": [
+  "Wicket the Ewok"
+ ],
+ "tatooine": [
+  "Luke Skywalker",
+  "Jawas",
+  "Jabba the Hutt",
+  "Boba Fett",
+  "Anakin Skywalker",
+  "Obi-Wan Kenobi"
+ ],
+ "endor": [
+  "Wicket the Ewok",
+  "Luke Skywalker",
+  "Princess Leia",
+  "Han Solo"
+ ],
+ "invaders": [
+  "Namor the Sub-Mariner",
+  "Captain America",
+  "Bucky Barnes"
+ ],
+ "ten rings": [
+  "Shang-Chi"
+ ],
+ "spirits of vengeance": [
+  "Ghost Rider"
+ ],
+ "justice society": [
+  "The Spectre",
+  "The Atom",
+  "Hawkman",
+  "Hawkgirl"
+ ],
+ "blackhawks": [
+  "Blackhawk"
+ ],
+ "outsiders": [
+  "Metamorpho"
+ ],
+ "springfield": [
+  "Homer Simpson",
+  "Marge Simpson",
+  "Bart Simpson",
+  "Lisa Simpson",
+  "Maggie Simpson",
+  "Krusty the Clown",
+  "Sideshow Bob",
+  "Milhouse Van Houten",
+  "Apu Nahasapeemapetilon",
+  "Barney Gumble",
+  "Chief Wiggum",
+  "Edna Krabappel",
+  "Groundskeeper Willie",
+  "Kent Brockman",
+  "Nelson Muntz"
+ ],
+ "springfield elementary": [
+  "Bart Simpson",
+  "Lisa Simpson",
+  "Milhouse Van Houten",
+  "Nelson Muntz",
+  "Edna Krabappel",
+  "Groundskeeper Willie"
+ ],
+ "moe's tavern": [
+  "Homer Simpson",
+  "Barney Gumble"
+ ],
+ "world warriors": [
+  "Ryu",
+  "Ken Masters",
+  "Chun-Li",
+  "Guile",
+  "Blanka",
+  "Zangief",
+  "Dhalsim",
+  "E. Honda",
+  "M. Bison",
+  "Balrog",
+  "Vega",
+  "Sagat"
+ ],
+ "shotokan": [
+  "Ryu",
+  "Ken Masters",
+  "Akuma"
+ ],
+ "delta red": [
+  "Cammy"
+ ],
+ "wario bros": [
+  "Wario",
+  "Waluigi"
+ ],
+ "mario bros": [
+  "Mario",
+  "Luigi"
+ ],
+ "looney tunes": [
+  "Bugs Bunny",
+  "Daffy Duck",
+  "Porky Pig",
+  "Elmer Fudd",
+  "Tweety",
+  "Sylvester",
+  "Wile E. Coyote",
+  "Road Runner",
+  "Yosemite Sam",
+  "Foghorn Leghorn",
+  "Pepé Le Pew",
+  "Speedy Gonzales",
+  "Tasmanian Devil"
+ ],
+ "acme": [
+  "Wile E. Coyote",
+  "Road Runner"
+ ],
+ "hunters": [
+  "Elmer Fudd",
+  "Yosemite Sam",
+  "Dean Winchester",
+  "Sam Winchester",
+  "John Winchester",
+  "Mary Winchester",
+  "Bobby Singer",
+  "Ellen Harvelle",
+  "Jo Harvelle"
+ ],
+ "bird": [
+  "Tweety",
+  "Road Runner",
+  "Foghorn Leghorn",
+  "Woody Woodpecker"
+ ],
+ "skunk": [
+  "Pepé Le Pew"
+ ],
+ "white family": [
+  "Walter White",
+  "Skyler White",
+  "Walter White Jr."
+ ],
+ "schrader family": [
+  "Hank Schrader",
+  "Marie Schrader"
+ ],
+ "dea": [
+  "Hank Schrader"
+ ],
+ "cartel": [
+  "Gus Fring",
+  "Tuco Salamanca",
+  "Nacho Varga"
+ ],
+ "los pollos hermanos": [
+  "Gus Fring"
+ ],
+ "heisenberg": [
+  "Walter White"
+ ],
+ "cooks": [
+  "Walter White",
+  "Jesse Pinkman",
+  "Todd Alquist"
+ ],
+ "drug empire": [
+  "Walter White",
+  "Jesse Pinkman",
+  "Gus Fring",
+  "Mike Ehrmantraut",
+  "Saul Goodman",
+  "Lydia Rodarte-Quayle",
+  "Todd Alquist",
+  "Tuco Salamanca",
+  "Jane Margolis"
+ ],
+ "lawyers": [
+  "Saul Goodman",
+  "Kim Wexler",
+  "Howard Hamlin",
+  "Chuck McGill"
+ ],
+ "dothraki": [
+  "Khal Drogo",
+  "Daenerys Targaryen"
+ ],
+ "kingsguard": [
+  "Sandor Clegane",
+  "Jaime Lannister"
+ ],
+ "night's watch": [
+  "Jon Snow"
+ ],
+ "earthrealm": [
+  "Liu Kang",
+  "Raiden",
+  "Johnny Cage",
+  "Sonya Blade",
+  "Kitana"
+ ],
+ "outworld": [
+  "Shao Kahn",
+  "Shang Tsung",
+  "Goro",
+  "Kitana"
+ ],
+ "lin kuei": [
+  "Scorpion",
+  "Sub-Zero"
+ ],
+ "special forces": [
+  "Sonya Blade"
+ ],
+ "black dragon": [
+  "Kano"
+ ],
+ "kyoshi warriors": [
+  "Suki"
+ ],
+ "balamb garden": [
+  "Squall Leonhart",
+  "Rinoa Heartilly"
+ ],
+ "tantalus": [
+  "Zidane Tribal"
+ ],
+ "summoners": [
+  "Yuna"
+ ],
+ "blitzball": [
+  "Tidus"
+ ],
+ "final fantasy heroes": [
+  "Cloud Strife",
+  "Squall Leonhart",
+  "Tidus",
+  "Zidane Tribal",
+  "Yuna",
+  "Tifa Lockhart",
+  "Aerith Gainsborough",
+  "Rinoa Heartilly",
+  "Barret Wallace"
+ ],
+ "emperor": [
+  "Shaddam IV",
+  "Emperor Palpatine"
+ ],
+ "house corrino": [
+  "Shaddam IV",
+  "Princess Irulan"
+ ],
+ "therapist": [
+  "Dr. Jennifer Melfi"
+ ],
+ "hawkins": [
+  "Eleven",
+  "Mike Wheeler",
+  "Dustin Henderson",
+  "Lucas Sinclair",
+  "Will Byers",
+  "Max Mayfield",
+  "Jim Hopper",
+  "Joyce Byers",
+  "Nancy Wheeler",
+  "Steve Harrington"
+ ],
+ "byers family": [
+  "Joyce Byers",
+  "Will Byers"
+ ],
+ "wheeler family": [
+  "Mike Wheeler",
+  "Nancy Wheeler"
+ ],
+ "piltover": [
+  "Jayce",
+  "Vi"
+ ],
+ "zaun": [
+  "Jinx"
+ ],
+ "arcane": [
+  "Jinx",
+  "Vi",
+  "Jayce"
+ ],
+ "ionia": [
+  "Ahri",
+  "Yasuo"
+ ],
+ "demacia": [
+  "Lux"
+ ],
+ "yordles": [
+  "Teemo"
+ ],
+ "freljord": [
+  "Tryndamere"
+ ],
+ "champions": [
+  "Ahri",
+  "Jayce",
+  "Jinx",
+  "Lux",
+  "Teemo",
+  "Tryndamere",
+  "Vi",
+  "Yasuo",
+  "Blazing Scorcher"
+ ],
+ "team dark": [
+  "Shadow the Hedgehog",
+  "Rouge the Bat"
+ ],
+ "marines": [
+  "Koby"
+ ],
+ "quahog": [
+  "Peter Griffin",
+  "Lois Griffin",
+  "Meg Griffin",
+  "Chris Griffin",
+  "Stewie Griffin",
+  "Brian Griffin",
+  "Glen Quagmire",
+  "Cleveland Brown",
+  "Joe Swanson"
+ ],
+ "drunken clam": [
+  "Peter Griffin",
+  "Glen Quagmire",
+  "Cleveland Brown",
+  "Joe Swanson"
+ ],
+ "angels": [
+  "Castiel"
+ ],
+ "demons": [
+  "Crowley"
+ ],
+ "roadhouse": [
+  "Ellen Harvelle",
+  "Jo Harvelle"
+ ],
+ "capsule corp": [
+  "Bulma"
+ ],
+ "turtle school": [
+  "Master Roshi",
+  "Krillin",
+  "Son Goku"
+ ],
+ "kame house": [
+  "Master Roshi",
+  "Krillin",
+  "Son Goku",
+  "Bulma"
+ ],
+ "dragon ball": [
+  "Son Goku",
+  "Vegeta",
+  "Son Gohan",
+  "Piccolo",
+  "Krillin",
+  "Bulma",
+  "Master Roshi",
+  "Orange Standing Fist Punch"
+ ],
+ "shadow moses": [
+  "Solid Snake",
+  "Meryl Silverburgh",
+  "Otacon",
+  "Liquid Snake",
+  "Revolver Ocelot",
+  "Psycho Mantis",
+  "Gray Fox"
+ ],
+ "south park kids": [
+  "Eric Cartman",
+  "Kenny McCormick",
+  "Kyle Broflovski",
+  "Stan Marsh",
+  "Wendy Testaburger"
+ ],
+ "south park elementary": [
+  "Eric Cartman",
+  "Kenny McCormick",
+  "Kyle Broflovski",
+  "Stan Marsh",
+  "Wendy Testaburger",
+  "Chef",
+  "Mr. Garrison",
+  "South Park"
+ ],
+ "teachers": [
+  "Mr. Garrison",
+  "Mr. Goldenfold",
+  "Edna Krabappel",
+  "Minerva McGonagall",
+  "Severus Snape",
+  "Albus Dumbledore",
+  "Rupert Giles",
+  "Master Roshi"
+ ],
+ "fbi": [
+  "Dale Cooper",
+  "Fox Mulder",
+  "Dana Scully",
+  "Walter Skinner"
+ ],
+ "twin peaks": [
+  "Dale Cooper",
+  "Laura Palmer",
+  "Audrey Horne",
+  "Donna Hayward",
+  "Harry S. Truman",
+  "Leland Palmer",
+  "The Log Lady",
+  "BOB"
+ ],
+ "black lodge": [
+  "BOB",
+  "Dale Cooper",
+  "Laura Palmer"
+ ],
+ "palmer family": [
+  "Laura Palmer",
+  "Leland Palmer"
+ ],
+ "oceanic 815": [
+  "Jack Shephard",
+  "Kate Austen",
+  "John Locke",
+  "James \"Sawyer\" Ford",
+  "Sayid Jarrah",
+  "Hugo \"Hurley\" Reyes",
+  "Charlie Pace"
+ ],
+ "losties": [
+  "Jack Shephard",
+  "Kate Austen",
+  "John Locke",
+  "James \"Sawyer\" Ford",
+  "Sayid Jarrah",
+  "Hugo \"Hurley\" Reyes",
+  "Charlie Pace"
+ ],
+ "others": [
+  "Ben Linus"
+ ],
+ "dharma initiative": [
+  "Ben Linus"
+ ],
+ "pallet town": [
+  "Ash Ketchum",
+  "Professor Oak"
+ ],
+ "professors": [
+  "Professor Oak"
+ ],
+ "exodia": [
+  "Exodia the Forbidden One"
+ ],
+ "forbidden one": [
+  "Exodia the Forbidden One"
+ ],
+ "skins": [
+  "Peely",
+  "Fishstick",
+  "Drift",
+  "Raven",
+  "Skull Trooper",
+  "Cuddle Team Leader"
+ ],
+ "battle royale": [
+  "Battle Bus",
+  "Peely",
+  "Fishstick",
+  "Drift",
+  "Raven",
+  "Skull Trooper",
+  "Cuddle Team Leader"
+ ],
+ "ctu": [
+  "Jack Bauer",
+  "Chloe O'Brian",
+  "Tony Almeida",
+  "Nina Myers"
+ ],
+ "bauer family": [
+  "Jack Bauer",
+  "Kim Bauer",
+  "Teri Bauer"
+ ],
+ "presidents": [
+  "David Palmer"
+ ],
+ "miami metro": [
+  "Dexter Morgan",
+  "Debra Morgan",
+  "Angel Batista",
+  "James Doakes",
+  "Maria LaGuerta"
+ ],
+ "morgan family": [
+  "Dexter Morgan",
+  "Debra Morgan",
+  "Harry Morgan",
+  "Rita Bennett"
+ ],
+ "serial killer": [
+  "Dexter Morgan"
+ ],
+ "scientists": [
+  "Sheldon Cooper",
+  "Leonard Hofstadter",
+  "Howard Wolowitz",
+  "Rajesh Koothrappali",
+  "Amy Farrah Fowler",
+  "Bernadette Rostenkowski",
+  "Rick Sanchez",
+  "Doctor Octopus",
+  "Walter White"
+ ],
+ "caltech": [
+  "Sheldon Cooper",
+  "Leonard Hofstadter",
+  "Howard Wolowitz",
+  "Rajesh Koothrappali"
+ ],
+ "big bang gang": [
+  "Sheldon Cooper",
+  "Leonard Hofstadter",
+  "Penny",
+  "Howard Wolowitz",
+  "Rajesh Koothrappali",
+  "Amy Farrah Fowler",
+  "Bernadette Rostenkowski"
+ ],
+ "central perk": [
+  "Rachel Green",
+  "Ross Geller",
+  "Monica Geller",
+  "Chandler Bing",
+  "Joey Tribbiani",
+  "Phoebe Buffay"
+ ],
+ "geller family": [
+  "Ross Geller",
+  "Monica Geller"
  ]
 }
