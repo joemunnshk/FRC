@@ -111,6 +111,7 @@ export function Mesh({
     }
     let pointerInside = false
     let last = 0
+    let paintedY = -1
     const canRoam = roam && !still
 
     function drawEye(c: CanvasRenderingContext2D, x: number, y: number, rgb: string, a: number, lw: number) {
@@ -141,14 +142,41 @@ export function Mesh({
       bctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       bctx.clearRect(0, 0, w, h + PERIOD)
       for (const e of eyes) drawEye(bctx, e.x, e.y, e.rgb, BASE, 1)
+      if (scroll) setPageTile()
       paint()
+    }
+
+    /* The faint layer behind the site repeats every two rows, so one strip
+       of it becomes the page's own background, which the browser scrolls
+       itself: on a phone the pattern then moves exactly with the finger,
+       with no frame of lag (Joe, 13 Dec). The canvas draws only the lit
+       eyes over it. */
+    let tileUrl = ''
+    function setPageTile() {
+      const tile = document.createElement('canvas')
+      tile.width = w * dpr
+      tile.height = PERIOD * dpr
+      const tctx = tile.getContext('2d')!
+      tctx.drawImage(base, 0, 0)
+      tile.toBlob((blob) => {
+        if (!blob) return
+        const old = tileUrl
+        tileUrl = URL.createObjectURL(blob)
+        const root = document.documentElement.style
+        root.backgroundImage = `url(${tileUrl})`
+        root.backgroundRepeat = 'repeat-y'
+        root.backgroundSize = `${w}px ${PERIOD}px`
+        root.backgroundPosition = '0 0'
+        if (old) URL.revokeObjectURL(old)
+      })
     }
 
     function paint() {
       ctx!.setTransform(1, 0, 0, 1, 0, 0)
       ctx!.clearRect(0, 0, canvas!.width, canvas!.height)
       const shift = scroll ? -(window.scrollY % PERIOD) : 0
-      ctx!.drawImage(base, 0, Math.round(shift * dpr))
+      paintedY = window.scrollY
+      if (!scroll) ctx!.drawImage(base, 0, 0)
       if (glow < 0.01) return
       ctx!.setTransform(dpr, 0, 0, dpr, 0, 0)
       for (const e of eyes) {
@@ -202,6 +230,8 @@ export function Mesh({
       if (wander.on) {
         /* 30 frames a second is plenty for a drifting light. */
         if (last && now - last < 31) {
+          /* Between the light's steps, still follow a scroll every frame. */
+          if (scroll && window.scrollY !== paintedY) paint()
           frame = requestAnimationFrame(tick)
           return
         }
@@ -249,7 +279,9 @@ export function Mesh({
 
     let scrollFrame = 0
     function onScroll() {
-      if (!scroll || frame || scrollFrame) return
+      /* With nothing lit, the canvas is empty and the page's own background
+         does the moving. */
+      if (!scroll || frame || scrollFrame || glow < 0.01) return
       scrollFrame = requestAnimationFrame(() => {
         scrollFrame = 0
         paint()
@@ -287,6 +319,14 @@ export function Mesh({
       if (scrollFrame) cancelAnimationFrame(scrollFrame)
       document.documentElement.removeEventListener('pointerleave', onLeave)
       if (frame) cancelAnimationFrame(frame)
+      if (scroll) {
+        const root = document.documentElement.style
+        root.backgroundImage = ''
+        root.backgroundRepeat = ''
+        root.backgroundSize = ''
+        root.backgroundPosition = ''
+        if (tileUrl) URL.revokeObjectURL(tileUrl)
+      }
     }
   }, [scroll, roam])
 

@@ -1462,6 +1462,23 @@ export function HomePage() {
           ))}
         </div>
 
+        {/* Phones: the tabs row scrolls sideways and would clip a tip
+            hanging from a tab, so a tap on an (i) shows the description in
+            one box under the whole row instead (Joe, 13 Dec). Screen
+            readers already have it through each tab's aria-describedby. */}
+        {tipOpen && (
+          <p
+            className="tab-pop"
+            aria-hidden="true"
+            style={(() => {
+              const t = tabsRowRef.current?.querySelector<HTMLElement>('.tabs')
+              return t ? { top: t.offsetTop + t.offsetHeight + 6 } : undefined
+            })()}
+          >
+            {TAB_BLURBS[tipOpen]}
+          </p>
+        )}
+
         <div className="tabs-row-end">
         {/* The filter count on wide windows: in the free run of the list
             row, left of Random, taking no space in the flow. The controls

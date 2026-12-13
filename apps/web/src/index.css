@@ -10025,3 +10025,52 @@ html, body { overscroll-behavior-y: none; }
 @media (max-width: 640px) {
   .toolbar .ticks .tick-row .tick-info { margin-top: -4px; margin-bottom: -4px; }
 }
+
+/* Phones follow the same rules as desktop (Joe, 13 Dec): no see-through
+   boxes, so the mesh never shows inside one. Each takes the solid colour
+   it used to look like. */
+@media (max-width: 640px) {
+  .top-search-m .topbar-search { background: color-mix(in srgb, #000 28%, var(--bg-page)); }
+  .topbar .topbar-search,
+  .bottombar .topbar-search { background: color-mix(in srgb, #000 28%, #0b0b0d); }
+  .bottombar .bottombar-btn { background: #1c1c1f; }
+  .bottombar .bottombar-btn.on { background: #262629; }
+
+  /* Each list's description sits behind an (i) on its tab, as on desktop,
+     in place of the line under the tabs (Joe, 13 Dec). */
+  .toolbar .tab-caption { display: none; }
+  .toolbar .tabs .tab-info-hit { display: inline-flex; }
+}
+
+.tab-pop { display: none; }
+@media (max-width: 640px) {
+  .toolbar .tabs-row { position: relative; }
+  .toolbar .tab-pop {
+    display: block;
+    position: absolute;
+    top: calc(100% + 0.4rem);
+    left: 0;
+    right: 0;
+    z-index: 45;
+    margin: 0;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid var(--border-control);
+    border-radius: 10px;
+    background: var(--bg-surface);
+    color: var(--ink-soft);
+    font: 400 0.8rem/1.45 var(--sans);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  }
+  /* Room for an (i) on all four tabs within a phone's width. */
+  .toolbar .tabs-row .tabs { column-gap: 0.45rem !important; gap: 0.45rem !important; }
+  .toolbar .tabs .tab { column-gap: 0.2rem; }
+}
+
+/* Pokémon on a phone: no Cameos switch, so Pokémon TCG only moves up
+   beside No picture and the four make a 2x2 (Joe, 13 Dec). */
+@media (max-width: 640px) {
+  .toolbar .ticks .tick-row-apart { grid-column: auto; }
+}
+@media (max-width: 640px) {
+  .toolbar .tcg-full { display: none; }
+}
