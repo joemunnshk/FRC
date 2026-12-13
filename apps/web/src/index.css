@@ -9996,3 +9996,17 @@ html, body { overscroll-behavior-y: none; }
   background: #16191e;
 }
 .hero-link:hover { background: #1b1f25; }
+
+/* The switch strip clips its overflow (for the fold on smaller screens),
+   and its edge sat exactly on the switches' top, so a switch rising on a
+   card hover lost its top line (Joe, 13 Dec). 4px of room above and below,
+   given back by equal negative margins, leaves the layout where it was. */
+@media (min-width: 641px) {
+  .toolbar .ticks-wrap,
+  .toolbar.is-stuck .ticks-wrap {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+    margin-top: -4px !important;
+    margin-bottom: -4px !important;
+  }
+}
