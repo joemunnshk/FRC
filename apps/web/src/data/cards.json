@@ -36470,23 +36470,6 @@
     "note": ""
   },
   {
-    "id": "gandalf-2001-topps-fotr-2",
-    "franchise": "The Lord of the Rings",
-    "character": "Gandalf",
-    "year": 2001,
-    "setInfo": "Topps The Lord of the Rings: The Fellowship of the Ring #2 ‘Gandalf’ (USA, 2001, 90 cards)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "gandalf-2001-topps-fotr-2.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "ordinary-only"
-    ],
-    "note": ""
-  },
-  {
     "id": "gandalf-1977-spi-war-of-the-ring",
     "franchise": "The Lord of the Rings",
     "character": "Gandalf",
@@ -36501,33 +36484,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "This is a board-game card, so it is an oddball. The cards are unnumbered, so Grey and White have equal claim; the photo shows the White one, and a clear photo of the Grey card is still wanted. The photographed copy has the later, colourful box rather than the 1977 Balrog box, though a first-edition copy also shows the yellow character cards. The standard stand-in is the 2001 Topps card #2, which has not been photographed yet. The 1994 Comic Images Hildebrandt Brothers III set has a six-card ‘The Wizard Gandalf’ run (#16 is card 4 of 6, so #13 starts it), but it is marked © Greg and Tim Hildebrandt with no Tolkien licence shown, so it may fail the licence test. Nothing licensed and card-shaped from before November 1977 was found. Milton Bradley’s 1978 Recall memory game and the 1979 Cambridge Card Company film cards are both later. The picture is cut from a photo of the unpunched sheet, so it is small; a sharper photo is wanted.",
+    "note": "This is a board-game card, so it is an oddball. The cards are unnumbered, so Grey and White have equal claim; the photo shows the White one, and a clear photo of the Grey card is still wanted. The photographed copy has the later, colourful box rather than the 1977 Balrog box, though a first-edition copy also shows the yellow character cards. The standard stand-in is the 1995 Middle-earth: The Wizards card. The 1994 Comic Images Hildebrandt Brothers III set has a six-card ‘The Wizard Gandalf’ run (#16 is card 4 of 6, so #13 starts it), but it is marked © Greg and Tim Hildebrandt with no Tolkien licence shown, so it may fail the licence test. Nothing licensed and card-shaped from before November 1977 was found. Milton Bradley’s 1978 Recall memory game and the 1979 Cambridge Card Company film cards are both later. The picture is cut from a photo of the unpunched sheet, so it is small; a sharper photo is wanted.",
     "oddball": true,
-    "ordinaryInstead": "gandalf-2001-topps-fotr-2",
+    "ordinaryInstead": "gandalf-1995-iron-crown-unnumbered",
     "extraImages": [
       {
         "file": "lotr-1977-spi-war-of-the-ring-sheet.jpg",
         "caption": "The unpunched sheet of Fellowship character cards."
       }
     ]
-  },
-  {
-    "id": "frodo-2001-topps-fotr-4",
-    "franchise": "The Lord of the Rings",
-    "character": "Frodo Baggins",
-    "year": 2001,
-    "setInfo": "Topps The Lord of the Rings: The Fellowship of the Ring #4 ‘Frodo’ (USA, 2001, 90 cards)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "frodo-2001-topps-fotr-4.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "ordinary-only"
-    ],
-    "note": "Photo is a 300x421 scan of the base front (no number on the front; #4 is the only base card named Frodo). A sharper photo of a real copy would be better. The base set’s foil logo looks silver in this scan.",
-    "noteKind": "info"
   },
   {
     "id": "frodo-1977-spi-war-of-the-ring",
@@ -36544,9 +36509,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "This is a board-game card, so it is an oddball. The cards are unnumbered. The photographed copy has the later, colourful box rather than the 1977 Balrog box, but a first-edition copy also shows the yellow character cards. The standard stand-in is the 2001 Topps card #4, which has not been photographed yet; the 1994 Comic Images Hildebrandt Brothers III cards may also show Frodo, but it is not clear that they were licensed. Nothing licensed and card-shaped from before November 1977 was found. The picture is cut from a photo of the unpunched sheet, so it is small; a sharper photo is wanted.",
+    "note": "This is a board-game card, so it is an oddball. The cards are unnumbered. The photographed copy has the later, colourful box rather than the 1977 Balrog box, but a first-edition copy also shows the yellow character cards. The standard stand-in is the 1995 Middle-earth: The Wizards card. The 1994 Comic Images Hildebrandt Brothers III cards may also show Frodo, but it is not clear that they were licensed. Nothing licensed and card-shaped from before November 1977 was found. The picture is cut from a photo of the unpunched sheet, so it is small; a sharper photo is wanted.",
     "oddball": true,
-    "ordinaryInstead": "frodo-2001-topps-fotr-4",
+    "ordinaryInstead": "frodo-1995-iron-crown-unnumbered",
     "extraImages": [
       {
         "file": "lotr-1977-spi-war-of-the-ring-sheet.jpg",
@@ -38465,7 +38430,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The P2 promo, a group shot of eight cast members given out at the April 2011 Philly Non-Sports Show, is the earliest dated card for the TV show; the base set followed on 16 December 2011, and which eight actors P2 shows is not confirmed. Promo P4 (Rick aiming at a girl), packed with the Season 1 DVD set in March 2011 according to the Walking Dead Wiki, may be earlier. No card for the 2003 comic before 2011 is known.",
+    "note": "The P2 promo, a group shot of eight cast members given out at the April 2011 Philly Non-Sports Show, is the earliest dated card for the TV show; the base set followed on 16 December 2011, and which eight actors P2 shows is not confirmed. Promo P4 (Rick aiming at a girl) came with the Season 1 Special Edition Blu-ray of 4 October 2011, so it is later. No card for the 2003 comic before 2011 is known.",
     "cameo": true,
     "starringInstead": "rick-grimes-2011-cryptozoic-the-unnumbered"
   },
@@ -40014,25 +39979,6 @@
     "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. The matching Topps Rebels sticker has the same number, and the card beats it."
   },
   {
-    "id": "kanan-jarrus-2014-disney-store",
-    "franchise": "Star Wars",
-    "character": "Kanan Jarrus",
-    "year": 2014,
-    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Kanan\"",
-    "rawPriceUsd": "",
-    "priceBasis": "none",
-    "image": "kanan-jarrus-2014-disney-store.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the second pack, given out on 4 October 2014. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
-    "oddball": true,
-    "ordinaryInstead": "kanan-jarrus-2015-topps-star-2"
-  },
-  {
     "id": "kanan-jarrus-2015-topps-star-2",
     "franchise": "Star Wars",
     "character": "Kanan Jarrus",
@@ -40048,25 +39994,6 @@
       "ordinary-only"
     ],
     "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. The matching Topps Rebels sticker has the same number, and the card beats it."
-  },
-  {
-    "id": "sabine-wren-2014-disney-store",
-    "franchise": "Star Wars",
-    "character": "Sabine Wren",
-    "year": 2014,
-    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Sabine\"",
-    "rawPriceUsd": "",
-    "priceBasis": "none",
-    "image": "sabine-wren-2014-disney-store.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the fourth pack, given out around 18 October 2014. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
-    "oddball": true,
-    "ordinaryInstead": "sabine-wren-2015-topps-star-3"
   },
   {
     "id": "sabine-wren-2015-topps-star-3",
@@ -40122,25 +40049,6 @@
     "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. The matching Topps Rebels sticker has the same number, and the card beats it."
   },
   {
-    "id": "chopper-2014-disney-store",
-    "franchise": "Star Wars",
-    "character": "Chopper",
-    "year": 2014,
-    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Chopper\"",
-    "rawPriceUsd": "",
-    "priceBasis": "none",
-    "image": "chopper-2014-disney-store.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the third pack, given out around 11 October 2014. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
-    "oddball": true,
-    "ordinaryInstead": "chopper-2015-topps-star-5"
-  },
-  {
     "id": "chopper-2015-topps-star-5",
     "franchise": "Star Wars",
     "character": "Chopper",
@@ -40158,25 +40066,6 @@
     "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. The matching Topps Rebels sticker has the same number, and the card beats it."
   },
   {
-    "id": "hera-syndulla-2014-disney-store",
-    "franchise": "Star Wars",
-    "character": "Hera Syndulla",
-    "year": 2014,
-    "setInfo": "2014 Disney Store UK Star Wars Rebels collector cards, \"Hera\"",
-    "rawPriceUsd": "",
-    "priceBasis": "none",
-    "image": "hera-syndulla-2014-disney-store.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "A free in-store giveaway: Disney Store UK gave out packs of three cards each week from 27 September 2014, and this card was in the second pack, given out around 4 October 2014. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden. The 2014 Subway ‘May the Fresh Be With You’ lunch cards (Chopper, Hera, Kanan, Sabine) and Top Trumps Rebels are undated oddballs that could be earlier; the show premiered on 3 October 2014.",
-    "oddball": true,
-    "ordinaryInstead": "hera-syndulla-2015-topps-star-6"
-  },
-  {
     "id": "hera-syndulla-2015-topps-star-6",
     "franchise": "Star Wars",
     "character": "Hera Syndulla",
@@ -40191,7 +40080,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. One checklist lists her Topps Rebels sticker as #4, which would come before card #6."
+    "note": "Shown when oddballs are hidden: the first standard card. Topps US Rebels (announced 4 March 2015) and Topps Europe Rebel Attax (listed April 2015) both number the crew 1 to 6, in different orders; Topps US is taken as first, and if Rebel Attax came out earlier, its card would be first instead. Her Topps Rebels sticker, #4, came in the same packs as card #6, and a card beats a sticker on a tie."
   },
   {
     "id": "count-dooku-2002-topps-star-7",
@@ -40926,8 +40815,8 @@
     "id": "jack-shephard-2004-inkworks-lost-lp2",
     "franchise": "Lost",
     "character": "Jack Shephard",
-    "year": 2004,
-    "setInfo": "Inkworks Lost Preview Set #LP2 'Jack' (USA, 2004, 15 cards)",
+    "year": 2005,
+    "setInfo": "Inkworks Lost Preview Set #LP2 'Jack' (USA, 2005, © 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "jack-shephard-2004-inkworks-lost-lp2.jpg",
@@ -40937,15 +40826,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "His own card in the Preview Set, numbered LP2. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "note": "His own card in the Preview Set, numbered LP2. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
     "noteKind": "open"
   },
   {
     "id": "kate-austen-2004-inkworks-lost-lp3",
     "franchise": "Lost",
     "character": "Kate Austen",
-    "year": 2004,
-    "setInfo": "Inkworks Lost Preview Set #LP3 'Kate' (USA, 2004, 15 cards)",
+    "year": 2005,
+    "setInfo": "Inkworks Lost Preview Set #LP3 'Kate' (USA, 2005, © 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "kate-austen-2004-inkworks-lost-lp3.jpg",
@@ -40955,15 +40844,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "Her own card in the Preview Set, numbered LP3. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "note": "Her own card in the Preview Set, numbered LP3. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
     "noteKind": "open"
   },
   {
     "id": "charlie-pace-2004-inkworks-lost-lp4",
     "franchise": "Lost",
     "character": "Charlie Pace",
-    "year": 2004,
-    "setInfo": "Inkworks Lost Preview Set #LP4 'Charlie' (USA, 2004, 15 cards)",
+    "year": 2005,
+    "setInfo": "Inkworks Lost Preview Set #LP4 'Charlie' (USA, 2005, © 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "charlie-pace-2004-inkworks-lost-lp4.jpg",
@@ -40973,15 +40862,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "His own card in the Preview Set, numbered LP4. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "note": "His own card in the Preview Set, numbered LP4. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
     "noteKind": "open"
   },
   {
     "id": "james-sawyer-ford-2004-inkworks-lost-lp5",
     "franchise": "Lost",
     "character": "James \"Sawyer\" Ford",
-    "year": 2004,
-    "setInfo": "Inkworks Lost Preview Set #LP5 'Sawyer' (USA, 2004, 15 cards)",
+    "year": 2005,
+    "setInfo": "Inkworks Lost Preview Set #LP5 'Sawyer' (USA, 2005, © 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "james-sawyer-ford-2004-inkworks-lost-lp5.jpg",
@@ -40991,15 +40880,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "His own card in the Preview Set, numbered LP5. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "note": "His own card in the Preview Set, numbered LP5. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
     "noteKind": "open"
   },
   {
     "id": "john-locke-2004-inkworks-lost-lp6",
     "franchise": "Lost",
     "character": "John Locke",
-    "year": 2004,
-    "setInfo": "Inkworks Lost Preview Set #LP6 'Locke' (USA, 2004, 15 cards)",
+    "year": 2005,
+    "setInfo": "Inkworks Lost Preview Set #LP6 'Locke' (USA, 2005, © 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "john-locke-2004-inkworks-lost-lp6.jpg",
@@ -41009,15 +40898,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "His own card in the Preview Set, numbered LP6. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "note": "His own card in the Preview Set, numbered LP6. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
     "noteKind": "open"
   },
   {
     "id": "hugo-hurley-reyes-2004-inkworks-lost-lp7",
     "franchise": "Lost",
     "character": "Hugo \"Hurley\" Reyes",
-    "year": 2004,
-    "setInfo": "Inkworks Lost Preview Set #LP7 'Hurley' (USA, 2004, 15 cards)",
+    "year": 2005,
+    "setInfo": "Inkworks Lost Preview Set #LP7 'Hurley' (USA, 2005, © 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "hugo-hurley-reyes-2004-inkworks-lost-lp7.jpg",
@@ -41027,15 +40916,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "His own card in the Preview Set, numbered LP7. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "note": "His own card in the Preview Set, numbered LP7. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
     "noteKind": "open"
   },
   {
     "id": "sayid-jarrah-2004-inkworks-lost-lp8",
     "franchise": "Lost",
     "character": "Sayid Jarrah",
-    "year": 2004,
-    "setInfo": "Inkworks Lost Preview Set #LP8 'Sayid' (USA, 2004, 15 cards)",
+    "year": 2005,
+    "setInfo": "Inkworks Lost Preview Set #LP8 'Sayid' (USA, 2005, © 2004, 15 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "sayid-jarrah-2004-inkworks-lost-lp8.jpg",
@@ -41045,7 +40934,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "His own card in the Preview Set, numbered LP8. Inkworks' 15-card Preview Set, copyright 2004 and sold as a complete cello pack, came before the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
+    "note": "His own card in the Preview Set, numbered LP8. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
     "noteKind": "open"
   },
   {
@@ -42394,7 +42283,7 @@
     "franchise": "The Boys",
     "character": "Homelander",
     "year": 2023,
-    "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-032 'Homelander' (USA, April 2023)",
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-032 'Homelander' (USA, April 2023, © 2022)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "homelander-2023-upper-deck-boy-032.jpg",
@@ -42404,7 +42293,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. The card number BOY-032 is not yet confirmed against a full checklist. A lower-numbered Homelander card, BOY-031, is in the same set, and may be the one to list.",
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. This card prints 'L2'. Main characters come as consecutive L1 and L2 cards, so his L1 card is almost certainly BOY-031, which would be first; no photo of it has been found.",
     "oddball": true,
     "ordinaryInstead": "homelander-2025-upper-deck-c-2",
     "noteKind": "open"
@@ -42546,7 +42435,7 @@
     "franchise": "The Boys",
     "character": "Queen Maeve",
     "year": 2023,
-    "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-049 'Queen Maeve' (USA, April 2023)",
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-049 'Queen Maeve' (USA, April 2023, © 2022)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "queen-maeve-2023-upper-deck-boy-049.jpg",
@@ -42780,22 +42669,22 @@
     "noteKind": "info"
   },
   {
-    "id": "rajesh-koothrappali-2012-cryptozoic-the-4",
+    "id": "rajesh-koothrappali-2012-cryptozoic-the-6",
     "franchise": "The Big Bang Theory",
     "character": "Rajesh Koothrappali",
     "year": 2012,
-    "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #4 'Bon Douche' (USA, March 2012), back photo",
+    "setInfo": "Cryptozoic The Big Bang Theory Seasons 1 & 2 #6 'Buttons' (USA, March 2012)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "rajesh-koothrappali-2012-cryptozoic-the-4.jpg",
+    "image": "rajesh-koothrappali-2012-cryptozoic-the-6.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Raj first appears in the small photo on the back of #4, where he stands with Sheldon. His first front appearance comes later in the set. A P1 promo showing the five leads came with the April/May 2012 issue of Non-Sport Update, but it is not shown to predate the set. A Cardinal trivia game, The Big Bang Theory: Fact or Fiction (listed as 2011), had character cards that would be an earlier oddball if they show photos; that has not been confirmed.",
-    "noteKind": "info"
+    "note": "Raj, in a red cap, stands at the right of the front with Howard and Penny. The small photo on the back of #4 may show him earlier, but it has not been seen, and #5 has not been checked.",
+    "noteKind": "open"
   },
   {
     "id": "bernadette-rostenkowski-2013-cryptozoic-the-62",
@@ -44256,25 +44145,25 @@
     ],
     "note": "Blanka crackles with his Electric Thunder. It comes from Part 1 of Bandai's Street Fighter II vending cards, 21 cards printed in 1992; card #5 of the set is not yet confirmed.",
     "oddball": true,
-    "ordinaryInstead": "blanka-1993-topps-street-4",
+    "ordinaryInstead": "blanka-1993-topps-street-46",
     "noteKind": "info"
   },
   {
-    "id": "blanka-1993-topps-street-4",
+    "id": "blanka-1993-topps-street-46",
     "franchise": "Street Fighter",
     "character": "Blanka",
     "year": 1993,
-    "setInfo": "Topps Street Fighter II #4 'Head Bite' (USA, 1993, 88 cards)",
+    "setInfo": "Topps Street Fighter II #46 'Blanka' (USA, 1993, 88 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "blanka-1993-topps-street-4.jpg",
-    "noCardReason": "",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "Card #4 'Head Bite' is named for Blanka's biting throw, but the picture shows Zangief biting Guile, so it is not confirmed that Blanka is on it. His profile card is #46.",
+    "note": "His profile card. Card #4 'Head Bite' is named for his move, but its picture shows Zangief and Guile. Some lower game-screen cards, such as #19 'Shock Therapy', have not been checked and may show him.",
     "noteKind": "open"
   },
   {
@@ -45146,7 +45035,7 @@
     "franchise": "Final Fantasy",
     "character": "Tidus",
     "year": 2001,
-    "setInfo": "Square Final Fantasy Art Museum 7-Eleven Special Edition 1 #S-22 'Tidus CG', clear plastic (Japan, July 2001)",
+    "setInfo": "Square Final Fantasy Art Museum 7-Eleven Special Edition 1 #S-22 'Tidus Image CG', clear plastic (Japan, July 2001)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "tidus-2001-square-final-s-22.jpg",
@@ -47636,5 +47525,121 @@
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "rouge-the-bat-2004-score-sonic-sf6"
+  },
+  {
+    "id": "hera-syndulla-2014-subway",
+    "franchise": "Star Wars",
+    "character": "Hera Syndulla",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "noteKind": "open",
+    "year": 2014,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "ordinaryInstead": "hera-syndulla-2015-topps-star-6",
+    "setInfo": "Subway Star Wars Rebels 'May the Fresh Be With You' kids' meal card, 'Hera' (USA, September 2014)",
+    "note": "Subway's 'May the Fresh Be With You' kids' meals came with a Star Wars Rebels card, and the promotion was running by 10 September 2014, before Disney Store UK's free Hera card that autumn. Subway announced the tie-in on 28 August 2014; the exact start day is not known. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden."
+  },
+  {
+    "id": "kanan-jarrus-2014-subway",
+    "franchise": "Star Wars",
+    "character": "Kanan Jarrus",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "noteKind": "open",
+    "year": 2014,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "ordinaryInstead": "kanan-jarrus-2015-topps-star-2",
+    "setInfo": "Subway Star Wars Rebels 'May the Fresh Be With You' kids' meal card, 'Kanan' (USA, September 2014)",
+    "note": "Subway's 'May the Fresh Be With You' kids' meals came with a Star Wars Rebels card, and the promotion was running by 10 September 2014, before Disney Store UK's free Kanan card that autumn. Subway announced the tie-in on 28 August 2014; the exact start day is not known. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden."
+  },
+  {
+    "id": "sabine-wren-2014-subway",
+    "franchise": "Star Wars",
+    "character": "Sabine Wren",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "noteKind": "open",
+    "year": 2014,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "ordinaryInstead": "sabine-wren-2015-topps-star-3",
+    "setInfo": "Subway Star Wars Rebels 'May the Fresh Be With You' kids' meal card, 'Sabine' (USA, September 2014)",
+    "note": "Subway's 'May the Fresh Be With You' kids' meals came with a Star Wars Rebels card, and the promotion was running by 10 September 2014, before Disney Store UK's free Sabine card that autumn. Subway announced the tie-in on 28 August 2014; the exact start day is not known. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden."
+  },
+  {
+    "id": "chopper-2014-subway",
+    "franchise": "Star Wars",
+    "character": "Chopper",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "noteKind": "open",
+    "year": 2014,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "ordinaryInstead": "chopper-2015-topps-star-5",
+    "setInfo": "Subway Star Wars Rebels 'May the Fresh Be With You' kids' meal card, 'Chopper' (USA, September 2014)",
+    "note": "Subway's 'May the Fresh Be With You' kids' meals came with a Star Wars Rebels card, and the promotion was running by 10 September 2014, before Disney Store UK's free Chopper card that autumn. Subway announced the tie-in on 28 August 2014; the exact start day is not known. Giveaways are oddballs, so the 2015 Topps card is shown when oddballs are hidden."
+  },
+  {
+    "id": "gandalf-1995-iron-crown-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Gandalf",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "noteKind": "info",
+    "year": 1995,
+    "categories": [
+      "ordinary-only"
+    ],
+    "setInfo": "Iron Crown Enterprises Middle-earth: The Wizards (Limited, black border) 'Gandalf', unnumbered (USA, December 1995)",
+    "note": "The first collectible card game card for Gandalf, from Iron Crown's Middle-earth: The Wizards, six years before Topps' 2001 film cards."
+  },
+  {
+    "id": "frodo-1995-iron-crown-unnumbered",
+    "franchise": "The Lord of the Rings",
+    "character": "Frodo Baggins",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "noteKind": "info",
+    "year": 1995,
+    "categories": [
+      "ordinary-only"
+    ],
+    "setInfo": "Iron Crown Enterprises Middle-earth: The Wizards (Limited, black border) 'Frodo', unnumbered (USA, December 1995)",
+    "note": "The first collectible card game card for Frodo, from Iron Crown's Middle-earth: The Wizards, six years before Topps' 2001 film cards."
   }
 ]
