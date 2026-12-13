@@ -19,6 +19,7 @@ export type SortKey =
   | 'newest'
   | 'revenue'
   | 'iconic'
+  | 'iconic-low'
   | 'name'
   | 'price-high'
   | 'price-low'
@@ -32,6 +33,7 @@ export const SORT_KEYS: SortKey[] = [
   'newest',
   'revenue',
   'iconic',
+  'iconic-low',
   'name',
   'price-high',
   'price-low',

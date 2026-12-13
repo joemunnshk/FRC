@@ -17,6 +17,7 @@ import {
   TAB_LABELS_SHORT,
   TAB_BLURBS,
   compareChronologically,
+  iconicScore,
   PRICE_BASIS_LABEL,
   priceValue,
   listPrice,
@@ -1125,7 +1126,13 @@ export function HomePage() {
     const by = shownSort(sort, universe)
 
     return result.sort((a, b) => {
-      if (by === 'iconic') return compareIconic(a, b)
+      /* Inside one franchise, the ranked order below; across franchises,
+         one score that also weighs how big each franchise is. Rough by
+         design: there is no single measure of fame. */
+      if (by === 'iconic' || by === 'iconic-low') {
+        const d = universe !== 'All' ? compareIconic(a, b) : iconicScore(b) - iconicScore(a) || compareChronologically(a, b)
+        return by === 'iconic' ? d : -d
+      }
       if (sort === 'dex') return (a.dex?.no ?? 9999) - (b.dex?.no ?? 9999)
       if (sort === 'name') return getCardDisplay(a).title.localeCompare(getCardDisplay(b).title)
       if (sort === 'pop-high' || sort === 'pop-low') {
@@ -1605,7 +1612,8 @@ export function HomePage() {
             <span className="pill-label">Sort</span>
             <select value={shownSort(sort, universe)} onChange={(e) => update({ sort: e.target.value as SortKey })}>
               {isPokemon && <option value="dex">Pokédex order</option>}
-              {universe !== 'All' && <option value="iconic">Most iconic</option>}
+              <option value="iconic">Most iconic</option>
+              <option value="iconic-low">Least iconic</option>
               <option value="oldest">Oldest first</option>
               <option value="newest">Newest first</option>
               <option value="name">Name (A–Z)</option>
@@ -2033,12 +2041,11 @@ const FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
  * first card, then how many copies collectors have sent to PSA, then what
  * the card sells for. Release order settles anything left.
  */
-/** "Most iconic" only means something inside one franchise, so it falls
-    back to oldest first across them. Franchise revenue was taken out as a
-    sort (Joe, 13 Dec); old links that ask for it get oldest first. */
-function shownSort(sort: SortKey, universe: string): SortKey {
+/** Franchise revenue was taken out as a sort (Joe, 13 Dec); old links
+    that ask for it get oldest first. Most and least iconic work on every
+    list, across franchises too (Joe, 13 Dec). */
+function shownSort(sort: SortKey, _universe: string): SortKey {
   if (sort === 'revenue') return 'oldest'
-  if (sort === 'iconic' && universe === 'All') return 'oldest'
   return sort
 }
 

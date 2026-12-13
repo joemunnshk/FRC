@@ -54,11 +54,6 @@ const BASE = 0.075
 /* Rows alternate, so the pattern repeats every two rows. */
 const PERIOD = CELL_H * 2
 
-/* Where the glow stays off, so text over the mesh stays easy to read: the
-   hero's search box, its four shortcut buttons, and the Stickers, Oddballs,
-   Cameos and No picture switches (Joe, 13 Dec). */
-const QUIET = '.hero-search, .hero-links a, .hero-links button, .toolbar .tick-row'
-
 /**
  * `scroll`: the pattern moves with the page (the layer behind the site).
  * Off for the copy in the header strip, which stays put like the header.
@@ -153,8 +148,10 @@ export function Mesh({ className = 'mesh', scroll = true }: { className?: string
       const x = ev.clientX - r.left
       const y = ev.clientY - r.top
       const inside = x >= 0 && y >= 0 && x <= r.width && y <= r.height
-      const quiet = (ev.target as Element | null)?.closest?.(QUIET)
-      if (inside && !quiet) {
+      /* The glow follows the pointer everywhere, over boxes too; the boxes
+         that hold words (search, shortcuts, switches) are solid, so it only
+         ever moves behind them (Joe, 13 Dec). */
+      if (inside) {
         if (glow < 0.01) {
           at.x = x
           at.y = y
@@ -162,7 +159,7 @@ export function Mesh({ className = 'mesh', scroll = true }: { className?: string
         want.x = x
         want.y = y
       }
-      wantGlow = inside && !quiet ? 1 : 0
+      wantGlow = inside ? 1 : 0
       wake()
     }
 

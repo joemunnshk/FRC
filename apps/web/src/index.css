@@ -9659,3 +9659,18 @@ body { background: transparent; }
 @media (max-width: 640px) {
   .coll-menu { display: none; }
 }
+
+/* A switch that is off has no tick, so its word moves into the middle of
+   the box; ticked, the word steps right to make room. The box keeps one
+   width either way (Joe, 13 Dec). Half of the tick's 9px plus its gap. */
+@media (min-width: 641px) {
+  .toolbar .ticks .tick-row .tick span { transition: transform 160ms cubic-bezier(0.2, 0.7, 0, 1); }
+  .toolbar .ticks .tick-row:not(:has(input:checked)) .tick span { transform: translateX(calc(-0.5 * (9px + 0.4rem))); }
+}
+@media (min-width: 641px) and (prefers-reduced-motion: reduce) {
+  .toolbar .ticks .tick-row .tick span { transition: none; }
+}
+
+/* The site ends at the foot of the footer: no rubber-band scroll past it,
+   which showed a strip of black below the footer on a Mac (Joe, 13 Dec). */
+html, body { overscroll-behavior-y: none; }
