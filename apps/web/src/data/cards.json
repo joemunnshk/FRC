@@ -6719,7 +6719,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
   },
   {
     "id": "evangelion-1996-rei",
@@ -6743,7 +6744,9 @@
     "revenueBillions": null,
     "categories": [
       "rookies"
-    ]
+    ],
+    "note": "Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
   },
   {
     "id": "animalcrossing-2002-tomnook",
@@ -37278,7 +37281,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "Same set as the site’s Cloud entry (#1), which treats Carddass Masters as a standard card, so this does too. Cards #1 to #36 are the nine playable characters four times over (eBay titles for most numbers confirm the pattern: e.g. #9 and #36 Cid, #10 and #19 Cloud, #17 and #35 Vincent); #2, #6, #11, #18, #21, #24 and #28 were not seen and are inferred to be party members from the pattern. #37 is the first Sephiroth card, followed by #38 and #39. Exact release date in 1997 not found."
+    "note": "Same set as the site’s Cloud entry (#1), which treats Carddass Masters as a standard card, so this does too. Cards #1 to #36 are the nine playable characters four times over (eBay titles for most numbers confirm the pattern: e.g. #9 and #36 Cid, #10 and #19 Cloud, #17 and #35 Vincent); #2, #6, #11, #18, #21, #24 and #28 were not seen and are inferred to be party members from the pattern. #37 is the first Sephiroth card, followed by #38 and #39. Exact release date in 1997 not found. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
   },
   {
     "id": "stewie-griffin-2005-inkworks-1",
