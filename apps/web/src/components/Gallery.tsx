@@ -364,6 +364,137 @@ function TickRow({
   )
 }
 
+/* The Collections dropdown. Looks like the other pills; its list is drawn
+   so each row can show an (i) with what that list is. Keyboard: Enter,
+   Space or the arrows open it, the arrows move, Enter picks, Escape closes. */
+function CollectionsMenu({
+  tab,
+  counts,
+  onChoose,
+}: {
+  tab: Tab
+  counts: Record<Tab, number>
+  onChoose: (t: Tab) => void
+}) {
+  const [open, setOpen] = useState(false)
+  const [active, setActive] = useState(0)
+  const [tip, setTip] = useState<Tab | null>(null)
+  const root = useRef<HTMLDivElement>(null)
+  const trigger = useRef<HTMLButtonElement>(null)
+  useEffect(() => {
+    if (!open) return
+    const away = (e: PointerEvent) => {
+      if (!root.current?.contains(e.target as Node)) setOpen(false)
+    }
+    document.addEventListener('pointerdown', away)
+    return () => document.removeEventListener('pointerdown', away)
+  }, [open])
+  useEffect(() => {
+    if (!open) setTip(null)
+  }, [open])
+  const show = () => {
+    setActive(Math.max(0, TABS.indexOf(tab)))
+    setOpen(true)
+  }
+  const choose = (t: Tab) => {
+    setOpen(false)
+    trigger.current?.focus()
+    if (t !== tab) onChoose(t)
+  }
+  const onKey = (e: React.KeyboardEvent) => {
+    if (!open) {
+      if (['ArrowDown', 'ArrowUp', 'Enter', ' '].includes(e.key)) {
+        e.preventDefault()
+        show()
+      }
+      return
+    }
+    if (e.key === 'Escape') {
+      e.preventDefault()
+      setOpen(false)
+    } else if (e.key === 'ArrowDown') {
+      e.preventDefault()
+      setActive((i) => Math.min(TABS.length - 1, i + 1))
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault()
+      setActive((i) => Math.max(0, i - 1))
+    } else if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault()
+      choose(TABS[active])
+    } else if (e.key === 'Tab') {
+      setOpen(false)
+    }
+  }
+  return (
+    <div className="control pill-select w-collections coll-menu" ref={root}>
+      <button
+        ref={trigger}
+        type="button"
+        className="coll-trigger"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-controls="coll-list"
+        aria-activedescendant={open ? `coll-opt-${TABS[active]}` : undefined}
+        onClick={() => (open ? setOpen(false) : show())}
+        onKeyDown={onKey}
+      >
+        <span className="pill-label">Collections</span>
+        <span className="coll-value">
+          {TAB_LABELS[tab]} ({counts[tab]})
+        </span>
+        <svg className="coll-chevron" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true">
+          <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
+      {open && (
+        <ul id="coll-list" className="coll-list" role="listbox" aria-label="Collections">
+          {TABS.map((c, i) => (
+            <li
+              key={c}
+              id={`coll-opt-${c}`}
+              role="option"
+              aria-selected={c === tab}
+              className={`coll-opt${i === active ? ' is-active' : ''}`}
+              onPointerEnter={() => setActive(i)}
+              onClick={() => choose(c)}
+            >
+              <span className="coll-check" aria-hidden="true">
+                {c === tab && (
+                  <svg viewBox="0 0 12 10" width="12" height="10">
+                    <path d="M1 5.5l3.2 3L11 1.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                )}
+              </span>
+              <span className="coll-name">
+                {TAB_LABELS[c]} ({counts[c]})
+              </span>
+              <span
+                className={`coll-info${tip === c ? ' is-open' : ''}`}
+                aria-hidden="true"
+                onPointerEnter={() => setTip(c)}
+                onPointerLeave={() => setTip((t) => (t === c ? null : t))}
+                onClick={(e) => {
+                  e.stopPropagation()
+                  setTip((t) => (t === c ? null : c))
+                }}
+              >
+                <svg viewBox="0 0 16 16" width="13" height="13">
+                  <circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" strokeWidth="1.3" />
+                  <path d="M8 7.2v4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                  <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
+                </svg>
+              </span>
+              {/* Read out with the option, and drawn beside the row on hover
+                  or a tap on the (i). */}
+              <span className={`coll-tip${tip === c ? ' is-open' : ''}`}>{TAB_BLURBS[c]}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  )
+}
+
 /* A ?card= link is going to need the prose chunk, and asking for it from
    React's first effect put the request 60ms after the page was already
    interactive — long enough to watch the sheet open empty and then fill.
@@ -1408,27 +1539,10 @@ export function HomePage() {
             </span>
           </label>
 
-          {/* Collections: the four lists, from the pinned bar, with an (i)
-              that says what the chosen list is (Joe, 13 Dec). */}
-          <TickRow
-            id="collections"
-            label="Collections"
-            body={TAB_BLURBS[tab]}
-            rowClass="collections-row"
-            open={tickTip === 'collections'}
-            onToggle={setTickTip}
-          >
-            <label className="control pill-select w-collections">
-              <span className="pill-label">Collections</span>
-              <select value={tab} onChange={(e) => switchTab(e.target.value as Tab)}>
-                {TABS.map((c) => (
-                  <option key={c} value={c}>
-                    {TAB_LABELS[c]} ({tabCounts[c]})
-                  </option>
-                ))}
-              </select>
-            </label>
-          </TickRow>
+          {/* Collections: the four lists, from the pinned bar. A drawn menu
+              rather than the browser's, so each list can carry its own (i)
+              (Joe, 13 Dec). */}
+          <CollectionsMenu tab={tab} counts={tabCounts} onChoose={switchTab} />
 
           {/* The control filters by universe — Disney, Marvel — not by the
               franchise field, so the label says universe. */}

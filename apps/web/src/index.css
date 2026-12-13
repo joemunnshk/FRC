@@ -9519,33 +9519,6 @@ body { background: transparent; }
   height: 100%;
 }
 
-/* Collections and its (i), side by side in the filter bar. */
-.collections-row {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.15rem;
-  flex: none;
-}
-.collections-row .tick-info {
-  display: inline-grid;
-  place-items: center;
-  width: 1.6rem;
-  height: 1.6rem;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: none;
-  color: var(--ink-faint);
-  cursor: pointer;
-}
-.collections-row .tick-info:hover,
-.collections-row .tick-info.is-pinned { color: var(--accent); }
-.collections-row .tick-info:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-@media (max-width: 640px) {
-  .collections-row { display: none; }
-}
-
 /* The whole pill opens its list, so the whole pill shows a pointer. */
 .toolbar .pill-select,
 .toolbar .pill-select .pill-label { cursor: pointer; }
@@ -9576,4 +9549,113 @@ body { background: transparent; }
   .toolbar .ticks .tick-row:has(input:checked) {
     background: color-mix(in srgb, #f7b70d 12%, var(--bg-page));
   }
+}
+
+/* The switches' (i) sits nearer the box's right edge (Joe, 13 Dec). */
+@media (min-width: 641px) {
+  .toolbar .ticks .tick-row { padding-right: 0.05rem; }
+  .toolbar .ticks .tick-row .tick { padding-right: 0.55rem; }
+}
+
+/* Collections: a drawn dropdown, dressed like the other pills, with an (i)
+   on each row of its list (Joe, 13 Dec). */
+.coll-menu { position: relative; }
+.coll-trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+.coll-trigger:focus-visible { outline: none; }
+.coll-menu:has(.coll-trigger:focus-visible) {
+  box-shadow: 0 0 0 3px rgba(247, 183, 13, 0.16), inset 0 0 0 1px rgba(247, 183, 13, 0.55);
+}
+.coll-value {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-left: 0.1rem;
+  overflow: hidden;
+  font: 500 0.75rem var(--tb-sans, var(--sans));
+  color: var(--ink);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.coll-chevron { flex: none; color: var(--ink-faint); margin-right: 0.15rem; }
+.coll-list {
+  position: absolute;
+  z-index: 40;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 100%;
+  margin: 0;
+  padding: 0.3rem;
+  list-style: none;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: #232327;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+}
+.coll-opt {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.4rem 0.4rem 0.5rem;
+  border-radius: 6px;
+  font: 400 0.82rem var(--tb-sans, var(--sans));
+  color: var(--ink);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.coll-opt.is-active { background: rgba(255, 255, 255, 0.07); }
+.coll-check { flex: none; display: inline-grid; place-items: center; width: 12px; color: var(--accent); }
+.coll-name { flex: 1 1 auto; }
+.coll-info {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-left: 0.6rem;
+  border-radius: 50%;
+  color: var(--ink-faint);
+}
+.coll-info:hover, .coll-info.is-open { color: var(--accent); }
+/* The text is in the row for screen readers; drawn beside the list only
+   while its (i) is hovered or tapped. */
+.coll-tip {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: normal;
+}
+.coll-tip.is-open {
+  clip-path: none;
+  left: calc(100% + 0.6rem);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17rem;
+  height: auto;
+  overflow: visible;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: #1b1b1f;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+  font: 400 0.8rem/1.45 var(--tb-sans, var(--sans));
+  color: var(--ink-soft);
+  cursor: default;
+}
+@media (max-width: 640px) {
+  .coll-menu { display: none; }
 }
