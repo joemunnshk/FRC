@@ -8354,7 +8354,7 @@ body {
   --condensed: 'Barlow Condensed', 'Arial Narrow', 'Inter', sans-serif;
 }
 
-main h1:not(.hero-title):not(.sr-only),
+main h1:not(.hero-title, .sr-only, .detail-info h1),
 .page-title {
   font-family: var(--condensed);
   font-weight: 700;
@@ -8365,13 +8365,8 @@ main h1:not(.hero-title):not(.sr-only),
   font-size: clamp(2.2rem, 5vw, 3.4rem);
 }
 
-/* The character's name on a card page keeps the catalogue serif. */
-main .detail-info h1 {
-  font-family: var(--display);
-  text-transform: none;
-  letter-spacing: normal;
-  line-height: 1.05;
-}
+/* The character's name on a card page keeps the catalogue serif: the
+   selector above leaves it out. */
 
 .list-head {
   width: min(100% - 48px, 1352px);
@@ -8394,7 +8389,7 @@ main .detail-info h1 {
     margin-top: 1rem;
   }
 
-  main h1:not(.hero-title):not(.sr-only),
+  main h1:not(.hero-title, .sr-only, .detail-info h1),
   .page-title {
     font-size: clamp(1.9rem, 9vw, 2.4rem);
   }
@@ -8533,5 +8528,25 @@ main .detail-info h1 {
   .hero-link > span:not(.hero-link-arrow) {
     overflow: hidden;
     text-overflow: ellipsis;
+  }
+}
+
+.top-search-m {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .top-search-m {
+    display: block;
+    padding: 0.75rem 16px 0.25rem;
+  }
+
+  .top-search-m .topbar-search {
+    height: 46px;
+    padding-left: 0.85rem;
+  }
+
+  .top-search-m .topbar-search input {
+    font-size: 16px;
   }
 }

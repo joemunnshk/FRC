@@ -106,6 +106,13 @@ function RootLayout() {
       {/* The gallery, the toolbar, the h1 and all 320 card pages used to sit
           outside every landmark: the page had only a header and a footer. */}
       <main id="main" tabIndex={-1}>
+        {/* Phones: a search box at the top of the page that scrolls away
+            with it, as well as the one pinned at the bottom (Joe, 13 Dec,
+            after octagon.cards). Hidden above 640px, where the top bar has
+            its own. */}
+        <div className="top-search-m">
+          <SiteSearch id="site-search-top" placeholder="Search characters, franchises, sets" shortcut={false} />
+        </div>
         <Outlet />
       </main>
       {/* Phones: search, and on a list Filters and Random, pinned to the
