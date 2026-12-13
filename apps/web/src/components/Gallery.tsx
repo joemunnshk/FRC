@@ -57,6 +57,47 @@ import type { FullCard } from '../lib/cardDetails'
 const thumbSrc = (image: string) =>
   `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
+/**
+ * The first rows of another list's pictures, fetched before they are needed.
+ *
+ * Switching to Pokémon used to show a grid of empty frames for a moment
+ * while its pictures loaded (Joe, 13 Dec). Every list page is prerendered, so
+ * its HTML already names the pictures at the top of the list in order: read
+ * the first ones from there and load them into the browser's cache, once,
+ * while the reader is still looking at the current list. A switch then waits
+ * for them (briefly, never more than a third of a second) so the new list
+ * arrives with its pictures already in place.
+ */
+const WARM_TILES = 18
+const warmed = new Map<string, Promise<void>>()
+function warmList(path: string): Promise<void> {
+  let job = warmed.get(path)
+  if (job) return job
+  job = fetch(path)
+    .then((r) => (r.ok ? r.text() : ''))
+    .then((html) => {
+      const at = html.indexOf('class="card-tile')
+      if (at < 0) return
+      const srcs = [...html.slice(at).matchAll(/<img[^>]*?src="([^"]+)"/g)]
+        .map((m) => m[1].replace(/&amp;/g, '&'))
+        .filter((src) => src.includes('/cards/thumbs/') || src.includes('/cards/pokemon/'))
+        .slice(0, WARM_TILES)
+      return Promise.all(
+        srcs.map(
+          (src) =>
+            new Promise<void>((done) => {
+              const img = new Image()
+              img.onload = img.onerror = () => done()
+              img.src = src
+            }),
+        ),
+      ).then(() => undefined)
+    })
+    .catch(() => undefined)
+  warmed.set(path, job)
+  return job
+}
+
 const NO_CARD_LABEL: Record<CardStatus, string> = {
   named: 'Photograph still to come',
   unidentified: 'No card identified yet',
@@ -889,7 +930,29 @@ export function HomePage() {
     } as unknown as NavArgs)
   }
 
+  /* Once the page has settled, quietly load the top of the other lists. */
+  useEffect(() => {
+    // Not for a reader who has asked their browser to save data.
+    if ((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return
+    const go = () => TABS.forEach((t) => t !== tab && warmList(listPath(t, 'gallery')))
+    const idle = (window as Window & { requestIdleCallback?: (cb: () => void) => number }).requestIdleCallback
+    const handle = idle ? idle(go) : window.setTimeout(go, 1500)
+    return () => {
+      if (!idle) window.clearTimeout(handle)
+    }
+  }, [tab])
+
+  const switching = useRef(0)
   function switchTab(next: Tab) {
+    /* Wait for the new list's first pictures, or a third of a second,
+       whichever comes first. A second press in the meantime wins. */
+    const turn = ++switching.current
+    Promise.race([warmList(listPath(next, 'gallery')), new Promise((r) => setTimeout(r, 320))]).then(() => {
+      if (turn === switching.current) moveToTab(next)
+    })
+  }
+
+  function moveToTab(next: Tab) {
     // A deliberate press, so it goes on the history stack and back undoes it.
     goTo(next, view, { sort: DEFAULT_SORT[next] })
     /* The page stays where it is. It used to scroll to the very top, which on
