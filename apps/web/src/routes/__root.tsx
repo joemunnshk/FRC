@@ -233,8 +233,20 @@ function BackToTop() {
         const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
         window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
         /* Send focus where the page now is, rather than leaving it on a
-           button that has just faded out. */
-        document.getElementById('main')?.focus()
+           button that has just faded out. Without preventScroll the focus
+           scrolled to <main> itself and cut the smooth scroll short, so the
+           first press only went part of the way (Joe, 13 Dec). */
+        document.getElementById('main')?.focus({ preventScroll: true })
+        /* Anything else that interrupts the scroll (pictures loading above,
+           the header changing size) gets another go once it settles. */
+        let tries = 0
+        const finish = () => {
+          if (window.scrollY > 2 && tries++ < 3) {
+            window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
+            window.setTimeout(finish, 700)
+          }
+        }
+        window.setTimeout(finish, 900)
       }}
     >
       <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">

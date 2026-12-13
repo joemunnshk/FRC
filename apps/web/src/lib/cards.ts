@@ -210,15 +210,29 @@ function universeFirstsWithout(hide: Hidden): Card[] {
   const key = `${!!hide.stickers}/${!!hide.oddballs}/${!!hide.cameos}`
   const held = firstsByHidden.get(key)
   if (held) return held
-  const list = firstPerUniverse([
-    ...new Set(cards.filter((c) => !isStandIn(c)).map((c) => standInFor(c, hide) ?? c)),
-  ])
+  /* Every character's card after the swaps. A hidden card with nothing to
+     swap in does not compete: the franchise's next allowed card takes over,
+     whoever it belongs to. Only a franchise with no other card keeps it
+     (Joe, 13 Dec). */
+  const swapped = [...new Set(cards.filter((c) => !isStandIn(c)).map((c) => standInFor(c, hide) ?? c))]
+  const allowed = firstPerUniverse(swapped.filter((c) => !isHidden(c, hide)))
+  const covered = new Set(allowed.map((c) => firstsUniverse(c.franchise)))
+  const list = [
+    ...allowed,
+    ...firstPerUniverse(swapped.filter((c) => isHidden(c, hide))).filter((c) => !covered.has(firstsUniverse(c.franchise))),
+  ]
   firstsByHidden.set(key, list)
   return list
 }
 
 const UNIVERSE_FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
 setFranchiseFirstIds(UNIVERSE_FIRST_IDS)
+
+/** The franchise firsts for the current hide boxes, for the tiles' label. */
+export function franchiseFirstIds(hide: Hidden = {}): Set<string> {
+  const list = hide.stickers || hide.oddballs || hide.cameos ? universeFirstsWithout(hide) : universeFirsts
+  return new Set(list.map((c) => c.id))
+}
 
 /** The cards a tab shows. Only `universe` is computed rather than tagged. */
 export function cardsInTab(tab: Tab, hide: Hidden = {}): Card[] {

@@ -10,11 +10,11 @@ import { createPortal } from 'react-dom'
 import {
   cards,
   cardsInTab,
+  franchiseFirstIds,
   withPictures,
   pokemonListTcg,
   cardStatus,
   TAB_LABELS,
-  TAB_LABELS_SHORT,
   TAB_BLURBS,
   compareChronologically,
   iconicScore,
@@ -36,7 +36,6 @@ import {
   fold,
   matchesSearch,
   type Tab,
-  universeFirsts,
   type View,
   type Card,
   type CardStatus,
@@ -367,136 +366,6 @@ function TickRow({
   )
 }
 
-/* The Collections dropdown. Looks like the other pills; its list is drawn
-   so each row can show an (i) with what that list is. Keyboard: Enter,
-   Space or the arrows open it, the arrows move, Enter picks, Escape closes. */
-function CollectionsMenu({
-  tab,
-  counts,
-  onChoose,
-}: {
-  tab: Tab
-  counts: Record<Tab, number>
-  onChoose: (t: Tab) => void
-}) {
-  const [open, setOpen] = useState(false)
-  const [active, setActive] = useState(0)
-  const [tip, setTip] = useState<Tab | null>(null)
-  const root = useRef<HTMLDivElement>(null)
-  const trigger = useRef<HTMLButtonElement>(null)
-  useEffect(() => {
-    if (!open) return
-    const away = (e: PointerEvent) => {
-      if (!root.current?.contains(e.target as Node)) setOpen(false)
-    }
-    document.addEventListener('pointerdown', away)
-    return () => document.removeEventListener('pointerdown', away)
-  }, [open])
-  useEffect(() => {
-    if (!open) setTip(null)
-  }, [open])
-  const show = () => {
-    setActive(Math.max(0, TABS.indexOf(tab)))
-    setOpen(true)
-  }
-  const choose = (t: Tab) => {
-    setOpen(false)
-    trigger.current?.focus()
-    if (t !== tab) onChoose(t)
-  }
-  const onKey = (e: React.KeyboardEvent) => {
-    if (!open) {
-      if (['ArrowDown', 'ArrowUp', 'Enter', ' '].includes(e.key)) {
-        e.preventDefault()
-        show()
-      }
-      return
-    }
-    if (e.key === 'Escape') {
-      e.preventDefault()
-      setOpen(false)
-    } else if (e.key === 'ArrowDown') {
-      e.preventDefault()
-      setActive((i) => Math.min(TABS.length - 1, i + 1))
-    } else if (e.key === 'ArrowUp') {
-      e.preventDefault()
-      setActive((i) => Math.max(0, i - 1))
-    } else if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault()
-      choose(TABS[active])
-    } else if (e.key === 'Tab') {
-      setOpen(false)
-    }
-  }
-  return (
-    <div className="control pill-select w-collections coll-menu" ref={root}>
-      <button
-        ref={trigger}
-        type="button"
-        className="coll-trigger"
-        aria-haspopup="listbox"
-        aria-expanded={open}
-        aria-controls="coll-list"
-        aria-activedescendant={open ? `coll-opt-${TABS[active]}` : undefined}
-        onClick={() => (open ? setOpen(false) : show())}
-        onKeyDown={onKey}
-      >
-        <span className="pill-label">Collections</span>
-        <span className="coll-value">
-          {TAB_LABELS[tab]} ({counts[tab]})
-        </span>
-        <svg className="coll-chevron" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true">
-          <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      </button>
-      {open && (
-        <ul id="coll-list" className="coll-list" role="listbox" aria-label="Collections">
-          {TABS.map((c, i) => (
-            <li
-              key={c}
-              id={`coll-opt-${c}`}
-              role="option"
-              aria-selected={c === tab}
-              className={`coll-opt${i === active ? ' is-active' : ''}`}
-              onPointerEnter={() => setActive(i)}
-              onClick={() => choose(c)}
-            >
-              <span className="coll-check" aria-hidden="true">
-                {c === tab && (
-                  <svg viewBox="0 0 12 10" width="12" height="10">
-                    <path d="M1 5.5l3.2 3L11 1.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                )}
-              </span>
-              <span className="coll-name">
-                {TAB_LABELS[c]} ({counts[c]})
-              </span>
-              <span
-                className={`coll-info${tip === c ? ' is-open' : ''}`}
-                aria-hidden="true"
-                onPointerEnter={() => setTip(c)}
-                onPointerLeave={() => setTip((t) => (t === c ? null : t))}
-                onClick={(e) => {
-                  e.stopPropagation()
-                  setTip((t) => (t === c ? null : c))
-                }}
-              >
-                <svg viewBox="0 0 16 16" width="13" height="13">
-                  <circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" strokeWidth="1.3" />
-                  <path d="M8 7.2v4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-                  <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
-                </svg>
-              </span>
-              {/* Read out with the option, and drawn beside the row on hover
-                  or a tap on the (i). */}
-              <span className={`coll-tip${tip === c ? ' is-open' : ''}`}>{TAB_BLURBS[c]}</span>
-            </li>
-          ))}
-        </ul>
-      )}
-    </div>
-  )
-}
 
 /* A ?card= link is going to need the prose chunk, and asking for it from
    React's first effect put the request 60ms after the page was already
@@ -597,6 +466,7 @@ export function HomePage() {
      (Joe, 9 Dec 2026). Their pages and search-engine listings are unchanged. */
   const picturesOnly = params.nopics !== true
   const openCardId = typeof params.card === 'string' ? params.card : undefined
+  const firstIds = useMemo(() => franchiseFirstIds(hide), [hide])
 
   /* A link made before the lists became paths. Resolve it to the path it
      means and replace the URL, so the old form never shows in the bar and
@@ -1381,79 +1251,6 @@ export function HomePage() {
             used to sit at the bottom of the controls, two rows below the
             thing it changes. */}
         <div className="tabs-row" ref={tabsRowRef}>
-        <div className="tabs" role="group" aria-label="Card lists">
-          {TABS.map((c) => (
-            <button
-              key={c}
-              type="button"
-              aria-pressed={tab === c}
-              /* A drawn tooltip, not the browser's title attribute. The
-                 title tooltip waits about a second, is the size of the
-                 system font and never appears on a touch screen, so in
-                 practice nobody saw it. This shows on hover and on keyboard
-                 focus, and the same element is the button's accessible
-                 description. */
-              aria-describedby={`tab-blurb-${c}`}
-              aria-label={`${TAB_LABELS[c]}, ${tabCounts[c]}`}
-              className={`tab${tab === c ? ' active' : ''}`}
-              onClick={(e) => {
-                /* A touch screen has no hover, so there the "i" is its own
-                   target: a tap on it opens the definition and leaves the
-                   list alone. Anywhere else on the pill switches list. */
-                if ((e.target as Element).closest('.tab-info-hit')) {
-                  setTipOpen((open) => (open === c ? null : c))
-                  return
-                }
-                setTipOpen(null)
-                switchTab(c)
-              }}
-            >
-              <span
-                id={`tab-blurb-${c}`}
-                className={`tab-tip${tipOpen === c ? ' is-open' : ''}`}
-                role="tooltip"
-              >
-                {TAB_BLURBS[c]}
-              </span>
-              {/* The list heading names the franchise picked below, so
-                  "DC Rookies" says what is on screen (Joe, 13 Dec). */}
-              {tab === c && !isPokemon && universe !== 'All' && (
-                <span className="tab-uni">{universe} </span>
-              )}
-              <span className="tab-label-full">{TAB_LABELS[c]}</span>
-              <span className="tab-label-short">{TAB_LABELS_SHORT[c]}</span>
-              <span className="tab-count">{tabCounts[c]}</span>
-              {/* Says there is something to hover for. Drawn, not a letter
-                  in a font, so it sits on the same stroke as the other
-                  icons in the bar. */}
-              <span className="tab-info-hit">
-                <svg className="tab-info" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
-                  <circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" strokeWidth="1.3" />
-                  <path d="M8 7.2v4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-                  <circle cx="8" cy="4.9" r="0.95" fill="currentColor" />
-                </svg>
-              </span>
-            </button>
-          ))}
-        </div>
-
-        {/* Phones: the tabs row scrolls sideways and would clip a tip
-            hanging from a tab, so a tap on an (i) shows the description in
-            one box under the whole row instead (Joe, 13 Dec). Screen
-            readers already have it through each tab's aria-describedby. */}
-        {tipOpen && (
-          <p
-            className="tab-pop"
-            aria-hidden="true"
-            style={(() => {
-              const t = tabsRowRef.current?.querySelector<HTMLElement>('.tabs')
-              return t ? { top: t.offsetTop + t.offsetHeight + 6 } : undefined
-            })()}
-          >
-            {TAB_BLURBS[tipOpen]}
-          </p>
-        )}
-
         <div className="tabs-row-end">
         {/* The filter count on wide windows: in the free run of the list
             row, left of Random, taking no space in the flow. The controls
@@ -1572,10 +1369,8 @@ export function HomePage() {
             </span>
           </label>
 
-          {/* Collections: the four lists, from the pinned bar. A drawn menu
-              rather than the browser's, so each list can carry its own (i)
-              (Joe, 13 Dec). */}
-          <CollectionsMenu tab={tab} counts={tabCounts} onChoose={switchTab} />
+          {/* No Collections menu: Franchise firsts is a switch below, and
+              TCGs and Pokémon are linked from the footer (Joe, 13 Dec). */}
 
           {/* The control filters by universe — Disney, Marvel — not by the
               franchise field, so the label says universe. */}
@@ -1673,6 +1468,23 @@ export function HomePage() {
           </button>
           <div id="tick-options" className={`ticks${showTicks ? ' is-open' : ''}`} role="group" aria-labelledby="ticks-label">
             <span id="ticks-label" className="ticks-label">Show</span>
+            {/* Franchise firsts narrows Rookies to each franchise's first
+                card. It was a list of its own in the Collections menu; the
+                list and its address are unchanged, the switch moves between
+                the two (Joe, 13 Dec). */}
+            {(tab === 'rookies' || tab === 'universe') && (
+              <TickRow id="firsts" label="Franchise firsts" open={tickTip === 'firsts'} onToggle={setTickTip} body={TAB_BLURBS.universe}>
+                <label className="control tick">
+                  <input
+                    type="checkbox"
+                    role="switch"
+                    checked={tab === 'universe'}
+                    onChange={(e) => switchTab(e.target.checked ? 'universe' : 'rookies')}
+                  />
+                  <span>Franchise firsts</span>
+                </label>
+              </TickRow>
+            )}
             {/* Stickers are graded and count as firsts here, but some
                 collectors want cardboard only. */}
             {hasStickers && (
@@ -1744,6 +1556,31 @@ export function HomePage() {
                 </label>
               </TickRow>
             )}
+            {/* Straight to the footer, where TCGs, Pokémon and the rest are
+                linked, dressed like Back to top (Joe, 13 Dec). */}
+            <TickRow
+              id="foot"
+              label="Down to footer"
+              rowClass="foot-row"
+              open={tickTip === 'foot'}
+              onToggle={setTickTip}
+              body="Find Easter eggs, Pokémon, TCGs and more in the footer."
+            >
+              <button
+                type="button"
+                className="to-foot"
+                onClick={() => {
+                  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+                  document.querySelector('.site-foot')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
+                }}
+              >
+                <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 5v14M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor"
+                        strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                <span className="to-foot-label">Down to footer</span>
+              </button>
+            </TickRow>
           </div>
           </div>
 
@@ -1946,7 +1783,7 @@ export function HomePage() {
               }}
             >
               <div className="tile-thumb">
-                <TileTags card={card} tab={tab} />
+                <TileTags card={card} firstIds={firstIds} />
                 {/* The gallery draws these at about 300px wide, so it loads the
                     480px thumbnail rather than the 800px original — a third of
                     the bytes for a tile nobody can tell apart. The card's own
@@ -2062,7 +1899,6 @@ export function HomePage() {
   )
 }
 
-const FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
 
 /** Franchise revenue was taken out as a sort (Joe, 13 Dec); old links
     that ask for it get oldest first. Most and least iconic work on every
@@ -2074,12 +1910,15 @@ function shownSort(sort: SortKey, _universe: string): SortKey {
 
 /** What kind of entry a tile is, in small tags on the photo's corner:
  *  a sticker, an oddball, a cameo, or (outside that list) a franchise first. */
-function TileTags({ card, tab }: { card: Card; tab: Tab }) {
+function TileTags({ card, firstIds }: { card: Card; firstIds: Set<string> }) {
   /* The third value: the entry has a stand-in of the other kind, so
      hovering the card lifts the matching switch in the toolbar a little,
      a hint that the switch swaps it (Joe, 13 Dec). */
   const tags: [string, string, boolean][] = []
-  if (tab !== 'universe' && FIRST_IDS.has(card.id)) tags.push(['first', 'Franchise first', false])
+  /* Every franchise first carries it, on every list, and the set follows
+     the hide boxes: hiding an oddball first passes the label to the
+     franchise's next card (Joe, 13 Dec). */
+  if (firstIds.has(card.id)) tags.push(['first', 'Franchise first', true])
   if (card.sticker) tags.push(['sticker', 'Sticker', !!card.cardInstead])
   if (card.oddball) tags.push(['oddball', 'Oddball', !!card.ordinaryInstead])
   if (card.cameo) tags.push(['cameo', 'Cameo', !!card.starringInstead])

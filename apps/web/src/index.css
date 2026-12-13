@@ -10064,3 +10064,108 @@ html, body { overscroll-behavior-y: none; }
 .toolbar .controls .pill-select.w-universe:has(option[value="All"]:not(:checked)) .pill-label {
   color: #e8e9ec;
 }
+
+/* Franchise firsts lifts like the others when a franchise first is
+   hovered (Joe, 13 Dec). */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  body:has(.card-tile:hover .tag-first.tag-lifts) .toolbar .ticks .tick-row[data-tick='firsts'] {
+    transform: translateY(-2px);
+  }
+}
+
+/* Down to footer: Back to top's pill, in the toolbar after the switches
+   (Joe, 13 Dec). */
+.toolbar .foot-row {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  flex: 0 0 auto;
+  height: 30px;
+  padding-right: 0.45rem;
+  border: 1px solid var(--border-control);
+  border-radius: 999px;
+  background: var(--bg-surface);
+  transition: border-color var(--ease);
+}
+.toolbar .foot-row:has(.to-foot:hover) { border-color: var(--ink-soft); }
+.toolbar .to-foot {
+  display: inline-flex;
+  align-items: center;
+  align-self: stretch;
+  gap: 0.45rem;
+  padding: 0 0.5rem 0 0.75rem;
+  border: 0;
+  border-radius: 999px 0 0 999px;
+  background: none;
+  color: var(--ink);
+  font: 600 0.85rem/1 var(--sans);
+  letter-spacing: -0.005em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.toolbar .to-foot .to-top-arrow { width: 1rem; height: 1rem; }
+.toolbar .foot-row .tick-info { color: #6b707a; }
+@media (max-width: 640px) {
+  .toolbar .foot-row { display: none; }
+}
+
+/* The Franchise box keeps one width when Franchise firsts is switched, so
+   the switches beside it stay put (Joe, 13 Dec). Chrome sizes it to the
+   chosen text: equal-width digits make "All (753)" and "All (174)" match.
+   Safari sizes it to the longest name in the list, which differs between
+   the two lists, so there it gets a fixed width. */
+.toolbar .controls .w-universe select { font-variant-numeric: tabular-nums; }
+@supports not (field-sizing: content) {
+  @media (min-width: 1024px) {
+    .toolbar .controls .pill-select.w-universe { width: 18.5rem !important; flex: 0 0 auto; }
+    .toolbar .controls .pill-select.w-universe select { width: 100%; min-width: 0; text-overflow: ellipsis; }
+  }
+}
+
+/* The (i)s are back on every switch at 1024 to 1279px: without the
+   Collections menu there is room for them (Joe, 13 Dec). */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .toolbar .ticks .tick-row .tick-info { display: inline-flex; }
+}
+
+/* Below 1200px the row has no room for the words: the bubble keeps its
+   arrow and (i), and the words stay for screen readers. Safari's fixed
+   Franchise box gets narrower too. */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .toolbar .to-foot { padding: 0 0.25rem 0 0.6rem; }
+  .toolbar .to-foot-label {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+  .toolbar .ticks .tick-row .tick { padding-left: 0.4rem; padding-right: 0.3rem; }
+}
+@supports not (field-sizing: content) {
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    .toolbar .controls .pill-select.w-universe { width: 12rem !important; }
+  }
+}
+@supports not (field-sizing: content) {
+  @media (min-width: 1024px) and (max-width: 1199px) {
+    .toolbar .controls .pill-select.w-universe { width: 9rem !important; }
+    .toolbar .controls .pill-select.w-dex { width: 6.75rem !important; }
+    .toolbar .controls .pill-select.w-dex select { width: 100%; min-width: 0; text-overflow: ellipsis; }
+  }
+}
+@supports not (field-sizing: content) {
+  @media (min-width: 1024px) and (max-width: 1199px) {
+    .toolbar .controls .pill-select.w-dex { width: 6.25rem !important; }
+    .toolbar .controls .pill-select.w-sort { width: 9rem !important; }
+    .toolbar .controls .pill-select.w-sort select { width: 100%; min-width: 0; text-overflow: ellipsis; }
+  }
+}
+@supports not (field-sizing: content) {
+  @media (min-width: 1200px) and (max-width: 1279px) {
+    .toolbar .controls .pill-select.w-dex { width: 7rem !important; }
+    .toolbar .controls .pill-select.w-sort { width: 10rem !important; }
+    .toolbar .controls .pill-select.w-dex select,
+    .toolbar .controls .pill-select.w-sort select { width: 100%; min-width: 0; text-overflow: ellipsis; }
+  }
+  @media (min-width: 1280px) and (max-width: 1439px) {
+    .toolbar .controls .pill-select.w-universe { width: 15rem !important; }
+  }
+}
