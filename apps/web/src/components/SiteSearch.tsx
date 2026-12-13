@@ -74,7 +74,10 @@ export function SiteSearch({
       .sort((a, b) => b[1] - a[1])
       .slice(0, 3)
       .map(([name, count]) => ({ name, count }))
-    return { list: scored.slice(0, groups.length ? 5 : 6).map((x) => x.card), total: scored.length, groups }
+    // One row per character: a few have a card in two lists.
+    const names = new Set<string>()
+    const unique = scored.filter((x) => !names.has(x.card.character) && !!names.add(x.card.character))
+    return { list: unique.slice(0, groups.length ? 5 : 6).map((x) => x.card), total: unique.length, groups }
   }, [suggest, lib, query])
   const showList = open && (matches.list.length > 0 || matches.groups.length > 0)
   const rows = matches.groups.length + matches.list.length

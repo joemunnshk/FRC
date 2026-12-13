@@ -1,56 +1,1026 @@
 {
-  "jedi": ["Luke Skywalker", "Obi-Wan Kenobi", "Yoda", "Anakin Skywalker", "Qui-Gon Jinn", "Ahsoka Tano", "Kanan Jarrus", "Ezra Bridger", "Rey", "Grogu"],
-  "sith": ["Darth Vader", "Emperor Palpatine", "Darth Maul", "Count Dooku", "Kylo Ren", "Asajj Ventress"],
-  "bounty hunter": ["Boba Fett", "The Mandalorian (Din Djarin)", "Cad Bane", "Fennec Shand"],
-  "rebel": ["Luke Skywalker", "Princess Leia", "Han Solo", "Chewbacca", "Lando Calrissian", "Jyn Erso", "Cassian Andor", "Mon Mothma", "Hera Syndulla", "Saw Gerrera", "Baze Malbus", "Chirrut Îmwe"],
-  "robot": ["R2-D2", "C-3PO", "Chopper", "Optimus Prime", "Bumblebee", "Megatron", "The Terminator", "T-1000", "Model 101 (Arnold Schwarzenegger)", "Mega Man", "Proto Man", "RoboCop", "Clank", "GLaDOS", "Dalek", "Astro Boy", "Connor", "Kara", "Markus", "Gold", "General Grievous"],
-  "droid": ["R2-D2", "C-3PO", "Chopper", "General Grievous"],
-  "android": ["Connor", "Kara", "Markus", "C-3PO", "The Terminator", "T-1000"],
-  "wizard": ["Gandalf", "Saruman", "Albus Dumbledore", "Harry Potter", "Hermione Granger", "Ron Weasley", "Lord Voldemort", "Severus Snape", "Minerva McGonagall", "Doctor Strange", "Dark Magician", "Dark Magician Girl", "Rubeus Hagrid", "Draco Malfoy"],
-  "witch": ["Hermione Granger", "Minerva McGonagall", "Willow Rosenberg", "Dark Magician Girl"],
-  "magic": ["Gandalf", "Albus Dumbledore", "Harry Potter", "Doctor Strange", "Dark Magician", "Dark Magician Girl", "Black Lotus", "Genie"],
-  "avenger": ["Iron Man", "Captain America", "Thor", "The Incredible Hulk", "Black Widow", "Hawkeye", "Black Panther", "Doctor Strange", "Spider-Man", "The Falcon", "Bucky Barnes", "Nick Fury"],
-  "mutant": ["Wolverine", "Cyclops", "Storm", "Magneto", "Professor X", "Iceman", "Gambit", "Deadpool", "Leonardo", "Michelangelo", "Donatello", "Raphael"],
-  "x men": ["Wolverine", "Cyclops", "Storm", "Magneto", "Professor X", "Iceman", "Gambit"],
-  "justice league": ["Superman", "Batman", "Wonder Woman", "The Flash", "Green Lantern", "Aquaman", "Martian Manhunter", "Green Arrow", "Hawkman", "Hawkgirl", "The Atom"],
-  "superhero": ["Superman", "Batman", "Spider-Man", "Iron Man", "Captain America", "Wonder Woman", "Thor", "The Incredible Hulk", "Wolverine", "The Flash", "Green Lantern", "Aquaman", "Black Panther", "Black Widow", "Daredevil", "Deadpool", "Doctor Strange", "Silver Surfer", "Supergirl", "Mr. Fantastic", "Human Torch", "The Thing", "Invisible Girl", "Mr. Incredible", "He-Man", "Homelander", "Starlight", "Spawn", "Green Arrow", "Hawkeye"],
-  "villain": ["Darth Vader", "The Joker", "Thanos", "Lex Luthor", "Magneto", "Doctor Doom", "Green Goblin", "Doctor Octopus", "Red Skull", "Loki", "Lord Voldemort", "Bowser", "Doctor Robotnik", "Skeletor", "Megatron", "The Shredder", "Emperor Palpatine", "Scar", "Jafar", "Sephiroth", "M. Bison", "Shao Kahn", "Venom", "Bane", "The Riddler", "The Penguin", "Harley Quinn", "Ra's al Ghul", "Scarecrow", "Homelander", "Freddy Krueger", "Michael Myers", "Jason Voorhees", "Chucky", "Dr. Wily", "King K. Rool", "Baron Harkonnen", "Gus Fring", "Cersei Lannister", "Plankton", "Darth Maul", "Kylo Ren", "Saruman", "Liquid Snake", "Doctor Neo Cortex", "Wario", "Shang Tsung", "Akuma", "Grand Moff Tarkin", "Jabba the Hutt", "Sideshow Bob"],
-  "princess": ["Princess Leia", "Princess Peach", "Princess Daisy", "Princess Zelda", "Princess Jasmine", "Snow White", "Elsa", "Anna", "Belle", "Ariel", "Princess Fiona", "Padmé Amidala", "Princess Azula", "Princess Irulan", "Rosalina"],
-  "monster": ["Godzilla", "King Kong", "Frankenstein's Monster", "Dracula", "Xenomorph", "Creeper", "Mike Wazowski", "Sulley", "Gizmo", "Stripe", "Rathalos", "Goro", "Slimer"],
-  "horror": ["Freddy Krueger", "Michael Myers", "Jason Voorhees", "Chucky", "Dracula", "Frankenstein's Monster", "Xenomorph", "BOB", "Stripe"],
-  "vampire": ["Dracula", "Alucard", "Angel", "Spike"],
-  "dog": ["Pluto", "Goofy", "Scooby-Doo", "Krypto", "Brian Griffin", "Charlie Brown & Snoopy", "Marshall", "Isabelle", "Wallace"],
-  "cat": ["Sylvester", "Garfield", "Hello Kitty", "Catwoman", "Big the Cat", "Jibanyan"],
-  "mouse": ["Mickey Mouse", "Minnie Mouse", "Speedy Gonzales", "Pikachu"],
-  "duck": ["Donald Duck", "Daffy Duck"],
-  "bear": ["Winnie-the-Pooh", "Fozzie Bear", "Yogi Bear", "Paddington Bear", "Rilakkuma", "Tenderheart Bear"],
-  "rabbit": ["Bugs Bunny", "Cream the Rabbit"],
-  "bunny": ["Bugs Bunny", "Cream the Rabbit"],
-  "frog": ["Kermit the Frog", "Frogger"],
-  "plumber": ["Mario", "Luigi"],
-  "ninja": ["Leonardo", "Michelangelo", "Donatello", "Raphael", "Leonardo, Michelangelo, Donatello & Raphael", "Naruto Uzumaki", "Sasuke Uchiha", "Kakashi Hatake", "Sakura Haruno", "Snake Eyes", "Scorpion", "Sub-Zero", "Gray Fox"],
-  "turtle": ["Leonardo", "Michelangelo", "Donatello", "Raphael", "Leonardo, Michelangelo, Donatello & Raphael", "Koopa Troopa", "Bowser", "Draciel"],
-  "pirate": ["Monkey D. Luffy", "Roronoa Zoro", "Nami", "Sanji", "Usopp", "Shanks", "Buggy", "Jack Sparrow"],
-  "detective": ["Sherlock Holmes", "Dale Cooper", "Fox Mulder", "Dana Scully", "Batman", "Scooby-Doo", "Shaggy Rogers"],
-  "spy": ["James Bond", "Black Widow", "Solid Snake", "Jack Bauer", "Nick Fury", "Peggy Carter", "Big Boss"],
-  "alien": ["E.T.", "ALF", "Xenomorph", "Superman", "Martian Manhunter", "Stitch", "Groot", "Squanchy", "Spock", "Piccolo", "Vegeta"],
-  "dragon": ["Blue-Eyes White Dragon", "Slifer the Sky Dragon", "The Winged Dragon of Ra", "Spyro", "Rathalos", "Dragoon", "Charizard", "Dragonite", "Rayquaza"],
-  "ghost": ["Slimer", "Blinky", "Pinky", "Gengar"],
-  "clown": ["Krusty the Clown", "The Joker", "Buggy"],
-  "mob": ["Tony Soprano", "Christopher Moltisanti", "Paulie Gualtieri", "Silvio Dante", "Corrado 'Junior' Soprano", "Big Pussy Bonpensiero", "Thomas Shelby", "Arthur Shelby"],
-  "gangster": ["Tony Soprano", "Christopher Moltisanti", "Paulie Gualtieri", "Silvio Dante", "Thomas Shelby", "Arthur Shelby"],
-  "hedgehog": ["Sonic the Hedgehog", "Shadow the Hedgehog"],
-  "dinosaur": ["Dino", "Yoshi"],
-  "spidey": ["Spider-Man", "Spider-Man (black suit)"],
-  "web slinger": ["Spider-Man"],
-  "cap": ["Captain America"],
-  "dark knight": ["Batman"],
-  "man of steel": ["Superman"],
-  "caped crusader": ["Batman"],
-  "hobbit": ["Frodo Baggins"],
-  "elf": ["Legolas"],
-  "dwarf": ["Gimli"],
-  "mcu": ["Iron Man", "Captain America", "Thor", "The Incredible Hulk", "Black Widow", "Spider-Man", "Black Panther", "Loki", "Thanos", "Groot"],
-  "starter": ["Bulbasaur", "Charmander", "Squirtle", "Chikorita", "Cyndaquil", "Totodile", "Treecko", "Torchic", "Mudkip", "Pikachu"],
-  "legendary": ["Mewtwo", "Mew", "Articuno", "Zapdos", "Moltres", "Lugia", "Ho-Oh", "Rayquaza", "Groudon", "Kyogre"]
+ "jedi": [
+  "Luke Skywalker",
+  "Obi-Wan Kenobi",
+  "Yoda",
+  "Anakin Skywalker",
+  "Qui-Gon Jinn",
+  "Ahsoka Tano",
+  "Kanan Jarrus",
+  "Ezra Bridger",
+  "Rey",
+  "Grogu"
+ ],
+ "sith": [
+  "Darth Vader",
+  "Emperor Palpatine",
+  "Darth Maul",
+  "Count Dooku",
+  "Kylo Ren",
+  "Asajj Ventress"
+ ],
+ "bounty hunter": [
+  "Boba Fett",
+  "The Mandalorian (Din Djarin)",
+  "Cad Bane",
+  "Fennec Shand"
+ ],
+ "robot": [
+  "R2-D2",
+  "C-3PO",
+  "Chopper",
+  "Optimus Prime",
+  "Bumblebee",
+  "Megatron",
+  "The Terminator",
+  "T-1000",
+  "Model 101 (Arnold Schwarzenegger)",
+  "Mega Man",
+  "Proto Man",
+  "RoboCop",
+  "Clank",
+  "GLaDOS",
+  "Dalek",
+  "Astro Boy",
+  "Connor",
+  "Kara",
+  "Markus",
+  "Gold",
+  "General Grievous"
+ ],
+ "droid": [
+  "R2-D2",
+  "C-3PO",
+  "Chopper",
+  "General Grievous"
+ ],
+ "android": [
+  "Connor",
+  "Kara",
+  "Markus",
+  "C-3PO",
+  "The Terminator",
+  "T-1000"
+ ],
+ "wizard": [
+  "Gandalf",
+  "Saruman",
+  "Albus Dumbledore",
+  "Harry Potter",
+  "Hermione Granger",
+  "Ron Weasley",
+  "Lord Voldemort",
+  "Severus Snape",
+  "Minerva McGonagall",
+  "Doctor Strange",
+  "Dark Magician",
+  "Dark Magician Girl",
+  "Rubeus Hagrid",
+  "Draco Malfoy"
+ ],
+ "witch": [
+  "Hermione Granger",
+  "Minerva McGonagall",
+  "Willow Rosenberg",
+  "Dark Magician Girl"
+ ],
+ "magic": [
+  "Gandalf",
+  "Albus Dumbledore",
+  "Harry Potter",
+  "Doctor Strange",
+  "Dark Magician",
+  "Dark Magician Girl",
+  "Black Lotus",
+  "Genie"
+ ],
+ "mutant": [
+  "Wolverine",
+  "Cyclops",
+  "Storm",
+  "Magneto",
+  "Professor X",
+  "Iceman",
+  "Gambit",
+  "Deadpool",
+  "Leonardo",
+  "Michelangelo",
+  "Donatello",
+  "Raphael"
+ ],
+ "x men": [
+  "Wolverine",
+  "Cyclops",
+  "Storm",
+  "Magneto",
+  "Professor X",
+  "Iceman",
+  "Gambit"
+ ],
+ "justice league": [
+  "Superman",
+  "Batman",
+  "Wonder Woman",
+  "The Flash",
+  "Green Lantern",
+  "Aquaman",
+  "Martian Manhunter",
+  "Green Arrow",
+  "Hawkman",
+  "Hawkgirl",
+  "The Atom"
+ ],
+ "superhero": [
+  "Superman",
+  "Batman",
+  "Spider-Man",
+  "Iron Man",
+  "Captain America",
+  "Wonder Woman",
+  "Thor",
+  "The Incredible Hulk",
+  "Wolverine",
+  "The Flash",
+  "Green Lantern",
+  "Aquaman",
+  "Black Panther",
+  "Black Widow",
+  "Daredevil",
+  "Deadpool",
+  "Doctor Strange",
+  "Silver Surfer",
+  "Supergirl",
+  "Mr. Fantastic",
+  "Human Torch",
+  "The Thing",
+  "Invisible Girl",
+  "Mr. Incredible",
+  "He-Man",
+  "Homelander",
+  "Starlight",
+  "Spawn",
+  "Green Arrow",
+  "Hawkeye"
+ ],
+ "villain": [
+  "Darth Vader",
+  "The Joker",
+  "Thanos",
+  "Lex Luthor",
+  "Magneto",
+  "Doctor Doom",
+  "Green Goblin",
+  "Doctor Octopus",
+  "Red Skull",
+  "Loki",
+  "Lord Voldemort",
+  "Bowser",
+  "Doctor Robotnik",
+  "Skeletor",
+  "Megatron",
+  "The Shredder",
+  "Emperor Palpatine",
+  "Scar",
+  "Jafar",
+  "Sephiroth",
+  "M. Bison",
+  "Shao Kahn",
+  "Venom",
+  "Bane",
+  "The Riddler",
+  "The Penguin",
+  "Harley Quinn",
+  "Ra's al Ghul",
+  "Scarecrow",
+  "Homelander",
+  "Freddy Krueger",
+  "Michael Myers",
+  "Jason Voorhees",
+  "Chucky",
+  "Dr. Wily",
+  "King K. Rool",
+  "Baron Harkonnen",
+  "Gus Fring",
+  "Cersei Lannister",
+  "Plankton",
+  "Darth Maul",
+  "Kylo Ren",
+  "Saruman",
+  "Liquid Snake",
+  "Doctor Neo Cortex",
+  "Wario",
+  "Shang Tsung",
+  "Akuma",
+  "Grand Moff Tarkin",
+  "Jabba the Hutt",
+  "Sideshow Bob"
+ ],
+ "princess": [
+  "Princess Leia",
+  "Princess Peach",
+  "Princess Daisy",
+  "Princess Zelda",
+  "Princess Jasmine",
+  "Snow White",
+  "Elsa",
+  "Anna",
+  "Belle",
+  "Ariel",
+  "Princess Fiona",
+  "Padmé Amidala",
+  "Princess Azula",
+  "Princess Irulan",
+  "Rosalina"
+ ],
+ "monster": [
+  "Godzilla",
+  "King Kong",
+  "Frankenstein's Monster",
+  "Dracula",
+  "Xenomorph",
+  "Creeper",
+  "Mike Wazowski",
+  "Sulley",
+  "Gizmo",
+  "Stripe",
+  "Rathalos",
+  "Goro",
+  "Slimer"
+ ],
+ "horror": [
+  "Freddy Krueger",
+  "Michael Myers",
+  "Jason Voorhees",
+  "Chucky",
+  "Dracula",
+  "Frankenstein's Monster",
+  "Xenomorph",
+  "BOB",
+  "Stripe"
+ ],
+ "vampire": [
+  "Dracula",
+  "Alucard",
+  "Angel",
+  "Spike"
+ ],
+ "dog": [
+  "Pluto",
+  "Goofy",
+  "Scooby-Doo",
+  "Krypto",
+  "Brian Griffin",
+  "Charlie Brown & Snoopy",
+  "Marshall",
+  "Isabelle",
+  "Wallace"
+ ],
+ "cat": [
+  "Sylvester",
+  "Garfield",
+  "Hello Kitty",
+  "Catwoman",
+  "Big the Cat",
+  "Jibanyan"
+ ],
+ "mouse": [
+  "Mickey Mouse",
+  "Minnie Mouse",
+  "Speedy Gonzales",
+  "Pikachu"
+ ],
+ "duck": [
+  "Donald Duck",
+  "Daffy Duck"
+ ],
+ "bear": [
+  "Winnie-the-Pooh",
+  "Fozzie Bear",
+  "Yogi Bear",
+  "Paddington Bear",
+  "Rilakkuma",
+  "Tenderheart Bear"
+ ],
+ "rabbit": [
+  "Bugs Bunny",
+  "Cream the Rabbit"
+ ],
+ "bunny": [
+  "Bugs Bunny",
+  "Cream the Rabbit"
+ ],
+ "frog": [
+  "Kermit the Frog",
+  "Frogger"
+ ],
+ "plumber": [
+  "Mario",
+  "Luigi"
+ ],
+ "ninja": [
+  "Leonardo",
+  "Michelangelo",
+  "Donatello",
+  "Raphael",
+  "Leonardo, Michelangelo, Donatello & Raphael",
+  "Naruto Uzumaki",
+  "Sasuke Uchiha",
+  "Kakashi Hatake",
+  "Sakura Haruno",
+  "Snake Eyes",
+  "Scorpion",
+  "Sub-Zero",
+  "Gray Fox"
+ ],
+ "turtle": [
+  "Leonardo",
+  "Michelangelo",
+  "Donatello",
+  "Raphael",
+  "Leonardo, Michelangelo, Donatello & Raphael",
+  "Koopa Troopa",
+  "Bowser",
+  "Draciel"
+ ],
+ "pirate": [
+  "Monkey D. Luffy",
+  "Roronoa Zoro",
+  "Nami",
+  "Sanji",
+  "Usopp",
+  "Shanks",
+  "Buggy",
+  "Jack Sparrow"
+ ],
+ "detective": [
+  "Sherlock Holmes",
+  "Dale Cooper",
+  "Fox Mulder",
+  "Dana Scully",
+  "Batman",
+  "Scooby-Doo",
+  "Shaggy Rogers"
+ ],
+ "spy": [
+  "James Bond",
+  "Black Widow",
+  "Solid Snake",
+  "Jack Bauer",
+  "Nick Fury",
+  "Peggy Carter",
+  "Big Boss"
+ ],
+ "alien": [
+  "E.T.",
+  "ALF",
+  "Xenomorph",
+  "Superman",
+  "Martian Manhunter",
+  "Stitch",
+  "Groot",
+  "Squanchy",
+  "Spock",
+  "Piccolo",
+  "Vegeta"
+ ],
+ "dragon": [
+  "Blue-Eyes White Dragon",
+  "Slifer the Sky Dragon",
+  "The Winged Dragon of Ra",
+  "Spyro",
+  "Rathalos",
+  "Dragoon",
+  "Charizard",
+  "Dragonite",
+  "Rayquaza"
+ ],
+ "ghost": [
+  "Slimer",
+  "Blinky",
+  "Pinky",
+  "Gengar"
+ ],
+ "clown": [
+  "Krusty the Clown",
+  "The Joker",
+  "Buggy"
+ ],
+ "mob": [
+  "Tony Soprano",
+  "Christopher Moltisanti",
+  "Paulie Gualtieri",
+  "Silvio Dante",
+  "Corrado 'Junior' Soprano",
+  "Big Pussy Bonpensiero",
+  "Thomas Shelby",
+  "Arthur Shelby"
+ ],
+ "gangster": [
+  "Tony Soprano",
+  "Christopher Moltisanti",
+  "Paulie Gualtieri",
+  "Silvio Dante",
+  "Thomas Shelby",
+  "Arthur Shelby"
+ ],
+ "hedgehog": [
+  "Sonic the Hedgehog",
+  "Shadow the Hedgehog"
+ ],
+ "dinosaur": [
+  "Dino",
+  "Yoshi"
+ ],
+ "spidey": [
+  "Spider-Man",
+  "Spider-Man (black suit)"
+ ],
+ "web slinger": [
+  "Spider-Man"
+ ],
+ "cap": [
+  "Captain America"
+ ],
+ "dark knight": [
+  "Batman"
+ ],
+ "man of steel": [
+  "Superman"
+ ],
+ "caped crusader": [
+  "Batman"
+ ],
+ "hobbit": [
+  "Frodo Baggins"
+ ],
+ "elf": [
+  "Legolas"
+ ],
+ "dwarf": [
+  "Gimli"
+ ],
+ "mcu": [
+  "Iron Man",
+  "Captain America",
+  "Thor",
+  "The Incredible Hulk",
+  "Black Widow",
+  "Spider-Man",
+  "Black Panther",
+  "Loki",
+  "Thanos",
+  "Groot"
+ ],
+ "starter": [
+  "Bulbasaur",
+  "Charmander",
+  "Squirtle",
+  "Chikorita",
+  "Cyndaquil",
+  "Totodile",
+  "Treecko",
+  "Torchic",
+  "Mudkip",
+  "Pikachu"
+ ],
+ "legendary": [
+  "Mewtwo",
+  "Mew",
+  "Articuno",
+  "Zapdos",
+  "Moltres",
+  "Lugia",
+  "Ho-Oh",
+  "Rayquaza",
+  "Groudon",
+  "Kyogre"
+ ],
+ "avengers": [
+  "Iron Man",
+  "Captain America",
+  "Thor",
+  "The Incredible Hulk",
+  "Black Widow",
+  "Hawkeye",
+  "Black Panther",
+  "Doctor Strange",
+  "Spider-Man",
+  "The Falcon",
+  "Bucky Barnes",
+  "Nick Fury"
+ ],
+ "guardians of the galaxy": [
+  "Groot"
+ ],
+ "fantastic four": [
+  "Mr. Fantastic",
+  "Invisible Girl",
+  "Human Torch",
+  "The Thing",
+  "Doctor Doom"
+ ],
+ "sinister six": [
+  "Doctor Octopus",
+  "Green Goblin",
+  "Venom"
+ ],
+ "defenders": [
+  "Daredevil",
+  "Luke Cage",
+  "Iron Fist",
+  "The Punisher"
+ ],
+ "asgard": [
+  "Thor",
+  "Loki",
+  "Odin"
+ ],
+ "brotherhood of mutants": [
+  "Magneto"
+ ],
+ "spider family": [
+  "Spider-Man",
+  "Spider-Man (black suit)",
+  "Peter Parker",
+  "Venom",
+  "Green Goblin",
+  "Doctor Octopus"
+ ],
+ "bat family": [
+  "Batman",
+  "Robin",
+  "Alfred Pennyworth",
+  "James Gordon",
+  "Lucius Fox",
+  "Catwoman"
+ ],
+ "rogues gallery": [
+  "The Joker",
+  "The Penguin",
+  "The Riddler",
+  "Catwoman",
+  "Harley Quinn",
+  "Bane",
+  "Scarecrow",
+  "Ra's al Ghul"
+ ],
+ "suicide squad": [
+  "Harley Quinn"
+ ],
+ "teen titans": [
+  "Robin",
+  "Kid Flash"
+ ],
+ "superman family": [
+  "Superman",
+  "Supergirl",
+  "Krypto",
+  "Lex Luthor",
+  "Bizarro"
+ ],
+ "kryptonian": [
+  "Superman",
+  "Supergirl",
+  "Krypto",
+  "Bizarro"
+ ],
+ "rebel alliance": [
+  "Luke Skywalker",
+  "Princess Leia",
+  "Han Solo",
+  "Chewbacca",
+  "Lando Calrissian",
+  "Jyn Erso",
+  "Cassian Andor",
+  "Mon Mothma",
+  "Hera Syndulla",
+  "Saw Gerrera",
+  "Baze Malbus",
+  "Chirrut Îmwe"
+ ],
+ "galactic empire": [
+  "Darth Vader",
+  "Emperor Palpatine",
+  "Grand Moff Tarkin",
+  "Stormtrooper",
+  "Grand Admiral Thrawn",
+  "Moff Gideon"
+ ],
+ "skywalker family": [
+  "Luke Skywalker",
+  "Anakin Skywalker",
+  "Darth Vader",
+  "Princess Leia",
+  "Kylo Ren",
+  "Padmé Amidala"
+ ],
+ "clone wars": [
+  "Anakin Skywalker",
+  "Ahsoka Tano",
+  "Obi-Wan Kenobi",
+  "Captain Rex",
+  "Count Dooku",
+  "General Grievous",
+  "Asajj Ventress",
+  "Cad Bane",
+  "Padmé Amidala",
+  "Yoda"
+ ],
+ "ghost crew": [
+  "Hera Syndulla",
+  "Kanan Jarrus",
+  "Ezra Bridger",
+  "Sabine Wren",
+  "Garazeb Orrelios",
+  "Chopper"
+ ],
+ "mandalorians": [
+  "The Mandalorian (Din Djarin)",
+  "Bo-Katan Kryze",
+  "Sabine Wren",
+  "Boba Fett",
+  "Grogu"
+ ],
+ "rogue one": [
+  "Jyn Erso",
+  "Cassian Andor",
+  "Baze Malbus",
+  "Chirrut Îmwe",
+  "Saw Gerrera"
+ ],
+ "hogwarts": [
+  "Harry Potter",
+  "Hermione Granger",
+  "Ron Weasley",
+  "Albus Dumbledore",
+  "Severus Snape",
+  "Minerva McGonagall",
+  "Rubeus Hagrid",
+  "Draco Malfoy"
+ ],
+ "gryffindor": [
+  "Harry Potter",
+  "Hermione Granger",
+  "Ron Weasley",
+  "Albus Dumbledore",
+  "Minerva McGonagall",
+  "Rubeus Hagrid"
+ ],
+ "slytherin": [
+  "Severus Snape",
+  "Draco Malfoy",
+  "Lord Voldemort"
+ ],
+ "death eaters": [
+  "Lord Voldemort",
+  "Draco Malfoy",
+  "Severus Snape"
+ ],
+ "golden trio": [
+  "Harry Potter",
+  "Hermione Granger",
+  "Ron Weasley"
+ ],
+ "fellowship": [
+  "Frodo Baggins",
+  "Gandalf",
+  "Aragorn",
+  "Legolas",
+  "Gimli"
+ ],
+ "team rocket": [
+  "Jessie",
+  "James",
+  "Meowth",
+  "Arbok",
+  "Weezing",
+  "Wobbuffet",
+  "Ekans",
+  "Koffing"
+ ],
+ "gym leaders": [
+  "Brock",
+  "Misty"
+ ],
+ "ash's team": [
+  "Ash Ketchum",
+  "Pikachu",
+  "Brock",
+  "Misty",
+  "Togepi",
+  "Psyduck",
+  "Onix",
+  "Staryu"
+ ],
+ "eeveelutions": [
+  "Eevee",
+  "Vaporeon",
+  "Jolteon",
+  "Flareon",
+  "Espeon",
+  "Umbreon",
+  "Leafeon",
+  "Glaceon",
+  "Sylveon"
+ ],
+ "legendary birds": [
+  "Articuno",
+  "Zapdos",
+  "Moltres"
+ ],
+ "legendary beasts": [
+  "Raikou",
+  "Entei",
+  "Suicune"
+ ],
+ "autobots": [
+  "Optimus Prime",
+  "Bumblebee"
+ ],
+ "decepticons": [
+  "Megatron"
+ ],
+ "ninja turtles": [
+  "Leonardo",
+  "Michelangelo",
+  "Donatello",
+  "Raphael",
+  "Leonardo, Michelangelo, Donatello & Raphael",
+  "The Shredder"
+ ],
+ "mystery inc": [
+  "Scooby-Doo",
+  "Shaggy Rogers"
+ ],
+ "sensational six": [
+  "Mickey Mouse",
+  "Minnie Mouse",
+  "Donald Duck",
+  "Goofy",
+  "Pluto"
+ ],
+ "fab five": [
+  "Mickey Mouse",
+  "Minnie Mouse",
+  "Donald Duck",
+  "Goofy",
+  "Pluto"
+ ],
+ "straw hats": [
+  "Monkey D. Luffy",
+  "Roronoa Zoro",
+  "Nami",
+  "Sanji",
+  "Usopp",
+  "Tony Tony Chopper"
+ ],
+ "z fighters": [
+  "Son Goku",
+  "Son Gohan",
+  "Vegeta",
+  "Piccolo",
+  "Krillin"
+ ],
+ "saiyans": [
+  "Son Goku",
+  "Son Gohan",
+  "Vegeta"
+ ],
+ "team 7": [
+  "Naruto Uzumaki",
+  "Sasuke Uchiha",
+  "Sakura Haruno",
+  "Kakashi Hatake"
+ ],
+ "bladebreakers": [
+  "Tyson Granger",
+  "Kai Hiwatari",
+  "Max Tate",
+  "Dragoon",
+  "Dranzer",
+  "Draciel",
+  "Driger"
+ ],
+ "egyptian gods": [
+  "Obelisk the Tormentor",
+  "Slifer the Sky Dragon",
+  "The Winged Dragon of Ra"
+ ],
+ "team avatar": [
+  "Aang",
+  "Katara",
+  "Sokka",
+  "Toph",
+  "Prince Zuko",
+  "Appa",
+  "Momo"
+ ],
+ "fire nation": [
+  "Prince Zuko",
+  "Princess Azula",
+  "Uncle Iroh"
+ ],
+ "mushroom kingdom": [
+  "Mario",
+  "Luigi",
+  "Princess Peach",
+  "Princess Daisy",
+  "Toad",
+  "Yoshi",
+  "Rosalina"
+ ],
+ "koopa troop": [
+  "Bowser",
+  "Bowser Jr.",
+  "Koopa Troopa",
+  "Goomba"
+ ],
+ "kong family": [
+  "Donkey Kong",
+  "Diddy Kong",
+  "Cranky Kong"
+ ],
+ "team sonic": [
+  "Sonic the Hedgehog",
+  "Tails",
+  "Knuckles the Echidna",
+  "Amy Rose"
+ ],
+ "pac man ghosts": [
+  "Blinky",
+  "Pinky"
+ ],
+ "foxhound": [
+  "Solid Snake",
+  "Liquid Snake",
+  "Revolver Ocelot",
+  "Psycho Mantis",
+  "Gray Fox",
+  "Big Boss"
+ ],
+ "avalanche": [
+  "Cloud Strife",
+  "Tifa Lockhart",
+  "Barret Wallace",
+  "Aerith Gainsborough"
+ ],
+ "shadaloo": [
+  "M. Bison",
+  "Balrog",
+  "Vega",
+  "Sagat"
+ ],
+ "horde": [
+  "Warchief Thrall",
+  "Sylvanas Windrunner"
+ ],
+ "alliance": [
+  "Jaina Proudmoore"
+ ],
+ "the seven": [
+  "Homelander",
+  "Queen Maeve",
+  "A-Train",
+  "The Deep",
+  "Black Noir",
+  "Starlight"
+ ],
+ "the boys": [
+  "Billy Butcher",
+  "Hughie Campbell",
+  "Mother's Milk",
+  "Frenchie",
+  "Kimiko"
+ ],
+ "house stark": [
+  "Eddard Stark",
+  "Robb Stark",
+  "Sansa Stark",
+  "Arya Stark",
+  "Jon Snow"
+ ],
+ "house lannister": [
+  "Tywin Lannister",
+  "Cersei Lannister",
+  "Jaime Lannister",
+  "Tyrion Lannister"
+ ],
+ "house targaryen": [
+  "Daenerys Targaryen"
+ ],
+ "house atreides": [
+  "Paul Atreides",
+  "Lady Jessica",
+  "Gurney Halleck"
+ ],
+ "house harkonnen": [
+  "Baron Harkonnen",
+  "Feyd-Rautha",
+  "Glossu Rabban"
+ ],
+ "fremen": [
+  "Chani",
+  "Stilgar"
+ ],
+ "the party": [
+  "Mike Wheeler",
+  "Dustin Henderson",
+  "Lucas Sinclair",
+  "Will Byers",
+  "Eleven",
+  "Max Mayfield"
+ ],
+ "simpson family": [
+  "Homer Simpson",
+  "Marge Simpson",
+  "Bart Simpson",
+  "Lisa Simpson",
+  "Maggie Simpson"
+ ],
+ "griffin family": [
+  "Peter Griffin",
+  "Lois Griffin",
+  "Meg Griffin",
+  "Chris Griffin",
+  "Stewie Griffin",
+  "Brian Griffin"
+ ],
+ "soprano family": [
+  "Tony Soprano",
+  "Carmela Soprano",
+  "Meadow Soprano",
+  "A.J. Soprano",
+  "Corrado 'Junior' Soprano"
+ ],
+ "shelby family": [
+  "Thomas Shelby",
+  "Arthur Shelby",
+  "Ada Thorne"
+ ],
+ "winchesters": [
+  "Dean Winchester",
+  "Sam Winchester",
+  "John Winchester",
+  "Mary Winchester"
+ ],
+ "scooby gang": [
+  "Buffy Summers",
+  "Willow Rosenberg",
+  "Xander Harris",
+  "Rupert Giles",
+  "Cordelia Chase"
+ ],
+ "smith family": [
+  "Rick Sanchez",
+  "Morty Smith",
+  "Summer Smith",
+  "Beth Smith",
+  "Jerry Smith"
+ ],
+ "flintstones": [
+  "Fred Flintstone",
+  "Wilma Flintstone",
+  "Barney Rubble",
+  "Betty Rubble",
+  "Dino"
+ ],
+ "addams family": [
+  "Gomez Addams",
+  "Wednesday Addams"
+ ],
+ "bikini bottom": [
+  "SpongeBob SquarePants",
+  "Patrick Star",
+  "Squidward Tentacles",
+  "Mr. Krabs",
+  "Plankton",
+  "Sandy Cheeks",
+  "Gary the Snail"
+ ],
+ "pride lands": [
+  "Simba",
+  "Mufasa",
+  "Nala",
+  "Scar",
+  "Timon",
+  "Pumbaa",
+  "Rafiki"
+ ],
+ "hundred acre wood": [
+  "Winnie-the-Pooh",
+  "Tigger"
+ ],
+ "muppets": [
+  "Kermit the Frog",
+  "Miss Piggy",
+  "Fozzie Bear",
+  "Gonzo",
+  "Animal",
+  "Swedish Chef",
+  "Scooter"
+ ],
+ "smurfs": [
+  "Papa Smurf",
+  "Smurfette"
+ ]
 }

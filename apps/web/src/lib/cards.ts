@@ -374,20 +374,34 @@ function wordMatches(token: string, word: string): boolean {
  * so it works offline and says exactly what it will find.
  */
 const CONCEPT_MAP: Map<string, Set<string>> = new Map(
-  Object.entries(CONCEPTS as Record<string, string[]>).map(([k, v]) => [k, new Set(v)]),
+  Object.entries(CONCEPTS as Record<string, string[]>).map(([k, v]) => [normalise(k), new Set(v)]),
 )
+const CONCEPT_CACHE = new Map<string, Map<string, number> | null>()
 
-/** The characters an idea stands for, allowing for a plural ("jedis",
-    "villains", "princesses") and a hyphen ("x-men"). */
-function conceptFor(q: string): Set<string> | null {
-  const k = q.replace(/-/g, ' ')
-  return (
-    CONCEPT_MAP.get(k) ??
-    CONCEPT_MAP.get(k.replace(/es$/, '')) ??
-    CONCEPT_MAP.get(k.replace(/s$/, '')) ??
-    CONCEPT_MAP.get(k.replace(/ies$/, 'y')) ??
-    null
-  )
+/**
+ * The characters an idea stands for. Takes a plural or a singular
+ * ("villains", "avenger"), and the start or end of a group's name, so
+ * "rebel" finds the Rebel Alliance and "stark" finds House Stark.
+ */
+function conceptFor(q: string): Map<string, number> | null {
+  if (CONCEPT_CACHE.has(q)) return CONCEPT_CACHE.get(q)!
+  const forms = new Set([q, q.replace(/es$/, ''), q.replace(/s$/, ''), q.replace(/ies$/, 'y'), `${q}s`])
+  // Each name with its place in the list, which is written most relevant first.
+  let hit: Map<string, number> | null = null
+  if (q.length >= 3) {
+    for (const [key, names] of CONCEPT_MAP) {
+      const words = key.split(' ')
+      const match = [...forms].some(
+        (f) => key === f || (words.length > 1 && f.length >= 4 && (key.startsWith(`${f} `) || key.endsWith(` ${f}`))),
+      )
+      if (match) {
+        hit ??= new Map()
+        for (const n of names) if (!hit.has(n)) hit.set(n, hit.size)
+      }
+    }
+  }
+  CONCEPT_CACHE.set(q, hit)
+  return hit
 }
 
 /** Whether a card matches what was typed. */
@@ -413,18 +427,26 @@ export function matchesSearch(card: Card, query: string): boolean {
  * How well a card matches, for ordering search suggestions. Lower is better;
  * -1 is no match. A card found only by the typo-tolerant comparison comes
  * last (Joe, 13 Dec), after every card that holds the words as typed.
- *   0 the name starts with it, 1 a word of the name starts with it,
- *   2 the name holds it, 3 the franchise, set or Pokédex details hold it,
- *   4 found only by allowing for a typo.
+ *   0 the whole name, 0.5 whole words of it, 1 the start of the name,
+ *   1.5 the start of a word in it, 2 anywhere in it, 2.5 a character the
+ *   vocabulary lists for that idea, 3 the franchise, set or Pokédex
+ *   details hold it, 4 found only by allowing for a typo.
  */
 export function searchTier(card: Card, query: string): number {
   if (!matchesSearch(card, query)) return -1
   const q = normalise(query)
   const name = normalise(card.character)
-  if (name.startsWith(q)) return 0
-  if (name.split(' ').some((w) => w.startsWith(q))) return 1
+  const words = name.split(' ')
+  if (name === q) return 0
+  // A whole word beats the start of one: "zoro" is Roronoa Zoro, not Zoroark.
+  if (name.startsWith(`${q} `) || words.includes(q)) return 0.5
+  if (name.startsWith(q)) return 1
+  if (words.some((w) => w.startsWith(q))) return 1.5
   if (name.includes(q) || name.replace(/ /g, '').includes(q.replace(/ /g, ''))) return 2
-  if (conceptFor(q)?.has(card.character)) return 2
+  // An idea's characters come after names that hold the words, in the
+  // order the vocabulary lists them.
+  const place = conceptFor(q)?.get(card.character)
+  if (place !== undefined) return 2.5 + place / 1000
   const h = haystack(card)
   if (/^[0-9]+$/.test(q) || h.plain.includes(q)) return 3
   const compact = q.replace(/ /g, '')
