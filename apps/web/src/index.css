@@ -9175,7 +9175,7 @@ body {
   .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)),
   .toolbar .controls .pill-select.is-set { background: rgba(247, 183, 13, 0.12); border-color: rgba(247, 183, 13, 0.55); }
   .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) .pill-label,
-  .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) select { color: var(--accent); }
+  .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) select { color: #e8e9ec; }
 
   /* The switches: no "Include" word, no switch track, just buttons. */
   .toolbar .ticks-wrap { display: contents; }
@@ -9245,7 +9245,7 @@ body {
     background: rgba(247, 183, 13, 0.12); border-color: rgba(247, 183, 13, 0.55);
   }
   .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) .pill-label,
-  .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) select { color: var(--accent); }
+  .toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) select { color: #e8e9ec; }
 
   /* The switches: a "Show" caption and a two-column grid of buttons. */
   .toolbar .controls:not(.is-collapsed) .ticks-wrap { flex: 1 1 100%; }
@@ -9360,7 +9360,7 @@ body {
 .toolbar .controls .pill-select { color: #e8e9ec; }
 .toolbar .controls .pill-select .pill-label,
 .toolbar .controls .pill-select select { color: inherit !important; font-weight: 500 !important; }
-.toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) { color: var(--accent); }
+.toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) { color: #e8e9ec; }
 @media (min-width: 641px) {
   .toolbar .controls .pill-select .pill-label,
   .toolbar .controls .pill-select select { font-size: 0.75rem !important; font-family: var(--tb-sans) !important; }
@@ -9716,10 +9716,18 @@ html, body { overscroll-behavior-y: none; }
 /* On hover, the sticker, oddball and cameo tags of an entry with a stand-in
    lift a touch with the card, and so does a "no picture" placeholder
    (Joe, 13 Dec). Less than the card's own 3px. */
-.tile-tag, .no-card-art { transition: transform var(--ease); }
+/* Hovering a card that the Stickers, Oddballs, Cameos or No picture switch
+   would swap lifts that switch a little, so the reader sees what it does
+   (Joe, 13 Dec). Only cards with a stand-in count: the switch would change
+   nothing for the others. */
+.toolbar .ticks .tick-row { transition: transform var(--ease); }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .card-tile:hover .tile-tag.tag-lifts { transform: translateY(-2px); }
-  .card-tile:hover .no-card-art { transform: translateY(-2px); }
+  body:has(.card-tile:hover .tag-sticker.tag-lifts) .toolbar .ticks .tick-row[data-tick='stickers'],
+  body:has(.card-tile:hover .tag-oddball.tag-lifts) .toolbar .ticks .tick-row[data-tick='oddballs'],
+  body:has(.card-tile:hover .tag-cameo.tag-lifts) .toolbar .ticks .tick-row[data-tick='cameos'],
+  body:has(.card-tile:hover .no-card-art) .toolbar .ticks .tick-row[data-tick='pictures'] {
+    transform: translateY(-2px);
+  }
 }
 
 /* Pokémon TCG only sits the same distance from its neighbour as the other
@@ -9806,7 +9814,7 @@ html, body { overscroll-behavior-y: none; }
 }
 
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
-  .topbar-random,
+  .topbar-random-text,
   .hero-link > span:not(.hero-link-arrow),
   .hero-year,
   .result-count,
@@ -9943,3 +9951,48 @@ html, body { overscroll-behavior-y: none; }
   background-position: bottom;
   background-repeat: no-repeat;
 }
+
+/* A franchise other than All: the box stays solid like the rest and takes
+   the ramp as a ring, with the ramp in its name and the choice in white
+   (Joe, 13 Dec). A select draws its own text, which can't carry a
+   gradient, hence white rather than ramp for the value. */
+.toolbar .controls .pill-select.w-universe:has(option[value="All"]:not(:checked)),
+.toolbar .controls .pill-select.is-set {
+  position: relative;
+  background: #16191e;
+  border-color: transparent;
+}
+.toolbar .controls .pill-select.w-universe:has(option[value="All"]:not(:checked))::after,
+.toolbar .controls .pill-select.is-set::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: var(--brand-ramp);
+  pointer-events: none;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+.toolbar .controls .pill-select.w-universe:has(option[value="All"]:not(:checked)) select,
+.toolbar .controls .pill-select.is-set select {
+  color: #e8e9ec;
+}
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .toolbar .controls .pill-select.w-universe:has(option[value="All"]:not(:checked)) .pill-label,
+  .toolbar .controls .pill-select.is-set .pill-label {
+    background-image: var(--ramp-ink);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+/* Random FRC and the hero's four buttons are solid too, so the mesh no
+   longer shows through them (Joe, 13 Dec). */
+.topbar-random,
+.hero-link {
+  background: #16191e;
+}
+.hero-link:hover { background: #1b1f25; }

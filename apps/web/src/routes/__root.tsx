@@ -275,7 +275,7 @@ function TopRandom() {
         <circle cx="4.6" cy="11.4" r="1.25" />
         <circle cx="11.4" cy="11.4" r="1.25" />
       </svg>
-      Random FRC
+      <span className="topbar-random-text">Random FRC</span>
     </button>
   )
 }

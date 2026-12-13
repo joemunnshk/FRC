@@ -323,7 +323,7 @@ function TickRow({
     leaveTimer.current = window.setTimeout(() => setHover(false), 120)
   }
   return (
-    <div className={rowClass ?? `tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`}>
+    <div className={rowClass ?? `tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`} data-tick={id}>
       {children}
       <button
         ref={btnRef}
@@ -2058,8 +2058,9 @@ function shownSort(sort: SortKey, _universe: string): SortKey {
 /** What kind of entry a tile is, in small tags on the photo's corner:
  *  a sticker, an oddball, a cameo, or (outside that list) a franchise first. */
 function TileTags({ card, tab }: { card: Card; tab: Tab }) {
-  /* The third value: the entry has a stand-in of the other kind, so its tag
-     lifts a little with the card on hover (Joe, 13 Dec). */
+  /* The third value: the entry has a stand-in of the other kind, so
+     hovering the card lifts the matching switch in the toolbar a little,
+     a hint that the switch swaps it (Joe, 13 Dec). */
   const tags: [string, string, boolean][] = []
   if (tab !== 'universe' && FIRST_IDS.has(card.id)) tags.push(['first', 'Franchise first', false])
   if (card.sticker) tags.push(['sticker', 'Sticker', !!card.cardInstead])
