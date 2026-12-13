@@ -459,9 +459,35 @@ export function matchesSearch(card: Card, query: string): boolean {
   if (normalise(card.character).includes(q) || ` ${h.plain}`.includes(` ${q}`)) return true
   const compact = q.replace(/ /g, '')
   if (compact.length >= 2 && runTogether(h.plain, compact)) return true
+  const exact = q.split(' ').every((token) => h.words.some((word) => wordMatches(token, word, false)))
+  if (exact) return true
+  /* The hard rule (Joe, 13 Dec): allowing for a typo is a fallback. It runs
+     only when nothing in the collection holds the words as typed, so a real
+     word never brings in look-alikes ("iron" found "wrong" and "front"). */
+  if (anyExact(q)) return false
   return q.split(' ').every(
     (token) => h.words.some((word) => wordMatches(token, word, false)) || h.nameWords.some((word) => wordMatches(token, word)),
   )
+}
+
+/** Whether any card matches the query without allowing for a typo. */
+const EXACT_CACHE = new Map<string, boolean>()
+function anyExact(q: string): boolean {
+  const known = EXACT_CACHE.get(q)
+  if (known !== undefined) return known
+  const tokens = q.split(' ')
+  const compact = q.replace(/ /g, '')
+  const concept = conceptFor(q)
+  const hit = cards.some((card) => {
+    if (concept?.has(card.character)) return true
+    const h = haystack(card)
+    if (normalise(card.character).includes(q) || ` ${h.plain}`.includes(` ${q}`)) return true
+    if (compact.length >= 2 && runTogether(h.plain, compact)) return true
+    return tokens.every((token) => h.words.some((word) => wordMatches(token, word, false)))
+  })
+  if (EXACT_CACHE.size > 500) EXACT_CACHE.clear()
+  EXACT_CACHE.set(q, hit)
+  return hit
 }
 
 /**

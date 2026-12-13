@@ -23,23 +23,23 @@
     {
       "id": "stickers",
       "term": "Stickers",
-      "body": "Turn off to swap each sticker for the same character’s first card that is not a sticker."
+      "body": "Stickers count as firsts here, so for some characters the first thing ever printed is a sticker."
     },
     {
       "id": "oddballs",
       "term": "Oddballs",
-      "body": "Turn off to swap menko, phone cards, Carddass, playing cards, giveaways and other non-standard cards for the character’s first standard trading card. We’re open to feedback on what counts as an oddball.",
+      "body": "Menko, phone cards, Carddass, playing cards, giveaways and other non-standard cards. With oddballs off, an oddball still shows if the character has no standard card. We’re open to feedback on what counts as an oddball.",
       "link": "Tell us what you think"
     },
     {
       "id": "cameos",
       "term": "Cameos",
-      "body": "Turn off to swap each cameo for the first card the character is the subject of. A cameo is a card where the character is there but is not what the card is about: small or in the background, cut off, seen from behind, one face in a group, or shown only as a logo, a silhouette or a toy. Where no such card has been found yet, the cameo stays."
+      "body": "A cameo is a card where the character is there but is not what the card is about: small or in the background, cut off, seen from behind, one face in a group, or shown only as a logo, a silhouette or a toy."
     },
     {
       "id": "tcg",
       "term": "Pokémon TCG only",
-      "body": "Shows each Pokémon’s first card from the Pokémon Trading Card Game, the one people play. Without it you see the first card of any kind. For 182 of the 1,025 that is not a game card, but a card or sticker from another maker such as Bandai."
+      "body": "The Pokémon Trading Card Game, the one people play. For 182 of the 1,025 Pokémon the first card of any kind is not a game card but a card or sticker from another maker, such as Bandai."
     },
     {
       "id": "pictures",
