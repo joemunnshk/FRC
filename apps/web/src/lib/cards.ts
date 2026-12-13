@@ -1,3 +1,4 @@
+import fameData from '../data/fame.json'
 import raw from '../data/cards.json'
 import HEAD_IDS from '../data/heads.json'
 import POKEDEX from '../data/pokedex.json'
@@ -6,7 +7,7 @@ import { firstsUniverse, getUniverse } from './universes'
 export * from './cardBasics'
 import type { Card, Category, DexEntry, Tab, View } from './cardBasics'
 import { TAB_IDS } from './cardBasics'
-import { dexArt, isFranchiseFirst, setFranchiseFirstIds } from './cardBasics'
+import { dexArt, setFranchiseFirstIds } from './cardBasics'
 
 export const cards = raw as Card[]
 
@@ -523,32 +524,33 @@ export function searchTier(card: Card, query: string): number {
 }
 
 /**
- * How iconic a card is, for ordering search results among equally good
- * matches: Iron Man before Iron Fist. The parts, largest first: a place on
- * the list of the most famous characters, being the first card of its
- * franchise, how many copies collectors have had graded, what it sells for,
- * and how big its franchise is.
+ * How iconic a card is: would most people recognise the character? Built by
+ * scripts/fame/score.mjs from how many Wikipedia languages cover the
+ * character, how often the article is read, and how famous the franchise is
+ * (Joe, 13 Dec). Orders the "Most iconic" sort and breaks ties in search.
+ *
+ * A character added since the scores were last built gets an estimate from
+ * their franchise alone, scored as a character without an article of their
+ * own would be. The famous characters are already on the site, so a new one
+ * is most likely lesser known, and lands in the lower half; re-running
+ * scripts/fame/build.mjs and score.mjs gives them a real score.
  */
-const universeRevenue = new Map<string, number>()
-for (const c of cards) {
-  if (c.revenueBillions == null) continue
-  const u = getUniverse(c.franchise)
-  universeRevenue.set(u, Math.max(universeRevenue.get(u) ?? 0, c.revenueBillions))
-}
-const ICONIC = new Map<string, number>()
 export function iconicScore(card: Card): number {
-  const cached = ICONIC.get(card.id)
-  if (cached !== undefined) return cached
-  let score = 0
-  if (card.mediaRank != null) score += 100 - card.mediaRank
-  if (isFranchiseFirst(card)) score += 15
-  score += 8 * Math.log10((popValue(card) ?? 0) + 1)
-  score += 4 * Math.log10((priceValue(card) ?? 0) + 1)
-  score += 6 * Math.log10((universeRevenue.get(getUniverse(card.franchise)) ?? 0) + 1)
-  // The first 151 are the Pokémon nearly everyone can name.
-  if (card.dex && card.dex.no <= 151) score += 6
-  ICONIC.set(card.id, score)
-  return score
+  const s = fameData.cards[card.id as keyof typeof fameData.cards] as number | undefined
+  if (s !== undefined) return s
+  const f = universeFame(getUniverse(card.franchise))
+  return Math.min(3.2, 0.42 * f) + 0.25 * f
+}
+
+/** How famous a franchise is by its own article, for the Trading Card
+    Games list, where each entry stands for its game. */
+export function franchiseFame(franchise: string): number {
+  return (fameData.franchises[franchise as keyof typeof fameData.franchises] as number | undefined) ?? 0
+}
+
+/** How famous a franchise or universe is, for the Franchise Firsts list. */
+export function universeFame(universe: string): number {
+  return (fameData.universes[universe as keyof typeof fameData.universes] as number | undefined) ?? 0
 }
 
 export { getUniverse }

@@ -7029,8 +7029,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "",
-    "oddball": true
+    "note": ""
   },
   {
     "id": "yogi-1961-barratt",
@@ -36371,9 +36370,29 @@
     "categories": [
       "rookies"
     ],
-    "note": "This is a ’happy families’ style card game (collect all four cards of a character), so it is an oddball; Princeton’s Cotsen Children’s Library dates its copy to about 1911 and says Buchel drew the deck in 1910, and a reissue of about 1912 by H. P. Gibson & Sons, made by De La Rue, has the same art with Peter Pan on card 2. His first standard card is Carreras Figures of Fiction #19 ’Peter Pan’ (UK, April 1924, 25 cards), and in the same year J. Milhoff’s Men of Genius card for Barrie shows a pirate scene from the play. No Edwardian (1904 to 1910) cigarette card, Liebig chromo or theatre card of Peter Pan is known, stage photos of Nina Boucicault and Pauline Chase as Peter exist only as postcards, and for the 1953 Disney film there are Rich’s coffee ’Never Land’ cards (Denmark, 196 cards, not confirmed) and Tobler items that look like postcards, with Upper Deck Disney Treasures #58 (2003) much later.",
+    "note": "This is a ’happy families’ style card game (collect all four cards of a character), so it is an oddball; Princeton’s Cotsen Children’s Library dates its copy to about 1911 and says Buchel drew the deck in 1910, and a reissue of about 1912 by H. P. Gibson & Sons, made by De La Rue, has the same art with Peter Pan on card 2. His first standard card is Carreras Figures of Fiction #19 (1924), shown when oddballs are hidden. In the same year J. Milhoff’s Men of Genius card for Barrie shows a pirate scene from the play. No Edwardian (1904 to 1910) cigarette card, Liebig chromo or theatre card of Peter Pan is known, stage photos of Nina Boucicault and Pauline Chase as Peter exist only as postcards, and for the 1953 Disney film there are Rich’s coffee ’Never Land’ cards (Denmark, 196 cards, not confirmed) and Tobler items that look like postcards, with Upper Deck Disney Treasures #58 (2003) much later.",
     "oddball": true,
-    "noteKind": "info"
+    "noteKind": "info",
+    "ordinaryInstead": "peter-pan-1924-carreras-figures-of-fiction-19"
+  },
+  {
+    "id": "peter-pan-1924-carreras-figures-of-fiction-19",
+    "franchise": "Peter Pan",
+    "character": "Peter Pan",
+    "year": 1924,
+    "setInfo": "Carreras Figures of Fiction #19 ‘Peter Pan’ (UK, April 1924, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card. The earlier 1910 card game is an oddball.",
+    "noteKind": "info",
+    "released": "1924-04"
   },
   {
     "id": "elmo-1992-idolmaker-46",

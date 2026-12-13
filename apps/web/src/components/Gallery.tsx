@@ -18,6 +18,8 @@ import {
   TAB_BLURBS,
   compareChronologically,
   iconicScore,
+  universeFame,
+  franchiseFame,
   PRICE_BASIS_LABEL,
   priceValue,
   listPrice,
@@ -1130,7 +1132,14 @@ export function HomePage() {
          one score that also weighs how big each franchise is. Rough by
          design: there is no single measure of fame. */
       if (by === 'iconic' || by === 'iconic-low') {
-        const d = universe !== 'All' ? compareIconic(a, b) : iconicScore(b) - iconicScore(a) || compareChronologically(a, b)
+        /* Franchise Firsts is a list of franchises, so it goes by how famous
+           the franchise is, and Trading Card Games by the game; the other
+           lists by the character. */
+        const d =
+          (tab === 'universe' ? universeFame(getUniverse(b.franchise)) - universeFame(getUniverse(a.franchise)) : 0) ||
+          (tab === 'tcg' ? franchiseFame(b.franchise) - franchiseFame(a.franchise) : 0) ||
+          iconicScore(b) - iconicScore(a) ||
+          compareChronologically(a, b)
         return by === 'iconic' ? d : -d
       }
       if (sort === 'dex') return (a.dex?.no ?? 9999) - (b.dex?.no ?? 9999)
@@ -1710,7 +1719,11 @@ export function HomePage() {
                     checked={tcgOnly}
                     onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
                   />
-                  <span>Pokémon TCG only</span>
+                  {/* "Pokémon" drops on narrower screens, so the Pokémon
+                      list's filters keep to one line (Joe, 13 Dec). */}
+                  <span>
+                    <span className="tcg-full">Pokémon </span>TCG only
+                  </span>
                 </label>
               </TickRow>
             )}
@@ -2034,13 +2047,6 @@ export function HomePage() {
 
 const FIRST_IDS = new Set(universeFirsts.map((c) => c.id))
 
-/**
- * "Most iconic", for a list narrowed to one franchise (Joe, 13 Dec). There is
- * no single measure of fame, so it reads the signals the data has, in order:
- * the site's own ranking of the most famous characters, then the franchise's
- * first card, then how many copies collectors have sent to PSA, then what
- * the card sells for. Release order settles anything left.
- */
 /** Franchise revenue was taken out as a sort (Joe, 13 Dec); old links
     that ask for it get oldest first. Most and least iconic work on every
     list, across franchises too (Joe, 13 Dec). */
@@ -2049,35 +2055,21 @@ function shownSort(sort: SortKey, _universe: string): SortKey {
   return sort
 }
 
-function compareIconic(a: Card, b: Card): number {
-  const ra = a.mediaRank ?? Infinity
-  const rb = b.mediaRank ?? Infinity
-  if (ra !== rb) return ra - rb
-  const fa = FIRST_IDS.has(a.id) ? 0 : 1
-  const fb = FIRST_IDS.has(b.id) ? 0 : 1
-  if (fa !== fb) return fa - fb
-  const pa = popValue(a) ?? -1
-  const pb = popValue(b) ?? -1
-  if (pa !== pb) return pb - pa
-  const va = priceValue(a) ?? -1
-  const vb = priceValue(b) ?? -1
-  if (va !== vb) return vb - va
-  return compareChronologically(a, b)
-}
-
 /** What kind of entry a tile is, in small tags on the photo's corner:
  *  a sticker, an oddball, a cameo, or (outside that list) a franchise first. */
 function TileTags({ card, tab }: { card: Card; tab: Tab }) {
-  const tags: [string, string][] = []
-  if (tab !== 'universe' && FIRST_IDS.has(card.id)) tags.push(['first', 'Franchise first'])
-  if (card.sticker) tags.push(['sticker', 'Sticker'])
-  if (card.oddball) tags.push(['oddball', 'Oddball'])
-  if (card.cameo) tags.push(['cameo', 'Cameo'])
+  /* The third value: the entry has a stand-in of the other kind, so its tag
+     lifts a little with the card on hover (Joe, 13 Dec). */
+  const tags: [string, string, boolean][] = []
+  if (tab !== 'universe' && FIRST_IDS.has(card.id)) tags.push(['first', 'Franchise first', false])
+  if (card.sticker) tags.push(['sticker', 'Sticker', !!card.cardInstead])
+  if (card.oddball) tags.push(['oddball', 'Oddball', !!card.ordinaryInstead])
+  if (card.cameo) tags.push(['cameo', 'Cameo', !!card.starringInstead])
   if (!tags.length) return null
   return (
     <span className="tile-tags">
-      {tags.map(([k, label]) => (
-        <span key={k} className={`tile-tag tag-${k}`}>
+      {tags.map(([k, label, lifts]) => (
+        <span key={k} className={`tile-tag tag-${k}${lifts ? ' tag-lifts' : ''}`}>
           {label}
         </span>
       ))}

@@ -251,8 +251,14 @@ export type Tab = 'rookies' | 'universe' | 'tcg' | 'pokemon'
  * different sets and must not collapse into one.
  */
 export function getSetKey(setInfo: string): string {
+  /* The set's name only: no leading year ("1966 Donruss…" and "Donruss…"
+     are one set), and nothing after a number, quote, bracket, comma or
+     semicolon, where the explanations start (Joe, 13 Dec: Bucky Barnes, #4,
+     was sorting ahead of his own set's #1). */
   return setInfo
-    .split(/[#\u2014\u2013'\u2018\u2019"\u201c\u201d]/)[0]
+    .split(/[#(\u2014\u2013'\u2018\u2019"\u201c\u201d]/)[0]
+    .split(/[,;]/)[0]
+    .replace(/^\s*(?:c\.\s*)?\d{4}s?\b[\s:-]*/i, '')
     .trim()
     .replace(/[\s,;:-]+$/, '')
     .toLowerCase()

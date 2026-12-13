@@ -3005,7 +3005,10 @@ html.has-peek body {
   background: rgba(0, 0, 0, 0.72);
   overflow-y: auto;
   overscroll-behavior: contain;
-  animation: overlay-fade 180ms var(--ease);
+  /* Not var(--ease): that holds a duration too, which read here as a 150ms
+     delay, so the backdrop showed, vanished and faded back in (the Random
+     flash, Joe, 13 Dec). Both fills hold the start and end. */
+  animation: overlay-fade 180ms cubic-bezier(0.4, 0, 0.2, 1) both;
 }
 
 @keyframes overlay-fade {
@@ -3019,7 +3022,7 @@ html.has-peek body {
   width: min(1000px, 100%);
   background: var(--bg-page);
   box-shadow: 0 0 0 1px var(--border), 0 40px 100px rgba(0, 0, 0, 0.7);
-  animation: overlay-rise 220ms cubic-bezier(0.2, 0.9, 0.3, 1);
+  animation: overlay-rise 220ms cubic-bezier(0.2, 0.9, 0.3, 1) both;
 }
 
 @keyframes overlay-rise {
@@ -9674,3 +9677,105 @@ body { background: transparent; }
 /* The site ends at the foot of the footer: no rubber-band scroll past it,
    which showed a strip of black below the footer on a Mac (Joe, 13 Dec). */
 html, body { overscroll-behavior-y: none; }
+
+/* The top bar: the brand ramp runs all the way round it, as an oval with a
+   faint glow in the ramp's colours (Joe, 13 Dec, option 4). Replaces the
+   ramp line under the bar. */
+.topbar-inner {
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(color-mix(in srgb, var(--bg-page) 88%, #2a2a30), color-mix(in srgb, var(--bg-page) 88%, #2a2a30)) padding-box,
+    var(--brand-ramp) border-box;
+  box-shadow: 0 0 18px rgba(73, 187, 244, 0.12), 0 0 28px rgba(247, 183, 13, 0.1), 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+.topbar-inner::after { display: none; }
+@media (min-width: 641px) {
+  .topbar-inner { border-radius: 999px; padding-left: 1.4rem; padding-right: 0.9rem; }
+  .topbar-random { border-radius: 999px; }
+}
+
+/* The filter bar under the hero: no line above it, and the same space above
+   the boxes as below them (Joe, 13 Dec). Pinned, it keeps its own padding. */
+@media (min-width: 641px) {
+  .toolbar .tabs-row { border-bottom: 0; height: 0; overflow: hidden; }
+  .toolbar:not(.is-stuck) .controls { padding-top: 0; }
+  .toolbar .ticks { margin-top: 0; }
+}
+
+/* An unticked switch dresses like the dropdowns beside it; ticked, it goes
+   yellow as before (Joe, 13 Dec). */
+@media (min-width: 641px) {
+  .toolbar .ticks .tick-row:not(:has(input:checked)) {
+    background: #16191e;
+    border-color: #262a31;
+    color: #e8e9ec;
+  }
+  .toolbar .ticks .tick-row:not(:has(input:checked)) .tick-info { color: #6b707a; }
+}
+
+/* On hover, the sticker, oddball and cameo tags of an entry with a stand-in
+   lift a touch with the card, and so does a "no picture" placeholder
+   (Joe, 13 Dec). Less than the card's own 3px. */
+.tile-tag, .no-card-art { transition: transform var(--ease); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .card-tile:hover .tile-tag.tag-lifts { transform: translateY(-2px); }
+  .card-tile:hover .no-card-art { transform: translateY(-2px); }
+}
+
+/* Pokémon TCG only sits the same distance from its neighbour as the other
+   switches (Joe, 13 Dec). */
+@media (min-width: 641px) {
+  .toolbar .ticks .tick-row-apart { margin-left: 0; }
+}
+
+/* Each dropdown's name and its value are parted by a faint vertical rule
+   (Joe, 13 Dec): "Sort | Oldest first". */
+@media (min-width: 641px) {
+  .toolbar .controls .pill-select .pill-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-right: 0.3rem;
+  }
+  .toolbar .controls .pill-select .pill-label::after {
+    content: '';
+    width: 1px;
+    height: 14px;
+    background: rgba(255, 255, 255, 0.14);
+  }
+}
+
+/* The filter bar keeps to one line on every list, the Pokémon one included
+   (Joe, 13 Dec): Collections sizes to its text, the switches are a little
+   tighter, and "Pokémon TCG only" reads "TCG only" below 1440px. */
+@media (min-width: 1024px) {
+  .toolbar .controls { flex-wrap: nowrap; }
+  .toolbar .controls > * { flex-shrink: 0; }
+  .toolbar .pill-select.w-collections { width: auto; }
+  .toolbar .controls .pill-select .pill-label { gap: 0.45rem; }
+  .toolbar .ticks { padding-left: 0.6rem; margin-left: 0.3rem; flex-wrap: nowrap; }
+  .toolbar .ticks .tick-row .tick { padding-left: 0.55rem; }
+}
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .toolbar .tcg-full { display: none; }
+}
+
+/* The six photos in the hero's feature were padded to card shape with a
+   grey a shade lighter than the panel, in a strip down each side of the
+   slab. Here only, those strips are trimmed off so the slab sits on the
+   panel itself (Joe, 13 Dec). They measure 66 to 70px of 800 each side. */
+.hero-feature .hero-card img { clip-path: inset(0 8.4% 0 8.4%); }
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .toolbar .controls .pill-select { padding-left: 0.5rem; padding-right: 0.5rem; }
+  .toolbar .controls .pill-select .pill-label { gap: 0.35rem; margin-right: 0.2rem; }
+  .toolbar .ticks { padding-left: 0.45rem; margin-left: 0.2rem; }
+  .toolbar .ticks .tick-row .tick { padding-left: 0.45rem; padding-right: 0.35rem; }
+}
+/* Narrower still, the list's name stands alone in its box and the switches
+   drop their (i), which is what it takes to keep one line on a 1100px
+   window. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .toolbar .controls .coll-menu .pill-label { display: none; }
+  .toolbar .ticks .tick-row .tick-info { display: none; }
+  .toolbar .ticks .tick-row .tick { padding-right: 0.55rem; }
+}
