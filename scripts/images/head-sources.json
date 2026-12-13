@@ -4209,5 +4209,953 @@
     "wiki": "supernatural",
     "article": "Crowley",
     "file": "MS12x23.png"
+  },
+  "simon-belmont-1987-konami-chara": {
+    "source": "fandom",
+    "wiki": "castlevania.fandom.com",
+    "article": "Simon Belmont",
+    "file": "Simon_Belmont_-_Grimoire_of_Souls_-_02.png"
+  },
+  "alucard-1999-konami-collection": {
+    "source": "fandom",
+    "wiki": "castlevania.fandom.com",
+    "article": "Alucard",
+    "file": "SoN_Alucard_Main_Portrait.jpg"
+  },
+  "chris-redfield-1996-biohazard-telephone": {
+    "source": "fandom",
+    "wiki": "residentevil.fandom.com",
+    "article": "Chris Redfield",
+    "file": "ChrisBFull.png"
+  },
+  "chris-redfield-1997-bandai-carddass-163": {
+    "source": "fandom",
+    "wiki": "residentevil.fandom.com",
+    "article": "Chris Redfield",
+    "file": "ChrisBFull.png"
+  },
+  "jill-valentine-1996-biohazard-telephone": {
+    "source": "fandom",
+    "wiki": "residentevil.fandom.com",
+    "article": "Jill Valentine",
+    "file": "Jill_-_Death_Island_Render.png"
+  },
+  "jill-valentine-1997-bandai-carddass-164": {
+    "source": "fandom",
+    "wiki": "residentevil.fandom.com",
+    "article": "Jill Valentine",
+    "file": "Jill_-_Death_Island_Render.png"
+  },
+  "rathalos-2007-capcom-monster": {
+    "source": "fandom",
+    "wiki": "monsterhunter.fandom.com",
+    "article": "Rathalos",
+    "file": "MHWilds-Rathalos_Render_001.png"
+  },
+  "fox-mccloud-1993-merlin-collections-89": {
+    "source": "fandom",
+    "wiki": "starfox.fandom.com",
+    "article": "Fox McCloud",
+    "file": "Fox_McCloud_2026.png"
+  },
+  "falco-lombardi-1993-merlin-collections-90": {
+    "source": "fandom",
+    "wiki": "starfox.fandom.com",
+    "article": "Falco Lombardi",
+    "file": "Falco_Lombardi_2026.png"
+  },
+  "sora-2004-tomy-kingdom-p01": {
+    "source": "fandom",
+    "wiki": "kingdomhearts.fandom.com",
+    "article": "Sora",
+    "file": "Sora_KHIV_Render.png"
+  },
+  "sora-2004-tomy-kingdom-1": {
+    "source": "fandom",
+    "wiki": "kingdomhearts.fandom.com",
+    "article": "Sora",
+    "file": "Sora_KHIV_Render.png"
+  },
+  "riku-2004-tomy-kingdom-p09": {
+    "source": "fandom",
+    "wiki": "kingdomhearts.fandom.com",
+    "article": "Riku",
+    "file": "Riku_KHIII.png"
+  },
+  "riku-2005-tomy-kingdom-1": {
+    "source": "fandom",
+    "wiki": "kingdomhearts.fandom.com",
+    "article": "Riku",
+    "file": "Riku_KHIII.png"
+  },
+  "kairi-2005-tomy-kingdom-3": {
+    "source": "fandom",
+    "wiki": "kingdomhearts.fandom.com",
+    "article": "Kairi",
+    "file": "KairiKH3.png"
+  },
+  "ness-1999-cheestrings-nintendo": {
+    "source": "fandom",
+    "wiki": "earthbound.fandom.com",
+    "article": "Ness",
+    "file": "Ness_clay_model.png"
+  },
+  "marth-2004-ntt-publishing-5-001": {
+    "source": "fandom",
+    "wiki": "fireemblem.fandom.com",
+    "article": "Marth",
+    "file": "Fe1marthfalchion.png"
+  },
+  "joker-2016-sony-playstation-056": {
+    "source": "fandom",
+    "wiki": "megamitensei.fandom.com",
+    "article": "Ren Amamiya",
+    "file": "Persona_5_Hero.png"
+  },
+  "joker-2016-bushiroad-weiss-p5-s45-001": {
+    "source": "fandom",
+    "wiki": "megamitensei.fandom.com",
+    "article": "Ren Amamiya",
+    "file": "Persona_5_Hero.png"
+  },
+  "captain-olimar-2004-nintendo-pikmin-d001": {
+    "source": "fandom",
+    "wiki": "pikmin.fandom.com",
+    "article": "Captain Olimar",
+    "file": "Nice_Hey!_Pikmin_Olimar_Render.png"
+  },
+  "inkling-2016-bandai-splatoon": {
+    "source": "fandom",
+    "wiki": "splatoon.fandom.com",
+    "article": "Inklings",
+    "file": "S3_Inkling_Girl.png"
+  },
+  "inkling-2016-nintendo-splatoon": {
+    "source": "fandom",
+    "wiki": "splatoon.fandom.com",
+    "article": "Inklings",
+    "file": "S3_Inkling_Girl.png"
+  },
+  "inkling-2018-bandai-splatoon-1": {
+    "source": "fandom",
+    "wiki": "splatoon.fandom.com",
+    "article": "Inklings",
+    "file": "S3_Inkling_Girl.png"
+  },
+  "john-marston-2018-rockstar-games": {
+    "source": "fandom",
+    "wiki": "reddead.fandom.com",
+    "article": "John Marston",
+    "file": "John_Marston_TBTN_5_Cropped.png"
+  },
+  "arthur-morgan-2018-rockstar-games": {
+    "source": "fandom",
+    "wiki": "reddead.fandom.com",
+    "article": "Arthur Morgan",
+    "file": "Arthur_Morgan_Level_2.jpg"
+  },
+  "commander-shepard-2011-dark-horse-ks": {
+    "source": "fandom",
+    "wiki": "masseffect.fandom.com",
+    "article": "Commander Shepard",
+    "file": "MELE_Default_Shepards.png"
+  },
+  "marcus-fenix-2011-fantasy-flight": {
+    "source": "fandom",
+    "wiki": "gearsofwar.fandom.com",
+    "article": "Marcus Michael Fenix",
+    "file": "G5MarcusRender.png"
+  },
+  "chell-2015-cryptozoic-valve": {
+    "source": "wiki",
+    "wiki": "combineoverwiki.net",
+    "article": "Chell",
+    "file": "Chell_p2_portrait.jpg"
+  },
+  "ezio-auditore-da-firenze-2024-wizards-of-3": {
+    "source": "fandom",
+    "wiki": "assassinscreed.fandom.com",
+    "article": "Ezio Auditore da Firenze",
+    "file": "ACI-Ezio.png"
+  },
+  "altair-ibn-la-ahad-2024-wizards-of-sld-1558": {
+    "source": "fandom",
+    "wiki": "assassinscreed.fandom.com",
+    "article": "Altaïr Ibn-La'Ahad",
+    "file": "ACR_Altair_Render2.png"
+  },
+  "vault-boy-2018-dynamite-entertainment-1": {
+    "source": "fandom",
+    "wiki": "fallout.fandom.com",
+    "article": "Vault Boy",
+    "file": "Vault_Boy_New_Vegas.png"
+  },
+  "geralt-of-rivia-2007-kuznia-gier": {
+    "source": "fandom",
+    "wiki": "witcher.fandom.com",
+    "article": "Geralt of Rivia",
+    "file": "Netflix_geralt_shirt.jpg"
+  },
+  "mercy-2023-upper-deck-173": {
+    "source": "fandom",
+    "wiki": "overwatch.fandom.com",
+    "article": "Mercy",
+    "file": "OW2_Mercy.png"
+  },
+  "wraith-2024-bandai-candy": {
+    "source": "fandom",
+    "wiki": "apexlegends.fandom.com",
+    "article": "Wraith",
+    "file": "Wraith.jpg"
+  },
+  "bloodhound-2024-bandai-candy": {
+    "source": "fandom",
+    "wiki": "apexlegends.fandom.com",
+    "article": "Bloodhound",
+    "file": "Bloodhound.jpg"
+  },
+  "spyro-2011-activision-skylanders": {
+    "source": "fandom",
+    "wiki": "spyro.fandom.com",
+    "article": "Spyro the Dragon (character)",
+    "file": "Spyro_PS1_original.jpg"
+  },
+  "spyro-2012-topps-skylanders-5": {
+    "source": "fandom",
+    "wiki": "spyro.fandom.com",
+    "article": "Spyro the Dragon (character)",
+    "file": "Spyro_PS1_original.jpg"
+  },
+  "white-bomberman-1990-hudson-soft": {
+    "source": "fandom",
+    "wiki": "bomberman.fandom.com",
+    "article": "White Bomberman",
+    "file": "White_Bomber's_appearance_in_Super_Bomberman_R_Online.png"
+  },
+  "white-bomberman-1996-amada-bomberman-1": {
+    "source": "fandom",
+    "wiki": "bomberman.fandom.com",
+    "article": "White Bomberman",
+    "file": "White_Bomber's_appearance_in_Super_Bomberman_R_Online.png"
+  },
+  "frogger-1983-topps-video": {
+    "source": "fandom",
+    "wiki": "frogger.fandom.com",
+    "article": "Frogger",
+    "file": "Frogger_-_Ancient_Shadow_-_02.png"
+  },
+  "cuphead-2022-studio-mdhr": {
+    "source": "fandom",
+    "wiki": "cuphead.fandom.com",
+    "article": "Cuphead (character)",
+    "file": "Cuphead.png"
+  },
+  "mugman-2022-studio-mdhr": {
+    "source": "fandom",
+    "wiki": "cuphead.fandom.com",
+    "article": "Mugman",
+    "file": "Mugman_results.png"
+  },
+  "freddy-fazbear-2016-just-toys": {
+    "source": "fandom",
+    "wiki": "freddy-fazbears-pizza.fandom.com",
+    "article": "Freddy Fazbear",
+    "file": "Freddy_Fazbear_Render.png"
+  },
+  "ratchet-2015-sony-playstation-009": {
+    "source": "fandom",
+    "wiki": "ratchetandclank.fandom.com",
+    "article": "Ratchet",
+    "file": "Ratchet_from_RA_render.png"
+  },
+  "clank-2015-sony-playstation-009": {
+    "source": "fandom",
+    "wiki": "ratchetandclank.fandom.com",
+    "article": "Clank",
+    "file": "Clank_from_RA_render.png"
+  },
+  "billy-lee-1988-technos-japan": {
+    "source": "fandom",
+    "wiki": "doubledragon.fandom.com",
+    "article": "Billy Lee",
+    "file": "Billy_Lee_-_Double_Dragon_Revive_-_02.jpg"
+  },
+  "billy-lee-1989-topps-nintendo-d-d-screen-1": {
+    "source": "fandom",
+    "wiki": "doubledragon.fandom.com",
+    "article": "Billy Lee",
+    "file": "Billy_Lee_-_Double_Dragon_Revive_-_02.jpg"
+  },
+  "bill-rizer-1988-konami-contra": {
+    "source": "fandom",
+    "wiki": "contra.fandom.com",
+    "article": "Bill Rizer",
+    "file": "Bill_Rizer_-_01.jpg"
+  },
+  "jibanyan-2014-bandai-data-yw1-026": {
+    "source": "fandom",
+    "wiki": "yokaiwatch.fandom.com",
+    "article": "Jibanyan",
+    "file": "JibanyanArtwork.png"
+  },
+  "jibanyan-2014-bandai-yo-kai": {
+    "source": "fandom",
+    "wiki": "yokaiwatch.fandom.com",
+    "article": "Jibanyan",
+    "file": "JibanyanArtwork.png"
+  },
+  "toad-1986-nagatanien-super": {
+    "source": "wiki",
+    "wiki": "www.mariowiki.com",
+    "article": "Toad",
+    "file": "PN_Mushroom_Kingdom_Calendar_Creator_2027_deco_ch15.png"
+  },
+  "toad-1989-bandai-carddass-5": {
+    "source": "wiki",
+    "wiki": "www.mariowiki.com",
+    "article": "Toad",
+    "file": "PN_Mushroom_Kingdom_Calendar_Creator_2027_deco_ch15.png"
+  },
+  "toad-1993-skybox-super-39": {
+    "source": "wiki",
+    "wiki": "www.mariowiki.com",
+    "article": "Toad",
+    "file": "PN_Mushroom_Kingdom_Calendar_Creator_2027_deco_ch15.png"
+  },
+  "goomba-1985-amada-super": {
+    "source": "wiki",
+    "wiki": "www.mariowiki.com",
+    "article": "Goomba",
+    "file": "SMBW_Goomba.png"
+  },
+  "goomba-1989-topps-nintendo-screen-1": {
+    "source": "wiki",
+    "wiki": "www.mariowiki.com",
+    "article": "Goomba",
+    "file": "SMBW_Goomba.png"
+  },
+  "koopa-troopa-1989-topps-nintendo-screen-9": {
+    "source": "wiki",
+    "wiki": "www.mariowiki.com",
+    "article": "Koopa Troopa",
+    "file": "PN_Koopa_Troopa_Artwork_2027.png"
+  },
+  "bowser-jr-2008-enterplay-super-20": {
+    "source": "wiki",
+    "wiki": "www.mariowiki.com",
+    "article": "Bowser Jr.",
+    "file": "Bowser_Jr._HoSM.png"
+  },
+  "rosalina-2008-enterplay-super-4": {
+    "source": "wiki",
+    "wiki": "www.mariowiki.com",
+    "article": "Rosalina",
+    "file": "Play_Nintendo_Rosalina_2027.png"
+  },
+  "navi-2016-enterplay-the-3": {
+    "source": "fandom",
+    "wiki": "zelda.fandom.com",
+    "article": "Navi",
+    "file": "OoT3D_Navi_Artwork.png"
+  },
+  "midna-2007-enterplay-the-2": {
+    "source": "fandom",
+    "wiki": "zelda.fandom.com",
+    "article": "Midna",
+    "file": "TPHD_Midna_Artwork.png"
+  },
+  "k-k-slider-2002-nintendo-dobutsu-1-001": {
+    "source": "fandom",
+    "wiki": "animalcrossing.fandom.com",
+    "article": "K.K. Slider",
+    "file": "K.K._Slider_NH.png"
+  },
+  "isabelle-2015-nintendo-animal-001": {
+    "source": "fandom",
+    "wiki": "animalcrossing.fandom.com",
+    "article": "Isabelle",
+    "file": "Isabelle_NH.png"
+  },
+  "guile-1992-bandai-carddass-3": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Guile",
+    "file": "GuileSF6Outfit1.png"
+  },
+  "guile-1992-bandai-carddass-9": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Guile",
+    "file": "GuileSF6Outfit1.png"
+  },
+  "guile-1993-topps-street-38": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Guile",
+    "file": "GuileSF6Outfit1.png"
+  },
+  "dhalsim-1992-bandai-carddass-10": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Dhalsim",
+    "file": "DhalsimSF6Outfit1.png"
+  },
+  "dhalsim-1993-topps-street-7": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Dhalsim",
+    "file": "DhalsimSF6Outfit1.png"
+  },
+  "blanka-1992-bandai-carddass-11": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Blanka",
+    "file": "BlankaSF6Outfit1.png"
+  },
+  "blanka-1993-topps-street-4": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Blanka",
+    "file": "BlankaSF6Outfit1.png"
+  },
+  "e-honda-1992-bandai-carddass-12": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "E. Honda",
+    "file": "EHondaSF6Outfit1.png"
+  },
+  "e-honda-1993-topps-street-20": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "E. Honda",
+    "file": "EHondaSF6Outfit1.png"
+  },
+  "zangief-1992-bandai-carddass-13": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Zangief",
+    "file": "ZangiefSF6Outfit1.png"
+  },
+  "zangief-1993-topps-street-5": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Zangief",
+    "file": "ZangiefSF6Outfit1.png"
+  },
+  "balrog-1992-bandai-carddass-16": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Balrog",
+    "file": "IMG_0721.png"
+  },
+  "balrog-1993-topps-street-45": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Balrog",
+    "file": "IMG_0721.png"
+  },
+  "vega-1992-bandai-carddass-17": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Vega",
+    "file": "IMG_0710.png"
+  },
+  "vega-1993-topps-street-3": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Vega",
+    "file": "IMG_0710.png"
+  },
+  "m-bison-1992-bandai-carddass-19": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "M. Bison",
+    "file": "MBisonSF6Outfit1.png"
+  },
+  "m-bison-1993-topps-street-21": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "M. Bison",
+    "file": "MBisonSF6Outfit1.png"
+  },
+  "sagat-1992-bandai-carddass-4": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Sagat",
+    "file": "SagatSF6Outfit1.png"
+  },
+  "sagat-1993-topps-street-10": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Sagat",
+    "file": "SagatSF6Outfit1.png"
+  },
+  "cammy-1994-bandai-carddass-3": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Cammy",
+    "file": "CammySF6Outfit1.png"
+  },
+  "cammy-1994-upper-deck-44": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Cammy",
+    "file": "CammySF6Outfit1.png"
+  },
+  "akuma-1994-bandai-carddass-47": {
+    "source": "fandom",
+    "wiki": "streetfighter.fandom.com",
+    "article": "Akuma",
+    "file": "AkumaSF6Outfit1.png"
+  },
+  "shang-tsung-1994-classic-games-1": {
+    "source": "fandom",
+    "wiki": "mortalkombat.fandom.com",
+    "article": "Shang Tsung",
+    "file": "ShangTsung_MK1_render.webp"
+  },
+  "goro-1994-classic-games-2": {
+    "source": "fandom",
+    "wiki": "mortalkombat.fandom.com",
+    "article": "Goro",
+    "file": "Goro_MK1_Render.png"
+  },
+  "liu-kang-1994-classic-games-3": {
+    "source": "fandom",
+    "wiki": "mortalkombat.fandom.com",
+    "article": "Liu Kang",
+    "file": "Liu_Kang_Render_(MK1).png"
+  },
+  "kano-1994-classic-games-4": {
+    "source": "fandom",
+    "wiki": "mortalkombat.fandom.com",
+    "article": "Kano",
+    "file": "Kano_MK1_Render.png"
+  },
+  "raiden-1994-classic-games-5": {
+    "source": "fandom",
+    "wiki": "mortalkombat.fandom.com",
+    "article": "Raiden",
+    "file": "Raiden_(MK1)_Render.png"
+  },
+  "sonya-blade-1994-classic-games-8": {
+    "source": "fandom",
+    "wiki": "mortalkombat.fandom.com",
+    "article": "Sonya Blade",
+    "file": "Sonya_MK1_Render.png"
+  },
+  "johnny-cage-1994-classic-games-9": {
+    "source": "fandom",
+    "wiki": "mortalkombat.fandom.com",
+    "article": "Johnny Cage",
+    "file": "JohnnyCage_MK1_render.webp"
+  },
+  "kitana-1994-classic-games-p4": {
+    "source": "fandom",
+    "wiki": "mortalkombat.fandom.com",
+    "article": "Kitana",
+    "file": "Kitana_MK1_render.webp"
+  },
+  "shao-kahn-1994-classic-games-e4": {
+    "source": "fandom",
+    "wiki": "mortalkombat.fandom.com",
+    "article": "Shao Kahn",
+    "file": "Shao_render.png"
+  },
+  "dr-wily-1992-bandai-rockman-4": {
+    "source": "fandom",
+    "wiki": "megaman.fandom.com",
+    "article": "Doctor Albert W. Wily",
+    "file": "MM11_Doctor_Wily.png"
+  },
+  "dr-wily-2004-artbox-mega-3": {
+    "source": "fandom",
+    "wiki": "megaman.fandom.com",
+    "article": "Doctor Albert W. Wily",
+    "file": "MM11_Doctor_Wily.png"
+  },
+  "proto-man-1992-bandai-rockman-43": {
+    "source": "fandom",
+    "wiki": "megaman.fandom.com",
+    "article": "Proto Man",
+    "file": "Proto_Man_-_MM-_Dual_Override_artwork.png"
+  },
+  "proto-man-2004-artbox-mega-5": {
+    "source": "fandom",
+    "wiki": "megaman.fandom.com",
+    "article": "Proto Man",
+    "file": "Proto_Man_-_MM-_Dual_Override_artwork.png"
+  },
+  "blinky-1980-fleer-pac-man-8": {
+    "source": "fandom",
+    "wiki": "pacman.fandom.com",
+    "article": "Blinky",
+    "file": "Img_blinky_02.png"
+  },
+  "blinky-1980-fleer-pac-man": {
+    "source": "fandom",
+    "wiki": "pacman.fandom.com",
+    "article": "Blinky",
+    "file": "Img_blinky_02.png"
+  },
+  "pinky-1980-fleer-pac-man-6": {
+    "source": "fandom",
+    "wiki": "pacman.fandom.com",
+    "article": "Pinky",
+    "file": "Img_pinky_02.png"
+  },
+  "pinky-1980-fleer-pac-man": {
+    "source": "fandom",
+    "wiki": "pacman.fandom.com",
+    "article": "Pinky",
+    "file": "Img_pinky_02.png"
+  },
+  "ms-pac-man-1982-fleer-ms-1": {
+    "source": "fandom",
+    "wiki": "pacman.fandom.com",
+    "article": "Ms. Pac-Man",
+    "file": "Mspac_new.png"
+  },
+  "ms-pac-man-1982-fleer-ms": {
+    "source": "fandom",
+    "wiki": "pacman.fandom.com",
+    "article": "Ms. Pac-Man",
+    "file": "Mspac_new.png"
+  },
+  "big-the-cat-2004-score-sonic-8": {
+    "source": "fandom",
+    "wiki": "sonic.fandom.com",
+    "article": "Big the Cat",
+    "file": "SonicBlitzBigRender.png"
+  },
+  "cream-the-rabbit-2004-score-sonic-21": {
+    "source": "fandom",
+    "wiki": "sonic.fandom.com",
+    "article": "Cream the Rabbit",
+    "file": "SRCWCream.png"
+  },
+  "rouge-the-bat-2004-score-sonic-sf6": {
+    "source": "fandom",
+    "wiki": "sonic.fandom.com",
+    "article": "Rouge the Bat",
+    "file": "SRCWRouge.png"
+  },
+  "barret-wallace-1997-bandai-carddass-2": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Barret Wallace",
+    "file": "Barret_Wallace_from_FFVII_Revelation_promo_render.png"
+  },
+  "aerith-gainsborough-1997-bandai-carddass-3": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Aerith Gainsborough",
+    "file": "Aerith_Gainsborough_from_FFVII_Revelation_promo_render.png"
+  },
+  "tifa-lockhart-1997-bandai-carddass-4": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Tifa Lockhart",
+    "file": "Tifa_Lockhart_from_FFVII_Revelation_promo_render.png"
+  },
+  "squall-leonhart-1999-bandai-final-1": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Squall Leonhart",
+    "file": "Ff8-squall.jpg"
+  },
+  "squall-leonhart-1999-bandai-carddass-c-06": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Squall Leonhart",
+    "file": "Ff8-squall.jpg"
+  },
+  "rinoa-heartilly-1999-bandai-final-1": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Rinoa Heartilly",
+    "file": "Ff8-rinoa.jpg"
+  },
+  "rinoa-heartilly-1999-bandai-final-5": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Rinoa Heartilly",
+    "file": "Ff8-rinoa.jpg"
+  },
+  "rinoa-heartilly-1999-bandai-carddass-c-05": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Rinoa Heartilly",
+    "file": "Ff8-rinoa.jpg"
+  },
+  "zidane-tribal-2001-square-final-370": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Zidane Tribal",
+    "file": "Zidane_Tribal_character.png"
+  },
+  "tidus-2001-square-final-s-22": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Tidus",
+    "file": "FFX_Tidus_Art_Render.png"
+  },
+  "tidus-2001-square-final-442": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Tidus",
+    "file": "FFX_Tidus_Art_Render.png"
+  },
+  "yuna-2001-square-final-s-23": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Yuna",
+    "file": "FFX_Artwork_Yuna.png"
+  },
+  "yuna-2001-square-final-443": {
+    "source": "fandom",
+    "wiki": "finalfantasy.fandom.com",
+    "article": "Yuna",
+    "file": "FFX_Artwork_Yuna.png"
+  },
+  "meryl-silverburgh-1998-konami-metal-002": {
+    "source": "fandom",
+    "wiki": "metalgear.fandom.com",
+    "article": "Meryl Silverburgh",
+    "file": "MGS4MerylPP.png"
+  },
+  "otacon-1998-konami-metal-006": {
+    "source": "fandom",
+    "wiki": "metalgear.fandom.com",
+    "article": "Hal Emmerich",
+    "file": "MGS4_Otacon.png"
+  },
+  "gray-fox-1998-konami-metal-008": {
+    "source": "fandom",
+    "wiki": "metalgear.fandom.com",
+    "article": "Gray Fox",
+    "file": "GrayFox1I3.png"
+  },
+  "liquid-snake-1998-konami-metal-010": {
+    "source": "fandom",
+    "wiki": "metalgear.fandom.com",
+    "article": "Liquid Snake",
+    "file": "Liquid1I2.png"
+  },
+  "psycho-mantis-1998-konami-metal-012": {
+    "source": "fandom",
+    "wiki": "metalgear.fandom.com",
+    "article": "Psycho Mantis",
+    "file": "Mantis1I1.png"
+  },
+  "revolver-ocelot-1998-konami-metal-015": {
+    "source": "fandom",
+    "wiki": "metalgear.fandom.com",
+    "article": "Revolver Ocelot",
+    "file": "MGS4OcelotPP.png"
+  },
+  "big-boss-1998-konami-metal-016": {
+    "source": "fandom",
+    "wiki": "metalgear.fandom.com",
+    "article": "Big Boss",
+    "file": "Big_Boss_MGS4_infobox.png"
+  },
+  "jaina-proudmoore-2006-upper-deck-195": {
+    "source": "wiki",
+    "wiki": "warcraft.wiki.gg",
+    "article": "Jaina Proudmoore",
+    "file": "HSKT_Jaina.jpg"
+  },
+  "sylvanas-windrunner-2007-upper-deck-229": {
+    "source": "wiki",
+    "wiki": "warcraft.wiki.gg",
+    "article": "Sylvanas Windrunner",
+    "file": "Sylvanas_9.2.png"
+  },
+  "illidan-stormrage-2008-upper-deck-10": {
+    "source": "wiki",
+    "wiki": "warcraft.wiki.gg",
+    "article": "Illidan Stormrage",
+    "file": "Illidan_the_Betrayer.jpg"
+  },
+  "jinx-2021-wizards-of-479": {
+    "source": "fandom",
+    "wiki": "leagueoflegends.fandom.com",
+    "article": "Jinx",
+    "file": "Jinx_Render.png"
+  },
+  "vi-2021-wizards-of-480": {
+    "source": "fandom",
+    "wiki": "leagueoflegends.fandom.com",
+    "article": "Vi",
+    "file": "Vi_Render.png"
+  },
+  "jayce-2021-wizards-of-477": {
+    "source": "fandom",
+    "wiki": "leagueoflegends.fandom.com",
+    "article": "Jayce",
+    "file": "Jayce_Render.png"
+  },
+  "teemo-2025-riot-games-ogn-121": {
+    "source": "fandom",
+    "wiki": "leagueoflegends.fandom.com",
+    "article": "Teemo",
+    "file": "Teemo_Render.png"
+  },
+  "ahri-2025-riot-games-ogn-066": {
+    "source": "fandom",
+    "wiki": "leagueoflegends.fandom.com",
+    "article": "Ahri",
+    "file": "Ahri_Render.png"
+  },
+  "yasuo-2025-riot-games-ogn-076": {
+    "source": "fandom",
+    "wiki": "leagueoflegends.fandom.com",
+    "article": "Yasuo",
+    "file": "Yasuo_Render.png"
+  },
+  "lux-2025-riot-games-ogs-006": {
+    "source": "fandom",
+    "wiki": "leagueoflegends.fandom.com",
+    "article": "Lux",
+    "file": "Lux_Render.png"
+  },
+  "cortana-2007-topps-halo-2": {
+    "source": "fandom",
+    "wiki": "halo.fandom.com",
+    "article": "Cortana",
+    "file": "H5G_Cutscene_Cortana.png"
+  },
+  "sergeant-johnson-2007-topps-halo-5": {
+    "source": "fandom",
+    "wiki": "halo.fandom.com",
+    "article": "Avery Johnson",
+    "file": "HW2_Render_AveryJohnson-FullBody.png"
+  },
+  "arbiter-2007-topps-halo-14": {
+    "source": "fandom",
+    "wiki": "halo.fandom.com",
+    "article": "Thel 'Vadam",
+    "file": "H5G_Screenshot_ThelVadam-Profile.png"
+  },
+  "peely-2019-panini-fortnite-233": {
+    "source": "fandom",
+    "wiki": "fortnite.fandom.com",
+    "article": "Peely",
+    "file": "Peely_(v30.00)_-_Outfit_-_Fortnite.png"
+  },
+  "fishstick-2019-panini-fortnite-187": {
+    "source": "fandom",
+    "wiki": "fortnite.fandom.com",
+    "article": "Fishstick",
+    "file": "Fishstick_(v31.30)_-_Outfit_-_Fortnite.png"
+  },
+  "drift-2019-panini-fortnite-263": {
+    "source": "fandom",
+    "wiki": "fortnite.fandom.com",
+    "article": "Drift",
+    "file": "Drift_(New)_-_Outfit_-_Fortnite.png"
+  },
+  "raven-2019-panini-fortnite-284": {
+    "source": "fandom",
+    "wiki": "fortnite.fandom.com",
+    "article": "Raven (Outfit)",
+    "file": "Raven_(v33.20)_-_Outfit_-_Fortnite.png"
+  },
+  "cuddle-team-leader-2019-panini-fortnite-258": {
+    "source": "fandom",
+    "wiki": "fortnite.fandom.com",
+    "article": "Cuddle Team Leader",
+    "file": "Cuddle_Team_Leader_(v33.30)_-_Outfit_-_Fortnite.png"
+  },
+  "chuck-2012-e-max-rovio-019": {
+    "source": "fandom",
+    "wiki": "angrybirds.fandom.com",
+    "article": "Chuck",
+    "file": "Chrome_Chuck.svg"
+  },
+  "bomb-2012-e-max-rovio-037": {
+    "source": "fandom",
+    "wiki": "angrybirds.fandom.com",
+    "article": "Bomb",
+    "file": "BombSVG.svg"
+  },
+  "king-pig-2012-e-max-rovio-100": {
+    "source": "fandom",
+    "wiki": "angrybirds.fandom.com",
+    "article": "King Pig",
+    "file": "KPSprite.png"
+  },
+  "professor-oak-1996-pokemon-card-unnumbered": {
+    "source": "fandom",
+    "wiki": "pokemon.fandom.com",
+    "article": "Professor Oak",
+    "file": "Professor_Oak_Let's_Go,_Pikachu!_and_Let's_Go,_Eevee!.png"
+  },
+  "jessie-1997-pokemon-card-unnumbered": {
+    "source": "fandom",
+    "wiki": "pokemon.fandom.com",
+    "article": "Jessie",
+    "file": "Jessie_anime_Sun_and_Moon.png"
+  },
+  "james-1997-pokemon-card-unnumbered": {
+    "source": "fandom",
+    "wiki": "pokemon.fandom.com",
+    "article": "James",
+    "file": "James-journeys2.jpeg"
+  },
+  "misty-1998-pokemon-card-unnumbered": {
+    "source": "fandom",
+    "wiki": "pokemon.fandom.com",
+    "article": "Misty",
+    "file": "Misty_Let's_Go,_Pikachu!_and_Let's_Go,_Eevee!.png"
+  },
+  "brock-1998-pokemon-card-unnumbered": {
+    "source": "fandom",
+    "wiki": "pokemon.fandom.com",
+    "article": "Brock",
+    "file": "Brock_Let's_Go,_Pikachu!_and_Let's_Go,_Eevee!.png"
+  },
+  "atreus-2017-playstation-collectible-083": {
+    "source": "fandom",
+    "wiki": "godofwar.fandom.com",
+    "article": "Atreus",
+    "file": "Capture_d’écran_2023-01-27_à_15.54.20.png"
+  },
+  "atreus-2025-wizards-of-sld-2212": {
+    "source": "fandom",
+    "wiki": "godofwar.fandom.com",
+    "article": "Atreus",
+    "file": "Capture_d’écran_2023-01-27_à_15.54.20.png"
+  },
+  "kara-2017-playstation-collectible-089": {
+    "source": "fandom",
+    "wiki": "detroitbecomehuman.fandom.com",
+    "article": "Kara",
+    "file": "Kara_JP_site.png"
+  },
+  "markus-2017-playstation-collectible-089": {
+    "source": "fandom",
+    "wiki": "detroitbecomehuman.fandom.com",
+    "article": "Markus",
+    "file": "Detroit-become-human-image-jp-character-detail-3-img-pc.png"
+  },
+  "doctor-neo-cortex-2000-jr-sense-cc-03": {
+    "source": "fandom",
+    "wiki": "crashbandicoot.fandom.com",
+    "article": "Neo Cortex",
+    "file": "CortexCB1.png"
+  },
+  "coco-bandicoot-2000-jr-sense-cc-02": {
+    "source": "fandom",
+    "wiki": "crashbandicoot.fandom.com",
+    "article": "Coco Bandicoot",
+    "file": "Transparent_Crash_2_Coco.png"
+  },
+  "glados-2015-cryptozoic-valve": {
+    "source": "wiki",
+    "wiki": "combineoverwiki.net",
+    "article": "GLaDOS",
+    "file": "P2_glados.jpg"
   }
 }

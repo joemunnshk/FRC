@@ -37150,8 +37150,8 @@
     "character": "The Doctor",
     "year": 1964,
     "setInfo": "Cadet Sweets ‘Doctor Who and the Daleks’ sweet-cigarette cards #1 (UK, 1964, 50 cards), the Doctor watching Daleks battle Voords on Marinus",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
+    "rawPriceUsd": "$7 – $35",
+    "priceBasis": "raw",
     "image": "the-doctor-1964-cadet-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
@@ -37159,8 +37159,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "IMPORTANT for the existing Dalek entry: card #1 of this same set already shows Daleks (several, plainly drawn) and its back names them, so the site’s Dalek entry at #42 ’Dr. Who Orders...’ looks wrong by the lowest-number rule; #1 should probably replace it (same photo can serve). Year as for the Dalek entry: 1964 by most guides, PSA labels the set 1965. Sweet-cigarette cards are treated as standard cards here, as with the Dalek entry. A Goodies reissue of the same cards exists and is later.",
-    "cameo": true
+    "note": "The same card is the Daleks' first, since several of them appear on it too. PSA labels the set 1965; most collecting guides give 1964. Sweet-cigarette cards count as standard cards here. A later Goodies reissue of the same cards exists.",
+    "cameo": true,
+    "rawMedian": "$16",
+    "noteKind": "info"
   },
   {
     "id": "sub-zero-1994-classic-6",
@@ -42994,6 +42996,2951 @@
       "rookies"
     ],
     "note": "Crowley debuted in season 5, and his first card is in the 2016 Seasons 4-6 set. #33 is the first card named for him; no earlier card in the set is known to show him. Mark Sheppard also has an autograph in the set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "simon-belmont-1987-konami-chara",
+    "franchise": "Castlevania",
+    "character": "Simon Belmont",
+    "year": 1987,
+    "setInfo": "Konami Chara Card packed with Dracula II: Noroi no Fuuin (Famicom Disk System, KDS-DRK), one of six designs, Simon whipping the Fireman (Japan, 28 August 1987)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Konami packed one Chara Card in each copy of Dracula II, the Japanese Castlevania II, released on 28 August 1987, and Simon is on all six known designs. The serial number is on the back and the order of the six has not been confirmed, so the lowest-numbered design may be a different one. No standard pack-sold card of Simon has been found yet, so his stand-in is still open.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "alucard-1999-konami-collection",
+    "franchise": "Castlevania",
+    "character": "Alucard",
+    "year": 1999,
+    "setInfo": "Konami Collection Card Akumajo Dracula X: Gekka no Yasoukyoku, Alucard card, number not confirmed (Japan, January 1999, 57 cards, 10 per pack)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Konami's 57-card Symphony of the Night set came out in January 1999 in 10-card packs, with Alucard on the pack art. Which card number shows him first has not been confirmed. A telephone card set from March 1997 may show him earlier, but which card it is has not been pinned down.",
+    "noteKind": "open"
+  },
+  {
+    "id": "chris-redfield-1996-biohazard-telephone",
+    "franchise": "Resident Evil",
+    "character": "Chris Redfield",
+    "year": 1996,
+    "setInfo": "Biohazard telephone card, Chris and Jill, given away with Gamers magazine (Japan, 1996)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Biohazard came out in Japan on 22 March 1996, and this telephone card showing Chris and Jill was given away with Gamers magazine the same year. The month is not known, and other 1996 promotional telephone cards may exist.",
+    "oddball": true,
+    "ordinaryInstead": "chris-redfield-1997-bandai-carddass-163",
+    "noteKind": "open"
+  },
+  {
+    "id": "chris-redfield-1997-bandai-carddass-163",
+    "franchise": "Resident Evil",
+    "character": "Chris Redfield",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters All Capcom World #163 'Chris Redfield' (Japan, March 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Bandai's first All Capcom World set came out in March 1997 in 10-card shop packs, with nine Biohazard cards numbered around 163 to 172. The card number is not printed on any checklist found so far. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jill-valentine-1996-biohazard-telephone",
+    "franchise": "Resident Evil",
+    "character": "Jill Valentine",
+    "year": 1996,
+    "setInfo": "Biohazard telephone card, Chris and Jill, given away with Gamers magazine (Japan, 1996)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Biohazard came out in Japan on 22 March 1996, and this telephone card showing Chris and Jill was given away with Gamers magazine the same year. The month is not known, and other 1996 promotional telephone cards may exist.",
+    "oddball": true,
+    "ordinaryInstead": "jill-valentine-1997-bandai-carddass-164",
+    "noteKind": "open"
+  },
+  {
+    "id": "jill-valentine-1997-bandai-carddass-164",
+    "franchise": "Resident Evil",
+    "character": "Jill Valentine",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters All Capcom World #164 'Jill Valentine' (Japan, March 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Bandai's first All Capcom World set came out in March 1997 in 10-card shop packs, with nine Biohazard cards numbered around 163 to 172. The card number is not printed on any checklist found so far. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rathalos-2007-capcom-monster",
+    "franchise": "Monster Hunter",
+    "character": "Rathalos",
+    "year": 2007,
+    "setInfo": "Capcom Monster Hunter Trading Card Game first series, Rathalos card, number not confirmed (Japan, 6 April 2007, 171 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Capcom's own Monster Hunter TCG came out on 6 April 2007, 18 months before the better-known Hunting Card game, whose starter deck was named for Rathalos. Promotional telephone or QUO cards from 2004 to 2006 may be earlier. In Magic, Rathalos is also on a Secret Lair version of Drakuseth, Maw of Flames (December 2025).",
+    "noteKind": "open"
+  },
+  {
+    "id": "fox-mccloud-1993-merlin-collections-89",
+    "franchise": "Star Fox",
+    "character": "Fox McCloud",
+    "year": 1993,
+    "setInfo": "Merlin Collections Nintendo Collector Cards #89 'Fox McLeod' (Europe, 1993, 144 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Merlin's 1993 European Nintendo set gave Star Fox ten cards, #89 to #98, and #89 is Fox himself, with his surname misspelt 'McLeod' on the card. The American Nintendo Power Super Power Club card #68 'Star Fox' came out in mid 1993 and may be a few months earlier, but those cards show game art and it is not confirmed that Fox is on it. A sealed 'Apple Jacks Fox McCloud' card sold as 1993 is unconfirmed, and no 1993 Japanese Star Fox card has been found.",
+    "noteKind": "open"
+  },
+  {
+    "id": "falco-lombardi-1993-merlin-collections-90",
+    "franchise": "Star Fox",
+    "character": "Falco Lombardi",
+    "year": 1993,
+    "setInfo": "Merlin Collections Nintendo Collector Cards #90 'Falco Ramaldi' (Europe, 1993, 144 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Falco's first card is #90 in Merlin's 1993 European Nintendo set, right after Fox, with his name printed as 'Falco Ramaldi'. Card #94 shows him again in a realistic group portrait. No earlier Japanese or American card picturing Falco has been found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sora-2004-tomy-kingdom-p01",
+    "franchise": "Kingdom Hearts",
+    "character": "Sora",
+    "year": 2004,
+    "setInfo": "Tomy Kingdom Hearts Trading Card Game promo P01 'Sora (at the water's edge)', handed out at the Kingdom Party event (Japan, 26-27 August 2004)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "sora-2004-tomy-kingdom-p01.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Tomy gave out this watercolour Sora card at the Kingdom Party event on 26 and 27 August 2004, months before its Kingdom Hearts card game reached shops, so it is his earliest card found. It was a free handout, so a standard card stands in. Japanese telephone cards or other 2002 giveaways from the first game's launch have not been found but cannot be ruled out.",
+    "oddball": true,
+    "ordinaryInstead": "sora-2004-tomy-kingdom-1",
+    "noteKind": "info"
+  },
+  {
+    "id": "sora-2004-tomy-kingdom-1",
+    "franchise": "Kingdom Hearts",
+    "character": "Sora",
+    "year": 2004,
+    "setInfo": "Tomy Kingdom Hearts Trading Card Game first series #1 'Sora' (Japan, December 2004)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "sora-2004-tomy-kingdom-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sora is card 1 of the first Japanese Kingdom Hearts series, the set later released in English as the Base Set. Tomy's site still called the game upcoming on 12 December 2004 and was selling starter packs by 20 January 2005, so the release month is December 2004 or early January 2005. The card shown is the 2007 English printing.",
+    "noteKind": "info"
+  },
+  {
+    "id": "riku-2004-tomy-kingdom-p09",
+    "franchise": "Kingdom Hearts",
+    "character": "Riku",
+    "year": 2004,
+    "setInfo": "Tomy Kingdom Hearts Trading Card Game promo P09 'Riku (Paopu fruit)', purchase bonus with Kingdom Hearts: Chain of Memories (Japan, 11 November 2004)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Riku is not in the first Japanese series, and his first card is this watercolour promo given to buyers of the Game Boy Advance game Chain of Memories, which came out in Japan on 11 November 2004. That is a little before the card game itself reached shops. It is a pack-in, so a standard card stands in.",
+    "oddball": true,
+    "ordinaryInstead": "riku-2005-tomy-kingdom-1",
+    "noteKind": "info"
+  },
+  {
+    "id": "riku-2005-tomy-kingdom-1",
+    "franchise": "Kingdom Hearts",
+    "character": "Riku",
+    "year": 2005,
+    "setInfo": "Tomy Kingdom Hearts Trading Card Game third series #1 'Riku' holo (Japan, 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Riku is card 1 of Tomy's third Japanese series, which came out in 2005 before the fourth series of that summer; the exact month is not confirmed. He is also card 2 in the Glico chocolate card series, on sale by early 2005, which may be earlier but was sold with candy.",
+    "noteKind": "open"
+  },
+  {
+    "id": "kairi-2005-tomy-kingdom-3",
+    "franchise": "Kingdom Hearts",
+    "character": "Kairi",
+    "year": 2005,
+    "setInfo": "Tomy Kingdom Hearts Trading Card Game fourth series #3 'Kairi' holo (Japan, summer 2005)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kairi first appears on a card in Tomy's fourth Japanese series, where she is card 3. Tomy was running a campaign by 30 August 2005 that gave a promo Kairi card (P25) to buyers of that series, so the set came out by summer 2005; the exact month is not confirmed. Earlier Japanese giveaways from 2002 to 2004 were not found.",
+    "noteKind": "open"
+  },
+  {
+    "id": "ness-1999-cheestrings-nintendo",
+    "franchise": "EarthBound / Mother",
+    "character": "Ness",
+    "year": 1999,
+    "setInfo": "Black Diamond Cheestrings Nintendo promotion card 'Ness', one of 8 (Canada, about 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "ness-1999-cheestrings-nintendo.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Black Diamond Cheestrings packs in Canada carried a set of 8 Nintendo cards around the launch of Super Smash Bros., with  game rebate coupons on the back. The six scratch and sniff cards in the 1995 EarthBound Player's Guide are earlier, but it is not confirmed that Ness is pictured on any of them. As a food giveaway it is an oddball, and no standard trading card with Ness has been found yet.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "marth-2004-ntt-publishing-5-001",
+    "franchise": "Fire Emblem",
+    "character": "Marth",
+    "year": 2004,
+    "setInfo": "NTT Publishing Fire Emblem Trading Card Game Series 5 'Heirs to the Emblem' #5-001 'Marth' (Japan, 12 March 2004)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "marth-2004-ntt-publishing-5-001.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Fire Emblem TCG began in 2001 but its first four series and the Jugdral Anthology covered only Genealogy of the Holy War and Thracia 776, so Marth first appeared when Series 5 brought in Mystery of the Emblem on 12 March 2004, as card 5-001 with art by Katsuyoshi Koya. His promo cards P037 and P060 are undated and could in theory predate the set, and no 1990s Marth telephone card, Carddass or Smash Bros. Melee card has turned up.",
+    "noteKind": "info"
+  },
+  {
+    "id": "joker-2016-sony-playstation-056",
+    "franchise": "Persona",
+    "character": "Joker",
+    "year": 2016,
+    "setInfo": "Sony PlayStation Collectible Cards 2016 Series 2 #056 'Persona 5' (USA, PlayStation Experience 2016, 3-4 December 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "joker-2016-sony-playstation-056.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sony handed out this Persona 5 card, with Joker front and centre of the game's key art, to people who played the demo at PlayStation Experience 2016 in Anaheim on 3 and 4 December 2016, thirteen days before Weiss Schwarz released its Persona 5 cards in Japan. It is a giveaway, so it counts as an oddball. A Japanese launch bonus card from September 2016 may have come earlier.",
+    "oddball": true,
+    "ordinaryInstead": "joker-2016-bushiroad-weiss-p5-s45-001",
+    "noteKind": "open"
+  },
+  {
+    "id": "joker-2016-bushiroad-weiss-p5-s45-001",
+    "franchise": "Persona",
+    "character": "Joker",
+    "year": 2016,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 5 booster #P5/S45-001 'Protagonist & Arsene / JOKER' (Japan, 16 December 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Weiss Schwarz's Persona 5 booster and trial deck both came out in Japan on 16 December 2016, and the lowest number in the set, P5/S45-001, shows the Protagonist with his Persona Arsene. The English edition followed on 28 July 2017.",
+    "noteKind": "info"
+  },
+  {
+    "id": "captain-olimar-2004-nintendo-pikmin-d001",
+    "franchise": "Pikmin",
+    "character": "Captain Olimar",
+    "year": 2004,
+    "setInfo": "Nintendo Pikmin 2 Puzzle Card e+ trial card ID 12-D001 'Olimar', packed with every copy of Pikmin 2 (Japan, 29 April 2004)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "captain-olimar-2004-nintendo-pikmin-d001.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Olimar's first card is the Card-e+ trial card that came inside every Japanese copy of Pikmin 2, alongside Louie and the President. Earlier Pikmin goods from 2001 to 2003 were badges, magnets, calendar postcards and a Nintendo Power sticker sheet (January 2002), and whether that sheet shows Olimar is not yet known. Olimar does not appear in the 60 cards sold in the e+ booster packs, so a standard stand-in card is still needed.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "inkling-2016-bandai-splatoon",
+    "franchise": "Splatoon",
+    "character": "Inkling",
+    "year": 2016,
+    "setInfo": "Bandai Splatoon Sticker Wafer, first series, 24 'Ikasu' stickers (Japan, 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bandai's 2016 Splatoon wafers, with a follow-up Kodawari Coordinate series the same year, are the earliest collectible stickers found, and the follow-up series plainly shows Inklings on its stickers. The month of release and which sticker in the first series is lowest numbered with an Inkling were not confirmed. No licensed Splatoon card from 2015 was found; Ensky's 2015 to 2016 Inkling sticker sheets are stationery decals rather than collectible stickers.",
+    "sticker": true,
+    "cardInstead": "inkling-2016-nintendo-splatoon",
+    "noteKind": "open"
+  },
+  {
+    "id": "inkling-2016-nintendo-splatoon",
+    "franchise": "Splatoon",
+    "character": "Inkling",
+    "year": 2016,
+    "setInfo": "Nintendo Splatoon Trump 01 Standard playing cards (Japan, July 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Nintendo's own Splatoon playing cards came out in July 2016 in three decks, with the Standard deck showing the game's characters on its faces. These are the first non-sticker Splatoon cards found. Playing cards are oddballs, so a standard trading card stands in after them.",
+    "oddball": true,
+    "ordinaryInstead": "inkling-2018-bandai-splatoon-1",
+    "noteKind": "info"
+  },
+  {
+    "id": "inkling-2018-bandai-splatoon-1",
+    "franchise": "Splatoon",
+    "character": "Inkling",
+    "year": 2018,
+    "setInfo": "Bandai Splatoon 2 Ikasu Card Wafer #1 'Boy' character card (Japan, 13 August 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Bandai's 25-card plastic card wafer set is the first proper Splatoon trading card set found, and card 1 is the Inkling Boy, with the Inkling Girl at card 2. It is Bandai's only Splatoon card product of the Splatoon 2 era. The picture shows the product range, not card 1 itself.",
+    "noteKind": "info"
+  },
+  {
+    "id": "john-marston-2018-rockstar-games",
+    "franchise": "Red Dead Redemption",
+    "character": "John Marston",
+    "year": 2018,
+    "setInfo": "Rockstar Games Red Dead Redemption 2 Collector's Box illustrated playing cards (USA, 26 October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rockstar describes this Collector's Box deck as fully illustrated with key members of the Van der Linde gang, naming John Marston among them. Rockstar also sold promotional Red Dead Redemption playing cards in 2010, with a black skull and blood splatter design, and whether its court cards show Marston is not confirmed. No standard trading card of Marston has been found, so there is no stand-in yet.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "arthur-morgan-2018-rockstar-games",
+    "franchise": "Red Dead Redemption",
+    "character": "Arthur Morgan",
+    "year": 2018,
+    "setInfo": "Rockstar Games Red Dead Redemption 2 Collector's Box illustrated playing cards (USA, 26 October 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rockstar describes this Collector's Box deck as fully illustrated with key members of the Van der Linde gang, naming Arthur Morgan first. It came out with the game on 26 October 2018, so nothing earlier can show him. No standard trading card of Arthur has been found, so there is no stand-in yet; which playing card carries him is not confirmed.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "commander-shepard-2011-dark-horse-ks",
+    "franchise": "Mass Effect",
+    "character": "Commander Shepard",
+    "year": 2011,
+    "setInfo": "Dark Horse Deluxe Mass Effect playing cards, King of Spades 'Commander Shepard' (USA, November 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "commander-shepard-2011-dark-horse-ks.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The default male Shepard in N7 armour is the King of Spades in this BioWare-licensed deck, announced for sale on 16 November 2011 (some copies are dated January 2012). It is a playing card deck, so it counts as an oddball; no standard trading card of Shepard has been found, so there is no stand-in yet. Image: The World of Playing Cards (wopc.co.uk).",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "marcus-fenix-2011-fantasy-flight",
+    "franchise": "Gears of War",
+    "character": "Marcus Fenix",
+    "year": 2011,
+    "setInfo": "Fantasy Flight Games Gears of War: The Board Game, COG Character card 'Marcus Fenix' (USA, August 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Each player in Fantasy Flight's licensed Gears of War board game takes a COG Character card, and Marcus Fenix is the lead one; the game went on sale in late August 2011. No earlier Gears of War card has been found, and no standard trading card of Marcus exists to serve as a stand-in; the 2023 Steamforged Gears of War: The Card Game is another board-game product. Whether his portrait is on the card is not yet confirmed.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "chell-2015-cryptozoic-valve",
+    "franchise": "Portal",
+    "character": "Chell",
+    "year": 2015,
+    "setInfo": "Cryptozoic / Valve Portal: The Uncooperative Cake Acquisition Game, Character Card 'Chell' (USA, autumn 2015)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "chell-2015-cryptozoic-valve.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Chell's portrait fills the lower half of her character card in this Valve-designed board game, released in autumn 2015 (sources give 23 September and 11 November). No earlier physical Portal card has been found; Steam trading cards are digital and do not count. No standard trading card of Chell exists, so there is no stand-in yet.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "ezio-auditore-da-firenze-2024-wizards-of-3",
+    "franchise": "Assassin's Creed",
+    "character": "Ezio Auditore da Firenze",
+    "year": 2024,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Universes Beyond: Assassin's Creed #3 'Distract the Guards' (USA, 5 July 2024)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "ezio-auditore-da-firenze-2024-wizards-of-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Ezio is tagged in the art of #3 Distract the Guards, the lowest-numbered card in the July 2024 Assassin's Creed set that shows him; his own named card is #25. Ezio was not in the June 2024 Secret Lair drops, and the 2014 Assassin's Creed: Arena board game uses other assassins. The 2021 Brotherhood of Venice board game had a Kickstarter-only Ezio miniature, and whether it came with a card picturing him is still open.",
+    "noteKind": "open"
+  },
+  {
+    "id": "altair-ibn-la-ahad-2024-wizards-of-sld-1558",
+    "franchise": "Assassin's Creed",
+    "character": "Altaïr Ibn-La'Ahad",
+    "year": 2024,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x Assassin's Creed: Lethal Legends #SLD 1558 'Altaïr, Brotherhood Mentor' (Kelsien, the Plague) (USA, 24 June 2024)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "altair-ibn-la-ahad-2024-wizards-of-sld-1558.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Lethal Legends Secret Lair went on sale on 24 June 2024, eleven days before the main Assassin's Creed set (5 July 2024), where Altaïr first appears on #14 Become Anonymous and has his own card at #45. Secret Lair orders shipped later than the sale date, so if the site dates Secret Lairs by delivery the main set card would win.",
+    "noteKind": "info"
+  },
+  {
+    "id": "vault-boy-2018-dynamite-entertainment-1",
+    "franchise": "Fallout",
+    "character": "Vault Boy",
+    "year": 2018,
+    "setInfo": "Dynamite Entertainment Fallout Series 1 #1 'Vault Boy' (USA, September 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Dynamite's September 2018 set was billed as the first officially licensed Fallout trading card set, and Vault Boy is on card #1. Fantasy Flight's Fallout board game (27 November 2017) may show Vault Boy on its perk cards, which would make it an earlier oddball, but that could not be confirmed. A 2008 Blockbuster pre-order Vault Boy sticker sheet came first but is a sheet, not a card, and Magic's Fallout set came only in March 2024.",
+    "noteKind": "open"
+  },
+  {
+    "id": "geralt-of-rivia-2007-kuznia-gier",
+    "franchise": "The Witcher",
+    "character": "Geralt of Rivia",
+    "year": 2007,
+    "setInfo": "Kuźnia Gier 'Wiedźmin: Przygodowa Gra Karciana' (The Witcher: The Adventure Card Game), Geralt card (Poland, October 2007)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "geralt-of-rivia-2007-kuznia-gier.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kuźnia Gier made two Witcher card games for CD Projekt that came out together in October 2007: this retail game and a smaller promo game packed with the Polish Collector's Edition of The Witcher (26 October 2007), so either could be the true first. Both are game cards, so this is an oddball. No standard pack-sold Witcher trading card was found to act as the stand-in, and no Sapkowski-era card from the 1990s or the 2001 film turned up.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "mercy-2023-upper-deck-173",
+    "franchise": "Overwatch",
+    "character": "Mercy",
+    "year": 2023,
+    "setInfo": "Upper Deck Blizzard Entertainment Legacy Collection #173 'Mercy' (USA, 22 November 2023)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mercy is not on the 2022 Blizzard 30th Anniversary checklist, so this 2023 base card is her first, unless the 2022 Vault card #26 'Overwatch' shows her in a group. The same set has her on the Emotes! insert E-15 and the Ultimate Ready insert UR-15.",
+    "noteKind": "info"
+  },
+  {
+    "id": "wraith-2024-bandai-candy",
+    "franchise": "Apex Legends",
+    "character": "Wraith",
+    "year": 2024,
+    "setInfo": "Bandai Candy Apex Legends Wafers, Wraith rare holo card (Japan, 8 April 2024)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This 27-card wafer set is the first licensed Apex Legends card set that could be found, and Wraith is one of the eight rare holo cards. Her card number has not been established, and she may also have one of the 19 common cards.",
+    "noteKind": "open"
+  },
+  {
+    "id": "bloodhound-2024-bandai-candy",
+    "franchise": "Apex Legends",
+    "character": "Bloodhound",
+    "year": 2024,
+    "setInfo": "Bandai Candy Apex Legends Wafers, Bloodhound rare holo card (Japan, 8 April 2024)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bloodhound is one of the eight rare holo cards in the first licensed Apex Legends card set. Their card number has not been established, and they may also have one of the 19 common cards.",
+    "noteKind": "open"
+  },
+  {
+    "id": "spyro-2011-activision-skylanders",
+    "franchise": "Spyro the Dragon",
+    "character": "Spyro",
+    "year": 2011,
+    "setInfo": "Activision Skylanders: Spyro's Adventure figure-pack stat card 'Spyro' (Series 1, packed with the Spyro figure in the Starter Pack, Australia/Europe/USA, October 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "spyro-2011-activision-skylanders.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Every Skylanders figure came with its own stat card, and Spyro was in the Starter Pack when Skylanders: Spyro's Adventure launched on 13 to 16 October 2011, so this pack-in card is the oddball rookie. No card from the original PlayStation era (1998 to 2004) has been confirmed. A 1999 Nabisco and PlayStation prepaid hint-line calling card tied to Spyro is known, but whether Spyro is pictured on it is not confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "spyro-2012-topps-skylanders-5",
+    "noteKind": "open"
+  },
+  {
+    "id": "spyro-2012-topps-skylanders-5",
+    "franchise": "Spyro the Dragon",
+    "character": "Spyro",
+    "year": 2012,
+    "setInfo": "Topps Skylanders Giants #5 'Spyro' (USA, November 2012)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "spyro-2012-topps-skylanders-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The 2012 Topps Skylanders Giants set was the first pack-sold trading card set to include Spyro, and #5 is his lowest-numbered card in it. He also has a screenshot card (#37), a foil (#128) and color-in, glow and legendary inserts.",
+    "noteKind": "info"
+  },
+  {
+    "id": "white-bomberman-1990-hudson-soft",
+    "franchise": "Bomberman",
+    "character": "White Bomberman",
+    "year": 1990,
+    "setInfo": "Hudson Soft PC Engine 'Bomberman' telephone card, 50 units (Japan, 1990)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "white-bomberman-1990-hudson-soft.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hudson Soft made this telephone card for the PC Engine Bomberman, released in December 1990. It shows White Bomberman in the middle of the four colored Bombers and is marked 1990 Hudson Soft. An Amada Famicom scratch-card box from about 1986 shows Bomberman's early robot look on its lid, but no single card from it showing him has been confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "white-bomberman-1996-amada-bomberman-1",
+    "noteKind": "info"
+  },
+  {
+    "id": "white-bomberman-1996-amada-bomberman-1",
+    "franchise": "Bomberman",
+    "character": "White Bomberman",
+    "year": 1996,
+    "setInfo": "Amada Bomberman Trading Collection #1 'Bomberman' prism card (Japan, 1996)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "white-bomberman-1996-amada-bomberman-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Amada's 1996 Bomberman Trading Collection, sold in foil packs, is the first pack-sold trading card set found for Bomberman, and card #1 is a prism card of White Bomberman. Takara's 1993 Super Bomberman Colleca cards came earlier, but they appear to have come in 50-type dispenser boxes like Carddass, so they are treated as oddballs here; if Colleca counts as standard, its White Bomberman card would replace this stand-in.",
+    "noteKind": "info"
+  },
+  {
+    "id": "frogger-1983-topps-video",
+    "franchise": "Frogger",
+    "character": "Frogger",
+    "year": 1983,
+    "setInfo": "Topps Video City Frogger scratch-off game card, unnumbered (checklist index 30) (USA, 1983)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "frogger-1983-topps-video.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps Video City (1983) was the first card set for Frogger. Each pack held sticker cards plus a scratch-off game card for each of its four games, and nothing in the set is numbered. Under the rule that a card beats a sticker on a tie, the scratch-off card is the rookie. Frogger is the small frog at the bottom of its game board, and seven sticker cards such as 'Hop To It...' show him large. A 1981 Sega Frogger puffy sticker sheet has been offered for sale, but it is a sheet of stickers rather than a card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cuphead-2022-studio-mdhr",
+    "franchise": "Cuphead",
+    "character": "Cuphead",
+    "year": 2022,
+    "setInfo": "Studio MDHR physical edition 'Cuphead Funnies' pack-in cards, set of 6 (USA, 6 December 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cuphead's first card is one of the six 'Cuphead Funnies' cards packed with the boxed Switch, PS4 and Xbox release in December 2022; each card is a one-panel comic starring Cuphead and Mugman. Which of the six is first is not settled, and the 2021 Cuphead dice game shows the brothers on player boards rather than cards.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "mugman-2022-studio-mdhr",
+    "franchise": "Cuphead",
+    "character": "Mugman",
+    "year": 2022,
+    "setInfo": "Studio MDHR physical edition 'Cuphead Funnies' pack-in cards, set of 6 (USA, 6 December 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mugman shares his first card with his brother: the six 'Cuphead Funnies' comic cards packed with the December 2022 boxed release, which star both main characters. Which Funnies card shows him most clearly is still open.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "freddy-fazbear-2016-just-toys",
+    "franchise": "Five Nights at Freddy's",
+    "character": "Freddy Fazbear",
+    "year": 2016,
+    "setInfo": "Just Toys Five Nights at Freddy's Trading Cards, lowest-numbered Freddy Fazbear card (USA, June 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "freddy-fazbear-2016-just-toys.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Just Toys' 120-card pack set from June 2016 was the first Five Nights at Freddy's trading card release, ahead of the 2017 Just Toys sticker album and FiGPiN's 2023 CyberCel cards. Freddy is on several cards (a 'Freddy' #62 is known), but the lowest-numbered Freddy card has not been confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ratchet-2015-sony-playstation-009",
+    "franchise": "Ratchet & Clank",
+    "character": "Ratchet",
+    "year": 2015,
+    "setInfo": "Sony PlayStation Collectible Cards Series 1 #009 'Ratchet & Clank' (PlayStation Experience 2015 giveaway, San Francisco, USA, 5-6 December 2015)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sony handed out its first PlayStation Collectible Cards at PlayStation Experience 2015. Card 009, Ratchet & Clank, came as a bronze-foil common and a holographic rare (009*), and these cards carry the game's key art. No earlier licensed Ratchet card from the PlayStation 2 years has been found, and no pack-sold standard card of Ratchet has turned up yet, so the stand-in is still open.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "clank-2015-sony-playstation-009",
+    "franchise": "Ratchet & Clank",
+    "character": "Clank",
+    "year": 2015,
+    "setInfo": "Sony PlayStation Collectible Cards Series 1 #009 'Ratchet & Clank' (PlayStation Experience 2015 giveaway, San Francisco, USA, 5-6 December 2015)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Clank shares the title of card 009 in the 2015 PlayStation Collectible Cards, which uses the 2016 game's key art of the pair. How prominent Clank is on the card is not yet confirmed; if he only rides on Ratchet's back, he may count as a cameo. No standard pack-sold card of Clank has been found.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "billy-lee-1988-technos-japan",
+    "franchise": "Double Dragon",
+    "character": "Billy Lee",
+    "year": 1988,
+    "setInfo": "Technos Japan Double Dragon (双截龍) telephone card, 50 units, marked (c)1988 Technos Japan (Japan, c. 1988)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "billy-lee-1988-technos-japan.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Technos printed a phone card for each Double Dragon game, and this first one carries only a 1988 copyright, the year the Famicom version came out (8 April 1988). Billy appears to be the bare-chested fighter in the centre, with Abobo below him. Telephone cards carry no print date, so the exact issue date is still open; if it was printed after mid-1989, the Topps card below becomes his first.",
+    "oddball": true,
+    "ordinaryInstead": "billy-lee-1989-topps-nintendo-d-d-screen-1",
+    "noteKind": "open"
+  },
+  {
+    "id": "billy-lee-1989-topps-nintendo-d-d-screen-1",
+    "franchise": "Double Dragon",
+    "character": "Billy Lee",
+    "year": 1989,
+    "setInfo": "Topps Nintendo Game Packs scratch-off card, Double Dragon 'D.D. Screen 1' (USA, 1989, numbered within each game)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "billy-lee-1989-topps-nintendo-d-d-screen-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Screen 1 shows Billy flying in with a kick as Linda swings her whip, and it is marked (c)1989 Tradewest, licensed from American Technos. The same set has a sticker named for him, #7 'Billy Lee', but stickers do not count as the standard card. Double Dragon was the only game in the set not owned by Nintendo.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bill-rizer-1988-konami-contra",
+    "franchise": "Contra",
+    "character": "Bill Rizer",
+    "year": 1988,
+    "setInfo": "Konami Contra (魂斗羅) Famicom pack-in character card, Base stage screen (Japan, 9 February 1988, one of six unnumbered cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Each copy of the Famicom Contra, released 9 February 1988, came with one of six Konami character cards marked (c)Konami 1988, mostly showing stage scenes. On this Base card Bill is the small blue soldier sprite next to Lance in red, so he is pictured but not the subject. The cards are unnumbered, which other cards show him, and whether any card shows him as the subject, are still open; no standard trading card with Bill has been found yet.",
+    "oddball": true,
+    "cameo": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "jibanyan-2014-bandai-data-yw1-026",
+    "franchise": "Yo-kai Watch",
+    "character": "Jibanyan",
+    "year": 2014,
+    "setInfo": "Bandai Data Carddass Yo-kai Watch Tomodachi Ukiukipedia Set 1 (Ichō Town) YW1-026 'Jibanyan' (Japan, 30 January 2014)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bandai's Data Carddass arcade machine printed Yo-kai cards on demand from 30 January 2014, and Jibanyan is card YW1-026 in its first set. Location-test machines gave out 25 cards from 26 December 2013, and he was probably among them, but no list of those cards has been found. Yo-kai Medals, which came out the same January, are round discs and do not count as cards.",
+    "oddball": true,
+    "ordinaryInstead": "jibanyan-2014-bandai-yo-kai",
+    "noteKind": "info"
+  },
+  {
+    "id": "jibanyan-2014-bandai-yo-kai",
+    "franchise": "Yo-kai Watch",
+    "character": "Jibanyan",
+    "year": 2014,
+    "setInfo": "Bandai Yo-kai Watch Toritsuki Card Battle first release, Jibanyan card (Japan, 2 May 2014, booster and Starter Pack SP01)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Bandai's Yo-kai Watch Toritsuki Card Battle game went on sale on 2 May 2014 in 5-card boosters and a 15-card starter pack with Jibanyan on the wrapper, and it was the franchise's first trading card game. Which number his card has is still to be confirmed. Vending-machine packs of the same cards were planned for late April 2014.",
+    "noteKind": "info"
+  },
+  {
+    "id": "toad-1986-nagatanien-super",
+    "franchise": "Super Mario",
+    "character": "Toad",
+    "year": 1986,
+    "setInfo": "Nagatanien Super Mario Bros. premium sticker 'キノピオ・ガード軍団' (Kinopio Guard Corps), unnumbered, 80-point coin (Japan, 1986)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "toad-1986-nagatanien-super.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A shield-shaped sticker from the Super Mario Bros. giveaways Nagatanien ran with its Mario curry and furikake from 1986, showing Princess Peach ringed by seven Toads under the caption Kinopio Guard Corps. The year comes from the start of the Nagatanien promotion rather than from the sticker itself.",
+    "sticker": true,
+    "cardInstead": "toad-1989-bandai-carddass-5",
+    "noteKind": "info"
+  },
+  {
+    "id": "toad-1989-bandai-carddass-5",
+    "franchise": "Super Mario",
+    "character": "Toad",
+    "year": 1989,
+    "setInfo": "Bandai Carddass Super Mario Bros. 3 #5 prism, Luigi, Peach and Toad (Japan, 1989)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "A prism card from Bandai's vending-machine set for Super Mario Bros. 3, with Toad sharing the card with Luigi and Peach. Whether a lower-numbered card in the set also shows him is not yet known.",
+    "cameo": true,
+    "starringInstead": "toad-1993-skybox-super-39",
+    "oddball": true,
+    "ordinaryInstead": "toad-1993-skybox-super-39",
+    "noteKind": "info"
+  },
+  {
+    "id": "toad-1993-skybox-super-39",
+    "franchise": "Super Mario",
+    "character": "Toad",
+    "year": 1993,
+    "setInfo": "SkyBox Super Mario Bros. #39 'Toad Explains It All' (USA, 1993, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "The live-action film's Toad, a street musician rather than the mushroom retainer, which is how Daisy's standard card on this site is chosen too. If the film version is not wanted, Enterplay's 2008 Super Mario Galaxy #6 is the first standard card of the game's Toad.",
+    "noteKind": "info"
+  },
+  {
+    "id": "goomba-1985-amada-super",
+    "franchise": "Super Mario",
+    "character": "Goomba",
+    "year": 1985,
+    "setInfo": "Amada Super Mario Bros. children's playing cards (Japan, 1985), card back showing Mario punching upward with a Goomba falling beside him",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Amada's 1985 Super Mario Bros. deck uses the game's key art on every card back, and the crop puts a Goomba tumbling past Mario's fist. A 1985 Amada rectangular menko of Mario burning a Goomba with fireballs is from the same year; the round 1985 menko also show Goombas but are discs.",
+    "oddball": true,
+    "ordinaryInstead": "goomba-1989-topps-nintendo-screen-1",
+    "noteKind": "info"
+  },
+  {
+    "id": "goomba-1989-topps-nintendo-screen-1",
+    "franchise": "Super Mario",
+    "character": "Goomba",
+    "year": 1989,
+    "setInfo": "Topps Nintendo Game Packs scratch-off card, Super Mario Bros. Screen 1 of 10 (USA, 1989)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "goomba-1989-topps-nintendo-screen-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first Super Mario Bros. screen in the Topps game packs has Mario leaping a pit toward the Goombas; scratch three squashed Goombas to win, three whole ones to lose.",
+    "noteKind": "info"
+  },
+  {
+    "id": "koopa-troopa-1989-topps-nintendo-screen-9",
+    "franchise": "Super Mario",
+    "character": "Koopa Troopa",
+    "year": 1989,
+    "setInfo": "Topps Nintendo Game Packs scratch-off card, Super Mario Bros. Screen 9 of 10 (USA, 1989)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "koopa-troopa-1989-topps-nintendo-screen-9.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mario walks up to a red Koopa Troopa, and three scratched Koopa Troopas or a shell lose the game. Earlier Japanese candidates are likely among Amada's 1985 rectangular menko; Nagatanien's 1986 promo card shows only the winged Paratroopa.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bowser-jr-2008-enterplay-super-20",
+    "franchise": "Super Mario",
+    "character": "Bowser Jr.",
+    "year": 2008,
+    "setInfo": "Enterplay Super Mario Galaxy Trading Card Fun Paks #20 'Bowser Jr.' (USA, 2008, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bowser Jr. arrived in Super Mario Sunshine in 2002 and is #20 in the bosses section of Enterplay's Galaxy set. No card from his first six years has turned up, but Japanese releases from that time have not been ruled out.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rosalina-2008-enterplay-super-4",
+    "franchise": "Super Mario",
+    "character": "Rosalina",
+    "year": 2008,
+    "setInfo": "Enterplay Super Mario Galaxy Trading Card Fun Paks #4 'Rosalina' (USA, 2008, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rosalina debuted in Super Mario Galaxy in November 2007, and Enterplay's card set for the game gives her #4 among the characters, with a foil version at F4. She is also in Enterplay's Mario Kart Wii set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "navi-2016-enterplay-the-3",
+    "franchise": "The Legend of Zelda",
+    "character": "Navi",
+    "year": 2016,
+    "setInfo": "Enterplay The Legend of Zelda Trading Cards #3 'Navi' (USA, September 2016)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Link's fairy guide from Ocarina of Time takes #3 in Enterplay's 2016 set, straight after Link and Zelda. An earlier card from the Ocarina of Time years is likely in Japan but has not been found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "midna-2007-enterplay-the-2",
+    "franchise": "The Legend of Zelda",
+    "character": "Midna",
+    "year": 2007,
+    "setInfo": "Enterplay The Legend of Zelda: Twilight Princess Trading Card Fun Pak #2 'Midna' (USA, 2007, 86 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Twilight Princess came out in late 2006, and Enterplay's card set for it the next year puts Midna second, after Link. She is also on the pack art, riding Wolf Link.",
+    "noteKind": "info"
+  },
+  {
+    "id": "k-k-slider-2002-nintendo-dobutsu-1-001",
+    "franchise": "Animal Crossing",
+    "character": "K.K. Slider",
+    "year": 2002,
+    "setInfo": "Nintendo Dōbutsu no Mori+ Card-e Series 1 #1-001 とたけけ (Japan, 14 February 2002)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "k-k-slider-2002-nintendo-dobutsu-1-001.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The very first card of the very first Animal Crossing e-Reader series is K.K. Slider, three places ahead of Tom Nook. A K.K. promo card, PR-01, came with the March 2002 issue of Famitsu Cube + Advance.",
+    "noteKind": "info"
+  },
+  {
+    "id": "isabelle-2015-nintendo-animal-001",
+    "franchise": "Animal Crossing",
+    "character": "Isabelle",
+    "year": 2015,
+    "setInfo": "Nintendo Animal Crossing amiibo cards Series 1 #001 'Isabelle' (Japan, 30 July 2015)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "isabelle-2015-nintendo-animal-001.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Isabelle joined the series in New Leaf in 2012 and opens Nintendo's amiibo card line at #001, released in Japan with Happy Home Designer and in North America that September. No card of her from the three years before has been found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "guile-1992-bandai-carddass-3",
+    "franchise": "Street Fighter",
+    "character": "Guile",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #3 prism, 'Shin no kakutouou o kiwameru no wa, hatashite dare na no ka' (Japan, 1992, 21 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Guile stands behind Ryu with Chun-Li on the third prism of Bandai's first Street Fighter II vending set, so he shares the card with two others. His own card in the same set is #9, his Sonic Boom. Part 1 ran to 21 cards, all printed 1992.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "guile-1993-topps-street-38",
+    "starringInstead": "guile-1992-bandai-carddass-9",
+    "noteKind": "info"
+  },
+  {
+    "id": "guile-1992-bandai-carddass-9",
+    "franchise": "Street Fighter",
+    "character": "Guile",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #9 'Sonic Boom' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card that is about Guile alone: a chibi Guile throwing his Sonic Boom. Same 1992 vending set as his group prism #3.",
+    "oddball": true,
+    "ordinaryInstead": "guile-1993-topps-street-38",
+    "noteKind": "info"
+  },
+  {
+    "id": "guile-1993-topps-street-38",
+    "franchise": "Street Fighter",
+    "character": "Guile",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #38 'Be-Guiled' (USA, 1993, 88 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first pack-sold card found for Guile; the title is a pun on his name. Game-screen cards #1 to #37 each show two fighters and not all are confirmed, so a lower one may show him. His profile card is #50.",
+    "noteKind": "open"
+  },
+  {
+    "id": "dhalsim-1992-bandai-carddass-10",
+    "franchise": "Street Fighter",
+    "character": "Dhalsim",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #10 'Yoga Flame' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "dhalsim-1992-bandai-carddass-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Dhalsim breathes his Yoga Flame across the card. It comes from Part 1 of Bandai's Street Fighter II vending cards, 21 cards printed in 1992; card #5 of the set is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "dhalsim-1993-topps-street-7",
+    "noteKind": "info"
+  },
+  {
+    "id": "dhalsim-1993-topps-street-7",
+    "franchise": "Street Fighter",
+    "character": "Dhalsim",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #7 'Yoga Fire' (USA, 1993, 88 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #7 is titled for Dhalsim's Yoga Fire; the game-screen cards before it each show two fighters and not all are confirmed. His profile card is #48.",
+    "noteKind": "info"
+  },
+  {
+    "id": "blanka-1992-bandai-carddass-11",
+    "franchise": "Street Fighter",
+    "character": "Blanka",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #11 'Electric Thunder' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "blanka-1992-bandai-carddass-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Blanka crackles with his Electric Thunder. It comes from Part 1 of Bandai's Street Fighter II vending cards, 21 cards printed in 1992; card #5 of the set is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "blanka-1993-topps-street-4",
+    "noteKind": "info"
+  },
+  {
+    "id": "blanka-1993-topps-street-4",
+    "franchise": "Street Fighter",
+    "character": "Blanka",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #4 'Head Bite' (USA, 1993, 88 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #4 is titled for Blanka's biting throw; cards #1 and #2 are not yet confirmed. His profile card is #46.",
+    "noteKind": "info"
+  },
+  {
+    "id": "e-honda-1992-bandai-carddass-12",
+    "franchise": "Street Fighter",
+    "character": "E. Honda",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #12 'Hundred Hand Slap' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "e-honda-1992-bandai-carddass-12.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Honda fires off his Hundred Hand Slap. It comes from Part 1 of Bandai's Street Fighter II vending cards, 21 cards printed in 1992; card #5 of the set is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "e-honda-1993-topps-street-20",
+    "noteKind": "info"
+  },
+  {
+    "id": "e-honda-1993-topps-street-20",
+    "franchise": "Street Fighter",
+    "character": "E. Honda",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #20 'Sumo Splash!' (USA, 1993, 88 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #20 is titled for Honda's Sumo Splash; lower game-screen cards may also show him. His profile card is #49.",
+    "noteKind": "open"
+  },
+  {
+    "id": "zangief-1992-bandai-carddass-13",
+    "franchise": "Street Fighter",
+    "character": "Zangief",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #13 'Double Lariat' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "zangief-1992-bandai-carddass-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Zangief spins through his Double Lariat. It comes from Part 1 of Bandai's Street Fighter II vending cards, 21 cards printed in 1992; card #5 of the set is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "zangief-1993-topps-street-5",
+    "noteKind": "info"
+  },
+  {
+    "id": "zangief-1993-topps-street-5",
+    "franchise": "Street Fighter",
+    "character": "Zangief",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #5 'Back Slam' (USA, 1993, 88 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #5 'Back Slam' is known as a Zangief card; cards #1 and #2 are not yet confirmed. His profile card is #56.",
+    "noteKind": "info"
+  },
+  {
+    "id": "balrog-1992-bandai-carddass-16",
+    "franchise": "Street Fighter",
+    "character": "Balrog",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #16 'Buffalo Upper' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "balrog-1992-bandai-carddass-16.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The boxer throws an uppercut in his ring. The card labels him M. Bison, his Japanese name; in the West he is Balrog. It comes from Part 1 of Bandai's Street Fighter II vending cards, 21 cards printed in 1992; card #5 of the set is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "balrog-1993-topps-street-45",
+    "noteKind": "info"
+  },
+  {
+    "id": "balrog-1993-topps-street-45",
+    "franchise": "Street Fighter",
+    "character": "Balrog",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #45 'Balrog' (USA, 1993, 88 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His profile card; game-screen cards #1 to #44 show two fighters each and not all are confirmed, so a lower one may show him.",
+    "noteKind": "open"
+  },
+  {
+    "id": "vega-1992-bandai-carddass-17",
+    "franchise": "Street Fighter",
+    "character": "Vega",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #17 'Shooting Star' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "vega-1992-bandai-carddass-17.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The masked claw fighter leaps from the cage wall. The card labels him Balrog, his Japanese name; in the West he is Vega. It comes from Part 1 of Bandai's Street Fighter II vending cards, 21 cards printed in 1992; card #5 of the set is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "vega-1993-topps-street-3",
+    "noteKind": "info"
+  },
+  {
+    "id": "vega-1993-topps-street-3",
+    "franchise": "Street Fighter",
+    "character": "Vega",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #3 'Wallspring!' (USA, 1993, 88 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #3 shows Vega alone in mid-leap, with Chun-Li named only on the life bar; cards #1 and #2 are not yet confirmed. His profile card is #55.",
+    "noteKind": "info"
+  },
+  {
+    "id": "m-bison-1992-bandai-carddass-19",
+    "franchise": "Street Fighter",
+    "character": "M. Bison",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #19 'Psycho Crusher Attack' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "m-bison-1992-bandai-carddass-19.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The dictator rockets across the card in his Psycho Crusher. The card names him Vega, as Japan does; in the West he is M. Bison. It comes from Part 1 of Bandai's Street Fighter II vending cards, 21 cards printed in 1992; card #5 of the set is not yet confirmed.",
+    "oddball": true,
+    "ordinaryInstead": "m-bison-1993-topps-street-21",
+    "noteKind": "info"
+  },
+  {
+    "id": "m-bison-1993-topps-street-21",
+    "franchise": "Street Fighter",
+    "character": "M. Bison",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #21 'Flaming Torpedo' (USA, 1993, 88 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #21 is titled for his Psycho Crusher; lower game-screen cards may also show him. His profile card is #52, captioned Bison.",
+    "noteKind": "open"
+  },
+  {
+    "id": "sagat-1992-bandai-carddass-4",
+    "franchise": "Street Fighter",
+    "character": "Sagat",
+    "year": 1992,
+    "setInfo": "Bandai Carddass Street Fighter II Part 1 #4 'Ryu vs Sagat' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sagat squares up to Ryu on the fourth card of Bandai's first Street Fighter II vending set, which ran to 21 cards in 1992. His solo card, Tiger Uppercut, is #18 in the same set.",
+    "oddball": true,
+    "ordinaryInstead": "sagat-1993-topps-street-10",
+    "noteKind": "info"
+  },
+  {
+    "id": "sagat-1993-topps-street-10",
+    "franchise": "Street Fighter",
+    "character": "Sagat",
+    "year": 1993,
+    "setInfo": "Topps Street Fighter II #10 'Tiger Upper Cut' (USA, 1993, 88 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A game screen of Sagat landing his Tiger Uppercut on Ryu. Card #9, 'Tiger!', may show him too.",
+    "noteKind": "open"
+  },
+  {
+    "id": "cammy-1994-bandai-carddass-3",
+    "franchise": "Street Fighter",
+    "character": "Cammy",
+    "year": 1994,
+    "setInfo": "Bandai Carddass Super Street Fighter II #3 prism, Cammy (Japan, 1994)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cammy arrived in Super Street Fighter II in autumn 1993, and Bandai's Super set gave her the third prism after Ryu and Chun-Li. Capcom phone cards of her exist but carry no dates.",
+    "oddball": true,
+    "ordinaryInstead": "cammy-1994-upper-deck-44",
+    "noteKind": "info"
+  },
+  {
+    "id": "cammy-1994-upper-deck-44",
+    "franchise": "Street Fighter",
+    "character": "Cammy",
+    "year": 1994,
+    "setInfo": "Upper Deck Street Fighter: The Movie #44 'Cammy' (USA, 1994, 90 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Kylie Minogue as Cammy, from the 1994 film. She may also appear in the story cards, #1 to #39.",
+    "noteKind": "open"
+  },
+  {
+    "id": "akuma-1994-bandai-carddass-47",
+    "franchise": "Street Fighter",
+    "character": "Akuma",
+    "year": 1994,
+    "setInfo": "Bandai Carddass Super Street Fighter II X #47 prism, Akuma (Japan, 1994)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Akuma, Gouki in Japan, was the hidden boss of Super Street Fighter II X in 1994, and Bandai's vending cards for that game include him. Cards #43 to #46 of the run may show him first. No pack-sold card of him from the 1990s is known.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "shang-tsung-1994-classic-games-1",
+    "franchise": "Mortal Kombat",
+    "character": "Shang Tsung",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) #1 'Character Profile: Shang Tsung' (USA, 1994, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Shang Tsung is #1. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "noteKind": "info"
+  },
+  {
+    "id": "goro-1994-classic-games-2",
+    "franchise": "Mortal Kombat",
+    "character": "Goro",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) #2 'Character Profile: Goro' (USA, 1994, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Goro is #2. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "noteKind": "info"
+  },
+  {
+    "id": "liu-kang-1994-classic-games-3",
+    "franchise": "Mortal Kombat",
+    "character": "Liu Kang",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) #3 'Character Profile: Liu Kang' (USA, 1994, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Liu Kang is #3. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kano-1994-classic-games-4",
+    "franchise": "Mortal Kombat",
+    "character": "Kano",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) #4 'Character Profile: Kano' (USA, 1994, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Kano is #4. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "noteKind": "info"
+  },
+  {
+    "id": "raiden-1994-classic-games-5",
+    "franchise": "Mortal Kombat",
+    "character": "Raiden",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) #5 'Character Profile: Rayden' (USA, 1994, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Raiden is #5. The set spells his name Rayden, as the first game did. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sonya-blade-1994-classic-games-8",
+    "franchise": "Mortal Kombat",
+    "character": "Sonya Blade",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) #8 'Character Profile: Sonya Blade' (USA, 1994, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Sonya Blade is #8. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "noteKind": "info"
+  },
+  {
+    "id": "johnny-cage-1994-classic-games-9",
+    "franchise": "Mortal Kombat",
+    "character": "Johnny Cage",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) #9 'Character Profile: Johnny Cage' (USA, 1994, 100 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Johnny Cage is #9. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kitana-1994-classic-games-p4",
+    "franchise": "Mortal Kombat",
+    "character": "Kitana",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) Arcade Preview #P4 'Kitana' (USA, 1994, one in six packs)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kitana was new in Mortal Kombat II, and Classic previewed her with a chase card in its first Mortal Kombat set. Her first base cards came in the Mortal Kombat II series later in 1994, starting at #15.",
+    "noteKind": "info"
+  },
+  {
+    "id": "shao-kahn-1994-classic-games-e4",
+    "franchise": "Mortal Kombat",
+    "character": "Shao Kahn",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat II Elite #E4 'Shao Kahn' (USA, 1994, 5 in 384 packs)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The emperor of Outworld is not in the base set of Classic's Mortal Kombat II cards, only in its rarest chase set, the five Elite cards of hidden characters.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dr-wily-1992-bandai-rockman-4",
+    "franchise": "Mega Man",
+    "character": "Dr. Wily",
+    "year": 1992,
+    "setInfo": "Bandai Rockman Carddass Part 1 #4 prism 'Rockman VS Dr. Wily' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "dr-wily-1992-bandai-rockman-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rockman punches Dr. Wily's machine, with Wily small in its cockpit. Card #3 of the same set names Wily in its caption but shows only his robots; #2 may show him too.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "dr-wily-2004-artbox-mega-3",
+    "starringInstead": "dr-wily-2004-artbox-mega-3",
+    "noteKind": "open"
+  },
+  {
+    "id": "dr-wily-2004-artbox-mega-3",
+    "franchise": "Mega Man",
+    "character": "Dr. Wily",
+    "year": 2004,
+    "setInfo": "Artbox Mega Man #3 'Dr. Albert W. Wily' (USA, 2004, 45 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "The first pack-sold Mega Man set gives Wily his own card at #3. It is also the first card found that is about him alone.",
+    "noteKind": "info"
+  },
+  {
+    "id": "proto-man-1992-bandai-rockman-43",
+    "franchise": "Mega Man",
+    "character": "Proto Man",
+    "year": 1992,
+    "setInfo": "Bandai Rockman Carddass Part 2 #43 prism 'Rockman & Blues' (Japan, 1992)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Proto Man, Blues in Japan, shares the first prism of Bandai's second Rockman set with his brother. He may also appear somewhere in Part 1, cards #1 to #42.",
+    "oddball": true,
+    "ordinaryInstead": "proto-man-2004-artbox-mega-5",
+    "noteKind": "open"
+  },
+  {
+    "id": "proto-man-2004-artbox-mega-5",
+    "franchise": "Mega Man",
+    "character": "Proto Man",
+    "year": 2004,
+    "setInfo": "Artbox Mega Man #5 'Proto Man' (USA, 2004, 45 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His own card in Artbox's 2004 set, the first Mega Man cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "blinky-1980-fleer-pac-man-8",
+    "franchise": "Pac-Man",
+    "character": "Blinky",
+    "year": 1980,
+    "setInfo": "Fleer Pac-Man sticker #8 of 54 'Never! / Let's Get Together' (USA, 1980)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "blinky-1980-fleer-pac-man-8.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Pac-Man's two-piece stickers pair him with a ghost; on #8 the ghost is red. Fleer called them monsters and never named them, and sticker #2 before it shows only a frightened blue ghost.",
+    "sticker": true,
+    "cardInstead": "blinky-1980-fleer-pac-man",
+    "noteKind": "info"
+  },
+  {
+    "id": "blinky-1980-fleer-pac-man",
+    "franchise": "Pac-Man",
+    "character": "Blinky",
+    "year": 1980,
+    "setInfo": "Fleer Pac-Man Rub-Off Game card, unnumbered (USA, 1980, 28 different)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The rub-off cards from the same packs hide blue and red, orange and pink monsters under the gold dots. Which of the 28 mazes reveals a red one has not been recorded.",
+    "noteKind": "info"
+  },
+  {
+    "id": "pinky-1980-fleer-pac-man-6",
+    "franchise": "Pac-Man",
+    "character": "Pinky",
+    "year": 1980,
+    "setInfo": "Fleer Pac-Man sticker #6 of 54 'Slide Out the Side Door / I'm Cookin' Now' (USA, 1980)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "pinky-1980-fleer-pac-man-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Pac-Man's two-piece stickers pair him with a ghost; on #6 the ghost is pink. Fleer called them monsters and never named them, and sticker #2 before it shows only a frightened blue ghost.",
+    "sticker": true,
+    "cardInstead": "pinky-1980-fleer-pac-man",
+    "noteKind": "info"
+  },
+  {
+    "id": "pinky-1980-fleer-pac-man",
+    "franchise": "Pac-Man",
+    "character": "Pinky",
+    "year": 1980,
+    "setInfo": "Fleer Pac-Man Rub-Off Game card, unnumbered (USA, 1980, 28 different)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The rub-off cards from the same packs hide blue and red, orange and pink monsters under the gold dots. Which of the 28 mazes reveals a pink one has not been recorded.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ms-pac-man-1982-fleer-ms-1",
+    "franchise": "Pac-Man",
+    "character": "Ms. Pac-Man",
+    "year": 1982,
+    "setInfo": "Fleer Ms. Pac-Man sticker #1 of 54 (USA, ©1981, sold 1982)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Fleer followed its Pac-Man stickers with a 54-sticker Ms. Pac-Man set, printed 1981 to match the game's copyright and on sale once the game reached arcades in early 1982. What sticker #1 shows has not been confirmed.",
+    "sticker": true,
+    "cardInstead": "ms-pac-man-1982-fleer-ms",
+    "noteKind": "info"
+  },
+  {
+    "id": "ms-pac-man-1982-fleer-ms",
+    "franchise": "Pac-Man",
+    "character": "Ms. Pac-Man",
+    "year": 1982,
+    "setInfo": "Fleer Ms. Pac-Man Rub-Off Game card, unnumbered (USA, ©1981, sold 1982)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Like the Pac-Man packs, the Ms. Pac-Man packs held rub-off game cards beside the stickers. Whether every maze shows her is not known.",
+    "noteKind": "open"
+  },
+  {
+    "id": "big-the-cat-2004-score-sonic-8",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Big the Cat",
+    "year": 2004,
+    "setInfo": "Score Sonic X trading cards #8 'Big the Cat' (USA, autumn 2004, 99 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Big has been around since Sonic Adventure in 1998, but his first card found is in Score's Sonic X photo set of 2004, where #8 is named for him. Cards #4 to #7 are Sonic, Eggman, Mr. Stewart and Sam.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cream-the-rabbit-2004-score-sonic-21",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Cream the Rabbit",
+    "year": 2004,
+    "setInfo": "Score Sonic X trading cards #21 'Cream & Cheese Hostage' (USA, autumn 2004, 99 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cream debuted in Sonic Advance 2 in December 2002. Score's 2004 Sonic X set is the first card product known with her, and #21 is the first card titled for her; the scenes on #9 to #20 may show her earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "rouge-the-bat-2004-score-sonic-sf6",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Rouge the Bat",
+    "year": 2004,
+    "setInfo": "Score Sonic X trading cards Sonic Friends foil #SF6 'Rouge the Bat' (USA, autumn 2004)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rouge first appeared in Sonic Adventure 2 in 2001. The first card found with her is the Sonic Friends foil insert in Score's 2004 Sonic X packs; none of the 99 base titles name her, though a scene card may show her.",
+    "noteKind": "open"
+  },
+  {
+    "id": "barret-wallace-1997-bandai-carddass-2",
+    "franchise": "Final Fantasy",
+    "character": "Barret Wallace",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VII #2 'Barett Wallace' (Japan, 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Same Carddass Masters set as the site's Cloud (#1) and Sephiroth (#37) entries. The card spells his name Barett, as the Japanese game does. He is also #5 in Bandai's 1997 vending-machine Carddass set, whose release order against the Masters set is not established. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
+  },
+  {
+    "id": "aerith-gainsborough-1997-bandai-carddass-3",
+    "franchise": "Final Fantasy",
+    "character": "Aerith Gainsborough",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VII #3 'Aerith Gainsborough', holographic foil (Japan, 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of four foil cards in the first Final Fantasy VII set, alongside Cloud, Tifa and Sephiroth. She is #3 in the 1997 vending-machine Carddass set too. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tifa-lockhart-1997-bandai-carddass-4",
+    "franchise": "Final Fantasy",
+    "character": "Tifa Lockhart",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VII #4 'Tifa Lockhart', holographic foil (Japan, 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A foil card from the same set as the site's Cloud entry. She is #4 in the 1997 vending-machine Carddass set as well. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
+  },
+  {
+    "id": "squall-leonhart-1999-bandai-final-1",
+    "franchise": "Final Fantasy",
+    "character": "Squall Leonhart",
+    "year": 1999,
+    "setInfo": "Bandai Final Fantasy VIII Carddass Part 1 #1 'Squall, Rinoa, and Seifer' (Japan, 1999, vending machine)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bandai's vending-machine Carddass set came out in 1999, the year Final Fantasy VIII was released in Japan, and opens with Squall between Rinoa and Seifer. Bandai's sealed-pack Carddass Masters set for the game is also from 1999, and which of the two came first is not established.",
+    "oddball": true,
+    "ordinaryInstead": "squall-leonhart-1999-bandai-carddass-c-06",
+    "noteKind": "info"
+  },
+  {
+    "id": "squall-leonhart-1999-bandai-carddass-c-06",
+    "franchise": "Final Fantasy",
+    "character": "Squall Leonhart",
+    "year": 1999,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VIII Perfect Visuals #C-06, puzzle piece with Squall (Japan, 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The nine Perfect Visuals cards C-01 to C-09 form one puzzle picture, and C-06, the middle-right piece, shows Squall's head and upper body. The vending-machine Carddass #1 from the same year, with Squall, Rinoa and Seifer, is his first card overall. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rinoa-heartilly-1999-bandai-final-1",
+    "franchise": "Final Fantasy",
+    "character": "Rinoa Heartilly",
+    "year": 1999,
+    "setInfo": "Bandai Final Fantasy VIII Carddass Part 1 #1 'Squall, Rinoa, and Seifer' (Japan, 1999, vending machine)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rinoa shares the first card of Bandai's 1999 vending-machine set with Squall and Seifer. Her own card in the set is #5.",
+    "oddball": true,
+    "cameo": true,
+    "ordinaryInstead": "rinoa-heartilly-1999-bandai-carddass-c-05",
+    "starringInstead": "rinoa-heartilly-1999-bandai-final-5",
+    "noteKind": "info"
+  },
+  {
+    "id": "rinoa-heartilly-1999-bandai-final-5",
+    "franchise": "Final Fantasy",
+    "character": "Rinoa Heartilly",
+    "year": 1999,
+    "setInfo": "Bandai Final Fantasy VIII Carddass Part 1 #5 'Rinoa' (Japan, 1999, vending machine)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card in the set with Rinoa on her own.",
+    "oddball": true,
+    "ordinaryInstead": "rinoa-heartilly-1999-bandai-carddass-c-05",
+    "noteKind": "info"
+  },
+  {
+    "id": "rinoa-heartilly-1999-bandai-carddass-c-05",
+    "franchise": "Final Fantasy",
+    "character": "Rinoa Heartilly",
+    "year": 1999,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VIII Perfect Visuals #C-05, puzzle piece with Rinoa's face (Japan, 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The sealed-pack Carddass Masters set opens with nine cards that join into one picture of Rinoa in a field of flowers. Her face is on C-05, the centre piece; her first full card in the set is C-14. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
+  },
+  {
+    "id": "zidane-tribal-2001-square-final-370",
+    "franchise": "Final Fantasy",
+    "character": "Zidane Tribal",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum Third Edition #370 'Zidane Tribal', Yoshitaka Amano art (Japan, 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Zidane's own card in the third Art Museum series, ahead of the 7-Eleven snack card S-14 of July 2001. The set's Final Fantasy IX opening and ending cards (#362 and #363) may also show him, and Bandai may have made Final Fantasy IX cards in 2000.",
+    "noteKind": "open"
+  },
+  {
+    "id": "tidus-2001-square-final-s-22",
+    "franchise": "Final Fantasy",
+    "character": "Tidus",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum 7-Eleven Special Edition 1 #S-22 'Tidus CG', clear plastic (Japan, July 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given away with bags of snacks at 7-Eleven in Japan in July 2001, the month Final Fantasy X came out. The set covers Final Fantasy VII to X and its last six cards are from the new game.",
+    "oddball": true,
+    "ordinaryInstead": "tidus-2001-square-final-442",
+    "noteKind": "info"
+  },
+  {
+    "id": "tidus-2001-square-final-442",
+    "franchise": "Final Fantasy",
+    "character": "Tidus",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum Fourth Edition #442 'Tidus', Tetsuya Nomura art (Japan, 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His character card in the first Art Museum pack series to cover Final Fantasy X. The set's package, opening and ending cards (#433 to #435) may also show him.",
+    "noteKind": "open"
+  },
+  {
+    "id": "yuna-2001-square-final-s-23",
+    "franchise": "Final Fantasy",
+    "character": "Yuna",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum 7-Eleven Special Edition 1 #S-23 'Yuna CG', clear plastic (Japan, July 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A clear plastic card given away with snacks at 7-Eleven in Japan in July 2001, the month Final Fantasy X came out.",
+    "oddball": true,
+    "ordinaryInstead": "yuna-2001-square-final-443",
+    "noteKind": "info"
+  },
+  {
+    "id": "yuna-2001-square-final-443",
+    "franchise": "Final Fantasy",
+    "character": "Yuna",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum Fourth Edition #443 'Yuna', Tetsuya Nomura art (Japan, 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her character card in the fourth Art Museum series. The set's package, opening and ending cards (#433 to #435) may also show her.",
+    "noteKind": "open"
+  },
+  {
+    "id": "meryl-silverburgh-1998-konami-metal-002",
+    "franchise": "Metal Gear",
+    "character": "Meryl Silverburgh",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #002 'Meryl Silverburgh', clear acetate, serial numbered (Japan, 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Konami's 1998 Metal Gear Solid set was printed on clear acetate, and each card is serial numbered. Meryl is the second character card, after Solid Snake.",
+    "noteKind": "info"
+  },
+  {
+    "id": "otacon-1998-konami-metal-006",
+    "franchise": "Metal Gear",
+    "character": "Otacon",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #006 'Otacon', clear acetate, serial numbered (Japan, 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hal Emmerich's first card, in the character run of Konami's 1998 set. His face card, #024, uses his real name.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gray-fox-1998-konami-metal-008",
+    "franchise": "Metal Gear",
+    "character": "Gray Fox",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #008 'Ninja', clear acetate, serial numbered (Japan, 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card names him only as the Ninja, the cyborg who turns out to be Gray Fox. He was in the 1987 Metal Gear too, but the 1987 Konami card shows only Snake.",
+    "noteKind": "info"
+  },
+  {
+    "id": "liquid-snake-1998-konami-metal-010",
+    "franchise": "Metal Gear",
+    "character": "Liquid Snake",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #010 'Liquid Snake', clear acetate, serial numbered (Japan, 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The leader of FOXHOUND, in the character run of Konami's clear acetate 1998 set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "psycho-mantis-1998-konami-metal-012",
+    "franchise": "Metal Gear",
+    "character": "Psycho Mantis",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #012 'Psycho Mantis', clear acetate, serial numbered (Japan, 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the character run of Konami's 1998 set. He also has a face card (#030) and two CG cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "revolver-ocelot-1998-konami-metal-015",
+    "franchise": "Metal Gear",
+    "character": "Revolver Ocelot",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #015 'Revolver Ocelot', clear acetate, serial numbered (Japan, 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Ocelot's first card, from the character run of Konami's 1998 set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "big-boss-1998-konami-metal-016",
+    "franchise": "Metal Gear",
+    "character": "Big Boss",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #016 'Big Boss', clear acetate, serial numbered (Japan, 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Big Boss was the villain of the first Metal Gear in 1987, but the card packed with that game shows only Snake. This 1998 card is the first known for him; how he is drawn on it is not recorded.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jaina-proudmoore-2006-upper-deck-195",
+    "franchise": "Warcraft",
+    "character": "Jaina Proudmoore",
+    "year": 2006,
+    "setInfo": "Upper Deck World of Warcraft TCG: Heroes of Azeroth #195/361 'Lady Jaina Proudmoore' (Epic), USA, 25 October 2006",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "An Epic ally from the first World of Warcraft card set, the same set as the site's Thrall. Art by Carl Frank.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sylvanas-windrunner-2007-upper-deck-229",
+    "franchise": "Warcraft",
+    "character": "Sylvanas Windrunner",
+    "year": 2007,
+    "setInfo": "Upper Deck World of Warcraft TCG: Through the Dark Portal #229/319 'Queen Sylvanas Windrunner' (Epic), USA, 11 April 2007",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "An Epic ally from the game's second set, art by Ryan Sook. It shows her in the night elf look of her original game model.",
+    "noteKind": "info"
+  },
+  {
+    "id": "illidan-stormrage-2008-upper-deck-10",
+    "franchise": "Warcraft",
+    "character": "Illidan Stormrage",
+    "year": 2008,
+    "setInfo": "Upper Deck World of Warcraft TCG: Black Temple raid deck #10 'The Betrayer' (Boss 9), USA, March 2008",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Illidan is the final boss of the Black Temple raid deck, whose rulebook gives a release date of 26 March 2008. The Black Temple Treasure packs of the same raid include an Illidan Stormrage card numbered 1.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jinx-2021-wizards-of-479",
+    "franchise": "League of Legends",
+    "character": "Jinx",
+    "year": 2021,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x Arcane #479 'Duress' (USA, November 2021)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jinx-2021-wizards-of-479.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A Magic card from Wizards' Secret Lair drop of scenes from Arcane, the Netflix series. Jinx glares through shattered glass, and the flavour text is her line. It comes almost four years before Riftbound.",
+    "noteKind": "info"
+  },
+  {
+    "id": "vi-2021-wizards-of-480",
+    "franchise": "League of Legends",
+    "character": "Vi",
+    "year": 2021,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x Arcane #480 'Round Two' (Seize the Day), USA, November 2021",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "vi-2021-wizards-of-480.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A Magic card from Wizards' Secret Lair drop of scenes from Arcane. Vi raises a fist in her gauntlets under a line from Vander. #481 'Denting Blows' is about her too.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jayce-2021-wizards-of-477",
+    "franchise": "League of Legends",
+    "character": "Jayce",
+    "year": 2021,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x Arcane #477 'Path to Exile' (USA, November 2021)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "jayce-2021-wizards-of-477.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card of the Secret Lair drop of scenes from Arcane. Jayce stands alone on the council floor while Cassandra Kiramman reads out the charges against him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "teemo-2025-riot-games-ogn-121",
+    "franchise": "League of Legends",
+    "character": "Teemo",
+    "year": 2025,
+    "setInfo": "Riot Games / UVS Games, Riftbound: Origins #OGN-121 'Teemo, Strategist' (Simplified Chinese, China, 1 August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His first card under his own name in Riftbound's first set, which went on sale in China three months before the English printing. A lower-numbered card in the set may show him in its art.",
+    "noteKind": "open"
+  },
+  {
+    "id": "ahri-2025-riot-games-ogn-066",
+    "franchise": "League of Legends",
+    "character": "Ahri",
+    "year": 2025,
+    "setInfo": "Riot Games / UVS Games, Riftbound: Origins #OGN-066 'Ahri, Alluring' (Simplified Chinese, China, 1 August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her first card under her own name in Riftbound's first set, out in China three months before the English printing. A lower-numbered card in the set may show her in its art.",
+    "noteKind": "open"
+  },
+  {
+    "id": "yasuo-2025-riot-games-ogn-076",
+    "franchise": "League of Legends",
+    "character": "Yasuo",
+    "year": 2025,
+    "setInfo": "Riot Games / UVS Games, Riftbound: Origins #OGN-076 'Yasuo, Remorseful' (Simplified Chinese, China, 1 August 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His first card under his own name in Riftbound's first set, out in China three months before the English printing.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lux-2025-riot-games-ogs-006",
+    "franchise": "League of Legends",
+    "character": "Lux",
+    "year": 2025,
+    "setInfo": "Riot Games / UVS Games, Riftbound: Proving Grounds #OGS-006 'Lux, Illuminated' (USA, 31 October 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Lux is not among Riftbound's first set of champions. She came in Proving Grounds, a companion box released with the English Origins set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cortana-2007-topps-halo-2",
+    "franchise": "Halo",
+    "character": "Cortana",
+    "year": 2007,
+    "setInfo": "Topps Halo #2 'Cortana' (USA, 2007, 90 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The second card of Topps' only Halo set, straight after Master Chief at #1.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sergeant-johnson-2007-topps-halo-5",
+    "franchise": "Halo",
+    "character": "Sergeant Johnson",
+    "year": 2007,
+    "setInfo": "Topps Halo #5 'Sgt. Avery Johnson' (USA, 2007, 90 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the character run that opens Topps' 2007 Halo set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "arbiter-2007-topps-halo-14",
+    "franchise": "Halo",
+    "character": "Arbiter",
+    "year": 2007,
+    "setInfo": "Topps Halo #14 'Arbiter' (USA, 2007, 90 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Elite who leads half of Halo 2's campaign, in the character run of Topps' 2007 set. Card #9, 'Elites', shows his species but not him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "peely-2019-panini-fortnite-233",
+    "franchise": "Fortnite",
+    "character": "Peely",
+    "year": 2019,
+    "setInfo": "Panini Fortnite Series 1 #233 'Peely' (Epic Outfit), USA, June 2019",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Peely outfit card from Panini's first Fortnite set, the first Fortnite cards sold in shops. The 94 untitled game screenshots at the front of the set may show the outfit earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "fishstick-2019-panini-fortnite-187",
+    "franchise": "Fortnite",
+    "character": "Fishstick",
+    "year": 2019,
+    "setInfo": "Panini Fortnite Series 1 #187 'Fishstick' (Rare Outfit), USA, June 2019",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Fishstick outfit card from Panini's first Fortnite set, the first Fortnite cards sold in shops. The 94 untitled game screenshots at the front of the set may show the outfit earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "drift-2019-panini-fortnite-263",
+    "franchise": "Fortnite",
+    "character": "Drift",
+    "year": 2019,
+    "setInfo": "Panini Fortnite Series 1 #263 'Drift' (Legendary Outfit), USA, June 2019",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Drift outfit card from Panini's first Fortnite set, the first Fortnite cards sold in shops. The 94 untitled game screenshots at the front of the set may show the outfit earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "raven-2019-panini-fortnite-284",
+    "franchise": "Fortnite",
+    "character": "Raven",
+    "year": 2019,
+    "setInfo": "Panini Fortnite Series 1 #284 'Raven' (Legendary Outfit), USA, June 2019",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Raven outfit card from Panini's first Fortnite set, the first Fortnite cards sold in shops. The 94 untitled game screenshots at the front of the set may show the outfit earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "cuddle-team-leader-2019-panini-fortnite-258",
+    "franchise": "Fortnite",
+    "character": "Cuddle Team Leader",
+    "year": 2019,
+    "setInfo": "Panini Fortnite Series 1 #258 'Cuddle Team Leader' (Legendary Outfit), USA, June 2019",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Cuddle Team Leader outfit card from Panini's first Fortnite set, the first Fortnite cards sold in shops. The 94 untitled game screenshots at the front of the set may show the outfit earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "chuck-2012-e-max-rovio-019",
+    "franchise": "Angry Birds",
+    "character": "Chuck",
+    "year": 2012,
+    "setInfo": "E-Max / Rovio Angry Birds Trading Cards #019 'Chuck', Face Forward (USA, October 2012)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card of the yellow bird in E-Max's Angry Birds set, the same set as the site's Red entry. Each character gets a run of nine cards, starting with a face-forward portrait.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bomb-2012-e-max-rovio-037",
+    "franchise": "Angry Birds",
+    "character": "Bomb",
+    "year": 2012,
+    "setInfo": "E-Max / Rovio Angry Birds Trading Cards #037 'Bomb', Face Forward (USA, October 2012)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card of the black bird in E-Max's Angry Birds set, the same set as the site's Red entry. Each character gets a run of nine cards, starting with a face-forward portrait.",
+    "noteKind": "info"
+  },
+  {
+    "id": "king-pig-2012-e-max-rovio-100",
+    "franchise": "Angry Birds",
+    "character": "King Pig",
+    "year": 2012,
+    "setInfo": "E-Max / Rovio Angry Birds Trading Cards #100 'King Pig', Face Forward (USA, October 2012)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card of the pigs' crowned ruler in E-Max's Angry Birds set, the same set as the site's Red entry. Each character gets a run of nine cards, starting with a face-forward portrait.",
+    "noteKind": "info"
+  },
+  {
+    "id": "professor-oak-1996-pokemon-card-unnumbered",
+    "franchise": "Pokémon",
+    "character": "Professor Oak",
+    "year": 1996,
+    "setInfo": "Pokémon Card Game 'Expansion Pack' trainer card オーキドはかせ 'Professor Oak', unnumbered (Japan, 20 October 1996)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Professor Oak was in the very first Pokémon card set, frowning over an open book in his lab coat. Wizards of the Coast reused the same Ken Sugimori art for the English Base Set card in 1999. The picture shows that English printing.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jessie-1997-pokemon-card-unnumbered",
+    "franchise": "Pokémon",
+    "character": "Jessie",
+    "year": 1997,
+    "setInfo": "Pokémon Card Game Expansion Pack 4 'Rocket Gang' trainer card ロケット団参上! 'Here Comes Team Rocket!', unnumbered (Japan, 21 November 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Jessie and James lean in front of the red R, with Meowth peering up from below. The art came to English in the 2000 Team Rocket set as card 15. Bandai's 1997 jumbo Adventure Digest cards, which retell the anime's first twelve episodes, may show the pair earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "james-1997-pokemon-card-unnumbered",
+    "franchise": "Pokémon",
+    "character": "James",
+    "year": 1997,
+    "setInfo": "Pokémon Card Game Expansion Pack 4 'Rocket Gang' trainer card ロケット団参上! 'Here Comes Team Rocket!', unnumbered (Japan, 21 November 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "James shares his first card with Jessie: the two of them in front of the red R, with Meowth below. The art came to English in the 2000 Team Rocket set as card 15. Bandai's 1997 jumbo Adventure Digest cards of the anime's first twelve episodes may show him earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "misty-1998-pokemon-card-unnumbered",
+    "franchise": "Pokémon",
+    "character": "Misty",
+    "year": 1998,
+    "setInfo": "Pokémon Card Game Gym Expansion 1 'Leaders' Stadium' trainer card カスミ 'Misty', unnumbered (Japan, 24 October 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Misty's own trainer card came in the first Gym expansion, which also gave her Misty's Tears and Misty's Wrath. The Cerulean City Gym starter deck of 26 April 1998 and Bandai's 1997 to 1998 anime Carddass cards may show her earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "brock-1998-pokemon-card-unnumbered",
+    "franchise": "Pokémon",
+    "character": "Brock",
+    "year": 1998,
+    "setInfo": "Pokémon Card Game Gym Expansion 1 'Leaders' Stadium' trainer card タケシ 'Brock', unnumbered (Japan, 24 October 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Brock's own trainer card came in the first Gym expansion, alongside Brock's Training Method and Brock's Protection. The Pewter City Gym starter deck of 26 April 1998 and Bandai's 1997 to 1998 anime Carddass cards may show him earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "atreus-2017-playstation-collectible-083",
+    "franchise": "God of War",
+    "character": "Atreus",
+    "year": 2017,
+    "setInfo": "PlayStation Collectible Cards, Series 3 #083 'God of War' (USA, PlayStation Experience, Anaheim, 9 to 10 December 2017)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "atreus-2017-playstation-collectible-083.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Atreus stands at the prow of the boat beside his father, bow in hand, on Sony's show card for the God of War that came out four months later. It was handed out at PlayStation Experience 2017, so it counts as an oddball.",
+    "oddball": true,
+    "ordinaryInstead": "atreus-2025-wizards-of-sld-2212",
+    "noteKind": "info"
+  },
+  {
+    "id": "atreus-2025-wizards-of-sld-2212",
+    "franchise": "God of War",
+    "character": "Atreus",
+    "year": 2025,
+    "setInfo": "Wizards of the Coast Magic: The Gathering Secret Lair x God of War: Norse #SLD 2212 'Atreus, Impulsive Son' (2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Atreus's first standard card is his Magic card from the Norse half of the God of War Secret Lair, released 27 October 2025. Art by Nathaniel Himawan.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kara-2017-playstation-collectible-089",
+    "franchise": "Detroit: Become Human",
+    "character": "Kara",
+    "year": 2017,
+    "setInfo": "PlayStation Collectible Cards, Series 3 #089",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "kara-2017-playstation-collectible-089.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kara shares Detroit's only card with Connor and Markus: she is the short-haired android at the lower left, looking down. It was a PlayStation Experience giveaway in December 2017, five months before the game came out.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "markus-2017-playstation-collectible-089",
+    "franchise": "Detroit: Become Human",
+    "character": "Markus",
+    "year": 2017,
+    "setInfo": "PlayStation Collectible Cards, Series 3 #089",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "markus-2017-playstation-collectible-089.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Markus fills the right half of Detroit's only card, with Connor and Kara beside him. It was a PlayStation Experience giveaway in December 2017, five months before the game came out.",
+    "oddball": true,
+    "noteKind": "info"
+  },
+  {
+    "id": "doctor-neo-cortex-2000-jr-sense-cc-03",
+    "franchise": "Crash Bandicoot",
+    "character": "Doctor Neo Cortex",
+    "year": 2000,
+    "setInfo": "Jr. Sense Crash Bandicoot 'Crystal Crash' #CC-03, Dr. Neo Cortex (USA, 2000, 24 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cortex snarls against a crackling background on the third card of Jr. Sense's rare Crystal Crash set. Earlier Japanese and New Zealand items may show him first: Bandai's 1998 Crash Bandicoot 2 Sealdass stickers, Kabaya's 1998 gummy cards and Bluebird's Crash 2 snack cards.",
+    "noteKind": "open"
+  },
+  {
+    "id": "coco-bandicoot-2000-jr-sense-cc-02",
+    "franchise": "Crash Bandicoot",
+    "character": "Coco Bandicoot",
+    "year": 2000,
+    "setInfo": "Jr. Sense Crash Bandicoot 'Crystal Crash' #CC-02, Coco Bandicoot (USA, 2000, 24 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Coco, Crash's younger sister from Crash Bandicoot 2, is the second card of Jr. Sense's rare Crystal Crash set. Japanese Crash 2 stickers and gummy cards from 1998 may show her earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "glados-2015-cryptozoic-valve",
+    "franchise": "Portal",
+    "character": "GLaDOS",
+    "year": 2015,
+    "setInfo": "Cryptozoic / Valve Portal: The Uncooperative Cake Acquisition Game, Character Card 'Caroline' (USA, autumn 2015)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "glados-2015-cryptozoic-valve.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card shows Caroline, Cave Johnson's assistant, whose mind became GLaDOS; this site counts her as GLaDOS at an earlier stage. GLaDOS herself appears in the game only as a cardboard standee. As a board-game card it is an oddball, and no standard trading card of her has been found.",
+    "oddball": true,
     "noteKind": "info"
   }
 ]
