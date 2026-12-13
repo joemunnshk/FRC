@@ -67,9 +67,16 @@ for (const c of cards) {
   /* A film named after the character is the film's fame, not theirs
      (Hoopa, Diancie and Genesect each matched their movie). */
   const v0 = raw[c.id]
-  const v = v0?.title && /\b(movie|film)\b/i.test(v0.title) ? { title: null, langs: 0, views: 0 } : v0
-  let ch = fame(v)
+  const none = { title: null, langs: 0, views: 0 }
   const no = dexNo(c)
+  /* And a Pokémon only owns an article with its own name in the title
+     (Mime Jr. had borrowed Mr. Mime's). */
+  const flat = (t) => t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '')
+  const v = !v0?.title ? v0
+    : /\b(movie|film)\b/i.test(v0.title) ? none
+    : no && !flat(v0.title).includes(flat(c.character)) ? none
+    : v0
+  let ch = fame(v)
   if (no) ch = Math.max(ch, pokemonFame(no, v))
   else if (!v?.title) ch = Math.min(3.2, 0.42 * f)
   let s = ch + 0.25 * f
