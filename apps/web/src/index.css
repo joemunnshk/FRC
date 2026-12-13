@@ -8550,3 +8550,100 @@ main h1:not(.hero-title, .sr-only, .detail-info h1),
     font-size: 16px;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Search hint: "Press /", the key in its own chip (Joe, 13 Dec 2026).
+   --------------------------------------------------------------------------- */
+.topbar-search-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0;
+  background: none;
+  font: 500 0.7rem var(--sans);
+  color: var(--ink-faint);
+}
+
+.topbar-search-hint kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.35rem;
+  height: 1.35rem;
+  padding: 0 0.3rem;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+  color: var(--ink-soft);
+  font: 500 0.72rem var(--mono);
+}
+
+@media (max-width: 640px) {
+  .topbar-search-hint {
+    display: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Hero, desktop, after octagon.cards (Joe, 13 Dec 2026): two columns that
+   start at the same line, a two-line headline, tighter steps between the
+   parts, and the card in a framed panel rather than floating on the page.
+   It now ends well inside the first screen, so the tabs show above the fold.
+   --------------------------------------------------------------------------- */
+@media (min-width: 861px) {
+  .hero {
+    padding-top: 2rem;
+    padding-bottom: 2.25rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto 1fr;
+    grid-template-areas:
+      'title card'
+      'stage card'
+      'pick  card'
+      'links card'
+      '.     card';
+    column-gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: start;
+  }
+
+  .hero-title {
+    max-width: 15em;
+    font-size: clamp(2.1rem, 3.1vw, 2.9rem);
+    line-height: 1.04;
+  }
+
+  .hero-stage {
+    margin-top: 1.25rem;
+    max-width: 34rem;
+  }
+
+  .hero-year {
+    font-size: clamp(2.4rem, 3.4vw, 3.2rem);
+  }
+
+  .hero-picker {
+    margin-top: 1rem;
+  }
+
+  .hero-links {
+    margin-top: 1.25rem;
+    max-width: 34rem;
+  }
+
+  /* The panel: one surface, one hairline, the card centred inside it. */
+  .hero-card {
+    justify-self: stretch;
+    align-self: stretch;
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: auto;
+    min-height: 0;
+    padding: 1.75rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg-surface);
+  }
+
+  .hero-card img {
+    max-height: min(400px, calc(100svh - 300px));
+  }
+}

@@ -441,9 +441,12 @@ function SiteSearch({
           </svg>
         </button>
       ) : (
-        <kbd className="topbar-search-hint" aria-hidden="true">
-          /
-        </kbd>
+        /* A bare "/" read as decoration (Joe, 13 Dec): the word says it is a
+           key to press, the way octagon.cards labels its own shortcut. */
+        <span className="topbar-search-hint" aria-hidden="true" title="Press / to search">
+          <span className="topbar-search-hint-label">Press</span>
+          <kbd>/</kbd>
+        </span>
       )}
     </form>
   )
