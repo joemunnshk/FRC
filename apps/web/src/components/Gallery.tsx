@@ -767,6 +767,21 @@ export function HomePage() {
   /* Once the toolbar pins under the header, the Include switches and an
      empty count slot fold away below 1280px wide: pinned, they took up to
      41% of a 1024 x 768 window. They come back at the top of the list. */
+  /* The list titles scroll away with the page; only the filters stay
+     pinned (Joe, 13 Dec). The toolbar's sticky offset is lifted by the
+     titles' height, so they pass under the header and the filters pin. */
+  const tabsRowRef = useRef<HTMLDivElement | null>(null)
+  useLayoutEffect(() => {
+    const row = tabsRowRef.current
+    const bar = toolbarRef.current
+    if (!row || !bar) return
+    const set = () => bar.style.setProperty('--tabs-h', `${row.offsetHeight}px`)
+    set()
+    const ro = new ResizeObserver(set)
+    ro.observe(row)
+    return () => ro.disconnect()
+  }, [])
+
   const sentinelRef = useRef<HTMLDivElement | null>(null)
   const [stuck, setStuck] = useState(false)
   useEffect(() => {
@@ -1183,7 +1198,7 @@ export function HomePage() {
         {/* Which list, and how to look at it, on one line. The view toggle
             used to sit at the bottom of the controls, two rows below the
             thing it changes. */}
-        <div className="tabs-row">
+        <div className="tabs-row" ref={tabsRowRef}>
         <div className="tabs" role="group" aria-label="Card lists">
           {TABS.map((c) => (
             <button
@@ -1356,6 +1371,18 @@ export function HomePage() {
                 </kbd>
               )}
             </span>
+          </label>
+
+          {/* Collections: the four lists, from the pinned bar (Joe, 13 Dec). */}
+          <label className="control pill-select w-collections">
+            <span className="pill-label">Collections</span>
+            <select value={tab} onChange={(e) => switchTab(e.target.value as Tab)}>
+              {TABS.map((c) => (
+                <option key={c} value={c}>
+                  {TAB_LABELS[c]} ({tabCounts[c]})
+                </option>
+              ))}
+            </select>
           </label>
 
           {/* The control filters by universe — Disney, Marvel — not by the

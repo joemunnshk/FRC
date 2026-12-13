@@ -1,5 +1,6 @@
 import { createRootRoute, Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
+import { Mesh } from '../components/Mesh'
 import { LogoMark } from '../components/Logo'
 import { SiteSearch } from '../components/SiteSearch'
 import { ViewCounter } from '../components/ViewCounter'
@@ -89,6 +90,7 @@ function RootLayout() {
           always there, and the links. On a list page the box searches that
           list as you type; anywhere else Enter takes the search to Rookies.
           (Joe, 12 Dec 2026, layout 4C.) */}
+      <Mesh />
       <header className="topbar">
         <div className="topbar-inner">
           <Link to="/" className="topbar-logo" aria-label="Fictional Rookie Cards, home">

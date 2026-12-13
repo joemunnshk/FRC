@@ -1755,53 +1755,6 @@
     "noteKind": "info"
   },
   {
-    "id": "xmen-1976-topps-cyclops",
-    "franchise": "X-Men",
-    "character": "Cyclops",
-    "year": 1976,
-    "setInfo": "Topps Marvel Super Heroes Stickers, die-cut sticker, “I'm a Sight for Sore Eyes!”",
-    "rawPriceUsd": "$30 – $350",
-    "priceBasis": "graded",
-    "image": "xmen-1976-topps-cyclops-psa.jpg",
-    "extraImages": [
-      {
-        "file": "xmen-1976-topps-cyclops-psa-ref.jpg",
-        "caption": "PSA's own reference scan of the card, out of its holder."
-      },
-      {
-        "file": "xmen-1976-topps-cyclops-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "noCardReason": "",
-    "mediaRank": 48,
-    "revenueBillions": 8.35,
-    "categories": [
-      "media",
-      "rookies"
-    ],
-    "note": "A 1975 Spanish album by Cropan lists him as piece #21. Those pieces are plastic rather than card, so they are not counted here.",
-    "psaPop": {
-      "cardNo": "—",
-      "total": 101,
-      "byGrade": {
-        "3": 1,
-        "4": 7,
-        "5": 12,
-        "6": 9,
-        "7": 11,
-        "8": 33,
-        "9": 22,
-        "10": 6
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
-    },
-    "sticker": true,
-    "cardInstead": "cyclops-1980-terrabusi",
-    "noteKind": "info"
-  },
-  {
     "id": "cyclops-1980-terrabusi",
     "franchise": "X-Men",
     "character": "Cyclops",
@@ -1814,7 +1767,7 @@
     "mediaRank": null,
     "revenueBillions": 8.35,
     "categories": [
-      "cards-only"
+      "ordinary-only"
     ],
     "note": ""
   },
@@ -4747,54 +4700,6 @@
     "noteKind": "info"
   },
   {
-    "id": "punisher-1976-topps",
-    "franchise": "Marvel",
-    "character": "The Punisher",
-    "year": 1976,
-    "setInfo": "Topps Marvel Super Heroes Stickers, die-cut sticker, 'Oh Boy! I Win The Kewpie Doll!', labelled THE PUNISHER",
-    "rawPriceUsd": "$11 – $210",
-    "rawMedian": "$130",
-    "rawSales": 27,
-    "priceBasis": "raw",
-    "image": "punisher-1976-topps-psa.jpg",
-    "extraImages": [
-      {
-        "file": "punisher-1976-topps-psa-ref.jpg",
-        "caption": "PSA's own reference scan of the card, out of its holder."
-      },
-      {
-        "file": "punisher-1976-topps-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "This set carries no card numbers at all, so there is no lower-numbered sticker to rule out: the caption is the only identifier. A 1975 Spanish album by Cropan lists him as piece #75. Those pieces are plastic rather than card, so they are not counted here.",
-    "psaPop": {
-      "cardNo": "—",
-      "total": 118,
-      "byGrade": {
-        "3": 2,
-        "4": 5,
-        "5": 11,
-        "6": 12,
-        "7": 19,
-        "8": 34,
-        "9": 30,
-        "10": 5
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
-    },
-    "noteKind": "info",
-    "sticker": true,
-    "cardInstead": "punisher-1987-comic-images"
-  },
-  {
     "id": "punisher-1987-comic-images",
     "franchise": "Marvel",
     "character": "The Punisher",
@@ -4807,31 +4712,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "ordinary-only"
     ],
     "note": "The fronts of some lower-numbered cards in this set have not been seen."
-  },
-  {
-    "id": "magneto-1984-leaf",
-    "categories": [
-      "rookies"
-    ],
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "franchise": "X-Men",
-    "character": "Magneto",
-    "year": 1984,
-    "setInfo": "Leaf Marvel Super Heroes Secret Wars sticker #60 (180 stickers)",
-    "rawPriceUsd": "$44 – $81",
-    "rawMedian": "$65",
-    "rawSales": 20,
-    "priceBasis": "raw",
-    "image": "magneto-1984-leaf.jpg",
-    "note": "#60, #61 and #62 are all sold as the Magneto rookie; the lowest, #60, is used. The 1980 Venezuelan Marvel Super Heroes sticker set, licensed from Marvel through Agencia Reyauca, does not include him in its first 100 stickers, and it is not known whether he is in the rest; if he is, that sticker is his first card. A 1975 Spanish Cropan album lists him as piece #24, but those pieces are plastic rather than card, so they do not count.",
-    "sticker": true,
-    "cardInstead": "magneto-1984-ftcc",
-    "noteKind": "open"
   },
   {
     "id": "magneto-1984-ftcc",
@@ -4846,7 +4729,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "ordinary-only"
     ],
     "note": "It is not known whether this card or the Leaf Secret Wars sticker came out first in 1984."
   },
@@ -4875,48 +4758,9 @@
     "noteKind": "open"
   },
   {
-    "id": "silver-surfer-1987-ci",
-    "categories": [
-      "rookies"
-    ],
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "franchise": "Marvel",
-    "character": "Silver Surfer",
-    "year": 1976,
-    "setInfo": "Topps Marvel Super Heroes Stickers 'Silver Surfer', 'You'll take a shine to me!' (unnumbered, 40 characters)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "silver-surfer-1976-topps-psa.jpg",
-    "note": "The 1976 stickers are unnumbered, so the sticker is named by character. It is not confirmed whether he appears in the 1966 Donruss Marvel Super Heroes set. A 1975 Spanish Cropan album lists him as piece #76, but those pieces are plastic rather than card, so they do not count.",
-    "sticker": true,
-    "cardInstead": "silver-surfer-1977-jotastar",
-    "noteKind": "open"
-  },
-  {
-    "id": "silver-surfer-1977-jotastar",
-    "franchise": "Marvel",
-    "character": "Silver Surfer",
-    "year": 1977,
-    "setInfo": "Jotastar Super Heroes card game 'The Silver Surfer' (UK, 40 cards, unnumbered)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "silver-surfer-1977-top-trumps.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "cards-only"
-    ],
-    "note": "",
-    "oddball": true,
-    "ordinaryInstead": "silver-surfer-1980-terrabusi-55"
-  },
-  {
     "id": "professor-x-1987-ci",
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "noCardReason": "",
     "mediaRank": null,
@@ -4928,27 +4772,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "professor-x-1982-swop-sensation.jpg",
-    "note": "Moved from the 1984 Leaf Secret Wars sticker #63. These are printed on card with text on the back, but they were made to go in an album, and one database calls them stickers. The copy shown is mounted in an album. A 1975 Spanish album by Cropan lists him as piece #17. Those pieces are plastic rather than card, so they are not counted here."
-  },
-  {
-    "id": "nick-fury-1987-ci",
-    "categories": [
-      "rookies"
-    ],
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "franchise": "Marvel",
-    "character": "Nick Fury",
-    "year": 1976,
-    "setInfo": "Topps Marvel Super Heroes Stickers (unnumbered) ‘Sgt. Fury’, ‘War makes me fighting mad!’",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "nick-fury-1976-topps-sticker.jpg",
-    "note": "A 1975 Spanish album by Cropan lists him as piece #62. Those pieces are plastic rather than card, so they are not counted here.",
-    "sticker": true,
-    "cardInstead": "nick-fury-1980-terrabusi",
-    "noteKind": "info"
+    "note": "Shown when oddballs are hidden: his 1975 Cropan piece comes first. Moved from the 1984 Leaf Secret Wars sticker #63. These are printed on card with text on the back, but they were made to go in an album, and one database calls them stickers. The copy shown is mounted in an album."
   },
   {
     "id": "nick-fury-1980-terrabusi",
@@ -4963,28 +4787,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "ordinary-only"
     ],
     "note": ""
-  },
-  {
-    "id": "black-panther-1987-ci",
-    "categories": [
-      "rookies"
-    ],
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "franchise": "Marvel",
-    "character": "Black Panther",
-    "year": 1977,
-    "setInfo": "Jotastar Super Heroes card game ‘The Black Panther’, unnumbered (UK, 40 cards), PSA 5",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "black-panther-1977-top-trumps-psa.jpg",
-    "note": "Moved from a 1980 Venezuelan sticker, Agencia Reyauca #34. F.X. Schmid's German quartet, also copyright 1977, has him on card 4C, 'Der Schwarze Panther'. Which game came out first in 1977 is not known. A 1975 Spanish album by Cropan lists him as piece #56. Those pieces are plastic rather than card, so they are not counted here.",
-    "oddball": true,
-    "ordinaryInstead": "black-panther-1980-terrabusi-52"
   },
   {
     "mediaRank": null,
@@ -5435,64 +5240,6 @@
     "priceBasis": "none",
     "image": "pumbaa-1994-skybox-v2.jpg",
     "note": "#38 is his first card. #37 'Buzzards fly overhead' shows Simba alone in the desert, and the poster card #1 does not show him.",
-    "noteKind": "info"
-  },
-  {
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "noCardReason": "",
-    "id": "iceman-1976-topps",
-    "franchise": "X-Men",
-    "character": "Iceman",
-    "year": 1976,
-    "setInfo": "Topps Marvel Super Heroes sticker \"Ice Man, I'll Never Eat Another Frozen Dinner!\"",
-    "rawPriceUsd": "$25 – $70",
-    "rawMedian": "$42",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "iceman-1976-topps.jpg",
-    "note": "A 1975 Spanish album by Cropan lists him as piece #19. Those pieces are plastic rather than card, so they are not counted here.",
-    "psaPop": {
-      "cardNo": "—",
-      "total": 117,
-      "byGrade": {
-        "3": 1,
-        "4": 5,
-        "5": 8,
-        "6": 11,
-        "7": 8,
-        "8": 41,
-        "9": 37,
-        "10": 6
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1976/super-heroes-stickers/64798"
-    },
-    "sticker": true,
-    "cardInstead": "iceman-1977-fx-schmid",
-    "noteKind": "info"
-  },
-  {
-    "id": "iceman-1977-fx-schmid",
-    "franchise": "X-Men",
-    "character": "Iceman",
-    "year": 1977,
-    "setInfo": "F.X. Schmid Monster und Superhelden quartet No. 62522 card 7C (Germany, 32 cards)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "iceman-1977-davbar-7c.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "cards-only"
-    ],
-    "note": "The photo is the same card in the South African edition by Davbar, © 1977, where he is called 'Frost Man'. The German 7C has not been seen, but the German cards that have been seen match the Davbar ones.",
-    "oddball": true,
-    "ordinaryInstead": "iceman-1980-terrabusi-90",
     "noteKind": "info"
   },
   {
@@ -47641,5 +47388,166 @@
     ],
     "setInfo": "Iron Crown Enterprises Middle-earth: The Wizards (Limited, black border) 'Frodo', unnumbered (USA, December 1995)",
     "note": "The first collectible card game card for Frodo, from Iron Crown's Middle-earth: The Wizards, six years before Topps' 2001 film cards."
+  },
+  {
+    "id": "cyclops-1975-cropan-21",
+    "franchise": "X-Men",
+    "character": "Cyclops",
+    "year": 1975,
+    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #21 'Ciclope' (Spain, 1975, 80 pieces)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cyclops-1975-cropan-21.jpg",
+    "noCardReason": "",
+    "mediaRank": 48,
+    "revenueBillions": 8.35,
+    "categories": [
+      "media",
+      "rookies"
+    ],
+    "note": "Piece #21 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Ciclope', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "cyclops-1980-terrabusi"
+  },
+  {
+    "id": "iceman-1975-cropan-19",
+    "franchise": "X-Men",
+    "character": "Iceman",
+    "year": 1975,
+    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #19 'El Hombre de Hielo' (Spain, 1975, 80 pieces)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "iceman-1975-cropan-19.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Piece #19 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'El Hombre de Hielo', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "iceman-1980-terrabusi-90"
+  },
+  {
+    "id": "professor-x-1975-cropan-17",
+    "franchise": "X-Men",
+    "character": "Professor X",
+    "year": 1975,
+    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #17 'Profesor X' (Spain, 1975, 80 pieces)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "professor-x-1975-cropan-17.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Piece #17 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Profesor X', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "professor-x-1987-ci"
+  },
+  {
+    "id": "magneto-1975-cropan-24",
+    "franchise": "X-Men",
+    "character": "Magneto",
+    "year": 1975,
+    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #24 'Magneto' (Spain, 1975, 80 pieces)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "magneto-1975-cropan-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Piece #24 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Magneto', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "magneto-1984-ftcc"
+  },
+  {
+    "id": "black-panther-1975-cropan-56",
+    "franchise": "Marvel",
+    "character": "Black Panther",
+    "year": 1975,
+    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #56 'Pantera Negra' (Spain, 1975, 80 pieces)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "black-panther-1975-cropan-56.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Piece #56 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Pantera Negra', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden. The 1977 Jotastar and F.X. Schmid card games, also oddballs, came later.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "black-panther-1980-terrabusi-52"
+  },
+  {
+    "id": "nick-fury-1975-cropan-62",
+    "franchise": "Marvel",
+    "character": "Nick Fury",
+    "year": 1975,
+    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #62 'Nick Furia' (Spain, 1975, 80 pieces)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "nick-fury-1975-cropan-62.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Piece #62 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Nick Furia', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "nick-fury-1980-terrabusi"
+  },
+  {
+    "id": "punisher-1975-cropan-75",
+    "franchise": "Marvel",
+    "character": "The Punisher",
+    "year": 1975,
+    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #75 'El Castigador' (Spain, 1975, 80 pieces)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "punisher-1975-cropan-75.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Piece #75 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'El Castigador', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "punisher-1987-comic-images"
+  },
+  {
+    "id": "silver-surfer-1975-cropan-76",
+    "franchise": "Marvel",
+    "character": "Silver Surfer",
+    "year": 1975,
+    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #76 'Estela Plateada' (Spain, 1975, 80 pieces)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "silver-surfer-1975-cropan-76.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Piece #76 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Estela Plateada', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "silver-surfer-1980-terrabusi-55"
   }
 ]

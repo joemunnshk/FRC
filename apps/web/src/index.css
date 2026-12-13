@@ -9464,18 +9464,35 @@ body {
   .topbar-random svg { width: 13px; height: 13px; }
 }
 
-/* The mesh behind the hero: full width, from under the bar to the hero's
-   foot, fading out at the edges. */
-.hero { position: relative; isolation: isolate; }
-.hero > .mesh {
-  position: absolute;
+/* The page colour lives on the root alone, so the mesh, drawn just above
+   the root's background, is not covered by a second coat on the body. */
+html { background-color: var(--bg-page); }
+body { background: transparent; }
+
+/* The mesh, behind every page: fixed to the window, under all content.
+   The pinned toolbar keeps its solid ground only once pinned, so the mesh
+   shows round the filters at the top of a list (Joe, 13 Dec). */
+.mesh {
+  position: fixed;
+  inset: 0;
   z-index: -1;
-  top: calc(-1 * var(--header-h, 76px));
-  bottom: -2rem;
-  left: 50%;
   width: 100vw;
-  transform: translateX(-50%);
+  height: 100vh;
   pointer-events: none;
-  -webkit-mask-image: linear-gradient(180deg, transparent, #000 18%, #000 70%, transparent);
-  mask-image: linear-gradient(180deg, transparent, #000 18%, #000 70%, transparent);
+}
+@media (min-width: 641px) {
+  .toolbar:not(.is-stuck) { background: transparent; }
+}
+
+/* Collections in the pinned bar, and the list titles scroll away with the
+   page (Joe, 13 Dec). The toolbar's sticky offset is raised by the titles'
+   height (--tabs-h, measured in Gallery), so the titles slide up under the
+   header and only the filters stay pinned. */
+@media (min-width: 641px) {
+  .toolbar { top: calc(var(--header-h, 0px) - var(--tabs-h, 0px)); }
+  .toolbar.is-stuck .tabs-row { visibility: hidden; }
+  .toolbar .pill-select.w-collections { width: 15.5rem; flex: 0 0 auto; }
+}
+@media (max-width: 640px) {
+  .toolbar .pill-select.w-collections { display: none; }
 }

@@ -5595,5 +5595,49 @@
     "wiki": "starwars",
     "article": "C1-10P",
     "file": "https://static.wikia.nocookie.net/starwars/images/b/bb/Chopper_Live_Action.png/revision/latest?cb=20230620225311"
+  },
+  "cyclops-1975-cropan-21": {
+    "source": "wikipedia",
+    "article": "Cyclops (Marvel Comics)",
+    "file": "Cyclops_(Scott_Summers_circa_2019).png"
+  },
+  "iceman-1975-cropan-19": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Robert Drake (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/86/Astonishing_X-Men_Annual_Vol_2_1_Hyung_Variant_Textless.jpg"
+  },
+  "professor-x-1975-cropan-17": {
+    "source": "wikipedia",
+    "article": "Professor X",
+    "file": "Professor_X.png"
+  },
+  "magneto-1975-cropan-24": {
+    "source": "wikipedia",
+    "article": "Magneto (Marvel Comics)",
+    "file": "Magneto_(Marvel_Comics_character).jpg"
+  },
+  "black-panther-1975-cropan-56": {
+    "source": "wikipedia",
+    "article": "Black Panther (character)",
+    "file": "Black_Panther_(T'Challa).png"
+  },
+  "nick-fury-1975-cropan-62": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Nicholas Fury (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/5/5f/Nicholas_Fury_%28Earth-616%29_from_Avengers_Armageddon_Vol_1_5_001.jpg"
+  },
+  "punisher-1975-cropan-75": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Francis Castle (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e0/Punisher_Vol_15_1_Virgin_Variant.jpg"
+  },
+  "silver-surfer-1975-cropan-76": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Norrin Radd (Earth-616)",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/8c/Silver_Surfer_The_Best_Defense_Vol_1_1_Skan_Variant_Textless.jpg"
   }
 }

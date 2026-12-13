@@ -1,12 +1,13 @@
 import { useEffect, useRef } from 'react'
 
 /* The mesh (Joe, 13 Dec 2026, after octagon.cards' octagon grid): the FRC
-   eye, without the letters, tiled behind the hero in faint outline and
+   eye, without the letters, tiled behind every page in faint outline and
    coloured along the brand ramp, blue on the left through yellow to red.
    Under a mouse the eyes near the pointer light up and fade with distance.
-   Drawn on one canvas: the faint layer is painted once, and each frame only
-   the lit eyes round the pointer are drawn over it. Nothing runs while the
-   pointer is still or away. */
+   One canvas fixed to the window, behind everything: the faint layer is
+   painted once, two rows taller than the window, and slid with the scroll
+   so the pattern moves with the page; each frame only the lit eyes round
+   the pointer are drawn over it. Nothing runs while the page is still. */
 
 const RAMP: [number, [number, number, number]][] = [
   [0, [13, 87, 251]],
@@ -50,6 +51,8 @@ const CELL_H = 46
 const EYE_W = 50
 const RADIUS = 230
 const BASE = 0.075
+/* Rows alternate, so the pattern repeats every two rows. */
+const PERIOD = CELL_H * 2
 
 export function Mesh({ className = 'mesh' }: { className?: string }) {
   const ref = useRef<HTMLCanvasElement>(null)
@@ -89,18 +92,18 @@ export function Mesh({ className = 'mesh' }: { className?: string }) {
       w = Math.round(r.width)
       h = Math.round(r.height)
       dpr = Math.min(2, window.devicePixelRatio || 1)
-      for (const c of [canvas!, base]) {
-        c.width = w * dpr
-        c.height = h * dpr
-      }
+      canvas!.width = w * dpr
+      canvas!.height = h * dpr
+      base.width = w * dpr
+      base.height = (h + PERIOD) * dpr
       eyes = []
-      for (let row = 0, y = CELL_H / 2; y < h + CELL_H; row++, y += CELL_H) {
+      for (let row = 0, y = CELL_H / 2; y < h + PERIOD + CELL_H; row++, y += CELL_H) {
         for (let x = row % 2 ? CELL_W / 2 : 0; x < w + CELL_W; x += CELL_W) {
           eyes.push({ x, y, rgb: rampAt(x / w).join(',') })
         }
       }
       bctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-      bctx.clearRect(0, 0, w, h)
+      bctx.clearRect(0, 0, w, h + PERIOD)
       for (const e of eyes) drawEye(bctx, e.x, e.y, e.rgb, BASE, 1)
       paint()
     }
@@ -108,14 +111,15 @@ export function Mesh({ className = 'mesh' }: { className?: string }) {
     function paint() {
       ctx!.setTransform(1, 0, 0, 1, 0, 0)
       ctx!.clearRect(0, 0, canvas!.width, canvas!.height)
-      ctx!.drawImage(base, 0, 0)
+      const shift = -(window.scrollY % PERIOD)
+      ctx!.drawImage(base, 0, Math.round(shift * dpr))
       if (glow < 0.01) return
       ctx!.setTransform(dpr, 0, 0, dpr, 0, 0)
       for (const e of eyes) {
-        const d = Math.hypot(e.x - at.x, e.y - at.y)
+        const d = Math.hypot(e.x - at.x, e.y + shift - at.y)
         if (d > RADIUS) continue
         const k = (1 - d / RADIUS) ** 2 * glow
-        drawEye(ctx!, e.x, e.y, e.rgb, BASE + 0.8 * k, 1 + 0.7 * k)
+        drawEye(ctx!, e.x, e.y + shift, e.rgb, BASE + 0.8 * k, 1 + 0.7 * k)
       }
     }
 
@@ -136,20 +140,23 @@ export function Mesh({ className = 'mesh' }: { className?: string }) {
 
     function onMove(ev: PointerEvent) {
       if (ev.pointerType !== 'mouse') return
-      const r = canvas!.getBoundingClientRect()
-      const x = ev.clientX - r.left
-      const y = ev.clientY - r.top
-      const inside = x >= 0 && y >= 0 && x <= r.width && y <= r.height
-      if (inside) {
-        if (glow < 0.01) {
-          at.x = x
-          at.y = y
-        }
-        want.x = x
-        want.y = y
+      if (glow < 0.01) {
+        at.x = ev.clientX
+        at.y = ev.clientY
       }
-      wantGlow = inside ? 1 : 0
+      want.x = ev.clientX
+      want.y = ev.clientY
+      wantGlow = 1
       wake()
+    }
+
+    let scrollFrame = 0
+    function onScroll() {
+      if (frame || scrollFrame) return
+      scrollFrame = requestAnimationFrame(() => {
+        scrollFrame = 0
+        paint()
+      })
     }
 
     function onLeave() {
@@ -160,10 +167,13 @@ export function Mesh({ className = 'mesh' }: { className?: string }) {
     const ro = new ResizeObserver(layout)
     ro.observe(canvas)
     window.addEventListener('pointermove', onMove, { passive: true })
+    window.addEventListener('scroll', onScroll, { passive: true })
     document.documentElement.addEventListener('pointerleave', onLeave)
     return () => {
       ro.disconnect()
       window.removeEventListener('pointermove', onMove)
+      window.removeEventListener('scroll', onScroll)
+      if (scrollFrame) cancelAnimationFrame(scrollFrame)
       document.documentElement.removeEventListener('pointerleave', onLeave)
       if (frame) cancelAnimationFrame(frame)
     }
