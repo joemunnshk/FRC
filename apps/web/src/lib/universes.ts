@@ -46,23 +46,24 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'Lilo & Stitch': 'Disney',
   'The Nightmare Before Christmas': 'Disney',
 
-  // Nintendo, minus its two giants.
-  //
-  // Pokémon and Super Mario stand on their own. Grouping by parent company is
-  // the rule everywhere else here, and it is the right rule: nobody browsing
-  // for Iron Man wants a separate Iron Man shelf. But these two are each
-  // bigger than most of the companies on this list, and burying Pikachu and
-  // Mario inside a Nintendo list makes the one thing a visitor came for
-  // harder to find than the things they did not. Donkey Kong stays with
-  // Nintendo: it is where Mario started, but the DK cards are DK's own.
-  //
-  // This is a deliberate exception, and it is the only one. Adding a third
-  // means the rule has stopped being a rule.
+  // Nintendo. Pokémon stands on its own: it is bigger than most of the
+  // companies on this list, and burying Pikachu in a Nintendo list makes the
+  // one thing a visitor came for harder to find. Super Mario used to be the
+  // second exception, and a Mario shelf beside a Nintendo shelf confused more
+  // than it helped (Joe, 13 Dec), so Mario is folded in. A search for
+  // "mario" still brings up the whole Mario world, Donkey Kong included,
+  // through the search vocabulary.
+  'Super Mario': 'Nintendo',
   'Donkey Kong': 'Nintendo',
   'The Legend of Zelda': 'Nintendo',
   'Kirby': 'Nintendo',
   'Metroid': 'Nintendo',
   'Animal Crossing': 'Nintendo',
+  'Star Fox': 'Nintendo',
+  'Fire Emblem': 'Nintendo',
+  'Pikmin': 'Nintendo',
+  'Splatoon': 'Nintendo',
+  'EarthBound / Mother': 'Nintendo',
 
   'Wizarding World': 'Harry Potter',
 

@@ -5,7 +5,7 @@ import { TAB_IDS, type Tab, type View } from './cardBasics'
  *
  * Kept apart from the gallery page because the route table imports this to
  * validate every URL, and anything the route table imports is in the script
- * every page loads. In routes/index.tsx it pulled the whole collection into
+ * every page loads. In the old routes/index.tsx it pulled the whole collection into
  * card pages that never show a list. Nothing here needs card data. The
  * Pokédex filters are only length-checked here; the page checks them
  * against the Pokédex itself before using them.

@@ -295,7 +295,9 @@ export function HomePage() {
   usePageTitle(unknownList ? NOT_FOUND_TITLE : listTitle(tab, view))
   const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
   const urlQuery = typeof params.q === 'string' ? params.q.slice(0, 100) : ''
-  const requestedUniverse = typeof params.universe === 'string' ? params.universe : 'All'
+  /* Super Mario was folded into Nintendo (13 Dec); old links still land. */
+  const requestedUniverse =
+    typeof params.universe === 'string' ? (params.universe === 'Super Mario' ? 'Nintendo' : params.universe) : 'All'
   const gen = oneOf(params.gen, GENERATIONS)
   const region = oneOf(params.region, REGIONS)
   const dexType = oneOf(params.type, TYPES)
