@@ -10010,3 +10010,18 @@ html, body { overscroll-behavior-y: none; }
     margin-bottom: -4px !important;
   }
 }
+
+/* A ticked switch's word shows the slice of the ramp behind it, the ramp
+   being as wide as the switch (offsets set in TickRow). */
+.toolbar .ticks .tick-row:has(input:checked) .tick > span {
+  background-size: var(--rw, 100%) 100%;
+  background-position: calc(-1 * var(--rx, 0px)) 0;
+  background-repeat: no-repeat;
+}
+
+/* Phones: the (i) keeps its 44px tap area, but that was taller than the
+   switch and pushed the word and tick 3px below centre (Joe, 13 Dec).
+   Negative margins take it out of the line's height. */
+@media (max-width: 640px) {
+  .toolbar .ticks .tick-row .tick-info { margin-top: -4px; margin-bottom: -4px; }
+}
