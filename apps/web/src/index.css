@@ -8172,3 +8172,15 @@ body {
     pointer-events: auto !important;
   }
 }
+
+/* No rule lines inside or under the toolbar on desktop: spacing already
+   separates the rows (Joe, 13 Dec). */
+@media (min-width: 641px) {
+  .toolbar .ticks {
+    border-top: 0;
+  }
+
+  .toolbar {
+    background: var(--bg-page);
+  }
+}
