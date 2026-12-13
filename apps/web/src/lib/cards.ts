@@ -1,11 +1,12 @@
 import raw from '../data/cards.json'
 import HEAD_IDS from '../data/heads.json'
 import POKEDEX from '../data/pokedex.json'
+import CONCEPTS from '../data/search-concepts.json'
 import { getUniverse } from './universes'
 export * from './cardBasics'
 import type { Card, Category, DexEntry, Tab, View } from './cardBasics'
 import { TAB_IDS } from './cardBasics'
-import { dexArt, setFranchiseFirstIds } from './cardBasics'
+import { dexArt, isFranchiseFirst, setFranchiseFirstIds } from './cardBasics'
 
 export const cards = raw as Card[]
 
@@ -366,10 +367,34 @@ function wordMatches(token: string, word: string): boolean {
   )
 }
 
+/**
+ * A small vocabulary for searching by idea rather than by name: "jedi"
+ * finds Luke and Yoda, "villain" finds Darth Vader and the Joker, "spidey"
+ * finds Spider-Man (Joe, 13 Dec). Written by hand in search-concepts.json,
+ * so it works offline and says exactly what it will find.
+ */
+const CONCEPT_MAP: Map<string, Set<string>> = new Map(
+  Object.entries(CONCEPTS as Record<string, string[]>).map(([k, v]) => [k, new Set(v)]),
+)
+
+/** The characters an idea stands for, allowing for a plural ("jedis",
+    "villains", "princesses") and a hyphen ("x-men"). */
+function conceptFor(q: string): Set<string> | null {
+  const k = q.replace(/-/g, ' ')
+  return (
+    CONCEPT_MAP.get(k) ??
+    CONCEPT_MAP.get(k.replace(/es$/, '')) ??
+    CONCEPT_MAP.get(k.replace(/s$/, '')) ??
+    CONCEPT_MAP.get(k.replace(/ies$/, 'y')) ??
+    null
+  )
+}
+
 /** Whether a card matches what was typed. */
 export function matchesSearch(card: Card, query: string): boolean {
   const q = normalise(query)
   if (!q) return true
+  if (conceptFor(q)?.has(card.character)) return true
   const h = haystack(card)
   /* A number is matched as a whole number. Compacting the text runs numbers
      together, so "025" was finding Dewott, whose "502 502" squeezes to
@@ -399,12 +424,42 @@ export function searchTier(card: Card, query: string): number {
   if (name.startsWith(q)) return 0
   if (name.split(' ').some((w) => w.startsWith(q))) return 1
   if (name.includes(q) || name.replace(/ /g, '').includes(q.replace(/ /g, ''))) return 2
+  if (conceptFor(q)?.has(card.character)) return 2
   const h = haystack(card)
   if (/^[0-9]+$/.test(q) || h.plain.includes(q)) return 3
   const compact = q.replace(/ /g, '')
   if (compact.length >= 2 && h.compact.includes(compact)) return 3
   if (q.split(' ').every((t) => h.words.some((w) => w.startsWith(t)))) return 3
   return 4
+}
+
+/**
+ * How iconic a card is, for ordering search results among equally good
+ * matches: Iron Man before Iron Fist. The parts, largest first: a place on
+ * the list of the most famous characters, being the first card of its
+ * franchise, how many copies collectors have had graded, what it sells for,
+ * and how big its franchise is.
+ */
+const universeRevenue = new Map<string, number>()
+for (const c of cards) {
+  if (c.revenueBillions == null) continue
+  const u = getUniverse(c.franchise)
+  universeRevenue.set(u, Math.max(universeRevenue.get(u) ?? 0, c.revenueBillions))
+}
+const ICONIC = new Map<string, number>()
+export function iconicScore(card: Card): number {
+  const cached = ICONIC.get(card.id)
+  if (cached !== undefined) return cached
+  let score = 0
+  if (card.mediaRank != null) score += 100 - card.mediaRank
+  if (isFranchiseFirst(card)) score += 15
+  score += 8 * Math.log10((popValue(card) ?? 0) + 1)
+  score += 4 * Math.log10((priceValue(card) ?? 0) + 1)
+  score += 6 * Math.log10((universeRevenue.get(getUniverse(card.franchise)) ?? 0) + 1)
+  // The first 151 are the Pokémon nearly everyone can name.
+  if (card.dex && card.dex.no <= 151) score += 6
+  ICONIC.set(card.id, score)
+  return score
 }
 
 export { getUniverse }

@@ -275,6 +275,9 @@ export function getSetKey(setInfo: string): string {
 /** The franchise firsts, filled in by cards.ts once it has worked them out
     (they are computed there, from every card, and this file sits below it). */
 let franchiseFirstIds: ReadonlySet<string> = new Set()
+export function isFranchiseFirst(card: { id: string }): boolean {
+  return franchiseFirstIds.has(card.id)
+}
 export function setFranchiseFirstIds(ids: ReadonlySet<string>): void {
   franchiseFirstIds = ids
 }

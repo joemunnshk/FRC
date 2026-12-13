@@ -61,7 +61,7 @@ export function SiteSearch({
       const u = lib.getUniverse(c.franchise)
       byUniverse.set(u, (byUniverse.get(u) ?? 0) + 1)
     }
-    scored.sort((a, b) => a.tier - b.tier || a.card.year - b.card.year)
+    scored.sort((a, b) => a.tier - b.tier || lib.iconicScore(b.card) - lib.iconicScore(a.card) || a.card.year - b.card.year)
     /* A franchise whose name holds what was typed gets its own row on top,
        which opens that franchise's list: "marvel" wants Marvel, not the
        oldest card that mentions it. */
