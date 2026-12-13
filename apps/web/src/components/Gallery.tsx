@@ -1051,7 +1051,20 @@ export function HomePage() {
       {/* The introduction belongs to the front page only: the rookies,
           as a gallery. On the other lists and in the checklist a reader is
           already working, and a hero above the controls is in the way. */}
-      {showHero && <Hero />}
+      {showHero && <Hero onRandom={openRandom} />}
+      {/* Off the front page, the list names itself in a big condensed title
+          with its count under it, as octagon.cards heads its pages (Joe,
+          13 Dec). */}
+      {!showHero && (
+        <header className="list-head">
+          <h1 className="page-title">{TAB_LABELS[tab]}</h1>
+          <p className="page-sub">
+            {TAB_BLURBS[tab].includes(tabCounts[tab].toLocaleString('en-GB'))
+              ? TAB_BLURBS[tab]
+              : `${tabCounts[tab].toLocaleString('en-GB')} cards. ${TAB_BLURBS[tab]}`}
+          </p>
+        </header>
+      )}
       {/* Where the toolbar sits in the page before it sticks. Switching list
           scrolls back to here, and no further. */}
       <div ref={toolbarAnchor} aria-hidden="true" />
@@ -1426,7 +1439,7 @@ export function HomePage() {
           one h1 per page, and on this page the collection is the subject. */}
       {/* The hero carries the page's h1 where it is shown. Everywhere else
           this does, so every list page still has exactly one. */}
-      {!showHero && <h1 className="sr-only">Fictional Rookie Cards, {TAB_LABELS[tab]}</h1>}
+
       {/* The caption that sat here restated the masthead tagline almost word
           for word, and the two together pushed the first card to 68% down a
           phone screen. The tab a reader just pressed says which list they are

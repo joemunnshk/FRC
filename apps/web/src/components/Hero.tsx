@@ -2,6 +2,7 @@ import { Link } from '@tanstack/react-router'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { cards } from '../lib/cards'
 import { retryImage } from '../lib/retryImage'
+import { SUBMISSIONS_OPEN } from '../lib/submit'
 
 /**
  * The front page's introduction, told through six of its most famous entries.
@@ -61,7 +62,7 @@ const DWELL_MS = 3900
 /** The longest a change waits for its picture to decode before going anyway. */
 const DECODE_CAP_MS = 600
 
-export function Hero() {
+export function Hero({ onRandom }: { onRandom?: () => void } = {}) {
   const slides = SLIDES.map((s) => ({ ...s, card: cards.find((c) => c.id === s.id)! })).filter(
     (s) => s.card,
   )
@@ -221,6 +222,35 @@ export function Hero() {
           </button>
         ))}
       </div>
+
+      {/* Shortcuts under the story, as octagon.cards sets its own under its
+          search (Joe, 13 Dec): a row of flat boxes, icon, label, arrow. */}
+      <nav className="hero-links" aria-label="Shortcuts">
+        <Link to="/method/" className="hero-link">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M3 2.5h7.5L13 5v8.5H3z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" /><path d="M5.5 7h5M5.5 9.5h5M5.5 12h3" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" /></svg>
+          <span>Definition</span>
+          <span className="hero-link-arrow" aria-hidden="true">→</span>
+        </Link>
+        <Link to="/new/" className="hero-link">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M8 2v3M8 11v3M2 8h3M11 8h3M3.8 3.8l2 2M10.2 10.2l2 2M3.8 12.2l2-2M10.2 5.8l2-2" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" /></svg>
+          <span>What&rsquo;s new</span>
+          <span className="hero-link-arrow" aria-hidden="true">→</span>
+        </Link>
+        {onRandom && (
+          <button type="button" className="hero-link" onClick={onRandom}>
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><rect x="2.5" y="2.5" width="11" height="11" rx="2.2" fill="none" stroke="currentColor" strokeWidth="1.3" /><circle cx="5.6" cy="5.6" r="1" fill="currentColor" /><circle cx="10.4" cy="10.4" r="1" fill="currentColor" /><circle cx="8" cy="8" r="1" fill="currentColor" /></svg>
+            <span>Random card</span>
+            <span className="hero-link-arrow" aria-hidden="true">→</span>
+          </button>
+        )}
+        {SUBMISSIONS_OPEN && (
+          <Link to="/contribute/" search={{ kind: 'correction' }} className="hero-link">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M10.5 2.8l2.7 2.7-7.4 7.4H3.1v-2.7z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" /></svg>
+            <span>Send correction</span>
+            <span className="hero-link-arrow" aria-hidden="true">→</span>
+          </Link>
+        )}
+      </nav>
     </section>
   )
 }
