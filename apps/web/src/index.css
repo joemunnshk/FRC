@@ -9069,3 +9069,17 @@ body {
     display: none;
   }
 }
+
+/* Logo and tagline as one lockup: the tagline centres under the logo. */
+@media (min-width: 641px) {
+  .hero-lockup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    max-width: 100%;
+  }
+  .hero-lockup .hero-title {
+    text-align: center;
+  }
+}

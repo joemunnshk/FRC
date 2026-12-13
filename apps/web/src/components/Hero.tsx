@@ -149,6 +149,7 @@ export function Hero({ onRandom }: { onRandom?: () => void } = {}) {
           shortcuts; on the right one panel holding the card, its story and
           the six to pick from. Shorter than the old stack by half. */}
       <div className="hero-intro">
+        <div className="hero-lockup">
         <p className="hero-brand" aria-hidden="true">
           <LogoMark className="hero-brand-mark" />
           <span className="hero-brand-word">Fictional Rookie Cards</span>
@@ -156,6 +157,7 @@ export function Hero({ onRandom }: { onRandom?: () => void } = {}) {
         <h1 id="hero-title" className="hero-title">
           The first card ever printed, for every character.
         </h1>
+        </div>
         <div className="hero-search">
           <SiteSearch id="site-search-hero" placeholder="Search characters, franchises, sets" shortcut={false} />
         </div>
