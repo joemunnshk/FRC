@@ -56511,31 +56511,6 @@
       }
     ]
   },
-  "homelander-2023-upper-deck-boy-032": {
-    "description": "Card BOY-032, the Homelander card from Upper Deck's Vs. System 2PCG: The Boys card game, which uses stills from the Amazon series.",
-    "funFacts": [
-      "Upper Deck's Vs. System 2PCG: The Boys came out on 7 April 2023 with 200 cards for two factions, The Boys and The Seven.",
-      "It has about 10 main characters and 26 supporting characters, drawn from the comics and the Amazon series.",
-      "Homelander leads the Seven and is played by Antony Starr."
-    ],
-    "estimatedValue": null,
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "ICv2: Vs. System 2PCG: The Boys hits preorder",
-        "url": "https://icv2.com/print/article/52620"
-      },
-      {
-        "label": "Hypebeast: Upper Deck announces The Boys trading cards",
-        "url": "https://hypebeast.com/2022/11/upper-deck-announces-the-boys-trading-card-game"
-      },
-      {
-        "label": "Wikipedia: Homelander",
-        "url": "https://en.wikipedia.org/wiki/Homelander"
-      }
-    ]
-  },
   "homelander-2025-upper-deck-c-2": {
     "description": "Characters card C-2, captioned 'Antony Starr as Homelander', a portrait card from Upper Deck's SkyBox The Boys Seasons 1 & 2 set.",
     "funFacts": [
@@ -62951,31 +62926,6 @@
       }
     ]
   },
-  "blanka-1993-topps-street-46": {
-    "description": "His profile card. Card #4 'Head Bite' is named for his move, but its picture shows Zangief and Guile. Some lower game-screen cards, such as #19 'Shock Therapy', have not been checked and may show him.",
-    "funFacts": [
-      "The 88-card set has arcade screen cards at #1 to #44, then bio, statistics, move and location cards",
-      "Packs held 8 cards and a sticker, 36 packs to a box",
-      "Blanka's bio card is #46, and his Electricity has a move card at #71"
-    ],
-    "estimatedValue": null,
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "House of Checklists: Street Fighter II (Topps)",
-        "url": "https://nslists.com/streetf2.htm"
-      },
-      {
-        "label": "Tradercracks: 1993 Topps Street Fighter II checklist",
-        "url": "https://www.tradercracks.com/?p=20945"
-      },
-      {
-        "label": "Wikipedia: Blanka",
-        "url": "https://en.wikipedia.org/wiki/Blanka"
-      }
-    ]
-  },
   "rajesh-koothrappali-2012-cryptozoic-the-6": {
     "description": "Raj, in a red cap, stands at the right of the front with Howard and Penny. The small photo on the back of #4 may show him earlier, but it has not been seen, and #5 has not been checked.",
     "funFacts": [
@@ -63095,7 +63045,12 @@
         "label": "Wikipedia: Middle-earth Collectible Card Game",
         "url": "https://en.wikipedia.org/wiki/Middle-earth_Collectible_Card_Game"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Scan from",
+      "name": "the Council of Elrond card database",
+      "url": "https://www.councilofelrond.org/cards/"
+    }
   },
   "frodo-1995-iron-crown-unnumbered": {
     "description": "The first collectible card game card for Frodo, from Iron Crown's Middle-earth: The Wizards, six years before Topps' 2001 film cards.",
@@ -63110,6 +63065,61 @@
       {
         "label": "Wikipedia: Middle-earth Collectible Card Game",
         "url": "https://en.wikipedia.org/wiki/Middle-earth_Collectible_Card_Game"
+      }
+    ],
+    "credit": {
+      "what": "Scan from",
+      "name": "the Council of Elrond card database",
+      "url": "https://www.councilofelrond.org/cards/"
+    }
+  },
+  "homelander-2023-upper-deck-boy-031": {
+    "description": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. This is his L1 Main Character card, the first of his two in the set; BOY-032 is the L2.",
+    "funFacts": [
+      "Upper Deck's Vs. System 2PCG: The Boys came out on 7 April 2023 with 200 cards for two factions, The Boys and The Seven.",
+      "It has about 10 main characters and 26 supporting characters, drawn from the comics and the Amazon series.",
+      "Homelander leads the Seven and is played by Antony Starr."
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "ICv2: Vs. System 2PCG: The Boys hits preorder",
+        "url": "https://icv2.com/print/article/52620"
+      },
+      {
+        "label": "Hypebeast: Upper Deck announces The Boys trading cards",
+        "url": "https://hypebeast.com/2022/11/upper-deck-announces-the-boys-trading-card-game"
+      },
+      {
+        "label": "Wikipedia: Homelander",
+        "url": "https://en.wikipedia.org/wiki/Homelander"
+      }
+    ]
+  },
+  "blanka-1993-topps-street-1": {
+    "description": "A game-screen card: Balrog lands a punch on Blanka. He is large and central on #6 'Ouch!', and his profile card is #46. Card #4 'Head Bite' is named for his move but shows Zangief and Guile.",
+    "funFacts": [
+      "The 88-card set has arcade screen cards at #1 to #44, then bio, statistics, move and location cards",
+      "Packs held 8 cards and a sticker, 36 packs to a box",
+      "Blanka's bio card is #46, and his Electricity has a move card at #71"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Street Fighter II (Topps)",
+        "url": "https://nslists.com/streetf2.htm"
+      },
+      {
+        "label": "Tradercracks: 1993 Topps Street Fighter II checklist",
+        "url": "https://www.tradercracks.com/?p=20945"
+      },
+      {
+        "label": "Wikipedia: Blanka",
+        "url": "https://en.wikipedia.org/wiki/Blanka"
       }
     ]
   }

@@ -42279,24 +42279,24 @@
     "noteKind": "info"
   },
   {
-    "id": "homelander-2023-upper-deck-boy-032",
+    "id": "homelander-2023-upper-deck-boy-031",
     "franchise": "The Boys",
     "character": "Homelander",
     "year": 2023,
-    "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-032 'Homelander' (USA, April 2023, © 2022)",
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-031 'Homelander' L1 Main Character (USA, April 2023, © 2022)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "homelander-2023-upper-deck-boy-032.jpg",
+    "image": "homelander-2023-upper-deck-boy-031.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. This card prints 'L2'. Main characters come as consecutive L1 and L2 cards, so his L1 card is almost certainly BOY-031, which would be first; no photo of it has been found.",
+    "note": "The Vs. System card game was the first licensed card product for The Boys, using stills from the Amazon series; no cards were made during the comic's 2006 to 2012 run. This is his L1 Main Character card, the first of his two in the set; BOY-032 is the L2.",
     "oddball": true,
     "ordinaryInstead": "homelander-2025-upper-deck-c-2",
-    "noteKind": "open"
+    "noteKind": "info"
   },
   {
     "id": "homelander-2025-upper-deck-c-2",
@@ -44145,15 +44145,15 @@
     ],
     "note": "Blanka crackles with his Electric Thunder. It comes from Part 1 of Bandai's Street Fighter II vending cards, 21 cards printed in 1992; card #5 of the set is not yet confirmed.",
     "oddball": true,
-    "ordinaryInstead": "blanka-1993-topps-street-46",
+    "ordinaryInstead": "blanka-1993-topps-street-1",
     "noteKind": "info"
   },
   {
-    "id": "blanka-1993-topps-street-46",
+    "id": "blanka-1993-topps-street-1",
     "franchise": "Street Fighter",
     "character": "Blanka",
     "year": 1993,
-    "setInfo": "Topps Street Fighter II #46 'Blanka' (USA, 1993, 88 cards)",
+    "setInfo": "Topps Street Fighter II #1 'In Your Face!' (USA, 1993, 88 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "",
@@ -44163,7 +44163,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "His profile card. Card #4 'Head Bite' is named for his move, but its picture shows Zangief and Guile. Some lower game-screen cards, such as #19 'Shock Therapy', have not been checked and may show him.",
+    "note": "A game-screen card: Balrog lands a punch on Blanka. He is large and central on #6 'Ouch!', and his profile card is #46. Card #4 'Head Bite' is named for his move but shows Zangief and Guile.",
     "noteKind": "open"
   },
   {
@@ -47612,8 +47612,8 @@
     "character": "Gandalf",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "gandalf-1995-iron-crown-unnumbered.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "noteKind": "info",
@@ -47630,8 +47630,8 @@
     "character": "Frodo Baggins",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "frodo-1995-iron-crown-unnumbered.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "noteKind": "info",
