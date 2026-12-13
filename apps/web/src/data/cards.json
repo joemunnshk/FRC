@@ -43228,8 +43228,8 @@
     "setInfo": "Tomy Kingdom Hearts Trading Card Game promo P09 'Riku (Paopu fruit)', purchase bonus with Kingdom Hearts: Chain of Memories (Japan, 11 November 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "riku-2004-tomy-kingdom-p09.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -44907,15 +44907,15 @@
     "setInfo": "Fleer Ms. Pac-Man Rub-Off Game card, unnumbered (USA, ©1981, sold 1982)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "ms-pac-man-1982-fleer-ms.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "cards-only"
     ],
-    "note": "Like the Pac-Man packs, the Ms. Pac-Man packs held rub-off game cards beside the stickers. Whether every maze shows her is not known.",
-    "noteKind": "open"
+    "note": "Like the Pac-Man packs, the Ms. Pac-Man packs held rub-off game cards beside the stickers. Every maze shows a small Ms. Pac-Man at its start.",
+    "noteKind": "info"
   },
   {
     "id": "big-the-cat-2004-score-sonic-8",
@@ -44966,7 +44966,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": "Rouge first appeared in Sonic Adventure 2 in 2001. The first card found with her is the Sonic Friends foil insert in Score's 2004 Sonic X packs; none of the 99 base titles name her, though a scene card may show her.",
     "noteKind": "open"
@@ -45712,8 +45712,8 @@
     "setInfo": "E-Max / Rovio Angry Birds Trading Cards #100 'King Pig', Face Forward (USA, October 2012)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "king-pig-2012-e-max-rovio-100.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -45755,7 +45755,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Jessie and James lean in front of the red R, with Meowth peering up from below. The art came to English in the 2000 Team Rocket set as card 15. Bandai's 1997 jumbo Adventure Digest cards, which retell the anime's first twelve episodes, may show the pair earlier.",
+    "note": "Jessie and James lean in front of the red R, with Meowth peering up from below. The art came to English in the 2000 Team Rocket set as card 15. Bandai's 1997 Animation Version Part 1 has a Rocket Dan chip and story chip No.22 with the trio, and may be earlier; the month Part 1 came out is not established.",
     "noteKind": "open"
   },
   {
@@ -45952,17 +45952,17 @@
     "franchise": "Resident Evil",
     "character": "Leon S. Kennedy",
     "year": 1998,
-    "setInfo": "Biohazard 2 promotional telephone card, Leon S. Kennedy and Claire Redfield in a ruined Raccoon City street, not for sale (Japan, 1998)",
+    "setInfo": "Biohazard 2 'Akihabara Show Room Open Memorial' telephone card, Leon S. Kennedy and Claire Redfield in a ruined Raccoon City street, not for sale (Japan, 1998)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": null,
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "leon-s-kennedy-1998-biohazard-2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Leon debuted in Resident Evil 2 in January 1998, and his first cards were promotional telephone cards given away for the game. None of them has a known month, so which came first is not settled.",
+    "note": "Leon debuted in Resident Evil 2 in January 1998, and his first cards were promotional telephone cards given away for the game. None of them has a known month, so which came first is not settled. The same street art is on a second giveaway card, for Japan Game of the Year 1998.",
     "oddball": true,
     "ordinaryInstead": "leon-s-kennedy-1998-bandai-carddass-109",
     "noteKind": "open"
@@ -46840,7 +46840,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": "Given away with the March 1998 issue of CoroCoro Comic, on sale 15 February 1998, alongside Brock's Onix. Misty appears as a small portrait in the gym badge at the bottom right. Bandai's Animation Version chip cards of the anime cast may be earlier still.",
     "noteKind": "open",
@@ -46855,8 +46855,8 @@
     "setInfo": "Pokémon Card Game Hanada City Gym theme deck trainer card カスミ 'Misty', unnumbered (Japan, 26 April 1998)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "misty-1998-hanada-gym-deck-misty.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -46878,7 +46878,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": "Given away with the March 1998 issue of CoroCoro Comic, on sale 15 February 1998, alongside Misty's Staryu. Brock appears as a small portrait in the gym badge at the bottom right. Bandai's Animation Version chip cards, which include a Takeshi card, may be earlier still.",
     "noteKind": "open",
@@ -46893,8 +46893,8 @@
     "setInfo": "Pokémon Card Game Nibi City Gym theme deck trainer card タケシ 'Brock', unnumbered (Japan, 26 April 1998)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "brock-1998-nibi-gym-deck-brock.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -47045,8 +47045,8 @@
     "setInfo": "Pokémon Card Game Guren Gym theme deck trainer card 'Blaine's Quiz #1', unnumbered (Japan, 26 February 1999)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "blaine-1999-guren-gym-deck-blaines-quiz-1.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -47159,8 +47159,8 @@
     "setInfo": "Topps Pokémon TV Animation Edition Series 1 #TV8 (USA, 1999)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "gary-oak-1999-topps-tv8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -47187,14 +47187,14 @@
     "note": "Bandai's 1997 Animation Version sheets of perforated chip cards, sold in vending machines, included this character chip of Nurse Joy.",
     "noteKind": "open",
     "oddball": true,
-    "ordinaryInstead": "nurse-joy-2001-topps-johto-hv10"
+    "ordinaryInstead": "nurse-joy-2000-topps-hv16"
   },
   {
-    "id": "nurse-joy-2001-topps-johto-hv10",
+    "id": "nurse-joy-2000-topps-hv16",
     "franchise": "Pokémon Characters",
     "character": "Nurse Joy",
-    "year": 2001,
-    "setInfo": "Topps Pokémon Johto Series 1 #HV10 (Britain, 2001)",
+    "year": 2000,
+    "setInfo": "Topps Pokémon Heroes & Villains card #HV16 'Nurse Joy' (USA, 2000)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "",
@@ -47204,7 +47204,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Released in 2001 in Topps' Johto series. A Hall of Fame style card of Nurse Joy. Topps' 2000 Series 2 card EP2 'Pokémon Emergency' may show her earlier.",
+    "note": "A Topps Heroes & Villains card of Nurse Joy, printed in 2000 for the American market. Topps' 2000 card EP2 'Pokémon Emergency' may also show her.",
     "noteKind": "open"
   },
   {
@@ -47244,14 +47244,14 @@
     "note": "A 1999 Bandai vending card celebrating the 200th card in the series. Ash, Misty and Tracey hold a congratulations banner.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "tracey-sketchit-2001-topps-johto-hv7"
+    "ordinaryInstead": "tracey-sketchit-2000-topps-hv11"
   },
   {
-    "id": "tracey-sketchit-2001-topps-johto-hv7",
+    "id": "tracey-sketchit-2000-topps-hv11",
     "franchise": "Pokémon Characters",
     "character": "Tracey Sketchit",
-    "year": 2001,
-    "setInfo": "Topps Pokémon Johto Series 1 #HV7 (Britain, 2001)",
+    "year": 2000,
+    "setInfo": "Topps Pokémon Heroes & Villains card #HV11 'Tracey' (USA, 2000)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "",
@@ -47261,8 +47261,8 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Released in 2001 in Topps' Johto series, with Tracey shown in a scene from the anime.",
-    "noteKind": "info"
+    "note": "A Topps Heroes & Villains card of Tracey, printed in 2000. Topps also gave him episode card OR14 'Tracey Gets Bugged' and pop-up card #3 that year; which came first is not established.",
+    "noteKind": "open"
   },
   {
     "id": "may-2003-promo-mays-torchic",
@@ -47279,9 +47279,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "A 2003 Japanese promotional card. May appears in the background of the art and as a small portrait at the bottom right. No card where May is the main subject has been found yet.",
+    "note": "A 2003 Japanese promotional card. May appears in the background of the art and as a small portrait at the bottom right. Her Carddass Adventure card of the same year shows her in full.",
     "noteKind": "open",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "may-2003-carddass-zukan-card-adventure-002"
   },
   {
     "id": "red-1997-carddass-file-no-000",
@@ -47296,7 +47297,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "cards-only"
     ],
     "note": "A 1997 Bandai vending card that doubles as the Part 3 checklist. The front shows Red, the player character from the original games, with Pikachu, Charmander and Squirtle. Earlier Carddass parts may also show Red.",
     "noteKind": "open",
@@ -47460,9 +47461,180 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "note": "Released in Japan on 26 September 2025 in Inferno X. The art shows Dawn. Earlier cards, such as 2009 film promos, may show her without naming her.",
     "noteKind": "open"
+  },
+  {
+    "id": "misty-1996-jumbo-carddass-w-3",
+    "franchise": "Pokémon Characters",
+    "character": "Misty",
+    "year": 1996,
+    "setInfo": "Bandai Jumbo Carddass W Pocket Monsters sheet 3, back 'Pokémon Times No.1', gym visit column カスミ 'Kasumi' (Japan, 1996)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "misty-1996-jumbo-carddass-w-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kasumi appears as a small portrait in the gym visit column of 'Pokémon Times No.1', printed on the back of a 1996 jumbo sticker sheet, before the anime began.",
+    "noteKind": "info",
+    "sticker": true,
+    "oddball": true,
+    "cameo": true,
+    "cardInstead": "misty-1997-jumbo-carddass-animation-version-9",
+    "starringInstead": "misty-1997-jumbo-carddass-animation-version-9",
+    "ordinaryInstead": "misty-1998-corocoro-mistys-staryu"
+  },
+  {
+    "id": "misty-1997-jumbo-carddass-animation-version-9",
+    "franchise": "Pokémon Characters",
+    "character": "Misty",
+    "year": 1997,
+    "setInfo": "Bandai Jumbo Carddass Pocket Monsters Animation Version Part 1, Adventure Digest jumbo card No.9 (Japan, 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "misty-1997-jumbo-carddass-animation-version-9.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Kasumi fills the front with her Starmie. The card is printed BANDAI 1997, and Part 1 retells the anime's first twelve episodes. A Part 1 story chip, No.35, also shows her; the month Part 1 came out is not established.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "misty-1998-corocoro-mistys-staryu"
+  },
+  {
+    "id": "brock-1996-jumbo-carddass-w-3",
+    "franchise": "Pokémon Characters",
+    "character": "Brock",
+    "year": 1996,
+    "setInfo": "Bandai Jumbo Carddass W Pocket Monsters sheet 3, back 'Pokémon Times No.1', gym visit column タケシ 'Takeshi' (Japan, 1996)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "brock-1996-jumbo-carddass-w-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Takeshi opens the gym visit column of 'Pokémon Times No.1' as a small portrait, printed on the back of a 1996 jumbo sticker sheet, before the anime began.",
+    "noteKind": "info",
+    "sticker": true,
+    "oddball": true,
+    "cameo": true,
+    "cardInstead": "brock-1997-carddass-animation-version",
+    "starringInstead": "brock-1997-carddass-animation-version",
+    "ordinaryInstead": "brock-1998-corocoro-brocks-onix"
+  },
+  {
+    "id": "brock-1997-carddass-animation-version",
+    "franchise": "Pokémon Characters",
+    "character": "Brock",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Pocket Monsters Animation Version character chip タケシ 'Takeshi' (Japan, 1997, unnumbered)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "brock-1997-carddass-animation-version.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Brock's character chip from Bandai's 1997 Animation Version, beside the Satoshi and Shigeru chips of the same series. A Part 1 story chip, No.25 'Episode 5: Takeshi', also shows him; which part the character chip comes from is not established.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "brock-1998-corocoro-brocks-onix"
+  },
+  {
+    "id": "red-1996-jumbo-carddass-w-3",
+    "franchise": "Pokémon Characters",
+    "character": "Red",
+    "year": 1996,
+    "setInfo": "Bandai Jumbo Carddass W Pocket Monsters sheet 3, back 'Pokémon Times No.1', comic strip (Japan, 1996)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "red-1996-jumbo-carddass-w-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Red, the player character of the original games, appears in the comic strip on the back of a 1996 jumbo sticker sheet, admiring a Porygon.",
+    "noteKind": "info",
+    "sticker": true,
+    "oddball": true,
+    "cameo": true,
+    "cardInstead": "red-1997-carddass-file-no-000",
+    "starringInstead": "red-1997-carddass-file-no-000",
+    "ordinaryInstead": "red-2018-sm-p-270-reds-pikachu"
+  },
+  {
+    "id": "dawn-2007-carddass-zukan-card-dp-puzzle-02",
+    "franchise": "Pokémon Characters",
+    "character": "Dawn",
+    "year": 2007,
+    "setInfo": "Bandai Carddass Pokémon Zukan Card Diamond & Pearl, Puzzle Card No.02 ヒカリ 'Hikari' (Japan, 2007)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "dawn-2007-carddass-zukan-card-dp-puzzle-02.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Dawn stands in full with Piplup and Buneary on a Carddass vending card; its back is one piece of a Palkia picture. Whether it is from Part 1 or Part 2, on sale in late August 2007, is not established. Her first card in the card game is the 2025 Inferno X supporter.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "dawn-2025-inferno-x-077"
+  },
+  {
+    "id": "may-2003-carddass-zukan-card-adventure-002",
+    "franchise": "Pokémon Characters",
+    "character": "May",
+    "year": 2003,
+    "setInfo": "Bandai Carddass Pokémon Zukan Card (Advanced Generation) ADVENTURE CARD-002 ハルカ 'Haruka' (Japan, 2003)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "may-2003-carddass-zukan-card-adventure-002.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "May in full on a Carddass vending card. The Advanced Generation Zukan Card volumes came out in late March and mid May 2003; which one this is from, and whether it beats the Torchic promo, is not established.",
+    "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "rouge-the-bat-2001-famitsu-dc-sonic-adventure-2-telephone-card",
+    "franchise": "Sonic the Hedgehog",
+    "character": "Rouge the Bat",
+    "year": 2001,
+    "setInfo": "Enterbrain Famitsu DC 'Sonic Adventure 2' telephone card, serial numbered /623, not for sale (Japan, 23 June 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "rouge-the-bat-2001-famitsu-dc-sonic-adventure-2-telephone-card.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A numbered gift telephone card from Famitsu DC magazine, dated 23 June 2001, the day Sonic Adventure 2 came out in Japan. Rouge is one of eight characters in the group art.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "rouge-the-bat-2004-score-sonic-sf6"
   }
 ]

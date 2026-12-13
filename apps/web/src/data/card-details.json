@@ -60909,7 +60909,12 @@
         "label": "Angry Birds Wiki: King Pig",
         "url": "https://angrybirds.fandom.com/wiki/King_Pig"
       }
-    ]
+    ],
+    "credit": {
+      "what": "Picture from",
+      "name": "the Angry Birds Wiki",
+      "url": "https://angrybirds.fandom.com/wiki/File:AngryBirds100-vi.jpg"
+    }
   },
   "professor-oak-1996-pokemon-card-unnumbered": {
     "description": "The unnumbered Professor Oak trainer card from the first Pokémon Card Game set, Expansion Pack. Ken Sugimori's art shows him in his lab coat, frowning over an open book.",
@@ -62703,23 +62708,6 @@
       }
     ]
   },
-  "nurse-joy-2001-topps-johto-hv10": {
-    "description": "Released in 2001 in Topps' Johto series. A Hall of Fame style card of Nurse Joy. Topps' 2000 Series 2 card EP2 'Pokémon Emergency' may show her earlier.",
-    "funFacts": [
-      "Topps' Johto series was printed for the British market",
-      "Every Pokémon Center in the anime is run by a Nurse Joy, all sisters or cousins",
-      "It stands in for Bandai's 1997 chip when oddballs are hidden"
-    ],
-    "estimatedValue": null,
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Wikipedia: Nurse Joy",
-        "url": "https://en.wikipedia.org/wiki/Nurse_Joy"
-      }
-    ]
-  },
   "officer-jenny-1997-carddass-animation-version": {
     "description": "Bandai's 1997 Animation Version sheets of perforated chip cards, sold in vending machines, included this character chip of Officer Jenny.",
     "funFacts": [
@@ -62755,23 +62743,6 @@
       {
         "label": "No.205 Kenji listing",
         "url": "https://auctions.yahoo.co.jp/jp/auction/e1187385677"
-      }
-    ]
-  },
-  "tracey-sketchit-2001-topps-johto-hv7": {
-    "description": "Released in 2001 in Topps' Johto series, with Tracey shown in a scene from the anime.",
-    "funFacts": [
-      "Topps' Johto series was printed for the British market",
-      "Tracey is a Pokémon watcher and artist who later works for Professor Oak",
-      "It stands in for Bandai's 1999 card when oddballs are hidden"
-    ],
-    "estimatedValue": null,
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Wikipedia: List of Pokémon anime characters",
-        "url": "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon_anime_characters"
       }
     ]
   },
@@ -62967,6 +62938,194 @@
       {
         "label": "Official card database",
         "url": "https://www.pokemon-card.com/card-search/details.php/card/48417/regu/all"
+      }
+    ]
+  },
+  "misty-1996-jumbo-carddass-w-3": {
+    "description": "Kasumi appears as a small portrait in the gym visit column of 'Pokémon Times No.1', printed on the back of a 1996 jumbo sticker sheet, before the anime began.",
+    "funFacts": [
+      "Bandai's Jumbo Carddass W sheets are large vending-machine sticker sheets, first sold in November 1996",
+      "The back of sheet 3 is printed as a newspaper, 'Pokémon Times No.1', with a column visiting the first two gyms",
+      "It came out before the anime, so the portraits are drawn in the style of the Red and Green games"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions: Jumbo Carddass W sheet 3, 'Pokémon Times No.1' back, BANDAI 1996",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/f1215901286"
+      },
+      {
+        "label": "Pokéboon: Pokémon Jumbo Carddass, November 1996",
+        "url": "https://pokeboon.com/?p=391"
+      }
+    ]
+  },
+  "misty-1997-jumbo-carddass-animation-version-9": {
+    "description": "Kasumi fills the front with her Starmie. The card is printed BANDAI 1997, and Part 1 retells the anime's first twelve episodes. A Part 1 story chip, No.35, also shows her; the month Part 1 came out is not established.",
+    "funFacts": [
+      "Bandai's Jumbo Carddass Animation Version retold the anime's first episodes, twelve jumbo cards to a part",
+      "Each jumbo carries ten small peel-off chips on its back, five of characters and five of scenes",
+      "Parts 1 and 2 are printed 1997; Part 3 followed in 1998"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions: Animation Version Part 1 jumbo No.9, front and back",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/w1251359123"
+      },
+      {
+        "label": "Pokémon Central Wiki: Carddass (Animation Version Parts 1 and 2, 1997)",
+        "url": "https://wiki.pokemoncentral.it/Carddass"
+      }
+    ]
+  },
+  "brock-1996-jumbo-carddass-w-3": {
+    "description": "Takeshi opens the gym visit column of 'Pokémon Times No.1' as a small portrait, printed on the back of a 1996 jumbo sticker sheet, before the anime began.",
+    "funFacts": [
+      "Bandai's Jumbo Carddass W sheets are large vending-machine sticker sheets, first sold in November 1996",
+      "The back of sheet 3 is printed as a newspaper, 'Pokémon Times No.1', with a column visiting the first two gyms",
+      "It came out before the anime, so the portraits are drawn in the style of the Red and Green games"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions: Jumbo Carddass W sheet 3, 'Pokémon Times No.1' back, BANDAI 1996",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/f1215901286"
+      },
+      {
+        "label": "Pokéboon: Pokémon Jumbo Carddass, November 1996",
+        "url": "https://pokeboon.com/?p=391"
+      }
+    ]
+  },
+  "brock-1997-carddass-animation-version": {
+    "description": "Brock's character chip from Bandai's 1997 Animation Version, beside the Satoshi and Shigeru chips of the same series. A Part 1 story chip, No.25 'Episode 5: Takeshi', also shows him; which part the character chip comes from is not established.",
+    "funFacts": [
+      "Bandai's Jumbo Carddass Animation Version retold the anime's first episodes, twelve jumbo cards to a part",
+      "Each jumbo carries ten small peel-off chips on its back, five of characters and five of scenes",
+      "Parts 1 and 2 are printed 1997; Part 3 followed in 1998"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions: Animation Version chips including the Takeshi chip",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/k1243993204"
+      },
+      {
+        "label": "Pokémon Central Wiki: Carddass (Animation Version Parts 1 and 2, 1997)",
+        "url": "https://wiki.pokemoncentral.it/Carddass"
+      }
+    ]
+  },
+  "red-1996-jumbo-carddass-w-3": {
+    "description": "Red, the player character of the original games, appears in the comic strip on the back of a 1996 jumbo sticker sheet, admiring a Porygon.",
+    "funFacts": [
+      "Bandai's Jumbo Carddass W sheets are large vending-machine sticker sheets, first sold in November 1996",
+      "The back of sheet 3 is printed as a newspaper, 'Pokémon Times No.1', with a column visiting the first two gyms",
+      "It came out before the anime, so the portraits are drawn in the style of the Red and Green games"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions: Jumbo Carddass W sheet 3, 'Pokémon Times No.1' back, BANDAI 1996",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/f1215901286"
+      },
+      {
+        "label": "Pokéboon: Pokémon Jumbo Carddass, November 1996",
+        "url": "https://pokeboon.com/?p=391"
+      }
+    ]
+  },
+  "dawn-2007-carddass-zukan-card-dp-puzzle-02": {
+    "description": "Dawn stands in full with Piplup and Buneary on a Carddass vending card; its back is one piece of a Palkia picture. Whether it is from Part 1 or Part 2, on sale in late August 2007, is not established. Her first card in the card game is the 2025 Inferno X supporter.",
+    "funFacts": [
+      "Bandai's Pokémon Zukan Card series sold from Carddass vending machines",
+      "Hikari is Dawn's Japanese name",
+      "Vending cards are oddballs, so her 2025 card game supporter stands in when oddballs are hidden"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions: Zukan Card DP Puzzle Card No.02 Hikari",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1087561932"
+      }
+    ]
+  },
+  "may-2003-carddass-zukan-card-adventure-002": {
+    "description": "May in full on a Carddass vending card. The Advanced Generation Zukan Card volumes came out in late March and mid May 2003; which one this is from, and whether it beats the Torchic promo, is not established.",
+    "funFacts": [
+      "Bandai's Pokémon Zukan Card series sold from Carddass vending machines",
+      "Haruka is May's Japanese name",
+      "It is the first card found where May is the main subject"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Flea Market: Zukan Card ADVENTURE CARD-002 Haruka",
+        "url": "https://paypayfleamarket.yahoo.co.jp/item/z636634860"
+      }
+    ]
+  },
+  "rouge-the-bat-2001-famitsu-dc-sonic-adventure-2-telephone-card": {
+    "description": "A numbered gift telephone card from Famitsu DC magazine, dated 23 June 2001, the day Sonic Adventure 2 came out in Japan. Rouge is one of eight characters in the group art.",
+    "funFacts": [
+      "Sonic Adventure 2, Rouge's first game, came out in Japan on 23 June 2001",
+      "Telephone cards are oddballs, so her 2004 Score card stands in when oddballs are hidden",
+      "The card is serial numbered to 623, for the release date"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo! Auctions: Famitsu DC Sonic Adventure 2 telephone card",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1242049571"
+      }
+    ]
+  },
+  "nurse-joy-2000-topps-hv16": {
+    "description": "A Topps Heroes & Villains card of Nurse Joy, printed in 2000 for the American market. Topps' 2000 card EP2 'Pokémon Emergency' may also show her.",
+    "funFacts": [
+      "Topps printed Pokémon cards for the American market from 1999",
+      "It stands in for Bandai's earlier vending card when oddballs are hidden"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "PokeInvest (PriceCharting data): 2000 Topps Pokémon cards",
+        "url": "https://www.pokeinvest.io/"
+      }
+    ]
+  },
+  "tracey-sketchit-2000-topps-hv11": {
+    "description": "A Topps Heroes & Villains card of Tracey, printed in 2000. Topps also gave him episode card OR14 'Tracey Gets Bugged' and pop-up card #3 that year; which came first is not established.",
+    "funFacts": [
+      "Topps printed Pokémon cards for the American market from 1999",
+      "It stands in for Bandai's earlier vending card when oddballs are hidden"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "PokeInvest (PriceCharting data): 2000 Topps Pokémon cards",
+        "url": "https://www.pokeinvest.io/"
       }
     ]
   }
