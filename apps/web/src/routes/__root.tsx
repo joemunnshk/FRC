@@ -1,4 +1,4 @@
-import { createRootRoute, Link, Outlet, useRouterState } from '@tanstack/react-router'
+import { createRootRoute, Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
 import { LogoMark } from '../components/Logo'
 import { SiteSearch } from '../components/SiteSearch'
@@ -103,6 +103,7 @@ function RootLayout() {
           </nav>
           <MastMenu cardId={cardId} />
         </div>
+        <TopRandom />
       </header>
       {/* The gallery, the toolbar, the h1 and all 320 card pages used to sit
           outside every landmark: the page had only a header and a footer. */}
@@ -121,7 +122,7 @@ function RootLayout() {
           The list puts its two buttons into the slot. */}
       <div className="bottombar">
         <div className="bottombar-pill">
-          <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
+          <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} suggest={false} />
           <div id="bottombar-slot" className="bottombar-slot" />
         </div>
       </div>
@@ -240,6 +241,34 @@ function BackToTop() {
  * (Joe, 12 Dec 2026: "use a burger menu on mobile to have suggest edit
  * there"). It closes on a choice, on Escape and on a tap outside.
  */
+/* Random, in its own box beside the bar on a desktop (Joe, 13 Dec). On a
+   list it opens a card over the list, as the list's own button did; on any
+   other page it goes to a random card's page. */
+function TopRandom() {
+  const navigate = useNavigate()
+  async function roll() {
+    const unhandled = window.dispatchEvent(new CustomEvent('frc-random', { cancelable: true }))
+    if (!unhandled) return
+    const { cards, hasPicture } = await import('../lib/cards')
+    const pool = cards.filter(hasPicture)
+    const card = pool[Math.floor(Math.random() * pool.length)]
+    navigate({ to: '/cards/$cardId/', params: { cardId: card.id } } as never)
+  }
+  return (
+    <button type="button" className="topbar-random" onClick={roll}>
+      <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true">
+        <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+        <circle cx="4.6" cy="4.6" r="1.25" />
+        <circle cx="11.4" cy="4.6" r="1.25" />
+        <circle cx="8" cy="8" r="1.25" />
+        <circle cx="4.6" cy="11.4" r="1.25" />
+        <circle cx="11.4" cy="11.4" r="1.25" />
+      </svg>
+      Random
+    </button>
+  )
+}
+
 function MastMenu({ cardId }: { cardId?: string }) {
   const [open, setOpen] = useState(false)
   const box = useRef<HTMLDivElement>(null)

@@ -927,7 +927,19 @@ export function HomePage() {
     })
   }
 
-  const showHero = tab === 'rookies' && view === 'gallery'
+  // The Random box beside the top bar asks the list to roll.
+  useEffect(() => {
+    const onRoll = (e: Event) => {
+      e.preventDefault()
+      openRandom()
+    }
+    window.addEventListener('frc-random', onRoll)
+    return () => window.removeEventListener('frc-random', onRoll)
+  }, [openRandom])
+
+  /* Every list opens with the same introduction now (Joe, 13 Dec), so
+     moving between lists changes only the list. */
+  const showHero = view === 'gallery'
 
   if (unknownList) {
     return (
@@ -950,7 +962,7 @@ export function HomePage() {
       {/* The introduction belongs to the front page only: the rookies,
           as a gallery. On the other lists and in the checklist a reader is
           already working, and a hero above the controls is in the way. */}
-      {showHero && <Hero onRandom={openRandom} />}
+      {showHero && <Hero onRandom={openRandom} heading={tab === 'rookies' ? undefined : TAB_LABELS[tab]} />}
       {/* Off the front page, the list names itself in a big condensed title
           with its count under it, as octagon.cards heads its pages (Joe,
           13 Dec). */}

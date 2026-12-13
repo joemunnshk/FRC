@@ -65,7 +65,7 @@ const DWELL_MS = 2730
 /** The longest a change waits for its picture to decode before going anyway. */
 const DECODE_CAP_MS = 600
 
-export function Hero({ onRandom }: { onRandom?: () => void } = {}) {
+export function Hero({ onRandom, heading }: { onRandom?: () => void; heading?: string } = {}) {
   const slides = SLIDES.map((s) => ({ ...s, card: cards.find((c) => c.id === s.id)! })).filter(
     (s) => s.card,
   )
@@ -154,9 +154,20 @@ export function Hero({ onRandom }: { onRandom?: () => void } = {}) {
           <LogoMark className="hero-brand-mark" />
           <span className="hero-brand-word">Fictional Rookie Cards</span>
         </p>
-        <h1 id="hero-title" className="hero-title">
-          The first card ever printed, for every character.
-        </h1>
+        {/* On the other lists the page's h1 names the list, for search
+            engines and screen readers, and the line stays as it looks. */}
+        {heading ? (
+          <>
+            <h1 className="sr-only">{heading}</h1>
+            <p id="hero-title" className="hero-title">
+              The first card ever printed, for every character.
+            </p>
+          </>
+        ) : (
+          <h1 id="hero-title" className="hero-title">
+            The first card ever printed, for every character.
+          </h1>
+        )}
         </div>
         <div className="hero-search">
           <SiteSearch id="site-search-hero" placeholder="Search characters, franchises, sets" shortcut={false} />
