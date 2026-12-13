@@ -1588,5 +1588,171 @@
  "geller family": [
   "Ross Geller",
   "Monica Geller"
+ ],
+ "naughty dog": [
+  "@Uncharted",
+  "@The Last of Us",
+  "@Crash Bandicoot",
+  "@Jak and Daxter"
+ ],
+ "insomniac": [
+  "@Ratchet & Clank",
+  "@Spyro the Dragon"
+ ],
+ "sucker punch": [
+  "@Sly Cooper"
+ ],
+ "playstation": [
+  "@Uncharted",
+  "@The Last of Us",
+  "@Crash Bandicoot",
+  "@Jak and Daxter",
+  "@Ratchet & Clank",
+  "@Spyro the Dragon",
+  "@Sly Cooper",
+  "@God of War",
+  "@Horizon",
+  "@Detroit: Become Human"
+ ],
+ "nintendo": [
+  "@Super Mario",
+  "@Donkey Kong",
+  "@The Legend of Zelda",
+  "@Star Fox",
+  "@Kirby",
+  "@Metroid",
+  "@Animal Crossing",
+  "@Fire Emblem",
+  "@Pikmin",
+  "@Splatoon",
+  "@EarthBound / Mother",
+  "@Pokémon"
+ ],
+ "sega": [
+  "@Sonic the Hedgehog"
+ ],
+ "capcom": [
+  "@Street Fighter",
+  "@Mega Man",
+  "@Resident Evil",
+  "@Monster Hunter"
+ ],
+ "square enix": [
+  "@Final Fantasy",
+  "@Kingdom Hearts",
+  "@Tomb Raider"
+ ],
+ "konami": [
+  "@Metal Gear",
+  "@Castlevania",
+  "@Contra",
+  "@Frogger",
+  "@Yu-Gi-Oh!"
+ ],
+ "bandai namco": [
+  "@Pac-Man",
+  "@Tekken",
+  "@Digimon",
+  "@Dragon Ball"
+ ],
+ "namco": [
+  "@Pac-Man",
+  "@Tekken"
+ ],
+ "blizzard": [
+  "@Warcraft",
+  "@Overwatch"
+ ],
+ "riot games": [
+  "@League of Legends"
+ ],
+ "epic games": [
+  "@Fortnite",
+  "@Gears of War"
+ ],
+ "microsoft": [
+  "@Halo",
+  "@Gears of War",
+  "@Minecraft"
+ ],
+ "xbox": [
+  "@Halo",
+  "@Gears of War"
+ ],
+ "bethesda": [
+  "@Fallout"
+ ],
+ "valve": [
+  "@Portal"
+ ],
+ "ubisoft": [
+  "@Assassin's Creed"
+ ],
+ "rockstar": [
+  "@Red Dead Redemption",
+  "@Grand Theft Auto"
+ ],
+ "midway": [
+  "@Mortal Kombat"
+ ],
+ "netherrealm": [
+  "@Mortal Kombat"
+ ],
+ "bioware": [
+  "@Mass Effect"
+ ],
+ "cd projekt": [
+  "@The Witcher"
+ ],
+ "pixar": [
+  "@Toy Story",
+  "@Monsters, Inc.",
+  "@Finding Nemo",
+  "@The Incredibles",
+  "@Cars"
+ ],
+ "hanna barbera": [
+  "@The Flintstones",
+  "@Scooby-Doo",
+  "@Yogi Bear"
+ ],
+ "warner bros": [
+  "@Looney Tunes"
+ ],
+ "nickelodeon": [
+  "@SpongeBob SquarePants",
+  "@Avatar: The Last Airbender",
+  "@The Legend of Korra",
+  "@Teenage Mutant Ninja Turtles",
+  "@Dora the Explorer",
+  "@Paw Patrol"
+ ],
+ "hbo": [
+  "@Game of Thrones",
+  "@The Sopranos"
+ ],
+ "netflix": [
+  "@Stranger Things",
+  "@Squid Game",
+  "@Wednesday"
+ ],
+ "amc": [
+  "@Breaking Bad",
+  "@Better Call Saul",
+  "@The Walking Dead"
+ ],
+ "toei": [
+  "@Dragon Ball",
+  "@One Piece",
+  "@Sailor Moon",
+  "@Digimon"
+ ],
+ "shonen jump": [
+  "@Dragon Ball",
+  "@One Piece",
+  "@Naruto",
+  "@Yu-Gi-Oh!",
+  "@Demon Slayer",
+  "@Jujutsu Kaisen"
  ]
 }

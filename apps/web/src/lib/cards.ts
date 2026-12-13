@@ -373,8 +373,20 @@ function wordMatches(token: string, word: string): boolean {
  * finds Spider-Man (Joe, 13 Dec). Written by hand in search-concepts.json,
  * so it works offline and says exactly what it will find.
  */
+/* A name starting with "@" stands for every character of that franchise,
+   so a studio ("naughty dog": "@Uncharted", "@The Last of Us"...) takes in
+   new entries without being edited. */
+const FRANCHISE_PEOPLE = new Map<string, string[]>()
+for (const c of cards) {
+  const list = FRANCHISE_PEOPLE.get(c.franchise) ?? []
+  if (!list.includes(c.character)) list.push(c.character)
+  FRANCHISE_PEOPLE.set(c.franchise, list)
+}
 const CONCEPT_MAP: Map<string, Set<string>> = new Map(
-  Object.entries(CONCEPTS as Record<string, string[]>).map(([k, v]) => [normalise(k), new Set(v)]),
+  Object.entries(CONCEPTS as Record<string, string[]>).map(([k, v]) => [
+    normalise(k),
+    new Set(v.flatMap((n) => (n.startsWith('@') ? (FRANCHISE_PEOPLE.get(n.slice(1)) ?? []) : [n]))),
+  ]),
 )
 const CONCEPT_CACHE = new Map<string, Map<string, number> | null>()
 

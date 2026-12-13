@@ -484,7 +484,11 @@ faces()
 // flagged, and so is a name in the vocabulary that no card carries.
 function vocabulary() {
   const concepts = JSON.parse(fs.readFileSync(ROOT + '/src/data/search-concepts.json', 'utf8'))
-  const named = new Set(Object.values(concepts).flat())
+  const named = new Set(
+    Object.values(concepts)
+      .flat()
+      .flatMap((n) => (n.startsWith('@') ? cards.filter((c) => c.franchise === n.slice(1)).map((c) => c.character) : [n])),
+  )
   const all = new Set(cards.map((c) => c.character))
   const byFranchise = new Map()
   for (const c of cards) {
@@ -496,7 +500,11 @@ function vocabulary() {
     if (people.size <= 5) continue
     for (const p of people) if (!named.has(p)) add('search: character in a big franchise with no group', `${f}: ${p}`)
   }
-  for (const [k, v] of Object.entries(concepts)) for (const n of v) if (!all.has(n)) add('search: vocabulary name with no card', `${k}: ${n}`)
+  for (const [k, v] of Object.entries(concepts)) for (const n of v) {
+    // A franchise not on the site yet (Jak and Daxter) is allowed: it is waiting for its cards.
+    if (n.startsWith('@')) continue
+    if (!all.has(n)) add('search: vocabulary name with no card', `${k}: ${n}`)
+  }
 }
 vocabulary()
 
