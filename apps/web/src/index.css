@@ -9351,3 +9351,18 @@ body {
 .search-suggest-all:hover { text-decoration: underline; text-underline-offset: 3px; }
 .search-suggest-group { justify-content: space-between; padding-top: 0.6rem; padding-bottom: 0.6rem; }
 .search-suggest-head:not(:first-child) { margin-top: 0.5rem; }
+
+/* Franchise and Sort read like the switches beside them: one weight, one
+   colour, and a picked franchise only turns the box yellow (Joe, 13 Dec). */
+.toolbar .controls .pill-select { color: #e8e9ec; }
+.toolbar .controls .pill-select .pill-label,
+.toolbar .controls .pill-select select { color: inherit !important; font-weight: 500 !important; }
+.toolbar .controls .w-universe:has(option[value="All"]:not(:checked)) { color: var(--accent); }
+@media (min-width: 641px) {
+  .toolbar .controls .pill-select .pill-label,
+  .toolbar .controls .pill-select select { font-size: 0.75rem !important; font-family: var(--tb-sans) !important; }
+}
+@media (max-width: 640px) {
+  .toolbar .controls .pill-select .pill-label,
+  .toolbar .controls .pill-select select { font-size: 0.8125rem !important; font-family: var(--tb-sans) !important; }
+}
