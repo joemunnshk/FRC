@@ -9556,3 +9556,24 @@ body { background: transparent; }
 .hero-link { background: color-mix(in srgb, #f7b70d 6%, var(--bg-page)); }
 .hero-link:hover { background: color-mix(in srgb, #f7b70d 11%, var(--bg-page)); }
 .hero-search .topbar-search { background: color-mix(in srgb, #000 28%, var(--bg-page)); }
+
+/* The switches keep one width, ticked or not: the tick's space is always
+   kept, and the tick only shows when on (Joe, 13 Dec). Solid, so the mesh
+   does not run under the words. */
+@media (min-width: 641px) {
+  .toolbar .ticks .tick-row .tick::before {
+    content: '';
+    flex: none;
+    width: 9px;
+    height: 5px;
+    margin-top: -3px;
+    border: solid transparent;
+    border-width: 0 0 1.8px 1.8px;
+    transform: rotate(-45deg);
+  }
+  .toolbar .ticks .tick-row:has(input:checked) .tick::before { border-color: currentColor; }
+  .toolbar .ticks .tick-row { cursor: pointer; background-color: var(--bg-page); }
+  .toolbar .ticks .tick-row:has(input:checked) {
+    background: color-mix(in srgb, #f7b70d 12%, var(--bg-page));
+  }
+}

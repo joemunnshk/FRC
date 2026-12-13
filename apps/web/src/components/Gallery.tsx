@@ -795,6 +795,13 @@ export function HomePage() {
     const onClick = (e: MouseEvent) => {
       const t = e.target as Element
       if (t.closest('select')) return
+      /* The switches too: a click in the box's own padding, outside the
+         label, flips it, as a click on the word does. Not the (i). */
+      const row = t.closest('.ticks .tick-row')
+      if (row && !t.closest('.tick-info, .tick-tip, label')) {
+        row.querySelector<HTMLInputElement>('input[type="checkbox"]')?.click()
+        return
+      }
       const pill = t.closest('.pill-select')
       const sel = pill?.querySelector('select')
       if (!sel) return

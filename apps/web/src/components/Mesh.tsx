@@ -55,8 +55,9 @@ const BASE = 0.075
 const PERIOD = CELL_H * 2
 
 /* Where the glow stays off, so text over the mesh stays easy to read: the
-   hero's search box and its four shortcut buttons (Joe, 13 Dec). */
-const QUIET = '.hero-search, .hero-links a, .hero-links button'
+   hero's search box, its four shortcut buttons, and the Stickers, Oddballs,
+   Cameos and No picture switches (Joe, 13 Dec). */
+const QUIET = '.hero-search, .hero-links a, .hero-links button, .toolbar .tick-row'
 
 /**
  * `scroll`: the pattern moves with the page (the layer behind the site).
