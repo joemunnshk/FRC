@@ -9815,7 +9815,6 @@ html, body { overscroll-behavior-y: none; }
 
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
   .topbar-random-text,
-  .hero-link > span:not(.hero-link-arrow),
   .hero-year,
   .result-count,
   .card-tile:hover h2,
@@ -9839,8 +9838,7 @@ html, body { overscroll-behavior-y: none; }
   .search-suggest-all,
   .no-card-mark,
   .toolbar .tabs .tab .tab-uni,
-  .toolbar .tabs .tab.active .tab-count,
-  .toolbar .ticks .tick-row:has(input:checked) .tick > span {
+  .toolbar .tabs .tab.active .tab-count {
     background-image: var(--ramp-ink);
     -webkit-background-clip: text;
     background-clip: text;
@@ -9979,15 +9977,6 @@ html, body { overscroll-behavior-y: none; }
 .toolbar .controls .pill-select.is-set select {
   color: #e8e9ec;
 }
-@supports ((-webkit-background-clip: text) or (background-clip: text)) {
-  .toolbar .controls .pill-select.w-universe:has(option[value="All"]:not(:checked)) .pill-label,
-  .toolbar .controls .pill-select.is-set .pill-label {
-    background-image: var(--ramp-ink);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-  }
-}
 
 /* Random FRC and the hero's four buttons are solid too, so the mesh no
    longer shows through them (Joe, 13 Dec). */
@@ -10011,13 +10000,6 @@ html, body { overscroll-behavior-y: none; }
   }
 }
 
-/* A ticked switch's word shows the slice of the ramp behind it, the ramp
-   being as wide as the switch (offsets set in TickRow). */
-.toolbar .ticks .tick-row:has(input:checked) .tick > span {
-  background-size: var(--rw, 100%) 100%;
-  background-position: calc(-1 * var(--rx, 0px)) 0;
-  background-repeat: no-repeat;
-}
 
 /* Phones: the (i) keeps its 44px tap area, but that was taller than the
    switch and pushed the word and tick 3px below centre (Joe, 13 Dec).
@@ -10073,4 +10055,12 @@ html, body { overscroll-behavior-y: none; }
 }
 @media (max-width: 640px) {
   .toolbar .tcg-full { display: none; }
+}
+
+/* Selected boxes carry the ramp in their outline only; their words are
+   white (Joe, 13 Dec). Random FRC keeps its ramp lettering. */
+.hero-link > span:not(.hero-link-arrow),
+.toolbar .ticks .tick-row:has(input:checked) .tick > span,
+.toolbar .controls .pill-select.w-universe:has(option[value="All"]:not(:checked)) .pill-label {
+  color: #e8e9ec;
 }

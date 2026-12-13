@@ -314,31 +314,6 @@ function TickRow({
       window.removeEventListener('resize', place)
     }
   }, [shown])
-  /* The word's gradient spans the whole switch, as the hero buttons' does,
-     so a short word shows only the part of the ramp behind it (Joe, 13
-     Dec). CSS can't know where the word sits in its box, so it's measured
-     here: offsetLeft ignores the transform that centres an unticked word. */
-  const rowRef = useRef<HTMLDivElement>(null)
-  useLayoutEffect(() => {
-    const row = rowRef.current
-    const word = row?.querySelector<HTMLElement>('.tick > span')
-    if (!row || !word) return
-    const measure = () => {
-      let x = 0
-      let e: HTMLElement | null = word
-      while (e && e !== row) {
-        x += e.offsetLeft
-        e = e.offsetParent as HTMLElement | null
-      }
-      if (!e) x = word.getBoundingClientRect().left - row.getBoundingClientRect().left
-      word.style.setProperty('--rx', `${x}px`)
-      word.style.setProperty('--rw', `${row.offsetWidth}px`)
-    }
-    measure()
-    const ro = new ResizeObserver(measure)
-    ro.observe(row)
-    return () => ro.disconnect()
-  })
   const enter = () => {
     window.clearTimeout(leaveTimer.current)
     if (window.matchMedia('(hover: hover)').matches) setHover(true)
@@ -348,7 +323,7 @@ function TickRow({
     leaveTimer.current = window.setTimeout(() => setHover(false), 120)
   }
   return (
-    <div ref={rowRef} className={rowClass ?? `tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`} data-tick={id}>
+    <div className={rowClass ?? `tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`} data-tick={id}>
       {children}
       <button
         ref={btnRef}
