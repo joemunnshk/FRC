@@ -9451,13 +9451,31 @@ body {
   }
 }
 
-/* Random FRC sits inside the bar, after Suggest Changes, and the bar is only
-   as wide as what it holds (Joe, 13 Dec). */
+/* Random FRC in its own small bubble just after the bar, which is only as
+   wide as what it holds (Joe, 13 Dec, second pass). */
 @media (min-width: 641px) {
+  .topbar { align-items: center; gap: 0.45rem; }
   .topbar-inner { flex: 0 1 auto; width: fit-content; max-width: 100%; }
   .topbar-random {
-    height: auto; padding: 0.35rem 0.2rem; border: 0; border-radius: 6px;
-    background: none; box-shadow: none; white-space: nowrap;
+    height: 38px; padding: 0 0.85rem; gap: 0.45rem; border-radius: 12px;
+    font-size: 0.68rem; letter-spacing: 0.1em; white-space: nowrap;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
   }
-  .topbar-random:hover { border-color: transparent; color: #fff; }
+  .topbar-random svg { width: 13px; height: 13px; }
+}
+
+/* The mesh behind the hero: full width, from under the bar to the hero's
+   foot, fading out at the edges. */
+.hero { position: relative; isolation: isolate; }
+.hero > .mesh {
+  position: absolute;
+  z-index: -1;
+  top: calc(-1 * var(--header-h, 76px));
+  bottom: -2rem;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 18%, #000 70%, transparent);
+  mask-image: linear-gradient(180deg, transparent, #000 18%, #000 70%, transparent);
 }

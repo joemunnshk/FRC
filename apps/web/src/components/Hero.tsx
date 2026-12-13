@@ -4,6 +4,7 @@ import { cards } from '../lib/cards'
 import { retryImage } from '../lib/retryImage'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LogoMark } from './Logo'
+import { Mesh } from './Mesh'
 import { SiteSearch } from './SiteSearch'
 
 /**
@@ -144,6 +145,7 @@ export function Hero({ onRandom, heading }: { onRandom?: () => void; heading?: s
         if (!root.current?.contains(e.relatedTarget as Node)) setPaused(false)
       }}
     >
+      <Mesh />
       {/* Laid out after octagon.cards (Joe, 13 Dec): on the left the name
           again, large, the line on what the site is, a search box and the
           shortcuts; on the right one panel holding the card, its story and

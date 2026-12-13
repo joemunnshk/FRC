@@ -97,12 +97,6 @@ function RootLayout() {
           </Link>
           <SiteSearch />
           <nav className="topbar-links" aria-label="Site">
-            <Link to="/method/" className="rule-link" activeProps={{ 'aria-current': 'page' }}>
-              Definition →
-            </Link>
-            <Link to="/new/" className="rule-link new-link" activeProps={{ 'aria-current': 'page' }}>
-              New <span className="new-count-badge">{SITE_STATS.latestCount}</span>
-            </Link>
             {SUBMISSIONS_OPEN && (
               <Link
                 to="/contribute/"
@@ -114,9 +108,9 @@ function RootLayout() {
               </Link>
             )}
           </nav>
-          <TopRandom />
           <MastMenu cardId={cardId} />
         </div>
+        <TopRandom />
       </header>
       {/* The gallery, the toolbar, the h1 and all 320 card pages used to sit
           outside every landmark: the page had only a header and a footer. */}
@@ -254,7 +248,8 @@ function BackToTop() {
  * (Joe, 12 Dec 2026: "use a burger menu on mobile to have suggest edit
  * there"). It closes on a choice, on Escape and on a tap outside.
  */
-/* Random FRC, at the end of the bar on a desktop (Joe, 13 Dec). On a
+/* Random FRC, in its own small bubble just after the bar on a desktop
+   (Joe, 13 Dec). On a
    list it opens a card over the list, as the list's own button did; on any
    other page it goes to a random card's page. */
 function TopRandom() {
