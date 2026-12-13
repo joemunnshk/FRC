@@ -408,7 +408,8 @@ async function shopSearches() {
     // Long names are fine (Exodia the Forbidden One); a long set part is not.
     if (words - name.split(/\s+/).length > 9) why.push(`${words} words`)
     if (words < 3) why.push('under 3 words')
-    if (MONTH.test(q)) why.push('a month')
+    // The character's own name is not a month (May, of Pokémon).
+    if (MONTH.test(q.replace(new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i'), ''))) why.push('a month')
     if (COUNTRY.test(q)) why.push('a country')
     if (NOISE.test(q) || (q.includes(':') && !name.includes(':'))) why.push('reader-only wording')
     if (!q.toLowerCase().includes(name.toLowerCase())) why.push('no character name')

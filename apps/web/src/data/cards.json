@@ -45777,42 +45777,6 @@
     "noteKind": "open"
   },
   {
-    "id": "misty-1998-pokemon-card-unnumbered",
-    "franchise": "Pokémon Characters",
-    "character": "Misty",
-    "year": 1998,
-    "setInfo": "Pokémon Card Game Gym Expansion 1 'Leaders' Stadium' trainer card カスミ 'Misty', unnumbered (Japan, 24 October 1998)",
-    "rawPriceUsd": "",
-    "priceBasis": "none",
-    "image": "misty-1998-pokemon-card-unnumbered.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "Misty's own trainer card came in the first Gym expansion, which also gave her Misty's Tears and Misty's Wrath. The Cerulean City Gym starter deck of 26 April 1998 and Bandai's 1997 to 1998 anime Carddass cards may show her earlier.",
-    "noteKind": "open"
-  },
-  {
-    "id": "brock-1998-pokemon-card-unnumbered",
-    "franchise": "Pokémon Characters",
-    "character": "Brock",
-    "year": 1998,
-    "setInfo": "Pokémon Card Game Gym Expansion 1 'Leaders' Stadium' trainer card タケシ 'Brock', unnumbered (Japan, 24 October 1998)",
-    "rawPriceUsd": "",
-    "priceBasis": "none",
-    "image": "brock-1998-pokemon-card-unnumbered.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "Brock's own trainer card came in the first Gym expansion, alongside Brock's Training Method and Brock's Protection. The Pewter City Gym starter deck of 26 April 1998 and Bandai's 1997 to 1998 anime Carddass cards may show him earlier.",
-    "noteKind": "open"
-  },
-  {
     "id": "atreus-2017-playstation-collectible-083",
     "franchise": "God of War",
     "character": "Atreus",
@@ -46843,6 +46807,662 @@
     "image": "daxter-2025-panini-ps30.jpg",
     "note": "Daxter rides on Jak's shoulder and waves on this base card from Panini's PlayStation 30th anniversary box. Panini sold the box only in Italy, through Gamelife, from 29 September 2025, and limited it to 4,000 copies. The card is unnumbered.",
     "released": "2025-09-29",
+    "noteKind": "open"
+  },
+  {
+    "id": "giovanni-1997-rocket-gang-the-bosss-way",
+    "franchise": "Pokémon Characters",
+    "character": "Giovanni",
+    "year": 1997,
+    "setInfo": "Pokémon Card Game Expansion Pack 4 'Rocket Gang' trainer card ボスのやりかた 'The Boss's Way', unnumbered (Japan, 21 November 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "giovanni-1997-rocket-gang-the-bosss-way.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan on 21 November 1997 in the Rocket Gang expansion. The trainer art shows the Team Rocket boss, Giovanni, in his suit with his Persian.",
+    "noteKind": "info"
+  },
+  {
+    "id": "misty-1998-corocoro-mistys-staryu",
+    "franchise": "Pokémon Characters",
+    "character": "Misty",
+    "year": 1998,
+    "setInfo": "CoroCoro Comic March 1998 promo card カスミのヒトデマン 'Misty's Staryu', No.120 (Japan, 15 February 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "misty-1998-corocoro-mistys-staryu.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given away with the March 1998 issue of CoroCoro Comic, on sale 15 February 1998, alongside Brock's Onix. Misty appears as a small portrait in the gym badge at the bottom right. Bandai's Animation Version chip cards of the anime cast may be earlier still.",
+    "noteKind": "open",
+    "cameo": true,
+    "starringInstead": "misty-1998-hanada-gym-deck-misty"
+  },
+  {
+    "id": "misty-1998-hanada-gym-deck-misty",
+    "franchise": "Pokémon Characters",
+    "character": "Misty",
+    "year": 1998,
+    "setInfo": "Pokémon Card Game Hanada City Gym theme deck trainer card カスミ 'Misty', unnumbered (Japan, 26 April 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Released in Japan on 26 April 1998 in the Hanada City Gym theme deck. The card shows Misty in full.",
+    "noteKind": "info"
+  },
+  {
+    "id": "brock-1998-corocoro-brocks-onix",
+    "franchise": "Pokémon Characters",
+    "character": "Brock",
+    "year": 1998,
+    "setInfo": "CoroCoro Comic March 1998 promo card タケシのイワーク 'Brock's Onix', No.095 (Japan, 15 February 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "brock-1998-corocoro-brocks-onix.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given away with the March 1998 issue of CoroCoro Comic, on sale 15 February 1998, alongside Misty's Staryu. Brock appears as a small portrait in the gym badge at the bottom right. Bandai's Animation Version chip cards, which include a Takeshi card, may be earlier still.",
+    "noteKind": "open",
+    "cameo": true,
+    "starringInstead": "brock-1998-nibi-gym-deck-brock"
+  },
+  {
+    "id": "brock-1998-nibi-gym-deck-brock",
+    "franchise": "Pokémon Characters",
+    "character": "Brock",
+    "year": 1998,
+    "setInfo": "Pokémon Card Game Nibi City Gym theme deck trainer card タケシ 'Brock', unnumbered (Japan, 26 April 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Released in Japan on 26 April 1998 in the Nibi City Gym theme deck. The card shows Brock in full.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lt-surge-1998-corocoro-lt-surges-electabuzz",
+    "franchise": "Pokémon Characters",
+    "character": "Lt. Surge",
+    "year": 1998,
+    "setInfo": "CoroCoro Comic August 1998 promo card マチスのエレブー 'Lt. Surge's Electabuzz', No.125 (Japan, 15 July 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lt-surge-1998-corocoro-lt-surges-electabuzz.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given away with the August 1998 issue of CoroCoro Comic, on sale 15 July 1998, as one half of the Pokémon Gym double card with Erika's Dratini. Lt. Surge appears as a small portrait in the gym badge.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "lt-surge-1998-kuchiba-gym-deck-lt-surge"
+  },
+  {
+    "id": "lt-surge-1998-kuchiba-gym-deck-lt-surge",
+    "franchise": "Pokémon Characters",
+    "character": "Lt. Surge",
+    "year": 1998,
+    "setInfo": "Pokémon Card Game Kuchiba City Gym theme deck trainer card マチス 'Lt. Surge', unnumbered (Japan, 25 July 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lt-surge-1998-kuchiba-gym-deck-lt-surge.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Released in Japan on 25 July 1998 in the Kuchiba City Gym theme deck, and later in Leaders' Stadium. The card shows Lt. Surge in full.",
+    "noteKind": "info"
+  },
+  {
+    "id": "erika-1998-corocoro-erikas-dratini",
+    "franchise": "Pokémon Characters",
+    "character": "Erika",
+    "year": 1998,
+    "setInfo": "CoroCoro Comic August 1998 promo card エリカのミニリュウ 'Erika's Dratini', No.147 (Japan, 15 July 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "erika-1998-corocoro-erikas-dratini.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given away with the August 1998 issue of CoroCoro Comic, on sale 15 July 1998, as one half of the Pokémon Gym double card with Lt. Surge's Electabuzz. Erika appears as a small portrait in the gym badge.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "erika-1998-tamamushi-gym-deck-erika"
+  },
+  {
+    "id": "erika-1998-tamamushi-gym-deck-erika",
+    "franchise": "Pokémon Characters",
+    "character": "Erika",
+    "year": 1998,
+    "setInfo": "Pokémon Card Game Tamamushi City Gym theme deck trainer card エリカ 'Erika', unnumbered (Japan, 25 July 1998)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "erika-1998-tamamushi-gym-deck-erika.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Released in Japan on 25 July 1998 in the Tamamushi City Gym theme deck, and later in Leaders' Stadium. The card shows Erika in full.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sabrina-1999-corocoro-sabrinas-abra",
+    "franchise": "Pokémon Characters",
+    "character": "Sabrina",
+    "year": 1999,
+    "setInfo": "CoroCoro Comic March 1999 promo card ナツメのケーシィ 'Sabrina's Abra', No.063 (Japan, 15 February 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "sabrina-1999-corocoro-sabrinas-abra.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given away with the March 1999 issue of CoroCoro Comic, on sale 15 February 1999, together with Blaine's Growlithe. Sabrina appears as a small portrait in the gym badge.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "sabrina-1999-yamabuki-gym-deck-sabrinas-gaze"
+  },
+  {
+    "id": "sabrina-1999-yamabuki-gym-deck-sabrinas-gaze",
+    "franchise": "Pokémon Characters",
+    "character": "Sabrina",
+    "year": 1999,
+    "setInfo": "Pokémon Card Game Yamabuki City Gym theme deck trainer card ナツメの眼 'Sabrina's Gaze', unnumbered (Japan, 26 February 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "sabrina-1999-yamabuki-gym-deck-sabrinas-gaze.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Released in Japan on 26 February 1999 in the Yamabuki City Gym theme deck, and later in Challenge from the Darkness. The art shows Sabrina's face. If the deck did not include it, her first starring card is the Sabrina trainer in Challenge from the Darkness, 25 June 1999.",
+    "noteKind": "open"
+  },
+  {
+    "id": "blaine-1999-corocoro-blaines-growlithe",
+    "franchise": "Pokémon Characters",
+    "character": "Blaine",
+    "year": 1999,
+    "setInfo": "CoroCoro Comic March 1999 promo card カツラのガーディ 'Blaine's Growlithe', No.058 (Japan, 15 February 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "blaine-1999-corocoro-blaines-growlithe.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given away with the March 1999 issue of CoroCoro Comic, on sale 15 February 1999, together with Sabrina's Abra. Blaine appears as a small portrait in the gym badge.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "blaine-1999-guren-gym-deck-blaines-quiz-1"
+  },
+  {
+    "id": "blaine-1999-guren-gym-deck-blaines-quiz-1",
+    "franchise": "Pokémon Characters",
+    "character": "Blaine",
+    "year": 1999,
+    "setInfo": "Pokémon Card Game Guren Gym theme deck trainer card 'Blaine's Quiz #1', unnumbered (Japan, 26 February 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Released in Japan on 26 February 1999 in the Guren Gym theme deck. The art shows Blaine with his sunglasses and moustache.",
+    "noteKind": "info"
+  },
+  {
+    "id": "koga-1999-challenge-from-the-darkness-kogas-weedle",
+    "franchise": "Pokémon Characters",
+    "character": "Koga",
+    "year": 1999,
+    "setInfo": "Pokémon Card Game Gym Expansion 2 'Challenge from the Darkness' キョウのビードル 'Koga's Weedle', No.013 (Japan, 25 June 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "koga-1999-challenge-from-the-darkness-kogas-weedle.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan on 25 June 1999 in Challenge from the Darkness, the second Gym expansion. Koga appears as a small portrait in the gym badge.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "koga-1999-challenge-from-the-darkness-koga"
+  },
+  {
+    "id": "koga-1999-challenge-from-the-darkness-koga",
+    "franchise": "Pokémon Characters",
+    "character": "Koga",
+    "year": 1999,
+    "setInfo": "Pokémon Card Game Gym Expansion 2 'Challenge from the Darkness' trainer card キョウ 'Koga', unnumbered (Japan, 25 June 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "koga-1999-challenge-from-the-darkness-koga.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Released in Japan on 25 June 1999 in Challenge from the Darkness. The card shows Koga in full.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lance-2001-pokemon-vs-097",
+    "franchise": "Pokémon Characters",
+    "character": "Lance",
+    "year": 2001,
+    "setInfo": "Pokémon Card Game VS ワタルのリザードン 'Lance's Charizard', No.097 (Japan, summer 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lance-2001-pokemon-vs-097.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan in summer 2001 in Pokémon VS. Lance appears as a portrait on the card.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "lance-2001-pokemon-vs-128"
+  },
+  {
+    "id": "lance-2001-pokemon-vs-128",
+    "franchise": "Pokémon Characters",
+    "character": "Lance",
+    "year": 2001,
+    "setInfo": "Pokémon Card Game VS trainer card ワタルのワザマシン01 'Lance's TM01', No.128 (Japan, summer 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "lance-2001-pokemon-vs-128.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Released in Japan in summer 2001 in Pokémon VS. The card shows Lance prominently.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gary-oak-1997-carddass-animation-version",
+    "franchise": "Pokémon Characters",
+    "character": "Gary Oak",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Pocket Monsters Animation Version character chip シゲル 'Shigeru' (Japan, 1997, unnumbered)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "gary-oak-1997-carddass-animation-version.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bandai's 1997 Animation Version sheets of perforated chip cards, sold in vending machines, included this character chip of Gary, labelled Shigeru.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "gary-oak-1999-topps-tv8"
+  },
+  {
+    "id": "gary-oak-1999-topps-tv8",
+    "franchise": "Pokémon Characters",
+    "character": "Gary Oak",
+    "year": 1999,
+    "setInfo": "Topps Pokémon TV Animation Edition Series 1 #TV8 (USA, 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Released in the United States in 1999 in Topps' first Pokémon TV Animation set. Gary is shown in a scene from the anime.",
+    "noteKind": "info"
+  },
+  {
+    "id": "nurse-joy-1997-carddass-animation-version",
+    "franchise": "Pokémon Characters",
+    "character": "Nurse Joy",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Pocket Monsters Animation Version character chip ジョーイ 'Joy' (Japan, 1997, unnumbered)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "nurse-joy-1997-carddass-animation-version.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bandai's 1997 Animation Version sheets of perforated chip cards, sold in vending machines, included this character chip of Nurse Joy.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "nurse-joy-2001-topps-johto-hv10"
+  },
+  {
+    "id": "nurse-joy-2001-topps-johto-hv10",
+    "franchise": "Pokémon Characters",
+    "character": "Nurse Joy",
+    "year": 2001,
+    "setInfo": "Topps Pokémon Johto Series 1 #HV10 (Britain, 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Released in 2001 in Topps' Johto series. A Hall of Fame style card of Nurse Joy. Topps' 2000 Series 2 card EP2 'Pokémon Emergency' may show her earlier.",
+    "noteKind": "open"
+  },
+  {
+    "id": "officer-jenny-1997-carddass-animation-version",
+    "franchise": "Pokémon Characters",
+    "character": "Officer Jenny",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Pocket Monsters Animation Version character chip ジュンサー 'Jenny' (Japan, 1997, unnumbered)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "officer-jenny-1997-carddass-animation-version.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Bandai's 1997 Animation Version sheets of perforated chip cards, sold in vending machines, included this character chip of Officer Jenny.",
+    "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "tracey-sketchit-1999-carddass-anime-collection-200",
+    "franchise": "Pokémon Characters",
+    "character": "Tracey Sketchit",
+    "year": 1999,
+    "setInfo": "Bandai Carddass Pokémon Anime Collection No.200 Special (Japan, 1999)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "tracey-sketchit-1999-carddass-anime-collection-200.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A 1999 Bandai vending card celebrating the 200th card in the series. Ash, Misty and Tracey hold a congratulations banner.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "tracey-sketchit-2001-topps-johto-hv7"
+  },
+  {
+    "id": "tracey-sketchit-2001-topps-johto-hv7",
+    "franchise": "Pokémon Characters",
+    "character": "Tracey Sketchit",
+    "year": 2001,
+    "setInfo": "Topps Pokémon Johto Series 1 #HV7 (Britain, 2001)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Released in 2001 in Topps' Johto series, with Tracey shown in a scene from the anime.",
+    "noteKind": "info"
+  },
+  {
+    "id": "may-2003-promo-mays-torchic",
+    "franchise": "Pokémon Characters",
+    "character": "May",
+    "year": 2003,
+    "setInfo": "Pokémon Card Game ADV promo card ハルカのアチャモ 'Haruka's Torchic', 037/ADV-P (Japan, 2003)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "may-2003-promo-mays-torchic.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A 2003 Japanese promotional card. May appears in the background of the art and as a small portrait at the bottom right. No card where May is the main subject has been found yet.",
+    "noteKind": "open",
+    "cameo": true
+  },
+  {
+    "id": "red-1997-carddass-file-no-000",
+    "franchise": "Pokémon Characters",
+    "character": "Red",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Pocket Monsters Part 3 special card FILE No.000 (Japan, 1997)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "red-1997-carddass-file-no-000.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A 1997 Bandai vending card that doubles as the Part 3 checklist. The front shows Red, the player character from the original games, with Pikachu, Charmander and Squirtle. Earlier Carddass parts may also show Red.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "red-2018-sm-p-270-reds-pikachu"
+  },
+  {
+    "id": "red-2018-sm-p-270-reds-pikachu",
+    "franchise": "Pokémon Characters",
+    "character": "Red",
+    "year": 2018,
+    "setInfo": "Pokémon Card Game SM-P promo card レッドのピカチュウ 'Red's Pikachu', 270/SM-P (Japan, 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "red-2018-sm-p-270-reds-pikachu.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A 2018 Japanese Pokémon Center promo. Red leaps alongside his Pikachu in the art.",
+    "noteKind": "info"
+  },
+  {
+    "id": "steven-stone-2004-undone-seal-074",
+    "franchise": "Pokémon Characters",
+    "character": "Steven Stone",
+    "year": 2004,
+    "setInfo": "Pokémon Card Game ADV4 'Undone Seal' trainer card ダイゴのアドバイス 'Steven's Advice', 074/083 (Japan, 16 January 2004)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "steven-stone-2004-undone-seal-074.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan on 16 January 2004 in Undone Seal, later in English as EX Hidden Legends. The art shows Steven Stone.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cynthia-2008-dp5-cynthias-feelings",
+    "franchise": "Pokémon Characters",
+    "character": "Cynthia",
+    "year": 2008,
+    "setInfo": "Pokémon Card Game DP5 expansion supporter card シロナの想い 'Cynthia's Feelings' (Japan, 14 March 2008)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cynthia-2008-dp5-cynthias-feelings.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan on 14 March 2008 in the DP5 expansion, later in English as Legends Awakened. The art shows Cynthia.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cilan-2011-hail-blizzard-050",
+    "franchise": "Pokémon Characters",
+    "character": "Cilan",
+    "year": 2011,
+    "setInfo": "Pokémon Card Game BW3 'Hail Blizzard' supporter card デント 'Cilan', 050/052 (Japan, 16 September 2011)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cilan-2011-hail-blizzard-050.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan on 16 September 2011 in Hail Blizzard, later in English in Next Destinies. The art shows Cilan. Psycho Drive, released the same day, may also have a Cilan card.",
+    "noteKind": "open"
+  },
+  {
+    "id": "iris-2013-megalo-cannon-071",
+    "franchise": "Pokémon Characters",
+    "character": "Iris",
+    "year": 2013,
+    "setInfo": "Pokémon Card Game BW9 'Megalo Cannon' supporter card アイリス 'Iris', 071/076 (Japan, 15 March 2013)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "iris-2013-megalo-cannon-071.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan on 15 March 2013 in Megalo Cannon, later in English in Plasma Blast. The art shows Iris.",
+    "noteKind": "info"
+  },
+  {
+    "id": "clemont-2015-xy-p-200",
+    "franchise": "Pokémon Characters",
+    "character": "Clemont",
+    "year": 2015,
+    "setInfo": "Pokémon Card Game XY-P promo supporter card シトロン 'Clemont', 200/XY-P (Japan, 2015)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "clemont-2015-xy-p-200.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A 2015 Japanese promo from the Battle Strengthening Set. The art shows Clemont.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bonnie-2018-forbidden-light-090",
+    "franchise": "Pokémon Characters",
+    "character": "Bonnie",
+    "year": 2018,
+    "setInfo": "Pokémon Card Game SM6 'Forbidden Light' supporter card ユリーカ 'Bonnie', 090/094 (Japan, 2 March 2018)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "bonnie-2018-forbidden-light-090.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan on 2 March 2018 in Forbidden Light. The art shows Bonnie.",
+    "noteKind": "info"
+  },
+  {
+    "id": "serena-2022-incandescent-arcana-064",
+    "franchise": "Pokémon Characters",
+    "character": "Serena",
+    "year": 2022,
+    "setInfo": "Pokémon Card Game S11a 'Incandescent Arcana' supporter card セレナ 'Serena', 064/068 (Japan, 2 September 2022)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "serena-2022-incandescent-arcana-064.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan on 2 September 2022 in Incandescent Arcana, later in English in Silver Tempest. The art shows Serena. Earlier cards may show her in their pictures without naming her.",
+    "noteKind": "open"
+  },
+  {
+    "id": "dawn-2025-inferno-x-077",
+    "franchise": "Pokémon Characters",
+    "character": "Dawn",
+    "year": 2025,
+    "setInfo": "Pokémon Card Game M2 'Inferno X' supporter card ヒカリ 'Dawn', 077/080 (Japan, 26 September 2025)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "dawn-2025-inferno-x-077.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released in Japan on 26 September 2025 in Inferno X. The art shows Dawn. Earlier cards, such as 2009 film promos, may show her without naming her.",
     "noteKind": "open"
   }
 ]

@@ -60986,48 +60986,6 @@
       }
     ]
   },
-  "misty-1998-pokemon-card-unnumbered": {
-    "description": "The unnumbered Misty trainer card from Leaders' Stadium, the first Japanese Gym expansion. The card is described here from its set listing.",
-    "funFacts": [
-      "Leaders' Stadium came out on 24 October 1998 with 96 cards, including Misty's own Pokémon such as Misty's Psyduck and Misty's Poliwag",
-      "Misty, Kasumi in Japan, was designed by Ken Sugimori and first planned as the third Gym Leader before becoming the second",
-      "Mayumi Iizuka voices her in Japanese, and Rachael Lillis was her first English voice"
-    ],
-    "estimatedValue": null,
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Dittobase: Leaders' Stadium (Japan, 1998)",
-        "url": "https://www.dittobase.com/tcg/sets/ja/pmcg5"
-      },
-      {
-        "label": "Wikipedia: Misty (Pokémon)",
-        "url": "https://en.wikipedia.org/wiki/Misty_(Pokémon)"
-      }
-    ]
-  },
-  "brock-1998-pokemon-card-unnumbered": {
-    "description": "The unnumbered Brock trainer card from Leaders' Stadium, the first Japanese Gym expansion. The card is described here from its set listing.",
-    "funFacts": [
-      "Leaders' Stadium came out on 24 October 1998 with 96 cards, opening with Brock's Zubat",
-      "Brock, Takeshi in Japan, was planned as the second Gym Leader before becoming the first, in Pewter City",
-      "He left the anime at the start of season two and was later brought back"
-    ],
-    "estimatedValue": null,
-    "gradedPrices": [],
-    "exampleCert": null,
-    "sources": [
-      {
-        "label": "Dittobase: Leaders' Stadium (Japan, 1998)",
-        "url": "https://www.dittobase.com/tcg/sets/ja/pmcg5"
-      },
-      {
-        "label": "Wikipedia: Brock (Pokémon)",
-        "url": "https://en.wikipedia.org/wiki/Brock_(Pokémon)"
-      }
-    ]
-  },
   "atreus-2017-playstation-collectible-083": {
     "description": "PlayStation Collectible Card #083, 'God of War'. Kratos stands in a small boat holding his axe while Atreus stands at the carved prow beside him with his bow, mountains behind, under a foil title bar.",
     "funFacts": [
@@ -62382,6 +62340,633 @@
       {
         "label": "Official English rulebook (Karl Schäfer card effect and character list)",
         "url": "https://www.goblins.net/files/downloads/Uncharted_Rules_ENG.pdf"
+      }
+    ]
+  },
+  "giovanni-1997-rocket-gang-the-bosss-way": {
+    "description": "Released in Japan on 21 November 1997 in the Rocket Gang expansion. The trainer art shows the Team Rocket boss, Giovanni, in his suit with his Persian.",
+    "funFacts": [
+      "Rocket Gang came out in Japan on 21 November 1997 as the fourth expansion",
+      "Giovanni is the boss of Team Rocket and, in the games, the Viridian City gym leader",
+      "The card came to English in the 2000 Team Rocket set"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Ta_Strat%C3%A9gie_de_Boss_(Team_Rocket_47)"
+      }
+    ]
+  },
+  "misty-1998-corocoro-mistys-staryu": {
+    "description": "Given away with the March 1998 issue of CoroCoro Comic, on sale 15 February 1998, alongside Brock's Onix. Misty appears as a small portrait in the gym badge at the bottom right. Bandai's Animation Version chip cards of the anime cast may be earlier still.",
+    "funFacts": [
+      "CoroCoro Comic is the Shogakukan monthly that carried the Pokémon manga, and its promo cards came bound into the magazine",
+      "Gym leaders' Pokémon cards carry their trainer's face in a small gym badge printed at the foot of the card",
+      "Misty's own trainer card followed in the Hanada City Gym theme deck on 26 April 1998"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/w1251524666"
+      },
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Staross_de_Ondine_(Promo_Gym)"
+      }
+    ]
+  },
+  "misty-1998-hanada-gym-deck-misty": {
+    "description": "Released in Japan on 26 April 1998 in the Hanada City Gym theme deck. The card shows Misty in full.",
+    "funFacts": [
+      "The Japanese gym theme decks each built a ready-to-play deck around one gym leader and that leader's Pokémon",
+      "Hanada is the Japanese name of Cerulean City, Misty's home",
+      "Released on 26 April 1998 alongside Brock's Nibi City Gym deck"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Deck_Ar%C3%A8ne_d%27Azuria"
+      }
+    ]
+  },
+  "brock-1998-corocoro-brocks-onix": {
+    "description": "Given away with the March 1998 issue of CoroCoro Comic, on sale 15 February 1998, alongside Misty's Staryu. Brock appears as a small portrait in the gym badge at the bottom right. Bandai's Animation Version chip cards, which include a Takeshi card, may be earlier still.",
+    "funFacts": [
+      "CoroCoro Comic is the Shogakukan monthly that carried the Pokémon manga, and its promo cards came bound into the magazine",
+      "Gym leaders' Pokémon cards carry their trainer's face in a small gym badge printed at the foot of the card",
+      "Brock's own trainer card followed in the Nibi City Gym theme deck on 26 April 1998"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/t1249339333"
+      },
+      {
+        "label": "Yahoo Auctions listing (issue named)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/x1241658108"
+      }
+    ]
+  },
+  "brock-1998-nibi-gym-deck-brock": {
+    "description": "Released in Japan on 26 April 1998 in the Nibi City Gym theme deck. The card shows Brock in full.",
+    "funFacts": [
+      "The Japanese gym theme decks each built a ready-to-play deck around one gym leader and that leader's Pokémon",
+      "Nibi is the Japanese name of Pewter City, Brock's home",
+      "Released on 26 April 1998 alongside Misty's Hanada City Gym deck"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr/Deck_Ar%C3%A8ne_d%27Argenta"
+      }
+    ]
+  },
+  "lt-surge-1998-corocoro-lt-surges-electabuzz": {
+    "description": "Given away with the August 1998 issue of CoroCoro Comic, on sale 15 July 1998, as one half of the Pokémon Gym double card with Erika's Dratini. Lt. Surge appears as a small portrait in the gym badge.",
+    "funFacts": [
+      "CoroCoro Comic is the Shogakukan monthly that carried the Pokémon manga, and its promo cards came bound into the magazine",
+      "Gym leaders' Pokémon cards carry their trainer's face in a small gym badge printed at the foot of the card",
+      "The August 1998 issue paired it with Erika's Dratini on one double card"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/x1242166649"
+      },
+      {
+        "label": "Uncut insert in magazine",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/1248904373"
+      }
+    ]
+  },
+  "lt-surge-1998-kuchiba-gym-deck-lt-surge": {
+    "description": "Released in Japan on 25 July 1998 in the Kuchiba City Gym theme deck, and later in Leaders' Stadium. The card shows Lt. Surge in full.",
+    "funFacts": [
+      "The Japanese gym theme decks each built a ready-to-play deck around one gym leader and that leader's Pokémon",
+      "Kuchiba is the Japanese name of Vermilion City",
+      "The same card was reprinted in Leaders' Stadium in October 1998"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "PkmnCards: Lt. Surge, Gym Heroes",
+        "url": "https://pkmncards.com/card/lt-surge-gym-heroes-g1-101/"
+      }
+    ]
+  },
+  "erika-1998-corocoro-erikas-dratini": {
+    "description": "Given away with the August 1998 issue of CoroCoro Comic, on sale 15 July 1998, as one half of the Pokémon Gym double card with Lt. Surge's Electabuzz. Erika appears as a small portrait in the gym badge.",
+    "funFacts": [
+      "CoroCoro Comic is the Shogakukan monthly that carried the Pokémon manga, and its promo cards came bound into the magazine",
+      "Gym leaders' Pokémon cards carry their trainer's face in a small gym badge printed at the foot of the card",
+      "The August 1998 issue paired it with Lt. Surge's Electabuzz on one double card"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/u1250572760"
+      }
+    ]
+  },
+  "erika-1998-tamamushi-gym-deck-erika": {
+    "description": "Released in Japan on 25 July 1998 in the Tamamushi City Gym theme deck, and later in Leaders' Stadium. The card shows Erika in full.",
+    "funFacts": [
+      "The Japanese gym theme decks each built a ready-to-play deck around one gym leader and that leader's Pokémon",
+      "Tamamushi is the Japanese name of Celadon City",
+      "The same card was reprinted in Leaders' Stadium in October 1998"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "PkmnCards: Erika, Gym Heroes",
+        "url": "https://pkmncards.com/card/erika-gym-heroes-g1-100/"
+      }
+    ]
+  },
+  "sabrina-1999-corocoro-sabrinas-abra": {
+    "description": "Given away with the March 1999 issue of CoroCoro Comic, on sale 15 February 1999, together with Blaine's Growlithe. Sabrina appears as a small portrait in the gym badge.",
+    "funFacts": [
+      "CoroCoro Comic is the Shogakukan monthly that carried the Pokémon manga, and its promo cards came bound into the magazine",
+      "Gym leaders' Pokémon cards carry their trainer's face in a small gym badge printed at the foot of the card",
+      "The March 1999 issue paired it with Blaine's Growlithe"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/p1255006896"
+      },
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/s1250570987"
+      }
+    ]
+  },
+  "sabrina-1999-yamabuki-gym-deck-sabrinas-gaze": {
+    "description": "Released in Japan on 26 February 1999 in the Yamabuki City Gym theme deck, and later in Challenge from the Darkness. The art shows Sabrina's face. If the deck did not include it, her first starring card is the Sabrina trainer in Challenge from the Darkness, 25 June 1999.",
+    "funFacts": [
+      "The Japanese gym theme decks each built a ready-to-play deck around one gym leader and that leader's Pokémon",
+      "Yamabuki is the Japanese name of Saffron City",
+      "Sabrina's Gaze was later reprinted in Challenge from the Darkness and in English in Gym Heroes"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "PkmnCards: Sabrina's Gaze, Gym Heroes",
+        "url": "https://pkmncards.com/card/sabrinas-gaze-gym-heroes-g1-125/"
+      }
+    ]
+  },
+  "blaine-1999-corocoro-blaines-growlithe": {
+    "description": "Given away with the March 1999 issue of CoroCoro Comic, on sale 15 February 1999, together with Sabrina's Abra. Blaine appears as a small portrait in the gym badge.",
+    "funFacts": [
+      "CoroCoro Comic is the Shogakukan monthly that carried the Pokémon manga, and its promo cards came bound into the magazine",
+      "Gym leaders' Pokémon cards carry their trainer's face in a small gym badge printed at the foot of the card",
+      "The March 1999 issue paired it with Sabrina's Abra"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/p1255006896"
+      },
+      {
+        "label": "Yahoo Auctions listing (issue named)",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/z726532684"
+      }
+    ]
+  },
+  "blaine-1999-guren-gym-deck-blaines-quiz-1": {
+    "description": "Released in Japan on 26 February 1999 in the Guren Gym theme deck. The art shows Blaine with his sunglasses and moustache.",
+    "funFacts": [
+      "The Japanese gym theme decks each built a ready-to-play deck around one gym leader and that leader's Pokémon",
+      "Guren is the Japanese name of Cinnabar Island",
+      "In the games Blaine sets quiz questions before you reach him, which these cards copy"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "pkmncards (English printing)",
+        "url": "https://pkmncards.com/card/blaines-quiz-1-gym-heroes-g1-97/"
+      }
+    ]
+  },
+  "koga-1999-challenge-from-the-darkness-kogas-weedle": {
+    "description": "Released in Japan on 25 June 1999 in Challenge from the Darkness, the second Gym expansion. Koga appears as a small portrait in the gym badge.",
+    "funFacts": [
+      "Challenge from the Darkness came out in Japan on 25 June 1999 as the second Gym expansion",
+      "Gym leaders' Pokémon cards carry their trainer's face in a small gym badge printed at the foot of the card",
+      "All of Koga's cards came out that day, so the lowest number takes first place"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "PkmnCards: Koga, Gym Challenge",
+        "url": "https://pkmncards.com/card/koga-gym-challenge-g2-106/"
+      }
+    ]
+  },
+  "koga-1999-challenge-from-the-darkness-koga": {
+    "description": "Released in Japan on 25 June 1999 in Challenge from the Darkness. The card shows Koga in full.",
+    "funFacts": [
+      "Challenge from the Darkness came out in Japan on 25 June 1999 as the second Gym expansion",
+      "Koga is the ninja gym leader of Fuchsia City in the original games",
+      "In English the set became Gym Challenge in 2000"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "PkmnCards: Koga, Gym Challenge",
+        "url": "https://pkmncards.com/card/koga-gym-challenge-g2-106/"
+      }
+    ]
+  },
+  "lance-2001-pokemon-vs-097": {
+    "description": "Released in Japan in summer 2001 in Pokémon VS. Lance appears as a portrait on the card.",
+    "funFacts": [
+      "Pokémon VS gave many trainers from the Gold and Silver era their first cards",
+      "Lance is the dragon master of the Elite Four and Champion in Gold and Silver",
+      "Sources disagree on the release date, 19 July or 19 August 2001"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr"
+      }
+    ]
+  },
+  "lance-2001-pokemon-vs-128": {
+    "description": "Released in Japan in summer 2001 in Pokémon VS. The card shows Lance prominently.",
+    "funFacts": [
+      "Pokémon VS gave many trainers from the Gold and Silver era their first cards",
+      "Lance is the dragon master of the Elite Four and Champion in Gold and Silver",
+      "It shows Lance much larger than the portrait on Lance's Charizard"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Poképédia",
+        "url": "https://www.pokepedia.fr"
+      }
+    ]
+  },
+  "gary-oak-1997-carddass-animation-version": {
+    "description": "Bandai's 1997 Animation Version sheets of perforated chip cards, sold in vending machines, included this character chip of Gary, labelled Shigeru.",
+    "funFacts": [
+      "Bandai sold the Animation Version cards from vending machines as sheets of small perforated chips, one picture per chip",
+      "Vending-machine chips are oddballs, so a standard card stands in for this one when oddballs are hidden",
+      "Shigeru is Gary's Japanese name"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/k1243993204"
+      }
+    ]
+  },
+  "gary-oak-1999-topps-tv8": {
+    "description": "Released in the United States in 1999 in Topps' first Pokémon TV Animation set. Gary is shown in a scene from the anime.",
+    "funFacts": [
+      "Topps' TV Animation Edition was the first big Pokémon trading card set in the United States",
+      "Gary is Ash's rival and Professor Oak's grandson",
+      "It stands in for Bandai's 1997 chip when oddballs are hidden"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Gary Oak",
+        "url": "https://en.wikipedia.org/wiki/Gary_Oak"
+      }
+    ]
+  },
+  "nurse-joy-1997-carddass-animation-version": {
+    "description": "Bandai's 1997 Animation Version sheets of perforated chip cards, sold in vending machines, included this character chip of Nurse Joy.",
+    "funFacts": [
+      "Bandai sold the Animation Version cards from vending machines as sheets of small perforated chips, one picture per chip",
+      "Vending-machine chips are oddballs, so a standard card stands in for this one when oddballs are hidden",
+      "Nurse Joy first appears in the anime's second episode"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/j1235793587"
+      }
+    ]
+  },
+  "nurse-joy-2001-topps-johto-hv10": {
+    "description": "Released in 2001 in Topps' Johto series. A Hall of Fame style card of Nurse Joy. Topps' 2000 Series 2 card EP2 'Pokémon Emergency' may show her earlier.",
+    "funFacts": [
+      "Topps' Johto series was printed for the British market",
+      "Every Pokémon Center in the anime is run by a Nurse Joy, all sisters or cousins",
+      "It stands in for Bandai's 1997 chip when oddballs are hidden"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Wikipedia: Nurse Joy",
+        "url": "https://en.wikipedia.org/wiki/Nurse_Joy"
+      }
+    ]
+  },
+  "officer-jenny-1997-carddass-animation-version": {
+    "description": "Bandai's 1997 Animation Version sheets of perforated chip cards, sold in vending machines, included this character chip of Officer Jenny.",
+    "funFacts": [
+      "Bandai sold the Animation Version cards from vending machines as sheets of small perforated chips, one picture per chip",
+      "Junsar is Officer Jenny's Japanese name",
+      "No standard card of Officer Jenny has been found, so this one stays when oddballs are hidden"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/j1235793587"
+      }
+    ]
+  },
+  "tracey-sketchit-1999-carddass-anime-collection-200": {
+    "description": "A 1999 Bandai vending card celebrating the 200th card in the series. Ash, Misty and Tracey hold a congratulations banner.",
+    "funFacts": [
+      "Bandai marked the 200th card of its Anime Collection with this special",
+      "Tracey joined Ash and Misty in the Orange Islands series",
+      "Tracey also has his own card, No.205, in the same series"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/f1247727229"
+      },
+      {
+        "label": "No.205 Kenji listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/e1187385677"
+      }
+    ]
+  },
+  "tracey-sketchit-2001-topps-johto-hv7": {
+    "description": "Released in 2001 in Topps' Johto series, with Tracey shown in a scene from the anime.",
+    "funFacts": [
+      "Topps' Johto series was printed for the British market",
+      "Tracey is a Pokémon watcher and artist who later works for Professor Oak",
+      "It stands in for Bandai's 1999 card when oddballs are hidden"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Wikipedia: List of Pokémon anime characters",
+        "url": "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon_anime_characters"
+      }
+    ]
+  },
+  "may-2003-promo-mays-torchic": {
+    "description": "A 2003 Japanese promotional card. May appears in the background of the art and as a small portrait at the bottom right. No card where May is the main subject has been found yet.",
+    "funFacts": [
+      "May is the girl from Pokémon Ruby and Sapphire and Ash's companion in the Advanced Generation anime",
+      "Haruka is May's Japanese name",
+      "She appears in the background of the art and as a small portrait at the foot of the card"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/g1248185461"
+      },
+      {
+        "label": "Serebii",
+        "url": "https://www.serebii.net/card/advpromos/037.shtml"
+      }
+    ]
+  },
+  "red-1997-carddass-file-no-000": {
+    "description": "A 1997 Bandai vending card that doubles as the Part 3 checklist. The front shows Red, the player character from the original games, with Pikachu, Charmander and Squirtle. Earlier Carddass parts may also show Red.",
+    "funFacts": [
+      "Red is the player character of the original Red and Green games",
+      "The card doubles as the checklist for Carddass Part 3",
+      "Vending-machine Carddass cards are oddballs, so Red's Pikachu stands in when oddballs are hidden"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/t1254635306"
+      },
+      {
+        "label": "Yahoo Auctions listing",
+        "url": "https://auctions.yahoo.co.jp/jp/auction/m1245320017"
+      }
+    ]
+  },
+  "red-2018-sm-p-270-reds-pikachu": {
+    "description": "A 2018 Japanese Pokémon Center promo. Red leaps alongside his Pikachu in the art.",
+    "funFacts": [
+      "A Pokémon Center promo from 2018",
+      "Red leaps across the card beside his Pikachu",
+      "Red's own supporter card, Red's Challenge, followed in 2019"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Official card database",
+        "url": "https://www.pokemon-card.com/card-search/details.php/card/35399/regu/all"
+      }
+    ]
+  },
+  "steven-stone-2004-undone-seal-074": {
+    "description": "Released in Japan on 16 January 2004 in Undone Seal, later in English as EX Hidden Legends. The art shows Steven Stone.",
+    "funFacts": [
+      "Steven Stone is the Champion of Pokémon Ruby and Sapphire",
+      "Undone Seal became EX Hidden Legends in English",
+      "The official Japanese card database lists no earlier card with this character in the title"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Official card database",
+        "url": "https://www.pokemon-card.com/card-search/details.php/card/4091/regu/all"
+      }
+    ]
+  },
+  "cynthia-2008-dp5-cynthias-feelings": {
+    "description": "Released in Japan on 14 March 2008 in the DP5 expansion, later in English as Legends Awakened. The art shows Cynthia.",
+    "funFacts": [
+      "Cynthia is the Sinnoh Champion from Pokémon Diamond and Pearl",
+      "DP5 became Legends Awakened in English",
+      "The official Japanese card database lists no earlier card with this character in the title"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Official card database",
+        "url": "https://www.pokemon-card.com/card-search/details.php/card/17149/regu/all"
+      }
+    ]
+  },
+  "cilan-2011-hail-blizzard-050": {
+    "description": "Released in Japan on 16 September 2011 in Hail Blizzard, later in English in Next Destinies. The art shows Cilan. Psycho Drive, released the same day, may also have a Cilan card.",
+    "funFacts": [
+      "Cilan is one of the three Striaton City gym leaders from Pokémon Black and White",
+      "Hail Blizzard and Psycho Drive came out on the same day",
+      "The official Japanese card database lists no earlier card with this character in the title"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Official card database",
+        "url": "https://www.pokemon-card.com/card-search/details.php/card/27602/regu/all"
+      }
+    ]
+  },
+  "iris-2013-megalo-cannon-071": {
+    "description": "Released in Japan on 15 March 2013 in Megalo Cannon, later in English in Plasma Blast. The art shows Iris.",
+    "funFacts": [
+      "Iris is a dragon trainer who travels with Ash in the Best Wishes anime and becomes Champion in Black 2 and White 2",
+      "Megalo Cannon became Plasma Blast in English",
+      "The official Japanese card database lists no earlier card with this character in the title"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Official card database",
+        "url": "https://www.pokemon-card.com/card-search/details.php/card/28742/regu/all"
+      }
+    ]
+  },
+  "clemont-2015-xy-p-200": {
+    "description": "Clemont, the Lumiose City gym leader and inventor from Pokémon X and Y, appears on a 2015 Japanese promo supporter card from the Battle Strengthening Set. He travels with Ash in the XY anime, and this is the earliest card with his name found.",
+    "funFacts": [
+      "Clemont is the Lumiose City gym leader from Pokémon X and Y",
+      "The promo came with the Battle Strengthening Set",
+      "The official Japanese card database lists no earlier card with this character in the title"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Official card database",
+        "url": "https://www.pokemon-card.com/card-search/details.php/card/31600/regu/all"
+      }
+    ]
+  },
+  "bonnie-2018-forbidden-light-090": {
+    "description": "Bonnie, Clemont's little sister and Ash's companion in the XY anime, has her own supporter card in Forbidden Light, released in Japan on 2 March 2018. It is the earliest card with her name found, three years after her brother's.",
+    "funFacts": [
+      "Bonnie is Clemont's younger sister",
+      "Forbidden Light kept its name in English",
+      "The official Japanese card database lists no earlier card with this character in the title"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Official card database",
+        "url": "https://www.pokemon-card.com/card-search/details.php/card/34764/regu/all"
+      }
+    ]
+  },
+  "serena-2022-incandescent-arcana-064": {
+    "description": "Released in Japan on 2 September 2022 in Incandescent Arcana, later in English in Silver Tempest. The art shows Serena. Earlier cards may show her in their pictures without naming her.",
+    "funFacts": [
+      "Serena is the player character of Pokémon X and Y and Ash's companion in the XY anime",
+      "Incandescent Arcana went into Silver Tempest in English",
+      "The official Japanese card database lists no earlier card with this character in the title"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Official card database",
+        "url": "https://www.pokemon-card.com/card-search/details.php/card/42025/regu/all"
+      }
+    ]
+  },
+  "dawn-2025-inferno-x-077": {
+    "description": "Dawn, the girl from Pokémon Diamond and Pearl who travels with Ash through Sinnoh in the anime, finally gets a card under her own name in Inferno X, released in Japan on 26 September 2025. Earlier cards may show her in their pictures without naming her.",
+    "funFacts": [
+      "Dawn is the player character of Pokémon Diamond and Pearl",
+      "Hikari is Dawn's Japanese name",
+      "The official Japanese card database lists no earlier card with this character in the title"
+    ],
+    "estimatedValue": null,
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Official card database",
+        "url": "https://www.pokemon-card.com/card-search/details.php/card/48417/regu/all"
       }
     ]
   }
