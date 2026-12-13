@@ -9779,3 +9779,156 @@ html, body { overscroll-behavior-y: none; }
   .toolbar .ticks .tick-row .tick-info { display: none; }
   .toolbar .ticks .tick-row .tick { padding-right: 0.55rem; }
 }
+
+/* The divider sits exactly halfway between the dropdown's name and its
+   value (Joe, 13 Dec): the gap before it equals the margin after it plus
+   the select's own 0.4rem of left padding. */
+@media (min-width: 1024px) {
+  .toolbar .controls .pill-select .pill-label { gap: 0.55rem; margin-right: 0.15rem; }
+}
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .toolbar .controls .pill-select .pill-label { gap: 0.4rem; margin-right: 0; }
+}
+
+/* ---------------------------------------------------------------------
+   The yellow accents are drawn in the brand ramp instead (Joe, 13 Dec).
+   Text takes the ramp through its letters; edges take it as a 1px ring
+   painted with a mask, so the inside of each box is untouched. Focus
+   outlines, underlines and other single lines stay amber, which is the
+   ramp's own middle colour, because a line can't carry a gradient. Icons
+   take the ramp's two ends: blue where a control starts, red where it
+   ends.
+   --------------------------------------------------------------------- */
+:root {
+  --ramp-ink: linear-gradient(90deg, #2f86fb 0%, #49bbf4 22%, #f3f5e8 42%, #f3c309 60%, #ec7808 80%, #e3262a 100%);
+  --ramp-start: #49bbf4;
+  --ramp-end: #ec7808;
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .topbar-random,
+  .hero-link > span:not(.hero-link-arrow),
+  .hero-year,
+  .result-count,
+  .card-tile:hover h2,
+  .detail-info .franchise,
+  .card-note-label,
+  .card-note a,
+  .cert-line a,
+  :is(.detail-info, .method-page, .peek-body, .history-page) :is(p, li) > a:not([class]),
+  .card-tile .tile-note,
+  .method-page h2,
+  .peek-badge,
+  .peek-facts .peek-open-question,
+  .checklist tbody tr:hover .row-link,
+  .checklist tbody tr.is-peeked .row-link,
+  .pager-link:hover .pager-name,
+  .fix-link:not(.topbar .fix-link),
+  .new-date,
+  .new-more,
+  .related-all,
+  .history-date,
+  .search-suggest-all,
+  .no-card-mark,
+  .toolbar .tabs .tab .tab-uni,
+  .toolbar .tabs .tab.active .tab-count,
+  .toolbar .ticks .tick-row:has(input:checked) .tick > span {
+    background-image: var(--ramp-ink);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  /* Block-level labels would stretch the ramp across the whole column and
+     show only its blue end, so they shrink to their words. */
+  .detail-info .franchise, .card-note-label, .method-page h2, .history-date, .new-date {
+    width: fit-content;
+  }
+  .hero-year { background-size: 2.1em 100%; background-repeat: no-repeat; }
+  .no-card-mark { background-size: 100% 100%; }
+}
+
+/* Rings. */
+.hero-link,
+.tile-tag,
+.toolbar .ticks .tick-row:has(input:checked),
+.topbar-random,
+.fix-link:not(.topbar .fix-link),
+.new-more {
+  position: relative;
+}
+.hero-link,
+.tile-tag,
+.toolbar .ticks .tick-row:has(input:checked),
+.topbar-random,
+.fix-link:not(.topbar .fix-link),
+.new-more {
+  border-color: transparent !important;
+}
+.hero-link::after,
+.tile-tag::after,
+.toolbar .ticks .tick-row:has(input:checked)::after,
+.topbar-random::after,
+.fix-link:not(.topbar .fix-link)::after,
+.new-more::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: var(--brand-ramp);
+  pointer-events: none;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+/* The card badges (Franchise first, Oddball, Sticker, Cameo and the rest)
+   keep their dark fill and white words; only the ring is coloured. */
+.tile-tag.tag-first { color: var(--ink); }
+.toolbar .ticks .tick-row:has(input:checked) { background: rgba(255, 255, 255, 0.03); }
+
+/* A hovered tile's ring, drawn on its picture frame. */
+.card-grid .card-tile:hover .tile-thumb { border-color: transparent; }
+.card-tile:hover { box-shadow: none; }
+.card-grid .card-tile .tile-thumb { position: relative; }
+.card-grid .card-tile:hover .tile-thumb::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: var(--brand-ramp);
+  pointer-events: none;
+  z-index: 3;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* Filled marks. */
+.toolbar .ticks .tick input[role='switch']:checked,
+.filters-dot,
+.bottombar-dot,
+.new-count-badge {
+  background: var(--brand-ramp);
+}
+.toolbar .ticks .tick-row:has(input:checked) input { border-color: transparent; }
+
+/* Icons. */
+.hero-link-icon, .topbar-random svg, .coll-check { color: var(--ramp-start); }
+.hero-link-arrow, .hero-link:hover .hero-link-arrow,
+.toolbar .ticks .tick-row:has(input:checked) .tick-info { color: var(--ramp-end); }
+
+/* Every card photo is padded to card shape in --bg-surface, and its frame
+   is the same colour, but the panel behind them was a shade darker, so
+   each card sat in a faint lighter box (Joe, 13 Dec). The panels now take
+   --bg-surface too, and the padding, frame and panel read as one. */
+.card-grid,
+.hero-feature {
+  background: var(--bg-surface);
+}
+.card-grid .card-tile .tile-thumb {
+  background: var(--bg-surface);
+  border-color: transparent;
+}
