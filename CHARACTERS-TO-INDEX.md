@@ -40,6 +40,26 @@ Arena, Magic, Gundam Card Game.
    with no real TCG (Bandai collectibles, Weiß Schwarz Blau). Nothing to add
    unless a dedicated game turns up.
 
+
+**Researched 14 Dec, not yet indexed (no specific card established):**
+
+- **Kenshiro:** Amada and Yamakatsu Hokuto no Ken menko exist from the 1984
+  anime on, but no checklist says which set came first or Kenshiro's number.
+  First standard lead: Seikimatsu Card Battle Densetsu TCG (December 2006),
+  number not found; Sammy pachislot cards may be earlier.
+- **Kinnikuman:** Yamakatsu mini cards and Amada sets from about 1983,
+  undated. Standard lead: Bandai Kinnikuman Card Game booster (February 2001),
+  Suguru not confirmed in it.
+- **Arale:** Amada or Yamakatsu menko from about 1981, undated; a Bandai
+  family card game 'Penguin Village Daisoudou' of unknown date. She is also on
+  1989 Dragon Ball Carddass. No standard card found.
+- **Tiana:** a French Auchan supermarket series (2010) may include her; Topps
+  Europe Disney Princess TCG (2013) is the first standard lead.
+- **Rapunzel:** Panini Italian sticker album (2010), number unknown; Topps
+  Europe Disney Princess TCG (2013) as standard lead.
+- **Pocahontas:** several SkyBox promo sets came out before the June 1995
+  film; which was first, and which base card first pictures her, is open.
+
 ## Indexed since this file was written
 
 - **Joel, Ellie and Abby** — Magic Secret Lair, October 2025, SLD 2197, 2198

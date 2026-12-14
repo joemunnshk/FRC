@@ -5642,5 +5642,25 @@
   },
   "peter-pan-1924-carreras-figures-of-fiction-19": {
     "source": "card"
+  },
+  "harry-potter-tcg-2001-base-1": {
+    "source": "fandom",
+    "page": "https://harrypotter.fandom.com/wiki/Dean_Thomas",
+    "file": "Dean_Thomas_DHF2.jpg"
+  },
+  "transformers-tcg-2018-convention-t01": {
+    "source": "fandom",
+    "page": "https://tfwiki.net/wiki/Cliffjumper_(G1)",
+    "file": "360px-Cliffjumperg1.jpg"
+  },
+  "overpower-1995-fleer-apocalypse": {
+    "source": "wikipedia",
+    "page": "https://en.wikipedia.org/wiki/Apocalypse_(character)",
+    "file": "Apocalypse_(En_Sabah_Nur_-_circa_2009).jpg"
+  },
+  "dbs-card-game-2017-bt1-001": {
+    "source": "fandom",
+    "page": "https://dragonball.fandom.com/wiki/Champa",
+    "file": "13001281_1570422286602499_8941391900815166996_n.jpg"
   }
 }
