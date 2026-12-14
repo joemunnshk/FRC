@@ -48,10 +48,21 @@ Sakuragi, Ariel (rookie entry), Jonathan Joestar, Jotaro Kujo, Shoyo Hinata,
 plus the Harry Potter, Transformers, VS System, OverPower and Dragon Ball
 Super card games.
 
-**Still open from the chart:** RX-78-2 Gundam and Amuro Ray (a c.1979
-playing-card deck and Yamakatsu cards, both undated), Cinderella (Rich's
-coffee cards 1951, Colgate Belgium c.1951), Aurora, Mulan, Moana, Merida,
-Pegasus Seiya, Denji and Anya Forger (Bandai metal cards, numbers unknown).
+**Also indexed 14 Dec:** Mulan, Aurora, RX-78-2 Gundam, Amuro Ray.
+
+**Still open from the chart:**
+- Cinderella: Colgate-Palmolive Belgian card 1 (c.1951, crop from
+  vegalleries.com mar23137a.jpg) and Rich's coffee cards (1951) are oddball
+  candidates; no standard stand-in pinned (Lampo 1953 figurine, number
+  unknown).
+- Merida: Panini Brave sticker #2 (2012, photo at ebay.com/itm/389703877501);
+  needs a first non-sticker card.
+- Moana: Upper Deck 2016 set numbers P1 to P20; P1 not identified (TCDB set
+  156221 has the checklist).
+- Pegasus Seiya: Carddass PART1 (June 1988) unnumbered prism, photo at
+  auctions.yahoo.co.jp/jp/auction/l1130468161; needs a standard stand-in.
+- Denji, Anya Forger: Bandai metal cards, numbers unknown.
+- Shoyo Hinata: entry has no photo of the promo.
 
 **Researched 14 Dec, not yet indexed (no specific card established):**
 
