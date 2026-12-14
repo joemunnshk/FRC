@@ -4,6 +4,42 @@ Three sections: Naughty Dog, where the blocker is photographs; Nintendo, where
 two characters still need their first card establishing; and what has since
 been indexed.
 
+## From Joe's "biggest entertainment IPs" chart (14 Dec 2026)
+
+Joe asked for these to be searched, with their cards. Checked against the
+index on 14 Dec.
+
+**Already indexed:** Pokémon (Pikachu, 1996), Hello Kitty (1976), Winnie the
+Pooh (1965), Mickey Mouse (1931), Star Wars (1977), Anpanman (1991), Snow
+White (1938), Belle (1992), Ariel (2023, Lorcana only), Elsa (2014), Mario
+(1981), Spider-Man (1966), Harry Potter (2000), Optimus Prime (1985), Batman
+(1966), Goku (1988), Luffy (1998), Naruto (2002), Gojo (2021), Tanjiro (2020).
+In the TCG list: Pokémon, Weiß Schwarz, Lorcana, Star Wars Unlimited, Union
+Arena, Magic, Gundam Card Game.
+
+**To search:**
+
+1. **Gundam.** Only the 2025 Gundam Card Game is indexed. The franchise is
+   from 1979 and was on Bandai Carddass by the late 1980s, so RX-78-2 and
+   Amuro Ray each need a first card, and the franchise first moves with them.
+2. **Disney Princess.** Cinderella, Aurora, Jasmine, Pocahontas, Mulan,
+   Tiana, Rapunzel, Merida and Moana have no entry. Ariel's first is
+   probably far earlier than Lorcana (1989 film; Pro Set 1992 Disney cards).
+3. **Shonen Jump.** A magazine, not a franchise, so the entries are its
+   series. Missing: My Hero Academia, Bleach, Hunter x Hunter, Yu Yu
+   Hakusho, Slam Dunk, Chainsaw Man, Spy x Family, Fist of the North Star,
+   Saint Seiya, Kinnikuman, Dr. Slump, Haikyu!!, JoJo's Bizarre Adventure.
+   Most were on Carddass or Jumbo Carddass early on.
+4. **TCGs not in the TCG list:** Harry Potter TCG (Wizards, 2001),
+   Transformers TCG (Wizards, 2018), VS System (Upper Deck, 2004), Dragon
+   Ball Super Card Game (Bandai, 2017). Check for older Dragon Ball card
+   games before it (Carddass battle cards from 1988, Score's Dragon Ball Z
+   CCG from 2000), and whether Marvel and DC each have an earlier card game
+   than VS System (OverPower, 1995).
+5. **Check the chart's own TCG picks:** Anpanman and Hello Kitty are listed
+   with no real TCG (Bandai collectibles, Weiß Schwarz Blau). Nothing to add
+   unless a dedicated game turns up.
+
 ## Indexed since this file was written
 
 - **Joel, Ellie and Abby** — Magic Secret Lair, October 2025, SLD 2197, 2198
