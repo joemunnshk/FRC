@@ -41,6 +41,18 @@ Arena, Magic, Gundam Card Game.
    unless a dedicated game turns up.
 
 
+
+**Indexed 14 Dec from the chart list (photos still wanted for all):**
+Izuku Midoriya, Ichigo Kurosaki, Gon Freecss, Yusuke Urameshi, Hanamichi
+Sakuragi, Ariel (rookie entry), Jonathan Joestar, Jotaro Kujo, Shoyo Hinata,
+plus the Harry Potter, Transformers, VS System, OverPower and Dragon Ball
+Super card games.
+
+**Still open from the chart:** RX-78-2 Gundam and Amuro Ray (a c.1979
+playing-card deck and Yamakatsu cards, both undated), Cinderella (Rich's
+coffee cards 1951, Colgate Belgium c.1951), Aurora, Mulan, Moana, Merida,
+Pegasus Seiya, Denji and Anya Forger (Bandai metal cards, numbers unknown).
+
 **Researched 14 Dec, not yet indexed (no specific card established):**
 
 - **Kenshiro:** Amada and Yamakatsu Hokuto no Ken menko exist from the 1984
