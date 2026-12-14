@@ -47663,5 +47663,159 @@
     "categories": [
       "tcg"
     ]
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "The game's starter decks came out the same day. A card advertising the game as 'out April 2016' was handed out beforehand; when, and which number it carries, is not known.",
+    "noteKind": "open",
+    "id": "izuku-midoriya-2016-tag-card-game-ha-01-001",
+    "franchise": "My Hero Academia",
+    "character": "Izuku Midoriya",
+    "year": 2016,
+    "released": "2016-04-23",
+    "setInfo": "Takara Tomy My Hero Academia Tag Card Game, Booster Pack 1 HA-01-001 ‘Izuku Midoriya’ (Japan, 23 April 2016)",
+    "image": "",
+    "categories": [
+      "rookies"
+    ]
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "",
+    "noteKind": "info",
+    "id": "ichigo-kurosaki-2004-soul-card-battle-s-002",
+    "franchise": "Bleach",
+    "character": "Ichigo Kurosaki",
+    "year": 2004,
+    "released": "2004-12-22",
+    "setInfo": "Bandai Bleach Soul Card Battle Part 1 ‘The Death and the Strawberry’ S-002 ‘Ichigo Kurosaki’ (Japan, 22 December 2004)",
+    "image": "",
+    "categories": [
+      "rookies"
+    ]
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "A vending-machine Carddass card. A Gon promo, S-J1 ‘Innocent Soul’, was given away at Jump Festa 2000 in December 1999; which came first is open, and both are oddballs.",
+    "noteKind": "open",
+    "id": "gon-freecss-1999-carddass-hyper-battle-c01",
+    "franchise": "Hunter x Hunter",
+    "character": "Gon Freecss",
+    "year": 1999,
+    "released": "1999-12",
+    "setInfo": "Bandai Carddass Hyper Battle Hunter x Hunter Part 1 C01 ‘Unknown Potential’ (Japan, December 1999)",
+    "image": "",
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "ordinaryInstead": "gon-freecss-2000-carddass-masters-001"
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "His first standard card. Carddass Masters was sold in shop packs, so it counts as standard here, though some collectors class all Carddass as oddballs. Card 001 is the first of a nine-card picture, and Gon fills it.",
+    "noteKind": "info",
+    "id": "gon-freecss-2000-carddass-masters-001",
+    "franchise": "Hunter x Hunter",
+    "character": "Gon Freecss",
+    "year": 2000,
+    "setInfo": "Bandai Carddass Masters Hunter x Hunter Part 1 #001 (Japan, 2000)",
+    "image": "",
+    "categories": [
+      "ordinary-only"
+    ]
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "A laminated character card sold as merchandise, so an oddball. Bandai's first Yu Yu Hakusho Carddass and Amada's Hero Collection followed later in 1993.",
+    "noteKind": "info",
+    "id": "yusuke-urameshi-1993-movic-0193a",
+    "franchise": "Yu Yu Hakusho",
+    "character": "Yusuke Urameshi",
+    "year": 1993,
+    "released": "1993-01",
+    "setInfo": "Movic Yu Yu Hakusho laminated card 0193A ‘Yusuke Urameshi’ (Japan, January 1993)",
+    "image": "",
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "ordinaryInstead": "yusuke-urameshi-1993-amada-hero-collection-1"
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "His first standard card: Yusuke leads the Urameshi Team in the set's first card.",
+    "noteKind": "info",
+    "id": "yusuke-urameshi-1993-amada-hero-collection-1",
+    "franchise": "Yu Yu Hakusho",
+    "character": "Yusuke Urameshi",
+    "year": 1993,
+    "setInfo": "Amada Yu Yu Hakusho Hero Collection Part 1 #1 ‘Urameshi Team’ (Japan, 1993)",
+    "image": "",
+    "categories": [
+      "ordinary-only"
+    ]
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "A vending-machine Carddass card. The Shohoku team stands together with Sakuragi largest, at the front; his first card alone is #3 of the same set.",
+    "noteKind": "info",
+    "id": "hanamichi-sakuragi-1994-carddass-1",
+    "franchise": "Slam Dunk",
+    "character": "Hanamichi Sakuragi",
+    "year": 1994,
+    "setInfo": "Bandai Slam Dunk Carddass Part 1 #1 ‘Team Shohoku’, prism (Japan, 1994)",
+    "image": "",
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "ordinaryInstead": "hanamichi-sakuragi-1994-hero-collection-3"
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "His first standard card, with Akagi and Miyagi. Cards #1 and #2 do not show him.",
+    "noteKind": "info",
+    "id": "hanamichi-sakuragi-1994-hero-collection-3",
+    "franchise": "Slam Dunk",
+    "character": "Hanamichi Sakuragi",
+    "year": 1994,
+    "setInfo": "Slam Dunk Hero Collection Part 1 #3 ‘Basket Man’ (Japan, 1994)",
+    "image": "",
+    "categories": [
+      "ordinary-only"
+    ]
   }
 ]
