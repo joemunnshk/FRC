@@ -47817,5 +47817,100 @@
     "categories": [
       "ordinary-only"
     ]
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A sticker exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "Which sticker number first shows Ariel is not yet established.",
+    "noteKind": "open",
+    "id": "ariel-1990-panini-sticker",
+    "franchise": "The Little Mermaid",
+    "character": "Ariel",
+    "year": 1990,
+    "setInfo": "Panini The Little Mermaid sticker album (‘Die kleine Meerjungfrau’ / ‘La Sirenetta’), Europe, 1990",
+    "image": "",
+    "categories": [
+      "rookies"
+    ],
+    "sticker": true,
+    "cardInstead": "ariel-1991-pro-set-1"
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "Her first card that is not a sticker. The 90-card set retells the film, and card 1 opens it with Ariel.",
+    "noteKind": "info",
+    "id": "ariel-1991-pro-set-1",
+    "franchise": "The Little Mermaid",
+    "character": "Ariel",
+    "year": 1991,
+    "setInfo": "Pro Set Disney's The Little Mermaid #1 ‘Mermaid Princess Named Ariel’ (USA, 1991)",
+    "image": "",
+    "categories": [
+      "cards-only"
+    ]
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "Part 1 of the manga ended in 1987 and had no anime until 2012; no earlier card of Jonathan is known. Jump magazine premiums may exist.",
+    "noteKind": "open",
+    "id": "jonathan-joestar-2007-adventure-battle-card-j-001",
+    "franchise": "JoJo's Bizarre Adventure",
+    "character": "Jonathan Joestar",
+    "year": 2007,
+    "released": "2007-03-09",
+    "setInfo": "Bandai JoJo's Bizarre Adventure Adventure Battle Card, series 1 J-001 ‘Jonathan Joestar’ (Japan, 9 March 2007)",
+    "image": "",
+    "categories": [
+      "rookies"
+    ]
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "Weekly Shonen Jump offered a mail-in JoJo card set around 1995 and prize telephone cards during Part 3's run (1989 to 1992). Neither is yet confirmed to picture Jotaro or dated firmly.",
+    "noteKind": "open",
+    "id": "jotaro-kujo-2007-adventure-battle-card-j-005",
+    "franchise": "JoJo's Bizarre Adventure",
+    "character": "Jotaro Kujo",
+    "year": 2007,
+    "released": "2007-03-09",
+    "setInfo": "Bandai JoJo's Bizarre Adventure Adventure Battle Card, series 1 J-005 ‘Jotaro Kujo’ (Japan, 9 March 2007)",
+    "image": "",
+    "categories": [
+      "rookies"
+    ]
+  },
+  {
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "Given to people who tried the game at Jump Shop events before launch. The first boosters followed on 24 May 2014, where HV-01-001 is Hinata. A Haikyu!! playing-card deck sold at Jump Festa in December 2013 may picture him earlier.",
+    "noteKind": "open",
+    "id": "shoyo-hinata-2014-vobaca-promo",
+    "franchise": "Haikyu!!",
+    "character": "Shoyo Hinata",
+    "year": 2014,
+    "released": "2014-04-27",
+    "setInfo": "Takara Tomy Haikyu!! Vobaca!! trial-event promo ‘Hinata & Tanaka’ (Jump Shop, Japan, 27 April 2014)",
+    "image": "",
+    "categories": [
+      "rookies"
+    ]
   }
 ]
