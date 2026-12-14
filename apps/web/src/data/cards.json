@@ -47839,9 +47839,9 @@
     "cardInstead": "ariel-1991-pro-set-1"
   },
   {
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "rawPriceUsd": "$1",
+    "priceBasis": "asking",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "note": "Her first card that is not a sticker. The 90-card set retells the film, and card 1 opens it with Ariel.",
@@ -47851,15 +47851,15 @@
     "character": "Ariel",
     "year": 1991,
     "setInfo": "Pro Set Disney's The Little Mermaid #1 ‘Mermaid Princess Named Ariel’ (USA, 1991)",
-    "image": "",
+    "image": "ariel-1991-pro-set-1.jpg",
     "categories": [
       "cards-only"
     ]
   },
   {
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "rawPriceUsd": "$13–$21",
+    "priceBasis": "asking",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "note": "Part 1 of the manga ended in 1987 and had no anime until 2012; no earlier card of Jonathan is known. Jump magazine premiums may exist.",
@@ -47870,15 +47870,15 @@
     "year": 2007,
     "released": "2007-03-09",
     "setInfo": "Bandai JoJo's Bizarre Adventure Adventure Battle Card, series 1 J-001 ‘Jonathan Joestar’ (Japan, 9 March 2007)",
-    "image": "",
+    "image": "jonathan-joestar-2007-adventure-battle-card-j-001.jpg",
     "categories": [
       "rookies"
     ]
   },
   {
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "rawPriceUsd": "$130–$195",
+    "priceBasis": "asking",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "note": "Weekly Shonen Jump offered a mail-in JoJo card set around 1995 and prize telephone cards during Part 3's run (1989 to 1992). Neither is yet confirmed to picture Jotaro or dated firmly.",
@@ -47889,7 +47889,7 @@
     "year": 2007,
     "released": "2007-03-09",
     "setInfo": "Bandai JoJo's Bizarre Adventure Adventure Battle Card, series 1 J-005 ‘Jotaro Kujo’ (Japan, 9 March 2007)",
-    "image": "",
+    "image": "jotaro-kujo-2007-adventure-battle-card-j-005.jpg",
     "categories": [
       "rookies"
     ]
@@ -47911,6 +47911,120 @@
     "image": "",
     "categories": [
       "rookies"
+    ]
+  },
+  {
+    "rawPriceUsd": "$3",
+    "priceBasis": "asking",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "A set of four AT&T prepaid phone cards of the film came out in 1998, but whether they show Mulan herself is not confirmed. No card set was made of the film when it came out.",
+    "noteKind": "open",
+    "id": "mulan-2003-upper-deck-disney-treasures-52",
+    "franchise": "Mulan",
+    "character": "Mulan",
+    "year": 2003,
+    "setInfo": "Upper Deck Disney Treasures Series 1 #52 ‘Mulan’, Heroes (USA, 2003)",
+    "image": "mulan-2003-upper-deck-disney-treasures-52.jpg",
+    "categories": [
+      "rookies"
+    ]
+  },
+  {
+    "rawPriceUsd": "$1.40–$3",
+    "priceBasis": "asking",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "Rich's coffee in Denmark and Norway packed Tornerose (Sleeping Beauty) picture cards around 1960, and European sets of the 1960s may show her too; neither has been pinned to a card yet.",
+    "noteKind": "open",
+    "id": "aurora-2003-upper-deck-disney-treasures-61",
+    "franchise": "Sleeping Beauty",
+    "character": "Princess Aurora",
+    "year": 2003,
+    "setInfo": "Upper Deck Disney Treasures Series 1 #61 ‘Princess Aurora/Briar Rose’, Heroes (USA, 2003)",
+    "image": "aurora-2003-upper-deck-disney-treasures-61.jpg",
+    "categories": [
+      "rookies"
+    ]
+  },
+  {
+    "rawPriceUsd": "$15",
+    "priceBasis": "asking",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "A 100-yen deck of playing cards whose back shows the Gundam above Amuro Ray. The faces are plain pips. The date comes from the early logo and printing; the anime began in April 1979. Yamakatsu dagashi-shop Gundam cards of 1979 to 1981 may be earlier standard cards.",
+    "noteKind": "open",
+    "id": "rx-78-2-gundam-1979-trump-cards",
+    "franchise": "Mobile Suit Gundam",
+    "character": "RX-78-2 Gundam",
+    "year": 1979,
+    "setInfo": "Mobile Suit Gundam children’s playing cards, card back, unnumbered (Japan, c.1979)",
+    "image": "gundam-1979-trump-cards-back.jpg",
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "ordinaryInstead": "rx-78-2-gundam-1999-gundam-war-u-1"
+  },
+  {
+    "rawPriceUsd": "$40",
+    "priceBasis": "asking",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "The first card of the Gundam in Bandai's Gundam War card game. The photo shows the not-for-sale printing of U-1.",
+    "noteKind": "info",
+    "id": "rx-78-2-gundam-1999-gundam-war-u-1",
+    "franchise": "Mobile Suit Gundam",
+    "character": "RX-78-2 Gundam",
+    "year": 1999,
+    "released": "1999-02",
+    "setInfo": "Bandai Gundam War first set U-1 ‘Gundam’ (Japan, February 1999)",
+    "image": "rx-78-2-gundam-1999-gundam-war-u-1.jpg",
+    "categories": [
+      "ordinary-only"
+    ]
+  },
+  {
+    "rawPriceUsd": "$15",
+    "priceBasis": "asking",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "Amuro is on the back of every card in this 100-yen playing-card deck, beneath the Gundam. The date comes from the early logo and printing. Yamakatsu dagashi-shop Gundam cards of 1979 to 1981 may be earlier standard cards.",
+    "noteKind": "open",
+    "id": "amuro-ray-1979-trump-cards",
+    "franchise": "Mobile Suit Gundam",
+    "character": "Amuro Ray",
+    "year": 1979,
+    "setInfo": "Mobile Suit Gundam children’s playing cards, card back, unnumbered (Japan, c.1979)",
+    "image": "gundam-1979-trump-cards-back.jpg",
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "ordinaryInstead": "amuro-ray-1999-gundam-war-ch-1"
+  },
+  {
+    "rawPriceUsd": "$4.50",
+    "priceBasis": "asking",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "note": "Character card 1 in the first set of Bandai's Gundam War.",
+    "noteKind": "info",
+    "id": "amuro-ray-1999-gundam-war-ch-1",
+    "franchise": "Mobile Suit Gundam",
+    "character": "Amuro Ray",
+    "year": 1999,
+    "released": "1999-02",
+    "setInfo": "Bandai Gundam War first set CH-1 ‘Amuro Ray’, rare (Japan, February 1999)",
+    "image": "amuro-ray-1999-gundam-war-ch-1.jpg",
+    "categories": [
+      "ordinary-only"
     ]
   }
 ]

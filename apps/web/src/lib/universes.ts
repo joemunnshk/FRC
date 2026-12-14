@@ -78,6 +78,7 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'One Piece Card Game': 'One Piece',
 
   'Harry Potter TCG': 'Harry Potter',
+  'Gundam Card Game': 'Mobile Suit Gundam',
   'Transformers TCG': 'Transformers',
   'VS System': 'Marvel',
   'OverPower': 'Marvel',
