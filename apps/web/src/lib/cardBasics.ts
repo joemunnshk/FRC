@@ -332,32 +332,137 @@ function cardNumberForOrder(setInfo: string): number {
 }
 
 /**
- * A search string for the card, shaped the way sellers title their listings:
- * year, set, card number. The set's long explanatory tail is dropped, because
- * "— card number unestablished" matches nothing on any marketplace.
+ * The character's name as sellers type it.
+ *
+ * "Zuko", not "Prince Zuko". A title comes off only when a name of at least
+ * two letters is left, so "Professor X" stays whole. A list of people
+ * ("Leonardo, Michelangelo, Donatello & Raphael", "Charlie Brown & Snoopy")
+ * is searched as the franchise: a listing rarely types every name. One comma
+ * is a name and an epithet ("Gran Gure, Space Guardian"), and the epithet goes.
  */
-/**
- * The character's name as sellers write it: "Zuko", not "Prince Zuko". A
- * title comes off only when a name is left after it.
- */
-export function shopName(name: string): string {
-  return name.replace(/^(?:Prince|Princess|Uncle|Lord|Emperor|Director|Professor|Prof\.)\s+(?=\S)/, '')
+const NAME_TITLE =
+  /^(?:Prince|Princess|Uncle|Lord|Emperor|Director|Professor|Prof\.?|Dr\.?|Mr\.?|Mrs\.?)\s+/i
+const NAME_STOP = /^(?:the|of|and|a|an|da|de|du|del|van|von|my)$/i
+
+function hasNonAscii(s: string): boolean {
+  for (let i = 0; i < s.length; i++) if (s.charCodeAt(i) > 127) return true
+  return false
+}
+
+function foldSearch(s: string): string {
+  return s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/æ/gi, 'ae')
+    .replace(/œ/gi, 'oe')
+    .replace(/ø/gi, 'o')
+}
+
+/** Words a seller might type. A hyphenated name splits ("Spider-Man", "Yu-Gi-Oh").
+    A one-letter compound stays whole ("X-Men"). A possessive "Disney's" becomes "Disney". */
+function plainWords(s: string, stop: RegExp): string[] {
+  const folded = foldSearch(s)
+    .replace(/\b(?:[A-Za-z]\.){2,}/g, (m) => m.replace(/\./g, ''))
+    .replace(/['’ʼ]s\b/gi, '')
+    .replace(/['’ʼ]/g, '')
+  const rough = folded.split(/[^\p{L}\p{N}-]+/u).filter(Boolean)
+  const out: string[] = []
+  for (const token of rough) {
+    if (hasNonAscii(token)) continue
+    const parts = token.split('-').filter(Boolean)
+    const bits =
+      parts.length > 1 && parts.every((p) => p.length > 1) && !/\d/.test(token)
+        ? parts
+        : [token]
+    for (const bit of bits) {
+      if (!bit || stop.test(bit) || hasNonAscii(bit)) continue
+      out.push(bit)
+    }
+  }
+  return out
+}
+
+export function shopName(name: string, franchise = ''): string {
+  const raw = name.replace(/\s*\(.*?\)/g, '').trim()
+  const commas = raw.match(/,/g)?.length ?? 0
+  const group = raw.includes('&') || commas >= 2
+  let base = (group && franchise ? franchise : raw.split('&')[0].split(',')[0]).trim()
+  const titled = base.match(NAME_TITLE)
+  if (titled) {
+    const rest = base.slice(titled[0].length).trim()
+    const first = rest.split(/\s+/)[0]?.replace(/[^A-Za-z]/g, '') ?? ''
+    if (first.length >= 2) base = rest
+  }
+  return plainWords(base, NAME_STOP).join(' ')
+}
+
+/* Words that describe the object to a reader and that sellers leave out of
+   a title: company forms, "series 1", "trading card", a second manufacturer. */
+const SET_STOP =
+  /^(?:ltd|inc|corp|co|company|confectionery|by|the|of|and|a|an|for|to|in|with|from|or|my|sticker|stickers|card|cards|trading|jumbo|promotional|promo|album|trade|hologram|holograms|series|part|vol|volume|edition|first|base|set|pack|booster|sheet|sheets|official|entertainment|game|games|playing|collector|collectors|exclusive|tin|portfolio|deluxe|preview|customizable|collectible|generation|wafer|wafers|seal|seals|rub|off|action|tcg|ccg|ocg|vs|ver|no|number|ii|iii|iv|vi|vii|viii|ix)$/i
+const PARTNER_SECOND = /^(?:brothers|sons)$/i
+
+function setSearchWords(s: string): string[] {
+  const stripped = s
+    .replace(/\s*\/\s*\S+(?:\s+(?:Games|Soft|Bros\.?|Bradley|plc|Oats))?(?=\s|$)/gi, ' ')
+    .replace(/\bWizards of the Coast\b/gi, ' ')
+    .replace(/\bcards?\s+\d+\s*[-–—]\s*\d+\b/gi, ' ')
+  const words = plainWords(stripped, SET_STOP).filter((w) => {
+    if (w.length === 1) return false
+    // "W.D." and "H.O." collapse to WD and HO, which are not words sellers type.
+    // "G.I." collapses to GI and stays: it is the name of the line.
+    if (/^(?:WD|HO)$/i.test(w)) return false
+    if (/^\d+(?:st|nd|rd|th)?$/i.test(w)) return false
+    // Card codes and collector numbers (AA-000, AME003, 047/054). Sellers
+    // write them in too many shapes for one spelling to be safe.
+    if (/\d/.test(w)) return false
+    if (/^(?:19|20)\d\d$/.test(w)) return false
+    return true
+  })
+  const kept: string[] = []
+  for (let i = 0; i < words.length; i++) {
+    const next = words[i + 1]
+    if (next && PARTNER_SECOND.test(next) && kept.length > 0) continue
+    if (PARTNER_SECOND.test(words[i])) continue
+    // "deck" is a format word, except in the maker "Upper Deck".
+    if (/^decks?$/i.test(words[i]) && !/^upper$/i.test(kept[kept.length - 1] ?? '')) continue
+    kept.push(words[i])
+  }
+  const out: string[] = []
+  const seen = new Set<string>()
+  for (const w of kept) {
+    const k = w.toLowerCase()
+    if (seen.has(k)) continue
+    seen.add(k)
+    out.push(w)
+  }
+  return out
+}
+
+/** A short printed number on a pre-1993 card. Fractions, product codes and
+    run ranges are not it: sellers do not copy those into a title. */
+function vintageCardNumber(setInfo: string): string | null {
+  if (/cards\s+\d+\s*[-–—]\s*\d+/i.test(setInfo)) return null
+  const head = setInfo.split(/shown:/i)[0]
+  const m = head.match(/#\s*0*(\d{1,3})\b|\bNo\.\s*0*(\d{1,3})\b/i)
+  return m ? `#${m[1] || m[2]}` : null
 }
 
 export function buyQuery(card: Card): string {
-  /* The set line is written for readers: dates, countries, print runs,
-     notes like "red and green versions". eBay returns only listings that
-     contain every word searched, and sellers write none of that, so the old
-     search (the whole line) often found nothing at all: in a sample of 20 on
-     12 Dec 2026 it found 0 to 10 listings where this finds 30 to 160. What
-     sellers do write is the set, the card number and the character. */
+  /* eBay lists a hit only when the title contains every word. The set line
+     is written for readers (dates, countries, print runs, a second maker,
+     "cards 12-22"), and sellers type the maker, the game and the character.
+     A sample of the old full line on 12 Dec 2026 found 0 to 10 listings.
+     "Upper Deck Avatar Zuko" found 13 where the full 2006 line found 0.
+     Anything past those few words is left out, including a printed fraction
+     such as 047/054, which sellers write with or without the zeroes, or not
+     at all. An older card keeps its year and a 1 to 3 digit number, which
+     is how those listings are titled. */
   let s = card.setInfo.split(/shown:/i)[0]
-  // The card number is often after the dash ("— #21 クリリン"), which the
-  // cut below drops, so it is found first and put back if it went.
-  const printed = s.match(/#\s*[\w/-]+|\bNo\.\s*\d+|\b\d{1,3}\/[\w-]+/)?.[0].replace(/^No\.\s*/, '#').replace(/\s+/g, '')
-  s = s.split(/\s+[—–]\s+|\s+-\s+/)[0].split(';')[0]
-  // Brackets carry country, date and print run.
+  // Brackets first. A semicolon inside one, as in "(USA, 1935; also issued in Canada)",
+  // would otherwise cut the set name in half and leave the bracket unclosed.
   s = s.replace(/\([^()]*\)/g, '').replace(/\([^()]*\)/g, '')
+  s = s.split(/\s+[—–]\s+|\s+-\s+/)[0].split(';')[0]
   // A card's own title after its number ("#1 'The Epic Begins'") is noise;
   // a quoted set name is not, so only its quote marks go.
   s = s.replace(/((?:#|No\.)\s*[\w/-]+)\s*[‘’'"“”].*?[’'"”](?!\w)/g, '$1')
@@ -389,52 +494,40 @@ export function buyQuery(card: Card): string {
   s = s.replace(/sticker sheet/i, 'sticker')
   s = s.replace(/[():「」『』]/g, ' ').replace(/(^|\s)#(?=\s|$)/g, ' ')
   s = s.replace(/\s+/g, ' ').replace(/^[\s,.]+|[\s,.]+$/g, '')
-  const bareNum = (t: string) => t.toLowerCase().replace(/(^|[^\d])0+(?=\d)/g, '$1')
-  if (printed && !bareNum(s).includes(bareNum(printed.replace(/^#/, '')))) s = `${s} ${printed}`
-  // A Japanese Pokémon card with a number: the name and number find it;
-  // English set names are spelled too many ways to search on.
-  const number = s.match(/\b\d{2,3}\/[\w-]+/)
-  if (pokemonGame && number) return `Pokemon Japanese ${name} ${number[0]}`
-  // The character's name goes on the end, whole; the set is what gets cut
-  // to keep the search short.
-  const at = s.toLowerCase().indexOf(name.toLowerCase())
-  if (at >= 0) s = `${s.slice(0, at)} ${s.slice(at + name.length)}`
-  // Modern cards (1993 on, the TCG era) are listed loosely: sellers write
-  // "Upper Deck Avatar Zuko AME171", rarely the year, "TCG" or a "#". eBay
-  // needs every word to match, so each extra word risks finding nothing; the
-  // full search for Zuko's 2006 card found 0 listings on 12 Dec 2026, and
-  // "Upper Deck Avatar Zuko" found 13. Older cards are listed by year and
-  // number almost without exception, so they keep both.
-  const modern = card.year >= 1993 && !/Pokemon/.test(s) && !/Pok[eé]mon/i.test(`${card.franchise} ${card.setInfo}`)
-  if (modern) {
-    s = s
-      .replace(/\b(?:Trading|Collectible|Customizable)?\s*Card Game\b|\bTrading Cards?\b|\b(?:TCG|CCG|OCG)\b/gi, ' ')
-      .replace(/\b(?:Entertainment|Co\.|Inc\.?|Ltd\.?)(?=\s|$)/g, ' ')
-      .replace(/(?:^|\s)(?:#\S+|\d{1,3}\/[\w-]+)(?=\s|$)/g, ' ')
-      // The five words go to the game and the set, not to the maker's long
-      // name: "Riot Games / UVS Games" left no room for "Riftbound".
-      .replace(/\bWizards of the Coast\b/g, ' ')
-      .replace(/\s\/\s\S+(?:\s(?:Games|Soft))?/g, ' ')
-      .replace(/\b(?:19|20)\d\d\b|\b(?:Games|Official)\b/g, ' ')
-      .replace(/(?:^|\s)(?:the|of|and|a|&|\/)(?=\s|$)/gi, ' ')
+  const who = shopName(name, card.franchise)
+  // The Japanese game's English set name is spelt too many ways. The name
+  // finds the card. The fraction does not, because 047/054 and 47/54 are not
+  // the same word to eBay.
+  if (pokemonGame) return `Pokemon Japanese ${who}`.replace(/\s+/g, ' ').trim()
+
+  const nameWords = new Set(who.toLowerCase().split(/\s+/).filter(Boolean))
+  const words = setSearchWords(s).filter((w) => !nameWords.has(w.toLowerCase()))
+  const pokemonWord = words.find((w) => /^pokemon$/i.test(w))
+  let picked = words.slice(0, 3)
+  if (pokemonWord && !picked.some((w) => /^pokemon$/i.test(w))) {
+    picked = [...picked.filter((w) => !/^pokemon$/i.test(w)).slice(0, 2), 'Pokemon']
   }
-  const year = !modern && !/Pokemon/.test(s) && !s.includes(String(card.year)) ? `${card.year} ` : ''
-  const words = s.split(/\s+/).filter((w, i, all) => w && w !== all[i - 1])
-  // Seven words of set (five for modern cards), but never at the cost of the
-  // card number on an older card.
-  const kept = words.slice(0, modern ? 5 : 7)
-  const num = modern ? undefined : words.slice(7).find((w) => /^#|^\d{1,3}\/[\w-]+$/.test(w))
-  while (kept.length && /^(?:the|of|and|a|to|in|for|\/|&)$/i.test(kept[kept.length - 1])) kept.pop()
-  if (num) kept.push(num)
-  // A set line that is only the maker ("Riot Games / UVS Games — Riftbound")
-  // leaves one word; the franchise goes back in so eBay knows the game.
-  if (modern && kept.length < 2) {
-    const have = new Set(kept.map((w) => w.toLowerCase()))
-    for (const w of card.franchise.replace(/[:,]/g, ' ').split(/\s+/))
-      if (w && !/^(?:the|of|and|a|&)$/i.test(w) && !have.has(w.toLowerCase())) kept.push(w)
+  const franchiseWords = plainWords(card.franchise.replace(/\bG\.I\./gi, 'GI'), NAME_STOP)
+  const mentionsFranchise = franchiseWords.some(
+    (w) => picked.some((p) => p.toLowerCase() === w.toLowerCase()) || nameWords.has(w.toLowerCase()),
+  )
+  if (picked.length === 0 && !mentionsFranchise && franchiseWords.length) {
+    // Nothing of the set survived (a maker's legal name, or a title only in
+    // another language). The franchise is still a fact on the card.
+    picked = franchiseWords.slice(0, 2)
   }
-  const set = kept.join(' ')
-  return `${year}${set} ${shopName(name)}`.replace(/\s+/g, ' ').trim()
+
+  const pokemon = /Pok[eé]mon/i.test(`${card.franchise} ${card.setInfo}`)
+  const vintage = card.year < 1993 && !pokemon
+  const bits: string[] = []
+  if (vintage) bits.push(String(card.year))
+  bits.push(...picked)
+  if (vintage) {
+    const num = vintageCardNumber(card.setInfo)
+    if (num) bits.push(num)
+  }
+  if (who) bits.push(who)
+  return bits.join(' ').replace(/\s+/g, ' ').trim()
 }
 
 const MONTH_DATE =
