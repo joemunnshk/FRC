@@ -55,10 +55,6 @@ Super card games.
   vegalleries.com mar23137a.jpg) and Rich's coffee cards (1951) are oddball
   candidates; no standard stand-in pinned (Lampo 1953 figurine, number
   unknown).
-- Merida: Panini Brave sticker #2 (2012, photo at ebay.com/itm/389703877501);
-  needs a first non-sticker card.
-- Moana: Upper Deck 2016 set numbers P1 to P20; P1 not identified (TCDB set
-  156221 has the checklist).
 - Pegasus Seiya: Carddass PART1 (June 1988) unnumbered prism, photo at
   auctions.yahoo.co.jp/jp/auction/l1130468161; needs a standard stand-in.
 - Denji, Anya Forger: Bandai metal cards, numbers unknown.
@@ -76,12 +72,13 @@ Super card games.
 - **Arale:** Amada or Yamakatsu menko from about 1981, undated; a Bandai
   family card game 'Penguin Village Daisoudou' of unknown date. She is also on
   1989 Dragon Ball Carddass. No standard card found.
-- **Tiana:** a French Auchan supermarket series (2010) may include her; Topps
-  Europe Disney Princess TCG (2013) is the first standard lead.
-- **Rapunzel:** Panini Italian sticker album (2010), number unknown; Topps
-  Europe Disney Princess TCG (2013) as standard lead.
-- **Pocahontas:** several SkyBox promo sets came out before the June 1995
-  film; which was first, and which base card first pictures her, is open.
+
+**Indexed 15 Dec:** Moana (Upper Deck Moana Tattoo P01, 2016), Pocahontas
+(SkyBox Central Park premiere promo #2, 10 June 1995), Tiana (Auchan #28,
+2010, oddball) and Rapunzel (Auchan #19, 2010, oddball). Tiana and Rapunzel
+still need standard stand-ins (Topps Europe Disney Princess TCG 2013 is the
+lead; numbers not found). Merida's Topps card now has a photo (#49 shown).
+Moana, Pocahontas and Merida's sticker are no longer open above.
 
 ## Indexed since this file was written
 

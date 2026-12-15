@@ -6405,7 +6405,7 @@
     "franchise": "Finding Nemo",
     "character": "Nemo",
     "year": 2003,
-    "setInfo": "2003 Artbox Finding Nemo FilmCardz #02",
+    "setInfo": "Artbox Finding Nemo FilmCardz #02 ‘Nemo’ (USA, 2003, 72 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "nemo.jpg",
@@ -6415,7 +6415,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "Card #01 is ‘Father Marlin’. If Nemo also appears on that card, it would be his first.",
+    "noteKind": "open"
   },
   {
     "id": "halo-2007-masterchief",
@@ -48117,11 +48118,11 @@
     "franchise": "Brave",
     "character": "Merida",
     "year": 2013,
-    "setInfo": "Topps Disney Princess Trading Card Game #47 ‘Merida’ (UK and Spain, 2013)",
+    "setInfo": "Topps Disney Princess Trading Card Game #47 ‘Merida’ (UK and Spain, 2013); shown: #49, a later card of her in the same set",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "merida-2013-topps-disney-princess-47.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
