@@ -6409,6 +6409,26 @@
     "franchise": "Finding Nemo",
     "character": "Nemo",
     "year": 2003,
+    "setInfo": "Artbox Finding Nemo FilmCardz #01 ‘Father Marlin’ (USA, 2003, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The main picture shows his father Marlin. A small Nemo is printed in the bottom border beside the Finding Nemo logo, so this is a cameo. A small picture counts here. His first card as the subject is #02 ‘Nemo’.",
+    "cameo": true,
+    "starringInstead": "findingnemo-2003-nemo-02",
+    "noteKind": "info"
+  },
+  {
+    "id": "findingnemo-2003-nemo-02",
+    "franchise": "Finding Nemo",
+    "character": "Nemo",
+    "year": 2003,
     "setInfo": "Artbox Finding Nemo FilmCardz #02 ‘Nemo’ (USA, 2003, 72 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
@@ -6417,10 +6437,10 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "starring-only"
     ],
-    "note": "Card #01 is ‘Father Marlin’. If Nemo also appears on that card, it would be his first.",
-    "noteKind": "open"
+    "note": "Shown when cameos are hidden: Nemo alone above the coral.",
+    "noteKind": "info"
   },
   {
     "id": "halo-2007-masterchief",
