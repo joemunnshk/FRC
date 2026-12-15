@@ -8037,37 +8037,47 @@ body {
    It is a glass strip: 46% of the page colour, blurred, so the cards
    behind it stay vaguely visible (Joe, 15 Dec).
 
-   The glass is anchored at the layout viewport's bottom edge. On iPhone
-   Safari the address bar covers that edge, and --chrome-bottom is the
-   covered strip, measured from the visual viewport. It stays 0 until that
-   measurement runs. The glass keeps painting through the strip, so cards
-   there stay vaguely visible too, including behind the address bar.
+   On iOS 26 the URL pill floats outside the layout viewport. bottom: 0 is
+   the viewport edge, about 12px above that pill, and the old visual-viewport
+   measure stays 0, so the glass used to stop there and the cards under the
+   pill stayed sharp. --chrome-outside is the height of that strip, from the
+   viewport edge to the screen bottom. The bar's box drops by that amount.
+   --url-lip is the gap from the viewport edge down to the top of the pill,
+   measured on Joe's 15 Dec screenshot. The search row's bottom edge meets
+   the pill. The same glass fills from that edge to the screen bottom, around
+   the pill and behind it.
 
-   The search row stays above the strip. It sits 6px lower than it did when
-   the whole bar was lifted by --chrome-bottom, and 2px remains between the
-   row and the measured edge so the address bar does not cover it. When the
-   chrome already covers the home indicator, that inset is not added again. */
+   --chrome-bottom is chrome that covers the layout viewport, such as the
+   keyboard. The row sits on top of that instead. When neither is set, 8px
+   of glass remains under the row. A home-indicator inset is added only when
+   the browser chrome does not already cover it. */
 @media (max-width: 640px) {
   :root {
-    --chrome-tighten: 6px;
+    --url-lip: 12px;
     --bottom-search-gap: calc(
-      8px + max(0px, var(--chrome-bottom, 0px) - var(--chrome-tighten)) +
-        max(0px, env(safe-area-inset-bottom, 0px) - var(--chrome-bottom, 0px))
+      max(
+          8px,
+          var(--chrome-bottom, 0px) + max(0px, var(--chrome-outside, 0px) - var(--url-lip))
+        ) +
+        max(
+          0px,
+          env(safe-area-inset-bottom, 0px) - var(--chrome-bottom, 0px) - var(--chrome-outside, 0px)
+        )
     );
   }
 
   .bottombar {
     left: 0;
     right: 0;
-    bottom: 0;
+    bottom: calc(-1 * var(--chrome-outside, 0px));
     padding: 8px 10px var(--bottom-search-gap);
     border-top: 1px solid rgba(255, 255, 255, 0.16);
     background: color-mix(in srgb, var(--bg-page) 46%, transparent);
     -webkit-backdrop-filter: saturate(1.3) blur(16px);
     backdrop-filter: saturate(1.3) blur(16px);
     box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.2);
-    /* The glass reaches the screen bottom. Taps on that strip pass
-       through to the cards. The search row still accepts taps. */
+    /* Taps on the glass pass through to the cards. The search row still
+       accepts taps. */
     pointer-events: none;
   }
 
@@ -8081,11 +8091,11 @@ body {
   }
 
   body {
-    padding-bottom: calc(58px + var(--bottom-search-gap));
+    padding-bottom: calc(58px + var(--bottom-search-gap) - var(--chrome-outside, 0px));
   }
 
   .to-top {
-    bottom: calc(66px + var(--bottom-search-gap)) !important;
+    bottom: calc(66px + var(--bottom-search-gap) - var(--chrome-outside, 0px)) !important;
   }
 }
 
@@ -8980,10 +8990,12 @@ body {
   font-size: 0.85rem;
 }
 
+/* Column titles are white (Joe, 15 Dec). The links under them stay
+   the softer grey. */
 .site-foot .foot-col h2 {
   margin-bottom: 0.4rem;
   font-size: 0.7rem;
-  color: var(--ink-soft);
+  color: var(--ink);
 }
 
 .site-foot .foot-home {
@@ -10148,14 +10160,28 @@ html, body { overscroll-behavior-y: none; }
 }
 
 /* Down to footer. It used to be a pill in the switch row, and it was
-   read as another sort. It now sits in the gallery panel, in the same
-   column as the last card of the first row. On a wide window that card
-   is Popeye, so the control is just above him and below the No picture
-   switch. The bubble matches Back to top: one line, arrow then the
+   read as another sort. It now sits in the column of the first row's
+   last card, centred on the gallery panel's top edge: half the bubble
+   is above that line and half is below it, so the panel does not keep
+   a band of its own for the control. On a wide window that card is
+   Popeye. The bubble matches Back to top: one line, arrow then the
    words, the same type and the same padding. The arrow points down.
-   On a phone the words stay, so it does not collapse to a circle. */
+   On a phone the words stay, so it does not collapse to a circle.
+   The gap above the panel is the top half of the bubble plus a few
+   pixels, so the bubble is not sliced by whatever sits above it.
+   On a wide window the pinned filter bar also gains 0.9rem of padding,
+   so its bottom edge moves down. The wider gap there leaves the whole
+   bubble clear once the bar has pinned. */
 .card-grid { position: relative; }
-.card-grid:has(.to-foot) { padding-top: 4.6rem; }
+.card-grid:has(.to-foot) {
+  margin-top: calc(1.375rem + 4px);
+  padding-top: calc(1.375rem + 0.85rem);
+}
+@media (min-width: 641px) {
+  .card-grid:has(.to-foot) {
+    margin-top: calc(1.375rem + 0.9rem + 6px);
+  }
+}
 .card-grid.is-empty {
   border: 0;
   background: transparent;
@@ -10166,7 +10192,9 @@ html, body { overscroll-behavior-y: none; }
 .to-foot-slot {
   position: absolute;
   z-index: 2;
-  top: 0.7rem;
+  /* The panel's top border is 1px. -0.5px puts the bubble's middle on that stroke. */
+  top: -0.5px;
+  transform: translateY(-50%);
   left: 16px;
   right: 16px;
   display: grid;
@@ -10201,10 +10229,6 @@ html, body { overscroll-behavior-y: none; }
 .to-foot .to-top-arrow { width: 1.15rem; height: 1.15rem; flex: none; }
 .to-foot:hover { border-color: var(--ink-soft); }
 .to-foot:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-@media (min-width: 641px) {
-  .card-grid:has(.to-foot) { padding-top: 6.3rem; }
-  .to-foot-slot { top: 2.4rem; }
-}
 @media (max-width: 640px) {
   .to-foot-slot {
     left: 10px;
@@ -10386,9 +10410,10 @@ html, body { overscroll-behavior-y: none; }
 /* ---------------------------------------------------------------------------
    White below the year (Joe, 15 Dec 2026). The ramp stays where it is the
    site's mark: the header bar, Random FRC, the hero year and the site
-   rules. The letters FRC in "Definition of an FRC" keep the text ramp too.
-   Every other control and badge below the year takes a plain white ring
-   and white icons, so the card photographs carry the colour. */
+   rules. The home shortcut "Definition of an FRC" is plain white in full,
+   the letters FRC included (Joe, 15 Dec 2026). Every other control and
+   badge below the year takes a plain white ring and white icons, so the
+   card photographs carry the colour. */
 :root { --quiet-ring: #ffffff; }
 
 .hero-link::after,
@@ -10432,8 +10457,8 @@ html, body { overscroll-behavior-y: none; }
    The franchise, the note labels and the links on a card page, and the
    method page's section headings and links, drop the ramp and take the
    same plain white as the controls below the hero year. The ramp stays on
-   the header bar, Random FRC, the hero year, the letters FRC in the
-   definition shortcut, and the site rules.
+   the header bar, Random FRC, the hero year and the site rules. The
+   definition shortcut is plain white too, letters included.
    --------------------------------------------------------------------------- */
 .detail-page .field-value,
 .detail-page .fact-list,
@@ -10609,23 +10634,6 @@ html, body { overscroll-behavior-y: none; }
 @media (min-width: 1024px) and (max-width: 1089px) {
   .toolbar .ticks .tick-row .tick-info {
     display: none;
-  }
-}
-
-/* The letters FRC in the home page's "Definition of an FRC" control take
-   the text ramp (Joe, 15 Dec 2026). The rest of that label stays white.
-   --ramp-ink is the ramp drawn through Random FRC and the hero year, and
-   it covers these three letters, so F is blue and C is red. */
-@supports ((-webkit-background-clip: text) or (background-clip: text)) {
-  .hero-link-frc {
-    background-image: var(--ramp-ink);
-    background-repeat: no-repeat;
-    background-size: 100% 100%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
   }
 }
 
