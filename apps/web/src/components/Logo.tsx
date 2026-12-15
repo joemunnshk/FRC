@@ -48,13 +48,16 @@ export function Logo({ className, plural = false }: LogoProps) {
         FRC
       </text>
 
-      <text className="frc-logo-arc">
+      {/* Centring on a curve counts the tracking after the last letter, so
+          each arc sat about 3 units left of the eye. dx puts it back,
+          measured from a render (Joe, 15 Dec 2026). */}
+      <text className="frc-logo-arc" dx="3.1">
         <textPath href="#frc-arc-top" startOffset="50%" textAnchor="middle">
           FICTIONAL
         </textPath>
       </text>
 
-      <text className="frc-logo-arc">
+      <text className="frc-logo-arc" dx="3.4">
         <textPath href={`#${bottomId}`} startOffset="50%" textAnchor="middle">
           {plural ? 'ROOKIE CARDS' : 'ROOKIE CARD'}
         </textPath>
