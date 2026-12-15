@@ -35943,7 +35943,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Jack is on #1 through the title logo, which is his face; his first photographed scene card comes a few numbers later. The S1 promo does not show him.",
+    "note": "Jack is on #1 through the title logo, which is his face; his first photographed scene card comes a few numbers later. The S1 promo does not show him. Card #8 is titled after him and Zero, but its picture is Zero's doghouse, so it is not a card of him either.",
     "extraImages": [
       {
         "file": "jack-skellington-1993-skybox-1-back.jpg",
@@ -35951,8 +35951,7 @@
       }
     ],
     "cameo": true,
-    "noteKind": "info",
-    "starringInstead": "jack-skellington-1993-skybox-8"
+    "noteKind": "info"
   },
   {
     "id": "thanos-1987-comic-images-colossal-conflicts-79",
@@ -36685,9 +36684,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "This is a promo giveaway, so it is an oddball. The standard stand-in is not yet settled: the first pack-issued Chucky cards are thought to be 2018 Fright-Rags, but the lowest Chucky number in that set is not known, and multi-film horror sets from 1991 to 2018 may hold an earlier card.",
+    "note": "This is a promo giveaway, so it is an oddball. The standard stand-in is #2 in Fright-Rags' 2018 set, the first pack-sold Chucky cards; multi-film horror sets from 1991 to 2018 may hold an earlier card.",
     "oddball": true,
-    "noteKind": "open"
+    "noteKind": "open",
+    "ordinaryInstead": "chucky-2018-fright-rags-2"
   },
   {
     "id": "rick-sanchez-2016-total-rickall-morty",
@@ -44806,11 +44806,11 @@
     "franchise": "Final Fantasy",
     "character": "Zidane Tribal",
     "year": 2001,
-    "setInfo": "Square Final Fantasy Art Museum Third Edition #370 'Zidane Tribal', Yoshitaka Amano art (Japan, 2001)",
+    "setInfo": "Square Final Fantasy Art Museum Third Edition #370 'Zidane Tribal', Yoshitaka Amano art (Japan, 2001); shown: the same artwork, from a copy sold as a first edition",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "zidane-tribal-2001-square-final-370.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -48214,8 +48214,8 @@
     "setInfo": "SkyBox Disney's Pocahontas Central Park Premier promo set #2 ‘Pocahontas’ (USA, 10 June 1995, 10 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "pocahontas-1995-skybox-central-park-2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -48306,8 +48306,8 @@
     "setInfo": "Topps Pokémon TV Animation Edition Series 3 #HV17 ‘Officer Jenny’ (USA, late 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "officer-jenny-2000-topps-hv17.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -48504,8 +48504,8 @@
     "setInfo": "Inkworks Family Guy Season One #2 ‘Peter Griffin’ (USA, April 2005)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "peter-griffin-2005-inkworks-2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -48540,8 +48540,8 @@
     "setInfo": "Topps Now Star Wars: The Mandalorian, Season 1 // Chapter 3, #12 ‘The Child Looks On’ (USA, 2019, print run 1,315)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "grogu-2019-topps-now-12.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -48630,8 +48630,8 @@
     "setInfo": "Samlarsaker The Muppet Show #22 ‘Animal’ (Sweden, 1978)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "animal-1978-hai-22.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -48659,24 +48659,6 @@
     "noteKind": "info"
   },
   {
-    "id": "jack-skellington-1993-skybox-8",
-    "franchise": "The Nightmare Before Christmas",
-    "character": "Jack Skellington",
-    "year": 1993,
-    "setInfo": "SkyBox The Nightmare Before Christmas #8 ‘Jack and his faithful ghost dog, Zero’ (USA, 1993)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "starring-only"
-    ],
-    "note": "The first card to name him. #6 ‘Great Halloween, everybody.’ is his line and may show him with the Mayor, which would make it earlier.",
-    "noteKind": "info"
-  },
-  {
     "id": "the-doctor-1964-cadet-17",
     "franchise": "Doctor Who",
     "character": "The Doctor",
@@ -48693,5 +48675,23 @@
     ],
     "note": "The Doctor rescues a Voord from an alligator. Card No. 3 may also show him leading the scene, which would make it earlier.",
     "noteKind": "info"
+  },
+  {
+    "id": "chucky-2018-fright-rags-2",
+    "franchise": "Child's Play",
+    "character": "Chucky",
+    "year": 2018,
+    "setInfo": "Fright-Rags Chucky (Child's Play) trading cards #2 ‘A Real Good Guy’ (USA, 2018, 78 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sold in 10-card packs, 24 packs a box. Card #1 is the Child's Play 2 title card; if it pictures Chucky, it would come first.",
+    "noteKind": "open"
   }
 ]

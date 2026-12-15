@@ -72,6 +72,23 @@ Super card games.
 - **Arale:** Amada or Yamakatsu menko from about 1981, undated; a Bandai
   family card game 'Penguin Village Daisoudou' of unknown date. She is also on
   1989 Dragon Ball Carddass. No standard card found.
+  15 Dec lead: Weekly Shōnen Jump bound-in 「Dr.スランプ ほよよカードスペシャル」
+  colour cards, autumn 1980 (No.7 in Jump 1980 No.46, No.8 in No.47, so No.1
+  about No.40 to 42). No.1 is Senbei with Arale small; No.2 is Arale alone.
+  Each is a card-stock leaf about 18 to 20 cm square, so whether it counts as a
+  card is a ruling for Joe. Photo of Nos. 2 onward: Yahoo Auctions
+  r1249599967; set listing j1245359169. Also Jump 1981 No.17 (6 April 1981)
+  'Anime Special' cel card No.1. Standard lead: dagashi mini cards
+  「Dr.スランプ アラレちゃん」 with © 鳥山明/集英社・フジテレビ・東映動画, lowest
+  seen ⑥, undated (f1251568803).
+- **Kenshiro, 15 Dec leads:** Jump bound-in 'Hokuto no Ken DELUXE CARD'
+  (photo in Yahoo Auctions listing j1245359169's set, undated); Amada janken
+  mini cards with ©武論尊・原哲夫／集英社・フジテレビ・東映動画, ③ 「必殺のケリ」
+  lowest seen, ① and ② unseen (f1237192193); stamp stickers 1 to 76, No.1
+  Kenshiro (k1243532200). None dated.
+- **Kinnikuman, 15 Dec leads:** Yamakatsu 「特賞」 mini cards, unnumbered,
+  1983 on (u1253758885). Check Jump 1979 to 1982 bound-in colour cards and a
+  「超人カード」 insert, which may come first.
 
 **Indexed 15 Dec:** Moana (Upper Deck Moana Tattoo P01, 2016), Pocahontas
 (SkyBox Central Park premiere promo #2, 10 June 1995), Tiana (Auchan #28,
