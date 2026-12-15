@@ -2,13 +2,13 @@
 
 # Privacy
 
-_Last updated: [DATE]_
+_Last updated: 15 December 2026_
 
 This page says what Fictional Rookie Cards (FRC) does with information about you. The site counts page views without identifying anyone, the company hosting it keeps server logs the way every web host does, and the correction form collects only what you choose to type into it.
 
 ## Who is responsible
 
-[OWNER NAME OR HANDLE] runs FRC as a hobby, as an individual, from [JURISDICTION]. There is no company. Write to joe@fictionalrookiecards.com about anything on this page.
+FRC is a hobby site run by one person, from Hong Kong. There is no company. Write to joe@fictionalrookiecards.com about anything on this page.
 
 ## What the site does not do
 
@@ -22,7 +22,7 @@ This page says what Fictional Rookie Cards (FRC) does with information about you
 
 ## Counting visits
 
-The site uses Cloudflare Web Analytics, a script from Cloudflare that reports which pages are opened, the page a visitor came from, the country, the type of browser and device, and how fast pages load. Cloudflare says it uses no cookies or local storage for this and does not fingerprint visitors. [OWNER NAME OR HANDLE] sees totals, not people.
+The site uses Cloudflare Web Analytics, a script from Cloudflare that reports which pages are opened, the page a visitor came from, the country, the type of browser and device, and how fast pages load. Cloudflare says it uses no cookies or local storage for this and does not fingerprint visitors. FRC sees totals, not people.
 
 The footer also shows a running total of page views. It is a single number kept in a Cloudflare database. Nothing about the visitor is stored with it.
 
@@ -32,13 +32,13 @@ If cookies or another analytics tool are ever added, this page gets updated befo
 
 The site is static files served by Cloudflare Pages. When your browser asks for a page, Cloudflare's servers answer, and Cloudflare records technical information in the process. That normally includes your IP address, the time of the request, which file you asked for, your browser's user agent string, and the page you came from.
 
-Those logs belong to Cloudflare, not to FRC. [OWNER NAME OR HANDLE] gets only traffic totals from Cloudflare, not the logs themselves. Cloudflare uses them to serve the site, keep it up and deal with abuse of its network. Cloudflare publishes its privacy policy on cloudflare.com, which covers what it does with that data and how long it keeps it, and Cloudflare is the right party to ask about it.
+Those logs belong to Cloudflare, not to FRC. FRC gets only traffic totals from Cloudflare, not the logs themselves. Cloudflare uses them to serve the site, keep it up and deal with abuse of its network. Cloudflare publishes its privacy policy on cloudflare.com, which covers what it does with that data and how long it keeps it, and Cloudflare is the right party to ask about it.
 
 There is no way to read the site without your request reaching Cloudflare, in the same way that there is no way to visit any website without its host seeing the connection.
 
 ## Your browser's own storage
 
-The site may keep interface preferences in your browser's local storage, such as which filter or view you last used. That stays on your own device. It is not a cookie, it is not sent anywhere, and [OWNER NAME OR HANDLE] never sees it. Clearing your browser's data for the site removes it.
+The site may keep interface preferences in your browser's local storage, such as which filter or view you last used. That stays on your own device. It is not a cookie, it is not sent anywhere, and FRC never sees it. Clearing your browser's data for the site removes it.
 
 At the time of writing the site stores nothing in local storage at all.
 
@@ -55,7 +55,7 @@ The form collects:
 - Four hidden fields that the site fills in for you, naming the card entry and the page you came from, so a report arrives attached to the right entry.
 - Whatever Tally records about the submission itself, such as the time and the technical details of the request. Tally's privacy notice covers that part.
 
-Tally handles this on [OWNER NAME OR HANDLE]'s behalf, as a processor. Submissions arrive by email and are stored in the Tally account, where [OWNER NAME OR HANDLE] can read, export and delete them.
+Tally handles this on FRC's behalf, as a processor. Submissions arrive by email and are stored in the Tally account, where FRC can read, export and delete them.
 
 Please keep personal information out of the free-text boxes. The site has no use for your address, your phone number, your date of birth, or details about anyone else. Anything like that which arrives anyway gets deleted.
 
@@ -78,9 +78,9 @@ The correction form is different, because it asks for an optional email address 
 <!-- OWNER: the two retention periods below are placeholders. Pick figures you will actually stick to, then delete this comment. -->
 
 - Published entries and published photographs stay up while the site is up. A reference site that deletes its own records is no use to anyone.
-- Form submissions stay in the Tally account and in the mailbox for as long as they are useful. That means until the correction is made or rejected, plus a period afterwards to keep a record of why an entry says what it says. Submissions that led nowhere get deleted after [RETENTION PERIOD]. Ask and yours gets deleted sooner.
-- Copyright notices, counter-notices and the replies to them are kept for [RETENTION PERIOD], because they are the record of what was asked for and what was done about it.
-- Cloudflare's server logs are kept on Cloudflare's schedule, which [OWNER NAME OR HANDLE] neither controls nor sees.
+- Form submissions stay in the Tally account and in the mailbox for as long as they are useful. That means until the correction is made or rejected, plus a period afterwards to keep a record of why an entry says what it says. Submissions that led nowhere get deleted after two years. Ask and yours gets deleted sooner.
+- Copyright notices, counter-notices and the replies to them are kept for two years, because they are the record of what was asked for and what was done about it.
+- Cloudflare's server logs are kept on Cloudflare's schedule, which FRC neither controls nor sees.
 
 ## Your rights
 
@@ -88,7 +88,7 @@ Wherever you live, you can write to joe@fictionalrookiecards.com and ask what th
 
 ### If you are in the EU, the UK or Switzerland
 
-[OWNER NAME OR HANDLE] is the data controller for the correction form and for email correspondence. Cloudflare and Tally handle data for their own purposes as well, so for the parts they collect themselves they are controllers in their own right.
+FRC is the data controller for the correction form and for email correspondence. Cloudflare and Tally handle data for their own purposes as well, so for the parts they collect themselves they are controllers in their own right.
 
 The lawful basis for each kind of data:
 
@@ -110,7 +110,7 @@ There is no automated decision-making or profiling to object to. The site does n
 
 To use any of these rights, write to joe@fictionalrookiecards.com. The law allows a month to reply. One person reads the mailbox and the aim is days rather than weeks.
 
-Data leaving the EU and the UK: Cloudflare and Tally are the ones moving data across borders here, not FRC, and each relies on its own safeguards for that, such as standard contractual clauses. Their privacy notices set out the detail. [OWNER NAME OR HANDLE] reads the mailbox in [JURISDICTION].
+Data leaving the EU and the UK: Cloudflare and Tally are the ones moving data across borders here, not FRC, and each relies on its own safeguards for that, such as standard contractual clauses. Their privacy notices set out the detail. FRC reads the mailbox in Hong Kong.
 
 Complaints: if you think your data has been mishandled, say so at joe@fictionalrookiecards.com first, because most of it is fixable the same day. You can also complain to a data protection authority. In the UK that is the Information Commissioner's Office. In the EU it is the authority for the country you live in.
 

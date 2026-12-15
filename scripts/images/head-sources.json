@@ -5698,7 +5698,7 @@
     "page": "https://slamdunk.fandom.com/wiki/Hanamichi_Sakuragi",
     "file": "Sakuragi_(After).png"
   },
-  "hanamichi-sakuragi-1994-hero-collection-3": {
+  "hanamichi-sakuragi-1994-hero-collection-prism-1": {
     "source": "fandom",
     "page": "https://slamdunk.fandom.com/wiki/Hanamichi_Sakuragi",
     "file": "Sakuragi_(After).png"
@@ -5757,5 +5757,40 @@
     "source": "fandom",
     "page": "https://gundam.fandom.com/wiki/Amuro_Ray",
     "file": "MSG-Amuro.png"
+  },
+  "pegasus-seiya-1988-carddass-part1": {
+    "source": "wikipedia",
+    "page": "https://en.wikipedia.org/wiki/Pegasus_Seiya",
+    "file": "Saint_seiya_tapa_02-1.jpg"
+  },
+  "pegasus-seiya-2000-amada-trading-collection-1": {
+    "source": "wikipedia",
+    "page": "https://en.wikipedia.org/wiki/Pegasus_Seiya",
+    "file": "Saint_seiya_tapa_02-1.jpg"
+  },
+  "merida-2012-panini-brave-sticker-2": {
+    "source": "fandom",
+    "page": "https://disney.fandom.com/wiki/Merida",
+    "file": "Profile_-_Merida.jpeg"
+  },
+  "merida-2013-topps-disney-princess-47": {
+    "source": "fandom",
+    "page": "https://disney.fandom.com/wiki/Merida",
+    "file": "Profile_-_Merida.jpeg"
+  },
+  "denji-2023-bandai-metal-card-1-01": {
+    "source": "wikipedia",
+    "page": "https://en.wikipedia.org/wiki/Denji_(Chainsaw_Man)",
+    "file": "Denjichainsawman.png"
+  },
+  "cinderella-1951-richs-askepot": {
+    "source": "fandom",
+    "page": "https://disney.fandom.com/wiki/Cinderella_(character)",
+    "file": "Profile_-_Cinderella.jpeg"
+  },
+  "cinderella-1953-lampo-2": {
+    "source": "fandom",
+    "page": "https://disney.fandom.com/wiki/Cinderella_(character)",
+    "file": "Profile_-_Cinderella.jpeg"
   }
 }

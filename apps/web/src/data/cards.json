@@ -47667,7 +47667,7 @@
   {
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "note": "The game's starter decks came out the same day. A card advertising the game as 'out April 2016' was handed out beforehand; when, and which number it carries, is not known.",
@@ -47678,7 +47678,7 @@
     "year": 2016,
     "released": "2016-04-23",
     "setInfo": "Takara Tomy My Hero Academia Tag Card Game, Booster Pack 1 HA-01-001 ‘Izuku Midoriya’ (Japan, 23 April 2016)",
-    "image": "",
+    "image": "izuku-midoriya-2016-tag-card-game-ha-01-001.jpg",
     "categories": [
       "rookies"
     ]
@@ -47686,7 +47686,7 @@
   {
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "note": "",
@@ -47697,15 +47697,15 @@
     "year": 2004,
     "released": "2004-12-22",
     "setInfo": "Bandai Bleach Soul Card Battle Part 1 ‘The Death and the Strawberry’ S-002 ‘Ichigo Kurosaki’ (Japan, 22 December 2004)",
-    "image": "",
+    "image": "ichigo-kurosaki-2004-soul-card-battle-s-002.jpg",
     "categories": [
       "rookies"
     ]
   },
   {
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "rawPriceUsd": "$380–$575",
+    "priceBasis": "asking",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "note": "A vending-machine Carddass card. A Gon promo, S-J1 ‘Innocent Soul’, was given away at Jump Festa 2000 in December 1999; which came first is open, and both are oddballs.",
@@ -47716,7 +47716,7 @@
     "year": 1999,
     "released": "1999-12",
     "setInfo": "Bandai Carddass Hyper Battle Hunter x Hunter Part 1 C01 ‘Unknown Potential’ (Japan, December 1999)",
-    "image": "",
+    "image": "gon-freecss-1999-carddass-hyper-battle-c01.jpg",
     "categories": [
       "rookies"
     ],
@@ -47798,22 +47798,22 @@
       "rookies"
     ],
     "oddball": true,
-    "ordinaryInstead": "hanamichi-sakuragi-1994-hero-collection-3"
+    "ordinaryInstead": "hanamichi-sakuragi-1994-hero-collection-prism-1"
   },
   {
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "rawPriceUsd": "$6",
+    "priceBasis": "asking",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
-    "note": "His first standard card, with Akagi and Miyagi. Cards #1 and #2 do not show him.",
+    "note": "His first standard card. The set numbers its prisms ① to ⑥ apart from the regular cards, and prism ① shows Sakuragi alone, dribbling. Regular card #3, also titled ‘Basket Man’, shows him with Akagi and Miyagi.",
     "noteKind": "info",
-    "id": "hanamichi-sakuragi-1994-hero-collection-3",
+    "id": "hanamichi-sakuragi-1994-hero-collection-prism-1",
     "franchise": "Slam Dunk",
     "character": "Hanamichi Sakuragi",
     "year": 1994,
-    "setInfo": "Slam Dunk Hero Collection Part 1 #3 ‘Basket Man’ (Japan, 1994)",
-    "image": "",
+    "setInfo": "Amada Slam Dunk Hero Collection Part 1, prism ① ‘Basket Man’ (Japan, 1994)",
+    "image": "hanamichi-sakuragi-1994-hero-collection-prism-1.jpg",
     "categories": [
       "ordinary-only"
     ]
@@ -47907,7 +47907,7 @@
     "character": "Shoyo Hinata",
     "year": 2014,
     "released": "2014-04-27",
-    "setInfo": "Takara Tomy Haikyu!! Vobaca!! trial-event promo ‘Hinata & Tanaka’ (Jump Shop, Japan, 27 April 2014)",
+    "setInfo": "Takara Tomy Haikyu!! Vobaca!! promo HVP-003 ‘Hinata & Tanaka’, trial-event giveaway (Jump Shop, Japan, 27 April 2014)",
     "image": "",
     "categories": [
       "rookies"
@@ -48026,5 +48026,140 @@
     "categories": [
       "ordinary-only"
     ]
+  },
+  {
+    "id": "pegasus-seiya-1988-carddass-part1",
+    "franchise": "Saint Seiya",
+    "character": "Pegasus Seiya",
+    "year": 1988,
+    "setInfo": "Bandai Carddass Saint Seiya PART 1, SP card ‘Seiya’, pink prism, unnumbered (Japan, June 1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pegasus-seiya-1988-carddass-part1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A vending-machine Carddass card. Amada sold Saint Seiya menko and PP lottery cards in sweet shops from the anime's start in 1986, which may be earlier; none has been dated yet. European cards of 1988 to 1995 have not been checked.",
+    "noteKind": "open",
+    "released": "1988-06",
+    "oddball": true,
+    "ordinaryInstead": "pegasus-seiya-2000-amada-trading-collection-1"
+  },
+  {
+    "id": "pegasus-seiya-2000-amada-trading-collection-1",
+    "franchise": "Saint Seiya",
+    "character": "Pegasus Seiya",
+    "year": 2000,
+    "setInfo": "Amada Saint Seiya Trading Collection #1 ‘Pegasus Seiya’ (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found: a 90-card set sold in packs of ten. Earlier pack-sold cards from Europe or Brazil may exist.",
+    "noteKind": "open",
+    "released": "2000-03"
+  },
+  {
+    "id": "merida-2012-panini-brave-sticker-2",
+    "franchise": "Brave",
+    "character": "Merida",
+    "year": 2012,
+    "setInfo": "Panini Brave sticker album #2, Merida with her bow, gold foil (2012)",
+    "rawPriceUsd": "$1.75",
+    "priceBasis": "asking",
+    "image": "merida-2012-panini-brave-sticker-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sticker #1 is the castle, so #2 is the first to show her. The photo is the Italian edition.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "merida-2013-topps-disney-princess-47"
+  },
+  {
+    "id": "merida-2013-topps-disney-princess-47",
+    "franchise": "Brave",
+    "character": "Merida",
+    "year": 2013,
+    "setInfo": "Topps Disney Princess Trading Card Game #47 ‘Merida’ (UK and Spain, 2013)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Her first numbered card sold in packs. Promotional items of 2012, such as a Blu-ray insert sheet and a Comic-Con metal card, came earlier but are oddballs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "denji-2023-bandai-metal-card-1-01",
+    "franchise": "Chainsaw Man",
+    "character": "Denji",
+    "year": 2023,
+    "setInfo": "Bandai Chainsaw Man Metal Card Collection 1-01 ‘Chainsaw Man’ (Japan, 24 February 2023)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card 1-01 shows Denji transformed as Chainsaw Man; 1-02 shows him in human form. A Carddass sticker set came out a month earlier.",
+    "noteKind": "info",
+    "released": "2023-02-24"
+  },
+  {
+    "id": "cinderella-1951-richs-askepot",
+    "franchise": "Cinderella",
+    "character": "Cinderella",
+    "year": 1951,
+    "setInfo": "Rich's Walt Disney ‘Askepot’ picture cards, 196 cards for an album (Denmark, 1951)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Packed with Rich's coffee substitute, so an oddball. Which card number first shows her is not yet established. Colgate-Palmolive gave out a set of twelve large Cinderella cards in Belgium in the 1950s, whose card 1 shows her in the attic; its exact year is not known.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "cinderella-1953-lampo-2"
+  },
+  {
+    "id": "cinderella-1953-lampo-2",
+    "franchise": "Cinderella",
+    "character": "Cinderella",
+    "year": 1953,
+    "setInfo": "Edizioni Lampo ‘Cenerentola’ figurine #2 (Italy, c.1953)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Paper figurine made to be glued into an album, and the earliest numbered pack set showing her found so far. #1 is a landscape; #2 shows the young Cinderella with her father. The year is given only by sellers.",
+    "noteKind": "open"
   }
 ]

@@ -2,7 +2,7 @@
 
 # Terms of use
 
-_Last updated: [DATE]_
+_Last updated: 15 December 2026_
 
 This page sets out the rules for using Fictional Rookie Cards (FRC), a free reference database at https://joemunnshk.github.io/FRC/. It also explains why the site shows photographs of copyrighted trading cards, and how a rights holder can ask for one to come down.
 
@@ -18,7 +18,7 @@ The site is a reference, not a shop. It sells nothing and it is not a marketplac
 
 ## Who runs it
 
-[OWNER NAME OR HANDLE], as an individual, from [JURISDICTION]. There is no company behind the site. Write to joe@fictionalrookiecards.com.
+One person, from Hong Kong, under the name FRC. There is no company behind the site. Write to joe@fictionalrookiecards.com.
 
 ## The card images
 
@@ -28,7 +28,7 @@ Every entry shows a photograph of a trading card. The characters on those cards 
 
 The site reproduces these images for identification, commentary and historical documentation. The subject of the site is the cards. Which one came first, what it looks like, what it sells for, and what evidence supports the claim. A reader cannot check a claim about a 1938 card without seeing the card.
 
-[OWNER NAME OR HANDLE] considers this use to be fair use under United States copyright law, and fair dealing for criticism, review, quotation and reporting under the law of the United Kingdom and comparable countries. The reasons:
+FRC considers this use to be fair use under United States copyright law, and fair dealing for criticism, review, quotation and reporting under the law of the United Kingdom and comparable countries. The reasons:
 
 - The images are low resolution. They are sized for reading a web page, not for printing, reprinting or counterfeiting.
 - Each image sits next to writing about that exact card. It is evidence for a stated claim, not decoration and not a gallery.
@@ -44,7 +44,7 @@ All character names, logos, set names, trade dress and card designs stay the pro
 
 The images are not offered for reuse. Do not copy them for redistribution, resale, printing, merchandise, another database, or as training data for machine learning models. The fair dealing position above covers this site's use of them. It says nothing about yours.
 
-The written entries, the method page and the site's code are [OWNER NAME OR HANDLE]'s own work. You may quote a short passage with a link back. Ask first before republishing an entry in full or copying the database.
+The written entries, the method page and the site's code are FRC's own work. You may quote a short passage with a link back. Ask first before republishing an entry in full or copying the database.
 
 ## No affiliation and no endorsement
 
@@ -56,7 +56,7 @@ Where an entry names a grading service, a grade or a certification number, it is
 
 If you hold rights in material used on this site and you want it removed, write to joe@fictionalrookiecards.com with "Copyright complaint" in the subject line.
 
-Read this first. [OWNER NAME OR HANDLE] runs the site as an individual in [JURISDICTION]. There is no registered United States DMCA agent, because there is no United States service provider to register one for. The procedure below follows the shape of the DMCA notice and counter-notice process because that shape is familiar to rights holders and it works. It is a voluntary procedure, not a statutory filing, and using it takes nothing away from whatever rights you have under the law that applies to you.
+Read this first. FRC is run by one person, in Hong Kong. There is no registered United States DMCA agent, because there is no United States service provider to register one for. The procedure below follows the shape of the DMCA notice and counter-notice process because that shape is familiar to rights holders and it works. It is a voluntary procedure, not a statutory filing, and using it takes nothing away from whatever rights you have under the law that applies to you.
 
 ### What to include in a notice
 
@@ -88,7 +88,7 @@ A counter-notice gets passed to the original complainant. The material may go ba
 
 Every price on this site records what copies of the named card have actually sold for in public listings, measured the way the method page describes. It is past sales data and nothing else.
 
-The prices are not valuations, appraisals, grading opinions, insurance figures, investment advice or offers to buy or sell. [OWNER NAME OR HANDLE] is not a licensed appraiser or a financial adviser. The site does not buy or sell cards.
+The prices are not valuations, appraisals, grading opinions, insurance figures, investment advice or offers to buy or sell. FRC is not a licensed appraiser or a financial adviser. The site does not buy or sell cards.
 
 Prices also go wrong. Some figures rest on fewer than six sales, and those entries say so. Some entries show no price at all because the card could not be isolated from its set. Condition is most of what an old card is worth, so a single number flattens a wide range. A figure measured last year may be far off today, and nothing on the site updates itself. Do not buy, sell, insure or value a card on the strength of a number from this site. Check current sold listings yourself.
 
@@ -96,7 +96,7 @@ Prices also go wrong. Some figures rest on fewer than six sales, and those entri
 
 The site tries hard to be right and writes down where it is unsure. The method page explains the four tests an entry has to pass and lists what is still open. More than half the entries were found to name the wrong card during one re-check, so the honest assumption is that some still do.
 
-The site is provided as it is. [OWNER NAME OR HANDLE] gives no warranty that any entry, date, card number, price, image, grade, certification number or source is accurate, complete or current, and no warranty that the site stays available or free of errors. So far as the law allows, all implied warranties and conditions are excluded.
+The site is provided as it is. FRC gives no warranty that any entry, date, card number, price, image, grade, certification number or source is accurate, complete or current, and no warranty that the site stays available or free of errors. So far as the law allows, all implied warranties and conditions are excluded.
 
 If you own a card that contradicts an entry, the entry is wrong and the card is right. Send a correction.
 
@@ -121,7 +121,7 @@ The site has a correction form at https://tally.so/r/EqWoXN, hosted by Tally. Us
 When you send something through the form or by email:
 
 - You confirm that you own the material or have the right to send it. Do not send a photograph taken from someone else's listing, someone else's book, or a grading service's gallery. If you are not sure, send the link instead of the file.
-- You give [OWNER NAME OR HANDLE] permission to publish it on FRC, to edit it for length, clarity or image size, and to keep it published. That permission has no time limit and no fee attached.
+- You give FRC permission to publish it on FRC, to edit it for length, clarity or image size, and to keep it published. That permission has no time limit and no fee attached.
 - You keep your copyright. You are not signing it over.
 - You can ask to be credited by name or handle. Say so on the form.
 - You can change your mind. Write to joe@fictionalrookiecards.com and your photograph comes down.
@@ -132,27 +132,27 @@ The privacy notice explains what happens to your email address and your uploads.
 
 ## Links to other sites
 
-Entries link out to eBay and Mercari searches, to grading service lookups, and to the sources behind a claim. [OWNER NAME OR HANDLE] does not control those sites, does not endorse what they sell, and is not responsible for their content, their prices, their accuracy, their privacy practices or anything you buy through them.
+Entries link out to eBay and Mercari searches, to grading service lookups, and to the sources behind a claim. FRC does not control those sites, does not endorse what they sell, and is not responsible for their content, their prices, their accuracy, their privacy practices or anything you buy through them.
 
 The outbound links carry no affiliate tags at the time of writing. If that ever changes, this page and the site will say so.
 
 ## Limitation of liability
 
-So far as the law allows, [OWNER NAME OR HANDLE] is not liable for any loss you suffer from using this site or relying on anything in it. That includes money lost buying, selling, insuring or valuing a card, lost profit, lost data, and indirect or consequential loss of any kind.
+So far as the law allows, FRC is not liable for any loss you suffer from using this site or relying on anything in it. That includes money lost buying, selling, insuring or valuing a card, lost profit, lost data, and indirect or consequential loss of any kind.
 
-Some liability cannot be excluded. Nothing here limits liability for death or personal injury caused by negligence, for fraud or fraudulent misrepresentation, or for anything else the law of [JURISDICTION] does not allow to be limited or excluded. If you are a consumer, your statutory rights are unaffected.
+Some liability cannot be excluded. Nothing here limits liability for death or personal injury caused by negligence, for fraud or fraudulent misrepresentation, or for anything else the law of Hong Kong does not allow to be limited or excluded. If you are a consumer, your statutory rights are unaffected.
 
 This is a free reference site kept up by one person in their own time. Please use it that way.
 
 ## Changes to these terms
 
-[OWNER NAME OR HANDLE] may change these terms. The date at the top shows when they last changed, and a change applies from the day it is published. Where a change matters, such as a change to the submission permission or to the takedown procedure, the site will say so on the page instead of changing it quietly.
+FRC may change these terms. The date at the top shows when they last changed, and a change applies from the day it is published. Where a change matters, such as a change to the submission permission or to the takedown procedure, the site will say so on the page instead of changing it quietly.
 
 ## Governing law
 
 <!-- OWNER: fill in one jurisdiction and get this clause checked. Naming a country here does not by itself decide where a dispute would be heard, and a consumer in another country may still be able to sue at home. -->
 
-These terms are governed by the law of [JURISDICTION], and the courts of [JURISDICTION] have jurisdiction over any dispute about them or about the site. If you are a consumer resident somewhere else, this clause does not remove any right you have to bring a claim in your own country's courts under your own country's law.
+These terms are governed by the law of Hong Kong, and the courts of Hong Kong have jurisdiction over any dispute about them or about the site. If you are a consumer resident somewhere else, this clause does not remove any right you have to bring a claim in your own country's courts under your own country's law.
 
 ## Contact
 

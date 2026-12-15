@@ -416,6 +416,33 @@ if (submissionsOpen) {
   )
 }
 
+/* Terms and Privacy exist only once the owner's details are filled into the
+   two Markdown files, the same test src/lib/legal.ts uses to link them. */
+const UNFILLED = /\[(CONTACT EMAIL|OWNER NAME OR HANDLE|JURISDICTION|DATE|RETENTION PERIOD|CORRECTION FORM URL)\]/
+const legalReady = ['LEGAL-terms.md', 'LEGAL-privacy.md']
+  .every((f) => !UNFILLED.test(readFileSync(join(root, '..', '..', f), 'utf8')))
+
+if (legalReady) {
+  for (const [slug, title, desc] of [
+    ['terms', 'Terms', 'The terms for using Fictional Rookie Cards: what the site is, how to report an error or a copyright concern, and what it does not promise.'],
+    ['privacy', 'Privacy', 'What Fictional Rookie Cards does with information about you: cookie-free page counts, server logs, and the correction form.'],
+  ]) {
+    const head = [
+      `<title>${title} | Fictional Rookie Cards</title>`,
+      `<meta name="description" content="${esc(desc)}" />`,
+      `<link rel="canonical" href="${SITE}/${slug}/" />`,
+      '<meta property="og:type" content="website" />',
+      `<meta property="og:title" content="${title} | Fictional Rookie Cards" />`,
+      `<meta property="og:description" content="${esc(desc)}" />`,
+      `<meta property="og:url" content="${SITE}/${slug}/" />`,
+      `<meta property="og:image" content="${SITE}/og.jpg" />`,
+      '<meta name="twitter:card" content="summary_large_image" />',
+    ].join('\n    ')
+    mkdirSync(join(dist, slug), { recursive: true })
+    writeFileSync(join(dist, slug, 'index.html'), await page(`/${slug}`, head))
+  }
+}
+
 /* The eggs page. Linked from the footer and nowhere else, but it is a real
    page, so it is rendered and indexed like one. */
 const eggsDesc =
@@ -554,6 +581,11 @@ const urls = [
   .concat(
     submissionsOpen
       ? [`  <url><loc>${SITE}/contribute/</loc><lastmod>${today}</lastmod><priority>0.5</priority></url>`]
+      : [],
+  )
+  .concat(
+    legalReady
+      ? ['terms', 'privacy'].map((s) => `  <url><loc>${SITE}/${s}/</loc><lastmod>${today}</lastmod><priority>0.2</priority></url>`)
       : [],
   )
   .concat(cards.filter((c) => !isThinPokemon(c)).map((c) => `  <url><loc>${SITE}/cards/${c.id}/</loc></url>`))
