@@ -7011,12 +7011,19 @@ body {
 
 .site-foot .foot-base {
   display: flex;
-  justify-content: space-between;
-  gap: 1rem;
+  flex-direction: column;
+  gap: 0.65rem;
   margin-top: 2.5rem;
   padding-top: 1.25rem;
   border-top: 1px solid var(--border);
   font-size: 0.82rem;
+}
+
+.site-foot .foot-base-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
 }
 
 .site-foot .foot-fine {
@@ -8979,13 +8986,12 @@ body {
 }
 
 .site-foot .foot-base {
-  align-items: center;
   margin-top: 3rem;
   padding-top: 1.25rem;
   font-size: 0.78rem;
 }
 
-.site-foot .foot-base > span > span::before {
+.site-foot .foot-base-row > span > span::before {
   content: ' · ';
 }
 
@@ -8993,6 +8999,11 @@ body {
   margin: 0;
   max-width: 52ch;
   text-align: right;
+}
+
+.site-foot .foot-owner {
+  margin: 0;
+  line-height: 1.5;
 }
 
 @media (max-width: 1000px) {
@@ -9014,9 +9025,10 @@ body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .site-foot .foot-base {
+  .site-foot .foot-base-row {
     flex-direction: column;
     align-items: flex-start;
+    gap: 0.65rem;
   }
 
   .site-foot .foot-base .foot-fine {
