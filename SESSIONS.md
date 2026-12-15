@@ -1,0 +1,109 @@
+# FRC working brief for the five topic chats
+
+Written 15 Dec 2026 when the work was split into Card Research, UI, Socials,
+SEO & Growth and QA & Audits. Read this first, then the memory index
+(MEMORY.md) for Joe's rulings. Keep each chat to its own topic; if work
+belongs to another chat, tell Joe which one.
+
+## How to work
+
+- Repo: /Users/joemunns/Documents/FRC. Site: fictionalrookiecards.com on
+  Cloudflare Pages. Push straight to `main` of joemunnshk/FRC; it deploys in
+  1 to 3 minutes. The "Bypassed rule violations" notice on push is harmless.
+- Joe's standing instruction: push without asking, keep going, don't stop to
+  ask when a settled rule answers the question. Exception: "show me… don't
+  push" means a mockup in the preview only.
+- Build: `cd /Users/joemunns/Documents/FRC; export PATH="$HOME/.local/node/bin:$PATH"; npm run build:web 2>&1 | grep -E "prerendered|rror"` (about 8 minutes).
+- Typecheck: `cd apps/web && npx tsc --noEmit -p tsconfig.app.json`.
+- Audit: `node scripts/audit.js` (`AUDIT_ALL=1` for every finding).
+- New entries: run `python3 scripts/added-dates.py` before committing.
+- Preview: `.claude/launch.json` config "frc-dist" serves apps/web/dist.
+- Commits end with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- Copy: British English, no em dashes (CLAUDE.md), no research-process text
+  in public notes.
+- Never bypass Cloudflare, CAPTCHA or bot checks (TCDB, eBay search, COMC,
+  Beckett, PriceCharting, Suruga-ya, Coleka pages, t206cards.com). Stop when
+  blocked. Reddit is blocked by policy in both browsers.
+- Don't use Bulbapedia, Bulbagarden Archives, TCG Collector or Elite Fourum
+  images, or photos watermarked "no reposting" / 無断転載禁止.
+- Joe's personal email is private. Email is draft-only. Never type passwords.
+- rm: literal full paths only, no globs, no `bash -c` with rm.
+- Wikipedia/Fandom User-Agent: `FRC-site-builder/1.0 (https://fictionalrookiecards.com)`.
+
+## Data and images
+
+- Entries: apps/web/src/data/cards.json. Details: card-details.json
+  (description, funFacts ≥2, estimatedValue, gradedPrices, exampleCert,
+  sources, credit).
+- Oddballs: `oddball:true` + `ordinaryInstead` → an "ordinary-only" entry.
+  Cameos: `cameo:true` + `starringInstead` → a "starring-only" entry.
+  Stickers need a first non-sticker card too.
+- `setInfo` "; shown: …" describes a photo of a different card.
+- Images: original in .image-originals/<file>; crops in
+  scripts/images/crops.tsv (fractions), rotations in rotate.tsv (`90` =
+  clockwise); then `scripts/images/reprocess.sh listfile`.
+- Faces: scripts/images/head-sources.json, then regenerate
+  apps/web/src/data/heads.json. A stand-in copies its face from the original.
+- Leads list: CHARACTERS-TO-INDEX.md.
+
+## Card Research: open items
+
+- About 27 entries have no photo; 49 oddballs wait for a standard stand-in
+  photo; 6 cameos wait (four Seinfeld, Bill Rizer, Jack); 5 oddballs whose
+  ordinary card has no photo. See `AUDIT_ALL=1 node scripts/audit.js`.
+- No ordinary card found yet: Squid Game, Peaky Blinders, Detroit, Uncharted
+  characters, RDR, Portal, Mass Effect, Gears, Totoro, Olimar, Candy Crush,
+  Dora, GTA, Sly, Indian characters.
+- Unknown numbers: Akuma (UFS SF03), Tiana and Rapunzel (Topps Disney
+  Princess).
+- Leads in CHARACTERS-TO-INDEX.md: Arale, Kenshiro, Kinnikuman.
+- Waiting on Joe: photos of his 2012 Bandai Uncharted Elena and Schäfer
+  cards; whether an 18 to 20 cm Jump "Hoyoyo Card" leaf counts (Arale).
+- Finding Nemo: if #01 "Father Marlin" shows Nemo, it becomes his card.
+
+## UI: state as of 15 Dec
+
+- Hero tagline: "The definitive archive of every single Fictional Rookie
+  Card." in italic Instrument Serif, with a soft page-colour pool behind the
+  lockup to quiet the eye mesh.
+- Colour: the blue-to-red ramp stays on the header bar, Random FRC and the
+  hero year; everything below the year is white (block at the end of
+  apps/web/src/index.css). Open question for Joe: should card pages and the
+  method page (links, franchise label, note labels) go white too?
+- Badge logo arcs were re-centred with dx (Logo.tsx and the two SVGs).
+- Phones: a card opens /cards/<id>/ with a Random button; the overlay is
+  desktop only.
+
+## Socials: state as of 15 Dec
+
+- Handles: Instagram fictionalrookiecards, X @FictionalRC, YouTube
+  @fictionalrookiecards, Reddit u/fictionalrookiecards (Joe set up Reddit
+  himself; add it to apps/web/src/lib/social.ts once it is live).
+- Tagline everywhere: "The definitive archive of every single Fictional
+  Rookie Card." X, Instagram and YouTube updated with the centred avatar and
+  new banners (YouTube banner may lag). Assets in FRC/brand/.
+- Joe still needs to add the website link in the Instagram app (web can't).
+- Reddit: new accounts get filtered for links; comment helpfully for a week
+  or two before posting the site.
+
+## SEO & Growth: state as of 15 Dec
+
+- Google Search Console and Bing Webmaster Tools (imported from GSC, sitemap
+  submitted) are on Joe's personal Google account. Cloudflare Crawler Hints
+  is on. Analytics: Cloudflare Web Analytics only, cookie-free; no GA by
+  choice.
+- Card pages carry BreadcrumbList plus WebPage/CreativeWork JSON-LD; the
+  build writes llms.txt and llms-full.txt (apps/web/scripts/prerender.mjs).
+- Page title keeps "The first card for every character" for search; Joe may
+  want it to match the tagline.
+- Check Search Console and Bing about monthly.
+
+## QA & Audits: state as of 15 Dec
+
+- Audit counts: A 5, B 111 orphans (kept on purpose as evidence; one false
+  positive, harry-potter-2001-wotc-psa-back.jpg, used in extraImages),
+  F cameo 6, F oddball 49, F different card 1 (Merida), landscape 2 (Donphan
+  and Suicune square stickers).
+- Review outputs end to end, not just data (test generated eBay/Mercari
+  links). Reader corrections: see CORRECTIONS.md and the corrections-safety
+  memory.
