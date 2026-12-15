@@ -10127,6 +10127,10 @@ html, body { overscroll-behavior-y: none; }
 .to-foot .to-top-arrow { width: 1.15rem; height: 1.15rem; flex: none; }
 .to-foot:hover { border-color: var(--ink-soft); }
 .to-foot:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 641px) {
+  .card-grid:has(.to-foot) { padding-top: 6.3rem; }
+  .to-foot-slot { top: 2.4rem; }
+}
 @media (max-width: 640px) {
   .to-foot-slot {
     left: 10px;
