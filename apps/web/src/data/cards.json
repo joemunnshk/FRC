@@ -620,8 +620,12 @@
     "image": "hp-2001-wotc-dragons-escape.jpg",
     "extraImages": [
       {
+        "file": "harry-potter-2001-wotc-psa.jpg",
+        "caption": "His own character card, #8 Holo, the key card of the set."
+      },
+      {
         "file": "harry-potter-2001-wotc-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
+        "caption": "The back of that #8 Holo, in the same PSA holder."
       }
     ],
     "noCardReason": "",
@@ -35943,7 +35947,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Jack is on #1 through the title logo, which is his face; his first photographed scene card comes a few numbers later. The S1 promo does not show him. Card #8 is titled after him and Zero, but its picture is Zero's doghouse, so it is not a card of him either.",
+    "note": "Jack is on #1 through the title logo, which is his face; his first photographed scene card comes a few numbers later. The S1 promo does not show him. Card #8 is titled after him and Zero, but its picture is Zero’s doghouse, so it is not a card of him either. His first card as the subject is #9.",
     "extraImages": [
       {
         "file": "jack-skellington-1993-skybox-1-back.jpg",
@@ -35951,6 +35955,25 @@
       }
     ],
     "cameo": true,
+    "noteKind": "info",
+    "starringInstead": "jack-skellington-1993-skybox-9"
+  },
+  {
+    "id": "jack-skellington-1993-skybox-9",
+    "franchise": "The Nightmare Before Christmas",
+    "character": "Jack Skellington",
+    "year": 1993,
+    "setInfo": "SkyBox The Nightmare Before Christmas #9 ‘The Master of Surprise’ (USA, autumn 1993, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jack-skellington-1993-skybox-9.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card in the set with Jack as its subject: he stands on the graveyard wall in the moonlight beside a stone gargoyle. Cards #2 to #8 show the scarecrow, the town, Sally and Zero’s doghouse, and #6 has him only as a tiny figure in the crowd.",
     "noteKind": "info"
   },
   {

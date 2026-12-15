@@ -331,6 +331,19 @@ const sameCard = (ids) => {
 Object.entries(imgs).forEach(([f, who]) => {
   if (who.length > 1 && !sameCard(who)) add('B. image shared by cards that are not the same card', `${f} — ${who.join(', ')}`)
 })
+// The site builds a card as {...cards.json entry, ...card-details.json entry},
+// so a field set in both files silently loses the cards.json value. Harry
+// Potter's PSA back photo was hidden that way: the details file's extraImages
+// replaced the list in cards.json.
+{
+  const raw = JSON.parse(fs.readFileSync(ROOT + '/src/data/cards.json', 'utf8'))
+  for (const c of raw) {
+    const d = details[c.id] || {}
+    for (const k of Object.keys(d)) {
+      if (k in c && JSON.stringify(c[k]) !== JSON.stringify(d[k])) add('field set in both cards.json and card-details.json (details wins)', `${c.id} — ${k}`)
+    }
+  }
+}
 // A card's own photograph, plus any supporting ones — the folder, the
 // magazine page, the thing still in its bag. Miss the second kind and every
 // one of them reads as an orphan.
