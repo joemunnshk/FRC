@@ -9049,6 +9049,20 @@ body {
   }
 }
 
+/* Under 360px the right-hand column runs through the round Back to top.
+   The links stack in one column, and the footer keeps a lane on the right
+   the width of that button: 3.25rem, plus the 1.25rem it sits off the
+   screen, plus a small gap, minus the gutter already there. */
+@media (max-width: 359px) {
+  .site-foot .foot-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-foot .foot-inner {
+    padding-right: calc(3.25rem + max(1.25rem, env(safe-area-inset-right, 0px)) + 0.5rem - var(--gutter));
+  }
+}
+
 @media (max-width: 640px) {
   /* The six picks run in one row under the card and its story. */
   .hero-feature {
