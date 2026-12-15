@@ -10134,14 +10134,28 @@ html, body { overscroll-behavior-y: none; }
 }
 
 /* Down to footer. It used to be a pill in the switch row, and it was
-   read as another sort. It now sits in the gallery panel, in the same
-   column as the last card of the first row. On a wide window that card
-   is Popeye, so the control is just above him and below the No picture
-   switch. The bubble matches Back to top: one line, arrow then the
+   read as another sort. It now sits in the column of the first row's
+   last card, centred on the gallery panel's top edge: half the bubble
+   is above that line and half is below it, so the panel does not keep
+   a band of its own for the control. On a wide window that card is
+   Popeye. The bubble matches Back to top: one line, arrow then the
    words, the same type and the same padding. The arrow points down.
-   On a phone the words stay, so it does not collapse to a circle. */
+   On a phone the words stay, so it does not collapse to a circle.
+   The gap above the panel is the top half of the bubble plus a few
+   pixels, so the bubble is not sliced by whatever sits above it.
+   On a wide window the pinned filter bar also gains 0.9rem of padding,
+   so its bottom edge moves down. The wider gap there leaves the whole
+   bubble clear once the bar has pinned. */
 .card-grid { position: relative; }
-.card-grid:has(.to-foot) { padding-top: 4.6rem; }
+.card-grid:has(.to-foot) {
+  margin-top: calc(1.375rem + 4px);
+  padding-top: calc(1.375rem + 0.85rem);
+}
+@media (min-width: 641px) {
+  .card-grid:has(.to-foot) {
+    margin-top: calc(1.375rem + 0.9rem + 6px);
+  }
+}
 .card-grid.is-empty {
   border: 0;
   background: transparent;
@@ -10152,7 +10166,9 @@ html, body { overscroll-behavior-y: none; }
 .to-foot-slot {
   position: absolute;
   z-index: 2;
-  top: 0.7rem;
+  /* The panel's top border is 1px. -0.5px puts the bubble's middle on that stroke. */
+  top: -0.5px;
+  transform: translateY(-50%);
   left: 16px;
   right: 16px;
   display: grid;
@@ -10187,10 +10203,6 @@ html, body { overscroll-behavior-y: none; }
 .to-foot .to-top-arrow { width: 1.15rem; height: 1.15rem; flex: none; }
 .to-foot:hover { border-color: var(--ink-soft); }
 .to-foot:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-@media (min-width: 641px) {
-  .card-grid:has(.to-foot) { padding-top: 6.3rem; }
-  .to-foot-slot { top: 2.4rem; }
-}
 @media (max-width: 640px) {
   .to-foot-slot {
     left: 10px;
