@@ -106,7 +106,10 @@
     "Leonardo",
     "Michelangelo",
     "Donatello",
-    "Raphael"
+    "Raphael",
+    "Jean Grey",
+    "Beast",
+    "Angel"
   ],
   "x men": [
     "Wolverine",
@@ -115,7 +118,10 @@
     "Magneto",
     "Professor X",
     "Iceman",
-    "Gambit"
+    "Gambit",
+    "Jean Grey",
+    "Beast",
+    "Angel"
   ],
   "justice league": [
     "Superman",
@@ -167,7 +173,11 @@
     "Plastic Man",
     "The Spectre",
     "Metamorpho",
-    "Blackhawk"
+    "Blackhawk",
+    "Black Bolt",
+    "Phantom Rider",
+    "Adam Warlock",
+    "Captain Marvel"
   ],
   "villain": [
     "Darth Vader",
@@ -220,7 +230,11 @@
     "Akuma",
     "Grand Moff Tarkin",
     "Jabba the Hutt",
-    "Sideshow Bob"
+    "Sideshow Bob",
+    "The Lizard",
+    "Galactus",
+    "The Mandarin",
+    "Viper"
   ],
   "princess": [
     "Princess Leia",
@@ -515,7 +529,13 @@
     "The Falcon",
     "Bucky Barnes",
     "Nick Fury",
-    "Shang-Chi"
+    "Shang-Chi",
+    "The Vision",
+    "Scarlet Witch",
+    "Quicksilver",
+    "Hercules",
+    "Black Knight",
+    "Giant-Man"
   ],
   "guardians of the galaxy": [
     "Groot"
@@ -530,7 +550,11 @@
   "sinister six": [
     "Doctor Octopus",
     "Green Goblin",
-    "Venom"
+    "Venom",
+    "Sandman",
+    "Electro",
+    "The Vulture",
+    "Kraven the Hunter"
   ],
   "defenders": [
     "Daredevil",
@@ -2216,6 +2240,10 @@
     "Pit",
     "Palutena",
     "Dark Pit"
+  ],
+  "barbarian": [
+    "Conan",
+    "Red Sonja",
+    "Solomon Kane"
   ]
 }
-
