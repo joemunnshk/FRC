@@ -7990,7 +7990,7 @@ body {
     padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
   }
 
-  .back-top {
+  .to-top {
     bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important;
   }
 }
@@ -8084,7 +8084,7 @@ body {
     padding-bottom: calc(58px + var(--bottom-search-gap));
   }
 
-  .back-top {
+  .to-top {
     bottom: calc(66px + var(--bottom-search-gap)) !important;
   }
 }
