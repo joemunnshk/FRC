@@ -59,12 +59,12 @@ function MethodPage() {
         ))}
       </ol>
       <p>
-        The fourth test assumes a number, and plenty of sets never printed one. Magic’s 1993 Alpha
+        The test assumes a number, and plenty of sets never printed one. Magic’s 1993 Alpha
         has 295 cards and no collector numbers; Decipher’s Star Wars and Lord of the Rings sets,
         Sorcery, and most album stickers are the same. Where a set numbers nothing, the rule cannot
         pick a card, so the entry names the one the set is known by (Black Lotus, Darth Vader, the
         One Ring) and says in its own set line that no number exists. That is a judgement, not a
-        measurement, and it is marked as one rather than dressed up as a checklist position.
+        measurement, and it is marked as one.
       </p>
       <p>
         There is no agreed definition to borrow, even in sports cards where the term comes from.
@@ -138,8 +138,7 @@ function MethodPage() {
         <a href="https://batmanmenko.com/" target="_blank" rel="noreferrer">
           batmanmenko.com
         </a>{' '}
-        let us use their photographs and research on Japanese menko cards. Each card that uses them
-        says so on its page.
+        let us use their photographs and research on Japanese menko cards.
       </p>
 
       <h2>Where it is still wrong</h2>
