@@ -3514,83 +3514,8 @@ html.has-overlay body {
   letter-spacing: 0.1em;
 }
 
-/* ---------------------------------------------------------------------------
-   Back to top
-   --------------------------------------------------------------------------- */
-
-.to-top {
-  position: fixed;
-  right: max(1.25rem, env(safe-area-inset-right));
-  bottom: max(1.25rem, env(safe-area-inset-bottom));
-  /* Under the peek and the overlay, above everything on the page itself. */
-  z-index: 25;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.6rem 0.9rem;
-  border: 1px solid var(--border-control);
-  border-radius: 999px;
-  background: var(--bg-surface);
-  color: var(--ink-faint);
-  font-family: var(--mono);
-  font-size: 0.66rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  cursor: pointer;
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
-  opacity: 0;
-  transform: translateY(0.5rem);
-  pointer-events: none;
-  transition:
-    opacity 180ms var(--ease-out, ease),
-    transform 180ms var(--ease-out, ease),
-    color var(--ease),
-    border-color var(--ease);
-}
-
-.to-top.is-shown {
-  opacity: 1;
-  transform: none;
-  pointer-events: auto;
-}
-
-.to-top:hover {
-  color: var(--ink);
-  border-color: var(--ink-faint);
-}
-
-/* It sits in the bottom-right corner, which is where the peek panel is. */
-html.has-peek .to-top {
-  right: calc(380px + 1.25rem);
-}
-
-@media (max-width: 640px) {
-  .to-top-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-
-  .to-top {
-    padding: 0.7rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .to-top {
-    transition:
-      opacity 180ms linear,
-      color var(--ease);
-    transform: none;
-  }
-
-  .to-top.is-shown {
-    transform: none;
-  }
-}
+/* Back to top lives on the footer ramp. Its bubble is .to-foot, shared
+   with Down to footer, and its place on the page is .to-top-align. */
 
 /* The compacted header.
 
@@ -4764,51 +4689,11 @@ html.has-peek .to-top {
   background: var(--bg-subtle);
 }
 
-/* ---------------------------------------------------------------------------
-   Back to top, redrawn
-
-   It was a mono caption in faint ink with a text-glyph arrow, padded out to
-   a pill: hard to read and, on a phone, a small target. Now it is the
-   site's sans at a real weight, a drawn arrow the size of the text, and
-   tight padding, so the button is mostly what it says. On a phone it is a
-   52px round button: the arrow alone, big enough to hit with a thumb.
-   --------------------------------------------------------------------------- */
-
-.to-top {
-  gap: 0.5rem;
-  min-height: 2.75rem;
-  padding: 0 1.05rem 0 0.85rem;
-  color: var(--ink);
-  font-family: var(--sans);
-  font-size: 0.9rem;
-  font-weight: 600;
-  letter-spacing: -0.005em;
-  text-transform: none;
-}
-
+/* The arrow shared by Back to top and Down to footer. */
 .to-top-arrow {
   width: 1.15rem;
   height: 1.15rem;
   flex: none;
-}
-
-.to-top:hover {
-  border-color: var(--ink-soft);
-}
-
-@media (max-width: 640px) {
-  .to-top {
-    width: 3.25rem;
-    height: 3.25rem;
-    min-height: 0;
-    padding: 0;
-    justify-content: center;
-  }
-
-  .to-top-arrow {
-    width: 1.5rem;
-    height: 1.5rem;
-  }
 }
 
 /* ---------------------------------------------------------------------------
@@ -7991,10 +7876,6 @@ body {
   body {
     padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
   }
-
-  .to-top {
-    bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important;
-  }
 }
 
 /* ---------------------------------------------------------------------------
@@ -8096,10 +7977,6 @@ body {
 
   body {
     padding-bottom: calc(58px + var(--bottom-search-gap) - var(--chrome-outside, 0px));
-  }
-
-  .to-top {
-    bottom: calc(66px + var(--bottom-search-gap) - var(--chrome-outside, 0px)) !important;
   }
 
   /* Fixed boxes stop at the visual viewport, so the bar has to live in
@@ -9079,20 +8956,6 @@ body {
 
   .site-foot .foot-base .foot-fine {
     text-align: left;
-  }
-}
-
-/* Under 360px the right-hand column runs through the round Back to top.
-   The links stack in one column, and the footer keeps a lane on the right
-   the width of that button: 3.25rem, plus the 1.25rem it sits off the
-   screen, plus a small gap, minus the gutter already there. */
-@media (max-width: 359px) {
-  .site-foot .foot-top {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .site-foot .foot-inner {
-    padding-right: calc(3.25rem + max(1.25rem, env(safe-area-inset-right, 0px)) + 0.5rem - var(--gutter));
   }
 }
 
@@ -10257,9 +10120,39 @@ html, body { overscroll-behavior-y: none; }
     grid-template-columns: 1fr 1fr;
     column-gap: 8px;
   }
-  /* Back to top drops its words and grows its arrow on a phone.
-     This jump keeps the desktop bubble, words included. */
+  /* Both jumps keep this bubble on a phone, words included. */
   .to-foot .to-top-arrow { width: 1.15rem; height: 1.15rem; }
+}
+
+/* Back to top. Same bubble as Down to footer, on the rainbow line at
+   the top of the footer. The align box is the gallery panel's border
+   box: same width, same centre, and a 1px side border so the shared
+   slot (16px in, 10px on a phone) starts where the card columns start.
+   Down to footer uses top -0.5px because its line is a 1px border.
+   The ramp here is 2px, centred on the footer's top edge, so this
+   slot's top is 0. Half the bubble sits above the ramp and half below. */
+.to-top-align {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 50%;
+  width: min(1352px, calc(100% - 48px));
+  height: 0;
+  transform: translateX(-50%);
+  border-left: 1px solid transparent;
+  border-right: 1px solid transparent;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.to-top-align .to-foot-slot {
+  top: 0;
+}
+
+@media (max-width: 640px) {
+  .to-top-align {
+    width: 100%;
+  }
 }
 
 /* The Franchise box keeps one width when Franchise firsts is switched, so
