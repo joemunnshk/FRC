@@ -51,6 +51,70 @@ function NotFound() {
   )
 }
 
+/**
+ * Phones: keep the bottom bar above the browser chrome.
+ *
+ * `position: fixed; bottom: 0` is the bottom of the layout viewport. On
+ * iPhone Safari the address bar covers that edge. The layout viewport does
+ * not always shrink when the address bar shows, and it does not always grow
+ * when the address bar hides, so a bar glued to `bottom: 0` slides under the
+ * chrome or sits where the chrome used to be.
+ *
+ * The visual viewport is the area actually on screen. Its bottom edge, in
+ * layout coordinates, is `offsetTop + height`. The gap under that edge is
+ * how far the bar has to rise. Pinch-zoom changes the same numbers for a
+ * different reason, so a zoomed page keeps the last inset.
+ */
+function PhoneChromeInset() {
+  useEffect(() => {
+    const root = document.documentElement
+    const phone = window.matchMedia('(max-width: 640px)')
+    let frame = 0
+    let last = ''
+
+    const apply = () => {
+      frame = 0
+      const vv = window.visualViewport
+      if (!phone.matches || !vv) {
+        if (last !== '') {
+          last = ''
+          root.style.removeProperty('--chrome-bottom')
+        }
+        return
+      }
+      if (vv.scale > 1.01) return
+      const covered = window.innerHeight - vv.height - vv.offsetTop
+      const inset = covered < 1.5 ? 0 : Math.round(covered)
+      const next = `${inset}px`
+      if (next === last) return
+      last = next
+      root.style.setProperty('--chrome-bottom', next)
+    }
+
+    const schedule = () => {
+      if (!frame) frame = window.requestAnimationFrame(apply)
+    }
+
+    apply()
+    phone.addEventListener('change', schedule)
+    window.visualViewport?.addEventListener('resize', schedule)
+    window.visualViewport?.addEventListener('scroll', schedule)
+    window.addEventListener('resize', schedule)
+    window.addEventListener('scroll', schedule, { passive: true })
+    return () => {
+      if (frame) window.cancelAnimationFrame(frame)
+      phone.removeEventListener('change', schedule)
+      window.visualViewport?.removeEventListener('resize', schedule)
+      window.visualViewport?.removeEventListener('scroll', schedule)
+      window.removeEventListener('resize', schedule)
+      window.removeEventListener('scroll', schedule)
+      root.style.removeProperty('--chrome-bottom')
+    }
+  }, [])
+
+  return null
+}
+
 function RootLayout() {
   const path = useRouterState({ select: (state) => state.location.pathname })
   /* On a card page the bar's correction link carries the card, so the form
@@ -131,6 +195,7 @@ function RootLayout() {
       {/* Phones: search, and on a list Filters and Random, pinned to the
           bottom of the screen under the thumb (Joe, 12 Dec 2026, option A).
           The list puts its two buttons into the slot. */}
+      <PhoneChromeInset />
       <div className="bottombar">
         <div className="bottombar-pill">
           <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} suggest={false} />
