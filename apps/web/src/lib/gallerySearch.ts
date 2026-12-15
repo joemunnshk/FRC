@@ -90,6 +90,8 @@ export type GallerySearch = {
   cameo?: true
   /** Every list: true also shows entries with no photograph, hidden by default. */
   nopics?: true
+  /** Every list: true shows only the Hall of Fame set. */
+  hall?: true
 }
 
 /** A tickbox in the query string. */
@@ -122,6 +124,7 @@ export function withoutDefaults(s: GallerySearch): GallerySearch {
   if (s.odd) out.odd = true
   if (s.cameo) out.cameo = true
   if (s.nopics) out.nopics = true
+  if (s.hall) out.hall = true
   if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
   if (s.view && s.view !== 'gallery') out.view = s.view
   if (s.card) out.card = s.card
@@ -147,6 +150,7 @@ export const gallerySearch = (search: Record<string, unknown>): GallerySearch =>
     odd: isOn(search.odd),
     cameo: isOn(search.cameo),
     nopics: isOn(search.nopics),
+    hall: isOn(search.hall),
     sort: oneOf(search.sort, SORT_KEYS),
     view: oneOf(search.view, VIEWS),
     /* The card being read without leaving the gallery. It is a search
