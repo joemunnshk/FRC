@@ -5078,7 +5078,8 @@
     "rawSales": 5,
     "priceBasis": "raw",
     "image": "aladdin-1993-skybox.jpg",
-    "note": ""
+    "note": "Card #1 is the set’s title card, so #2 is the first to show him.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -48161,5 +48162,79 @@
     ],
     "note": "Paper figurine made to be glued into an album, and the earliest numbered pack set showing her found so far. #1 is a landscape; #2 shows the young Cinderella with her father. The year is given only by sellers.",
     "noteKind": "open"
+  },
+  {
+    "id": "moana-2016-upper-deck-p01",
+    "franchise": "Moana",
+    "character": "Moana",
+    "year": 2016,
+    "setInfo": "Upper Deck Disney Moana Tattoo #P01 ‘Moana’ (USA, 26 October 2016, 20 cards and 12 tattoos)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Released about four weeks before the film opened on 23 November 2016. P17 in the same set also shows her.",
+    "noteKind": "info"
+  },
+  {
+    "id": "pocahontas-1995-skybox-central-park-2",
+    "franchise": "Pocahontas",
+    "character": "Pocahontas",
+    "year": 1995,
+    "setInfo": "SkyBox Disney's Pocahontas Central Park Premier promo set #2 ‘Pocahontas’ (USA, 10 June 1995, 10 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Handed out at the film's premiere in Central Park, New York, and dated on the back. Card #1 is the title card. Her card in SkyBox's 90-card base set, released later in June, is #73.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tiana-2010-auchan-28",
+    "franchise": "The Princess and the Frog",
+    "character": "Tiana",
+    "year": 2010,
+    "setInfo": "Disney Auchan supermarket cards #28/180 ‘Princesse Tiana & Naveen’ (France, 18 September 2010)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tiana-2010-auchan-28.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A supermarket giveaway, so an oddball. Cards 28 to 36 are from The Princess and the Frog, and #30 shows Tiana alone. Panini's 2009 Princess and the Frog sticker album may show her earlier; her sticker number there is not established.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "rapunzel-2010-auchan-19",
+    "franchise": "Tangled",
+    "character": "Rapunzel",
+    "year": 2010,
+    "setInfo": "Disney Auchan supermarket cards #19/180 ‘Raiponce’, foil (France, 18 September 2010)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rapunzel-2010-auchan-19.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A supermarket giveaway, so an oddball. It came out two months before Tangled opened in the US on 24 November 2010. Cards 19 to 27 are from Tangled.",
+    "noteKind": "info",
+    "oddball": true
   }
 ]
