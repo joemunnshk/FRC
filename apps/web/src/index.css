@@ -10614,3 +10614,13 @@ html, body { overscroll-behavior-y: none; }
     box-decoration-break: clone;
   }
 }
+
+/* Phone: once the search under the header was removed, the tagline sat a
+   little far below the bar (Joe, 15 Dec). 8px less padding, and it still
+   clears the bar. This follows the hero's 1rem padding, which would
+   otherwise win over an earlier phone rule. */
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 8px;
+  }
+}
