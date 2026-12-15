@@ -58,7 +58,9 @@ const CELL_W = 74
 const CELL_H = 46
 const EYE_W = 50
 const RADIUS = 230
-const BASE = 0.075
+/* Resting outline. 0.06, down from 0.075, so the eyes contrast a little
+   less with the page (Joe, 15 Dec). Colour, spacing and the lit eyes stay. */
+const BASE = 0.06
 /* Rows alternate, so the pattern repeats every two rows. */
 const PERIOD = CELL_H * 2
 

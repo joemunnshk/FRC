@@ -7011,12 +7011,19 @@ body {
 
 .site-foot .foot-base {
   display: flex;
-  justify-content: space-between;
-  gap: 1rem;
+  flex-direction: column;
+  gap: 0.65rem;
   margin-top: 2.5rem;
   padding-top: 1.25rem;
   border-top: 1px solid var(--border);
   font-size: 0.82rem;
+}
+
+.site-foot .foot-base-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
 }
 
 .site-foot .foot-fine {
@@ -8979,13 +8986,12 @@ body {
 }
 
 .site-foot .foot-base {
-  align-items: center;
   margin-top: 3rem;
   padding-top: 1.25rem;
   font-size: 0.78rem;
 }
 
-.site-foot .foot-base > span > span::before {
+.site-foot .foot-base-row > span > span::before {
   content: ' · ';
 }
 
@@ -8993,6 +8999,11 @@ body {
   margin: 0;
   max-width: 52ch;
   text-align: right;
+}
+
+.site-foot .foot-owner {
+  margin: 0;
+  line-height: 1.5;
 }
 
 @media (max-width: 1000px) {
@@ -9014,9 +9025,10 @@ body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .site-foot .foot-base {
+  .site-foot .foot-base-row {
     flex-direction: column;
     align-items: flex-start;
+    gap: 0.65rem;
   }
 
   .site-foot .foot-base .foot-fine {
@@ -10073,40 +10085,74 @@ html, body { overscroll-behavior-y: none; }
   }
 }
 
-/* Down to footer: Back to top's pill, in the toolbar after the switches
-   (Joe, 13 Dec). */
-.toolbar .foot-row {
+/* Down to footer. It used to be a pill in the switch row, and it was
+   read as another sort. It now sits in the gallery panel, in the same
+   column as the last card of the first row. On a wide window that card
+   is Popeye, so the control is just above him and below the No picture
+   switch. The bubble matches Back to top: one line, arrow then the
+   words, the same type and the same padding. The arrow points down.
+   On a phone the words stay, so it does not collapse to a circle. */
+.card-grid { position: relative; }
+.card-grid:has(.to-foot) { padding-top: 4.6rem; }
+.card-grid.is-empty {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  margin-bottom: 0.25rem;
+  padding-bottom: 0.35rem;
+}
+.to-foot-slot {
+  position: absolute;
+  z-index: 2;
+  top: 0.7rem;
+  left: 16px;
+  right: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  column-gap: 16px;
+  pointer-events: none;
+}
+.to-foot {
+  grid-column: -2 / -1;
+  justify-self: center;
+  pointer-events: auto;
   display: inline-flex;
+  flex-direction: row;
   align-items: center;
-  align-self: center;
-  flex: 0 0 auto;
-  height: 30px;
-  padding-right: 0.45rem;
+  gap: 0.5rem;
+  margin: 0;
+  min-height: 2.75rem;
+  padding: 0 1.05rem 0 0.85rem;
   border: 1px solid var(--border-control);
   border-radius: 999px;
   background: var(--bg-surface);
-  transition: border-color var(--ease);
-}
-.toolbar .foot-row:has(.to-foot:hover) { border-color: var(--ink-soft); }
-.toolbar .to-foot {
-  display: inline-flex;
-  align-items: center;
-  align-self: stretch;
-  gap: 0.45rem;
-  padding: 0 0.5rem 0 0.75rem;
-  border: 0;
-  border-radius: 999px 0 0 999px;
-  background: none;
   color: var(--ink);
-  font: 600 0.85rem/1 var(--sans);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
   letter-spacing: -0.005em;
+  text-transform: none;
   white-space: nowrap;
   cursor: pointer;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
 }
-.toolbar .to-foot .to-top-arrow { width: 1rem; height: 1rem; }
-.toolbar .foot-row .tick-info { color: #6b707a; }
+.to-foot .to-top-arrow { width: 1.15rem; height: 1.15rem; flex: none; }
+.to-foot:hover { border-color: var(--ink-soft); }
+.to-foot:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 641px) {
+  .card-grid:has(.to-foot) { padding-top: 6.3rem; }
+  .to-foot-slot { top: 2.4rem; }
+}
 @media (max-width: 640px) {
-  .toolbar .foot-row { display: none; }
+  .to-foot-slot {
+    left: 10px;
+    right: 10px;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 8px;
+  }
+  /* Back to top drops its words and grows its arrow on a phone.
+     This jump keeps the desktop bubble, words included. */
+  .to-foot .to-top-arrow { width: 1.15rem; height: 1.15rem; }
 }
 
 /* The Franchise box keeps one width when Franchise firsts is switched, so
@@ -10128,15 +10174,10 @@ html, body { overscroll-behavior-y: none; }
   .toolbar .ticks .tick-row .tick-info { display: inline-flex; }
 }
 
-/* Below 1220px the row has no room for the words: the bubble keeps its
+/* Below 1200px the row has no room for the words: the bubble keeps its
    arrow and (i), and the words stay for screen readers. Safari's fixed
    Franchise box gets narrower too. */
-@media (min-width: 1024px) and (max-width: 1219px) {
-  .toolbar .to-foot { padding: 0 0.25rem 0 0.6rem; }
-  .toolbar .to-foot-label {
-    position: absolute; width: 1px; height: 1px; overflow: hidden;
-    clip-path: inset(50%); white-space: nowrap;
-  }
+@media (min-width: 1024px) and (max-width: 1199px) {
   .toolbar .ticks .tick-row .tick { padding-left: 0.4rem; padding-right: 0.3rem; }
 }
 @supports not (field-sizing: content) {
@@ -10266,10 +10307,25 @@ html, body { overscroll-behavior-y: none; }
   pointer-events: none;
 }
 
+/* On a phone the lockup already spans the hero, so the pool's 5rem of
+   side reach crosses the screen. That extra width becomes the layout
+   viewport. Zooming out then shows it as empty space on the right, and
+   the header, search, tagline, shortcuts and featured card all stop
+   short of the edge. The fade is a circle sized from the pool's height,
+   so the sides past the lockup were already clear. Keep the vertical
+   reach. Stay inside the hero. */
+@media (max-width: 640px) {
+  .hero-lockup::before {
+    left: 0;
+    right: 0;
+  }
+}
+
 /* ---------------------------------------------------------------------------
    White below the year (Joe, 15 Dec 2026). The ramp stays where it is the
    site's mark: the header bar, Random FRC, the hero year and the site
-   rules. Every control and badge below the year takes a plain white ring
+   rules. The letters FRC in "Definition of an FRC" keep the text ramp too.
+   Every other control and badge below the year takes a plain white ring
    and white icons, so the card photographs carry the colour. */
 :root { --quiet-ring: #ffffff; }
 
@@ -10314,7 +10370,8 @@ html, body { overscroll-behavior-y: none; }
    The franchise, the note labels and the links on a card page, and the
    method page's section headings and links, drop the ramp and take the
    same plain white as the controls below the hero year. The ramp stays on
-   the header bar, Random FRC, the hero year and the site rules.
+   the header bar, Random FRC, the hero year, the letters FRC in the
+   definition shortcut, and the site rules.
    --------------------------------------------------------------------------- */
 .detail-page .field-value,
 .detail-page .fact-list,
@@ -10486,10 +10543,26 @@ html, body { overscroll-behavior-y: none; }
 
 /* Hall of Fame takes the spare the (i) marks were using. Below 1090px
    the row clips if those marks stay, so they drop until there is room
-   again. The words on Down to footer wait until 1220px for the same reason. */
+   again. */
 @media (min-width: 1024px) and (max-width: 1089px) {
-  .toolbar .ticks .tick-row .tick-info,
-  .toolbar .foot-row .tick-info {
+  .toolbar .ticks .tick-row .tick-info {
     display: none;
+  }
+}
+
+/* The letters FRC in the home page's "Definition of an FRC" control take
+   the text ramp (Joe, 15 Dec 2026). The rest of that label stays white.
+   --ramp-ink is the ramp drawn through Random FRC and the hero year, and
+   it covers these three letters, so F is blue and C is red. */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .hero-link-frc {
+    background-image: var(--ramp-ink);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
   }
 }

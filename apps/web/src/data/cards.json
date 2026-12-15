@@ -1773,7 +1773,7 @@
     "mediaRank": null,
     "revenueBillions": 8.35,
     "categories": [
-      "ordinary-only"
+      "cards-only"
     ],
     "note": ""
   },
@@ -4720,7 +4720,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "cards-only"
     ],
     "note": "The fronts of some lower-numbered cards in this set have not been seen."
   },
@@ -4737,7 +4737,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "cards-only"
     ],
     "note": "It is not known whether this card or the Leaf Secret Wars sticker came out first in 1984."
   },
@@ -4768,7 +4768,7 @@
   {
     "id": "professor-x-1987-ci",
     "categories": [
-      "ordinary-only"
+      "cards-only"
     ],
     "noCardReason": "",
     "mediaRank": null,
@@ -4780,7 +4780,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "professor-x-1982-swop-sensation.jpg",
-    "note": "Shown when oddballs are hidden: his 1975 Cropan piece comes first. Moved from the 1984 Leaf Secret Wars sticker #63. These are printed on card with text on the back, but they were made to go in an album, and one database calls them stickers. The copy shown is mounted in an album."
+    "note": "Shown when stickers are hidden: his 1975 Cropan sticker comes first. Moved from the 1984 Leaf Secret Wars sticker #63. These are printed on card with text on the back, but they were made to go in an album, and one database calls them stickers. The copy shown is mounted in an album."
   },
   {
     "id": "nick-fury-1980-terrabusi",
@@ -4795,7 +4795,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "cards-only"
     ],
     "note": ""
   },
@@ -34270,7 +34270,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "cards-only"
     ],
     "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
     "noteKind": "info"
@@ -34288,7 +34288,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "cards-only"
     ],
     "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
     "noteKind": "info"
@@ -34342,7 +34342,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "cards-only"
     ],
     "note": "One collector site, First Ever Marvel, calls these cards food packaging inserts. An Argentine collector shows the original packet, so this site counts them as cards sold in packs.",
     "noteKind": "info"
@@ -35977,6 +35977,26 @@
     "noteKind": "info"
   },
   {
+    "id": "thanos-1984-ultra-figus-183",
+    "franchise": "Marvel",
+    "character": "Thanos",
+    "year": 1984,
+    "setInfo": "Ultra Figus Marvel Hombre Araña sticker #183 (Argentina, 1984)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The album was sold in 1984. The figuritas print a 1980 Marvel copyright, and First Ever Marvel says CGC still grades the set as 1980. His first English card is Comic Images Colossal Conflicts #79.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "thanos-1987-comic-images-colossal-conflicts-79"
+  },
+  {
     "id": "thanos-1987-comic-images-colossal-conflicts-79",
     "franchise": "Marvel",
     "character": "Thanos",
@@ -35989,10 +36009,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "Shown when stickers are hidden. This is his first card that is not a sticker, and his first in English. The Argentine sticker #183 came first, in 1984.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gambit-1990-impel-marvel-universe-139",
+    "franchise": "Marvel",
+    "character": "Gambit",
+    "year": 1990,
+    "setInfo": "Impel Marvel Universe Series I #139 ’X-Men’, Team Pictures (USA, 1990, 162 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "He is not in the 1966 Donruss, 1967 Philadelphia Gum, 1975 Topps Comic Book Heroes or 1976 Topps sticker sets, or in the 1986 Marvel Universe stickers. It is not known whether he is in the 1980 Argentine Terrabusi set or the Brazilian sets of the late 1970s, which would come before this card if he is.",
-    "noteKind": "open"
+    "note": "Card #139 is the X-Men team picture. Gambit is one of the group. Jubilee and Strong Guy share the card. His first card as the subject is Impel Marvel Universe Series II #17, from 1991.",
+    "cameo": true,
+    "noteKind": "info",
+    "starringInstead": "gambit-1991-impel-marvel-universe-ii-17"
   },
   {
     "id": "gambit-1991-impel-marvel-universe-ii-17",
@@ -36007,9 +36047,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "starring-only"
     ],
-    "note": "Two other 1991 cards also show him: Comic Images X-Men (Jim Lee art) #17, a close-up with no name on the front, and Comic Images X-Force #51. No release month was found for either Comic Images set, so either could have reached shops before this one. If one did, that card is his first. The June 1991 date for this set comes from one collecting guide and is not confirmed."
+    "note": "Two other 1991 cards also show him: Comic Images X-Men (Jim Lee art) #17, a close-up with no name on the front, and Comic Images X-Force #51. Neither has a published release month, so either could have come first. If one did, that card is the first with him as the subject."
   },
   {
     "id": "peter-griffin-2005-inkworks-p1",
@@ -37336,7 +37376,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "ordinary-only"
+      "cards-only"
     ],
     "note": ""
   },
@@ -37355,9 +37395,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "The Cropan cards are plastic cromos given away in snack cakes, so this is an oddball snack premium rather than a sticker; the year is 1975 and the month is unknown. He is not in 1966 Donruss, 1967 Philadelphia, 1967 Kool Pops or 1975 Topps, later Goblin items before 1990 are game cards (1977 Top Trumps UK, 1977 Momentum Super Quartettes in Australia) or stickers (1979 Ping Pong Brazil #13, 1981 Reyauca, 1982 Editorial Hermanos #5), and his first standard card is 1990 Impel #74. Latin American cromo albums such as Dimensão 1978 (Brazil), Fher 1980/81 (Mexico) and Terrabusi 1980 (Argentina) could hold an earlier Goblin, and Impel’s lower cards (#2 and #28 to #30, Spider-Man and Aunt May) are not known to show him.",
-    "oddball": true,
-    "ordinaryInstead": "green-goblin-1990-impel-74",
+    "note": "These plastic cromos are stickers from the Cropan album, given away in snack cakes. The year is 1975 and the month is unknown. He is not in 1966 Donruss, 1967 Philadelphia, 1967 Kool Pops or 1975 Topps, later Goblin items before 1990 are game cards (1977 Top Trumps UK, 1977 Momentum Super Quartettes in Australia) or stickers (1979 Ping Pong Brazil #13, 1981 Reyauca, 1982 Editorial Hermanos #5), and his first standard card is 1990 Impel #74. Latin American cromo albums such as Dimensão 1978 (Brazil), Fher 1980/81 (Mexico) and Terrabusi 1980 (Argentina) could hold an earlier Goblin, and Impel’s lower cards (#2 and #28 to #30, Spider-Man and Aunt May) are not known to show him.",
+    "sticker": true,
+    "cardInstead": "green-goblin-1990-impel-74",
     "noteKind": "open"
   },
   {
@@ -47473,10 +47513,10 @@
       "media",
       "rookies"
     ],
-    "note": "Piece #21 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Ciclope', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "note": "Piece #21 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Ciclope', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden.",
     "noteKind": "info",
-    "oddball": true,
-    "ordinaryInstead": "cyclops-1980-terrabusi"
+    "sticker": true,
+    "cardInstead": "cyclops-1980-terrabusi"
   },
   {
     "id": "iceman-1975-cropan-19",
@@ -47493,10 +47533,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Piece #19 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'El Hombre de Hielo', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "note": "Piece #19 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'El Hombre de Hielo', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden.",
     "noteKind": "info",
-    "oddball": true,
-    "ordinaryInstead": "iceman-1980-terrabusi-90"
+    "sticker": true,
+    "cardInstead": "iceman-1980-terrabusi-90"
   },
   {
     "id": "professor-x-1975-cropan-17",
@@ -47513,10 +47553,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Piece #17 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Profesor X', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "note": "Piece #17 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Profesor X', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden.",
     "noteKind": "info",
-    "oddball": true,
-    "ordinaryInstead": "professor-x-1987-ci"
+    "sticker": true,
+    "cardInstead": "professor-x-1987-ci"
   },
   {
     "id": "magneto-1975-cropan-24",
@@ -47533,10 +47573,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Piece #24 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Magneto', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "note": "Piece #24 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Magneto', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden.",
     "noteKind": "info",
-    "oddball": true,
-    "ordinaryInstead": "magneto-1984-ftcc"
+    "sticker": true,
+    "cardInstead": "magneto-1984-ftcc"
   },
   {
     "id": "black-panther-1975-cropan-56",
@@ -47553,10 +47593,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Piece #56 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Pantera Negra', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden. The 1977 Jotastar and F.X. Schmid card games, also oddballs, came later.",
+    "note": "Piece #56 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Pantera Negra', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden. The 1977 Jotastar and F.X. Schmid card games, also oddballs, came later.",
     "noteKind": "info",
-    "oddball": true,
-    "ordinaryInstead": "black-panther-1980-terrabusi-52"
+    "sticker": true,
+    "cardInstead": "black-panther-1980-terrabusi-52"
   },
   {
     "id": "nick-fury-1975-cropan-62",
@@ -47573,10 +47613,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Piece #62 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Nick Furia', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "note": "Piece #62 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Nick Furia', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden.",
     "noteKind": "info",
-    "oddball": true,
-    "ordinaryInstead": "nick-fury-1980-terrabusi"
+    "sticker": true,
+    "cardInstead": "nick-fury-1980-terrabusi"
   },
   {
     "id": "punisher-1975-cropan-75",
@@ -47593,10 +47633,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Piece #75 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'El Castigador', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "note": "Piece #75 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'El Castigador', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden.",
     "noteKind": "info",
-    "oddball": true,
-    "ordinaryInstead": "punisher-1987-comic-images"
+    "sticker": true,
+    "cardInstead": "punisher-1987-comic-images"
   },
   {
     "id": "silver-surfer-1975-cropan-76",
@@ -47613,10 +47653,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Piece #76 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Estela Plateada', given away in Spanish snack cakes. The pieces are plastic-coated cromos, so it counts as an oddball, and a standard card stands in when oddballs are hidden.",
+    "note": "Piece #76 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Estela Plateada', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden.",
     "noteKind": "info",
-    "oddball": true,
-    "ordinaryInstead": "silver-surfer-1980-terrabusi-55"
+    "sticker": true,
+    "cardInstead": "silver-surfer-1980-terrabusi-55"
   },
   {
     "rawPriceUsd": "$19 – $50",
