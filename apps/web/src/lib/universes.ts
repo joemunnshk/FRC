@@ -61,6 +61,7 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'Animal Crossing': 'Nintendo',
   'Star Fox': 'Nintendo',
   'Fire Emblem': 'Nintendo',
+  'Kid Icarus': 'Nintendo',
   'Pikmin': 'Nintendo',
   'Splatoon': 'Nintendo',
   'EarthBound / Mother': 'Nintendo',
