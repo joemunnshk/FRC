@@ -10302,3 +10302,54 @@ html, body { overscroll-behavior-y: none; }
   -webkit-text-fill-color: currentColor;
   color: var(--ink);
 }
+
+/* ---------------------------------------------------------------------------
+   Opened card, and white on the card and method pages (Joe, 15 Dec 2026).
+
+   The character's name stays pure white. The description, the notes, the
+   fun facts and the smaller lines that name the card (the year and the set
+   line) move toward white, so the entry reads against the page. Section
+   labels such as "The card" stay faint, so they still sit under the prose.
+
+   The franchise, the note labels and the links on a card page, and the
+   method page's section headings and links, drop the ramp and take the
+   same plain white as the controls below the hero year. The ramp stays on
+   the header bar, Random FRC, the hero year and the site rules.
+   --------------------------------------------------------------------------- */
+.detail-page .field-value,
+.detail-page .fact-list,
+.detail-page .card-note p,
+.detail-page .card-note-lead,
+.detail-page .value-badge,
+.detail-page .pop-line,
+.detail-page .cert-line,
+.detail-page .detail-info > p:not(.buy-row):not(.buy-disclosure),
+.detail-page .detail-info .meta,
+.detail-page .year-line .year {
+  color: #e8e8ec;
+}
+
+.detail-page .franchise,
+.detail-page .card-note-label,
+.detail-page .card-note a,
+.detail-page .cert-line a,
+.detail-page .related-all,
+.detail-page .detail-info :is(p, li) > a:not([class]),
+.method-page h2,
+.method-page :is(p, li, dd) > a:not([class]) {
+  background-image: none !important;
+  -webkit-text-fill-color: currentColor;
+  color: var(--ink);
+}
+
+/* The ramp was the only sign that these were links. A thin white underline
+   takes that job, on the card page and on the method page. */
+.detail-page .card-note a,
+.detail-page .cert-line a,
+.detail-page .detail-info :is(p, li) > a:not([class]),
+.method-page :is(p, li, dd) > a:not([class]) {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, var(--ink) 45%, transparent);
+}
