@@ -41,6 +41,7 @@ import {
   type CardStatus,
 } from '../lib/cards'
 import { useEasterEggs, type Egg } from '../lib/eggs'
+import { hallOfFameIds, hallOfFameSet } from '../lib/hallOfFame'
 import { cardContext, ref as cardRef } from '../lib/cardContext'
 import {
   DEFAULT_SORT,
@@ -458,6 +459,8 @@ export function HomePage() {
   const noOddballs = params.odd === true
   /* "Hide cameos" (Joe, 12 Dec 2026). */
   const noCameos = params.cameo === true
+  /* Hall of Fame: the set in data/hall-of-fame.json. Empty until Card Research writes it. */
+  const hallOn = params.hall === true
   const hide = useMemo(
     () => ({ stickers: cardsOnly, oddballs: noOddballs, cameos: noCameos }),
     [cardsOnly, noOddballs, noCameos],
@@ -967,10 +970,11 @@ export function HomePage() {
   /** Whether anything inside the collapsed drawer is actually doing work. */
   const ticksChanged = tcgOnly || cardsOnly || noOddballs || noCameos || !picturesOnly
   const filtersChanged =
-    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || noCameos || !picturesOnly || sort !== DEFAULT_SORT[tab]
+    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || noCameos || !picturesOnly || sort !== DEFAULT_SORT[tab] || hallOn
 
   const matches = useCallback(
     (card: Card) => {
+      if (hallOn && !hallOfFameSet.has(card.id)) return false
       // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
       const query = fold(search.trim())
       const matchesQuery = query === '' || matchesSearch(card, query)
@@ -989,7 +993,7 @@ export function HomePage() {
       }
       return matchesQuery && (universe === 'All' || getUniverse(card.franchise) === universe)
     },
-    [search, universe, isPokemon, gen, region, dexType],
+    [search, universe, isPokemon, gen, region, dexType, hallOn],
   )
 
   const filtered = useMemo(() => {
@@ -1120,7 +1124,7 @@ export function HomePage() {
   function goTo(nextTab: Tab, nextView: View, keep?: GallerySearch) {
     navigate({
       to: listPath(nextTab, nextView),
-      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, odd: params.odd, cameo: params.cameo, nopics: params.nopics, ...keep }),
+      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, odd: params.odd, cameo: params.cameo, nopics: params.nopics, hall: params.hall, ...keep }),
       resetScroll: false,
     } as unknown as NavArgs)
   }
@@ -1183,6 +1187,7 @@ export function HomePage() {
       cards: undefined,
       odd: undefined,
       nopics: undefined,
+      hall: undefined,
       sort: DEFAULT_SORT[tab],
     })
   }
@@ -1466,6 +1471,17 @@ export function HomePage() {
               <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </button>
+          {/* Same box as the switches beside it. The set lives in
+              hall-of-fame.json. With that list empty, the button still
+              works and the gallery says so. */}
+          <button
+            type="button"
+            className={`hof-btn${hallOn ? ' on' : ''}`}
+            aria-pressed={hallOn}
+            onClick={() => update({ hall: hallOn ? undefined : true })}
+          >
+            <span>Hall of Fame</span>
+          </button>
           <div id="tick-options" className={`ticks${showTicks ? ' is-open' : ''}`} role="group" aria-labelledby="ticks-label">
             <span id="ticks-label" className="ticks-label">Show</span>
             {/* Franchise firsts narrows Rookies to each franchise's first
@@ -1623,24 +1639,35 @@ export function HomePage() {
           the moment it was needed. It sits outside both views now. */}
       {filtered.length === 0 && (
         <div className="empty-state">
-          <p>
-            {hiddenMatches > 0
-              ? `${hiddenMatches === 1 ? '1 match has' : `${hiddenMatches} matches have`} no picture yet.`
-              : 'No cards match your search.'}
-          </p>
-          {otherTabMatches.map(([t, n]) => (
-            <button key={t} className="reset-filters" onClick={() => goTo(t, 'gallery', { q: params.q })}>
-              {n === 1 ? '1 match' : `${n} matches`} in {TAB_LABELS[t]} →
-            </button>
-          ))}
-          {hiddenMatches > 0 && (
-            <button className="reset-filters" onClick={() => update({ nopics: true })}>
-              Show cards without pictures
-            </button>
+          {hallOn && hallOfFameIds.length === 0 ? (
+            <>
+              <p>No cards are in the Hall of Fame yet.</p>
+              <button type="button" className="reset-filters" onClick={() => update({ hall: undefined })}>
+                Show every card
+              </button>
+            </>
+          ) : (
+            <>
+              <p>
+                {hiddenMatches > 0
+                  ? `${hiddenMatches === 1 ? '1 match has' : `${hiddenMatches} matches have`} no picture yet.`
+                  : 'No cards match your search.'}
+              </p>
+              {otherTabMatches.map(([t, n]) => (
+                <button key={t} className="reset-filters" onClick={() => goTo(t, 'gallery', { q: params.q })}>
+                  {n === 1 ? '1 match' : `${n} matches`} in {TAB_LABELS[t]} →
+                </button>
+              ))}
+              {hiddenMatches > 0 && (
+                <button className="reset-filters" onClick={() => update({ nopics: true })}>
+                  Show cards without pictures
+                </button>
+              )}
+              <button className="reset-filters" onClick={resetFilters}>
+                Reset all filters
+              </button>
+            </>
           )}
-          <button className="reset-filters" onClick={resetFilters}>
-            Reset all filters
-          </button>
         </div>
       )}
 
