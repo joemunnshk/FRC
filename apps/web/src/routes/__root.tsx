@@ -184,22 +184,16 @@ function RootLayout() {
       {/* The gallery, the toolbar, the h1 and all 320 card pages used to sit
           outside every landmark: the page had only a header and a footer. */}
       <main id="main" tabIndex={-1}>
-        {/* Phones: a search box at the top of the page that scrolls away
-            with it, as well as the one pinned at the bottom (Joe, 13 Dec,
-            after octagon.cards). Hidden above 640px, where the top bar has
-            its own. */}
-        <div className="top-search-m">
-          <SiteSearch id="site-search-top" placeholder="Search characters, franchises, sets" shortcut={false} />
-        </div>
         <Outlet />
       </main>
-      {/* Phones: search, and on a list Filters and Random, pinned to the
-          bottom of the screen under the thumb (Joe, 12 Dec 2026, option A).
-          The list puts its two buttons into the slot. */}
+      {/* Phones: the only search, with Filters and Random, pinned under the
+          thumb (Joe, 12 Dec 2026, option A; the field under the header
+          removed 15 Dec). A list page puts its two buttons into the slot.
+          Matches open above this field. */}
       <PhoneChromeInset />
       <div className="bottombar">
         <div className="bottombar-pill">
-          <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} suggest={false} />
+          <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
           <div id="bottombar-slot" className="bottombar-slot" />
         </div>
       </div>

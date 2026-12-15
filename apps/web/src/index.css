@@ -8574,26 +8574,6 @@ main h1:not(.hero-title, .sr-only, .detail-info h1),
   }
 }
 
-.top-search-m {
-  display: none;
-}
-
-@media (max-width: 640px) {
-  .top-search-m {
-    display: block;
-    padding: 0.75rem 16px 0.25rem;
-  }
-
-  .top-search-m .topbar-search {
-    height: 46px;
-    padding-left: 0.85rem;
-  }
-
-  .top-search-m .topbar-search input {
-    font-size: 16px;
-  }
-}
-
 /* ---------------------------------------------------------------------------
    Search hint: "Press /", the key in its own chip (Joe, 13 Dec 2026).
    --------------------------------------------------------------------------- */
@@ -9400,6 +9380,28 @@ body {
 .search-suggest-group { justify-content: space-between; padding-top: 0.6rem; padding-bottom: 0.6rem; }
 .search-suggest-head:not(:first-child) { margin-top: 0.5rem; }
 
+/* On a phone the only search is the pinned bar. A list under that field
+   would leave the screen, so it opens above the bar, as wide as the bar. */
+@media (max-width: 640px) {
+  .bottombar-pill {
+    position: relative;
+  }
+
+  .bottombar .topbar-search {
+    position: static;
+  }
+
+  .bottombar .search-suggest {
+    top: auto;
+    bottom: calc(100% + 14px);
+    left: 0;
+    right: 0;
+    min-width: 0;
+    width: auto;
+    max-height: min(58dvh, 28rem);
+  }
+}
+
 /* Franchise and Sort read like the switches beside them: one weight, one
    colour, and a picked franchise only turns the box yellow (Joe, 13 Dec). */
 .toolbar .controls .pill-select { color: #e8e9ec; }
@@ -10058,7 +10060,6 @@ html, body { overscroll-behavior-y: none; }
    it used to look like. The bottom bar is the exception: it is glass, and
    a solid search or button would hide the cards behind that strip. */
 @media (max-width: 640px) {
-  .top-search-m .topbar-search { background: color-mix(in srgb, #000 28%, var(--bg-page)); }
   .topbar .topbar-search { background: color-mix(in srgb, #000 28%, #0b0b0d); }
 
   .bottombar .topbar-search {
@@ -10611,5 +10612,15 @@ html, body { overscroll-behavior-y: none; }
     -webkit-text-fill-color: transparent;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
+  }
+}
+
+/* Phone: once the search under the header was removed, the tagline sat a
+   little far below the bar (Joe, 15 Dec). 8px less padding, and it still
+   clears the bar. This follows the hero's 1rem padding, which would
+   otherwise win over an earlier phone rule. */
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 8px;
   }
 }
