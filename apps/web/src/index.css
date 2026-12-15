@@ -10266,6 +10266,20 @@ html, body { overscroll-behavior-y: none; }
   pointer-events: none;
 }
 
+/* On a phone the lockup already spans the hero, so the pool's 5rem of
+   side reach crosses the screen. That extra width becomes the layout
+   viewport. Zooming out then shows it as empty space on the right, and
+   the header, search, tagline, shortcuts and featured card all stop
+   short of the edge. The fade is a circle sized from the pool's height,
+   so the sides past the lockup were already clear. Keep the vertical
+   reach. Stay inside the hero. */
+@media (max-width: 640px) {
+  .hero-lockup::before {
+    left: 0;
+    right: 0;
+  }
+}
+
 /* ---------------------------------------------------------------------------
    White below the year (Joe, 15 Dec 2026). The ramp stays where it is the
    site's mark: the header bar, Random FRC, the hero year and the site
