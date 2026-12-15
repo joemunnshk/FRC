@@ -8037,24 +8037,38 @@ body {
    It is a glass strip: 46% of the page colour, blurred, so the cards
    behind it stay vaguely visible (Joe, 15 Dec).
 
-   bottom: 0 is the layout viewport's bottom edge, and on iPhone Safari the
-   address bar covers that edge. --chrome-bottom is the covered strip,
-   measured from the visual viewport, so the bar stays in view while the
-   address bar shows and while it hides. 0 until that measurement runs.
-   The home indicator inset stays in the padding. Once the browser chrome
-   already covers that strip, the inset is not added again, or the search
-   would sit in a gap above the address bar. */
+   The glass is anchored at the layout viewport's bottom edge. On iPhone
+   Safari the address bar covers that edge, and --chrome-bottom is the
+   covered strip, measured from the visual viewport. It stays 0 until that
+   measurement runs. The glass keeps painting through the strip, so cards
+   there stay vaguely visible too, including behind the address bar.
+
+   The search row stays above the strip. It sits 6px lower than it did when
+   the whole bar was lifted by --chrome-bottom, and 2px remains between the
+   row and the measured edge so the address bar does not cover it. When the
+   chrome already covers the home indicator, that inset is not added again. */
 @media (max-width: 640px) {
+  :root {
+    --chrome-tighten: 6px;
+    --bottom-search-gap: calc(
+      8px + max(0px, var(--chrome-bottom, 0px) - var(--chrome-tighten)) +
+        max(0px, env(safe-area-inset-bottom, 0px) - var(--chrome-bottom, 0px))
+    );
+  }
+
   .bottombar {
     left: 0;
     right: 0;
-    bottom: var(--chrome-bottom, 0px);
-    padding: 8px 10px calc(8px + max(0px, env(safe-area-inset-bottom, 0px) - var(--chrome-bottom, 0px)));
+    bottom: 0;
+    padding: 8px 10px var(--bottom-search-gap);
     border-top: 1px solid rgba(255, 255, 255, 0.16);
     background: color-mix(in srgb, var(--bg-page) 46%, transparent);
     -webkit-backdrop-filter: saturate(1.3) blur(16px);
     backdrop-filter: saturate(1.3) blur(16px);
     box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.2);
+    /* The glass reaches the screen bottom. Taps on that strip pass
+       through to the cards. The search row still accepts taps. */
+    pointer-events: none;
   }
 
   .bottombar-pill {
@@ -8063,14 +8077,15 @@ body {
     border-radius: 0;
     background: none;
     box-shadow: none;
+    pointer-events: auto;
   }
 
   body {
-    padding-bottom: calc(66px + max(var(--chrome-bottom, 0px), env(safe-area-inset-bottom, 0px)));
+    padding-bottom: calc(58px + var(--bottom-search-gap));
   }
 
   .back-top {
-    bottom: calc(74px + max(var(--chrome-bottom, 0px), env(safe-area-inset-bottom, 0px))) !important;
+    bottom: calc(66px + var(--bottom-search-gap)) !important;
   }
 }
 
