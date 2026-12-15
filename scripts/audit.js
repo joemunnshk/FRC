@@ -237,8 +237,12 @@ for (const c of cards) {
   {
     const ch = c.character.toLowerCase().replace(/\s*\(.*\)\s*/g, '').trim()
     const fr = c.franchise.toLowerCase()
-    const titleCharacter = ch.length > 2 && (fr.includes(ch) || ch.includes(fr))
-    const first = (c.setInfo.split(/shown:/i)[0].match(/#\s?([A-Za-z]{0,3})(\d+)/) || [])[2]
+    const head = c.setInfo.split(/shown:/i)[0]
+    // The set must be named for them too, not just the franchise: Venom at
+    // #3 of a Spider-Man set or Aquaman at #40 of Foldees is no suspicion.
+    const setName = head.split(/#/)[0].toLowerCase()
+    const titleCharacter = ch.length > 2 && (fr.includes(ch) || ch.includes(fr)) && setName.includes(ch)
+    const first = (head.match(/#\s?([A-Za-z]{0,3})(\d+)/) || [])[2]
     if (titleCharacter && first && Number(first) !== 1 && !c.note) {
       add('G. set’s own character is not on card #1', `${id} — indexes #${first} of a set named for them`)
     }
