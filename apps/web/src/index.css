@@ -10265,3 +10265,40 @@ html, body { overscroll-behavior-y: none; }
   background: radial-gradient(closest-side, var(--bg-page) 45%, color-mix(in srgb, var(--bg-page) 70%, transparent) 70%, transparent);
   pointer-events: none;
 }
+
+/* ---------------------------------------------------------------------------
+   White below the year (Joe, 15 Dec 2026). The ramp stays where it is the
+   site's mark: the header bar, Random FRC, the hero year and the site
+   rules. Every control and badge below the year takes a plain white ring
+   and white icons, so the card photographs carry the colour. */
+:root { --quiet-ring: #ffffff; }
+
+.hero-link::after,
+.tile-tag::after,
+.toolbar .ticks .tick-row:has(input:checked)::after,
+.fix-link:not(.topbar .fix-link)::after,
+.new-more::after,
+.card-grid .card-tile:hover .tile-thumb::after,
+.toolbar .controls .pill-select.w-universe:has(option[value="All"]:not(:checked))::after,
+.toolbar .controls .pill-select.is-set::after {
+  background: var(--quiet-ring);
+}
+.new-count-badge { background: var(--quiet-ring); color: #16191e; }
+.toolbar .tabs .tab.active { background-image: linear-gradient(var(--quiet-ring), var(--quiet-ring)); }
+
+.hero-link-icon,
+.coll-check,
+.hero-link-arrow,
+.hero-link:hover .hero-link-arrow,
+.toolbar .ticks .tick-row:has(input:checked) .tick-info {
+  color: var(--ink);
+}
+
+.result-count,
+.card-tile:hover h2,
+.card-tile .tile-note,
+.toolbar .tabs .tab.active .tab-count {
+  background-image: none !important;
+  -webkit-text-fill-color: currentColor;
+  color: var(--ink);
+}
