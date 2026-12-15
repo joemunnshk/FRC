@@ -52,18 +52,19 @@ function NotFound() {
 }
 
 /**
- * Phones: keep the bottom bar above the browser chrome.
+ * Phones: measure the strip the browser chrome covers along the bottom.
  *
- * `position: fixed; bottom: 0` is the bottom of the layout viewport. On
+ * position: fixed and bottom: 0 is the bottom of the layout viewport. On
  * iPhone Safari the address bar covers that edge. The layout viewport does
  * not always shrink when the address bar shows, and it does not always grow
- * when the address bar hides, so a bar glued to `bottom: 0` slides under the
- * chrome or sits where the chrome used to be.
+ * when the address bar hides.
  *
  * The visual viewport is the area actually on screen. Its bottom edge, in
- * layout coordinates, is `offsetTop + height`. The gap under that edge is
- * how far the bar has to rise. Pinch-zoom changes the same numbers for a
- * different reason, so a zoomed page keeps the last inset.
+ * layout coordinates, is offsetTop plus height. The gap under that edge is
+ * --chrome-bottom. The glass paints through that gap. The search row sits
+ * just above it, so the address bar does not cover the search. Pinch-zoom
+ * changes the same numbers for a different reason, so a zoomed page keeps
+ * the last inset.
  */
 function PhoneChromeInset() {
   useEffect(() => {
