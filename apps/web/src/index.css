@@ -10372,9 +10372,10 @@ html, body { overscroll-behavior-y: none; }
 /* ---------------------------------------------------------------------------
    White below the year (Joe, 15 Dec 2026). The ramp stays where it is the
    site's mark: the header bar, Random FRC, the hero year and the site
-   rules. The letters FRC in "Definition of an FRC" keep the text ramp too.
-   Every other control and badge below the year takes a plain white ring
-   and white icons, so the card photographs carry the colour. */
+   rules. The home shortcut "Definition of an FRC" is plain white in full,
+   the letters FRC included (Joe, 15 Dec 2026). Every other control and
+   badge below the year takes a plain white ring and white icons, so the
+   card photographs carry the colour. */
 :root { --quiet-ring: #ffffff; }
 
 .hero-link::after,
@@ -10418,8 +10419,8 @@ html, body { overscroll-behavior-y: none; }
    The franchise, the note labels and the links on a card page, and the
    method page's section headings and links, drop the ramp and take the
    same plain white as the controls below the hero year. The ramp stays on
-   the header bar, Random FRC, the hero year, the letters FRC in the
-   definition shortcut, and the site rules.
+   the header bar, Random FRC, the hero year and the site rules. The
+   definition shortcut is plain white too, letters included.
    --------------------------------------------------------------------------- */
 .detail-page .field-value,
 .detail-page .fact-list,
@@ -10595,23 +10596,6 @@ html, body { overscroll-behavior-y: none; }
 @media (min-width: 1024px) and (max-width: 1089px) {
   .toolbar .ticks .tick-row .tick-info {
     display: none;
-  }
-}
-
-/* The letters FRC in the home page's "Definition of an FRC" control take
-   the text ramp (Joe, 15 Dec 2026). The rest of that label stays white.
-   --ramp-ink is the ramp drawn through Random FRC and the hero year, and
-   it covers these three letters, so F is blue and C is red. */
-@supports ((-webkit-background-clip: text) or (background-clip: text)) {
-  .hero-link-frc {
-    background-image: var(--ramp-ink);
-    background-repeat: no-repeat;
-    background-size: 100% 100%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
   }
 }
 

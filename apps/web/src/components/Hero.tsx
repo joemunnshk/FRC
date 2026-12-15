@@ -175,7 +175,7 @@ export function Hero({ onRandom, heading }: { onRandom?: () => void; heading?: s
         <nav className="hero-links" aria-label="Shortcuts">
           <Link to="/method/" className="hero-link">
             <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M3 2.5h7.5L13 5v8.5H3z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" /><path d="M5.5 7h5M5.5 9.5h5M5.5 12h3" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" /></svg>
-            <span>Definition of an <span className="hero-link-frc">FRC</span></span>
+            <span>Definition of an FRC</span>
             <span className="hero-link-arrow" aria-hidden="true">→</span>
           </Link>
           <Link to="/new/" className="hero-link">
