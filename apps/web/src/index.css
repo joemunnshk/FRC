@@ -8980,10 +8980,12 @@ body {
   font-size: 0.85rem;
 }
 
+/* Column titles are white (Joe, 15 Dec). The links under them stay
+   the softer grey. */
 .site-foot .foot-col h2 {
   margin-bottom: 0.4rem;
   font-size: 0.7rem;
-  color: var(--ink-soft);
+  color: var(--ink);
 }
 
 .site-foot .foot-home {
