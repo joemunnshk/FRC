@@ -1718,8 +1718,8 @@ export function HomePage() {
             No picture, and read as another sort. It now stands in the
             column of the first row's last card. On a wide window that
             card is Popeye, so the control is just above him and below
-            the No picture switch, stacked the way Back to top is, with
-            the arrow turned down. */}
+            the No picture switch. It is the same one-line pill as Back
+            to top, with the arrow turned down. */}
         <div className="to-foot-slot">
           <button type="button" className="to-foot" onClick={scrollToFooter}>
             <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
