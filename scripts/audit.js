@@ -408,11 +408,11 @@ Object.entries(seen).forEach(([k, v]) => {
 
 // ---- shop searches ----
 // The eBay and Mercari links are built from the set line, not stored, so no
-// field check above ever looks at them. Until 12 Dec 2026 they used the whole
-// line, dates, countries and print runs included; eBay needs every word to
-// match, and many searches found almost nothing. Nobody noticed because a
-// search that finds nothing fails silently. This checks what the site
-// actually builds, using the compiled buyQuery from the last build.
+// field check above ever looks at them. eBay needs every word to match, and a
+// search that finds nothing fails silently. The query is the maker, the game
+// and the character, plus a year and a short number on a pre-1993 card.
+// This checks what the site actually builds, using the compiled buyQuery
+// from the last build.
 async function shopSearches() {
   const ssr = ROOT + '/dist-ssr/entry-server.js'
   if (!fs.existsSync(ssr)) {
@@ -431,24 +431,27 @@ async function shopSearches() {
     if (c.virtual || !c.setInfo || /^(No trading card release|No card identified)/.test(c.setInfo)) continue
     const q = buyQuery(c)
     const words = q.split(/\s+/).length
-    const name = shopName(c.character.replace(/\s*\(.*?\)/g, '').trim())
+    // Pass the franchise: a group card is searched under it, not under every name.
+    const name = shopName(c.character.replace(/\s*\(.*?\)/g, '').trim(), c.franchise)
     const why = []
     // Long names are fine (Exodia the Forbidden One); a long set part is not.
-    if (words - name.split(/\s+/).length > 9) why.push(`${words} words`)
-    if (words < 3) why.push('under 3 words')
+    if (words - name.split(/\s+/).length > 6) why.push(`${words} words`)
+    if (words < 2) why.push('under 2 words')
     // The character's own name is not a month (May, of Pokémon).
-    if (MONTH.test(q.replace(new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i'), ''))) why.push('a month')
+    if (name && MONTH.test(q.replace(new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i'), ''))) why.push('a month')
     if (COUNTRY.test(q)) why.push('a country')
     if (NOISE.test(q) || (q.includes(':') && !name.includes(':'))) why.push('reader-only wording')
-    if (!q.toLowerCase().includes(name.toLowerCase())) why.push('no character name')
-    // A printed number in the set line should survive into the search.
-    // Modern non-Pokémon cards leave the number out on purpose (see buyQuery).
-    const loose = c.year >= 1993 && !/Pok[eé]mon/i.test(c.setInfo + c.franchise)
-    const n = loose || /shown:/i.test(c.setInfo) ? null : c.setInfo.match(/#\s*([\w/-]+)|\bNo\.\s*(\d+)|\b(\d{2,3}\/[\w-]+)/)
-    if (n) {
-      const norm = (t) => t.toLowerCase().replace(/(^|[^\d])0+(?=\d)/g, '$1')
-      if (!norm(q).includes(norm(n[1] || n[2] || n[3]))) why.push(`card number ${n[0].trim()} dropped`)
-    }
+    if (!name || !q.toLowerCase().includes(name.toLowerCase())) why.push('no character name')
+    // A 1 to 3 digit number on a pre-1993, non-Pokémon card should survive.
+    // Fractions, product codes and run ranges are left out on purpose (see buyQuery):
+    // sellers do not write them the way the set line does.
+    const vintageNum =
+      c.year < 1993 &&
+      !/Pok[eé]mon/i.test(`${c.setInfo} ${c.franchise}`) &&
+      !/shown:/i.test(c.setInfo) &&
+      !/cards\s+\d+\s*[–—-]\s*\d+/i.test(c.setInfo)
+    const n = vintageNum ? c.setInfo.split(/shown:/i)[0].match(/#\s*0*(\d{1,3})\b|\bNo\.\s*0*(\d{1,3})\b/i) : null
+    if (n && !q.includes(`#${n[1] || n[2]}`)) why.push(`card number ${n[0].trim()} dropped`)
     if (why.length) add(`shop search: ${why[0].replace(/^\d+ words$/, 'too long').replace(/^card number .*/, 'card number dropped')}`, `${c.id}  [${why.join(', ')}]  "${q}"`)
   }
 }
