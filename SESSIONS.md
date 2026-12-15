@@ -59,7 +59,7 @@ belongs to another chat, tell Joe which one.
 - Leads in CHARACTERS-TO-INDEX.md: Arale, Kenshiro, Kinnikuman.
 - Waiting on Joe: photos of his 2012 Bandai Uncharted Elena and Schäfer
   cards; whether an 18 to 20 cm Jump "Hoyoyo Card" leaf counts (Arale).
-- Finding Nemo: if #01 "Father Marlin" shows Nemo, it becomes his card.
+- Finding Nemo: settled. #01 ‘Father Marlin’ shows a small Nemo in the bottom border, so it is his first card, as a cameo. #02 ‘Nemo’ is the card shown when cameos are hidden.
 
 ## UI: state as of 15 Dec
 
