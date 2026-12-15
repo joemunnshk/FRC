@@ -10225,3 +10225,43 @@ html, body { overscroll-behavior-y: none; }
     padding: 0 1.1rem;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Tagline, 15 Dec (Joe): "The definitive archive of every single Fictional
+   Rookie Card." Set in the wordmark's own family, italic and regular
+   weight, so it reads as the wordmark's strapline rather than a second
+   headline in bold sans. */
+.hero-title,
+.hero-lockup .hero-title {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+@media (min-width: 641px) {
+  .hero-lockup .hero-title {
+    margin-top: 0.4rem;
+    font-size: clamp(1.4rem, 2.1vw, 1.85rem);
+  }
+}
+
+/* The mesh could crowd the white lettering of the wordmark and tagline. A
+   soft pool of the page colour sits behind the lockup and fades out to
+   nothing, so the eyes stay visible around it but go quiet under the
+   words. No edge, no box. */
+.hero-lockup {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero-lockup::before {
+  content: '';
+  position: absolute;
+  inset: -2.5rem -5rem;
+  z-index: -1;
+  background: radial-gradient(closest-side, var(--bg-page) 45%, color-mix(in srgb, var(--bg-page) 70%, transparent) 70%, transparent);
+  pointer-events: none;
+}

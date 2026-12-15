@@ -160,12 +160,12 @@ export function Hero({ onRandom, heading }: { onRandom?: () => void; heading?: s
           <>
             <h1 className="sr-only">{heading}</h1>
             <p id="hero-title" className="hero-title">
-              The first card ever printed, for every character.
+              The definitive archive of every single Fictional Rookie Card.
             </p>
           </>
         ) : (
           <h1 id="hero-title" className="hero-title">
-            The first card ever printed, for every character.
+            The definitive archive of every single Fictional Rookie Card.
           </h1>
         )}
         </div>
