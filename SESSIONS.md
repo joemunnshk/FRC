@@ -66,10 +66,15 @@ belongs to another chat, tell Joe which one.
 - Hero tagline: "The definitive archive of every single Fictional Rookie
   Card." in italic Instrument Serif, with a soft page-colour pool behind the
   lockup to quiet the eye mesh.
-- Colour: the blue-to-red ramp stays on the header bar, Random FRC and the
-  hero year; everything below the year is white (block at the end of
-  apps/web/src/index.css). Open question for Joe: should card pages and the
-  method page (links, franchise label, note labels) go white too?
+- Colour: the blue-to-red ramp stays on the header bar, Random FRC, the
+  hero year and the site rules. Everything below the year on the home page
+  is white (block at the end of apps/web/src/index.css). Joe, 15 Dec: card
+  pages and the method page go white the same way. On a card page the
+  franchise label, the note labels and the links are plain white. On the
+  method page the section headings and the links are plain white.
+- Opened card: the description, the notes, the fun facts, the year and the
+  set line are nearer white (#e8e8ec) so they contrast with the page. The
+  character's name stays pure white. The small section labels stay faint.
 - Badge logo arcs were re-centred with dx (Logo.tsx and the two SVGs).
 - Phones: a card opens /cards/<id>/ with a Random button; the overlay is
   desktop only.
