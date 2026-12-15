@@ -7920,20 +7920,22 @@ body {
    It is a glass strip: 46% of the page colour, blurred, so the cards
    behind it stay vaguely visible (Joe, 15 Dec).
 
-   On iOS 26 the URL pill floats outside the layout viewport. bottom: 0 is
-   the viewport edge, about 12px above that pill, and the old visual-viewport
-   measure stays 0, so the glass used to stop there and the cards under the
-   pill stayed sharp. --chrome-outside is the height of that strip, from the
-   viewport edge to the screen bottom. The bar's box drops by that amount.
-   --url-lip is the gap from the viewport edge down to the top of the pill,
-   measured on Joe's 15 Dec screenshot. The search row's bottom edge meets
-   the pill. The same glass fills from that edge to the screen bottom, around
-   the pill and behind it.
+   On iOS 26 the URL floats outside the visual viewport, and Safari does
+   not paint position:fixed there. bottom: 0 is that edge. A negative
+   bottom is clipped, so the glass stops and the cards under the URL stay
+   sharp. html.ios-safari-bar takes the bar out of the fixed layer. The
+   script translates it onto the visual bottom. --chrome-outside is how
+   far the glass continues below that edge, far enough to reach the
+   screen. --url-lip is the gap from the edge down to the top of the URL,
+   12px for the collapsed pill and 17px for the expanded controls.
+   The search row meets the URL. The same glass fills the strip around
+   the controls and behind them.
 
-   --chrome-bottom is chrome that covers the layout viewport, such as the
-   keyboard. The row sits on top of that instead. When neither is set, 8px
-   of glass remains under the row. A home-indicator inset is added only when
-   the browser chrome does not already cover it. */
+   --chrome-bottom is chrome that covers the layout viewport on other
+   phones, such as the keyboard. The row sits on top of that instead.
+   When neither is set, 8px of glass remains under the row. A home
+   indicator inset is added only when the browser chrome does not
+   already cover it. */
 @media (max-width: 640px) {
   :root {
     --url-lip: 12px;
@@ -7952,7 +7954,7 @@ body {
   .bottombar {
     left: 0;
     right: 0;
-    bottom: calc(-1 * var(--chrome-outside, 0px));
+    bottom: 0;
     padding: 8px 10px var(--bottom-search-gap);
     border-top: 1px solid rgba(255, 255, 255, 0.16);
     background: color-mix(in srgb, var(--bg-page) 46%, transparent);
@@ -7975,6 +7977,19 @@ body {
 
   body {
     padding-bottom: calc(58px + var(--bottom-search-gap) - var(--chrome-outside, 0px));
+  }
+
+  /* Fixed boxes stop at the visual viewport, so the bar has to live in
+     the scrolling layer to paint under the URL. top: 0 is the layout
+     position. The script's translateY is the visual one. */
+  html.ios-safari-bar #root {
+    position: relative;
+  }
+
+  html.ios-safari-bar .bottombar {
+    position: absolute;
+    top: 0;
+    bottom: auto;
   }
 }
 
