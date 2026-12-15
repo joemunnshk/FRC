@@ -199,7 +199,7 @@ function RootLayout() {
                   Also printed under every eBay button. */}
               <p className="foot-fine">{EBAY_DISCLOSURE}</p>
             </div>
-            <p className="foot-owner">The site owner works in trading cards and owns multiple fictional rookies.</p>
+            <p className="foot-owner">The site owner works in trading cards and owns multiple Fictional Rookie Cards.</p>
           </div>
         </div>
       </footer>
