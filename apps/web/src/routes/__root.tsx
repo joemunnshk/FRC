@@ -255,7 +255,7 @@ function RootLayout() {
       <footer className="site-foot">
         {/* Laid out after octagon.cards (Joe, 13 Dec): the panel colour the
             lists sit on, the brand ramp along the top edge, the name and a
-            line on what the site is, four labelled columns, then the small
+            line on what the site is, five labelled columns, then the small
             print. */}
         <div className="foot-inner">
           <div className="foot-top">

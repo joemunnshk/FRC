@@ -8978,9 +8978,11 @@ body {
   padding-top: 3.5rem;
 }
 
+/* Brand, then Lists, Famous firsts, Learn, Help and Follow on one line
+   (Joe, 15 Dec). */
 .site-foot .foot-top {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) repeat(4, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.4fr) repeat(5, minmax(0, 1fr));
   column-gap: 1.5rem;
   row-gap: 2.5rem;
 }
@@ -9033,7 +9035,9 @@ body {
 
 @media (max-width: 1000px) {
   .site-foot .foot-top {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    /* The brand takes the full width. The five columns share the line
+       under it. */
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 
   .site-foot .foot-brand {
