@@ -265,11 +265,14 @@ for (const c of cards) {
 const indexed = cards.filter((c) => NAMES_A_CARD(c) && (c.categories || []).some((k) => k === 'rookies' || k === 'pokemon')).length
 const homeDesc =
   `The first trading card ever printed for ${indexed} fictional characters. Dated, sourced, priced from sold listings, and shown as it was printed.`
+/* The site's own accounts, read from src/lib/social.ts so there is one list. */
+const sameAs = [...readFileSync(join(root, 'src', 'lib', 'social.ts'), 'utf8').matchAll(/'(https:\/\/[^']+)'/g)].map((m) => m[1])
 const homeHead = [
   `<title>Fictional Rookie Cards | The first card for every character</title>`,
   `<meta name="description" content="${esc(homeDesc)}" />`,
   `<link rel="canonical" href="${SITE}/" />`,
   `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Fictional Rookie Cards', url: `${SITE}/`, description: homeDesc })}</script>`,
+  `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: 'Fictional Rookie Cards', url: `${SITE}/`, logo: `${SITE}/apple-touch-icon.png`, email: 'joe@fictionalrookiecards.com', sameAs })}</script>`,
   `<meta property="og:type" content="website" />`,
   `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
   `<meta property="og:title" content="Fictional Rookie Cards" />`,

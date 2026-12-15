@@ -7,6 +7,7 @@ import { ViewCounter } from '../components/ViewCounter'
 import { EBAY_DISCLOSURE } from '../lib/cardBasics'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LEGAL_READY } from '../lib/legal'
+import { SOCIAL } from '../lib/social'
 import SITE_STATS from '../data/site-stats.json'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 import { warmBeforeLeaving } from '../lib/warmPage'
@@ -181,6 +182,12 @@ function RootLayout() {
               {SUBMISSIONS_OPEN && <Link to="/contribute/">Suggest Changes</Link>}
               {LEGAL_READY && <Link to="/terms/">Terms</Link>}
               {LEGAL_READY && <Link to="/privacy/">Privacy</Link>}
+            </nav>
+            <nav className="foot-col" aria-label="Follow">
+              <h2>Follow</h2>
+              {SOCIAL.map(([name, url]) => (
+                <a key={name} href={url} rel="me noopener" target="_blank">{name}</a>
+              ))}
             </nav>
           </div>
           <div className="foot-base">
