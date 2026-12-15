@@ -7990,7 +7990,7 @@ body {
     padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
   }
 
-  .back-top {
+  .to-top {
     bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important;
   }
 }
@@ -8094,7 +8094,7 @@ body {
     padding-bottom: calc(58px + var(--bottom-search-gap) - var(--chrome-outside, 0px));
   }
 
-  .back-top {
+  .to-top {
     bottom: calc(66px + var(--bottom-search-gap) - var(--chrome-outside, 0px)) !important;
   }
 }
@@ -9058,6 +9058,20 @@ body {
 
   .site-foot .foot-base .foot-fine {
     text-align: left;
+  }
+}
+
+/* Under 360px the right-hand column runs through the round Back to top.
+   The links stack in one column, and the footer keeps a lane on the right
+   the width of that button: 3.25rem, plus the 1.25rem it sits off the
+   screen, plus a small gap, minus the gutter already there. */
+@media (max-width: 359px) {
+  .site-foot .foot-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-foot .foot-inner {
+    padding-right: calc(3.25rem + max(1.25rem, env(safe-area-inset-right, 0px)) + 0.5rem - var(--gutter));
   }
 }
 
