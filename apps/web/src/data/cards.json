@@ -35977,6 +35977,26 @@
     "noteKind": "info"
   },
   {
+    "id": "thanos-1984-ultra-figus-183",
+    "franchise": "Marvel",
+    "character": "Thanos",
+    "year": 1984,
+    "setInfo": "Ultra Figus Marvel Hombre Araña sticker #183 (Argentina, 1984)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The album was sold in 1984. The figuritas print a 1980 Marvel copyright, and First Ever Marvel says CGC still grades the set as 1980. His first English card is Comic Images Colossal Conflicts #79.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "thanos-1987-comic-images-colossal-conflicts-79"
+  },
+  {
     "id": "thanos-1987-comic-images-colossal-conflicts-79",
     "franchise": "Marvel",
     "character": "Thanos",
@@ -35989,10 +36009,30 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "cards-only"
+    ],
+    "note": "Shown when stickers are hidden. This is his first card that is not a sticker, and his first in English. The Argentine sticker #183 came first, in 1984.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gambit-1990-impel-marvel-universe-139",
+    "franchise": "Marvel",
+    "character": "Gambit",
+    "year": 1990,
+    "setInfo": "Impel Marvel Universe Series I #139 ’X-Men’, Team Pictures (USA, 1990, 162 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "He is not in the 1966 Donruss, 1967 Philadelphia Gum, 1975 Topps Comic Book Heroes or 1976 Topps sticker sets, or in the 1986 Marvel Universe stickers. It is not known whether he is in the 1980 Argentine Terrabusi set or the Brazilian sets of the late 1970s, which would come before this card if he is.",
-    "noteKind": "open"
+    "note": "Card #139 is the X-Men team picture. Gambit is one of the group. Jubilee and Strong Guy share the card. His first card as the subject is Impel Marvel Universe Series II #17, from 1991.",
+    "cameo": true,
+    "noteKind": "info",
+    "starringInstead": "gambit-1991-impel-marvel-universe-ii-17"
   },
   {
     "id": "gambit-1991-impel-marvel-universe-ii-17",
@@ -36007,9 +36047,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "starring-only"
     ],
-    "note": "Two other 1991 cards also show him: Comic Images X-Men (Jim Lee art) #17, a close-up with no name on the front, and Comic Images X-Force #51. No release month was found for either Comic Images set, so either could have reached shops before this one. If one did, that card is his first. The June 1991 date for this set comes from one collecting guide and is not confirmed."
+    "note": "Two other 1991 cards also show him: Comic Images X-Men (Jim Lee art) #17, a close-up with no name on the front, and Comic Images X-Force #51. Neither has a published release month, so either could have come first. If one did, that card is the first with him as the subject."
   },
   {
     "id": "peter-griffin-2005-inkworks-p1",
