@@ -3121,6 +3121,7 @@ html.has-overlay body {
 }
 
 .kind-option {
+  position: relative;
   display: grid;
   gap: 0.3rem;
   padding: 0.8rem 0.9rem;
@@ -3138,7 +3139,8 @@ html.has-overlay body {
 }
 
 /* The radio itself is the accessible control and stays focusable; it is just
-   not what anyone needs to aim at when the whole card is the target. */
+   not what anyone needs to aim at when the whole card is the target. The
+   card is positioned so the radio stays inside it. */
 .kind-option input {
   position: absolute;
   width: 1px;
@@ -10649,4 +10651,113 @@ html, body { overscroll-behavior-y: none; }
   .hero {
     padding-top: 8px;
   }
+}
+
+/* ---------------------------------------------------------------------------
+   Method and contribute (Joe, 15 Dec 2026).
+
+   The eye mesh crowds the long text on these two pages. A pool of the page
+   colour sits behind the column and fades out, the same idea as the pool
+   behind the hero lockup. The eyes stay in the margin and go quiet under
+   the words. No edge, no box.
+
+   The section headings and the links were already plain white. The body,
+   the back link, the small print and the form's own labels, placeholders
+   and button take the same white. The header bar keeps its ramp. The
+   footer is unchanged.
+   --------------------------------------------------------------------------- */
+.method-page {
+  position: relative;
+  isolation: isolate;
+  color: var(--ink);
+}
+
+.method-page::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: -2.25rem;
+  bottom: -2.25rem;
+  /* Reach into the margin where there is room. Never past the gutter, so
+     the pool cannot widen the page the way the hero pool once did. */
+  left: max(-6rem, calc(50% - 50vw + var(--gutter)));
+  right: max(-6rem, calc(50% - 50vw + var(--gutter)));
+  background: var(--bg-page);
+  /* White in the mask is solid. The two fades meet, so the pool feathers
+     on every side and the letters sit in the solid middle. */
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent 0, #fff 4.5rem, #fff calc(100% - 4.5rem), transparent 100%),
+    linear-gradient(180deg, transparent 0, #fff 2.25rem, #fff calc(100% - 2.25rem), transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(90deg, transparent 0, #fff 4.5rem, #fff calc(100% - 4.5rem), transparent 100%),
+    linear-gradient(180deg, transparent 0, #fff 2.25rem, #fff calc(100% - 2.25rem), transparent 100%);
+  mask-composite: intersect;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+}
+
+@media (max-width: 899px) {
+  .method-page::before {
+    left: 0;
+    right: 0;
+    -webkit-mask-image:
+      linear-gradient(90deg, transparent 0, #fff 0.7rem, #fff calc(100% - 0.7rem), transparent 100%),
+      linear-gradient(180deg, transparent 0, #fff 2.25rem, #fff calc(100% - 2.25rem), transparent 100%);
+    mask-image:
+      linear-gradient(90deg, transparent 0, #fff 0.7rem, #fff calc(100% - 0.7rem), transparent 100%),
+      linear-gradient(180deg, transparent 0, #fff 2.25rem, #fff calc(100% - 2.25rem), transparent 100%);
+  }
+}
+
+.method-page p,
+.method-page li,
+.method-page dd,
+.method-page h2,
+.method-page a,
+.method-page .back-link,
+.method-page .back-link:hover,
+.method-page .tally-foot,
+.method-page .contribute-kinds legend,
+.method-page .kind-label,
+.method-page .kind-blurb,
+.method-page .contribute-field > span,
+.method-page .field-required,
+.method-page .field-optional,
+.method-page .field-hint,
+.method-page .contribute-field input,
+.method-page .contribute-field textarea,
+.method-page .contribute-error,
+.method-page .contribute-sent p,
+.method-page .contribute-again {
+  color: var(--ink);
+}
+
+.method-page .field-optional {
+  opacity: 1;
+}
+
+.method-page .contribute-field input::placeholder,
+.method-page .contribute-field textarea::placeholder {
+  color: var(--ink);
+  opacity: 1;
+}
+
+.method-page .contribute-field input[type='file']::file-selector-button {
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--ink);
+}
+
+/* The send button was white with dark type. The label is white now, so the
+   fill steps back and the border keeps the button visible. */
+.method-page .contribute-submit button {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.method-page .contribute-submit button:hover {
+  background: color-mix(in srgb, var(--ink) 10%, transparent);
 }
