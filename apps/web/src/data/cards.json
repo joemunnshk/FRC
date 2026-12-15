@@ -433,7 +433,8 @@
       }
     ],
     "noteKind": "info",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "mickey-mouse-1935-gum-inc-r89-1"
   },
   {
     "id": "winnie-the-pooh-1965-card-library",
@@ -1124,7 +1125,8 @@
       "rookies"
     ],
     "note": "",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "simba-1994-skybox-5"
   },
   {
     "id": "dora-2002-mattel-uno",
@@ -3128,7 +3130,8 @@
     "priceBasis": "none",
     "image": "et-1982-topps-audit.jpg",
     "note": "",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "et-1982-topps-3"
   },
   {
     "noCardReason": "",
@@ -3340,7 +3343,8 @@
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
     },
     "noteKind": "info",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "road-runner-1974-wonder-bread"
   },
   {
     "id": "wile-e-coyote-1964-primrose",
@@ -5117,7 +5121,8 @@
     "image": "lion-king-1994-skybox-v2.jpg",
     "note": "Card #1 uses the film’s poster painting, with Mufasa’s face in the clouds above Pride Rock. His first card from a film still is #4, ‘The Ceremony Is About to Begin’.",
     "noteKind": "info",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "mufasa-1994-skybox-4"
   },
   {
     "mediaRank": null,
@@ -5223,7 +5228,8 @@
     "image": "timon-1994-skybox-audit.jpg",
     "note": "#38 is his first card. #37 'Buzzards fly overhead' shows Simba alone in the desert, and the poster card #1 does not show him.",
     "noteKind": "info",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "timon-1994-skybox-41"
   },
   {
     "mediaRank": null,
@@ -5465,7 +5471,8 @@
     "image": "aang-2006-upperdeck-v2.jpg",
     "note": "No card numbered below AME005 shows Aang: AME001 and AME002 show Commander Zhao, AME003 and AME004 show Zuko. His own ally card is AME119 and his first chamber card AME176.",
     "noteKind": "info",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "aang-2006-upperdeck-ame021"
   },
   {
     "mediaRank": null,
@@ -5576,7 +5583,8 @@
     "priceBasis": "none",
     "image": "sokka-2006-upperdeck-v2.jpg",
     "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167. APR002 Sokka's Mettle is the first card with his name in the title. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Sokka falling from Appa’s tail. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006.",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "sokka-2006-upperdeck-ame062"
   },
   {
     "mediaRank": null,
@@ -5611,7 +5619,8 @@
     "priceBasis": "none",
     "image": "momo-2006-upperdeck-v2.jpg",
     "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. A partial or small picture counts here when it is plainly him. The next card showing him in full is AME117 Sustenance, and his ally card is AME123. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Momo clinging to Appa’s saddle. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006.",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "momo-2006-upperdeck-ame117"
   },
   {
     "mediaRank": null,
@@ -5975,7 +5984,8 @@
     "priceBasis": "none",
     "image": "leonardo-1989-topps-audit.jpg",
     "note": "",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "leonardo-1989-topps-23"
   },
   {
     "mediaRank": null,
@@ -5994,7 +6004,8 @@
     "image": "raphael-1989-topps-base.jpg",
     "note": "Sticker #1 in the same set is also Raphael. When a card and a sticker share the lowest number, the card counts.",
     "noteKind": "info",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "raphael-1989-topps-22"
   },
   {
     "mediaRank": null,
@@ -6012,7 +6023,8 @@
     "priceBasis": "none",
     "image": "michelangelo-1989-topps-audit.jpg",
     "note": "",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "michelangelo-1989-topps-24"
   },
   {
     "mediaRank": null,
@@ -6030,7 +6042,8 @@
     "priceBasis": "none",
     "image": "donatello-1989-topps-audit.jpg",
     "note": "",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "donatello-1989-topps-21"
   },
   {
     "mediaRank": null,
@@ -7846,7 +7859,8 @@
     "image": "animal-1978-hai-ra.jpg",
     "note": "#9 is a group card: Animal is in the back row of the cast photograph under the show logo. His first card of his own is #22 'Animal'. Cards #1 to #8 do not show him.",
     "noteKind": "info",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "animal-1978-hai-22"
   },
   {
     "id": "scooter-1978-hai",
@@ -7865,7 +7879,8 @@
     "image": "scooter-1978-hai-ra.jpg",
     "note": "#9 is a group card: Scooter is in the middle of the cast photograph, behind Kermit. The first card to name him is #34 'Scooter + J. P. Grosse'. Cards #1 to #8 do not show him.",
     "noteKind": "info",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "scooter-1978-hai-34"
   },
   {
     "id": "swedish-chef-1978-hai",
@@ -35935,7 +35950,8 @@
       }
     ],
     "cameo": true,
-    "noteKind": "info"
+    "noteKind": "info",
+    "starringInstead": "jack-skellington-1993-skybox-8"
   },
   {
     "id": "thanos-1987-comic-images-colossal-conflicts-79",
@@ -35991,7 +36007,8 @@
     "oddball": true,
     "ordinaryInstead": "peter-griffin-2005-inkworks-1",
     "cameo": true,
-    "noteKind": "open"
+    "noteKind": "open",
+    "starringInstead": "peter-griffin-2005-inkworks-2"
   },
   {
     "id": "deadpool-1991-comic-images-x-force-60",
@@ -36179,7 +36196,8 @@
     ],
     "note": "Topps Now cards were sold on Topps’s website for a week and printed to order; like Topps On-Demand, they are counted as standard cards here. The picture is Topps’s own product image, as no photograph of a loose #11 has been found.",
     "released": "2019-11-25",
-    "cameo": true
+    "cameo": true,
+    "starringInstead": "grogu-2019-topps-now-12"
   },
   {
     "id": "peter-griffin-2005-inkworks-1",
@@ -36855,7 +36873,8 @@
     ],
     "note": "Cards #2 to #8 and #10 to #23 show no stormtrooper, and #1 is Luke in borrowed stormtrooper armour, which does not count as the character. The first card with stormtroopers in its title is #24. No Star Wars card earlier than Topps Series 1 is known; Luke and Vader come from the same set.",
     "cameo": true,
-    "noteKind": "info"
+    "noteKind": "info",
+    "starringInstead": "stormtrooper-1977-topps-24"
   },
   {
     "id": "pluto-1935-gum-inc-1",
@@ -36893,7 +36912,8 @@
     "note": "The same card is the Daleks' first, since several of them appear on it too. PSA labels the set 1965; most collecting guides give 1964. Sweet-cigarette cards count as standard cards here. A later Goodies reissue of the same cards exists.",
     "cameo": true,
     "rawMedian": "$16",
-    "noteKind": "info"
+    "noteKind": "info",
+    "starringInstead": "the-doctor-1964-cadet-17"
   },
   {
     "id": "sub-zero-1994-classic-6",
@@ -37057,7 +37077,8 @@
     "oddball": true,
     "ordinaryInstead": "stewie-griffin-2005-inkworks-1",
     "cameo": true,
-    "noteKind": "open"
+    "noteKind": "open",
+    "starringInstead": "stewie-griffin-2005-inkworks-7"
   },
   {
     "id": "picard-1991-impel-star-trek-25th-6",
@@ -45883,7 +45904,8 @@
     ],
     "note": "Prism card No. 5 of Bandai's first Super Donkey Kong Carddass set is titled 'Enough of the old man's chatter!' and shows Cranky waving his cane while Diddy and Donkey Kong look on. His solo card in the same set is No. 26. Card No. 3 has not been seen, and Amada also sold Super Donkey Kong cards in 1995.",
     "oddball": true,
-    "noteKind": "info"
+    "noteKind": "info",
+    "ordinaryInstead": "cranky-kong-1995-amada-super-donkey-kong-6"
   },
   {
     "id": "king-k-rool-1994-nintendo-power-unnumbered",
@@ -45902,7 +45924,8 @@
     ],
     "note": "Nintendo Power bound a sheet of eight Donkey Kong Country cards into its November 1994 issue, and one shows King K. Rool in his crown and cape, with a 'Wanted' poster on the back. A magazine card is an oddball, and his standard card is still to be settled.",
     "oddball": true,
-    "noteKind": "open"
+    "noteKind": "open",
+    "ordinaryInstead": "king-k-rool-1995-amada-super-donkey-kong-25"
   },
   {
     "id": "creeper-2015-ucc-distributing-unnumbered",
@@ -46880,7 +46903,8 @@
     ],
     "note": "Bandai's 1997 Animation Version sheets of perforated chip cards, sold in vending machines, included this character chip of Officer Jenny.",
     "noteKind": "open",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "officer-jenny-2000-topps-hv17"
   },
   {
     "id": "tracey-sketchit-1999-carddass-anime-collection-200",
@@ -48236,5 +48260,437 @@
     "note": "A supermarket giveaway, so an oddball. It came out two months before Tangled opened in the US on 24 November 2010. Cards 19 to 27 are from Tangled.",
     "noteKind": "info",
     "oddball": true
+  },
+  {
+    "id": "cranky-kong-1995-amada-super-donkey-kong-6",
+    "franchise": "Donkey Kong",
+    "character": "Cranky Kong",
+    "year": 1995,
+    "setInfo": "Amada Super Donkey Kong PP card No. 6 ‘Kong Family Daishūgō!’ (‘The Kong family gathers!’), prism (Japan, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cranky-kong-1995-amada-super-donkey-kong-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A group card: Funky, Diddy, Candy, Donkey Kong and Cranky stand in a row, Cranky on the right with his beard and cane. His solo card in the set is No. 17. Amada PP cards were sold in packs from shop draw-boards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "king-k-rool-1995-amada-super-donkey-kong-25",
+    "franchise": "Donkey Kong",
+    "character": "King K. Rool",
+    "year": 1995,
+    "setInfo": "Amada Super Donkey Kong PP card No. 25 ‘Banana wa subete moratta zo!’ (‘I’ve taken all the bananas!’) (Japan, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "king-k-rool-1995-amada-super-donkey-kong-25.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "King K. Rool alone in his crown and cape. Amada PP cards were sold in packs from shop draw-boards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "officer-jenny-2000-topps-hv17",
+    "franchise": "Pokémon Characters",
+    "character": "Officer Jenny",
+    "year": 2000,
+    "setInfo": "Topps Pokémon TV Animation Edition Series 3 #HV17 ‘Officer Jenny’ (USA, late 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her first card sold in packs. Series 1 and Series 2 of Topps’s TV Animation cards have no Officer Jenny.",
+    "noteKind": "info"
+  },
+  {
+    "id": "donatello-1989-topps-21",
+    "franchise": "Teenage Mutant Ninja Turtles",
+    "character": "Donatello",
+    "year": 1989,
+    "setInfo": "Topps Teenage Mutant Ninja Turtles #21 ‘Donatello!’ (USA, 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "donatello-1989-topps-21.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His first card of his own. Cards #2 to #20 are group shots and scenes.",
+    "noteKind": "info"
+  },
+  {
+    "id": "raphael-1989-topps-22",
+    "franchise": "Teenage Mutant Ninja Turtles",
+    "character": "Raphael",
+    "year": 1989,
+    "setInfo": "Topps Teenage Mutant Ninja Turtles #22 ‘Raphael!’ (USA, 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "raphael-1989-topps-22.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His first card of his own. Sticker #1 in the same set also shows him alone.",
+    "noteKind": "info"
+  },
+  {
+    "id": "leonardo-1989-topps-23",
+    "franchise": "Teenage Mutant Ninja Turtles",
+    "character": "Leonardo",
+    "year": 1989,
+    "setInfo": "Topps Teenage Mutant Ninja Turtles #23 ‘Leonardo!’ (USA, 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "leonardo-1989-topps-23.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His first card of his own. Cards #2 to #20 are group shots and scenes.",
+    "noteKind": "info"
+  },
+  {
+    "id": "michelangelo-1989-topps-24",
+    "franchise": "Teenage Mutant Ninja Turtles",
+    "character": "Michelangelo",
+    "year": 1989,
+    "setInfo": "Topps Teenage Mutant Ninja Turtles #24 ‘Michaelangelo!’ (USA, 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "michelangelo-1989-topps-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His first card of his own. The card spells his name ‘Michaelangelo’.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mufasa-1994-skybox-4",
+    "franchise": "The Lion King",
+    "character": "Mufasa",
+    "year": 1994,
+    "setInfo": "SkyBox The Lion King Series 1 #4 ‘The Ceremony Is About to Begin’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mufasa-1994-skybox-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Mufasa stands at the centre with Rafiki beside him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "simba-1994-skybox-5",
+    "franchise": "The Lion King",
+    "character": "Simba",
+    "year": 1994,
+    "setInfo": "SkyBox The Lion King Series 1 #5 ‘Rafiki Lifts Simba for All to See’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "simba-1994-skybox-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Rafiki holds up the newborn Simba at Pride Rock.",
+    "noteKind": "info"
+  },
+  {
+    "id": "timon-1994-skybox-41",
+    "franchise": "The Lion King",
+    "character": "Timon",
+    "year": 1994,
+    "setInfo": "SkyBox The Lion King Series 1 #41 ‘Fresh Out of Zebra’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "timon-1994-skybox-41.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Timon alone, holding up a leaf of bugs. On #38 and #39 Pumbaa takes up most of the picture. His character card is #73.",
+    "noteKind": "info"
+  },
+  {
+    "id": "et-1982-topps-3",
+    "franchise": "E.T. the Extra-Terrestrial",
+    "character": "E.T.",
+    "year": 1982,
+    "setInfo": "Topps E.T. the Extra-Terrestrial #3 ‘Stranded!’ (USA, 1982)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "et-1982-topps-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "E.T. alone. Card #2 shows only dark figures beside the spaceship.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mickey-mouse-1935-gum-inc-r89-1",
+    "franchise": "Disney",
+    "character": "Mickey Mouse",
+    "year": 1935,
+    "setInfo": "Gum, Inc. Mickey Mouse (R89) #1 ‘Let’s Make Hoop-ee!’ (USA, 1935)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Mickey rolls a hoop with Pluto beside him. His first drawn card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "road-runner-1974-wonder-bread",
+    "franchise": "Looney Tunes",
+    "character": "Road Runner",
+    "year": 1974,
+    "setInfo": "Wonder Bread Warner Bros. and National Periodical cards, ‘Road Runner’, unnumbered (USA, 1974, 30 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "road-runner-1974-wonder-bread.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Road Runner alone, saying ‘Beep! Beep!’. The set has 19 Looney Tunes cards and 11 DC cards and came in loaves of Wonder Bread.",
+    "noteKind": "info"
+  },
+  {
+    "id": "peter-griffin-2005-inkworks-2",
+    "franchise": "Family Guy",
+    "character": "Peter Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #2 ‘Peter Griffin’ (USA, April 2005)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His character card, straight after the title card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "stewie-griffin-2005-inkworks-7",
+    "franchise": "Family Guy",
+    "character": "Stewie Griffin",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #7 ‘Stewie Griffin’, Meet the Griffins (USA, April 2005)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "stewie-griffin-2005-inkworks-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His character card. Cards #2 to #6 are Peter, Lois, Meg, Chris and Brian.",
+    "noteKind": "info"
+  },
+  {
+    "id": "grogu-2019-topps-now-12",
+    "franchise": "Star Wars",
+    "character": "Grogu",
+    "year": 2019,
+    "setInfo": "Topps Now Star Wars: The Mandalorian, Season 1 // Chapter 3, #12 ‘The Child Looks On’ (USA, 2019, print run 1,315)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Sold in the same five-card set as #11. A Season 2 card of 2020 has the same title.",
+    "noteKind": "info"
+  },
+  {
+    "id": "stormtrooper-1977-topps-24",
+    "franchise": "Star Wars",
+    "character": "Stormtrooper",
+    "year": 1977,
+    "setInfo": "Topps Star Wars Series 1 (Blue Border) #24 ‘Stormtroopers seek the droids!’ (USA, 1977)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "stormtrooper-1977-topps-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Stormtroopers on dewbacks searching Tatooine. The first card with stormtroopers in its title.",
+    "noteKind": "info"
+  },
+  {
+    "id": "aang-2006-upperdeck-ame021",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Aang",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME021 ‘Blast Cushion’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aang-2006-upperdeck-ame021.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Aang alone, airbending. AME007 ‘Eye of Ozai’ may show him at the centre of a fire-temple scene, which would make it earlier.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sokka-2006-upperdeck-ame062",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Sokka",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME062 ‘Boomerang Toss’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sokka-2006-upperdeck-ame062.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Sokka throwing his boomerang. His ally card is AME167.",
+    "noteKind": "info"
+  },
+  {
+    "id": "momo-2006-upperdeck-ame117",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Momo",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME117 ‘Sustenance’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "momo-2006-upperdeck-ame117.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Momo front and centre, with Aang and Sokka at the table behind him. His ally card is AME123.",
+    "noteKind": "info"
+  },
+  {
+    "id": "animal-1978-hai-22",
+    "franchise": "The Muppets",
+    "character": "Animal",
+    "year": 1978,
+    "setInfo": "Samlarsaker The Muppet Show #22 ‘Animal’ (Sweden, 1978)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His first card of his own.",
+    "noteKind": "info"
+  },
+  {
+    "id": "scooter-1978-hai-34",
+    "franchise": "The Muppets",
+    "character": "Scooter",
+    "year": 1978,
+    "setInfo": "Samlarsaker The Muppet Show #34 ‘Scooter + J. P. Grosse’ (Sweden, 1978)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scooter-1978-hai-34.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Scooter with his uncle, J. P. Grosse, the theatre’s owner.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jack-skellington-1993-skybox-8",
+    "franchise": "The Nightmare Before Christmas",
+    "character": "Jack Skellington",
+    "year": 1993,
+    "setInfo": "SkyBox The Nightmare Before Christmas #8 ‘Jack and his faithful ghost dog, Zero’ (USA, 1993)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card to name him. #6 ‘Great Halloween, everybody.’ is his line and may show him with the Mayor, which would make it earlier.",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-doctor-1964-cadet-17",
+    "franchise": "Doctor Who",
+    "character": "The Doctor",
+    "year": 1964,
+    "setInfo": "Cadet Sweets ‘Doctor Who and the Daleks’ No. 17 (UK, 1964, 50 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-doctor-1964-cadet-17.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The Doctor rescues a Voord from an alligator. Card No. 3 may also show him leading the scene, which would make it earlier.",
+    "noteKind": "info"
   }
 ]
