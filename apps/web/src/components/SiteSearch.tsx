@@ -15,8 +15,9 @@ const thumbSrc = (image: string) =>
 /** The lists the gallery serves, as paths. */
 const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/
 
-/** The search box: in the top bar, on a phone at the top and bottom of the
-    page, and under the logo on the front page (Joe, 13 Dec). */
+/** The search box: in the top bar on a wide screen, under the logo on the
+    front page, and in the pinned bar on a phone (Joe, 13 Dec; phone top
+    field removed 15 Dec). */
 export function SiteSearch({
   id = 'site-search-input',
   placeholder = 'Search characters, sets',
