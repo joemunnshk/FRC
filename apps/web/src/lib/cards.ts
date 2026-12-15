@@ -6,7 +6,7 @@ import CONCEPTS from '../data/search-concepts.json'
 import { firstsUniverse, getUniverse } from './universes'
 export * from './cardBasics'
 import type { Card, Category, DexEntry, Tab, View } from './cardBasics'
-import { TAB_IDS } from './cardBasics'
+import { TAB_IDS, compareChronologically } from './cardBasics'
 import { dexArt, setFranchiseFirstIds } from './cardBasics'
 
 export const cards = raw as Card[]
@@ -580,6 +580,23 @@ export function franchiseFame(franchise: string): number {
 /** How famous a franchise or universe is, for the Franchise Firsts list. */
 export function universeFame(universe: string): number {
   return (fameData.universes[universe as keyof typeof fameData.universes] as number | undefined) ?? 0
+}
+
+/**
+ * The "Most iconic" order.
+ *
+ * Franchise Firsts ranks the franchise, Trading Card Games ranks the game,
+ * and the other lists rank the character. A tie goes to the earlier card.
+ * The Hall of Fame is the first 100 cards in this order, so the two cannot
+ * drift apart.
+ */
+export function compareMostIconic(a: Card, b: Card, tab: Tab): number {
+  return (
+    (tab === 'universe' ? universeFame(getUniverse(b.franchise)) - universeFame(getUniverse(a.franchise)) : 0) ||
+    (tab === 'tcg' ? franchiseFame(b.franchise) - franchiseFame(a.franchise) : 0) ||
+    iconicScore(b) - iconicScore(a) ||
+    compareChronologically(a, b)
+  )
 }
 
 export { getUniverse }

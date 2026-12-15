@@ -17,9 +17,7 @@ import {
   TAB_LABELS,
   TAB_BLURBS,
   compareChronologically,
-  iconicScore,
-  universeFame,
-  franchiseFame,
+  compareMostIconic,
   PRICE_BASIS_LABEL,
   priceValue,
   listPrice,
@@ -41,7 +39,7 @@ import {
   type CardStatus,
 } from '../lib/cards'
 import { useEasterEggs, type Egg } from '../lib/eggs'
-import { hallOfFameIds, hallOfFameSet } from '../lib/hallOfFame'
+import { hallOfFameCards } from '../lib/hallOfFame'
 import { cardContext, ref as cardRef } from '../lib/cardContext'
 import {
   DEFAULT_SORT,
@@ -459,7 +457,7 @@ export function HomePage() {
   const noOddballs = params.odd === true
   /* "Hide cameos" (Joe, 12 Dec 2026). */
   const noCameos = params.cameo === true
-  /* Hall of Fame: the set in data/hall-of-fame.json. Empty until Card Research writes it. */
+  /* Hall of Fame: this list's first 100 cards in Most iconic order. */
   const hallOn = params.hall === true
   const hide = useMemo(
     () => ({ stickers: cardsOnly, oddballs: noOddballs, cameos: noCameos }),
@@ -918,6 +916,9 @@ export function HomePage() {
     () => (picturesOnly ? withPictures(everyInTab, hide) : everyInTab),
     [everyInTab, hide, picturesOnly],
   )
+  /* Before hide switches and before cards without pictures are dropped,
+     so a card in the hundred is not swapped out or left out of it. */
+  const hallCards = useMemo(() => hallOfFameCards(tab), [tab])
   /* A list with no stickers in it has no use for the box that hides them. */
   const hasStickers = useMemo(() => cardsInTab(tab).some((c) => c.sticker), [tab])
   const hasOddballs = useMemo(() => cardsInTab(tab).some((c) => c.oddball), [tab])
@@ -974,7 +975,6 @@ export function HomePage() {
 
   const matches = useCallback(
     (card: Card) => {
-      if (hallOn && !hallOfFameSet.has(card.id)) return false
       // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
       const query = fold(search.trim())
       const matchesQuery = query === '' || matchesSearch(card, query)
@@ -993,10 +993,31 @@ export function HomePage() {
       }
       return matchesQuery && (universe === 'All' || getUniverse(card.franchise) === universe)
     },
-    [search, universe, isPokemon, gen, region, dexType, hallOn],
+    [search, universe, isPokemon, gen, region, dexType],
+  )
+
+  /* Search and the franchise or Pokédex dropdowns can still narrow the
+     Hall of Fame. Hide switches and the picture filter cannot: the hundred
+     was taken before either of them runs. */
+  const matchesHall = useCallback(
+    (card: Card) => {
+      const query = fold(search.trim())
+      if (query !== '' && !matchesSearch(card, query)) return false
+      if (isPokemon && (gen || region || dexType)) {
+        const d = card.dex
+        if (!d) return false
+        return (!gen || d.gen === gen) && (!region || d.region === region) && (!dexType || d.types.includes(dexType))
+      }
+      if (!isPokemon && universe !== 'All' && getUniverse(card.franchise) !== universe) return false
+      return true
+    },
+    [search, isPokemon, gen, region, dexType, universe],
   )
 
   const filtered = useMemo(() => {
+    /* Most iconic order, the same comparison as that sort. Not reshuffled. */
+    if (hallOn) return hallCards.filter(matchesHall)
+
     const result = inTab.filter(matches)
 
     const by = shownSort(sort, universe)
@@ -1006,14 +1027,7 @@ export function HomePage() {
          one score that also weighs how big each franchise is. Rough by
          design: there is no single measure of fame. */
       if (by === 'iconic' || by === 'iconic-low') {
-        /* Franchise Firsts is a list of franchises, so it goes by how famous
-           the franchise is, and Trading Card Games by the game; the other
-           lists by the character. */
-        const d =
-          (tab === 'universe' ? universeFame(getUniverse(b.franchise)) - universeFame(getUniverse(a.franchise)) : 0) ||
-          (tab === 'tcg' ? franchiseFame(b.franchise) - franchiseFame(a.franchise) : 0) ||
-          iconicScore(b) - iconicScore(a) ||
-          compareChronologically(a, b)
+        const d = compareMostIconic(a, b, tab)
         return by === 'iconic' ? d : -d
       }
       if (sort === 'dex') return (a.dex?.no ?? 9999) - (b.dex?.no ?? 9999)
@@ -1053,7 +1067,7 @@ export function HomePage() {
       if (by === 'oldest') return compareChronologically(a, b)
       return compareChronologically(a, b, sort === 'newest')
     })
-  }, [inTab, matches, sort, universe])
+  }, [hallOn, hallCards, matchesHall, inTab, matches, sort, universe, tab])
 
   /* The open entry's Previous and Next walk the list on screen (this tab,
      these filters, this order), so the pager count matches the tab count
@@ -1085,30 +1099,31 @@ export function HomePage() {
 
   /* A search that only finds entries with no photograph says so, rather than
      claiming the character is not here. */
-  const hiddenMatches = filtered.length === 0 && picturesOnly ? everyInTab.filter(matches).length : 0
+  const hiddenMatches = !hallOn && filtered.length === 0 && picturesOnly ? everyInTab.filter(matches).length : 0
   /* A search that finds nothing here may find the character on another
      list: "Bulbasaur" typed on Rookies is on Pokémon. Counted only when the
      gallery is empty and there is a query, so it costs nothing otherwise
      (UI review, 12 Dec 2026). */
   const otherTabMatches = useMemo(() => {
     const query = fold(search.trim())
-    if (filtered.length > 0 || query === '') return []
+    if (hallOn || filtered.length > 0 || query === '') return []
     return TABS.filter((t) => t !== tab)
       .map((t) => {
         const list = cardsInTab(t, hide)
         return [t, (picturesOnly ? withPictures(list, hide) : list).filter((c) => matchesSearch(c, query)).length] as const
       })
       .filter(([, n]) => n > 0)
-  }, [filtered.length, search, tab, hide, picturesOnly])
+  }, [hallOn, filtered.length, search, tab, hide, picturesOnly])
 
   /* Said only when a filter has actually narrowed the list; the tab pill
      already gives the full count. Empty otherwise, in a slot that stays. */
+  const countBase = hallOn ? hallCards.length : inTab.length
   const countText =
-    filtered.length !== inTab.length ? (
+    filtered.length !== countBase ? (
       <>
         {/* Dropped on a phone, where the slot beside Sort is narrow. */}
         <span className="rc-word">Showing </span>
-        {filtered.length} of {inTab.length}
+        {filtered.length} of {countBase}
         <span className="rc-cards"> cards</span>
       </>
     ) : null
@@ -1471,9 +1486,8 @@ export function HomePage() {
               <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </button>
-          {/* Same box as the switches beside it. The set lives in
-              hall-of-fame.json. With that list empty, the button still
-              works and the gallery says so. */}
+          {/* Same box as the switches beside it. On, the grid is this list's
+              first 100 cards in Most iconic order. */}
           <button
             type="button"
             className={`hof-btn${hallOn ? ' on' : ''}`}
@@ -1639,35 +1653,24 @@ export function HomePage() {
           the moment it was needed. It sits outside both views now. */}
       {filtered.length === 0 && (
         <div className="empty-state">
-          {hallOn && hallOfFameIds.length === 0 ? (
-            <>
-              <p>No cards are in the Hall of Fame yet.</p>
-              <button type="button" className="reset-filters" onClick={() => update({ hall: undefined })}>
-                Show every card
-              </button>
-            </>
-          ) : (
-            <>
-              <p>
-                {hiddenMatches > 0
-                  ? `${hiddenMatches === 1 ? '1 match has' : `${hiddenMatches} matches have`} no picture yet.`
-                  : 'No cards match your search.'}
-              </p>
-              {otherTabMatches.map(([t, n]) => (
-                <button key={t} className="reset-filters" onClick={() => goTo(t, 'gallery', { q: params.q })}>
-                  {n === 1 ? '1 match' : `${n} matches`} in {TAB_LABELS[t]} →
-                </button>
-              ))}
-              {hiddenMatches > 0 && (
-                <button className="reset-filters" onClick={() => update({ nopics: true })}>
-                  Show cards without pictures
-                </button>
-              )}
-              <button className="reset-filters" onClick={resetFilters}>
-                Reset all filters
-              </button>
-            </>
+          <p>
+            {hiddenMatches > 0
+              ? `${hiddenMatches === 1 ? '1 match has' : `${hiddenMatches} matches have`} no picture yet.`
+              : 'No cards match your search.'}
+          </p>
+          {otherTabMatches.map(([t, n]) => (
+            <button key={t} className="reset-filters" onClick={() => goTo(t, 'gallery', { q: params.q })}>
+              {n === 1 ? '1 match' : `${n} matches`} in {TAB_LABELS[t]} →
+            </button>
+          ))}
+          {hiddenMatches > 0 && (
+            <button className="reset-filters" onClick={() => update({ nopics: true })}>
+              Show cards without pictures
+            </button>
           )}
+          <button className="reset-filters" onClick={resetFilters}>
+            Reset all filters
+          </button>
         </div>
       )}
 
