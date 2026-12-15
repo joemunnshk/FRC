@@ -18,7 +18,7 @@ The site is a reference, not a shop. It sells nothing and it is not a marketplac
 
 ## Who runs it
 
-[OWNER NAME OR HANDLE], as an individual, from [JURISDICTION]. There is no company behind the site. Write to [CONTACT EMAIL].
+[OWNER NAME OR HANDLE], as an individual, from [JURISDICTION]. There is no company behind the site. Write to joe@fictionalrookiecards.com.
 
 ## The card images
 
@@ -54,7 +54,7 @@ Where an entry names a grading service, a grade or a certification number, it is
 
 ## Copyright complaints and takedown requests
 
-If you hold rights in material used on this site and you want it removed, write to [CONTACT EMAIL] with "Copyright complaint" in the subject line.
+If you hold rights in material used on this site and you want it removed, write to joe@fictionalrookiecards.com with "Copyright complaint" in the subject line.
 
 Read this first. [OWNER NAME OR HANDLE] runs the site as an individual in [JURISDICTION]. There is no registered United States DMCA agent, because there is no United States service provider to register one for. The procedure below follows the shape of the DMCA notice and counter-notice process because that shape is familiar to rights holders and it works. It is a voluntary procedure, not a statutory filing, and using it takes nothing away from whatever rights you have under the law that applies to you.
 
@@ -80,7 +80,7 @@ If you would rather the image stayed with a credit, a link, or a lower resolutio
 
 ### Counter-notice
 
-If you sent a photograph to the site and it was removed after someone else complained, you can reply with a counter-notice to [CONTACT EMAIL]. Include which material it was, where it was on the site, why you believe it was removed in error or misidentified, your contact details, and a statement that what you have written is accurate.
+If you sent a photograph to the site and it was removed after someone else complained, you can reply with a counter-notice to joe@fictionalrookiecards.com. Include which material it was, where it was on the site, why you believe it was removed in error or misidentified, your contact details, and a statement that what you have written is accurate.
 
 A counter-notice gets passed to the original complainant. The material may go back up after 10 working days unless the complainant says they are taking the matter further. Both notices and counter-notices get shared with the other side, including the contact details in them, because a dispute between two parties cannot be settled by one of them in the dark. Do not send a notice or a counter-notice you know to be false. Under United States law a knowingly false statement in a DMCA notice can make you liable for damages, and other countries have their own version of that rule.
 
@@ -116,7 +116,7 @@ The site runs on GitHub Pages, so GitHub's terms of service and acceptable use p
 
 ## Corrections, photographs and anything else you send
 
-The site has a correction form at [CORRECTION FORM URL], hosted by Tally. Use it to report an error, name a missing character, or send a photograph of a card.
+The site has a correction form at https://tally.so/r/EqWoXN, hosted by Tally. Use it to report an error, name a missing character, or send a photograph of a card.
 
 When you send something through the form or by email:
 
@@ -124,7 +124,7 @@ When you send something through the form or by email:
 - You give [OWNER NAME OR HANDLE] permission to publish it on FRC, to edit it for length, clarity or image size, and to keep it published. That permission has no time limit and no fee attached.
 - You keep your copyright. You are not signing it over.
 - You can ask to be credited by name or handle. Say so on the form.
-- You can change your mind. Write to [CONTACT EMAIL] and your photograph comes down.
+- You can change your mind. Write to joe@fictionalrookiecards.com and your photograph comes down.
 - Nothing you send is confidential. Do not send anything you would not want to see published, and keep personal details out of the text boxes.
 - Submissions get checked and some get rejected. Evidence is required. A claim with nothing behind it costs more time than it saves and will not be used.
 
@@ -156,4 +156,4 @@ These terms are governed by the law of [JURISDICTION], and the courts of [JURISD
 
 ## Contact
 
-[CONTACT EMAIL]. One person reads that mailbox, so a reply can take a few days. Copyright complaints get looked at first.
+joe@fictionalrookiecards.com. One person reads that mailbox, so a reply can take a few days. Copyright complaints get looked at first.

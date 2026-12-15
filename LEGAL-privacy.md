@@ -8,7 +8,7 @@ This page says what Fictional Rookie Cards (FRC) does with information about you
 
 ## Who is responsible
 
-[OWNER NAME OR HANDLE] runs FRC as a hobby, as an individual, from [JURISDICTION]. There is no company. Write to [CONTACT EMAIL] about anything on this page.
+[OWNER NAME OR HANDLE] runs FRC as a hobby, as an individual, from [JURISDICTION]. There is no company. Write to joe@fictionalrookiecards.com about anything on this page.
 
 ## What the site does not do
 
@@ -44,7 +44,7 @@ At the time of writing the site stores nothing in local storage at all.
 
 ## The correction form
 
-The form at [CORRECTION FORM URL] is hosted by Tally. When you open it you are on Tally's site rather than on Cloudflare Pages, so Tally's own terms and privacy notice apply to that visit alongside this page.
+The form at https://tally.so/r/EqWoXN is hosted by Tally. When you open it you are on Tally's site rather than on Cloudflare Pages, so Tally's own terms and privacy notice apply to that visit alongside this page.
 
 The form collects:
 
@@ -63,7 +63,7 @@ What may end up published: the correction itself if it checks out, your photogra
 
 ## Email you send directly
 
-If you write to [CONTACT EMAIL], the message sits in a mailbox with an ordinary email provider. It is read by one person. Please do not send sensitive personal information by email, and do not send financial details, since the site has no reason to ask for either.
+If you write to joe@fictionalrookiecards.com, the message sits in a mailbox with an ordinary email provider. It is read by one person. Please do not send sensitive personal information by email, and do not send financial details, since the site has no reason to ask for either.
 
 Copyright notices and counter-notices are an exception to the general rule about not sharing what you send. The terms of use explain that each side's notice gets passed to the other side, contact details included, so the dispute can be dealt with.
 
@@ -71,7 +71,7 @@ Copyright notices and counter-notices are an exception to the general rule about
 
 The site is a reference database about trading cards, and it is fine for anyone to read. It is not aimed at children. Reading it needs no account and no personal details.
 
-The correction form is different, because it asks for an optional email address and accepts uploads. Do not use the form if you are under 13, or under 16 where the law in your country sets that age. If you are a parent or guardian and you think a child has sent something through the form, write to [CONTACT EMAIL] and it will be deleted.
+The correction form is different, because it asks for an optional email address and accepts uploads. Do not use the form if you are under 13, or under 16 where the law in your country sets that age. If you are a parent or guardian and you think a child has sent something through the form, write to joe@fictionalrookiecards.com and it will be deleted.
 
 ## How long things are kept
 
@@ -84,7 +84,7 @@ The correction form is different, because it asks for an optional email address 
 
 ## Your rights
 
-Wherever you live, you can write to [CONTACT EMAIL] and ask what the site holds about you, ask for it to be corrected, or ask for it to be deleted. If you sent a photograph and want it taken down, say so and it comes down. You do not have to give a reason, and there is no fee.
+Wherever you live, you can write to joe@fictionalrookiecards.com and ask what the site holds about you, ask for it to be corrected, or ask for it to be deleted. If you sent a photograph and want it taken down, say so and it comes down. You do not have to give a reason, and there is no fee.
 
 ### If you are in the EU, the UK or Switzerland
 
@@ -108,11 +108,11 @@ Your rights under the UK GDPR and the EU GDPR:
 
 There is no automated decision-making or profiling to object to. The site does none.
 
-To use any of these rights, write to [CONTACT EMAIL]. The law allows a month to reply. One person reads the mailbox and the aim is days rather than weeks.
+To use any of these rights, write to joe@fictionalrookiecards.com. The law allows a month to reply. One person reads the mailbox and the aim is days rather than weeks.
 
 Data leaving the EU and the UK: Cloudflare and Tally are the ones moving data across borders here, not FRC, and each relies on its own safeguards for that, such as standard contractual clauses. Their privacy notices set out the detail. [OWNER NAME OR HANDLE] reads the mailbox in [JURISDICTION].
 
-Complaints: if you think your data has been mishandled, say so at [CONTACT EMAIL] first, because most of it is fixable the same day. You can also complain to a data protection authority. In the UK that is the Information Commissioner's Office. In the EU it is the authority for the country you live in.
+Complaints: if you think your data has been mishandled, say so at joe@fictionalrookiecards.com first, because most of it is fixable the same day. You can also complain to a data protection authority. In the UK that is the Information Commissioner's Office. In the EU it is the authority for the country you live in.
 
 ## Changes to this notice
 
@@ -120,4 +120,4 @@ The date at the top shows when this page last changed. If any new collection is 
 
 ## Contact
 
-[CONTACT EMAIL].
+joe@fictionalrookiecards.com.
