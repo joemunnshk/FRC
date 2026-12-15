@@ -199,6 +199,15 @@ for (const c of cards) {
     /unnumbered|no trading card release|carry no printed date/i,
     /(card|sticker|promo) number (unestablished|could not)|number unestablished/i,
     /prints no collector numbers|carries no number|catalogued by name|identified by name|suits and ranks|was not established/i,
+    /#\s?[A-Za-z]{1,4}-[A-Za-z]{0,4}\d/,     // #Bo-1, #SN-SD2006
+    /\b[A-Z][a-z]?-\d{1,3}\b/,               // St-1 (Digimon starter)
+    /\b[A-Z0-9]{2,8}\/[A-Z]{2,4}-\d{1,2}-\d{3}\b/, // UA01BT/CGH-1-001
+    /\b(Ace|King|Queen|Jack|Joker|\d{1,2}) of (Clubs|Diamonds|Hearts|Spades)\b/i, // playing cards
+    /\b(red|yellow|green|blue) \d\b/i,       // UNO-style colour and number
+    /\bScreen \d{1,2}\b/,                    // Nintendo Game Packs scratch-offs
+    /\bcard back\b/i,                        // a deck's shared back is one card
+    /\bone of one\b|\bone of \w+ designs\b/i, // sketch cards; pack-in sets of a few designs
+    /\bno number on\b|number not (yet )?confirmed/i, // says out loud that it has none, or that it is open
   ]
   if (c.image && !NAMES_A_CARD.some((re) => re.test(c.setInfo))) {
     add('F. entry does not say which card it is', `${id} — ${c.setInfo.slice(0, 74)}`)
@@ -245,7 +254,9 @@ for (const c of cards) {
   // different card from a different year. That is disclosure, not disagreement.
   // Check both sides of the year: "the 1982 set shows him earlier" puts the
   // qualifying word after the date, not before it.
-  const yearHead = String(c.setInfo).split(/shown:/i)[0]
+  // An event named for the next year ("Jump Festa 2001" was held in December
+  // 2000) is a name, not a date; the card's own date sits beside it.
+  const yearHead = String(c.setInfo).split(/shown:/i)[0].replace(/\bJump Festa \d{4}/g, 'Jump Festa')
   const yrs = [...yearHead.matchAll(/(.{0,40})\b((?:18|19|20)\d\d)\b(.{0,40})/g)]
     .filter((m) => !CONTEXT.test(m[1]) && !CONTEXT.test(m[3]))
     .map((m) => +m[2])
