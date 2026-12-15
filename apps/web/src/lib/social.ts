@@ -7,4 +7,5 @@ export const SOCIAL: ReadonlyArray<readonly [name: string, url: string]> = [
   ['Instagram', 'https://www.instagram.com/fictionalrookiecards/'],
   ['YouTube', 'https://www.youtube.com/@fictionalrookiecards'],
   ['X', 'https://x.com/FictionalRC'],
+  ['Reddit', 'https://www.reddit.com/user/fictionalrookiecards/'],
 ]
