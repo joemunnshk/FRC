@@ -221,24 +221,25 @@ tony-the-tiger-1997-pinnacle-certified-80	none
 ultraman-1971-marusho-1	none
 vs-system-2004-marvel-origins-001	0.60	0.185	0.16	0.115
 
-# 1975 Cropan stand-ins added without a photograph, so no face can be cut.
+# 1975 Cropan stand-ins. A rectangle is a face measured from the photograph.
+# "none" means the photograph has no face that reads at icon size.
 lizard-1987-comic-images-colossal-conflicts-41	none
 kraven-1987-comic-images-colossal-conflicts-38	none
-sandman-1987-comic-images-colossal-conflicts-68	none
+sandman-1987-comic-images-colossal-conflicts-68	0.398 0.095 0.159 0.114
 vulture-1987-comic-images-colossal-conflicts-85	none
 electro-1990-impel-58	none
 angel-1980-terrabusi-63	none
-jean-grey-1982-swop	none
+jean-grey-1982-swop	0.405 0.281 0.093 0.066
 beast-1980-terrabusi-69	none
-scarlet-witch-1980-terrabusi-88	none
+scarlet-witch-1980-terrabusi-88	0.424 0.407 0.151 0.108
 black-bolt-1984-ftcc-35	none
-vision-1980-terrabusi-87	none
+vision-1980-terrabusi-87	0.539 0.409 0.137 0.098
 viper-1987-comic-images-colossal-conflicts-84	none
-hercules-1980-terrabusi-53	none
+hercules-1980-terrabusi-53	0.416 0.354 0.134 0.096
 galactus-1987-comic-images-71	none
-mandarin-1987-comic-images-colossal-conflicts-46	none
-giant-man-1980-terrabusi-89	none
-quicksilver-1987-comic-images-59	none
+mandarin-1987-comic-images-colossal-conflicts-46	0.169 0.468 0.219 0.156
+giant-man-1980-terrabusi-89	0.423 0.473 0.123 0.088
+quicksilver-1987-comic-images-59	0.441 0.381 0.114 0.082
 black-knight-1987-comic-images-35	none
 conan-1980-terrabusi-92	none
 red-sonja-2005-dynamic-forces-10	none
@@ -262,3 +263,19 @@ conan-1975-cropan-66	none
 red-sonja-1975-cropan-67	none
 phantom-rider-1975-cropan-72	none
 captain-marvel-1975-cropan-78	none
+
+# Faces measured from the photographs added December 2026.
+chrom-2015-cipher-b01-051	0.453 0.212 0.164 0.117
+lucina-2015-cipher-b01-054	0.354 0.225 0.169 0.121
+robin-2015-cipher-b01-057	0.385 0.276 0.200 0.143
+corrin-2015-cipher-b02-001	0.429 0.180 0.168 0.120
+ike-2015-cipher-b03-001	0.386 0.180 0.167 0.119
+byleth-2019-cipher-p17-012	0.477 0.226 0.167 0.119
+palutena-2012-kid-icarus-ar-akde-002	0.471 0.451 0.054 0.039
+dark-pit-2012-kid-icarus-ar-akde-016	0.471 0.451 0.054 0.039
+thanos-1984-ultra-figus-183	0.466 0.319 0.084 0.060
+yanma-2000-amada-whf	0.471 0.465 0.083 0.059
+remoraid-2000-amada-whf	0.193 0.345 0.251 0.179
+# No face that reads at icon size.
+pit-2012-kid-icarus-ar-akde-001	none
+roy-2016-cipher-b05-001	none
