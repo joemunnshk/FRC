@@ -251,12 +251,12 @@ function RootLayout() {
           <div id="bottombar-slot" className="bottombar-slot" />
         </div>
       </div>
-      <BackToTop />
       <footer className="site-foot">
         {/* Laid out after octagon.cards (Joe, 13 Dec): the panel colour the
             lists sit on, the brand ramp along the top edge, the name and a
             line on what the site is, five labelled columns, then the small
-            print. */}
+            print. Back to top straddles that ramp. */}
+        <BackToTop />
         <div className="foot-inner">
           <div className="foot-top">
             <div className="foot-brand">
@@ -324,61 +324,46 @@ function RootLayout() {
 /**
  * Back to the top.
  *
- * The gallery is 333 tiles and a card entry runs to several screens of
- * prose, so the way back up was a long scroll or a keyboard shortcut not
- * everyone knows. It appears once there is enough page behind you to make it
- * worth having, and stays out of the way until then.
+ * It sits on the rainbow line at the top of the footer, halfway above
+ * that line and halfway below it, in the same spot across the page as
+ * Down to footer (the middle of the last card column). The bubble is
+ * that same one: arrow, then the words. This arrow points up.
  */
 function BackToTop() {
-  const [shown, setShown] = useState(false)
-
-  useEffect(() => {
-    /* Two viewport heights, not a fixed pixel count: on a phone 600px is
-       most of a screen and on a desktop it is a third of one. */
-    const check = () => setShown(window.scrollY > window.innerHeight * 2)
-    check()
-    window.addEventListener('scroll', check, { passive: true })
-    window.addEventListener('resize', check)
-    return () => {
-      window.removeEventListener('scroll', check)
-      window.removeEventListener('resize', check)
-    }
-  }, [])
-
   return (
-    <button
-      type="button"
-      className={`to-top${shown ? ' is-shown' : ''}`}
-      /* Hidden from everything, not just from view: a button that cannot be
-         seen must not be reachable by tab either. */
-      aria-hidden={!shown}
-      tabIndex={shown ? 0 : -1}
-      onClick={() => {
-        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-        window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
-        /* Send focus where the page now is, rather than leaving it on a
-           button that has just faded out. Without preventScroll the focus
-           scrolled to <main> itself and cut the smooth scroll short, so the
-           first press only went part of the way (Joe, 13 Dec). */
-        document.getElementById('main')?.focus({ preventScroll: true })
-        /* Anything else that interrupts the scroll (pictures loading above,
-           the header changing size) gets another go once it settles. */
-        let tries = 0
-        const finish = () => {
-          if (window.scrollY > 2 && tries++ < 3) {
+    <div className="to-top-align">
+      <div className="to-foot-slot">
+        <button
+          type="button"
+          className="to-foot to-top"
+          onClick={() => {
+            const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
             window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
-            window.setTimeout(finish, 700)
-          }
-        }
-        window.setTimeout(finish, 900)
-      }}
-    >
-      <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor"
-              strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
-      </svg>
-      <span className="to-top-label">Back to top</span>
-    </button>
+            /* Send focus where the page now is, rather than leaving it on
+               this button. Without preventScroll the focus scrolled to
+               <main> itself and cut the smooth scroll short, so the first
+               press only went part of the way (Joe, 13 Dec). */
+            document.getElementById('main')?.focus({ preventScroll: true })
+            /* Anything else that interrupts the scroll (pictures loading above,
+               the header changing size) gets another go once it settles. */
+            let tries = 0
+            const finish = () => {
+              if (window.scrollY > 2 && tries++ < 3) {
+                window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
+                window.setTimeout(finish, 700)
+              }
+            }
+            window.setTimeout(finish, 900)
+          }}
+        >
+          <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor"
+                  strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+          <span className="to-top-label">Back to top</span>
+        </button>
+      </div>
+    </div>
   )
 }
 
