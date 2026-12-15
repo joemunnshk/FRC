@@ -215,6 +215,32 @@ function head(c) {
         { '@type': 'ListItem', position: 2, name: `${c.character} (${c.year})`, item: url },
       ],
     }).replace(/</g, '\\u003c')}</script>`,
+    /* What the page is about, spelled out for search engines and AI answers:
+       the character, and the card as a printed work with its year. Without
+       it a machine has to infer from the prose which of the names on the
+       page is the subject (Joe, 15 Dec 2026). */
+    `<script type="application/ld+json">${JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      url,
+      name: title,
+      description: desc,
+      inLanguage: 'en-GB',
+      isPartOf: { '@type': 'WebSite', name: 'Fictional Rookie Cards', url: `${SITE}/` },
+      about: { '@type': 'Thing', name: c.character, ...(c.franchise ? { description: `A character from ${c.franchise}` } : {}) },
+      ...(NAMES_A_CARD(c)
+        ? {
+            mainEntity: {
+              '@type': 'CreativeWork',
+              genre: 'Trading card',
+              name: setName(c).split(/;\s*shown:/i)[0],
+              about: { '@type': 'Thing', name: c.character },
+              dateCreated: String(c.year),
+              ...(hasPhoto ? { image: img } : {}),
+            },
+          }
+        : {}),
+    }).replace(/</g, '\\u003c')}</script>`,
   ].join('\n    ')
 }
 
@@ -595,6 +621,57 @@ const urls = [
 writeFileSync(join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
+
+/* llms.txt: a plain-text guide to the site for AI tools, and llms-full.txt,
+   every character's first card on one line each with its page, so an
+   assistant asked "what is X's first card?" can read the answer and cite the
+   page rather than guess (Joe, 15 Dec 2026). Built from the same data as the
+   pages, so it never drifts from them. */
+{
+  const onlyCard = (c) => (c.setInfo || '').split(/;\s*shown:/i)[0].trim()
+  const entries = cards
+    .filter((c) => NAMES_A_CARD(c) && !isThinPokemon(c) && (c.categories || []).some((k) => k === 'rookies' || k === 'pokemon'))
+    .sort((a, b) => a.character.localeCompare(b.character, 'en'))
+  const guide = [
+    '# Fictional Rookie Cards',
+    '',
+    `> ${homeDesc}`,
+    '',
+    'A "rookie card" here is the first trading card ever printed for a fictional character, in any country or language. Each entry names the exact card (maker, set, number, country and date), shows a photograph of a real copy where one has been found, and gives a price from sold listings where there are any.',
+    '',
+    'How entries are judged, in short:',
+    '- The earliest card wins, in any language. Within a set, the lowest card number showing the character wins.',
+    '- Stickers, oddballs (promotional giveaways, food premiums, phone cards, menko and the like) and cameos count, and are labelled. Each also links to the character\'s first standard card, first card that is not a sticker, or first card where they are the main subject.',
+    '- Open questions are stated on the entry rather than hidden.',
+    '',
+    '## Main pages',
+    '',
+    `- [Rookie cards](${SITE}/): every character's first card`,
+    `- [Pokémon](${SITE}/pokemon/): the first card of every Pokémon`,
+    `- [Trading card games](${SITE}/tcg/): first cards from each trading card game`,
+    `- [Franchises](${SITE}/franchises/): first cards grouped by franchise`,
+    `- [Method](${SITE}/method/): the full rules for choosing and dating each card`,
+    '',
+    '## Data',
+    '',
+    `- [Every first card](${SITE}/llms-full.txt): ${entries.length} characters, one line each, with the page for each card`,
+    '',
+    '## Contact',
+    '',
+    '- joe@fictionalrookiecards.com',
+    '',
+  ].join('\n')
+  writeFileSync(join(dist, 'llms.txt'), guide)
+  const full = [
+    '# Fictional Rookie Cards: every first card',
+    '',
+    `> ${homeDesc} One line per character: name, franchise, first card, year, and the page with sources, photograph and price.`,
+    '',
+    ...entries.map((c) => `- ${c.character} (${c.franchise}): ${onlyCard(c)}, ${c.year}. ${SITE}/cards/${c.id}/`),
+    '',
+  ].join('\n')
+  writeFileSync(join(dist, 'llms-full.txt'), full)
+}
 
 console.log(
   `prerendered ${written} card pages, home page, sitemap (${urls.length} urls) and robots.txt`,
