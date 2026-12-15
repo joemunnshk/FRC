@@ -10353,3 +10353,109 @@ html, body { overscroll-behavior-y: none; }
   text-underline-offset: 0.18em;
   text-decoration-color: color-mix(in srgb, var(--ink) 45%, transparent);
 }
+
+/* ---------------------------------------------------------------------------
+   Phone search previews (Joe, 15 Dec 2026). Nothing here applies unless
+   the address hash is #msearch=top, #msearch=thumb or #msearch=handoff.
+   The page with no hash is the live layout.
+
+   top: one field, under the header. The bottom bar keeps Filters and Random.
+   thumb: one field, in the bottom bar. The field under the header goes.
+   handoff: the field under the header leads. The bottom bar shows a search
+   button until that field scrolls under the header, then the field itself
+   sits in the bar. One field is on screen at a time.
+   --------------------------------------------------------------------------- */
+.bottombar-search-jump {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  html.msearch-top .bottombar .topbar-search {
+    display: none;
+  }
+
+  /* With no field in the bar, a full-width strip reads as a missing box.
+     Filters and Random sit in a pill under the thumb instead. */
+  html.msearch-top .bottombar,
+  html.msearch-handoff:not(.msearch-docked) .bottombar {
+    left: auto;
+    width: auto;
+    right: 0;
+    background: transparent;
+    border-top: 0;
+    box-shadow: none;
+    padding: 10px 10px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+
+  html.msearch-top .bottombar-pill,
+  html.msearch-handoff:not(.msearch-docked) .bottombar-pill {
+    gap: 8px;
+    padding: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    background: var(--bg-page);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+  }
+
+  html.msearch-thumb .top-search-m {
+    display: none;
+  }
+
+  /* The word Random costs the field the room its placeholder needs.
+     The accessible name stays on the button. */
+  html.msearch-thumb .bottombar-random,
+  html.msearch-handoff.msearch-docked .bottombar-random {
+    width: 46px;
+    padding: 0;
+    gap: 0;
+  }
+
+  html.msearch-thumb .bottombar-random-label,
+  html.msearch-handoff.msearch-docked .bottombar-random-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  html.msearch-thumb .bottombar .topbar-search input,
+  html.msearch-handoff .bottombar .topbar-search input {
+    text-overflow: ellipsis;
+  }
+
+  /* The list opens downwards. From the bottom bar it has to open upwards,
+     or the matches sit off the bottom of the screen. */
+  html.msearch-thumb .bottombar .search-suggest,
+  html.msearch-handoff .bottombar .search-suggest {
+    top: auto;
+    bottom: calc(100% + 8px);
+    left: 0;
+    right: auto;
+    min-width: 0;
+    width: min(92vw, 22rem);
+  }
+
+  html.msearch-handoff:not(.msearch-docked) .bottombar .topbar-search {
+    display: none;
+  }
+
+  html.msearch-handoff:not(.msearch-docked) .bottombar-search-jump {
+    display: inline-flex;
+  }
+
+  /* Kept in the layout so the scroll handoff can find it again. Hidden
+     from view and from the keyboard while the bar's field is the one. */
+  html.msearch-handoff.msearch-docked .top-search-m .topbar-search {
+    visibility: hidden;
+  }
+
+  .bottombar-search-jump:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+}

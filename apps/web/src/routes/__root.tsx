@@ -5,6 +5,7 @@ import { LogoMark } from '../components/Logo'
 import { SiteSearch } from '../components/SiteSearch'
 import { ViewCounter } from '../components/ViewCounter'
 import { EBAY_DISCLOSURE } from '../lib/cardBasics'
+import { mobileSearchPreview, type MobileSearchPreview } from '../lib/mobileSearchPreview'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LEGAL_READY } from '../lib/legal'
 import { SOCIAL } from '../lib/social'
@@ -53,6 +54,51 @@ function NotFound() {
 
 function RootLayout() {
   const path = useRouterState({ select: (state) => state.location.pathname })
+  /* Phone search previews. The address hash picks one. With no hash the
+     page is the live layout: a field under the header and another in the
+     bottom bar. */
+  const [preview, setPreview] = useState<MobileSearchPreview>('current')
+  useEffect(() => {
+    const apply = () => {
+      const mode = mobileSearchPreview()
+      setPreview(mode)
+      const root = document.documentElement
+      root.dataset.msearch = mode
+      root.classList.remove('msearch-top', 'msearch-thumb', 'msearch-handoff')
+      if (mode !== 'current') root.classList.add(`msearch-${mode}`)
+    }
+    apply()
+    window.addEventListener('hashchange', apply)
+    return () => window.removeEventListener('hashchange', apply)
+  }, [])
+  /* Handoff: the field under the header is the one on screen. Once it has
+     slid under the bar, the field in the bottom bar takes over. */
+  useEffect(() => {
+    const root = document.documentElement
+    const topWrap = document.querySelector('.top-search-m')
+    const top = document.getElementById('site-search-top')
+    const bottom = document.getElementById('site-search-m')
+    if (preview !== 'handoff' || !topWrap || !top) {
+      root.classList.remove('msearch-docked')
+      top?.closest('form')?.removeAttribute('inert')
+      bottom?.closest('form')?.removeAttribute('inert')
+      return
+    }
+    const headerH = parseFloat(getComputedStyle(root).getPropertyValue('--header-h')) || 68
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        const docked = !entry.isIntersecting
+        root.classList.toggle('msearch-docked', docked)
+        top.closest('form')?.toggleAttribute('inert', docked)
+        bottom?.closest('form')?.toggleAttribute('inert', !docked)
+      },
+      { rootMargin: `-${headerH}px 0px 0px 0px`, threshold: 0 },
+    )
+    /* The field itself is hidden while the bar has it, so the observer
+       watches the slot it sits in. That slot stays in the layout. */
+    io.observe(topWrap)
+    return () => io.disconnect()
+  }, [preview])
   /* On a card page the bar's correction link carries the card, so the form
      opens already knowing which entry is being questioned. */
   const cardId = useRouterState({
@@ -133,7 +179,31 @@ function RootLayout() {
           The list puts its two buttons into the slot. */}
       <div className="bottombar">
         <div className="bottombar-pill">
-          <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} suggest={false} />
+          <SiteSearch
+            id="site-search-m"
+            placeholder={preview === 'thumb' || preview === 'handoff' ? 'Search characters, sets' : 'Search cards'}
+            shortcut={false}
+            suggest={preview === 'thumb' || preview === 'handoff'}
+          />
+          {preview === 'handoff' && (
+            <button
+              type="button"
+              className="bottombar-btn bottombar-search-jump"
+              aria-label="Search the collection"
+              onClick={() => {
+                const input = document.getElementById('site-search-top')
+                if (!(input instanceof HTMLInputElement)) return
+                const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+                window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
+                window.setTimeout(() => input.focus({ preventScroll: true }), reduced ? 0 : 450)
+              }}
+            >
+              <svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" strokeWidth="1.6" />
+                <path d="M10.6 10.6 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+              </svg>
+            </button>
+          )}
           <div id="bottombar-slot" className="bottombar-slot" />
         </div>
       </div>
@@ -323,7 +393,12 @@ function MastMenu({ cardId }: { cardId?: string }) {
      going to the home page first on a page that has none. */
   const search = () => {
     close()
-    document.querySelector<HTMLInputElement>(window.matchMedia('(max-width: 640px)').matches ? '#site-search-m' : '#site-search-input')?.focus()
+    const root = document.documentElement
+    const phone = window.matchMedia('(max-width: 640px)').matches
+    const useTop = root.classList.contains('msearch-top')
+      || (root.classList.contains('msearch-handoff') && !root.classList.contains('msearch-docked'))
+    const id = !phone ? 'site-search-input' : useTop ? 'site-search-top' : 'site-search-m'
+    document.getElementById(id)?.focus()
   }
   return (
     <div className="mast-menu-wrap" ref={box}>

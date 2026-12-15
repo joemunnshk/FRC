@@ -1695,7 +1695,7 @@ export function HomePage() {
           <>
             <button
               type="button"
-              className={`bottombar-btn${showFilters ? ' on' : ''}`}
+              className={`bottombar-btn bottombar-filters${showFilters ? ' on' : ''}`}
               aria-expanded={showFilters}
               aria-controls="list-controls"
               aria-label={filtersChanged ? 'Filters (filters applied)' : 'Filters'}
@@ -1718,12 +1718,12 @@ export function HomePage() {
               </svg>
               {filtersChanged && <span className="bottombar-dot" aria-hidden="true" />}
             </button>
-            <button type="button" className="bottombar-btn bottombar-random" onClick={openRandom}>
+            <button type="button" className="bottombar-btn bottombar-random" aria-label="Random" onClick={openRandom}>
               <svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true">
                 <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
                 <circle cx="4.6" cy="4.6" r="1.25" /><circle cx="11.4" cy="4.6" r="1.25" /><circle cx="8" cy="8" r="1.25" /><circle cx="4.6" cy="11.4" r="1.25" /><circle cx="11.4" cy="11.4" r="1.25" />
               </svg>
-              Random
+              <span className="bottombar-random-label">Random</span>
             </button>
           </>,
           bottomSlot,
