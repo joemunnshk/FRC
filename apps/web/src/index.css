@@ -10172,3 +10172,56 @@ html, body { overscroll-behavior-y: none; }
 
 /* The bar between the dropdowns and the switches is white (Joe, 13 Dec). */
 .toolbar .ticks { border-left-color: #e8e9ec; }
+
+/* ---------------------------------------------------------------------------
+   Random on the card's own page (Joe, 15 Dec). A phone opens cards here
+   rather than in the overlay, so it needs the overlay's Random. The row
+   takes over the back link's space under it. */
+.detail-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.detail-top .back-link {
+  margin-bottom: 0;
+}
+
+.overlay-sheet .detail-top {
+  display: none;
+}
+
+.detail-random {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 2.2rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--border-control);
+  border-radius: 999px;
+  background: var(--bg-surface);
+  color: var(--ink-soft);
+  font: 500 0.82rem var(--sans);
+  cursor: pointer;
+  transition: color var(--ease), border-color var(--ease);
+}
+
+@media (hover: hover) {
+  .detail-random:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+}
+
+@media (max-width: 640px) {
+  .detail-top {
+    margin-bottom: 1rem;
+  }
+
+  .detail-random {
+    height: 2.75rem;
+    padding: 0 1.1rem;
+  }
+}

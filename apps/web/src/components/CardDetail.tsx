@@ -69,6 +69,32 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
   const place = (fromTab && context.lists?.[fromTab]) || context
   const { prev, next, position, total } = place
 
+  /* Random on the card's own page, which is where a phone lands after
+     tapping a card (the overlay, with its own Random, is desktop only).
+     It rolls from the list the reader came from, with that list's hide
+     boxes, and leaves out Pokémon unless that list was the Pokédex, the
+     same as the list's Random. The collection is fetched on the tap, so
+     the page itself still loads one small file. */
+  async function openRandom() {
+    const { cardsInTab, withPictures } = await import('../lib/cards')
+    const saved = savedList()
+    const q = saved ? new URL(saved.href, location.origin).searchParams : null
+    const on = (k: string) => q?.get(k) === 'true'
+    const hide = { stickers: on('cards'), oddballs: on('odd'), cameos: on('cameo') }
+    const tab = fromTab ?? 'rookies'
+    const all = cardsInTab(tab, hide)
+    const list = on('nopics') ? all : withPictures(all, hide)
+    const pool = list.filter(
+      (c) =>
+        !c.virtual &&
+        c.id !== card.id &&
+        (tab === 'pokemon' || (c.franchise !== 'Pokémon' && !c.categories.includes('pokemon'))),
+    )
+    if (!pool.length) return
+    const pick = pool[Math.floor(Math.random() * pool.length)]
+    navigate({ to: '/cards/$cardId/', params: { cardId: pick.id } })
+  }
+
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
       if (e.metaKey || e.ctrlKey || e.altKey) return
@@ -89,6 +115,7 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
 
   return (
     <div className="detail-page">
+      <div className="detail-top">
       <Link
         to="/"
         className="back-link"
@@ -108,6 +135,16 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
       >
         ← Back to all cards
       </Link>
+      {!onOpenCard && (
+        <button type="button" className="detail-random" onClick={openRandom}>
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+            <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+            <circle cx="4.6" cy="4.6" r="1.25" /><circle cx="11.4" cy="4.6" r="1.25" /><circle cx="8" cy="8" r="1.25" /><circle cx="4.6" cy="11.4" r="1.25" /><circle cx="11.4" cy="11.4" r="1.25" />
+          </svg>
+          Random
+        </button>
+      )}
+      </div>
 
       <div className="detail-layout">
         {/* The "No card ever released" label that sat on the placeholder said
