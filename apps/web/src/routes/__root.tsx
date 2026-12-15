@@ -52,28 +52,32 @@ function NotFound() {
 }
 
 /**
- * Phones: measure the browser chrome under the search.
+ * Phones: keep the search on the visual bottom, and on iPhone Safari draw
+ * the glass through the URL bar.
  *
- * Two different gaps get two variables.
+ * iOS 26 clips position:fixed at the visual viewport. That edge sits a
+ * little above the URL, and the strip under it is not painted for fixed
+ * boxes. A negative bottom therefore never shows. env(safe-area-inset-top)
+ * is 0 in a Safari tab, so screen.height minus the visual height is the
+ * status bar plus the URL bar, about 160px when the controls are expanded.
+ * The old check only accepted 44px to 120px and, with a zero top inset,
+ * threw 160px away. --chrome-outside stayed 0 and the bar did not move.
  *
- * --chrome-bottom is chrome that covers the layout viewport, such as the
- * keyboard. The visual viewport's bottom, in layout coordinates, is
- * offsetTop plus height. The page keeps the last inset while pinched, because
- * a zoom changes the same numbers for a different reason.
+ * The scrolling page does paint in that strip. The cards around the URL
+ * are that paint. On iPhone Safari the bar leaves the fixed layer and is
+ * translated, still in the scrolling layer, so the search meets the URL
+ * and the same glass continues to the bottom of the screen.
  *
- * --chrome-outside is the iOS 26 floating URL bar. It sits outside both
- * viewports, so the visual-viewport sum stays 0 and env(safe-area-inset-bottom)
- * stays 0 while that bar is up. The screen is taller than the layout viewport
- * by the bar. The glass draws through that strip, and the search row meets
- * the top of the URL pill.
+ * --chrome-bottom is chrome that covers the layout viewport on other
+ * phones, such as the keyboard. A pinch keeps the last inset, because a
+ * zoom changes the same numbers for a different reason.
  */
 function PhoneChromeInset() {
   useEffect(() => {
     const rootEl = document.documentElement
     const phone = window.matchMedia('(max-width: 640px)')
     let frame = 0
-    let lastBottom = ''
-    let lastOutside = ''
+    let last = ''
 
     const readPad = (side: 'top' | 'bottom') => {
       const el = document.getElementById('root')
@@ -98,72 +102,152 @@ function PhoneChromeInset() {
       return span
     }
 
-    /* Collapsed URL pill is about 54px. The expanded bar is about 98px.
-       Only iPhone Safari draws that pill outside the layout viewport.
-       Other phones already sit the row on bottom: 0. */
-    const inBand = (n: number) => n >= 44 && n <= 120
     const iosSafari = () => {
       const ua = navigator.userAgent
       return /iPhone/.test(ua) && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua)
     }
 
-    const clear = () => {
-      if (lastBottom === '' && lastOutside === '') return
-      lastBottom = ''
-      lastOutside = ''
-      rootEl.style.removeProperty('--chrome-bottom')
-      rootEl.style.removeProperty('--chrome-outside')
+    /* A Home Screen icon has no URL bar. The home indicator comes back
+       through the safe area, and the fixed bar already clears it. */
+    const standalone = () => {
+      const nav = navigator as Navigator & { standalone?: boolean }
+      return nav.standalone === true
+        || window.matchMedia('(display-mode: standalone)').matches
+        || window.matchMedia('(display-mode: fullscreen)').matches
+    }
+
+    const probe = document.createElement('div')
+    probe.setAttribute('aria-hidden', 'true')
+    probe.style.cssText = 'position:absolute;left:0;top:0;width:0;visibility:hidden;pointer-events:none;'
+    document.body.appendChild(probe)
+    let svh = 0
+    let lvh = 0
+    const readViewports = () => {
+      probe.style.height = '100svh'
+      svh = probe.getBoundingClientRect().height
+      probe.style.height = '100lvh'
+      lvh = probe.getBoundingClientRect().height
+      probe.style.height = '0'
+    }
+
+    const clearBar = () => {
+      rootEl.classList.remove('ios-safari-bar')
+      const bar = document.querySelector<HTMLElement>('.bottombar')
+      if (bar) bar.style.removeProperty('transform')
     }
 
     const apply = () => {
       frame = 0
       const vv = window.visualViewport
-      if (!phone.matches || !vv) {
-        clear()
+      const root = document.getElementById('root')
+      const bar = document.querySelector<HTMLElement>('.bottombar')
+      if (!phone.matches || !vv || !root || !bar) {
+        clearBar()
+        rootEl.style.removeProperty('--chrome-bottom')
+        rootEl.style.removeProperty('--chrome-outside')
+        rootEl.style.removeProperty('--url-lip')
+        last = ''
         return
       }
       if (vv.scale > 1.01) return
 
-      const inside = window.innerHeight - vv.height - vv.offsetTop
+      const covered = window.innerHeight - vv.height - vv.offsetTop
+      const keyboard = covered > 120
       let bottom = 0
       let outside = 0
-      if (inside > 1.5) {
-        bottom = Math.round(inside)
-      } else if (iosSafari()) {
-        let raw = screenSpan() - window.innerHeight
+      let lip = 12
+      const ios = iosSafari() && !standalone()
+
+      if (!ios && covered > 1.5) bottom = Math.round(covered)
+
+      if (ios && !keyboard) {
         const safeTop = readPad('top')
-        if (!inBand(raw) && safeTop > 0 && inBand(raw - safeTop)) raw -= safeTop
-        if (inBand(raw)) outside = Math.round(raw)
+        const safeBottom = readPad('bottom')
+        /* safe-area-inset-bottom is 0 while the URL bar is up, so a
+           positive value means the bar is not there. */
+        if (safeBottom < 1) {
+          const raw = screenSpan() - safeTop - (vv.offsetTop + vv.height)
+          /* About 120px collapsed and 160px expanded on a current iPhone.
+             The extra above the URL bar is the status bar, which safe area
+             does not report in a tab. The glass runs past the screen by
+             that much and the search still meets the URL. */
+          if (raw >= 44 && raw <= 260) outside = Math.round(raw)
+        }
+        if (outside > 0) {
+          if (svh === 0) readViewports()
+          const span = lvh - svh
+          if (span > 16) {
+            const t = Math.min(1, Math.max(0, (vv.height - svh) / span))
+            /* 17px to the expanded controls, 12px to the collapsed pill.
+               Measured on the 15 and 16 Dec 2026 screenshots. */
+            lip = Math.round(17 - t * 5)
+          }
+        }
       }
 
-      const nextBottom = `${bottom}px`
-      const nextOutside = `${outside}px`
-      if (nextBottom === lastBottom && nextOutside === lastOutside) return
-      lastBottom = nextBottom
-      lastOutside = nextOutside
-      rootEl.style.setProperty('--chrome-bottom', nextBottom)
-      rootEl.style.setProperty('--chrome-outside', nextOutside)
+      const pin = ios && (outside > 0 || keyboard)
+      if (pin) rootEl.classList.add('ios-safari-bar')
+      else clearBar()
+
+      rootEl.style.setProperty('--chrome-bottom', `${bottom}px`)
+      rootEl.style.setProperty('--chrome-outside', `${outside}px`)
+      rootEl.style.setProperty('--url-lip', `${lip}px`)
+
+      if (!pin) {
+        const key = `off|${bottom}|${outside}`
+        if (key === last) return
+        last = key
+        return
+      }
+
+      const barH = bar.offsetHeight
+      const visualBottom = window.scrollY + vv.offsetTop + vv.height
+      const rootTop = root.getBoundingClientRect().top + window.scrollY + vv.offsetTop
+      const y = Math.round(visualBottom + outside - barH - rootTop)
+      const key = `${bottom}|${outside}|${lip}|${y}|${barH}`
+      if (key === last) return
+      last = key
+      bar.style.transform = `translateY(${y}px)`
     }
 
     const schedule = () => {
       if (!frame) frame = window.requestAnimationFrame(apply)
     }
 
+    const onBarResize = () => {
+      schedule()
+    }
+    const resizeObserver = new ResizeObserver(onBarResize)
+    const watchBar = () => {
+      const bar = document.querySelector('.bottombar')
+      if (bar) resizeObserver.observe(bar)
+    }
+
+    const onResize = () => {
+      svh = 0
+      schedule()
+    }
+
     apply()
-    phone.addEventListener('change', schedule)
-    window.visualViewport?.addEventListener('resize', schedule)
+    watchBar()
+    phone.addEventListener('change', onResize)
+    window.visualViewport?.addEventListener('resize', onResize)
     window.visualViewport?.addEventListener('scroll', schedule)
-    window.addEventListener('resize', schedule)
+    window.addEventListener('resize', onResize)
     window.addEventListener('scroll', schedule, { passive: true })
     return () => {
       if (frame) window.cancelAnimationFrame(frame)
-      phone.removeEventListener('change', schedule)
-      window.visualViewport?.removeEventListener('resize', schedule)
+      resizeObserver.disconnect()
+      probe.remove()
+      phone.removeEventListener('change', onResize)
+      window.visualViewport?.removeEventListener('resize', onResize)
       window.visualViewport?.removeEventListener('scroll', schedule)
-      window.removeEventListener('resize', schedule)
+      window.removeEventListener('resize', onResize)
       window.removeEventListener('scroll', schedule)
+      clearBar()
       rootEl.style.removeProperty('--chrome-bottom')
       rootEl.style.removeProperty('--chrome-outside')
+      rootEl.style.removeProperty('--url-lip')
     }
   }, [])
 
