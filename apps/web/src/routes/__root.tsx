@@ -141,8 +141,8 @@ function RootLayout() {
       <footer className="site-foot">
         {/* Laid out after octagon.cards (Joe, 13 Dec): the panel colour the
             lists sit on, the brand ramp along the top edge, the name and a
-            line on what the site is, four labelled columns, then one row of
-            small print. */}
+            line on what the site is, four labelled columns, then the small
+            print. */}
         <div className="foot-inner">
           <div className="foot-top">
             <div className="foot-brand">
@@ -191,12 +191,15 @@ function RootLayout() {
             </nav>
           </div>
           <div className="foot-base">
-            <span>
-              © {new Date().getFullYear()} Fictional Rookie Cards <ViewCounter path={path} />
-            </span>
-            {/* Affiliate disclosure (eBay Partner Network terms, FTC guidance).
-                Also printed under every eBay button. */}
-            <p className="foot-fine">{EBAY_DISCLOSURE}</p>
+            <div className="foot-base-row">
+              <span>
+                © {new Date().getFullYear()} Fictional Rookie Cards <ViewCounter path={path} />
+              </span>
+              {/* Affiliate disclosure (eBay Partner Network terms, FTC guidance).
+                  Also printed under every eBay button. */}
+              <p className="foot-fine">{EBAY_DISCLOSURE}</p>
+            </div>
+            <p className="foot-owner">The site owner works in trading cards and owns multiple fictional rookies.</p>
           </div>
         </div>
       </footer>
