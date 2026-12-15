@@ -1556,31 +1556,6 @@ export function HomePage() {
                 </label>
               </TickRow>
             )}
-            {/* Straight to the footer, where TCGs, Pokémon and the rest are
-                linked, dressed like Back to top (Joe, 13 Dec). */}
-            <TickRow
-              id="foot"
-              label="Down to footer"
-              rowClass="foot-row"
-              open={tickTip === 'foot'}
-              onToggle={setTickTip}
-              body="Find Easter eggs, Pokémon, TCGs and more in the footer."
-            >
-              <button
-                type="button"
-                className="to-foot"
-                onClick={() => {
-                  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-                  document.querySelector('.site-foot')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
-                }}
-              >
-                <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12 5v14M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor"
-                        strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-                <span className="to-foot-label">Down to footer</span>
-              </button>
-            </TickRow>
           </div>
           </div>
 
@@ -1732,12 +1707,28 @@ export function HomePage() {
       <EggStage egg={egg} />
 
       {/* With no matches the grid would still draw its top and bottom rules,
-          stacking two stray hairlines under the empty state. */}
+          stacking two stray hairlines under the empty state. The jump stays,
+          so the way down to the footer does not vanish with the cards. */}
       <div
         className={
-          filtered.length === 0 ? 'card-grid is-hidden' : 'card-grid'
+          filtered.length === 0 ? 'card-grid is-empty' : 'card-grid'
         }
       >
+        {/* The jump to the footer. It used to sit in the switch row, after
+            No picture, and read as another sort. It now stands in the
+            column of the first row's last card. On a wide window that
+            card is Popeye, so the control is just above him and below
+            the No picture switch. It is the same one-line pill as Back
+            to top, with the arrow turned down. */}
+        <div className="to-foot-slot">
+          <button type="button" className="to-foot" onClick={scrollToFooter}>
+            <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 5v14M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor"
+                    strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            <span>Down to footer</span>
+          </button>
+        </div>
         {filtered.map((card) => {
           if (card.virtual) {
             return (
@@ -1899,6 +1890,13 @@ export function HomePage() {
   )
 }
 
+
+/** The footer jump. Same motion as Back to top: smooth, unless the
+    reader has asked for less motion. */
+function scrollToFooter() {
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  document.querySelector('.site-foot')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
+}
 
 /** Franchise revenue was taken out as a sort (Joe, 13 Dec); old links
     that ask for it get oldest first. Most and least iconic work on every
