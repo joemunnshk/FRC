@@ -52,44 +52,97 @@ function NotFound() {
 }
 
 /**
- * Phones: measure the strip the browser chrome covers along the bottom.
+ * Phones: measure the browser chrome under the search.
  *
- * position: fixed and bottom: 0 is the bottom of the layout viewport. On
- * iPhone Safari the address bar covers that edge. The layout viewport does
- * not always shrink when the address bar shows, and it does not always grow
- * when the address bar hides.
+ * Two different gaps get two variables.
  *
- * The visual viewport is the area actually on screen. Its bottom edge, in
- * layout coordinates, is offsetTop plus height. The gap under that edge is
- * --chrome-bottom. The glass paints through that gap. The search row sits
- * just above it, so the address bar does not cover the search. Pinch-zoom
- * changes the same numbers for a different reason, so a zoomed page keeps
- * the last inset.
+ * --chrome-bottom is chrome that covers the layout viewport, such as the
+ * keyboard. The visual viewport's bottom, in layout coordinates, is
+ * offsetTop plus height. The page keeps the last inset while pinched, because
+ * a zoom changes the same numbers for a different reason.
+ *
+ * --chrome-outside is the iOS 26 floating URL bar. It sits outside both
+ * viewports, so the visual-viewport sum stays 0 and env(safe-area-inset-bottom)
+ * stays 0 while that bar is up. The screen is taller than the layout viewport
+ * by the bar. The glass draws through that strip, and the search row meets
+ * the top of the URL pill.
  */
 function PhoneChromeInset() {
   useEffect(() => {
-    const root = document.documentElement
+    const rootEl = document.documentElement
     const phone = window.matchMedia('(max-width: 640px)')
     let frame = 0
-    let last = ''
+    let lastBottom = ''
+    let lastOutside = ''
+
+    const readPad = (side: 'top' | 'bottom') => {
+      const el = document.getElementById('root')
+      if (!el) return 0
+      const value = parseFloat(getComputedStyle(el).getPropertyValue(`padding-${side}`))
+      return Number.isFinite(value) ? value : 0
+    }
+
+    /* screen.height is CSS pixels on current iOS, and device pixels on some
+       older builds. A value about one device pixel ratio above the viewport
+       is the CSS height. */
+    const screenSpan = () => {
+      const landscape = window.matchMedia('(orientation: landscape)').matches
+      let span = landscape
+        ? Math.min(window.screen.width, window.screen.height)
+        : Math.max(window.screen.width, window.screen.height)
+      const dpr = window.devicePixelRatio || 1
+      if (dpr > 1 && span > window.innerHeight * 1.8) {
+        const scaled = span / dpr
+        if (scaled > window.innerHeight - 20 && scaled < window.innerHeight + 220) span = scaled
+      }
+      return span
+    }
+
+    /* Collapsed URL pill is about 54px. The expanded bar is about 98px.
+       Only iPhone Safari draws that pill outside the layout viewport.
+       Other phones already sit the row on bottom: 0. */
+    const inBand = (n: number) => n >= 44 && n <= 120
+    const iosSafari = () => {
+      const ua = navigator.userAgent
+      return /iPhone/.test(ua) && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua)
+    }
+
+    const clear = () => {
+      if (lastBottom === '' && lastOutside === '') return
+      lastBottom = ''
+      lastOutside = ''
+      rootEl.style.removeProperty('--chrome-bottom')
+      rootEl.style.removeProperty('--chrome-outside')
+    }
 
     const apply = () => {
       frame = 0
       const vv = window.visualViewport
       if (!phone.matches || !vv) {
-        if (last !== '') {
-          last = ''
-          root.style.removeProperty('--chrome-bottom')
-        }
+        clear()
         return
       }
       if (vv.scale > 1.01) return
-      const covered = window.innerHeight - vv.height - vv.offsetTop
-      const inset = covered < 1.5 ? 0 : Math.round(covered)
-      const next = `${inset}px`
-      if (next === last) return
-      last = next
-      root.style.setProperty('--chrome-bottom', next)
+
+      const inside = window.innerHeight - vv.height - vv.offsetTop
+      let bottom = 0
+      let outside = 0
+      if (inside > 1.5) {
+        bottom = Math.round(inside)
+      } else if (iosSafari()) {
+        let raw = screenSpan() - window.innerHeight
+        const safeTop = readPad('top')
+        if (!inBand(raw) && safeTop > 0 && inBand(raw - safeTop)) raw -= safeTop
+        if (inBand(raw)) outside = Math.round(raw)
+      }
+
+      const nextBottom = `${bottom}px`
+      const nextOutside = `${outside}px`
+      if (nextBottom === lastBottom && nextOutside === lastOutside) return
+      lastBottom = nextBottom
+      lastOutside = nextOutside
+      rootEl.style.setProperty('--chrome-bottom', nextBottom)
+      rootEl.style.setProperty('--chrome-outside', nextOutside)
     }
 
     const schedule = () => {
@@ -109,7 +162,8 @@ function PhoneChromeInset() {
       window.visualViewport?.removeEventListener('scroll', schedule)
       window.removeEventListener('resize', schedule)
       window.removeEventListener('scroll', schedule)
-      root.style.removeProperty('--chrome-bottom')
+      rootEl.style.removeProperty('--chrome-bottom')
+      rootEl.style.removeProperty('--chrome-outside')
     }
   }, [])
 
