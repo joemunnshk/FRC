@@ -2369,6 +2369,11 @@ main:focus {
 .term-list dt {
   color: var(--ink);
   font-weight: 500;
+  /* Same hairline as the links in this list. Colour, weight and spacing stay. */
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, var(--ink) 45%, transparent);
 }
 
 .term-list dd {
