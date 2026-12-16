@@ -65,6 +65,9 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'Pikmin': 'Nintendo',
   'Splatoon': 'Nintendo',
   'EarthBound / Mother': 'Nintendo',
+  'Game & Watch': 'Nintendo',
+  'Ice Climber': 'Nintendo',
+  'F-Zero': 'Nintendo',
 
   'Wizarding World': 'Harry Potter',
 
