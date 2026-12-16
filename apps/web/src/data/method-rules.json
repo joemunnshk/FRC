@@ -4,7 +4,7 @@
   "tests": [
     {
       "title": "It has to be a card like collectible.",
-      "body": "Something PSA or CGC would put in a holder. Stickers, menko, promos, telephone cards and playing-card decks all count.. Tattoos, transfers, pogs, tokens, round discs and postcards do not. A sticker counts if the whole piece, uncut as it was issued, fits PSA’s standard card holder; a sheet that has to be cut first does not. Where the line is arguable the entry says so out loud."
+      "body": "Something PSA or CGC would put in a holder. Stickers, menko, promos, telephone cards and playing-card decks all count. Tattoos, transfers, pogs, tokens, round discs and postcards do not. A sticker counts if the whole piece, uncut as it was issued, fits PSA’s standard card holder; a sheet that has to be cut first does not. Where the line is arguable the entry says so out loud."
     },
     {
       "title": "It has to be officially licensed.",
@@ -12,7 +12,7 @@
     },
     {
       "title": "Within a set, the lowest-numbered card that shows the character in the artwork,",
-      "body": "the character has to be pictured."
+      "body": "the character has to be pictured. If a set has no numbers (for example Magic’s 1993 Alpha) we’ve used judgment to pick an iconic card."
     }
   ],
   "filters": [
