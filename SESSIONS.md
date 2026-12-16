@@ -110,8 +110,8 @@ belongs to another chat, tell Joe which one.
   choice.
 - Card pages carry BreadcrumbList plus WebPage/CreativeWork JSON-LD; the
   build writes llms.txt and llms-full.txt (apps/web/scripts/prerender.mjs).
-- Page title keeps "The first card for every character" for search; Joe may
-  want it to match the tagline.
+- Page title stays "The first card for every character" for search (Joe
+  decided 16 Dec). The on-page tagline is separate and has already changed.
 - Check Search Console and Bing about monthly.
 
 ## QA & Audits: state as of 15 Dec
