@@ -6443,6 +6443,23 @@
     "noteKind": "info"
   },
   {
+    "id": "findingnemo-2003-dory",
+    "franchise": "Finding Nemo",
+    "character": "Dory",
+    "year": 2003,
+    "setInfo": "Artbox Finding Nemo FilmCardz #03 ‘Dory’ (USA, 2003, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dory.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
     "id": "halo-2007-masterchief",
     "franchise": "Halo",
     "character": "Master Chief",
