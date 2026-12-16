@@ -3,8 +3,6 @@
 /checklist/           /                       301
 /universe/checklist   /franchise/             301
 /universe/checklist/  /franchise/             301
-/:list/checklist      /:list/                 301
-/:list/checklist/     /:list/                 301
 # Universe Firsts was renamed Franchise Firsts, address included.
 /universe             /franchise/             301
 /universe/            /franchise/             301
@@ -166,3 +164,9 @@
 /cards/ice-climbers-2005-melee-battle-cards/  /cards/ice-climbers-1985-amada-famicom-mini-22/   301
 /cards/merida-2013-topps-disney-princess-47   /cards/merida-2013-topps-disney-princess-46/   301
 /cards/merida-2013-topps-disney-princess-47/  /cards/merida-2013-topps-disney-princess-46/   301
+
+# Dynamic rules (placeholders or *) must stay last. Cloudflare Pages counts
+# every rule below the first dynamic one against its 100 dynamic redirects
+# and silently drops the rest; 49 card redirects were lost that way.
+/:list/checklist      /:list/                 301
+/:list/checklist/     /:list/                 301

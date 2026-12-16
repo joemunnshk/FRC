@@ -28,7 +28,12 @@ for s in spec:
                   'estimatedValue': 'No sold data has been gathered for this card yet.', 'gradedPrices': [], 'exampleCert': None}
     if s['old'] != x['id']:
         for a in (f"/cards/{s['old']}", f"/cards/{s['old']}/"):
-            if a + ' ' not in red: red += f"{a}  /cards/{x['id']}/  301\n"
+            if a + ' ' not in red:
+                # Static rules go above the dynamic block at the end of the
+                # file, or Cloudflare counts them as dynamic and drops them.
+                rule = f"{a}  /cards/{x['id']}/  301\n"
+                cut = red.find('\n# Dynamic rules')
+                red = red[:cut + 1] + rule + red[cut + 1:] if cut >= 0 else red + rule
     print(s['old'], '->', x['id'])
 json.dump(c, open(C, 'w'), ensure_ascii=False, indent=2); open(C, 'a').write('\n')
 json.dump(d, open(D, 'w'), ensure_ascii=False, indent=2); open(D, 'a').write('\n')

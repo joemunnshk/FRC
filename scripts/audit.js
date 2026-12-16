@@ -464,6 +464,22 @@ async function shopSearches() {
 // it, a redirect to a card that was renamed, a link inside a page that leads
 // nowhere, a card page with no data file for the client to load. These need
 // the last build (dist); they are skipped if there isn't one.
+// Cloudflare Pages allows 100 dynamic redirects (a :placeholder or *) and
+// counts every rule below the first dynamic one as dynamic too, silently
+// dropping whatever is past the limit. Keep dynamic rules at the end.
+{
+  let dyn = false, counted = 0
+  for (const line of fs.readFileSync(ROOT + '/public/_redirects', 'utf8').split('\n')) {
+    const src = line.trim().split(/\s+/)[0] || ''
+    if (!src.startsWith('/')) continue
+    const isDyn = /[:*]/.test(src)
+    if (dyn && !isDyn) add('redirect: static rule below a dynamic one (move dynamic rules to the end)', line.trim())
+    if (isDyn) dyn = true
+    if (dyn) counted++
+  }
+  if (counted > 100) add('redirect: over the 100 dynamic-rule limit; rules past it are ignored', `${counted} counted as dynamic`)
+}
+
 function builtSite() {
   const D = ROOT + '/dist'
   if (!fs.existsSync(D + '/sitemap.xml')) return
