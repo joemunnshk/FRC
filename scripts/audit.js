@@ -399,7 +399,10 @@ Object.entries(seen).forEach(([k, v]) => {
     })
     for (const line of out.split('\n')) {
       const m = line.match(/^(\S+)\t.*box=(\d+)x(\d+)/)
-      if (!m || +m[2] <= +m[3] * 1.02) continue
+      // A landscape card is about 1.4:1. Square items (the 50 mm World Hobby
+      // Fair stickers) measure up to ~1.06 with their background and turning
+      // them changes nothing, so they stay as they are, like round menko.
+      if (!m || +m[2] <= +m[3] * 1.1) continue
       for (const c of primaries.filter((x) => x.image === m[1]))
         add('landscape main photo (turn upright in rotate.tsv, or crop)', `${c.id}  ${m[2]}x${m[3]}`)
     }
