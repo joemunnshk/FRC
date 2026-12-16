@@ -226,3 +226,27 @@ sheet records that directly. These are not graded cards, which means no cert,
 no population, and prices that come from a handful of eBay sales rather than a
 market. Any entry here will carry thinner evidence than a 1966 Donruss card
 does, and should say so.
+
+## Marvel leads from FirstEverMarvel (17 Dec 2026)
+
+firstevermarvel.com catalogues 77 licensed Marvel card and sticker sets from
+1966 to 1990, with a directory of each character's first year. Its "True
+Rookie" tag marks a year, not one card, so the lowest number still has to be
+worked out, and everything needs checking against a real copy. Its "First
+Solo" tag is our starring-only stand-in. It agreed with every Marvel entry we
+had except Conan and Captain Marvel, now moved to the 1973 Calcomanías Ortega
+stickers.
+
+Characters we don't index yet, with the site's first year and set:
+- 1975 Cropan (Spain): Doctor Doom #16
+- 1976: Blade and Howard the Duck (Topps peel-backs), Rhino (Italian Corno album)
+- 1977 Top Trumps (UK, oddball): Abomination, the Wasp, Captain Britain
+- 1978 Dimensão Figurinhas (Brazil): Colossus #229, Kingpin #251, Nova (Rider) #230
+- 1980 Terrabusi (Argentina): Nightcrawler (#209 solo)
+- 1981 Mujer Araña y She-Hulk (Argentina): She-Hulk #60, Dazzler #87
+- 1984 Leaf Secret Wars stickers: Rogue #79, Kitty Pryde #77, Ultron #102; Ultra Figus (Argentina, dated 1984 despite a 1980 copyright): Mary Jane #35
+- 1984 FTCC First Issue Covers: Moon Knight #48
+- 1986 Comic Images stickers: Elektra #19, Ant-Man #55, Hobgoblin #67
+- 1987 Comic Images: Juggernaut, Mystique, Sabretooth, Psylocke
+- 1988 Super Top Trumpf (Germany, oddball): Black Cat
+- 1990: Cable (Impel #142), Jubilee (Comic Images Jim Lee #38, Impel #139)

@@ -48477,24 +48477,30 @@
     "noteKind": "info"
   },
   {
-    "id": "conan-1975-cropan-66",
+    "id": "conan-1973-calcomanias-ortega",
     "franchise": "Marvel",
     "character": "Conan",
-    "year": 1975,
-    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #66 'Conan' (Spain, 1975, 80 pieces)",
+    "year": 1973,
+    "setInfo": "Calcomanías Ortega Marvel stick-on ‘Conan’, unnumbered (Spain, 1973)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "conan-1975-cropan-66.jpg",
+    "image": "conan-1973-calcomanias-ortega.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Piece #66 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Conan', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden.",
+    "note": "A large die-cut sticker from Calcomanías Ortega’s 1973 set of Marvel stick-ons, made in Spain under Ediciones Vértice’s licence with art by Rafael López Espí. The stickers carry no numbers. His 1975 Cropan cromo #66 came next. A standard card stands in when stickers are hidden.",
     "noteKind": "info",
     "sticker": true,
-    "cardInstead": "conan-1980-terrabusi-92"
+    "cardInstead": "conan-1980-terrabusi-92",
+    "extraImages": [
+      {
+        "file": "conan-1975-cropan-66.jpg",
+        "caption": "The 1975 Cropan cromo #66, his next sticker."
+      }
+    ]
   },
   {
     "id": "conan-1980-terrabusi-92",
@@ -48629,24 +48635,30 @@
     "noteKind": "info"
   },
   {
-    "id": "captain-marvel-1975-cropan-78",
+    "id": "captain-marvel-1973-calcomanias-ortega",
     "franchise": "Marvel",
     "character": "Captain Marvel",
-    "year": 1975,
-    "setInfo": "Cropan 'Descubre a tus Héroes Fantásticos' #78 'Capitan Marvel' (Spain, 1975, 80 pieces)",
+    "year": 1973,
+    "setInfo": "Calcomanías Ortega Marvel stick-on ‘Capitan Marvel’, unnumbered (Spain, 1973)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "captain-marvel-1975-cropan-78.jpg",
+    "image": "captain-marvel-1973-calcomanias-ortega.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Piece #78 of the 80 in Cropan's 1975 album of Marvel heroes, captioned 'Capitan Marvel', given away in Spanish snack cakes. These plastic-coated cromos are stickers from the Cropan album. A standard card stands in when stickers are hidden. The 1977 FX Schmid card game, an oddball, came before the standard card.",
+    "note": "A large die-cut sticker from Calcomanías Ortega’s 1973 set of Marvel stick-ons, made in Spain under Ediciones Vértice’s licence with art by Rafael López Espí. It shows Mar-Vell in his first green and white uniform. The stickers carry no numbers. His 1975 Cropan cromo #78 came next, and the 1977 FX Schmid card game, an oddball, came before the standard card. A standard card stands in when stickers are hidden.",
     "noteKind": "info",
     "sticker": true,
-    "cardInstead": "captain-marvel-1980-terrabusi-50"
+    "cardInstead": "captain-marvel-1980-terrabusi-50",
+    "extraImages": [
+      {
+        "file": "captain-marvel-1975-cropan-78.jpg",
+        "caption": "The 1975 Cropan cromo #78, his next sticker."
+      }
+    ]
   },
   {
     "id": "captain-marvel-1980-terrabusi-50",
