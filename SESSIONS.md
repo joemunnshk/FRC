@@ -7,6 +7,9 @@ belongs to another chat, tell Joe which one.
 
 ## How to work
 
+- Joe also uses Grok and Cursor agents on this repo, so expect commits and
+  files you didn't make. Run `git status` and `git pull --rebase` before
+  editing, never revert their work, and commit your own promptly.
 - Repo: /Users/joemunns/Documents/FRC. Site: fictionalrookiecards.com on
   Cloudflare Pages. Push straight to `main` of joemunnshk/FRC; it deploys in
   1 to 3 minutes. The "Bypassed rule violations" notice on push is harmless.
