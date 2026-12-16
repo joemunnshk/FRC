@@ -36454,7 +36454,26 @@
     ],
     "note": "Phone cards are oddballs, so the standard stand-in is Upper Deck Disney Treasures Series 1 #75 ’Stitch’ (USA, 2003). Only the month of issue, June 2002, is known; Telefónica's CP-256 (June 2002) and CP-257 (July 2002) phone cards followed, and no US or Japanese trading card from 2002 is known (the Japanese release was 2003), while McDonald’s 2002 Happy Meal premiums were toys, not cards. A Panini Lilo & Stitch sticker album (UK and Spain, 2002, 198 stickers) has an unknown date and lowest Stitch number; if it came out before June 2002, it would hold his earliest sticker.",
     "oddball": true,
-    "noteKind": "open"
+    "noteKind": "open",
+    "ordinaryInstead": "stitch-2003-upper-deck-disney-treasures-75"
+  },
+  {
+    "franchise": "Lilo & Stitch",
+    "character": "Stitch",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noteKind": "info",
+    "id": "stitch-2003-upper-deck-disney-treasures-75",
+    "year": 2003,
+    "setInfo": "Upper Deck Disney Treasures Series 1 #75 ‘Stitch’ (USA, 2003)",
+    "image": "stitch-2003-upper-deck-disney-treasures-75.jpg",
+    "note": "A card in the Heroes run of Upper Deck’s first Disney Treasures series, with Stitch alone on the front. The back gives his first appearance as 2002."
   },
   {
     "id": "sherlock-holmes-1902-ogdens-432",
@@ -36845,8 +36864,27 @@
     "categories": [
       "rookies"
     ],
-    "note": "The promo is unnumbered. Its back describes the set before release, so it was almost certainly given out before packs reached shops in November 2000, and as a promo it is an oddball. The set’s checklist card names #1 ‘Grinch’, so base #1 is his first standard card, but no photo of it has turned up yet; #2 to #4 (Cindy Lou Who, Max, and the Grinch with Max) have been seen. No Grinch card from 1957 to 1999 has been found.",
-    "oddball": true
+    "note": "The promo is unnumbered. Its back describes the set before release, so it was almost certainly given out before packs reached shops in November 2000, and as a promo it is an oddball. His first standard card is base #1 ‘Grinch’ from the same set. No Grinch card from 1957 to 1999 has been found.",
+    "oddball": true,
+    "ordinaryInstead": "grinch-2000-dynamic-forces-1"
+  },
+  {
+    "franchise": "Dr. Seuss",
+    "character": "The Grinch",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noteKind": "info",
+    "id": "grinch-2000-dynamic-forces-1",
+    "year": 2000,
+    "setInfo": "Dynamic Forces How the Grinch Stole Christmas #1 ‘Grinch’ (USA, November 2000, 99 cards)",
+    "image": "grinch-2000-dynamic-forces-1.jpg",
+    "note": "Card #1 of the 99-card set sold in packs for the Jim Carrey film. The Grinch is in his Santa suit on the front, and the back opens with a dictionary definition of ‘grinch’."
   },
   {
     "id": "skeletor-1984-topps-4",
@@ -44338,7 +44376,26 @@
     ],
     "note": "Akuma, Gouki in Japan, was the hidden boss of Super Street Fighter II X in 1994, and Bandai's vending cards for that game include him. Cards #43 to #46 of the run may show him first. No pack-sold card of him from the 1990s is known. A Super Street Fighter II X prism of him numbered 5 is also known, which would come first if it is the same set.",
     "oddball": true,
-    "noteKind": "open"
+    "noteKind": "open",
+    "ordinaryInstead": "akuma-1997-bandai-carddass-masters-all-capcom-world-43"
+  },
+  {
+    "franchise": "Street Fighter",
+    "character": "Akuma",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noteKind": "info",
+    "id": "akuma-1997-bandai-carddass-masters-all-capcom-world-43",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters All Capcom World #43 ‘Street Fighter Zero 2’ (Japan, 1997)",
+    "image": "akuma-1997-bandai-carddass-masters-all-capcom-world-43.jpg",
+    "note": "Carddass Masters were sold in shop packs, so this counts as a standard card here, although some collectors class every Carddass as an oddball. Card #43 is the Street Fighter Zero 2 artwork of Akuma, there called Gouki, face to face with Ryu; his own character card in the set is #70."
   },
   {
     "id": "shang-tsung-1994-classic-games-1",
@@ -47396,7 +47453,26 @@
     ],
     "note": "May in full on a Carddass vending card. The Advanced Generation Zukan Card volumes came out in late March and mid May 2003; which one this is from, and whether it beats the Torchic promo, is not established.",
     "noteKind": "open",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "may-2003-topps-pokemon-advanced-7"
+  },
+  {
+    "franchise": "Pokémon Characters",
+    "character": "May",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noteKind": "info",
+    "id": "may-2003-topps-pokemon-advanced-7",
+    "year": 2003,
+    "setInfo": "Topps Pokémon Advanced #7 ‘May’ (USA, 2003, 90 cards); shown: the foil parallel",
+    "image": "may-2003-topps-pokemon-advanced-7.jpg",
+    "note": "Topps’ cards for the Advanced series of the cartoon, sold in packs of seven. Card #7 is May’s only card in the set, showing her alone at full length."
   },
   {
     "id": "rouge-the-bat-2001-famitsu-dc-sonic-adventure-2-telephone-card",
@@ -49104,14 +49180,14 @@
     "note": "Sticker #1 is the castle, so #2 is the first to show her. The photo is the Italian edition.",
     "noteKind": "info",
     "sticker": true,
-    "cardInstead": "merida-2013-topps-disney-princess-47"
+    "cardInstead": "merida-2013-topps-disney-princess-46"
   },
   {
-    "id": "merida-2013-topps-disney-princess-47",
+    "id": "merida-2013-topps-disney-princess-46",
     "franchise": "Brave",
     "character": "Merida",
     "year": 2013,
-    "setInfo": "Topps Disney Princess Trading Card Game #47 ‘Merida’ (UK and Spain, 2013); shown: #49, a later card of her in the same set",
+    "setInfo": "Topps Disney Princess Trading Card Game #46 ‘Merida’ (UK and Spain, December 2013); shown: #49, a later card of her in the same set",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "merida-2013-topps-disney-princess-47.jpg",
@@ -49234,7 +49310,26 @@
     ],
     "note": "A supermarket giveaway, so an oddball. Cards 28 to 36 are from The Princess and the Frog, and #30 shows Tiana alone. Panini's 2009 Princess and the Frog sticker album may show her earlier; her sticker number there is not established.",
     "noteKind": "info",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "tiana-2013-topps-disney-princess-91"
+  },
+  {
+    "franchise": "The Princess and the Frog",
+    "character": "Tiana",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noteKind": "info",
+    "id": "tiana-2013-topps-disney-princess-91",
+    "year": 2013,
+    "setInfo": "Topps Disney Princess Trading Card Game #91 ‘Tiana’ (UK and Spain, December 2013)",
+    "note": "Tiana in her green gown, the first of her two cards in Topps Europe’s 170-card game, sold in starter packs and six-card booster packs.",
+    "image": ""
   },
   {
     "id": "rapunzel-2010-auchan-19",
@@ -49253,7 +49348,26 @@
     ],
     "note": "A supermarket giveaway, so an oddball. It came out two months before Tangled opened in the US on 24 November 2010. Cards 19 to 27 are from Tangled.",
     "noteKind": "info",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "rapunzel-2013-topps-disney-princess-73"
+  },
+  {
+    "franchise": "Tangled",
+    "character": "Rapunzel",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noteKind": "info",
+    "id": "rapunzel-2013-topps-disney-princess-73",
+    "year": 2013,
+    "setInfo": "Topps Disney Princess Trading Card Game #73 ‘Rapunzel’ (UK and Spain, December 2013)",
+    "note": "The first of five Rapunzel cards in Topps Europe’s 170-card game, sold in starter packs and six-card booster packs; #78 is Flynn Rider.",
+    "image": ""
   },
   {
     "id": "cranky-kong-1995-amada-super-donkey-kong-6",
@@ -49797,23 +49911,33 @@
     "noteKind": "open"
   },
   {
-    "id": "ice-climbers-2005-melee-battle-cards",
+    "id": "ice-climbers-1985-amada-famicom-mini-22",
     "franchise": "Ice Climber",
     "character": "Ice Climbers",
-    "year": 2005,
-    "setInfo": "Nintendo Official Magazine Super Smash Bros. Melee Battle Cards, 'Ice Climbers', unnumbered (United Kingdom, September 2005, subscriber bonus, 52 fight cards)",
+    "year": 1985,
+    "setInfo": "Amada Famicom mini card #22 ‘アイスクライマー’ (‘Ice Climber’) (Japan, 1985)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "ice-climbers-2005-melee-battle-cards.jpg",
+    "image": "ice-climbers-1985-amada-famicom-mini-22.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The card shows Popo and Nana together. A subscriber bonus from Nintendo Official Magazine is an oddball, and the 52 fight cards have no numbers. No standard trading card of the Ice Climbers has been found.",
+    "note": "A small card sold by lot at Japanese sweet shops, one per game in Amada’s Famicom series, so it is an oddball. It shows a climber in the pink parka, Nana’s colour in the game, swinging a hammer beside a seal and a polar bear; the back is marked © 1985 Nintendo. The 2005 Super Smash Bros. Melee Battle Card, which shows Popo and Nana together, is also an oddball. No standard trading card of the Ice Climbers has been found.",
     "oddball": true,
-    "noteKind": "open"
+    "noteKind": "open",
+    "extraImages": [
+      {
+        "file": "ice-climbers-1985-amada-famicom-mini-22-back.jpg",
+        "caption": "The back of #22 with three other cards from the series, marked © 1985 Nintendo Co., Ltd."
+      },
+      {
+        "file": "ice-climbers-2005-melee-battle-cards.jpg",
+        "caption": "The 2005 Super Smash Bros. Melee Battle Card, Popo and Nana together."
+      }
+    ]
   },
   {
     "id": "captain-falcon-2005-melee-battle-cards",
