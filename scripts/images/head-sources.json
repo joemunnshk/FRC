@@ -6185,5 +6185,32 @@
     "source": "fandom",
     "page": "https://disney.fandom.com/wiki/Scrooge_McDuck",
     "file": "Scrooge_McDuck_(1).webp"
+  },
+  "mr-game-and-watch-2005-melee-battle-cards": {
+    "source": "supplied",
+    "page": "https://www.ssbwiki.com/Mr._Game_%26_Watch",
+    "image": "https://ssb.wiki.gallery/images/c/cb/Mr._Game_%26_Watch_SSBU.png"
+  },
+  "ice-climbers-2005-melee-battle-cards": {
+    "source": "supplied",
+    "page": "https://www.ssbwiki.com/Ice_Climbers",
+    "image": "https://ssb.wiki.gallery/images/1/12/Ice_Climbers_SSBU.png"
+  },
+  "captain-falcon-2005-melee-battle-cards": {
+    "source": "supplied",
+    "page": "https://www.ssbwiki.com/Captain_Falcon",
+    "image": "https://ssb.wiki.gallery/images/d/da/Captain_Falcon_SSBU.png"
+  },
+  "roy-2005-melee-battle-cards": {
+    "source": "fandom",
+    "wiki": "fireemblem.fandom.com",
+    "article": "Roy",
+    "file": "Roy_(Binding_Blade_Artwork).png"
+  },
+  "sheik-1999-carddass-08": {
+    "source": "fandom",
+    "wiki": "zelda.fandom.com",
+    "article": "Sheik",
+    "file": "OoT3D_Sheik_Model.png"
   }
 }

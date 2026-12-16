@@ -49761,6 +49761,102 @@
     "noteKind": "info"
   },
   {
+    "id": "mr-game-and-watch-2005-melee-battle-cards",
+    "franchise": "Game & Watch",
+    "character": "Mr. Game & Watch",
+    "year": 2005,
+    "setInfo": "Nintendo Official Magazine Super Smash Bros. Melee Battle Cards, 'Mr. Game & Watch', unnumbered (United Kingdom, September 2005, subscriber bonus, 52 fight cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "mr-game-and-watch-2005-melee-battle-cards.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A subscriber bonus from Nintendo Official Magazine, so this is an oddball. The 52 fight cards have no numbers. No standard trading card of Mr. Game & Watch has been found.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "ice-climbers-2005-melee-battle-cards",
+    "franchise": "Ice Climber",
+    "character": "Ice Climbers",
+    "year": 2005,
+    "setInfo": "Nintendo Official Magazine Super Smash Bros. Melee Battle Cards, 'Ice Climbers', unnumbered (United Kingdom, September 2005, subscriber bonus, 52 fight cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "ice-climbers-2005-melee-battle-cards.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card shows Popo and Nana together. A subscriber bonus from Nintendo Official Magazine is an oddball, and the 52 fight cards have no numbers. No standard trading card of the Ice Climbers has been found.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "captain-falcon-2005-melee-battle-cards",
+    "franchise": "F-Zero",
+    "character": "Captain Falcon",
+    "year": 2005,
+    "setInfo": "Nintendo Official Magazine Super Smash Bros. Melee Battle Cards, 'Captain Falcon', unnumbered (United Kingdom, September 2005, subscriber bonus, 52 fight cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "captain-falcon-2005-melee-battle-cards.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A subscriber bonus from Nintendo Official Magazine, so this is an oddball. The 52 fight cards have no numbers. The 2004 F-Zero: Falcon Densetsu Card e+ course card 14-B007 prints his name beside a track map and does not picture him. Nintendo Power Super Power Club #30 is titled F-Zero, and it is not confirmed that he is pictured on it. No standard trading card of Captain Falcon has been found.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "sheik-1999-carddass-08",
+    "franchise": "The Legend of Zelda",
+    "character": "Sheik",
+    "year": 1999,
+    "setInfo": "Bandai Carddass The Legend of Zelda: Ocarina of Time #08 'Sheik' (Japan, 1999, 42 cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Carddass cards came from vending machines, so this is an oddball. #08 is the card titled Sheik. No standard trading card of Sheik has been found.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "roy-2005-melee-battle-cards",
+    "franchise": "Fire Emblem",
+    "character": "Roy",
+    "year": 2005,
+    "setInfo": "Nintendo Official Magazine Super Smash Bros. Melee Battle Cards, 'Roy', unnumbered (United Kingdom, September 2005, subscriber bonus, 52 fight cards)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "roy-2005-melee-battle-cards.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A subscriber bonus from Nintendo Official Magazine, so this is an oddball. The 52 fight cards have no numbers. His first ordinary card is Fire Emblem Cipher B05-001SR, from 2016.",
+    "oddball": true,
+    "ordinaryInstead": "roy-2016-cipher-b05-001",
+    "noteKind": "info"
+  },
+  {
     "id": "roy-2016-cipher-b05-001",
     "franchise": "Fire Emblem",
     "character": "Roy",
@@ -49773,9 +49869,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "The Binding Disturbance starter deck came out the same day and opens with S07-001ST, 'Young Lion, Roy'. This entry uses the booster's lowest Roy, B05-001SR. B05-002N and B05-003HN in the booster are also Roy.",
+    "note": "Shown when oddballs are hidden. The Binding Disturbance starter deck came out the same day and opens with S07-001ST, 'Young Lion, Roy'. This entry uses the booster's lowest Roy, B05-001SR. B05-002N and B05-003HN in the booster are also Roy.",
     "noteKind": "info"
   },
   {

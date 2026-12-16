@@ -1658,6 +1658,9 @@
     "@Pikmin",
     "@Splatoon",
     "@EarthBound / Mother",
+    "@Game & Watch",
+    "@Ice Climber",
+    "@F-Zero",
     "@Pokémon"
   ],
   "sega": [
@@ -1945,7 +1948,11 @@
     "Ganondorf",
     "Pit",
     "Palutena",
-    "Dark Pit"
+    "Dark Pit",
+    "Mr. Game & Watch",
+    "Ice Climbers",
+    "Captain Falcon",
+    "Sheik"
   ],
   "smash": [
     "Mario",
@@ -2004,7 +2011,11 @@
     "Ganondorf",
     "Pit",
     "Palutena",
-    "Dark Pit"
+    "Dark Pit",
+    "Mr. Game & Watch",
+    "Ice Climbers",
+    "Captain Falcon",
+    "Sheik"
   ],
   "smash bros": [
     "Mario",
@@ -2063,7 +2074,11 @@
     "Ganondorf",
     "Pit",
     "Palutena",
-    "Dark Pit"
+    "Dark Pit",
+    "Mr. Game & Watch",
+    "Ice Climbers",
+    "Captain Falcon",
+    "Sheik"
   ],
   "ssb": [
     "Mario",
@@ -2122,7 +2137,11 @@
     "Ganondorf",
     "Pit",
     "Palutena",
-    "Dark Pit"
+    "Dark Pit",
+    "Mr. Game & Watch",
+    "Ice Climbers",
+    "Captain Falcon",
+    "Sheik"
   ],
   "super smash brothers": [
     "Mario",
@@ -2181,7 +2200,11 @@
     "Ganondorf",
     "Pit",
     "Palutena",
-    "Dark Pit"
+    "Dark Pit",
+    "Mr. Game & Watch",
+    "Ice Climbers",
+    "Captain Falcon",
+    "Sheik"
   ],
   "smash brothers": [
     "Mario",
@@ -2240,7 +2263,11 @@
     "Ganondorf",
     "Pit",
     "Palutena",
-    "Dark Pit"
+    "Dark Pit",
+    "Mr. Game & Watch",
+    "Ice Climbers",
+    "Captain Falcon",
+    "Sheik"
   ],
   "barbarian": [
     "Conan",
