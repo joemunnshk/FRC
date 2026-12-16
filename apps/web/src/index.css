@@ -11111,3 +11111,54 @@ html, body { overscroll-behavior-y: none; }
     bottom: calc(58px + var(--bottom-search-gap, 8px) + 12px);
   }
 }
+
+/* Back to top on a phone: a copy of Down to footer's round button, in
+   the same corner above the search bar (Joe, 16 Dec). It shows once the
+   footer is on screen, which is when Down to footer fades out, so the
+   two never sit there together. The align box drops its transform so
+   the fixed button is placed against the window. */
+@media (max-width: 640px) {
+  .to-top-align {
+    transform: none;
+    left: 0;
+    width: 0;
+  }
+  .to-top-align .to-foot-slot {
+    position: static;
+    display: block;
+    transform: none;
+  }
+  .to-foot.to-top {
+    position: fixed;
+    right: 12px;
+    bottom: calc(58px + var(--bottom-search-gap, 8px) + 12px);
+    z-index: 30;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    min-height: 0;
+    padding: 0;
+    gap: 0;
+    border-radius: 50%;
+    background: var(--ctl-solid);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity var(--ease), visibility var(--ease);
+  }
+  .to-foot.to-top.is-near {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  .to-foot.to-top:hover { background: var(--ctl-solid-hover); }
+  .to-foot.to-top:active { transform: scale(0.96); }
+  .to-foot.to-top .to-top-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}

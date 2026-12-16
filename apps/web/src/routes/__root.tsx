@@ -280,12 +280,24 @@ function RootLayout() {
  * that same one: arrow, then the words. This arrow points up.
  */
 function BackToTop() {
+  /* On a phone it is instead a copy of Down to footer's round button, in
+     the same corner, shown once the footer is on screen, which is when
+     Down to footer goes (Joe, 16 Dec). */
+  const [footInView, setFootInView] = useState(false)
+  useEffect(() => {
+    const foot = document.querySelector('.site-foot')
+    if (!foot || typeof IntersectionObserver === 'undefined') return
+    const io = new IntersectionObserver(([e]) => setFootInView(e.isIntersecting))
+    io.observe(foot)
+    return () => io.disconnect()
+  }, [])
   return (
     <div className="to-top-align">
       <div className="to-foot-slot">
         <button
           type="button"
-          className="to-foot to-top"
+          className={`to-foot to-top${footInView ? ' is-near' : ''}`}
+          aria-label="Back to top"
           onClick={() => {
             const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
             window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
