@@ -2501,7 +2501,7 @@
         "caption": "The back, in the same PSA holder."
       }
     ],
-    "note": "",
+    "note": "On #45 the Hulk is a small figure in the corner under an empty speech bubble, so it is a cameo; #46, the next card in his run, is the first to make him the subject.",
     "psaPop": {
       "cardNo": "45",
       "total": 216,
@@ -2519,7 +2519,28 @@
       },
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1966/marvel-super-heroes/41488"
-    }
+    },
+    "starringInstead": "hulk-1966-donruss-46",
+    "cameo": true,
+    "noteKind": "info"
+  },
+  {
+    "franchise": "Marvel",
+    "character": "The Incredible Hulk",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "noteKind": "info",
+    "id": "hulk-1966-donruss-46",
+    "year": 1966,
+    "setInfo": "Donruss Marvel Super Heroes #46 ‘These P.T.A. Meetings Drive Me Crazy!’ (USA, 1966); shown: PSA 6",
+    "image": "hulk-1966-donruss-46-psa.jpg",
+    "note": "The second card of the Hulk run and the first with him as its subject: his face fills the card under the speech bubble."
   },
   {
     "noCardReason": "",
