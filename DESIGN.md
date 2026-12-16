@@ -193,7 +193,8 @@ upright, never rotated to fill the frame.
   eye mesh and the cards never show through a control (Joe, 16 Dec 2026).
   The one exception is the phone's bottom search bar: Joe asked for the
   whole strip to stay glass, its search box and buttons included, and only
-  blurred cards show through it, never the mesh.
+  blurred cards show through it, never the mesh. Joe confirmed this after
+  comparing it with solid buttons (16 Dec).
 
 ## Opening a card
 
