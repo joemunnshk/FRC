@@ -10654,3 +10654,396 @@ html, body { overscroll-behavior-y: none; }
   color: var(--ink);
   opacity: 1;
 }
+
+/* ===========================================================================
+   Desktop filter row, A1 (Joe, 16 Dec): one line. Franchise and Sort, the
+   list group, then the include chips, one (i) for all of them, and Side,
+   which moves the filters into a rail beside the grid (C2). Soft fills and
+   round ends, no white outlines. Phones keep their own layout.
+   =========================================================================== */
+
+.list-seg,
+.bar-end,
+.filter-rail {
+  display: none;
+}
+
+/* Only the rail gives the shell a box; otherwise the grid lays out as if
+   the shell were not there. */
+.grid-shell {
+  display: contents;
+}
+
+@media (min-width: 641px) {
+  .toolbar .controls {
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  /* Franchise and Sort. */
+  .toolbar .controls .pill-select {
+    height: 34px;
+    min-height: 34px;
+    padding: 0 0.85rem;
+    border: 0;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .toolbar .controls .pill-select:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .toolbar .controls .pill-select .pill-label {
+    font: 400 0.8rem var(--sans);
+    color: var(--ink-faint);
+  }
+
+  .toolbar .controls .pill-select select {
+    font: 500 0.8rem var(--sans);
+    color: var(--ink);
+  }
+
+  /* The list group: All, Hall of Fame, Franchise firsts. */
+  .toolbar .list-seg {
+    flex: none;
+    display: inline-flex;
+    margin-left: 6px;
+    padding: 3px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .list-seg button,
+  .rail-list button {
+    height: 28px;
+    padding: 0 0.8rem;
+    border: 0;
+    border-radius: 999px;
+    background: none;
+    color: var(--ink-soft);
+    font: 500 0.8rem var(--sans);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .list-seg button:hover,
+  .rail-list button:hover {
+    color: var(--ink);
+  }
+
+  .list-seg button.on,
+  .rail-list button.on {
+    background: var(--ink);
+    color: var(--bg-page);
+  }
+
+  /* Hall of Fame and Franchise firsts are in the group now. */
+  .toolbar .hof-btn,
+  .toolbar .ticks .tick-row[data-tick='firsts'] {
+    display: none;
+  }
+
+  /* The include chips, pushed to the right. Older rules gave their row a
+     white divider and each lit switch a white ring; A1 has neither. */
+  .toolbar .ticks-wrap {
+    margin-left: auto;
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .toolbar .ticks .tick-row:has(input:checked)::after {
+    content: none;
+    display: none;
+  }
+
+  .toolbar .ticks {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: 0;
+    gap: 4px;
+  }
+
+  .toolbar .ticks .tick-row,
+  .toolbar .ticks .tick-row:hover {
+    height: 30px;
+    min-height: 30px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: none;
+    box-shadow: inset 0 0 0 1px var(--border);
+    color: var(--ink-faint);
+  }
+
+  .toolbar .ticks .tick-row .tick {
+    gap: 0.45rem;
+    padding: 0 0.75rem;
+  }
+
+  .toolbar .ticks .tick-row .tick span {
+    font: 500 0.78rem/1 var(--sans);
+  }
+
+  /* The dot says on or off; the tick mark goes. */
+  .toolbar .ticks .tick-row .tick::before,
+  .toolbar .ticks .tick-row:has(input:checked) .tick::before {
+    content: '';
+    flex: none;
+    width: 6px;
+    height: 6px;
+    margin: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #55555d;
+    transform: none;
+  }
+
+  .toolbar .ticks .tick-row:has(input:checked) {
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: none;
+    color: var(--ink);
+  }
+
+  .toolbar .ticks .tick-row:has(input:checked) .tick::before {
+    background: var(--value);
+  }
+
+  /* An older rule centred an unticked word by pulling it left; the dot
+     holds that space now. */
+  .toolbar .ticks .tick-row:not(:has(input:checked)) .tick span {
+    transform: none;
+  }
+
+  .toolbar .ticks .tick-row:not(:has(input:checked)) {
+    background: none;
+    color: var(--ink-faint);
+  }
+
+  /* One (i) for all of them, at the end. */
+  .toolbar .ticks .tick-row .tick-info {
+    display: none;
+  }
+
+  .toolbar .ticks .tick-row-apart {
+    margin-left: 0.4rem;
+  }
+
+  .toolbar .bar-end {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .tick-about .tick-info {
+    width: 30px;
+    height: 30px;
+    color: var(--ink-faint);
+  }
+
+  .tick-about-list {
+    display: grid;
+    gap: 0.6rem;
+  }
+
+  .tick-about-item strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .rail-btn {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    height: 30px;
+    padding: 0 0.75rem;
+    border: 0;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--ink);
+    font: 500 0.78rem var(--sans);
+    cursor: pointer;
+  }
+
+  .rail-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  /* Rail on: the bar keeps Franchise and Sort. */
+  .toolbar.has-rail .list-seg,
+  .toolbar.has-rail .ticks-wrap,
+  .toolbar.has-rail .ticks,
+  .toolbar.has-rail .bar-end {
+    display: none !important;
+  }
+
+  .grid-shell.has-rail {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    width: calc(100% - 48px);
+    max-width: 1352px;
+    margin: 0.75rem auto 1.5rem;
+  }
+
+  .grid-shell.has-rail > .card-grid {
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
+    max-width: none;
+    margin: 0;
+  }
+
+  .filter-rail {
+    flex: 0 0 210px;
+    display: block;
+    position: sticky;
+    top: calc(var(--header-h, 0px) + var(--toolbar-h, 0px) + 12px);
+    padding: 14px 12px 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--bg-panel, var(--bg-page));
+  }
+
+  .rail-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font: 600 0.9rem var(--sans);
+    color: var(--ink);
+  }
+
+  .rail-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 16px 0 6px;
+    padding: 0 6px;
+    font: 500 0.75rem var(--sans);
+    color: var(--ink-faint);
+  }
+
+  .rail-label .tick-about .tick-info {
+    width: 22px;
+    height: 22px;
+  }
+
+  .rail-list {
+    display: grid;
+    gap: 2px;
+  }
+
+  .rail-list button {
+    justify-content: flex-start;
+    height: 32px;
+    padding: 0 10px;
+    border-radius: 8px;
+    text-align: left;
+  }
+
+  .rail-list button.on {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--ink);
+  }
+
+  .rail-switch {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 6px 6px 10px;
+    border-radius: 8px;
+    color: var(--ink-faint);
+    font: 500 0.82rem var(--sans);
+    cursor: pointer;
+  }
+
+  .rail-switch.on {
+    color: var(--ink);
+  }
+
+  .rail-switch:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .rail-switch input {
+    appearance: none;
+    -webkit-appearance: none;
+    position: relative;
+    flex: none;
+    width: 30px;
+    height: 18px;
+    margin: 0;
+    border-radius: 999px;
+    background: #3a3a42;
+    cursor: pointer;
+    transition: background var(--ease);
+  }
+
+  .rail-switch input::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #fff;
+    transition: transform var(--ease);
+  }
+
+  .rail-switch input:checked {
+    background: var(--value);
+  }
+
+  .rail-switch input:checked::after {
+    transform: translateX(12px);
+  }
+
+  .rail-switch input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Under about 1100px the row tightens rather than wraps. */
+@media (min-width: 641px) and (max-width: 1100px) {
+  .toolbar .controls {
+    gap: 4px;
+  }
+
+  .toolbar .controls .pill-select {
+    padding: 0 0.6rem;
+  }
+
+  .toolbar .list-seg {
+    margin-left: 2px;
+  }
+
+  .list-seg button {
+    padding: 0 0.5rem;
+  }
+
+  .toolbar .ticks {
+    gap: 3px;
+  }
+
+  .toolbar .ticks .tick-row .tick {
+    gap: 0.35rem;
+    padding: 0 0.5rem;
+  }
+
+  .tick-about .tick-info {
+    width: 26px;
+  }
+
+  .rail-btn > span:not(.sr-only) {
+    display: none;
+  }
+
+  .rail-btn {
+    padding: 0 0.5rem;
+  }
+}
