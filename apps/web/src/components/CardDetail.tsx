@@ -136,12 +136,12 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
         ← Back to all cards
       </Link>
       {!onOpenCard && (
-        <button type="button" className="detail-random" onClick={openRandom}>
+        <button type="button" className="detail-random topbar-random" onClick={openRandom}>
           <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
             <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
             <circle cx="4.6" cy="4.6" r="1.25" /><circle cx="11.4" cy="4.6" r="1.25" /><circle cx="8" cy="8" r="1.25" /><circle cx="4.6" cy="11.4" r="1.25" /><circle cx="11.4" cy="11.4" r="1.25" />
           </svg>
-          Random
+          <span className="topbar-random-text">Random FRC</span>
         </button>
       )}
       </div>

@@ -924,25 +924,6 @@ export function HomePage() {
   const hasOddballs = useMemo(() => cardsInTab(tab).some((c) => c.oddball), [tab])
   const hasCameos = useMemo(() => cardsInTab(tab).some((c) => c.cameo), [tab])
 
-  /* Desktop: the filters sit in one line over the grid, or in a rail
-     beside it (Joe, 16 Dec). The choice is kept on this device. It starts
-     in the line so the prerendered page and the first render agree. */
-  const [railOn, setRailOn] = useState(false)
-  useEffect(() => {
-    try {
-      if (localStorage.getItem('frc-filter-rail') === '1') setRailOn(true)
-    } catch {
-      /* Storage blocked: the line it is. */
-    }
-  }, [])
-  const setRail = (on: boolean) => {
-    setRailOn(on)
-    try {
-      localStorage.setItem('frc-filter-rail', on ? '1' : '0')
-    } catch {
-      /* Not remembered, still switched. */
-    }
-  }
 
   /**
    * How many cards sit behind each filter. These are three constants over a
@@ -1276,30 +1257,6 @@ export function HomePage() {
     </>
   )
 
-  /* The include switches, for the rail and for the one (i) that explains
-     them all. The toolbar keeps its own copies, which phones also use. */
-  const includes = [
-    hasStickers && { id: 'stickers', label: 'Stickers', on: !cardsOnly, set: (v: boolean) => update({ cards: v ? undefined : true }) },
-    hasOddballs && { id: 'oddballs', label: 'Oddballs', on: !noOddballs, set: (v: boolean) => update({ odd: v ? undefined : true }) },
-    hasCameos && { id: 'cameos', label: 'Cameos', on: !noCameos, set: (v: boolean) => update({ cameo: v ? undefined : true }) },
-    { id: 'pictures', label: 'No picture', on: !picturesOnly, set: (v: boolean) => update({ nopics: v ? true : undefined }) },
-    isPokemon && { id: 'tcg', label: 'Pokémon TCG only', on: tcgOnly, set: (v: boolean) => update({ tcg: v ? true : undefined }) },
-  ].filter((x): x is { id: string; label: string; on: boolean; set: (v: boolean) => void } => !!x)
-  const aboutIncludes = (
-    <span className="tick-about-list">
-      {includes.map((i) => (
-        <span key={i.id} className="tick-about-item">
-          <strong>{i.label}.</strong> {RULES.filters.find((f) => f.id === i.id)?.body}
-        </span>
-      ))}
-    </span>
-  )
-  const railIcon = (
-    <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4">
-      <rect x="1.5" y="2.5" width="13" height="11" rx="2" />
-      <path d="M6 2.5v11" />
-    </svg>
-  )
 
   if (unknownList) {
     return (
@@ -1340,7 +1297,7 @@ export function HomePage() {
           scrolls back to here, and no further. */}
       <div ref={toolbarAnchor} aria-hidden="true" />
       <div className="toolbar-sentinel" ref={sentinelRef} aria-hidden="true" />
-      <div className={`toolbar${stuck ? ' is-stuck' : ''}${railOn ? ' has-rail' : ''}`} ref={toolbarRef}>
+      <div className={`toolbar${stuck ? ' is-stuck' : ''}`} ref={toolbarRef}>
         {/* These were role="tablist" / role="tab" / aria-selected, but the
             pattern was only half built: no tabpanel, no aria-controls, no
             roving tabindex and no arrow-key handler, so a screen reader
@@ -1675,25 +1632,6 @@ export function HomePage() {
           </div>
           </div>
 
-          {/* Desktop: one (i) for every switch, then the way to move the
-              filters into a rail beside the grid. */}
-          <div className="bar-end">
-            <TickRow
-              id="about"
-              label="these switches"
-              open={tickTip === 'about'}
-              onToggle={setTickTip}
-              body={aboutIncludes}
-              rowClass="tick-row tick-about"
-            >
-              {null}
-            </TickRow>
-            <button type="button" className="rail-btn" onClick={() => setRail(true)}>
-              {railIcon}
-              <span>Side</span>
-              <span className="sr-only"> (move the filters beside the cards)</span>
-            </button>
-          </div>
 
           {/* Three counts used to sit on screen at once: this one, the active
               tab's own count two rows above, and the footer total — two of
@@ -1845,45 +1783,6 @@ export function HomePage() {
       {/* With no matches the grid would still draw its top and bottom rules,
           stacking two stray hairlines under the empty state. The jump stays,
           so the way down to the footer does not vanish with the cards. */}
-      {/* Desktop with the rail on: the filters stand beside the grid. The
-          shell is display: contents otherwise, so the grid lays out as it
-          always has. */}
-      <div className={`grid-shell${railOn ? ' has-rail' : ''}`}>
-      {railOn && (
-        <aside className="filter-rail" aria-label="Filters">
-          <div className="rail-head">
-            <span>Filters</span>
-            <button type="button" className="rail-btn" onClick={() => setRail(false)}>
-              {railIcon}
-              <span>Top</span>
-              <span className="sr-only"> (move the filters back above the cards)</span>
-            </button>
-          </div>
-          <p className="rail-label">List</p>
-          <div className="rail-list" role="group" aria-label="List">
-            {listButtons}
-          </div>
-          <div className="rail-label rail-label-row">
-            <span>Include</span>
-            <TickRow
-              id="about-rail"
-              label="these switches"
-              open={tickTip === 'about-rail'}
-              onToggle={setTickTip}
-              body={aboutIncludes}
-              rowClass="tick-row tick-about"
-            >
-              {null}
-            </TickRow>
-          </div>
-          {includes.map((i) => (
-            <label key={i.id} className={`rail-switch${i.on ? ' on' : ''}`}>
-              <span>{i.label}</span>
-              <input type="checkbox" role="switch" checked={i.on} onChange={(e) => i.set(e.target.checked)} />
-            </label>
-          ))}
-        </aside>
-      )}
       <div
         className={
           filtered.length === 0 ? 'card-grid is-empty' : 'card-grid'
@@ -2046,18 +1945,22 @@ export function HomePage() {
           )
         })}
       </div>
-      </div>
       <FootJump />
     </>
   )
 }
 
-/** Down to footer. It used to straddle the top edge of the grid panel and
-    left a gap under the filters (Joe, 16 Dec). Now a round button in the
-    bottom corner of the window, above the phone's search bar, gone once
-    the footer is on screen. */
+/** Down to footer. The opposite of Back to top: the same bubble with
+    the arrow turned down (Joe, 16 Dec). It floats near the bottom of the
+    window, centred on the same line across the page as Back to top, and a
+    click scrolls just far enough to put Back to top exactly where it was,
+    so a second click without moving the pointer goes back up. Phones keep
+    the round button in the corner, where Back to top takes its place. It
+    goes once the footer is on screen. */
 function FootJump() {
   const [footInView, setFootInView] = useState(false)
+  const [x, setX] = useState<number | null>(null)
+  const btnRef = useRef<HTMLButtonElement>(null)
   useEffect(() => {
     const foot = document.querySelector('.site-foot')
     if (!foot || typeof IntersectionObserver === 'undefined') return
@@ -2065,26 +1968,73 @@ function FootJump() {
     io.observe(foot)
     return () => io.disconnect()
   }, [])
+  useEffect(() => {
+    /* Back to top's centre across the page. It sits in the footer, so
+       scrolling never moves it sideways; only the window's width does. */
+    const place = () => {
+      const top = document.querySelector('.to-top')
+      if (!top) return
+      const r = top.getBoundingClientRect()
+      if (r.width) setX(Math.round(r.left + r.width / 2))
+    }
+    place()
+    window.addEventListener('resize', place)
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(place) : null
+    ro?.observe(document.body)
+    return () => {
+      window.removeEventListener('resize', place)
+      ro?.disconnect()
+    }
+  }, [])
+  const go = () => {
+    const top = document.querySelector('.to-top')
+    const me = btnRef.current
+    if (!top || !me || window.matchMedia('(max-width: 640px)').matches) {
+      scrollToFooter()
+      return
+    }
+    /* Where Back to top's centre is now, measured against this button's. */
+    const m = me.getBoundingClientRect()
+    const aimY = m.top + m.height / 2
+    const gap = () => {
+      const t = top.getBoundingClientRect()
+      return t.top + t.height / 2 - aimY
+    }
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    window.scrollBy({ top: gap(), behavior: reduced ? 'auto' : 'smooth' })
+    /* Pictures above load on the way down and push the footer further, so
+       check again once the scroll settles and close what is left. */
+    let tries = 0
+    const finish = () => {
+      const d = gap()
+      if (Math.abs(d) > 1 && tries++ < 5) {
+        window.scrollBy({ top: d, behavior: reduced ? 'auto' : 'smooth' })
+        window.setTimeout(finish, 500)
+      }
+    }
+    window.setTimeout(finish, 900)
+  }
   return (
     <button
+      ref={btnRef}
       type="button"
-      className={`foot-jump${footInView ? ' is-away' : ''}`}
-      onClick={scrollToFooter}
+      className={`to-foot foot-jump${footInView ? ' is-away' : ''}`}
+      style={x === null ? undefined : ({ '--jump-x': `${x}px` } as React.CSSProperties)}
+      onClick={go}
       aria-label="Down to footer"
-      title="Down to footer"
       tabIndex={footInView ? -1 : undefined}
     >
       <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
         <path d="M12 5v14M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor"
               strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
+      <span className="to-top-label">Down to footer</span>
     </button>
   )
 }
 
-
-/** The footer jump. Same motion as Back to top: smooth, unless the
-    reader has asked for less motion. */
+/** The footer jump on a phone. Same motion as Back to top: smooth, unless
+    the reader has asked for less motion. */
 function scrollToFooter() {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   document.querySelector('.site-foot')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })

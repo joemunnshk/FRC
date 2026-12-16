@@ -84,11 +84,18 @@ belongs to another chat, tell Joe which one.
 - Rule (Joe, 16 Dec): buttons are never translucent; the mesh must not show
   through a control. Solid fills are --ctl-solid / -hover / -on. In DESIGN.md
   under Don'ts.
-- Desktop filters (16 Dec): one line (A1), with Side moving the list group
-  and switches into a sticky rail (C2), remembered per device. Down to
-  footer is a round button in the window's bottom corner.
+- Desktop filters (16 Dec): one line (A1), each switch with its own (i).
+  The side rail (C2) was tried and dropped the same day. Under 1240px the
+  row tightens; the Pokémon list is the widest, check it at 1024.
+- Down to footer (16 Dec): Back to top's bubble with the arrow turned down,
+  fixed near the window's bottom on Back to top's column. A click scrolls
+  so Back to top lands exactly under the pointer. Phones: both are the
+  same round button in the corner above the search bar.
+- Card page Random is the gradient Random FRC, phones included.
 - Phone search bar is position:fixed; the old script that moved it under
-  the Safari URL bar made it shake. Placeholder is white.
+  the Safari URL bar made it shake. Placeholder is white. Its glass is a
+  ::before that runs 160px below the bar, so it fills behind iOS 26
+  Safari's floating address bar. iPhone gap above the address bar halved.
 
 ## Socials: state as of 15 Dec
 
