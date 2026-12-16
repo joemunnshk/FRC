@@ -10662,6 +10662,14 @@ html, body { overscroll-behavior-y: none; }
    round ends, no white outlines. Phones keep their own layout.
    =========================================================================== */
 
+/* Buttons are never see-through: the eye mesh must not show through a
+   control (Joe, 16 Dec). These are the solid fills. */
+:root {
+  --ctl-solid: #1b1b1f;
+  --ctl-solid-hover: #232328;
+  --ctl-solid-on: #2a2a30;
+}
+
 .list-seg,
 .bar-end,
 .filter-rail {
@@ -10687,11 +10695,11 @@ html, body { overscroll-behavior-y: none; }
     padding: 0 0.85rem;
     border: 0;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.06);
+    background: var(--ctl-solid);
   }
 
   .toolbar .controls .pill-select:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--ctl-solid-hover);
   }
 
   .toolbar .controls .pill-select .pill-label {
@@ -10711,7 +10719,7 @@ html, body { overscroll-behavior-y: none; }
     margin-left: 6px;
     padding: 3px;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.06);
+    background: var(--ctl-solid);
   }
 
   .list-seg button,
@@ -10771,8 +10779,8 @@ html, body { overscroll-behavior-y: none; }
     padding: 0;
     border: 0;
     border-radius: 999px;
-    background: none;
-    box-shadow: inset 0 0 0 1px var(--border);
+    background: var(--bg-page);
+    box-shadow: inset 0 0 0 1px var(--border-strong);
     color: var(--ink-faint);
   }
 
@@ -10800,7 +10808,7 @@ html, body { overscroll-behavior-y: none; }
   }
 
   .toolbar .ticks .tick-row:has(input:checked) {
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--ctl-solid-on);
     box-shadow: none;
     color: var(--ink);
   }
@@ -10816,7 +10824,7 @@ html, body { overscroll-behavior-y: none; }
   }
 
   .toolbar .ticks .tick-row:not(:has(input:checked)) {
-    background: none;
+    background: var(--bg-page);
     color: var(--ink-faint);
   }
 
@@ -10861,14 +10869,14 @@ html, body { overscroll-behavior-y: none; }
     padding: 0 0.75rem;
     border: 0;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.06);
+    background: var(--ctl-solid);
     color: var(--ink);
     font: 500 0.78rem var(--sans);
     cursor: pointer;
   }
 
   .rail-btn:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--ctl-solid-hover);
   }
 
   /* Rail on: the bar keeps Franchise and Sort. */
@@ -10945,7 +10953,7 @@ html, body { overscroll-behavior-y: none; }
   }
 
   .rail-list button.on {
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--ctl-solid-on);
     color: var(--ink);
   }
 
@@ -10965,7 +10973,7 @@ html, body { overscroll-behavior-y: none; }
   }
 
   .rail-switch:hover {
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--ctl-solid);
   }
 
   .rail-switch input {
@@ -11045,5 +11053,61 @@ html, body { overscroll-behavior-y: none; }
 
   .rail-btn {
     padding: 0 0.5rem;
+  }
+}
+
+/* Down to footer: a round button in the bottom corner of the window
+   (Joe, 16 Dec). Solid, like every button. On a phone it sits above the
+   search bar. It fades out once the footer is on screen, where Back to
+   top takes over. */
+.foot-jump {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--border-control);
+  border-radius: 50%;
+  background: var(--ctl-solid);
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  transition: opacity var(--ease), visibility var(--ease);
+}
+
+.foot-jump .to-top-arrow {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.foot-jump:hover {
+  background: var(--ctl-solid-hover);
+  border-color: var(--ink-soft);
+}
+
+.foot-jump:active {
+  transform: scale(0.96);
+}
+
+.foot-jump:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.foot-jump.is-away {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .foot-jump {
+    right: 12px;
+    bottom: calc(58px + var(--bottom-search-gap, 8px) + 12px);
   }
 }

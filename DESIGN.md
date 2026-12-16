@@ -188,6 +188,12 @@ upright, never rotated to fill the frame.
 - Crop a card image to fill a frame, or rotate a landscape card to fill it.
 - Borrow marketplace affordances — badges, urgency, floating product cards.
 - Use lowercase in the mono face.
+- Make a button translucent. Every button, pill, chip and switch has a
+  solid fill (`--ctl-solid`, `--ctl-solid-hover`, `--ctl-solid-on`), so the
+  eye mesh and the cards never show through a control (Joe, 16 Dec 2026).
+  The one exception is the phone's bottom search bar: Joe asked for the
+  whole strip to stay glass, its search box and buttons included, and only
+  blurred cards show through it, never the mesh.
 
 ## Opening a card
 

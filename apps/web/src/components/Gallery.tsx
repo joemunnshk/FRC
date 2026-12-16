@@ -1889,21 +1889,6 @@ export function HomePage() {
           filtered.length === 0 ? 'card-grid is-empty' : 'card-grid'
         }
       >
-        {/* The jump to the footer. It used to sit in the switch row, after
-            No picture, and read as another sort. It now stands in the
-            column of the first row's last card, half above the panel's
-            top edge and half below it. On a wide window that card is
-            Popeye. It is the same one-line pill as Back to top, with the
-            arrow turned down. */}
-        <div className="to-foot-slot">
-          <button type="button" className="to-foot" onClick={scrollToFooter}>
-            <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 5v14M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor"
-                    strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-            <span>Down to footer</span>
-          </button>
-        </div>
         {filtered.map((card) => {
           if (card.virtual) {
             return (
@@ -2062,7 +2047,38 @@ export function HomePage() {
         })}
       </div>
       </div>
+      <FootJump />
     </>
+  )
+}
+
+/** Down to footer. It used to straddle the top edge of the grid panel and
+    left a gap under the filters (Joe, 16 Dec). Now a round button in the
+    bottom corner of the window, above the phone's search bar, gone once
+    the footer is on screen. */
+function FootJump() {
+  const [footInView, setFootInView] = useState(false)
+  useEffect(() => {
+    const foot = document.querySelector('.site-foot')
+    if (!foot || typeof IntersectionObserver === 'undefined') return
+    const io = new IntersectionObserver(([e]) => setFootInView(e.isIntersecting))
+    io.observe(foot)
+    return () => io.disconnect()
+  }, [])
+  return (
+    <button
+      type="button"
+      className={`foot-jump${footInView ? ' is-away' : ''}`}
+      onClick={scrollToFooter}
+      aria-label="Down to footer"
+      title="Down to footer"
+      tabIndex={footInView ? -1 : undefined}
+    >
+      <svg className="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 5v14M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor"
+              strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </button>
   )
 }
 

@@ -81,6 +81,14 @@ belongs to another chat, tell Joe which one.
 - Badge logo arcs were re-centred with dx (Logo.tsx and the two SVGs).
 - Phones: a card opens /cards/<id>/ with a Random button; the overlay is
   desktop only.
+- Rule (Joe, 16 Dec): buttons are never translucent; the mesh must not show
+  through a control. Solid fills are --ctl-solid / -hover / -on. In DESIGN.md
+  under Don'ts.
+- Desktop filters (16 Dec): one line (A1), with Side moving the list group
+  and switches into a sticky rail (C2), remembered per device. Down to
+  footer is a round button in the window's bottom corner.
+- Phone search bar is position:fixed; the old script that moved it under
+  the Safari URL bar made it shake. Placeholder is white.
 
 ## Socials: state as of 15 Dec
 
