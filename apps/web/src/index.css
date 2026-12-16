@@ -7925,34 +7925,20 @@ body {
    It is a glass strip: 46% of the page colour, blurred, so the cards
    behind it stay vaguely visible (Joe, 15 Dec).
 
-   On iOS 26 the URL floats outside the visual viewport, and Safari does
-   not paint position:fixed there. bottom: 0 is that edge. A negative
-   bottom is clipped, so the glass stops and the cards under the URL stay
-   sharp. html.ios-safari-bar takes the bar out of the fixed layer. The
-   script translates it onto the visual bottom. --chrome-outside is how
-   far the glass continues below that edge, far enough to reach the
-   screen. --url-lip is the gap from the edge down to the top of the URL,
-   12px for the collapsed pill and 17px for the expanded controls.
-   The search row meets the URL. The same glass fills the strip around
-   the controls and behind them.
+   The bar stays position:fixed, so the browser pins it while the page
+   scrolls. On iPhone Safari the glass stops at the edge of the visual
+   viewport, just above the URL. It used to be moved under the URL by a
+   script on every scroll, and that shook (Joe, 16 Dec).
 
-   --chrome-bottom is chrome that covers the layout viewport on other
-   phones, such as the keyboard. The row sits on top of that instead.
-   When neither is set, 8px of glass remains under the row. A home
-   indicator inset is added only when the browser chrome does not
-   already cover it. */
+   --chrome-bottom is chrome that covers the layout viewport, such as the
+   keyboard. The row sits on top of that. When it is not set, 8px of glass
+   remains under the row. A home indicator inset is added only when the
+   browser chrome does not already cover it. */
 @media (max-width: 640px) {
   :root {
-    --url-lip: 12px;
     --bottom-search-gap: calc(
-      max(
-          8px,
-          var(--chrome-bottom, 0px) + max(0px, var(--chrome-outside, 0px) - var(--url-lip))
-        ) +
-        max(
-          0px,
-          env(safe-area-inset-bottom, 0px) - var(--chrome-bottom, 0px) - var(--chrome-outside, 0px)
-        )
+      max(8px, var(--chrome-bottom, 0px)) +
+        max(0px, env(safe-area-inset-bottom, 0px) - var(--chrome-bottom, 0px))
     );
   }
 
@@ -7981,20 +7967,7 @@ body {
   }
 
   body {
-    padding-bottom: calc(58px + var(--bottom-search-gap) - var(--chrome-outside, 0px));
-  }
-
-  /* Fixed boxes stop at the visual viewport, so the bar has to live in
-     the scrolling layer to paint under the URL. top: 0 is the layout
-     position. The script's translateY is the visual one. */
-  html.ios-safari-bar #root {
-    position: relative;
-  }
-
-  html.ios-safari-bar .bottombar {
-    position: absolute;
-    top: 0;
-    bottom: auto;
+    padding-bottom: calc(58px + var(--bottom-search-gap));
   }
 }
 
@@ -10673,4 +10646,11 @@ html, body { overscroll-behavior-y: none; }
 
 .method-page .contribute-submit button:hover {
   background: color-mix(in srgb, var(--ink) 10%, transparent);
+}
+
+/* The phone search placeholder is white, like the labels beside it
+   (Joe, 16 Dec). */
+.bottombar .topbar-search input::placeholder {
+  color: var(--ink);
+  opacity: 1;
 }
