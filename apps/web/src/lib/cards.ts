@@ -130,6 +130,19 @@ export function cardExists(card: Pick<Card, 'setInfo'>): boolean {
   return cardStatus(card) === 'named'
 }
 
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
+  'September', 'October', 'November', 'December']
+const MONTH_IN_SET = new RegExp(`\\b(${MONTHS.join('|')})\\b,?\\s+(\\d{4})\\b`)
+
+/** The release date as far as it is known: `released`, else the month and
+    year named in the set line (only when that year is the card's year). */
+function releaseKey(card: Card): string | null {
+  if (card.released) return card.released
+  const m = card.setInfo.match(MONTH_IN_SET)
+  if (!m || Number(m[2]) !== card.year) return null
+  return `${m[2]}-${String(MONTHS.indexOf(m[1]) + 1).padStart(2, '0')}`
+}
+
 function firstPerUniverse(pool: Card[]): Card[] {
   const best = new Map<string, Card>()
   for (const card of pool) {
@@ -147,9 +160,18 @@ function firstPerUniverse(pool: Card[]): Card[] {
     // Inside one year, a release date beats everything — it is the only thing
     // that actually answers "which came first". Most entries have none, since
     // most sets are dated no finer than a year.
-    if (card.released && held.released && card.released !== held.released) {
-      if (card.released < held.released) best.set(universe, card)
-      continue
+    // Most entries carry no `released` date, but many set lines name the
+    // month ("July 2006"). Without it, Supernatural's #26 from November beat
+    // the Sam and Dean Comic-Con promo from July on number alone (17 Dec).
+    // Compared to the month when either side is only known to the month.
+    const ra = releaseKey(card)
+    const rb = releaseKey(held)
+    if (ra && rb) {
+      const n = Math.min(ra.length, rb.length)
+      if (ra.slice(0, n) !== rb.slice(0, n)) {
+        if (ra.slice(0, n) < rb.slice(0, n)) best.set(universe, card)
+        continue
+      }
     }
     const a = printedNumber(card.setInfo) ?? Infinity
     const b = printedNumber(held.setInfo) ?? Infinity

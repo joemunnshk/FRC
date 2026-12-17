@@ -41,13 +41,24 @@ const num = (s) => {
 const setKey = (s) => s.split(/[#—\-–(]/)[0].trim().toLowerCase()
 
 // the computed universe first, same rule as lib/cards.ts
+// release month: `released`, else a month named in the set line (lib/cards.ts releaseKey)
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
+const rel = (c) => {
+  if (c.released) return c.released
+  const m = c.setInfo.match(new RegExp(`\\b(${MONTHS.join('|')})\\b,?\\s+(\\d{4})\\b`))
+  return m && +m[2] === c.year ? `${m[2]}-${String(MONTHS.indexOf(m[1]) + 1).padStart(2, '0')}` : null
+}
+// stand-ins are never firsts (lib/cards.ts isStandIn)
+const standIn = (c) => ['pokemon-tcg', 'cards-only', 'ordinary-only', 'starring-only'].some((k) => c.categories.includes(k))
 const best = new Map()
 for (const c of cards) {
-  if (c.setInfo.match(/^(No trading card release|No card identified)/)) continue
+  if (standIn(c) || c.setInfo.match(/^(No trading card release|No card identified)/)) continue
   const u = U(c.franchise)
   const h = best.get(u)
   if (!h) { best.set(u, c); continue }
   if (c.year !== h.year) { if (c.year < h.year) best.set(u, c); continue }
+  const ra = rel(c), rb = rel(h)
+  if (ra && rb) { const n = Math.min(ra.length, rb.length); if (ra.slice(0, n) !== rb.slice(0, n)) { if (ra.slice(0, n) < rb.slice(0, n)) best.set(u, c); continue } }
   if ((num(c.setInfo) ?? Infinity) < (num(h.setInfo) ?? Infinity)) best.set(u, c)
 }
 
