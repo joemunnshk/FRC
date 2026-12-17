@@ -118,6 +118,7 @@ import { getCardDisplay } from '../lib/cardDisplay'
 import { getUniverse } from '../lib/universes'
 import { listTitle, NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 import { rememberList } from '../lib/backToList'
+import { phoneJump } from '../lib/phoneJump'
 
 /* Three absences, and saying the wrong one is a lie about the franchise.
    Knuckles has a 1994 Panini sticker named in his own set line; what he has
@@ -2036,8 +2037,8 @@ function FootJump() {
 /** The footer jump on a phone. Same motion as Back to top: smooth, unless
     the reader has asked for less motion. */
 function scrollToFooter() {
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  document.querySelector('.site-foot')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
+  const foot = document.querySelector('.site-foot')
+  if (foot) phoneJump(foot.getBoundingClientRect().top + window.scrollY)
 }
 
 /** Franchise revenue was taken out as a sort (Joe, 13 Dec); old links

@@ -11,6 +11,7 @@ import { SOCIAL } from '../lib/social'
 import SITE_STATS from '../data/site-stats.json'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 import { warmBeforeLeaving } from '../lib/warmPage'
+import { isPhone, phoneJump } from '../lib/phoneJump'
 
 /* The address shown last. A page change waits for the next page's first
    pictures (lib/warmPage.ts), so no page arrives as empty boxes; a change
@@ -300,7 +301,8 @@ function BackToTop() {
           aria-label="Back to top"
           onClick={() => {
             const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-            window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
+            if (isPhone()) phoneJump(0)
+            else window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
             /* Send focus where the page now is, rather than leaving it on
                this button. Without preventScroll the focus scrolled to
                <main> itself and cut the smooth scroll short, so the first
