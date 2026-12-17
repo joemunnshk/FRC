@@ -48661,43 +48661,33 @@
     ]
   },
   {
-    "id": "god-emperor-doom-2020-wizkids-heroclix-fantastic-four-061",
+    "id": "god-emperor-doom-2020-panini-marvel-80-years-c34",
     "franchise": "Marvel",
     "character": "God Emperor Doom",
     "year": 2020,
-    "setInfo": "WizKids Marvel HeroClix: Fantastic Four #061 ‘God Emperor Doom’ character card (USA, 22 July 2020)",
-    "released": "2020-07-22",
+    "setInfo": "Panini Marvel 80 Years #C34 card (Brazil, 5 June 2020)",
+    "released": "2020-06-05",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "god-emperor-doom-2020-wizkids-heroclix-fantastic-four-061.jpg",
+    "image": "god-emperor-doom-2020-panini-marvel-80-years-c34.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The card that comes with the chase figure #061 in WizKids’ Fantastic Four HeroClix boosters, so it is an oddball. Its portrait shows him in the white robes of Battleworld’s ruler, and its powers include ‘God of Battleworld’. Doom became God Emperor in Secret Wars #2 (2015); no card of this form before 2020 has been found.",
+    "note": "A full-art card from Panini Brasil’s Marvel 80 Years illustrated book, sold at newsstands in packs of four stickers and one card. Brazil had the collection a month before Europe. He is in the hood of the ruler of Battleworld, the form Doom took in Secret Wars (2015). His next card, the HeroClix Fantastic Four #061 character card of 22 July 2020, is an oddball.",
     "noteKind": "info",
-    "oddball": true,
-    "ordinaryInstead": "god-emperor-doom-2022-wizkids-dice-masters-secret-wars-069"
-  },
-  {
-    "id": "god-emperor-doom-2022-wizkids-dice-masters-secret-wars-069",
-    "franchise": "Marvel",
-    "character": "God Emperor Doom",
-    "year": 2022,
-    "setInfo": "WizKids Marvel Dice Masters: Secret Wars #69 ‘God Emperor Doom: Singular Flaw’, uncommon (USA, October 2022)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "ordinary-only"
-    ],
-    "note": "Dice Masters is a collectible dice game sold in blind booster packs, so its cards count as standard here. The Secret Wars set has three God Emperor Doom cards, #69, #109 ‘Rabum Alal’ and #140 ‘Destroyer of Worlds’.",
-    "noteKind": "info"
+    "extraImages": [
+      {
+        "file": "god-emperor-doom-2020-panini-marvel-80-years-c34-back.jpg",
+        "caption": "The back: C34 of 50, © 2020 Marvel, made in Brazil by Panini Brasil."
+      },
+      {
+        "file": "god-emperor-doom-2020-wizkids-heroclix-fantastic-four-061.jpg",
+        "caption": "The HeroClix Fantastic Four #061 card, 22 July 2020, his next card."
+      }
+    ]
   },
   {
     "id": "captain-marvel-1980-terrabusi-50",
