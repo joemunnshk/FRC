@@ -250,3 +250,18 @@ Characters we don't index yet, with the site's first year and set:
 - 1987 Comic Images: Juggernaut, Mystique, Sabretooth, Psylocke
 - 1988 Super Top Trumpf (Germany, oddball): Black Cat
 - 1990: Cable (Impel #142), Jubilee (Comic Images Jim Lee #38, Impel #139)
+
+## From the Pikachu Heroes & Villains listing (17 Dec 2026)
+
+Indexed on 17 Dec: Cable, Colossus, Emma Frost, Havok, Elektra, Sentinel, Bullseye,
+Carnage, Rhino, Black Cat, Dormammu, Gamora, Mantis, Heimdall, Guillotine, Black Canary,
+Black Lightning, Black Adam, Black Manta, Booster Gold, Owlman, Batman Beyond.
+
+Still open:
+- Ghost (Iron Man villain, Iron Man #219): no card found through 2024. Ava Starr (film Ghost) is a different character.
+- Black Flash: nothing confirmed. Lead: 2017 Cryptozoic Flash Season 2 base #71 'Zoom No More' (unverified). P3 promo is Zoom, not Black Flash.
+- Black Zero: no card for any holder of the name (Superman #205 saboteur, Kryptonian groups, Man of Steel ship).
+- Ant-Man: FRC has Hank Pym as Giant-Man; ask Joe whether Ant-Man (Pym or Scott Lang) needs his own entry. Lead: 1986 Comic Images sticker #55.
+- Batman Beyond: 2013 Cryptozoic #46 is the earliest found; 1999-2001 leads (A&A Global vending stickers 2000, Phidal 'Posters & Trading Cards' book 2000, JLU figure cards) unchecked.
+- Black Manta: Super Amigos sticker albums (Venezuela 1978 Reyauca, Argentina Cromy 1981+) may be earlier; no checklist found.
+- Black Canary: 1987 DC Great Heroes board #29 (Justice League of America #21 cover) may show her as a cameo; not seen.
