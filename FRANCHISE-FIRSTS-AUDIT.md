@@ -12,18 +12,12 @@ is the researchers' own: anything marked low is a lead, not a finding.
   (commit 62e886b8). Supernatural is now the Sam and Dean Comic-Con promo
   (July 2006); Assassin's Creed is Altaïr's Secret Lair card (June 2024).
 
-## Needs a ruling from Joe
+## Ruled by Joe (17 Dec): merged into the parent
 
-The lower card pictures a character whose own first card is filed under
-another franchise, so the site cannot show it as this franchise's first.
-
-| Franchise | Shown now | Lower cards | Filed under |
-|---|---|---|---|
-| Better Call Saul | #BCS3 Chuck McGill | BCS1 Jimmy McGill/Saul Goodman, BCS2 Mike Ehrmantraut | Breaking Bad |
-| Transformers (film) | #19 Sam Witwicky | #1 Optimus Prime, #2 to #6 Bumblebee, Megatron | Transformers (1985) |
-
-Transformers (film) also has #7 Barricade and #13 Blackout, created for the
-film and not indexed, so indexing Barricade would give it a #7 either way.
+Better Call Saul now counts as Breaking Bad, and Transformers (film) as
+Transformers (lib/universes.ts, commit 428b46e0). The lower cards (BCS1
+Saul, BCS2 Mike; film #1 Optimus Prime) were already filed under the
+parent, which is why the spin-off showed a higher number.
 
 ## Firm: a lower card of the same set pictures an unindexed character
 
