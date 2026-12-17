@@ -84,6 +84,11 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'Harry Potter TCG': 'Harry Potter',
   'Gundam Card Game': 'Mobile Suit Gundam',
   'Transformers TCG': 'Transformers',
+  // Spin-offs merged into their parent (Joe, 17 Dec 2026), so the parent's
+  // cast counts when picking the franchise first: Saul's BCS1 and Optimus
+  // Prime's 2007 film #1 are already filed under the parent.
+  'Better Call Saul': 'Breaking Bad',
+  'Transformers (film)': 'Transformers',
   'VS System': 'Marvel',
   'OverPower': 'Marvel',
   'Dragon Ball Super Card Game': 'Dragon Ball',
