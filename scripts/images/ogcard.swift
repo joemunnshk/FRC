@@ -8,6 +8,11 @@
 //
 //   swiftc -O -o ogcard ogcard.swift
 //   ./ogcard <out.jpg> <card.jpg...>
+//
+// Since 17 Dec (Joe) the four cards come from the home page highlights:
+// Mickey Mouse, Superman, Luke Skywalker and Blue-Eyes White Dragon, from
+// apps/web/public/cards. When og.jpg changes, bump ?v= on every og.jpg
+// link in apps/web/scripts/prerender.mjs so link previews fetch it again.
 import Foundation
 import CoreGraphics
 import ImageIO

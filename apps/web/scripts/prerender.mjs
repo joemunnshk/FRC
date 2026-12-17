@@ -178,7 +178,7 @@ function head(c) {
   const imgAlt = hasPhoto
     ? `${c.character}'s card: ${setName(c)}, ${c.year}`
     : 'Fictional Rookie Cards'
-  const img = hasPhoto ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/og.jpg`
+  const img = hasPhoto ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/og.jpg?v=2`
   const dims = hasPhoto
     ? [`<meta property="og:image:width" content="800" />`,
        `<meta property="og:image:height" content="1120" />`]
@@ -304,14 +304,14 @@ const homeHead = [
   `<meta property="og:title" content="Fictional Rookie Cards" />`,
   `<meta property="og:description" content="${esc(homeDesc)}" />`,
   `<meta property="og:url" content="${SITE}/" />`,
-  `<meta property="og:image" content="${SITE}/og.jpg" />`,
+  `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
   `<meta property="og:image:width" content="1200" />`,
   `<meta property="og:image:height" content="630" />`,
   `<meta property="og:image:alt" content="Fictional Rookie Cards — Mickey Mouse 1931, Popeye 1933, Superman 1940 and Charizard 1996" />`,
   `<meta name="twitter:card" content="summary_large_image" />`,
   `<meta name="twitter:title" content="Fictional Rookie Cards" />`,
   `<meta name="twitter:description" content="${esc(homeDesc)}" />`,
-  `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
+  `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
 ].join('\n    ')
 
 const home = await page('/', homeHead)
@@ -369,11 +369,11 @@ for (const list of LISTS) {
       `<meta property="og:title" content="${esc(title)}" />`,
       `<meta property="og:description" content="${esc(desc)}" />`,
       `<meta property="og:url" content="${SITE}${url}/" />`,
-      `<meta property="og:image" content="${SITE}/og.jpg" />`,
+      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
       `<meta name="twitter:title" content="${esc(title)}" />`,
       `<meta name="twitter:description" content="${esc(desc)}" />`,
-      `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
+      `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
     ].join('\n    ')
     mkdirSync(join(dist, url.slice(1)), { recursive: true })
     writeFileSync(join(dist, url.slice(1), 'index.html'), await page(url, head))
@@ -394,14 +394,14 @@ const methodHead = [
   `<meta property="og:title" content="Definition of a rookie card" />`,
   `<meta property="og:description" content="${esc(methodDesc)}" />`,
   `<meta property="og:url" content="${SITE}/method/" />`,
-  `<meta property="og:image" content="${SITE}/og.jpg" />`,
+  `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
   `<meta property="og:image:width" content="1200" />`,
   `<meta property="og:image:height" content="630" />`,
   `<meta property="og:image:alt" content="Fictional Rookie Cards — Mickey Mouse 1931, Popeye 1933, Superman 1940 and Charizard 1996" />`,
   `<meta name="twitter:card" content="summary_large_image" />`,
   `<meta name="twitter:title" content="Definition of a rookie card" />`,
   `<meta name="twitter:description" content="${esc(methodDesc)}" />`,
-  `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
+  `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
 ].join('\n    ')
 mkdirSync(join(dist, 'method'), { recursive: true })
 /* The method page is the one page that justifies the rest, and until now it
@@ -433,7 +433,7 @@ if (submissionsOpen) {
     '<meta property="og:title" content="Send correction/suggestion | Fictional Rookie Cards" />',
     `<meta property="og:description" content="${esc(contributeDesc)}" />`,
     `<meta property="og:url" content="${SITE}/contribute/" />`,
-    `<meta property="og:image" content="${SITE}/og.jpg" />`,
+    `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
     '<meta name="twitter:card" content="summary_large_image" />',
     '<meta name="twitter:title" content="Send correction/suggestion | Fictional Rookie Cards" />',
     `<meta name="twitter:description" content="${esc(contributeDesc)}" />`,
@@ -464,7 +464,7 @@ if (legalReady) {
       `<meta property="og:title" content="${title} | Fictional Rookie Cards" />`,
       `<meta property="og:description" content="${esc(desc)}" />`,
       `<meta property="og:url" content="${SITE}/${slug}/" />`,
-      `<meta property="og:image" content="${SITE}/og.jpg" />`,
+      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
       '<meta name="twitter:card" content="summary_large_image" />',
     ].join('\n    ')
     mkdirSync(join(dist, slug), { recursive: true })
@@ -490,11 +490,11 @@ writeFileSync(
       `<meta property="og:title" content="What is hidden in here | Fictional Rookie Cards" />`,
       `<meta property="og:description" content="${esc(eggsDesc)}" />`,
       `<meta property="og:url" content="${SITE}/eggs/" />`,
-      `<meta property="og:image" content="${SITE}/og.jpg" />`,
+      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
       `<meta name="twitter:title" content="What is hidden in here | Fictional Rookie Cards" />`,
       `<meta name="twitter:description" content="${esc(eggsDesc)}" />`,
-      `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
+      `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
     ].join('\n    '),
   ),
 )
@@ -515,11 +515,11 @@ writeFileSync(
       `<meta property="og:title" content="Recently added | Fictional Rookie Cards" />`,
       `<meta property="og:description" content="${esc(newDesc)}" />`,
       `<meta property="og:url" content="${SITE}/new/" />`,
-      `<meta property="og:image" content="${SITE}/og.jpg" />`,
+      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
       `<meta name="twitter:title" content="Recently added | Fictional Rookie Cards" />`,
       `<meta name="twitter:description" content="${esc(newDesc)}" />`,
-      `<meta name="twitter:image" content="${SITE}/og.jpg" />`,
+      `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
     ].join('\n    '),
   ),
 )
@@ -553,7 +553,7 @@ const franchiseHead = (title, desc, url) =>
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(desc)}" />`,
     `<meta property="og:url" content="${SITE}${url}" />`,
-    `<meta property="og:image" content="${SITE}/og.jpg" />`,
+    `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
   ].join('\n    ')
 for (const f of franchisePages) {
