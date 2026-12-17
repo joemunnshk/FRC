@@ -48641,6 +48641,70 @@
     "noteKind": "info"
   },
   {
+    "id": "ant-man-1984-ftcc-marvel-superheroes-first-issue-covers-4",
+    "franchise": "Marvel",
+    "character": "Ant-Man",
+    "year": 1984,
+    "setInfo": "FTCC Marvel Superheroes First Issue Covers #4 ‘The Avengers’ (USA, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ant-man-1984-ftcc-marvel-superheroes-first-issue-covers-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #4 reproduces the cover of The Avengers #1 (1963). Hank Pym is there as Ant-Man, small at the bottom of the cover with his ants, and the top banner names him, but he is one of five heroes, so this counts as a cameo. His first card of his own is the 1986 Comic Images sticker #55.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "ant-man-1986-comic-images-marvel-universe-stickers-55"
+  },
+  {
+    "id": "ant-man-1986-comic-images-marvel-universe-stickers-55",
+    "franchise": "Marvel",
+    "character": "Ant-Man",
+    "year": 1986,
+    "setInfo": "Comic Images Official Marvel Universe Stickers #55 ‘The Astonishing Ant-Man’ (USA, 1986)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ant-man-1986-comic-images-marvel-universe-stickers-55.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Sticker #55 of Comic Images’ 1986 Marvel Universe stickers, the first piece where Ant-Man is the subject. It shows Hank Pym in his classic costume shrinking down under the Tales to Astonish logo. His first card that isn’t a sticker is Impel’s 1992 #24.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "ant-man-1992-impel-marvel-universe-series-iii-24"
+  },
+  {
+    "id": "ant-man-1992-impel-marvel-universe-series-iii-24",
+    "franchise": "Marvel",
+    "character": "Ant-Man",
+    "year": 1992,
+    "setInfo": "Impel Marvel Universe Series III #24 ‘Ant-Man’ (USA, 1992)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ant-man-1992-impel-marvel-universe-series-iii-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "A Super Heroes card in Impel’s 1992 Marvel Universe Series III, the first standard card where Ant-Man is the subject. It shows Scott Lang, the second Ant-Man.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "ant-man-1992-impel-marvel-universe-series-iii-24-back.jpg",
+        "caption": "The back, numbered 24, gives his real name as Scott Lang."
+      }
+    ]
+  },
+  {
     "id": "quicksilver-1975-cropan-58",
     "franchise": "Marvel",
     "character": "Quicksilver",

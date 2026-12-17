@@ -109,7 +109,11 @@
     "Raphael",
     "Jean Grey",
     "Beast",
-    "Angel"
+    "Angel",
+    "Colossus",
+    "Havok",
+    "Emma Frost",
+    "Cable"
   ],
   "x men": [
     "Wolverine",
@@ -121,7 +125,11 @@
     "Gambit",
     "Jean Grey",
     "Beast",
-    "Angel"
+    "Angel",
+    "Colossus",
+    "Havok",
+    "Emma Frost",
+    "Cable"
   ],
   "justice league": [
     "Superman",
@@ -134,7 +142,10 @@
     "Green Arrow",
     "Hawkman",
     "Hawkgirl",
-    "The Atom"
+    "The Atom",
+    "Black Canary",
+    "Black Lightning",
+    "Booster Gold"
   ],
   "superhero": [
     "Superman",
@@ -177,7 +188,14 @@
     "Black Bolt",
     "Phantom Rider",
     "Adam Warlock",
-    "Captain Marvel"
+    "Captain Marvel",
+    "Ant-Man",
+    "Black Canary",
+    "Booster Gold",
+    "Black Lightning",
+    "Batman Beyond",
+    "Guillotine",
+    "Elektra"
   ],
   "villain": [
     "Darth Vader",
@@ -234,7 +252,16 @@
     "The Lizard",
     "Galactus",
     "The Mandarin",
-    "Viper"
+    "Viper",
+    "Carnage",
+    "Bullseye",
+    "Rhino",
+    "Dormammu",
+    "Black Adam",
+    "Black Manta",
+    "Owlman",
+    "God Emperor Doom",
+    "Sentinel"
   ],
   "princess": [
     "Princess Leia",
@@ -536,17 +563,22 @@
     "Quicksilver",
     "Hercules",
     "Black Knight",
-    "Giant-Man"
+    "Giant-Man",
+    "Ant-Man",
+    "Mantis"
   ],
   "guardians of the galaxy": [
-    "Groot"
+    "Groot",
+    "Gamora",
+    "Mantis"
   ],
   "fantastic four": [
     "Mr. Fantastic",
     "Invisible Girl",
     "Human Torch",
     "The Thing",
-    "Doctor Doom"
+    "Doctor Doom",
+    "God Emperor Doom"
   ],
   "sinister six": [
     "Doctor Octopus",
@@ -563,12 +595,14 @@
     "Iron Fist",
     "The Punisher",
     "Namor the Sub-Mariner",
-    "Ghost Rider"
+    "Ghost Rider",
+    "Elektra"
   ],
   "asgard": [
     "Thor",
     "Loki",
-    "Odin"
+    "Odin",
+    "Heimdall"
   ],
   "brotherhood of mutants": [
     "Magneto"
@@ -579,7 +613,10 @@
     "Peter Parker",
     "Venom",
     "Green Goblin",
-    "Doctor Octopus"
+    "Doctor Octopus",
+    "Black Cat",
+    "Carnage",
+    "Rhino"
   ],
   "bat family": [
     "Batman",
@@ -587,7 +624,8 @@
     "Alfred Pennyworth",
     "James Gordon",
     "Lucius Fox",
-    "Catwoman"
+    "Catwoman",
+    "Batman Beyond"
   ],
   "rogues gallery": [
     "The Joker",
@@ -2273,5 +2311,11 @@
     "Conan",
     "Red Sonja",
     "Solomon Kane"
+  ],
+  "crime syndicate": [
+    "Owlman"
+  ],
+  "sentinels": [
+    "Sentinel"
   ]
 }
