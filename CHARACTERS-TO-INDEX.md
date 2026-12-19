@@ -265,3 +265,13 @@ Still open:
 - Batman Beyond: 2013 Cryptozoic #46 is the earliest found; 1999-2001 leads (A&A Global vending stickers 2000, Phidal 'Posters & Trading Cards' book 2000, JLU figure cards) unchecked.
 - Black Manta: Super Amigos sticker albums (Venezuela 1978 Reyauca, Argentina Cromy 1981+) may be earlier; no checklist found.
 - Black Canary: 1987 DC Great Heroes board #29 (Justice League of America #21 cover) may show her as a cameo; not seen.
+
+## 2000s web and cartoon franchises: leads left open (19 Dec 2026)
+
+- Roblox: not added. The only official set found is the ten BLOXcon 2013 event cards, which show game places, not characters.
+- Danny Phantom: no card found for Ember McLain or Dani Phantom. The full 2004 Upper Deck Nicktoons checklist was not seen, and it could hold an earlier Danny.
+- Ben 10: the cereal press kit promised a lenticular card of Ben. No real copy has been seen; if one turns up it replaces HyperScan #001.
+- Bionicle: Mata Nui is in the 2009 Edibas Lamincards (number unknown). No card found naming Makuta Teridax, Takanuva or the Rahkshi.
+- Bakugan: Japanese Sega Toys gate cards (2006 to 2007) came before the Spin Master ones, but no pictures were found.
+- Club Penguin: Rookie, Dot, Jet Pack Guy and Rory have 2011 Top Trumps cards; look at 2011 Card-Jitsu Water #148 and #149 first. Shadow Guy is in the 2008 Fast Flippers game.
+- Neopets: clean photos wanted for Darkest Faerie #3, Fyora #8, Illusen #14, Jeran #16, Lord Darigan #21, Domination (Return of Dr. Sloth #3) and Soup Faerie #52. Not entered yet: King Skarl, Lisha, Kauvara, Space Faerie.

@@ -271,7 +271,16 @@
     "Herbert P. Bear",
     "Klutzy",
     "Masquerade",
-    "Naga"
+    "Naga",
+    "Vilgax",
+    "Kevin Levin",
+    "Vlad Plasmius",
+    "Skulker",
+    "Dr. Sloth",
+    "Lord Darigan",
+    "The Darkest Faerie",
+    "Jhudora",
+    "Balthazar"
   ],
   "princess": [
     "Princess Leia",
@@ -445,7 +454,18 @@
     "Squanchy",
     "Spock",
     "Piccolo",
-    "Vegeta"
+    "Vegeta",
+    "Heatblast",
+    "Wildmutt",
+    "Diamondhead",
+    "XLR8",
+    "Grey Matter",
+    "Four Arms",
+    "Ripjaws",
+    "Stinkfly",
+    "Upgrade",
+    "Ghostfreak",
+    "Vilgax"
   ],
   "dragon": [
     "Blue-Eyes White Dragon",
@@ -465,7 +485,11 @@
     "Slimer",
     "Blinky",
     "Pinky",
-    "Gengar"
+    "Gengar",
+    "Danny Phantom",
+    "Vlad Plasmius",
+    "Skulker",
+    "Ghostfreak"
   ],
   "clown": [
     "Krusty the Clown",
@@ -2419,5 +2443,56 @@
     "Skyress",
     "Hydranoid",
     "Naga"
+  ],
+  "omnitrix": [
+    "Ben Tennyson",
+    "Heatblast",
+    "Wildmutt",
+    "Diamondhead",
+    "XLR8",
+    "Grey Matter",
+    "Four Arms",
+    "Ripjaws",
+    "Stinkfly",
+    "Upgrade",
+    "Ghostfreak"
+  ],
+  "tennyson": [
+    "Ben Tennyson",
+    "Gwen Tennyson",
+    "Grandpa Max"
+  ],
+  "fenton family": [
+    "Danny Phantom",
+    "Jazz Fenton",
+    "Maddie Fenton",
+    "Jack Fenton"
+  ],
+  "ghost hunter": [
+    "Maddie Fenton",
+    "Jack Fenton",
+    "Danny Phantom",
+    "Sam Manson",
+    "Tucker Foley"
+  ],
+  "neopia": [
+    "Fyora",
+    "Illusen",
+    "Jhudora",
+    "The Darkest Faerie",
+    "The Soup Faerie",
+    "Jeran",
+    "Balthazar",
+    "Lord Darigan",
+    "Dr. Sloth",
+    "Hannah",
+    "The Snowager"
+  ],
+  "faerie": [
+    "Fyora",
+    "Illusen",
+    "Jhudora",
+    "The Darkest Faerie",
+    "The Soup Faerie"
   ]
 }
