@@ -275,3 +275,4 @@ Still open:
 - Bakugan: Japanese Sega Toys gate cards (2006 to 2007) came before the Spin Master ones, but no pictures were found.
 - Club Penguin: Rookie, Dot, Jet Pack Guy and Rory have 2011 Top Trumps cards; look at 2011 Card-Jitsu Water #148 and #149 first. Shadow Guy is in the 2008 Fast Flippers game.
 - Neopets: clean photos wanted for Darkest Faerie #3, Fyora #8, Illusen #14, Jeran #16, Lord Darigan #21, Domination (Return of Dr. Sloth #3) and Soup Faerie #52. Not entered yet: King Skarl, Lisha, Kauvara, Space Faerie.
+- Skylanders: kept to the best-known characters on purpose. Photos wanted: Tree Rex's Giants stat card and Topps Giants #3, #11, #16, #17, #18, #28, #109, #111, #164. Master Eon left out: his only lead is limited card L1 from the European Topps starter pack (one blog comment). The "Kaos Rules!" stat card on the fan wiki is artwork with no proof it was printed. The UK Topps edition may have come out in September 2012, before the US one.

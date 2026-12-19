@@ -280,7 +280,8 @@
     "Lord Darigan",
     "The Darkest Faerie",
     "Jhudora",
-    "Balthazar"
+    "Balthazar",
+    "Kaos"
   ],
   "princess": [
     "Princess Leia",
@@ -401,7 +402,8 @@
     "Scorpion",
     "Sub-Zero",
     "Gray Fox",
-    "Sensei"
+    "Sensei",
+    "Stealth Elf"
   ],
   "turtle": [
     "Leonardo",
@@ -479,7 +481,8 @@
     "Rayquaza",
     "Drago",
     "Hydranoid",
-    "Naga"
+    "Naga",
+    "Cynder"
   ],
   "ghost": [
     "Slimer",
@@ -2494,5 +2497,20 @@
     "Jhudora",
     "The Darkest Faerie",
     "The Soup Faerie"
+  ],
+  "skylander": [
+    "Spyro",
+    "Gill Grunt",
+    "Trigger Happy",
+    "Eruptor",
+    "Stealth Elf",
+    "Chop Chop",
+    "Cynder",
+    "Tree Rex"
+  ],
+  "skylands": [
+    "Kaos",
+    "Flynn",
+    "Spyro"
   ]
 }
