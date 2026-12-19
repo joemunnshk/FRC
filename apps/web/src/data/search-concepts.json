@@ -216,7 +216,8 @@
     "Hulkling",
     "Wiccan",
     "Iron Lad",
-    "Kate Bishop"
+    "Kate Bishop",
+    "She-Hulk"
   ],
   "villain": [
     "Darth Vader",
@@ -584,7 +585,12 @@
     "Black Panther",
     "Loki",
     "Thanos",
-    "Groot"
+    "Groot",
+    "She-Hulk",
+    "Nebula",
+    "Yondu",
+    "Cosmo",
+    "Kraglin"
   ],
   "starter": [
     "Bulbasaur",
@@ -633,7 +639,8 @@
     "Ant-Man",
     "Mantis",
     "Sentry",
-    "Spider-Woman"
+    "Spider-Woman",
+    "She-Hulk"
   ],
   "guardians of the galaxy": [
     "Groot",
@@ -641,7 +648,11 @@
     "Mantis",
     "Star-Lord",
     "Rocket Raccoon",
-    "Drax"
+    "Drax",
+    "Nebula",
+    "Yondu",
+    "Cosmo",
+    "Kraglin"
   ],
   "fantastic four": [
     "Mr. Fantastic",
