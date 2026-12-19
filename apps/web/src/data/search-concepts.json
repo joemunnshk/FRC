@@ -261,7 +261,9 @@
     "Black Manta",
     "Owlman",
     "God Emperor Doom",
-    "Sentinel"
+    "Sentinel",
+    "Herbert P. Bear",
+    "Klutzy"
   ],
   "princess": [
     "Princess Leia",
@@ -349,7 +351,8 @@
     "Yogi Bear",
     "Paddington Bear",
     "Rilakkuma",
-    "Tenderheart Bear"
+    "Tenderheart Bear",
+    "Herbert P. Bear"
   ],
   "rabbit": [
     "Bugs Bunny",
@@ -380,7 +383,8 @@
     "Snake Eyes",
     "Scorpion",
     "Sub-Zero",
-    "Gray Fox"
+    "Gray Fox",
+    "Sensei"
   ],
   "turtle": [
     "Leonardo",
@@ -400,7 +404,8 @@
     "Usopp",
     "Shanks",
     "Buggy",
-    "Jack Sparrow"
+    "Jack Sparrow",
+    "Rockhopper"
   ],
   "detective": [
     "Sherlock Holmes",
@@ -2330,5 +2335,21 @@
   ],
   "duelist": [
     "Yugi Muto"
+  ],
+  "penguin": [
+    "Rockhopper",
+    "Gary the Gadget Guy",
+    "Sensei",
+    "Cadence",
+    "Aunt Arctic",
+    "Penguin Band",
+    "The Penguin"
+  ],
+  "puffles": [
+    "Puffle",
+    "Yarr"
+  ],
+  "card jitsu": [
+    "Sensei"
   ]
 }
