@@ -122,6 +122,25 @@
     "ordinaryInstead": "blue-eyes-1999-starter-box"
   },
   {
+    "id": "yugi-muto-1998-bandai-1",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Yugi Muto",
+    "year": 1998,
+    "setInfo": "Bandai Yu-Gi-Oh! 1st Generation #1 ‘武藤遊戯’ (‘Yugi Muto’), released September 1998 (Japan), 42 cards",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yugi-muto-1998-bandai-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #1 of Bandai’s first Yu-Gi-Oh! set shows the everyday Yugi with the Millennium Puzzle. #2 has the same title but shows his other self, Yami Yugi. Bandai’s cards came out before Konami’s game, and no standard card of Yugi himself has been found yet.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
     "id": "mario-1981-amada-donkey-kong-menko",
     "franchise": "Super Mario",
     "character": "Mario",
@@ -1965,6 +1984,45 @@
     "priceBasis": "raw",
     "image": "fleshandblood.jpg",
     "note": ""
+  },
+  {
+    "id": "ira-2019-legend-story-studios-ira001",
+    "franchise": "Flesh and Blood",
+    "character": "Ira, Crimson Haze",
+    "year": 2019,
+    "setInfo": "Legend Story Studios Flesh and Blood Ira Welcome Deck #IRA001 ‘Ira, Crimson Haze’ (New Zealand, 31 August 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ira-2019-legend-story-studios-ira001.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her hero card fronts the free Welcome Deck handed out at the game’s World Premiere in August 2019, before the first booster set, Welcome to Rathe, in October.",
+    "noteKind": "info",
+    "released": "2019-08-31",
+    "oddball": true,
+    "ordinaryInstead": "ira-2020-legend-story-studios-cru046"
+  },
+  {
+    "id": "ira-2020-legend-story-studios-cru046",
+    "franchise": "Flesh and Blood",
+    "character": "Ira, Crimson Haze",
+    "year": 2020,
+    "setInfo": "Legend Story Studios Flesh and Blood Crucible of War #CRU046 ‘Ira, Crimson Haze’ (2020)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ira-2020-legend-story-studios-cru046.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her first card from booster packs, in the 2020 set Crucible of War. Pictured is the publisher’s own image of the card.",
+    "noteKind": "info"
   },
   {
     "mediaRank": null,
@@ -6342,6 +6400,24 @@
     "note": ""
   },
   {
+    "id": "scarlett-1986-hasbro-action-cards-1",
+    "franchise": "G.I. Joe",
+    "character": "Scarlett",
+    "year": 1986,
+    "setInfo": "1986 Hasbro / Milton Bradley G.I. Joe Action Cards #1 ‘Counter Intelligence’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scarlett-1986-hasbro-action-cards-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Scarlett is card #1 of the set that also holds Snake Eyes at #8. She is titled by her job, Counter Intelligence. The file card printed on her 1982 figure’s packaging is older but has not been researched.",
+    "noteKind": "info"
+  },
+  {
     "id": "mortalkombat-1994-scorpion",
     "franchise": "Mortal Kombat",
     "character": "Scorpion",
@@ -7109,6 +7185,26 @@
     "note": ""
   },
   {
+    "id": "yogi-1959-kelloggs-fun-cards-4",
+    "franchise": "Yogi Bear",
+    "character": "Yogi Bear",
+    "year": 1959,
+    "setInfo": "Kellogg’s Corn Flakes Huckleberry Hound Fun Cards #4 ‘Yogi Bear’ (USA, 1959)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yogi-1959-kelloggs-fun-cards-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cut from the back of a Kellogg’s Corn Flakes box to play a matching game. The 4 is a game value, and a second Yogi card, looking in a mirror, carries it too.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "yogi-1961-barratt"
+  },
+  {
     "id": "yogi-1961-barratt",
     "franchise": "Yogi Bear",
     "character": "Yogi Bear",
@@ -7122,9 +7218,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "Barratt's set is led by Huckleberry Hound, whose show Yogi was a segment of, so the first cards are Huckleberry's. #3 is the first that draws Yogi.",
+    "note": "Barratt named the set after Huckleberry Hound, whose show Yogi was a segment of, but card #1 is Mr Jinks the cat (‘Hunter Jinks’). #3 is the first that draws Yogi.",
     "noteKind": "info"
   },
   {
@@ -35940,7 +36036,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Seen on real copies, including a PSA 5. Backs are plain blank card with no peel-off layer, so these are cards, not stickers. He also has #44, #119, #133 and #141 in the set. Of the lower numbers, #18 and #26 have no name on the dealer checklist and have not been seen; every other card from #1 to #36 is named for another Smurf. Still unresolved: the Belgian chocolate firm Kwatta’s 1964 Smurfs picture series, given away with chocolate bars (an oddball if he is on it).",
+    "note": "Seen on real copies, including a PSA 5. Backs are plain blank card with no peel-off layer, so these are cards, not stickers. He also has #44, #119, #133 and #141 in the set. Every card from #1 to #36 is named for another Smurf. Still unresolved: the Belgian chocolate firm Kwatta’s 1964 Smurfs picture series, given away with chocolate bars (an oddball if he is on it).",
     "extraImages": [
       {
         "file": "papa-smurf-1979-smurfarna-44.jpg",
@@ -36104,7 +36200,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Seen on real copies. #27 is Kokettsmurf, a male Smurf with a flower in his hat, not her. #18 and #26 have no name on the dealer checklist and have not been seen. Her first Panini sticker is #21 (1982), and her first American card is Topps Smurf Supercards #12 (1982).",
+    "note": "Seen on real copies. #27 is Kokettsmurf, a male Smurf with a flower in his hat, not her. Her first Panini sticker is #21 (1982), and her first American card is Topps Smurf Supercards #12 (1982).",
     "extraImages": [
       {
         "file": "smurfette-1979-smurfarna-79.jpg",
@@ -36794,6 +36890,26 @@
     "released": "1924-04"
   },
   {
+    "id": "elmo-1989-bantam-early-learning-games-red",
+    "franchise": "Sesame Street",
+    "character": "Elmo",
+    "year": 1989,
+    "setInfo": "Bantam Books Sesame Street Early Learning Games, Set 3 ‘Red, Yellow, Blue’, ‘red’ card (USA, 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "elmo-1989-bantam-early-learning-games-red.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "An unnumbered learning card with Elmo to himself, holding a basket of apples. Sets 1 and 2 of the series have no picture of him. A 1986 Golden card game has not been seen card by card.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "elmo-1992-idolmaker-46"
+  },
+  {
     "id": "elmo-1992-idolmaker-46",
     "franchise": "Sesame Street",
     "character": "Elmo",
@@ -36806,10 +36922,48 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #46 is the lowest-numbered card known to show Elmo in the first Sesame Street trading card set. He is also on #48, named in the caption, and #53, ‘That’s a great bubble, Elmo’.",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-count-1976-milton-bradley-card-game",
+    "franchise": "Sesame Street",
+    "character": "The Count",
+    "year": 1976,
+    "setInfo": "Milton Bradley Sesame Street ‘The Count’s Card Game’ (USA, 1976)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-count-1976-milton-bradley-card-game.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "Card #46 is the lowest-numbered card known to show Elmo; he is also on #48 (named in the caption) and #53 (’That’s a great bubble, Elmo’). Cards #1 to #42 are number and letter cards whose captions name a single other character, #43 to #45 and #47 show other characters, and it is not known whether any card back shows him. No earlier Sesame Street card with Elmo is known (the 1978 to 1981 Muppet sets from Sweden, Australia, Israel, Argentina and Venezuela predate or omit him, the 1984 to 1985 Wefo Sesamstrasse stickers have no Elmo, Panini’s Sesame Street stickers came in 2001, and the 1986 Golden ’Get Ready’ card game uses 1978 art), but a 1980s board-game or flash card with him is not ruled out, and the exact 1992 release date is not known.",
-    "noteKind": "open"
+    "note": "The Count is on the back of every card in this number-matching game. The photo shows one card from an unpunched sheet. Milton Bradley’s Sesame Street lotto games of 1974 and 1975 have not been checked card by card.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "the-count-1992-idolmaker-1"
+  },
+  {
+    "id": "the-count-1992-idolmaker-1",
+    "franchise": "Sesame Street",
+    "character": "The Count",
+    "year": 1992,
+    "setInfo": "Idolmaker Sesame Street #1 ‘The Count counts’ (USA, 1992, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-count-1992-idolmaker-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Card #1 of the first Sesame Street trading card set, and his first standard card.",
+    "noteKind": "info"
   },
   {
     "id": "xenomorph-1979-topps-57",
@@ -36827,6 +36981,24 @@
       "rookies"
     ],
     "note": "The facehugger is the creature’s first stage, and it counts as the Xenomorph’s first card. Earlier creature cards show only the eggs: #50 ‘Egg Hatchery’ and #53 ‘Unearthly Assault!’. The adult first appears on #79 ‘Walking Nightmare!’, or possibly #76 ‘Unstoppable Horror!’, which a PSA label lists as ‘Lambert, Xenomorph’.",
+    "noteKind": "info"
+  },
+  {
+    "id": "captain-dallas-1979-topps-alien-8",
+    "franchise": "Alien",
+    "character": "Captain Dallas",
+    "year": 1979,
+    "setInfo": "Topps Alien #8 ‘Captain Dallas’ (USA, 1979, 84 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "captain-dallas-1979-topps-alien-8.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One number ahead of Ripley, the captain of the Nostromo has card #8. He is also on sticker #3 of the same set, but the card wins.",
     "noteKind": "info"
   },
   {
@@ -37368,6 +37540,44 @@
     "note": "#6 (Shaggy and Velma) and #12 (Fred) are the other Scooby cards in the set besides #23, so #6 is the lowest with Shaggy. Bread inserts are oddballs, so the stand-in is Cardz Hanna-Barbera Classics #46 (1994), the same card as Scooby-Doo's, where Shaggy is clearly shown.",
     "oddball": true,
     "ordinaryInstead": "shaggy-1994-cardz-46",
+    "noteKind": "info"
+  },
+  {
+    "id": "velma-1974-wonder-bread-6",
+    "franchise": "Scooby-Doo",
+    "character": "Velma Dinkley",
+    "year": 1974,
+    "setInfo": "Wonder Bread Hanna-Barbera Magic Trick Cards #6 ‘The Bottoms Up Glasses’ (Shaggy and Velma) (USA, 1974, bread insert)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "velma-1974-wonder-bread-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Shaggy tips a glass of water over Velma, and both are named on the card, so it is the first card for each of them. No lower number in the set has her.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "velma-1994-cardz-46"
+  },
+  {
+    "id": "velma-1994-cardz-46",
+    "franchise": "Scooby-Doo",
+    "character": "Velma Dinkley",
+    "year": 1994,
+    "setInfo": "Cardz Hanna-Barbera Classics #46 ‘Scooby-Doo, Where Are You?’ (USA, 1994, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "velma-1994-cardz-46.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The same card that stands in for Scooby-Doo and Shaggy, with the whole gang on it. Velma is on the right. #50, ‘Jeepers, It’s the Creeper!’, shows her hunting for her glasses.",
     "noteKind": "info"
   },
   {
@@ -41000,6 +41210,34 @@
     "noteKind": "info"
   },
   {
+    "id": "jack-shephard-2004-inkworks-lost-l-sd2004",
+    "franchise": "Lost",
+    "character": "Jack Shephard",
+    "year": 2004,
+    "setInfo": "Inkworks Lost promo #L-SD2004 (USA, San Diego Comic-Con, July 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jack-shephard-2004-inkworks-lost-l-sd2004.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given away at San Diego Comic-Con in July 2004, before the show aired. Jack is on the far left, one of nine cast members on the beach, so this is a cameo. His own first card is LP2 in the 2005 Preview Set.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "jack-shephard-2004-inkworks-lost-lp2",
+    "oddball": true,
+    "ordinaryInstead": "jack-shephard-2004-inkworks-lost-lp2",
+    "extraImages": [
+      {
+        "file": "jack-shephard-2004-inkworks-lost-l-sd2004-back.jpg",
+        "caption": "The back, numbered L-SD2004, with the Comic-Con logo."
+      }
+    ]
+  },
+  {
     "id": "jack-shephard-2004-inkworks-lost-lp2",
     "franchise": "Lost",
     "character": "Jack Shephard",
@@ -41012,10 +41250,39 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "His own card in the Preview Set, numbered LP2. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kate-austen-2004-inkworks-lost-l-sd2004",
+    "franchise": "Lost",
+    "character": "Kate Austen",
+    "year": 2004,
+    "setInfo": "Inkworks Lost promo #L-SD2004 (USA, San Diego Comic-Con, July 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kate-austen-2004-inkworks-lost-l-sd2004.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "His own card in the Preview Set, numbered LP2. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
-    "noteKind": "open"
+    "note": "Given away at San Diego Comic-Con in July 2004, before the show aired. Kate is at the front, left of centre, one of nine cast members on the beach, so this is a cameo. Her own first card is LP3 in the 2005 Preview Set.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "kate-austen-2004-inkworks-lost-lp3",
+    "oddball": true,
+    "ordinaryInstead": "kate-austen-2004-inkworks-lost-lp3",
+    "extraImages": [
+      {
+        "file": "jack-shephard-2004-inkworks-lost-l-sd2004-back.jpg",
+        "caption": "The back, numbered L-SD2004, with the Comic-Con logo."
+      }
+    ]
   },
   {
     "id": "kate-austen-2004-inkworks-lost-lp3",
@@ -41030,10 +41297,39 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "Her own card in the Preview Set, numbered LP3. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "charlie-pace-2004-inkworks-lost-l-sd2004",
+    "franchise": "Lost",
+    "character": "Charlie Pace",
+    "year": 2004,
+    "setInfo": "Inkworks Lost promo #L-SD2004 (USA, San Diego Comic-Con, July 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "charlie-pace-2004-inkworks-lost-l-sd2004.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "Her own card in the Preview Set, numbered LP3. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
-    "noteKind": "open"
+    "note": "Given away at San Diego Comic-Con in July 2004, before the show aired. Charlie is in the middle of the line, one of nine cast members on the beach, so this is a cameo. His own first card is LP4 in the 2005 Preview Set.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "charlie-pace-2004-inkworks-lost-lp4",
+    "oddball": true,
+    "ordinaryInstead": "charlie-pace-2004-inkworks-lost-lp4",
+    "extraImages": [
+      {
+        "file": "jack-shephard-2004-inkworks-lost-l-sd2004-back.jpg",
+        "caption": "The back, numbered L-SD2004, with the Comic-Con logo."
+      }
+    ]
   },
   {
     "id": "charlie-pace-2004-inkworks-lost-lp4",
@@ -41048,10 +41344,39 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "His own card in the Preview Set, numbered LP4. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "james-sawyer-ford-2004-inkworks-lost-l-sd2004",
+    "franchise": "Lost",
+    "character": "James \"Sawyer\" Ford",
+    "year": 2004,
+    "setInfo": "Inkworks Lost promo #L-SD2004 (USA, San Diego Comic-Con, July 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "james-sawyer-ford-2004-inkworks-lost-l-sd2004.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "His own card in the Preview Set, numbered LP4. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
-    "noteKind": "open"
+    "note": "Given away at San Diego Comic-Con in July 2004, before the show aired. Sawyer is on the far right, one of nine cast members on the beach, so this is a cameo. His own first card is LP5 in the 2005 Preview Set.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "james-sawyer-ford-2004-inkworks-lost-lp5",
+    "oddball": true,
+    "ordinaryInstead": "james-sawyer-ford-2004-inkworks-lost-lp5",
+    "extraImages": [
+      {
+        "file": "jack-shephard-2004-inkworks-lost-l-sd2004-back.jpg",
+        "caption": "The back, numbered L-SD2004, with the Comic-Con logo."
+      }
+    ]
   },
   {
     "id": "james-sawyer-ford-2004-inkworks-lost-lp5",
@@ -41066,10 +41391,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "starring-only",
+      "ordinary-only"
     ],
-    "note": "His own card in the Preview Set, numbered LP5. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
-    "noteKind": "open"
+    "note": "His own card in the Preview Set, numbered LP5. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set.",
+    "noteKind": "info"
   },
   {
     "id": "john-locke-2004-inkworks-lost-lp6",
@@ -41090,6 +41416,34 @@
     "noteKind": "open"
   },
   {
+    "id": "hugo-hurley-reyes-2004-inkworks-lost-l-sd2004",
+    "franchise": "Lost",
+    "character": "Hugo \"Hurley\" Reyes",
+    "year": 2004,
+    "setInfo": "Inkworks Lost promo #L-SD2004 (USA, San Diego Comic-Con, July 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hugo-hurley-reyes-2004-inkworks-lost-l-sd2004.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given away at San Diego Comic-Con in July 2004, before the show aired. Hurley is behind Jack and Kate, one of nine cast members on the beach, so this is a cameo. His own first card is LP7 in the 2005 Preview Set.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "hugo-hurley-reyes-2004-inkworks-lost-lp7",
+    "oddball": true,
+    "ordinaryInstead": "hugo-hurley-reyes-2004-inkworks-lost-lp7",
+    "extraImages": [
+      {
+        "file": "jack-shephard-2004-inkworks-lost-l-sd2004-back.jpg",
+        "caption": "The back, numbered L-SD2004, with the Comic-Con logo."
+      }
+    ]
+  },
+  {
     "id": "hugo-hurley-reyes-2004-inkworks-lost-lp7",
     "franchise": "Lost",
     "character": "Hugo \"Hurley\" Reyes",
@@ -41102,10 +41456,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "starring-only",
+      "ordinary-only"
     ],
-    "note": "His own card in the Preview Set, numbered LP7. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set. A San Diego Comic-Con promo, L-SD2004, showing nine cast members on a beach, may be earlier still (July 2004), but which nine are shown has not been confirmed.",
-    "noteKind": "open"
+    "note": "His own card in the Preview Set, numbered LP7. The cards print © 2004 Touchstone, but Inkworks issued the 15-card Preview Set as a cello pack in 2005, ahead of the November 2005 Season 1 set.",
+    "noteKind": "info"
   },
   {
     "id": "sayid-jarrah-2004-inkworks-lost-lp8",
@@ -42695,6 +43050,26 @@
     "noteKind": "open"
   },
   {
+    "id": "a-train-2023-upper-deck-boy-029",
+    "franchise": "The Boys",
+    "character": "A-Train",
+    "year": 2023,
+    "setInfo": "Upper Deck Vs. System 2PCG: The Boys #BOY-029 ‘A-Train’ L1 Main Character (USA, April 2023, © 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "a-train-2023-upper-deck-boy-029.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His L1 Main Character card from the Vs. System card game, the first licensed card product for The Boys. Pictured is the publisher’s own image of the card.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "a-train-2025-upper-deck-c-5"
+  },
+  {
     "id": "a-train-2025-upper-deck-c-5",
     "franchise": "The Boys",
     "character": "A-Train",
@@ -42707,10 +43082,10 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "This is the earliest card confirmed so far, from the first standard set for the show (20 August 2025). The 2023 Vs. System card game has about 36 characters from the series and very likely includes this one, which would make that game card the first; lower-numbered episode cards in this set may also picture the character.",
-    "noteKind": "open"
+    "note": "His first standard card, from the first trading card set for the show, released on 20 August 2025. Lower-numbered episode cards in the set may also picture him.",
+    "noteKind": "info"
   },
   {
     "id": "the-deep-2025-upper-deck-c-7",
@@ -43429,6 +43804,44 @@
     "noteKind": "info"
   },
   {
+    "id": "ken-amada-2008-bushiroad-weiss-p3-s01-01t",
+    "franchise": "Persona",
+    "character": "Ken Amada",
+    "year": 2008,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 3 Trial Deck #P3/S01-01T ‘天田&カーラ・ネミ’ (‘Ken Amada & Kala-Nemi’) (Japan, 5 April 2008)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the Persona 3 trial deck, released in April 2008, nearly two months before the booster set of 29 May. A clean photo of the card is still wanted.",
+    "noteKind": "open",
+    "released": "2008-04-05"
+  },
+  {
+    "id": "makoto-yuki-2008-bushiroad-weiss-p3-s01-11t",
+    "franchise": "Persona",
+    "character": "Makoto Yuki",
+    "year": 2008,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 3 Trial Deck #P3/S01-11T ‘主人公&タナトス’ (‘Protagonist & Thanatos’) (Japan, 5 April 2008)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the Persona 3 trial deck, released in April 2008, nearly two months before the booster set of 29 May. A clean photo of the card is still wanted.",
+    "noteKind": "open",
+    "released": "2008-04-05"
+  },
+  {
     "id": "captain-olimar-2004-nintendo-pikmin-d001",
     "franchise": "Pikmin",
     "character": "Captain Olimar",
@@ -43615,6 +44028,44 @@
     ],
     "note": "The Lethal Legends Secret Lair went on sale on 24 June 2024, eleven days before the main Assassin's Creed set (5 July 2024), where Altaïr first appears on #14 Become Anonymous and has his own card at #45. Secret Lair orders shipped later than the sale date, so if the site dates Secret Lairs by delivery the main set card would win.",
     "noteKind": "info"
+  },
+  {
+    "id": "arno-dorian-2014-ubisoft-unity-king",
+    "franchise": "Assassin's Creed",
+    "character": "Arno Dorian",
+    "year": 2014,
+    "setInfo": "Ubisoft Assassin’s Creed Unity playing cards, King of Spades (France, 2014)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "arno-dorian-2014-ubisoft-unity-king.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the official playing-card deck for Assassin’s Creed Unity. No standard card has been found yet.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "elise-de-la-serre-2014-ubisoft-unity-queen",
+    "franchise": "Assassin's Creed",
+    "character": "Élise de la Serre",
+    "year": 2014,
+    "setInfo": "Ubisoft Assassin’s Creed Unity playing cards, Queen of Hearts (France, 2014)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "elise-de-la-serre-2014-ubisoft-unity-queen.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the official playing-card deck for Assassin’s Creed Unity. No standard card has been found yet.",
+    "noteKind": "info",
+    "oddball": true
   },
   {
     "id": "vault-boy-2018-dynamite-entertainment-1",
@@ -43992,6 +44443,25 @@
     ],
     "note": "Bandai's Yo-kai Watch Toritsuki Card Battle game went on sale on 2 May 2014 in 5-card boosters and a 15-card starter pack with Jibanyan on the wrapper, and it was the franchise's first trading card game. Which number his card has is still to be confirmed. Vending-machine packs of the same cards were planned for late April 2014.",
     "noteKind": "info"
+  },
+  {
+    "id": "minochi-2014-bandai-data-yw1-001",
+    "franchise": "Yo-kai Watch",
+    "character": "Minochi",
+    "year": 2014,
+    "setInfo": "Bandai Data Carddass Yo-kai Watch Tomodachi Ukiukipedia Set 1 (Ichō Town) YW1-001 ‘やきモチ’ (‘Minochi’) (Japan, 30 January 2014)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card YW1-001, the first in the arcade machine’s first set. His Japanese name is Yakimochi. A photo of the card and the number of his first standard card are both still wanted.",
+    "noteKind": "open",
+    "oddball": true
   },
   {
     "id": "toad-1986-nagatanien-super",
@@ -45491,6 +45961,24 @@
       "rookies"
     ],
     "note": "Illidan is the final boss of the Black Temple raid deck, whose rulebook gives a release date of 26 March 2008. The Black Temple Treasure packs of the same raid include an Illidan Stormrage card numbered 1.",
+    "noteKind": "info"
+  },
+  {
+    "id": "boris-brightbeard-2006-upper-deck-1",
+    "franchise": "Warcraft",
+    "character": "Boris Brightbeard",
+    "year": 2006,
+    "setInfo": "Upper Deck World of Warcraft TCG: Heroes of Azeroth #1/361 ‘Boris Brightbeard’ (Uncommon), USA, 25 October 2006",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "boris-brightbeard-2006-upper-deck-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #1 of the first World of Warcraft TCG set. Boris is a dwarf priest, one of the hero cards players could lead a deck with.",
     "noteKind": "info"
   },
   {
@@ -49879,12 +50367,32 @@
     ]
   },
   {
+    "id": "mulan-1998-panini-stickers-15",
+    "franchise": "Mulan",
+    "character": "Mulan",
+    "year": 1998,
+    "setInfo": "Panini Mulan sticker album #15 (Spain, 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mulan-1998-panini-stickers-15.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest-numbered sticker seen with Mulan on her own, from Panini’s album of the film. Not every lower number has been checked.",
+    "noteKind": "open",
+    "sticker": true,
+    "cardInstead": "mulan-2003-upper-deck-disney-treasures-52"
+  },
+  {
     "rawPriceUsd": "$3",
     "priceBasis": "asking",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
-    "note": "A set of four AT&T prepaid phone cards of the film came out in 1998, but whether they show Mulan herself is not confirmed. No card set was made of the film when it came out.",
+    "note": "Her first card that isn’t a sticker. A set of four AT&T prepaid phone cards of the film came out in 1998, but whether they show Mulan herself is not confirmed. No card set was made of the film when it came out.",
     "noteKind": "open",
     "id": "mulan-2003-upper-deck-disney-treasures-52",
     "franchise": "Mulan",
@@ -49893,8 +50401,28 @@
     "setInfo": "Upper Deck Disney Treasures Series 1 #52 ‘Mulan’, Heroes (USA, 2003)",
     "image": "mulan-2003-upper-deck-disney-treasures-52.jpg",
     "categories": [
-      "rookies"
+      "cards-only"
     ]
+  },
+  {
+    "id": "aurora-1960-richs-tornerose-56",
+    "franchise": "Sleeping Beauty",
+    "character": "Princess Aurora",
+    "year": 1960,
+    "setInfo": "Rich’s ‘Tornerose’ #56 (Denmark, c. 1960, 196 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aurora-1960-richs-tornerose-56.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A picture card given away with Rich’s, a Danish coffee substitute, around the film’s release there. She is in her Briar Rose disguise. #56 is the lowest number seen showing her, but not every lower card has been checked.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "aurora-2003-upper-deck-disney-treasures-61"
   },
   {
     "rawPriceUsd": "$1.40–$3",
@@ -49902,7 +50430,7 @@
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
-    "note": "Rich's coffee in Denmark and Norway packed Tornerose (Sleeping Beauty) picture cards around 1960, and European sets of the 1960s may show her too; neither has been pinned to a card yet.",
+    "note": "The first standard card of her with a photo. A 1993 Australian set, Dynamic Marketing’s Disney Classics, lists her earlier at #68, ‘Briar Rose meets the Prince’, but no copy has been seen.",
     "noteKind": "open",
     "id": "aurora-2003-upper-deck-disney-treasures-61",
     "franchise": "Sleeping Beauty",
@@ -49911,7 +50439,7 @@
     "setInfo": "Upper Deck Disney Treasures Series 1 #61 ‘Princess Aurora/Briar Rose’, Heroes (USA, 2003)",
     "image": "aurora-2003-upper-deck-disney-treasures-61.jpg",
     "categories": [
-      "rookies"
+      "ordinary-only"
     ]
   },
   {

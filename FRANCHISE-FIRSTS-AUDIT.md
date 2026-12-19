@@ -84,3 +84,30 @@ The Walking Dead (P2 is earlier than P1), The Hunger Games (#1 title card).
 - Robonyan and Goldenyan (YW1-023, 024) are forms of Jibanyan: ruling needed
   on whether they count as Jibanyan.
 - Alien's stickers are numbered on their own; sticker #1 shows Parker.
+
+## Entered by Card Research, 19 Dec 2026
+
+Entered: Yugi Muto #1, Scarlett #1, Boris Brightbeard #1, Minochi YW1-001 (the
+audit's "Mochismo" is a mix-up: やきモチ is Minochi; Mochismo is YW2-002), Captain
+Dallas #8, Velma, A-Train BOY-029, The Count (1976 Milton Bradley game, then
+Idolmaker #1), Elmo (1989 Bantam), Aurora (Rich's c.1960), Ken Amada and Makoto
+Yuki (Persona 3 trial deck; Ken is 01T there, S01-001 is the later booster), Ira,
+Yogi (Kellogg's 1959), the Lost Comic-Con promo for five characters, Arno and
+Élise, Mulan (Panini #15).
+
+Photos still wanted: Minochi, Ken Amada, Makoto Yuki.
+
+Not entered, and why:
+- Smurfs: #1 Sångsmurf is an unnamed singing Smurf. The trumpet player is #118
+  Trumpetsmurf; no card says Harmony. #18 is Kaksmurf, #26 Kungasmurf.
+- Soldier: 76 V-2: checklist only, no picture found.
+- Evangelion #01 (Shinji, Rei, Asuka prism): number from a seller's title only;
+  not proven to be in the same set as Rei's #04.
+- Monster Strike: Kabaya gum, 24 Mar 2015; Red Ridra is probably #001. Only
+  pre-production pictures found.
+- Cuphead dice game: Cuphead and Mugman are on player boards, not cards.
+- Peanuts, Ghostbusters (1986 Diamond stickers), Tiana (2009 Panini stickers and
+  a Holiday 2009 Fortune Card Game): leads, nothing seen that settles them.
+- Rilakkuma: the 2013 deck draws the bear as a BE@RBRICK toy; needs a ruling.
+- G.I. Joe: 1985 Triple Win sticker #11 'Snake Eyes & Timber' may predate the
+  Snake Eyes entry. Not seen.

@@ -310,7 +310,8 @@
     "Dracula",
     "Alucard",
     "Angel",
-    "Spike"
+    "Spike",
+    "The Count"
   ],
   "dog": [
     "Pluto",
@@ -408,7 +409,8 @@
     "Dana Scully",
     "Batman",
     "Scooby-Doo",
-    "Shaggy Rogers"
+    "Shaggy Rogers",
+    "Velma Dinkley"
   ],
   "spy": [
     "James Bond",
@@ -506,7 +508,8 @@
     "Legolas"
   ],
   "dwarf": [
-    "Gimli"
+    "Gimli",
+    "Boris Brightbeard"
   ],
   "mcu": [
     "Iron Man",
@@ -832,7 +835,8 @@
   ],
   "mystery inc": [
     "Scooby-Doo",
-    "Shaggy Rogers"
+    "Shaggy Rogers",
+    "Velma Dinkley"
   ],
   "sensational six": [
     "Mickey Mouse",
@@ -959,7 +963,8 @@
     "Sylvanas Windrunner"
   ],
   "alliance": [
-    "Jaina Proudmoore"
+    "Jaina Proudmoore",
+    "Boris Brightbeard"
   ],
   "the seven": [
     "Homelander",
@@ -1052,7 +1057,8 @@
     "Willow Rosenberg",
     "Xander Harris",
     "Rupert Giles",
-    "Cordelia Chase"
+    "Cordelia Chase",
+    "Velma Dinkley"
   ],
   "smith family": [
     "Rick Sanchez",
@@ -1103,7 +1109,8 @@
     "Gonzo",
     "Animal",
     "Swedish Chef",
-    "Scooter"
+    "Scooter",
+    "The Count"
   ],
   "smurfs": [
     "Papa Smurf",
@@ -1759,7 +1766,9 @@
     "@Portal"
   ],
   "ubisoft": [
-    "@Assassin's Creed"
+    "@Assassin's Creed",
+    "Arno Dorian",
+    "Élise de la Serre"
   ],
   "rockstar": [
     "@Red Dead Redemption",
@@ -1787,7 +1796,8 @@
   "hanna barbera": [
     "@The Flintstones",
     "@Scooby-Doo",
-    "@Yogi Bear"
+    "@Yogi Bear",
+    "Velma Dinkley"
   ],
   "warner bros": [
     "@Looney Tunes"
@@ -2317,5 +2327,8 @@
   ],
   "sentinels": [
     "Sentinel"
+  ],
+  "duelist": [
+    "Yugi Muto"
   ]
 }
