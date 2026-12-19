@@ -46,7 +46,13 @@
     "Kara",
     "Markus",
     "Gold",
-    "General Grievous"
+    "General Grievous",
+    "Tahu",
+    "Lewa",
+    "Kopaka",
+    "Gali",
+    "Onua",
+    "Pohatu"
   ],
   "droid": [
     "R2-D2",
@@ -263,7 +269,9 @@
     "God Emperor Doom",
     "Sentinel",
     "Herbert P. Bear",
-    "Klutzy"
+    "Klutzy",
+    "Masquerade",
+    "Naga"
   ],
   "princess": [
     "Princess Leia",
@@ -448,7 +456,10 @@
     "Dragoon",
     "Charizard",
     "Dragonite",
-    "Rayquaza"
+    "Rayquaza",
+    "Drago",
+    "Hydranoid",
+    "Naga"
   ],
   "ghost": [
     "Slimer",
@@ -2351,5 +2362,62 @@
   ],
   "card jitsu": [
     "Sensei"
+  ],
+  "toa": [
+    "Tahu",
+    "Lewa",
+    "Kopaka",
+    "Gali",
+    "Onua",
+    "Pohatu"
+  ],
+  "turaga": [
+    "Vakama",
+    "Nokama",
+    "Matau",
+    "Whenua",
+    "Onewa",
+    "Nuju"
+  ],
+  "lego": [
+    "Tahu",
+    "Lewa",
+    "Kopaka",
+    "Gali",
+    "Onua",
+    "Pohatu",
+    "Vakama",
+    "Nokama",
+    "Matau",
+    "Whenua",
+    "Onewa",
+    "Nuju"
+  ],
+  "battle brawlers": [
+    "Dan Kuso",
+    "Drago",
+    "Runo Misaki",
+    "Marucho",
+    "Julie Makimoto",
+    "Shun Kazami",
+    "Alice Gehabich"
+  ],
+  "tiger": [
+    "Tigrerra"
+  ],
+  "phoenix": [
+    "Skyress"
+  ],
+  "golem": [
+    "Gorem"
+  ],
+  "bakugan creatures": [
+    "Drago",
+    "Tigrerra",
+    "Preyas",
+    "Gorem",
+    "Skyress",
+    "Hydranoid",
+    "Naga"
   ]
 }
