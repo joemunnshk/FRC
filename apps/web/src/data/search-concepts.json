@@ -201,7 +201,22 @@
     "Black Lightning",
     "Batman Beyond",
     "Guillotine",
-    "Elektra"
+    "Elektra",
+    "Spider-Woman",
+    "Nova",
+    "Sentry",
+    "Miles Morales",
+    "Spider-Gwen",
+    "Kamala Khan",
+    "Spider-Man 2099",
+    "Star-Lord",
+    "Rocket Raccoon",
+    "Drax",
+    "Patriot",
+    "Hulkling",
+    "Wiccan",
+    "Iron Lad",
+    "Kate Bishop"
   ],
   "villain": [
     "Darth Vader",
@@ -281,7 +296,9 @@
     "The Darkest Faerie",
     "Jhudora",
     "Balthazar",
-    "Kaos"
+    "Kaos",
+    "Kingpin",
+    "Kang"
   ],
   "princess": [
     "Princess Leia",
@@ -313,7 +330,8 @@
     "Stripe",
     "Rathalos",
     "Goro",
-    "Slimer"
+    "Slimer",
+    "Man-Thing"
   ],
   "horror": [
     "Freddy Krueger",
@@ -324,7 +342,8 @@
     "Frankenstein's Monster",
     "Xenomorph",
     "BOB",
-    "Stripe"
+    "Stripe",
+    "Man-Thing"
   ],
   "vampire": [
     "Dracula",
@@ -361,7 +380,8 @@
   "duck": [
     "Donald Duck",
     "Daffy Duck",
-    "Scrooge McDuck"
+    "Scrooge McDuck",
+    "Howard the Duck"
   ],
   "bear": [
     "Winnie-the-Pooh",
@@ -611,12 +631,17 @@
     "Black Knight",
     "Giant-Man",
     "Ant-Man",
-    "Mantis"
+    "Mantis",
+    "Sentry",
+    "Spider-Woman"
   ],
   "guardians of the galaxy": [
     "Groot",
     "Gamora",
-    "Mantis"
+    "Mantis",
+    "Star-Lord",
+    "Rocket Raccoon",
+    "Drax"
   ],
   "fantastic four": [
     "Mr. Fantastic",
@@ -662,7 +687,12 @@
     "Doctor Octopus",
     "Black Cat",
     "Carnage",
-    "Rhino"
+    "Rhino",
+    "Spider-Woman",
+    "Miles Morales",
+    "Spider-Gwen",
+    "Spider-Man 2099",
+    "Kingpin"
   ],
   "bat family": [
     "Batman",
@@ -2512,5 +2542,12 @@
     "Kaos",
     "Flynn",
     "Spyro"
+  ],
+  "young avengers": [
+    "Patriot",
+    "Hulkling",
+    "Wiccan",
+    "Iron Lad",
+    "Kate Bishop"
   ]
 }
