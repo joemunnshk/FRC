@@ -286,7 +286,7 @@ Clear from the picture or the caption:
 - 1935 Mickey Mouse #5: Clarabelle Cow, with her own speech bubble
 - 1951 Cinderella: Lady Tremaine
 - 1965 Pepys Winnie the Pooh: Christopher Robin
-- 1966 Donruss: The Leader #52, Stilt-Man #27, the Scorpion #38, Absorbing Man #66 (probable), Hercules #57 (probable, earlier than his 1975 entry)
+- 1966 Donruss: Stilt-Man #27, Absorbing Man #66 (probable). The Leader #52 and the Scorpion #38 are now on the site. Hercules #57 was checked and rejected: the man is blond with a moustache and no headband
 - 1967 Philadelphia #24: Clea
 - 1967 Leaf Star Trek #2: Sulu
 - 1974 Wonder Bread #23: Daphne Blake, named on the card

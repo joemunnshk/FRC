@@ -5560,10 +5560,38 @@
     "note": ""
   },
   {
+    "id": "aang-2006-upperdeck-apr001",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Aang",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, promo #APR001 ‘Appa’s Wild Ride’ (USA, January 2006, packed in the first pressing of the Book 1 Volume 1 DVD)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "appa-2006-upperdeck-apr001.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
+    ],
+    "note": "Aang hangs from Appa’s reins on the left. The card came with the first pressing of the Volume 1 DVD, which went on sale on 31 January 2006. The card game itself followed in February.",
+    "noteKind": "info",
+    "released": "2006-01-31",
+    "oddball": true,
+    "ordinaryInstead": "aang-2006-upperdeck",
+    "cameo": true,
+    "starringInstead": "aang-2006-upperdeck-ame008"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
     ],
     "noCardReason": "",
     "id": "aang-2006-upperdeck",
@@ -5575,16 +5603,69 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "aang-2006-upperdeck-v2.jpg",
-    "note": "No card numbered below AME005 shows Aang: AME001 and AME002 show Commander Zhao, AME003 and AME004 show Zuko. His own ally card is AME119 and his first chamber card AME176.",
+    "note": "The first card in the set with Aang on it. He is seen from behind. His first card of any kind is the DVD promo APR001, which came out a few days earlier. AME008 is the first in the set to show his face, and his own ally card is AME119.",
     "noteKind": "info",
     "cameo": true,
-    "starringInstead": "aang-2006-upperdeck-ame021"
+    "starringInstead": "aang-2006-upperdeck-ame008"
+  },
+  {
+    "id": "aang-2006-upperdeck-ame008",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Aang",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME008 ‘Fetch!’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aang-2006-upperdeck-ame008.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card in the set that shows Aang’s face. He shares the picture with Flopsie, who is chasing him. On AME005 he is seen only from behind.",
+    "noteKind": "info",
+    "released": "2006-02"
+  },
+  {
+    "id": "katara-2006-upperdeck-apr001",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Katara",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, promo #APR001 ‘Appa’s Wild Ride’ (USA, January 2006, packed in the first pressing of the Book 1 Volume 1 DVD)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "appa-2006-upperdeck-apr001.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Katara is in Appa’s saddle with her arms in the air. The card came with the first pressing of the Volume 1 DVD, which went on sale on 31 January 2006. The card game itself followed in February.",
+    "noteKind": "info",
+    "released": "2006-01-31",
+    "oddball": true,
+    "ordinaryInstead": "katara-2006-upperdeck",
+    "cameo": true,
+    "starringInstead": "katara-2006-upperdeck"
   },
   {
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only",
+      "starring-only"
     ],
     "noCardReason": "",
     "id": "katara-2006-upperdeck",
@@ -5596,7 +5677,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "katara-2006-upperdeck-v2.jpg",
-    "note": "Katara shares the card with Sokka. No lower-numbered card was found showing her; the water-tribe figure on AME025 to AME027 and AME039 is Kinto, the game's own villain, whom AME025's flavour text names. Her ally card is AME121.",
+    "note": "Katara shares the card with Sokka. Her first card of any kind is the DVD promo APR001. The water tribe figure on AME025 to AME027 and AME039 is Kinto, a villain made for the game. Her ally card is AME121.",
     "noteKind": "info"
   },
   {
@@ -5677,10 +5758,38 @@
     "noteKind": "info"
   },
   {
+    "id": "sokka-2006-upperdeck-apr001",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Sokka",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, promo #APR001 ‘Appa’s Wild Ride’ (USA, January 2006, packed in the first pressing of the Book 1 Volume 1 DVD)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "appa-2006-upperdeck-apr001.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
+    ],
+    "note": "Sokka is falling from Appa’s tail at the top of the picture. The card came with the first pressing of the Volume 1 DVD, which went on sale on 31 January 2006. The card game itself followed in February.",
+    "noteKind": "info",
+    "released": "2006-01-31",
+    "oddball": true,
+    "ordinaryInstead": "sokka-2006-upperdeck",
+    "cameo": true,
+    "starringInstead": "sokka-2006-upperdeck-ame043"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
     ],
     "noCardReason": "",
     "id": "sokka-2006-upperdeck",
@@ -5692,15 +5801,60 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "sokka-2006-upperdeck-v2.jpg",
-    "note": "Sokka is at the right edge of the art and is not named. His ally card, Sokka, big brother, is AME167. APR002 Sokka's Mettle is the first card with his name in the title. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Sokka falling from Appa’s tail. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006.",
+    "note": "Sokka is at the right edge of the picture and is not named. His first card of any kind is the DVD promo APR001, which came out a few days earlier. His ally card is AME167.",
     "cameo": true,
-    "starringInstead": "sokka-2006-upperdeck-ame062"
+    "starringInstead": "sokka-2006-upperdeck-ame043"
+  },
+  {
+    "id": "sokka-2006-upperdeck-ame043",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Sokka",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME043 ‘Creeping Crystal’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "katara-2006-upperdeck-v2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Sokka and Katara share the picture equally. The same card is Katara’s first from a pack. His own ally card is AME167.",
+    "noteKind": "info",
+    "released": "2006-02"
+  },
+  {
+    "id": "appa-2006-upperdeck-apr001",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Appa",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, promo #APR001 ‘Appa’s Wild Ride’ (USA, January 2006, packed in the first pressing of the Book 1 Volume 1 DVD)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "appa-2006-upperdeck-apr001.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Appa fills the picture and the card is named after him. The card came with the first pressing of the Volume 1 DVD, which went on sale on 31 January 2006. The card game itself followed in February.",
+    "noteKind": "info",
+    "released": "2006-01-31",
+    "oddball": true,
+    "ordinaryInstead": "appa-2006-upperdeck"
   },
   {
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "noCardReason": "",
     "id": "appa-2006-upperdeck",
@@ -5712,13 +5866,41 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "appa-2006-upperdeck-v2.jpg",
-    "note": "Appa's ally card, Appa, flying bison, is AME120. No lower-numbered card showing him was found; AME008 Fetch! shows Flopsie, which its own flavour text names, not Appa. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Appa. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006."
+    "note": "The first card in the set with Appa on it. His first card of any kind is the DVD promo APR001, ‘Appa’s Wild Ride’, which came out a few days earlier. The white beast on AME008 is Flopsie. Appa’s ally card is AME120."
+  },
+  {
+    "id": "momo-2006-upperdeck-apr001",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Momo",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, promo #APR001 ‘Appa’s Wild Ride’ (USA, January 2006, packed in the first pressing of the Book 1 Volume 1 DVD)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "appa-2006-upperdeck-apr001.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Momo clings to Appa’s saddle next to Katara. The card came with the first pressing of the Volume 1 DVD, which went on sale on 31 January 2006. The card game itself followed in February.",
+    "noteKind": "info",
+    "released": "2006-01-31",
+    "oddball": true,
+    "ordinaryInstead": "momo-2006-upperdeck",
+    "cameo": true,
+    "starringInstead": "momo-2006-upperdeck-ame117"
   },
   {
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
     "noCardReason": "",
     "id": "momo-2006-upperdeck",
@@ -5730,7 +5912,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "momo-2006-upperdeck-v2.jpg",
-    "note": "Momo is only partly in frame, an ear and part of his body behind Aang's head. A partial or small picture counts here when it is plainly him. The next card showing him in full is AME117 Sustenance, and his ally card is AME123. Upper Deck’s promo APR001 “Appa’s Wild Ride” shows Momo clinging to Appa’s saddle. Upper Deck’s press release of 24 January 2006 gave 31 January for the first Book 1 DVD and February for the card game. First pressings of the Book 1 Volume 1 and Volume 2 DVDs each carried an APR promo, and a review of Volume 1 mentions “a couple of limited edition trading cards” in the case, but which card came with which volume has not been confirmed from the packaging. If APR001 came with Volume 1, it was out a few days before Master of Elements and would be his first card. Volume 2 did not follow until 28 March 2006.",
+    "note": "Only an ear and part of Momo’s body show behind Aang. His first card of any kind is the DVD promo APR001, which came out a few days earlier. AME107 is the first in the set to show him in full, and AME117 is the first with him as the subject. His ally card is AME123.",
     "cameo": true,
     "starringInstead": "momo-2006-upperdeck-ame117"
   },
@@ -5752,6 +5934,226 @@
     "image": "suki-2006-upperdeck-v2.jpg",
     "note": "No card in the set names Suki. AME071 to AME074 show Kyoshi Warriors, who all wear the same uniform and face paint. This entry reads the warrior on AME071 as Suki, the warriors’ leader and the one the show introduces, and accepts that it cannot be proved from the card. Her first named card is #10 in the 2021 Topps Avatar set.",
     "noteKind": "info"
+  },
+  {
+    "id": "commander-zhao-2006-upperdeck-ame001",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Commander Zhao",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME001 ‘Blazing Axe Kick’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "commander-zhao-2006-upperdeck-ame001.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card does not name him, but his topknot, sideburns and armour match. His ally card is AME132.",
+    "noteKind": "info",
+    "released": "2006-02"
+  },
+  {
+    "id": "king-bumi-2006-upperdeck-ame006",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "King Bumi",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME006 ‘Doublefoot Dropkick’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "king-bumi-2006-upperdeck-ame006.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His face is turned away, but the caption names him. His ally card is AME122.",
+    "noteKind": "info",
+    "released": "2006-02"
+  },
+  {
+    "id": "flopsie-2006-upperdeck-ame008",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Flopsie",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME008 ‘Fetch!’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aang-2006-upperdeck-ame008.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The caption names Flopsie as King Bumi’s lost pet. Aang is in the picture too. Flopsie’s own ally card is the foil AME168.",
+    "noteKind": "info",
+    "released": "2006-02"
+  },
+  {
+    "id": "monk-gyatso-2006-upperdeck-ame041",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Monk Gyatso",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME041 ‘Bitter Batter’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "monk-gyatso-2006-upperdeck-ame041.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The caption names Gyatso and his pastries. AME032 quotes him earlier in the set but does not show him. His ally card is AME124.",
+    "noteKind": "info",
+    "released": "2006-02"
+  },
+  {
+    "id": "jet-2006-upperdeck-ame070",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Jet",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME070 ‘Knuckle Sandwich’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jet-2006-upperdeck-ame070.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Only half of Jet’s face is in the picture, but the caption names him. He takes a punch from Sokka. His first card as the main figure is AME091.",
+    "noteKind": "info",
+    "released": "2006-02",
+    "cameo": true,
+    "starringInstead": "jet-2006-upperdeck-ame091"
+  },
+  {
+    "id": "jet-2006-upperdeck-ame091",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Jet",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME091 ‘Charisma’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jet-2006-upperdeck-ame091.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Jet introduces himself in the caption. AME078 ‘Snapped Off’ shows a small figure with his hooked swords, but he is the subject here.",
+    "noteKind": "info",
+    "released": "2006-02"
+  },
+  {
+    "id": "cabbage-merchant-2006-upperdeck-ame109",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Cabbage Merchant",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME109 ‘Highway Robbery’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cabbage-merchant-2006-upperdeck-ame109.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is seen from behind. The caption demands his cabbages. His first card as the subject is AME137.",
+    "noteKind": "info",
+    "released": "2006-02",
+    "cameo": true,
+    "starringInstead": "cabbage-merchant-2006-upperdeck-ame137"
+  },
+  {
+    "id": "cabbage-merchant-2006-upperdeck-ame137",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Cabbage Merchant",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME137 ‘Cabbage Merchant, unfortunate bystander’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cabbage-merchant-2006-upperdeck-ame137.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card with his name on it.",
+    "noteKind": "info",
+    "released": "2006-02"
+  },
+  {
+    "id": "avatar-roku-2006-upperdeck-ame116",
+    "franchise": "Avatar: The Last Airbender",
+    "character": "Avatar Roku",
+    "year": 2006,
+    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME116 ‘Roku’s Guidance’ (USA, February 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "avatar-roku-2006-upperdeck-ame116.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Avatar TCG Database",
+      "url": "https://avatartcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card is named after him. No lower number in the set shows him.",
+    "noteKind": "info",
+    "released": "2006-02"
   },
   {
     "mediaRank": null,
@@ -48743,6 +49145,562 @@
     "noteKind": "info"
   },
   {
+    "id": "mary-jane-watson-1979-ediboy",
+    "franchise": "Spider-Man",
+    "character": "Mary Jane Watson",
+    "year": 1979,
+    "setInfo": "Ediboy ‘Il ritorno dell’Uomo Ragno’ sticker, Mary Jane, number unknown (Italy, about 1979)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mary-jane-watson-1979-ediboy.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "FirstEverMarvel",
+      "url": "https://firstevermarvel.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Mary Jane sticker found. The album text names her. The sticker number is not confirmed, and she appears on more than one sticker, so a lower one may exist. Her first card that is not a sticker came in 1988.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "mary-jane-watson-1988-comic-images-heroic-origins-46"
+  },
+  {
+    "id": "mary-jane-watson-1988-comic-images-heroic-origins-46",
+    "franchise": "Spider-Man",
+    "character": "Mary Jane Watson",
+    "year": 1988,
+    "setInfo": "Comic Images Marvel Universe Series IV Heroic Origins #46 ‘Mary Jane Parker’ (USA, 1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mary-jane-watson-1988-comic-images-heroic-origins-46.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Her first card that is not a sticker, as far as we found. It uses her married name.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gwen-stacy-1979-solaris-225",
+    "franchise": "Spider-Man",
+    "character": "Gwen Stacy",
+    "year": 1979,
+    "setInfo": "Solaris ‘I Fantastici Quattro e l’Uomo Ragno’ sticker #225, Gog and Gwen Stacy (Italy, about 1979)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gwen-stacy-1979-solaris-225.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "FirstEverMarvel",
+      "url": "https://firstevermarvel.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Gwen sticker found. She is a small figure in front of the monster Gog, so it counts as a cameo. The number was worked out from numbered stickers on the same page. A sticker that stars her came in 1987.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "gwen-stacy-1992-impel-marvel-universe-197",
+    "cameo": true,
+    "starringInstead": "gwen-stacy-1987-comic-images-magic-moments-40"
+  },
+  {
+    "id": "gwen-stacy-1987-comic-images-magic-moments-40",
+    "franchise": "Spider-Man",
+    "character": "Gwen Stacy",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel’s Magic Moments sticker #40, Spider-Man carrying Gwen Stacy (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gwen-stacy-1987-comic-images-magic-moments-40.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first sticker found with Gwen as a main figure. Her first card that is not a sticker came in 1992.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "gwen-stacy-1992-impel-marvel-universe-197"
+  },
+  {
+    "id": "gwen-stacy-1992-impel-marvel-universe-197",
+    "franchise": "Spider-Man",
+    "character": "Gwen Stacy",
+    "year": 1992,
+    "setInfo": "Impel Marvel Universe Series III #197 ‘Death of Gwen Stacy’, Milestones (USA, 1992, 200 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gwen-stacy-1992-impel-marvel-universe-197.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The first card found that is not a sticker and is about Gwen. One dealer dates the set to March 1992. Comic Images also made a ‘Gwen Stacy’ card, #54, in its 1992 Spider-Man II set, and the order of the two is not confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "aunt-may-1976-corno-136",
+    "franchise": "Spider-Man",
+    "character": "Aunt May",
+    "year": 1976,
+    "setInfo": "Editoriale Corno Albo Raccolta Figurine dei Super Eroi sticker #136 ‘zia May’ (Italy, 1976, 240 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aunt-may-1976-corno-136.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Aunt May found, on an album sticker. Her first card that is not a sticker came in 1990.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "aunt-may-1990-impel-marvel-universe-28"
+  },
+  {
+    "id": "aunt-may-1990-impel-marvel-universe-28",
+    "franchise": "Spider-Man",
+    "character": "Aunt May",
+    "year": 1990,
+    "setInfo": "Impel Marvel Universe Series I #28 ‘Aunt May’ (USA, 1990, 162 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aunt-may-1990-impel-marvel-universe-28.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Her first card that is not a sticker, as far as we found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "j-jonah-jameson-1976-corno-135",
+    "franchise": "Spider-Man",
+    "character": "J. Jonah Jameson",
+    "year": 1976,
+    "setInfo": "Editoriale Corno Albo Raccolta Figurine dei Super Eroi sticker #135 ‘J.J.J.’ (Italy, 1976, 240 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "j-jonah-jameson-1976-corno-135.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Jameson found, on an album sticker. His first card that is not a sticker came in 1978.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "j-jonah-jameson-1978-pacosa-dos-spider-man-4"
+  },
+  {
+    "id": "j-jonah-jameson-1978-pacosa-dos-spider-man-4",
+    "franchise": "Spider-Man",
+    "character": "J. Jonah Jameson",
+    "year": 1978,
+    "setInfo": "Pacosa Dos ‘Spider-Man: El Hombre Araña’ #4, J. Jonah Jameson (Spain, 1978)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "j-jonah-jameson-1978-pacosa-dos-spider-man-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "FirstEverMarvel",
+      "url": "https://firstevermarvel.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first card that is not a sticker. It is a photo from the live-action series. His first comic-art card found is 1989 Comic Images Todd McFarlane #33 ‘Jolly Jonah’. The card number comes from FirstEverMarvel.",
+    "noteKind": "info"
+  },
+  {
+    "id": "harry-osborn-1990-impel-marvel-universe-74",
+    "franchise": "Spider-Man",
+    "character": "Harry Osborn",
+    "year": 1990,
+    "setInfo": "Impel Marvel Universe Series I #74 ‘Green Goblin’ (USA, 1990, 162 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "harry-osborn-1990-impel-marvel-universe-74.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest card found that names Harry as the person shown. The front says Green Goblin, and the back gives the real name as Harry Osborn. The first card found with his own name on the front is 2002 Topps Spider-Man #7 ‘Harry Osborn’, a film photo.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mysterio-1978-dimensao-42",
+    "franchise": "Spider-Man",
+    "character": "Mysterio",
+    "year": 1978,
+    "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #42 ‘O Aranha combate Misterion’ (Brazil, 1978, 252 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mysterio-1978-dimensao-42.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "FirstEverMarvel",
+      "url": "https://firstevermarvel.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Mysterio found. The picture is split over stickers #42 and #43, and this is the upper half. It is six years older than the 1984 Leaf Secret Wars sticker with the same art. His first card that is not a sticker came in 1987.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "mysterio-1987-comic-images-colossal-conflicts-57"
+  },
+  {
+    "id": "mysterio-1987-comic-images-colossal-conflicts-57",
+    "franchise": "Spider-Man",
+    "character": "Mysterio",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe Series II Colossal Conflicts #57 ‘Mysterio’ (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mysterio-1987-comic-images-colossal-conflicts-57.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first card that is not a sticker, as far as we found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "scorpion-1966-donruss-38",
+    "franchise": "Spider-Man",
+    "character": "Scorpion",
+    "year": 1966,
+    "setInfo": "Donruss Marvel Super Heroes #38 ‘What’ ya mean 50¢ extra for gift wrapping!’ (USA, 1966, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scorpion-1966-donruss-38.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Scorpion found. He is not named on the front, but he is one of the two main figures. His first solo picture found is sticker #245 ‘Escorpião’ in the 1978 Dimensão album from Brazil.",
+    "noteKind": "info"
+  },
+  {
+    "id": "shocker-1992-comic-images-30th-anniversary-48",
+    "franchise": "Spider-Man",
+    "character": "Shocker",
+    "year": 1992,
+    "setInfo": "Comic Images Spider-Man II: 30th Anniversary #48 ‘The Shocker’ (USA, 1992, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shocker-1992-comic-images-30th-anniversary-48.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Shocker found. He did not turn up in the older sets and albums we could check. Not every page of every foreign album was visible.",
+    "noteKind": "info"
+  },
+  {
+    "id": "prowler-1979-solaris-204",
+    "franchise": "Spider-Man",
+    "character": "Prowler",
+    "year": 1979,
+    "setInfo": "Solaris ‘I Fantastici Quattro e l’Uomo Ragno’ sticker #204, Prowler and Spider-Man (Italy, about 1979)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "prowler-1979-solaris-204.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "FirstEverMarvel",
+      "url": "https://firstevermarvel.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Prowler found. He has a run of stickers, and this is the lowest number. It was worked out from numbered stickers on the same page. His first card that is not a sticker came in 1989.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "prowler-1989-comic-images-mcfarlane-13"
+  },
+  {
+    "id": "prowler-1989-comic-images-mcfarlane-13",
+    "franchise": "Spider-Man",
+    "character": "Prowler",
+    "year": 1989,
+    "setInfo": "Comic Images Todd McFarlane #13 ‘The Prowler’ (USA, 1989, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "prowler-1989-comic-images-mcfarlane-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first card that is not a sticker, as far as we found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "morbius-1975-topps-comic-book-heroes",
+    "franchise": "Spider-Man",
+    "character": "Morbius",
+    "year": 1975,
+    "setInfo": "Topps Comic Book Heroes sticker ‘Which Way to the Blood Bank?’, Morbius, unnumbered (USA, 1975)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "morbius-1975-topps-comic-book-heroes.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Morbius found, on a sticker. His first card that is not a sticker is a 1977 Top Trumps game card.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "morbius-1977-top-trumps"
+  },
+  {
+    "id": "morbius-1977-top-trumps",
+    "franchise": "Spider-Man",
+    "character": "Morbius",
+    "year": 1977,
+    "setInfo": "Dubreq Top Trumps Marvel Super Heroes ‘Morbius’, unnumbered (UK, 1977)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "morbius-1977-top-trumps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first card that is not a sticker. It comes from a boxed card game, so a standard card from 1992 follows.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "morbius-1992-impel-marvel-universe-21"
+  },
+  {
+    "id": "morbius-1992-impel-marvel-universe-21",
+    "franchise": "Spider-Man",
+    "character": "Morbius",
+    "year": 1992,
+    "setInfo": "Impel Marvel Universe Series III #21 ‘Morbius’ (USA, 1992, 200 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "morbius-1992-impel-marvel-universe-21.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard pack card, as best we can tell. One dealer dates the set to March 1992. Comic Images Spider-Man: The McFarlane Era #76 ‘Morbius’ is also from 1992, and its month is not confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "madame-web-2004-vs-system-msm-003",
+    "franchise": "Spider-Man",
+    "character": "Madame Web",
+    "year": 2004,
+    "setInfo": "Upper Deck Vs. System Web of Spider-Man MSM-003 ‘Madame Web: Cassandra Webb’ (USA, 2004, 165 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "madame-web-2004-vs-system-msm-003.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Madame Web found. It is a trading card game card sold in random packs. SpiderFan says the #3 card was also in a starter deck released in June 2004, before the packs in September.",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-spot-1997-fleer-skybox-spider-man-32",
+    "franchise": "Spider-Man",
+    "character": "The Spot",
+    "year": 1997,
+    "setInfo": "Fleer/SkyBox Spider-Man #32 ‘Spot’ (USA, 1997, 50 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-spot-1997-fleer-skybox-spider-man-32.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest card of the Spot found. We could not see every sticker in the mid-1990s Panini albums.",
+    "noteKind": "info"
+  },
+  {
+    "id": "spider-ham-1991-comic-images-1st-covers-16",
+    "franchise": "Spider-Man",
+    "character": "Spider-Ham",
+    "year": 1991,
+    "setInfo": "Comic Images Marvel 1st Covers Series II #16 ‘Marvel Tails’ (USA, 1991, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "spider-ham-1991-comic-images-1st-covers-16.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Spider-Ham card found. It shows the cover of his first comic. He shares it with Hulk-Bunny and Captain Americat, but his name is the title.",
+    "noteKind": "info"
+  },
+  {
+    "id": "spider-punk-2016-heroclix-062",
+    "franchise": "Spider-Man",
+    "character": "Spider-Punk",
+    "year": 2016,
+    "setInfo": "WizKids Marvel HeroClix: Superior Foes of Spider-Man #062 ‘Spider-Punk’ character card (USA, August 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "spider-punk-2016-heroclix-062.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Spider-Punk card found. It came with a game figure, so a standard pack card from 2022 follows.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "spider-punk-2022-metal-universe-86"
+  },
+  {
+    "id": "spider-punk-2022-metal-universe-86",
+    "franchise": "Spider-Man",
+    "character": "Spider-Punk",
+    "year": 2022,
+    "setInfo": "Upper Deck SkyBox Marvel Metal Universe Spider-Man #86 ‘Spider-Punk’ (USA, 24 August 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "spider-punk-2022-metal-universe-86.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The earliest standard pack card of Spider-Punk found.",
+    "noteKind": "info",
+    "released": "2022-08-24"
+  },
+  {
+    "id": "spider-man-noir-2012-marvel-beginnings-b-86",
+    "franchise": "Spider-Man",
+    "character": "Spider-Man Noir",
+    "year": 2012,
+    "setInfo": "Upper Deck Marvel Beginnings Series 2 Breakthrough Issues B-86 ‘Spider-Man Noir #1’ (USA, 5 June 2012)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "spider-man-noir-2012-marvel-beginnings-b-86.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Spider-Man Noir card found. It is an insert card, and every pack had a Breakthrough Issues card. Series 3, later in 2012, gave him base card #391. An earlier HeroClix card is possible but was not found.",
+    "noteKind": "info",
+    "released": "2012-06-05"
+  },
+  {
+    "id": "peni-parker-2020-heroclix-mp20-004",
+    "franchise": "Spider-Man",
+    "character": "Peni Parker",
+    "year": 2020,
+    "setInfo": "WizKids Marvel HeroClix convention exclusive MP20-004 ‘SP//dr’ character card (USA, 2020)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest card found for Peni, under the name of her robot suit. It came with a game figure, so a standard pack card from 2022 follows. We have only seen the box, not the card. One seller dates it to 2021.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "peni-parker-2022-metal-universe-63"
+  },
+  {
+    "id": "peni-parker-2022-metal-universe-63",
+    "franchise": "Spider-Man",
+    "character": "Peni Parker",
+    "year": 2022,
+    "setInfo": "Upper Deck SkyBox Marvel Metal Universe Spider-Man #63 ‘SP//dr’ (USA, 24 August 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "peni-parker-2022-metal-universe-63.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The earliest standard pack card found. It shows her SP//dr suit, not her face. The insert SS15 in the same set carries the name Peni Parker. The first base card found with her own name is Upper Deck Spider-Man: Into the Spider-Verse #53 ‘My Name is Peni Parker’, from November 2022.",
+    "noteKind": "info",
+    "released": "2022-08-24"
+  },
+  {
+    "id": "tombstone-1991-impel-marvel-universe-67",
+    "franchise": "Spider-Man",
+    "character": "Tombstone",
+    "year": 1991,
+    "setInfo": "Impel Marvel Universe Series II #67 ‘Tombstone’ (USA, 1991, 162 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tombstone-1991-impel-marvel-universe-67.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest Tombstone card found. He does not appear in the 1990 Impel checklist.",
+    "noteKind": "info"
+  },
+  {
     "id": "angel-1975-cropan-18",
     "franchise": "X-Men",
     "character": "Angel",
@@ -48854,6 +49812,614 @@
       "cards-only"
     ],
     "note": "",
+    "noteKind": "info"
+  },
+  {
+    "id": "rogue-1984-leaf-secret-wars-79",
+    "franchise": "X-Men",
+    "character": "Rogue",
+    "year": 1984,
+    "setInfo": "Leaf Marvel Super Heroes Secret Wars sticker #79 ‘Rogue’ (USA, 1984)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rogue-1984-leaf-secret-wars-79.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her earliest card found is a Leaf sticker from 1984. Her first non-sticker card is Marvel Universe I #13.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "rogue-1987-marvel-universe-i-13"
+  },
+  {
+    "id": "rogue-1987-marvel-universe-i-13",
+    "franchise": "X-Men",
+    "character": "Rogue",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe I #13 ‘Rogue’ (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rogue-1987-marvel-universe-i-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Her first non-sticker card found. It is from the first Comic Images Marvel card set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kitty-pryde-1984-leaf-secret-wars-77",
+    "franchise": "X-Men",
+    "character": "Kitty Pryde",
+    "year": 1984,
+    "setInfo": "Leaf Marvel Super Heroes Secret Wars sticker #77 ‘Ariel’ (USA, 1984)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kitty-pryde-1984-leaf-secret-wars-77.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her earliest card found is a Leaf sticker under her codename Ariel. Her first non-sticker card is Marvel Universe I #18.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "kitty-pryde-1987-marvel-universe-i-18"
+  },
+  {
+    "id": "kitty-pryde-1987-marvel-universe-i-18",
+    "franchise": "X-Men",
+    "character": "Kitty Pryde",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe I #18 ‘Shadowcat’ (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kitty-pryde-1987-marvel-universe-i-18.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Her first non-sticker card found. It uses her later codename, Shadowcat.",
+    "noteKind": "info"
+  },
+  {
+    "id": "nightcrawler-1980-terrabusi-70",
+    "franchise": "X-Men",
+    "character": "Nightcrawler",
+    "year": 1980,
+    "setInfo": "Cromolandia/Terrabusi Colección Superhéroes #70 ‘Nightcrawler’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nightcrawler-1980-terrabusi-70.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His lowest-numbered card in the 1980 Argentine set. He is also on piece #22, but that is a round disc and does not count.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mystique-1987-colossal-conflicts-24",
+    "franchise": "X-Men",
+    "character": "Mystique",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe II Colossal Conflicts #24 ‘Freedom Force’ (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mystique-1987-colossal-conflicts-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. Mystique is one of eight heads, at top left. The first card with Mystique as the subject is X-Force #20.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "mystique-1991-x-force-20"
+  },
+  {
+    "id": "mystique-1991-x-force-20",
+    "franchise": "X-Men",
+    "character": "Mystique",
+    "year": 1991,
+    "setInfo": "Comic Images X-Force #20 ‘Mystique’ (USA, 1991, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mystique-1991-x-force-20.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card found with Mystique as the subject. It came out four years after the team card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "pyro-1987-colossal-conflicts-24",
+    "franchise": "X-Men",
+    "character": "Pyro",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe II Colossal Conflicts #24 ‘Freedom Force’ (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pyro-1987-colossal-conflicts-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. Pyro is one of eight heads, in the centre with red goggles. The first card with Pyro as the subject is from 1993.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "pyro-1993-x-men-series-2-71"
+  },
+  {
+    "id": "pyro-1993-x-men-series-2-71",
+    "franchise": "X-Men",
+    "character": "Pyro",
+    "year": 1993,
+    "setInfo": "SkyBox X-Men Series 2 #71 ‘Pyro’ (USA, 1993)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pyro-1993-x-men-series-2-71.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first solo card found. The 1991 Comic Images X-Force #6 also shows Pyro, but as one of three in a Freedom Force group.",
+    "noteKind": "info"
+  },
+  {
+    "id": "juggernaut-1987-history-of-the-x-men-50",
+    "franchise": "X-Men",
+    "character": "Juggernaut",
+    "year": 1987,
+    "setInfo": "Comic Images History of the X-Men sticker #50 (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "juggernaut-1987-history-of-the-x-men-50.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. Seller photos and titles name History of the X-Men as Sticker II and Colossal Conflicts as the second card series. His first non-sticker card is Colossal Conflicts #34.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "juggernaut-1987-colossal-conflicts-34"
+  },
+  {
+    "id": "juggernaut-1987-colossal-conflicts-34",
+    "franchise": "X-Men",
+    "character": "Juggernaut",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe II Colossal Conflicts #34 ‘Juggernaut’ (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "juggernaut-1987-colossal-conflicts-34.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first non-sticker card found. It is titled for him, though he shares the scene with several X-Men.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sabretooth-1987-history-of-the-x-men-54",
+    "franchise": "X-Men",
+    "character": "Sabretooth",
+    "year": 1987,
+    "setInfo": "Comic Images History of the X-Men sticker #54 (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sabretooth-1987-history-of-the-x-men-54.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. Seller photos and titles name History of the X-Men as Sticker II and Colossal Conflicts as the second card series. His first non-sticker card is a team picture.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "sabretooth-1987-colossal-conflicts-48"
+  },
+  {
+    "id": "sabretooth-1987-colossal-conflicts-48",
+    "franchise": "X-Men",
+    "character": "Sabretooth",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe II Colossal Conflicts #48 ‘Marauders’ (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sabretooth-1987-colossal-conflicts-48.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first non-sticker card found. He is at the front, but the card is for the Marauders team. His first titled card is Impel #57.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "sabretooth-1990-marvel-universe-57"
+  },
+  {
+    "id": "sabretooth-1990-marvel-universe-57",
+    "franchise": "X-Men",
+    "character": "Sabretooth",
+    "year": 1990,
+    "setInfo": "Impel Marvel Universe Series I #57 ‘Sabretooth’ (USA, 1990)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sabretooth-1990-marvel-universe-57.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card found that is titled for him. He also shares a close-up with Wolverine on 1988 Comic Images Wolverine #15.",
+    "noteKind": "info"
+  },
+  {
+    "id": "psylocke-1987-history-of-the-x-men-58",
+    "franchise": "X-Men",
+    "character": "Psylocke",
+    "year": 1987,
+    "setInfo": "Comic Images History of the X-Men sticker #58 (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "psylocke-1987-history-of-the-x-men-58.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. Seller photos and titles name History of the X-Men as Sticker II and Colossal Conflicts as the second card series. Her first non-sticker card is Heroic Origins #61.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "psylocke-1988-heroic-origins-61"
+  },
+  {
+    "id": "psylocke-1988-heroic-origins-61",
+    "franchise": "X-Men",
+    "character": "Psylocke",
+    "year": 1988,
+    "setInfo": "Comic Images Marvel Universe IV Heroic Origins #61 ‘Psylocke’ (USA, 1988, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "psylocke-1988-heroic-origins-61.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Her first non-sticker card found. The number was read from the card back in a full-set photo.",
+    "noteKind": "info"
+  },
+  {
+    "id": "toad-1987-history-of-the-x-men-43",
+    "franchise": "X-Men",
+    "character": "Toad",
+    "year": 1987,
+    "setInfo": "Comic Images History of the X-Men sticker #43 (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "toad-1987-history-of-the-x-men-43.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. He is one face in a group behind Magneto. The first card with Toad as the subject is from 1992.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "toad-1987-colossal-conflicts-10",
+    "cameo": true,
+    "starringInstead": "toad-1992-x-men-65"
+  },
+  {
+    "id": "toad-1987-colossal-conflicts-10",
+    "franchise": "X-Men",
+    "character": "Toad",
+    "year": 1987,
+    "setInfo": "Comic Images Marvel Universe II Colossal Conflicts #10 ‘Brotherhood of Evil Mutants’ (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "toad-1987-colossal-conflicts-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first non-sticker card found. He is again one of a group. His first solo card is X-Men #65.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "toad-1992-x-men-65"
+  },
+  {
+    "id": "toad-1992-x-men-65",
+    "franchise": "X-Men",
+    "character": "Toad",
+    "year": 1992,
+    "setInfo": "Impel X-Men Series 1 #65 ‘Toad’ (USA, 1992)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "toad-1992-x-men-65.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first solo card found for Toad.",
+    "noteKind": "info"
+  },
+  {
+    "id": "apocalypse-1987-mutant-hall-of-fame-71",
+    "franchise": "X-Men",
+    "character": "Apocalypse",
+    "year": 1987,
+    "setInfo": "Comic Images The Mutant Hall of Fame sticker #71 ‘Apocalypse’s Horsemen’ (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "apocalypse-1987-mutant-hall-of-fame-71.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. Apocalypse is the large blue figure in front. His first non-sticker card is Impel #80.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "apocalypse-1990-marvel-universe-80"
+  },
+  {
+    "id": "apocalypse-1990-marvel-universe-80",
+    "franchise": "X-Men",
+    "character": "Apocalypse",
+    "year": 1990,
+    "setInfo": "Impel Marvel Universe Series I #80 ‘Apocalypse’ (USA, 1990)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "apocalypse-1990-marvel-universe-80.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first non-sticker card found. He is the only figure on it.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lady-deathstrike-1988-wolverine-38",
+    "franchise": "X-Men",
+    "character": "Lady Deathstrike",
+    "year": 1988,
+    "setInfo": "Comic Images Marvel Universe III Wolverine #38 ‘Nightmare’ (USA, 1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lady-deathstrike-1988-wolverine-38.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. She fights Wolverine with her back to the viewer, and a seller’s list names her. Her first titled card is from 1992.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "lady-deathstrike-1992-x-men-70"
+  },
+  {
+    "id": "lady-deathstrike-1992-x-men-70",
+    "franchise": "X-Men",
+    "character": "Lady Deathstrike",
+    "year": 1992,
+    "setInfo": "Impel X-Men Series 1 #70 ‘Lady Deathstrike’ (USA, 1992)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lady-deathstrike-1992-x-men-70.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card found that is titled for her.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jubilee-1990-jim-lee-38",
+    "franchise": "X-Men",
+    "character": "Jubilee",
+    "year": 1990,
+    "setInfo": "Comic Images Marvel Jim Lee #38 ‘Harriers’ (USA, 1990)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jubilee-1990-jim-lee-38.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of two 1990 cards found. The other is the Impel ‘X-Men’ team card #139, and which came first is not confirmed. Her first solo card is from 1991.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "jubilee-1991-marvel-universe-ii-38"
+  },
+  {
+    "id": "jubilee-1991-marvel-universe-ii-38",
+    "franchise": "X-Men",
+    "character": "Jubilee",
+    "year": 1991,
+    "setInfo": "Impel Marvel Universe Series II #38 ‘Jubilee’ (USA, 1991, 162 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jubilee-1991-marvel-universe-ii-38.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "A 1991 solo card. Comic Images X-Force #48 ‘Jubilee’ is from the same year, and the order is not confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bishop-1992-x-men-38",
+    "franchise": "X-Men",
+    "character": "Bishop",
+    "year": 1992,
+    "setInfo": "Impel X-Men Series 1 #38 ‘Bishop’ (USA, 1992)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bishop-1992-x-men-38.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. He has other 1992 cards, and the exact months are not confirmed.",
+    "noteKind": "info"
+  },
+  {
+    "id": "domino-1991-x-force-55",
+    "franchise": "X-Men",
+    "character": "Domino",
+    "year": 1991,
+    "setInfo": "Comic Images X-Force #55 ‘Changes’ (USA, 1991, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "domino-1991-x-force-55.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number with Domino in the set. She sits at bottom right in a group scene. Card #61 is the first with Domino as the main figure.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "domino-1991-x-force-61"
+  },
+  {
+    "id": "domino-1991-x-force-61",
+    "franchise": "X-Men",
+    "character": "Domino",
+    "year": 1991,
+    "setInfo": "Comic Images X-Force #61 ‘Stopped’ (USA, 1991, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "domino-1991-x-force-61.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card in the set with Domino as the main figure. Card #62 is the one titled ‘Domino’.",
+    "noteKind": "info"
+  },
+  {
+    "id": "x-23-2006-vs-system-mxm-190",
+    "franchise": "X-Men",
+    "character": "X-23",
+    "year": 2006,
+    "setInfo": "Upper Deck Vs. System The X-Men MXM-190 ‘X-23, Laura Kinney’ (USA, 2006, booster card)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "x-23-2006-vs-system-mxm-190.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. It was sold in random booster packs, so it is a standard card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "negasonic-teenage-warhead-2016-dice-masters-30",
+    "franchise": "X-Men",
+    "character": "Negasonic Teenage Warhead",
+    "year": 2016,
+    "setInfo": "WizKids Marvel Dice Masters: Deadpool #30 ‘Foresight’ (USA, 2016, 124 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "negasonic-teenage-warhead-2016-dice-masters-30.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. It is a dice game card, so it counts as an oddball. The first standard card found is a 2019 Upper Deck insert.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "negasonic-teenage-warhead-2019-upper-deck-deadpool-mtp8"
+  },
+  {
+    "id": "negasonic-teenage-warhead-2019-upper-deck-deadpool-mtp8",
+    "franchise": "X-Men",
+    "character": "Negasonic Teenage Warhead",
+    "year": 2019,
+    "setInfo": "Upper Deck Deadpool ‘Meet the Pools!’ #MTP8 (USA, 2019, insert)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found. It is an insert, not part of the base set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cassandra-nova-2007-vs-system-mtu-208",
+    "franchise": "X-Men",
+    "character": "Cassandra Nova",
+    "year": 2007,
+    "setInfo": "Upper Deck Vs. System Marvel Team-Up MTU-208 ‘Cassandra Nova, Genocidal Tendencies’ (USA, 2007, booster card)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cassandra-nova-2007-vs-system-mtu-208.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earliest card found. It was sold in random booster packs, so it is a standard card.",
     "noteKind": "info"
   },
   {
@@ -51099,44 +52665,6 @@
       "starring-only"
     ],
     "note": "Stormtroopers on dewbacks searching Tatooine. The first card with stormtroopers in its title.",
-    "noteKind": "info"
-  },
-  {
-    "id": "aang-2006-upperdeck-ame021",
-    "franchise": "Avatar: The Last Airbender",
-    "character": "Aang",
-    "year": 2006,
-    "released": "2006-02",
-    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME021 ‘Blast Cushion’ (USA, February 2006)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "aang-2006-upperdeck-ame021.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "starring-only"
-    ],
-    "note": "Aang alone, airbending. AME007 ‘Eye of Ozai’ may show him at the centre of a fire-temple scene, which would make it earlier.",
-    "noteKind": "info"
-  },
-  {
-    "id": "sokka-2006-upperdeck-ame062",
-    "franchise": "Avatar: The Last Airbender",
-    "character": "Sokka",
-    "year": 2006,
-    "released": "2006-02",
-    "setInfo": "Upper Deck Avatar: The Last Airbender TCG, Master of Elements #AME062 ‘Boomerang Toss’ (USA, February 2006)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "sokka-2006-upperdeck-ame062.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "starring-only"
-    ],
-    "note": "Sokka throwing his boomerang. His ally card is AME167.",
     "noteKind": "info"
   },
   {
@@ -54662,5 +56190,867 @@
     "rookies"
   ],
   "note": "A character card from the Marvel Missions card game. Upper Deck Guardians of the Galaxy Vol. 2, released 24 May 2017, shows him on #57 and later cards."
+},
+{
+  "id": "blade-1976-topps-sticker",
+  "franchise": "Marvel",
+  "character": "Blade",
+  "year": 1976,
+  "setInfo": "Topps Marvel Super Heroes sticker ‘Blade’, unnumbered (USA, 1976)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "blade-1976-topps-sticker.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Nothing earlier was found. It is a sticker. His first non-sticker card is a 1992 team picture.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "blade-1992-marvel-universe-iii-177"
+},
+{
+  "id": "blade-1992-marvel-universe-iii-177",
+  "franchise": "Marvel",
+  "character": "Blade",
+  "year": 1992,
+  "setInfo": "Impel Marvel Universe Series III #177 ‘Nightstalkers’ (USA, 1992, 200 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "blade-1992-marvel-universe-iii-177.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "His first non-sticker card found. He is one of three Nightstalkers. His first solo card is from 1993.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "blade-1993-marvel-masterpieces-36"
+},
+{
+  "id": "blade-1993-marvel-masterpieces-36",
+  "franchise": "Marvel",
+  "character": "Blade",
+  "year": 1993,
+  "setInfo": "SkyBox Marvel Masterpieces #36 ‘Blade’ (USA, 1993)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "blade-1993-marvel-masterpieces-36.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first solo, non-sticker card found.",
+  "noteKind": "info"
+},
+{
+  "id": "carol-danvers-1977-fx-schmid-7b",
+  "franchise": "Marvel",
+  "character": "Carol Danvers",
+  "year": 1977,
+  "setInfo": "FX Schmid Monster und Superhelden Trumpf-Quartett No. 62522, 7B ‘Miss Marvel’ (West Germany, 32 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "carol-danvers-1977-fx-schmid-7b.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "South African Comic Books",
+    "url": "http://southafricancomicbooks.blogspot.com/2013/09/monsters-and-superheroes-quartette-top.html"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is Miss Marvel here. The German card itself has not been seen. The picture is the same numbered card from the English-language South African deck. Her first standard card is Terrabusi #85, from 1980.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "carol-danvers-1980-terrabusi-85"
+},
+{
+  "id": "carol-danvers-1980-terrabusi-85",
+  "franchise": "Marvel",
+  "character": "Carol Danvers",
+  "year": 1980,
+  "setInfo": "Terrabusi Colección Superhéroes #85 ‘Miss Marvel’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "carol-danvers-1980-terrabusi-85.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/terrabusi-spain-1980"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Her first standard card. She is also round disc #37 in the same set, but discs are not counted.",
+  "noteKind": "info"
+},
+{
+  "id": "the-wasp-1977-top-trumps",
+  "franchise": "Marvel",
+  "character": "The Wasp",
+  "year": 1977,
+  "setInfo": "Dubreq Top Trumps Marvel Super Heroes ‘The Wasp’, unnumbered (UK, 1977)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-wasp-1977-top-trumps.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "This is Janet van Dyne. The cards carry no numbers. A Brazilian sticker, Dimensão #10, came next. Her first standard card is Terrabusi #84, from 1980.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "the-wasp-1980-terrabusi-84"
+},
+{
+  "id": "the-wasp-1980-terrabusi-84",
+  "franchise": "Marvel",
+  "character": "The Wasp",
+  "year": 1980,
+  "setInfo": "Terrabusi Colección Superhéroes #84 ‘Avispa’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-wasp-1980-terrabusi-84.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/terrabusi-spain-1980"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Her first standard card. ‘Avispa’ is Spanish for wasp.",
+  "noteKind": "info"
+},
+{
+  "id": "ultron-1984-leaf-99",
+  "franchise": "Marvel",
+  "character": "Ultron",
+  "year": 1984,
+  "setInfo": "Leaf Marvel Super Heroes Secret Wars sticker #99 ‘Ultron (top left)’ (USA, 1984)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ultron-1984-leaf-99.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Stickers #99 to #102 make one picture of Ultron. #99 is the lowest number, and it shows only his hand and weapon. His face is on another piece. His first card that is not a sticker is Colossal Conflicts #81.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "ultron-1987-colossal-81"
+},
+{
+  "id": "ultron-1987-colossal-81",
+  "franchise": "Marvel",
+  "character": "Ultron",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #81 ‘Ultron’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ultron-1987-colossal-81.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "His first card that is not a sticker.",
+  "noteKind": "info"
+},
+{
+  "id": "valkyrie-1975-topps",
+  "franchise": "Marvel",
+  "character": "Valkyrie",
+  "year": 1975,
+  "setInfo": "Topps Comic Book Heroes sticker ‘The Valkyrie, Support Women’s Lib!’, unnumbered (USA, 1975)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "valkyrie-1975-topps.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her first card of any kind. Her first that is not a sticker is the 1977 German quartet card 6B, a game card. Her first standard card is Terrabusi #58.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "valkyrie-1977-fx-schmid-6b"
+},
+{
+  "id": "valkyrie-1977-fx-schmid-6b",
+  "franchise": "Marvel",
+  "character": "Valkyrie",
+  "year": 1977,
+  "setInfo": "FX Schmid Monster und Superhelden Trumpf-Quartett No. 62522, 6B (West Germany, 32 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "valkyrie-1977-fx-schmid-6b.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "South African Comic Books",
+    "url": "http://southafricancomicbooks.blogspot.com/2013/09/monsters-and-superheroes-quartette-top.html"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "The German card itself has not been seen. The picture is the same numbered card from the English-language South African deck. Shown when stickers are hidden.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "valkyrie-1980-terrabusi-58"
+},
+{
+  "id": "valkyrie-1980-terrabusi-58",
+  "franchise": "Marvel",
+  "character": "Valkyrie",
+  "year": 1980,
+  "setInfo": "Terrabusi Colección Superhéroes #58 ‘Walkyria’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "valkyrie-1980-terrabusi-58.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/terrabusi-spain-1980"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Her first standard card.",
+  "noteKind": "info"
+},
+{
+  "id": "hela-1978-dimensao-23",
+  "franchise": "Marvel",
+  "character": "Hela",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #23 ‘Hela Deusa da Morte’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hela-1978-dimensao-23.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The lowest of her numbers in the set. She is also on #171. Her first card that is not a sticker is Colossal Conflicts #28. The 1978 date is the printed Marvel copyright. The 1980 Venezuelan Reyauca album uses the same art and numbers.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "hela-1987-colossal-28"
+},
+{
+  "id": "hela-1987-colossal-28",
+  "franchise": "Marvel",
+  "character": "Hela",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #28 ‘Hela’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hela-1987-colossal-28.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Her first card that is not a sticker.",
+  "noteKind": "info"
+},
+{
+  "id": "lady-sif-1978-dimensao-76",
+  "franchise": "Marvel",
+  "character": "Lady Sif",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #76 ‘Sif’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lady-sif-1978-dimensao-76.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is also on #77 and #78. Her first card found that is not a sticker is from OverPower in 1997. The 1978 date is the printed Marvel copyright. The 1980 Venezuelan Reyauca album uses the same art and numbers.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "lady-sif-1997-overpower-classic-double-shot"
+},
+{
+  "id": "lady-sif-1997-overpower-classic-double-shot",
+  "franchise": "Marvel",
+  "character": "Lady Sif",
+  "year": 1997,
+  "setInfo": "Fleer Marvel OverPower Classic tactic card ‘Double Shot’, Thor and Lady Sif (USA, 1997, 215 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "She shares the picture equally with Thor. The set was sold in booster packs. No earlier card that is not a sticker was found, but not every 1990s checklist was seen. Her first solo card found is Rittenhouse Women of Marvel #61, from 2008.",
+  "noteKind": "info"
+},
+{
+  "id": "the-collector-1978-dimensao-151",
+  "franchise": "Marvel",
+  "character": "The Collector",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #151 ‘O Colecionador’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-collector-1978-dimensao-151.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is also on #239. His first card that is not a sticker is Colossal Conflicts #13. The 1978 date is the printed Marvel copyright. The 1980 Venezuelan Reyauca album uses the same art and numbers.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "the-collector-1987-colossal-13"
+},
+{
+  "id": "the-collector-1987-colossal-13",
+  "franchise": "Marvel",
+  "character": "The Collector",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #13 ‘Collector’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-collector-1987-colossal-13.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "His first card that is not a sticker.",
+  "noteKind": "info"
+},
+{
+  "id": "ikaris-1978-dimensao-55",
+  "franchise": "Marvel",
+  "character": "Ikaris",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #55 ‘Hulk contra Ikaris’, two-sticker picture #55 and #56 (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ikaris-1978-dimensao-55.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He and the Hulk share the picture, and he is named in the caption. #55 is the upper half. His first solo sticker is #134. His first card found that is not a sticker is from 2019. The 1978 date is the printed Marvel copyright. The 1980 Venezuelan Reyauca album uses the same art and numbers.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "ikaris-2019-flair-36"
+},
+{
+  "id": "ikaris-2019-flair-36",
+  "franchise": "Marvel",
+  "character": "Ikaris",
+  "year": 2019,
+  "setInfo": "Upper Deck Marvel Flair #36 ‘Ikaris’ (USA, 2019)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ikaris-2019-flair-36.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "The first card found that is not a sticker. The gap is long, so an earlier one may exist. His 1984 Leaf Secret Wars piece #146 is a sticker.",
+  "noteKind": "info"
+},
+{
+  "id": "baron-zemo-1987-colossal-7",
+  "franchise": "Marvel",
+  "character": "Baron Zemo",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #7 ‘Baron Zemo’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "baron-zemo-1987-colossal-7.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "No earlier card was found in the 1966 to 1986 sets checked. The set’s month of release is not known.",
+  "noteKind": "info"
+},
+{
+  "id": "leader-1966-donruss-52",
+  "franchise": "Marvel",
+  "character": "The Leader",
+  "year": 1966,
+  "setInfo": "Donruss Marvel Super Heroes #52 ‘From now on take your coffee breaks with the rest of the guests.’ (USA, 1966, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "leader-1966-donruss-52.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is the man speaking, between two of his Humanoids, with the Hulk lying at his feet. The card does not name him. His first card with his name on it is Colossal Conflicts #40, from 1987.",
+  "noteKind": "info"
+},
+{
+  "id": "taskmaster-1987-colossal-78",
+  "franchise": "Marvel",
+  "character": "Taskmaster",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #78 ‘Taskmaster’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "taskmaster-1987-colossal-78.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "No earlier card was found in the 1966 to 1986 sets checked. The set’s month of release is not known.",
+  "noteKind": "info"
+},
+{
+  "id": "modok-1987-colossal-51",
+  "franchise": "Marvel",
+  "character": "M.O.D.O.K.",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #51 ‘Modok’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "modok-1987-colossal-51.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "No earlier card was found in the 1966 to 1986 sets checked. The set’s month of release is not known.",
+  "noteKind": "info"
+},
+{
+  "id": "klaw-1978-solaris-75",
+  "franchise": "Marvel",
+  "character": "Klaw",
+  "year": 1978,
+  "setInfo": "Solaris I Fantastici Quattro e l’Uomo Ragno sticker #75 (Italy, 1978)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "klaw-1978-solaris-75.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/solaris-1979"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Klaw attacks the Invisible Woman, under an album heading that names him. The number is worked out from a loose #78 in the same sequence, as no loose #75 has been seen. The stickers print © 1978 and the album © 1978/79. His first card that is not a sticker is Colossal Conflicts #37.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "klaw-1987-colossal-37"
+},
+{
+  "id": "klaw-1987-colossal-37",
+  "franchise": "Marvel",
+  "character": "Klaw",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #37 ‘Klaw’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "klaw-1987-colossal-37.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "His first card that is not a sticker.",
+  "noteKind": "info"
+},
+{
+  "id": "abomination-1977-top-trumps",
+  "franchise": "Marvel",
+  "character": "Abomination",
+  "year": 1977,
+  "setInfo": "Dubreq Top Trumps Marvel Super Heroes ‘The Abomination’, unnumbered (UK, 1977)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "abomination-1977-top-trumps.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/top-trumps-1977"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The cards carry no numbers. His first standard card is Colossal Conflicts #1, from 1987. The pink monster on 1966 Donruss #51 is not him, as he first appeared in comics later.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "abomination-1987-colossal-1"
+},
+{
+  "id": "abomination-1987-colossal-1",
+  "franchise": "Marvel",
+  "character": "Abomination",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #1 ‘Abomination’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "abomination-1987-colossal-1.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His first standard card, and the first card in the set.",
+  "noteKind": "info"
+},
+{
+  "id": "yellowjacket-1977-fx-schmid-5c",
+  "franchise": "Marvel",
+  "character": "Yellowjacket",
+  "year": 1977,
+  "setInfo": "FX Schmid Monster und Superhelden Trumpf-Quartett No. 62522, 5C ‘Yellow Jacket’ (West Germany, 32 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "yellowjacket-1977-fx-schmid-5c.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The German card itself has not been seen. The picture is the same numbered card from the Australian Momentum edition, which calls him The Hornet. His first standard card is Terrabusi #89.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "yellowjacket-1980-terrabusi-89"
+},
+{
+  "id": "yellowjacket-1980-terrabusi-89",
+  "franchise": "Marvel",
+  "character": "Yellowjacket",
+  "year": 1980,
+  "setInfo": "Terrabusi Colección Superhéroes #89 ‘Yellow Jacket’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "yellowjacket-1980-terrabusi-89.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/terrabusi-spain-1980"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His first standard card. This card already stands in for Giant-Man on the site, as both are Hank Pym.",
+  "noteKind": "info"
+},
+{
+  "id": "surtur-1987-colossal-77",
+  "franchise": "Marvel",
+  "character": "Surtur",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #77 ‘Surtur’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "surtur-1987-colossal-77.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is also on Magic Moments sticker #27, sold in the same packs. A card beats a sticker on a tie. The set’s month of release is not known.",
+  "noteKind": "info"
+},
+{
+  "id": "iron-monger-2008-rittenhouse-4",
+  "franchise": "Marvel",
+  "character": "Iron Monger",
+  "year": 2008,
+  "setInfo": "Rittenhouse Iron Man Movie #4 (USA, 2008, 70 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "iron-monger-2008-rittenhouse-4.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "This is Obadiah Stane, played by Jeff Bridges, out of armour and holding up an award. He is the main figure. The 1987 Magic Moments sticker #31 carries his name, but shows only a Stane sign. No earlier card was found.",
+  "noteKind": "info"
+},
+{
+  "id": "monica-rambeau-1984-leaf-55",
+  "franchise": "Marvel",
+  "character": "Monica Rambeau",
+  "year": 1984,
+  "setInfo": "Leaf Marvel Super Heroes Secret Wars sticker #55 ‘Captain Marvel (top)’ (USA, 1984)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "monica-rambeau-1984-leaf-55.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is Captain Marvel here. This is the top half of a two-sticker picture with #56. Her first card that is not a sticker is #36 in the 1987 Marvel Universe set.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "monica-rambeau-1987-comic-images-36"
+},
+{
+  "id": "monica-rambeau-1987-comic-images-36",
+  "franchise": "Marvel",
+  "character": "Monica Rambeau",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe I #36 ‘Captain Marvel’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "monica-rambeau-1987-comic-images-36.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Her first card that is not a sticker.",
+  "noteKind": "info"
+},
+{
+  "id": "red-guardian-1984-ultra-figus-151",
+  "franchise": "Marvel",
+  "character": "Red Guardian",
+  "year": 1984,
+  "setInfo": "Ultra Figus Marvel Hombre Araña sticker #151 ‘Guardian Rojo’ (Argentina, 1984)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "red-guardian-1984-ultra-figus-151.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "This is Alexei Shostakov. #152, ‘Guardiana Roja’, is a woman and a different character. The stickers print © 1980, but the album was sold in 1984. His first card found that is not a sticker is from 2011.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "red-guardian-2011-beginnings-76"
+},
+{
+  "id": "red-guardian-2011-beginnings-76",
+  "franchise": "Marvel",
+  "character": "Red Guardian",
+  "year": 2011,
+  "setInfo": "Upper Deck Marvel Beginnings Series 1 #76 ‘Red Guardian’ (USA, 2011, 180 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "red-guardian-2011-beginnings-76.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "The first card found of Alexei Shostakov that is not a sticker. The 2007 Vs. System Red Guardian is Tania Belinskya, a different person.",
+  "noteKind": "info"
+},
+{
+  "id": "mole-man-1976-corno",
+  "franchise": "Marvel",
+  "character": "Mole Man",
+  "year": 1976,
+  "setInfo": "Editoriale Corno Albo Raccolta Figurine dei Super Eroi sticker ‘La Talpa’, unnumbered (Italy, 1976)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mole-man-1976-corno.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/corno-1976"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His first card of any kind. His first that is not a sticker is Colossal Conflicts #53, from 1987.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "mole-man-1987-colossal-53"
+},
+{
+  "id": "mole-man-1987-colossal-53",
+  "franchise": "Marvel",
+  "character": "Mole Man",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #53 ‘Mole Man’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mole-man-1987-colossal-53.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "His first card that is not a sticker.",
+  "noteKind": "info"
+},
+{
+  "id": "us-agent-1988-heroic-origins-10",
+  "franchise": "Marvel",
+  "character": "U.S. Agent",
+  "year": 1988,
+  "setInfo": "Comic Images Marvel Universe IV: Heroic Origins #10 ‘Captain America’ (USA, 1988, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "us-agent-1988-heroic-origins-10.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "This is John Walker, before he became U.S. Agent. The back names him as Captain America. Card #9, ‘The Captain’, wears the costume U.S. Agent later used, but is Steve Rogers. Walker’s first card as U.S. Agent is Impel #103, from 1990, in a group. His first with that name on it is Impel #35, from 1991.",
+  "noteKind": "info"
+},
+{
+  "id": "high-evolutionary-1990-impel-77",
+  "franchise": "Marvel",
+  "character": "High Evolutionary",
+  "year": 1990,
+  "setInfo": "Impel Marvel Universe Series I #77 ‘High Evolutionary’ (USA, 1990, 162 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "high-evolutionary-1990-impel-77.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is also the large figure on #103, ‘Evolutionary War’. #77 is the lower number. No earlier card was found.",
+  "noteKind": "info"
+},
+{
+  "id": "whiplash-1990-team-up-43",
+  "franchise": "Marvel",
+  "character": "Whiplash",
+  "year": 1990,
+  "setInfo": "Comic Images Spider-Man Team-Up #43 ‘Iron Man’ (USA, 1990, 45 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "whiplash-1990-team-up-43.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/comic-images-spider-man-team-up-1990"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Whiplash is the figure in blue behind Iron Man, whose body is wrapped in his whip. The card names only Iron Man. It reuses the cover of Marvel Team-Up #72. His first card with his name on it is Marvel Vision #95, from 1996.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "whiplash-1996-marvel-vision-95"
+},
+{
+  "id": "whiplash-1996-marvel-vision-95",
+  "franchise": "Marvel",
+  "character": "Whiplash",
+  "year": 1996,
+  "setInfo": "Fleer/SkyBox Marvel Vision #95 ‘Iron Man vs. Blacklash’ (USA, 1996)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "whiplash-1996-marvel-vision-95.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "Blacklash is the later name of the same man. He shares the picture equally with Iron Man. The film Whiplash, from Iron Man 2, is a different man with the same name.",
+  "noteKind": "info"
 }
 ]

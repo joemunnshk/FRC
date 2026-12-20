@@ -5917,16 +5917,6 @@
     "page": "https://en.wikipedia.org/wiki/Timon_and_Pumbaa",
     "image": "https://upload.wikimedia.org/wikipedia/en/0/01/Timon_%28The_Lion_King%29.png"
   },
-  "aang-2006-upperdeck-ame021": {
-    "source": "wikipedia",
-    "article": "Aang",
-    "file": "Avatar_Aang.png"
-  },
-  "sokka-2006-upperdeck-ame062": {
-    "source": "wikipedia",
-    "article": "Sokka",
-    "file": "Sokka.png"
-  },
   "momo-2006-upperdeck-ame117": {
     "source": "supplied",
     "note": "Avatar Wiki lead image Momo_staring.png, sent by Joe 12 Dec 2026"
@@ -7467,5 +7457,700 @@
     "wiki": "marvel",
     "article": "Spider-Woman Vol 5 1",
     "file": "https://static.wikia.nocookie.net/marveldatabase/images/d/d0/Spider-Woman_Vol_5_1_Textless.jpg"
+  },
+  "aang-2006-upperdeck-apr001": {
+    "source": "wikipedia",
+    "article": "Aang",
+    "file": "Avatar_Aang.png"
+  },
+  "aang-2006-upperdeck-ame008": {
+    "source": "wikipedia",
+    "article": "Aang",
+    "file": "Avatar_Aang.png"
+  },
+  "katara-2006-upperdeck-apr001": {
+    "source": "wikipedia",
+    "article": "Katara (Avatar: The Last Airbender)",
+    "file": "Katara_character.png"
+  },
+  "sokka-2006-upperdeck-apr001": {
+    "source": "wikipedia",
+    "article": "Sokka",
+    "file": "Sokka.png"
+  },
+  "sokka-2006-upperdeck-ame043": {
+    "source": "wikipedia",
+    "article": "Sokka",
+    "file": "Sokka.png"
+  },
+  "momo-2006-upperdeck-apr001": {
+    "source": "supplied",
+    "note": "Avatar Wiki lead image Momo_staring.png, sent by Joe 12 Dec 2026"
+  },
+  "commander-zhao-2006-upperdeck-ame001": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Commander Zhao",
+    "file": "https://static.wikia.nocookie.net/avatar/images/e/e1/Commander_Zhao.png"
+  },
+  "king-bumi-2006-upperdeck-ame006": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "King Bumi",
+    "file": "https://static.wikia.nocookie.net/avatar/images/e/e8/King_Bumi.png"
+  },
+  "flopsie-2006-upperdeck-ame008": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Flopsie",
+    "file": "https://static.wikia.nocookie.net/avatar/images/4/4c/Goat_gorilla.png"
+  },
+  "monk-gyatso-2006-upperdeck-ame041": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Monk Gyatso",
+    "file": "https://static.wikia.nocookie.net/avatar/images/a/a4/Monk_Gyatso.png"
+  },
+  "jet-2006-upperdeck-ame070": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Jet",
+    "file": "https://static.wikia.nocookie.net/avatar/images/1/1e/Jet.png"
+  },
+  "jet-2006-upperdeck-ame091": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Jet",
+    "file": "https://static.wikia.nocookie.net/avatar/images/1/1e/Jet.png"
+  },
+  "cabbage-merchant-2006-upperdeck-ame109": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Cabbage Merchant",
+    "file": "https://static.wikia.nocookie.net/avatar/images/2/2f/Cabbage_merchant.png"
+  },
+  "cabbage-merchant-2006-upperdeck-ame137": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Cabbage Merchant",
+    "file": "https://static.wikia.nocookie.net/avatar/images/2/2f/Cabbage_merchant.png"
+  },
+  "avatar-roku-2006-upperdeck-ame116": {
+    "source": "fandom",
+    "wiki": "avatar",
+    "article": "Avatar Roku",
+    "file": "https://static.wikia.nocookie.net/avatar/images/f/f6/Roku.png"
+  },
+  "rogue-1984-leaf-secret-wars-79": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Rogue",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/bb/Uncanny_X-Men_Vol_6_34_Rogue_Virgin_Variant.jpg"
+  },
+  "rogue-1987-marvel-universe-i-13": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Rogue",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/bb/Uncanny_X-Men_Vol_6_34_Rogue_Virgin_Variant.jpg"
+  },
+  "kitty-pryde-1984-leaf-secret-wars-77": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Kitty Pryde",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/16/Exceptional_X-Men_Vol_1_10_Pride_Variant_Textless.jpg"
+  },
+  "kitty-pryde-1987-marvel-universe-i-18": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Kitty Pryde",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/16/Exceptional_X-Men_Vol_1_10_Pride_Variant_Textless.jpg"
+  },
+  "nightcrawler-1980-terrabusi-70": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Nightcrawler",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/3/31/Uncanny_X-Men_Vol_6_3_Textless.jpg"
+  },
+  "mystique-1987-colossal-conflicts-24": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Mystique",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/b0/Raven_Darkh%C3%B6lme_%28Earth-616%29_from_Mystique_Vol_2_1_001.jpg"
+  },
+  "mystique-1991-x-force-20": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Mystique",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/b0/Raven_Darkh%C3%B6lme_%28Earth-616%29_from_Mystique_Vol_2_1_001.jpg"
+  },
+  "pyro-1987-colossal-conflicts-24": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Pyro",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/63/X-Factor_Vol_5_3_Pyro_Virgin_Variant.jpg"
+  },
+  "pyro-1993-x-men-series-2-71": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Pyro",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/63/X-Factor_Vol_5_3_Pyro_Virgin_Variant.jpg"
+  },
+  "juggernaut-1987-history-of-the-x-men-50": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Juggernaut",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/3/3c/Cain_Marko_%28Earth-616%29_from_X-Men_Vol_7_25_001.jpg"
+  },
+  "juggernaut-1987-colossal-conflicts-34": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Juggernaut",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/3/3c/Cain_Marko_%28Earth-616%29_from_X-Men_Vol_7_25_001.jpg"
+  },
+  "sabretooth-1987-history-of-the-x-men-54": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Sabretooth",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/13/Wolverine_Vol_7_32_Unknown_Comic_Books_Exclusive_Virgin_Variant.jpg"
+  },
+  "sabretooth-1987-colossal-conflicts-48": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Sabretooth",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/13/Wolverine_Vol_7_32_Unknown_Comic_Books_Exclusive_Virgin_Variant.jpg"
+  },
+  "sabretooth-1990-marvel-universe-57": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Sabretooth",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/13/Wolverine_Vol_7_32_Unknown_Comic_Books_Exclusive_Virgin_Variant.jpg"
+  },
+  "psylocke-1987-history-of-the-x-men-58": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Psylocke",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/c/cf/Maximum_X-Men_Vol_1_2_Di_Meo_Variant_Textless.png"
+  },
+  "psylocke-1988-heroic-origins-61": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Psylocke",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/c/cf/Maximum_X-Men_Vol_1_2_Di_Meo_Variant_Textless.png"
+  },
+  "toad-1987-history-of-the-x-men-43": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Toad",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/64/Mortimer_Toynbee_%28Earth-616%29_from_Wolverine_Vol_7_43_001.jpg"
+  },
+  "toad-1987-colossal-conflicts-10": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Toad",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/64/Mortimer_Toynbee_%28Earth-616%29_from_Wolverine_Vol_7_43_001.jpg"
+  },
+  "toad-1992-x-men-65": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Toad",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/64/Mortimer_Toynbee_%28Earth-616%29_from_Wolverine_Vol_7_43_001.jpg"
+  },
+  "apocalypse-1987-mutant-hall-of-fame-71": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Apocalypse",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/1b/Tomb_of_Apocalypse_Vol_1_1_Villalobos_Virgin_Variant.jpg"
+  },
+  "apocalypse-1990-marvel-universe-80": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Apocalypse",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/1b/Tomb_of_Apocalypse_Vol_1_1_Villalobos_Virgin_Variant.jpg"
+  },
+  "lady-deathstrike-1988-wolverine-38": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Lady Deathstrike",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/0/0e/Yuriko_Oyama_%28Earth-616%29_from_Deadpool_Vol_8_2_001.jpg"
+  },
+  "lady-deathstrike-1992-x-men-70": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Lady Deathstrike",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/0/0e/Yuriko_Oyama_%28Earth-616%29_from_Deadpool_Vol_8_2_001.jpg"
+  },
+  "jubilee-1990-jim-lee-38": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Jubilee",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/85/Uncanny_X-Men_Vol_6_10_Unknown_Comic_Books_Exclusive_Virgin_Variant.jpg"
+  },
+  "jubilee-1991-marvel-universe-ii-38": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Jubilee",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/85/Uncanny_X-Men_Vol_6_10_Unknown_Comic_Books_Exclusive_Virgin_Variant.jpg"
+  },
+  "bishop-1992-x-men-38": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Bishop",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/d/d2/Bishop_Vol_2_2_Color_Block_Blue_Virgin_Variant.jpg"
+  },
+  "domino-1991-x-force-55": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Domino",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/9/93/Domino_Vol_3_2_Textless.jpg"
+  },
+  "domino-1991-x-force-61": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Domino",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/9/93/Domino_Vol_3_2_Textless.jpg"
+  },
+  "x-23-2006-vs-system-mxm-190": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "X-23",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/f/f1/Laura_Kinney_%28Earth-616%29_from_X-Men_Vol_6_19_Sliney_Variant.jpg"
+  },
+  "negasonic-teenage-warhead-2016-dice-masters-30": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Negasonic Teenage Warhead",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Eloise_Phimister_%28Earth-616%29_from_Marvel_Snap_001.jpg"
+  },
+  "negasonic-teenage-warhead-2019-upper-deck-deadpool-mtp8": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Negasonic Teenage Warhead",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e3/Eloise_Phimister_%28Earth-616%29_from_Marvel_Snap_001.jpg"
+  },
+  "cassandra-nova-2007-vs-system-mtu-208": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Cassandra Nova",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/68/X-Men_Vol_7_14_Cassandra_Nova_Virgin_Variant.jpg"
+  },
+  "blade-1976-topps-sticker": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Blade",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/2/29/Blade_Vol_6_1_Textless.jpg"
+  },
+  "blade-1992-marvel-universe-iii-177": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Blade",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/2/29/Blade_Vol_6_1_Textless.jpg"
+  },
+  "blade-1993-marvel-masterpieces-36": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Blade",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/2/29/Blade_Vol_6_1_Textless.jpg"
+  },
+  "mary-jane-watson-1979-ediboy": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Mary Jane Watson",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/83/Friendly_Neighborhood_Mary_Jane_Vol_1_1_Virgin_Variant.jpg"
+  },
+  "mary-jane-watson-1988-comic-images-heroic-origins-46": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Mary Jane Watson",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/83/Friendly_Neighborhood_Mary_Jane_Vol_1_1_Virgin_Variant.jpg"
+  },
+  "gwen-stacy-1979-solaris-225": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Gwen Stacy",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e7/Symbiote_Spider-Man_Vol_1_1_Artgerm_Virgin_Variant.jpg"
+  },
+  "gwen-stacy-1987-comic-images-magic-moments-40": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Gwen Stacy",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e7/Symbiote_Spider-Man_Vol_1_1_Artgerm_Virgin_Variant.jpg"
+  },
+  "gwen-stacy-1992-impel-marvel-universe-197": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Gwen Stacy",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e7/Symbiote_Spider-Man_Vol_1_1_Artgerm_Virgin_Variant.jpg"
+  },
+  "aunt-may-1976-corno-136": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Aunt May",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e2/Maybelle_Parker_%28Earth-616%29_from_Howard_the_Duck_Vol_6_1_cover_001.jpg"
+  },
+  "aunt-may-1990-impel-marvel-universe-28": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Aunt May",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e2/Maybelle_Parker_%28Earth-616%29_from_Howard_the_Duck_Vol_6_1_cover_001.jpg"
+  },
+  "j-jonah-jameson-1976-corno-135": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "J. Jonah Jameson",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/9/96/John_Jonah_Jameson_%28Earth-616%29_from_Marvel_Knights_Spider-Man_Vol_1_4_001.jpg"
+  },
+  "j-jonah-jameson-1978-pacosa-dos-spider-man-4": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "J. Jonah Jameson",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/9/96/John_Jonah_Jameson_%28Earth-616%29_from_Marvel_Knights_Spider-Man_Vol_1_4_001.jpg"
+  },
+  "harry-osborn-1990-impel-marvel-universe-74": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Harry Osborn",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/4/48/Amazing_Spider-Man_Vol_5_76_Marvel_Masterpieces_Variant_Textless.jpg"
+  },
+  "mysterio-1978-dimensao-42": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Mysterio",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/a/a2/Quentin_Beck_%28Earth-616%29_from_Spider-Man_Deadpool_Vol_1_2_001.jpg"
+  },
+  "mysterio-1987-comic-images-colossal-conflicts-57": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Mysterio",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/a/a2/Quentin_Beck_%28Earth-616%29_from_Spider-Man_Deadpool_Vol_1_2_001.jpg"
+  },
+  "scorpion-1966-donruss-38": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Scorpion",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/3/31/MacDonald_Gargan_%28Earth-616%29_from_Carnage_Reigns_Alpha_Vol_1_1_002.jpg"
+  },
+  "shocker-1992-comic-images-30th-anniversary-48": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Shocker",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/a/ad/Herman_Schultz_%28Earth-616%29_from_Amazing_Spider-Man_Vol_7_10_001.jpg"
+  },
+  "prowler-1979-solaris-204": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Prowler",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/a/a3/Prowler_Vol_2_1_Classic_Variant_Textless.jpg"
+  },
+  "prowler-1989-comic-images-mcfarlane-13": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Prowler",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/a/a3/Prowler_Vol_2_1_Classic_Variant_Textless.jpg"
+  },
+  "morbius-1975-topps-comic-book-heroes": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Morbius",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/6c/Morbius_Vol_1_1_Textless.jpg"
+  },
+  "morbius-1977-top-trumps": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Morbius",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/6c/Morbius_Vol_1_1_Textless.jpg"
+  },
+  "morbius-1992-impel-marvel-universe-21": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Morbius",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/6c/Morbius_Vol_1_1_Textless.jpg"
+  },
+  "madame-web-2004-vs-system-msm-003": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Madame Web",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/9/9e/Cassandra_Webb_%28Earth-616%29_from_Prowler_Vol_2_1_001.jpg"
+  },
+  "the-spot-1997-fleer-skybox-spider-man-32": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "The Spot",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/5/5f/Johnathon_Ohnn_%28Earth-616%29_from_Spider-Man_Unlimited_Infinity_Comic_Vol_1_3_001.jpg"
+  },
+  "spider-ham-1991-comic-images-1st-covers-16": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Spider-Ham",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/f/f6/Spider-Ham_Vol_1_1_Textless.jpg"
+  },
+  "spider-punk-2016-heroclix-062": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Spider-Punk",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/0/03/Edge_of_Spider-Geddon_Vol_1_1_Textless.jpg"
+  },
+  "spider-punk-2022-metal-universe-86": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Spider-Punk",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/0/03/Edge_of_Spider-Geddon_Vol_1_1_Textless.jpg"
+  },
+  "spider-man-noir-2012-marvel-beginnings-b-86": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Spider-Man Noir",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/e4/Spider-Man_Noir_Vol_2_2_Textless.jpg"
+  },
+  "peni-parker-2020-heroclix-mp20-004": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Peni Parker",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/6a/Edge_of_Spider-Geddon_Vol_1_2_Textless.jpg"
+  },
+  "peni-parker-2022-metal-universe-63": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Peni Parker",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/6/6a/Edge_of_Spider-Geddon_Vol_1_2_Textless.jpg"
+  },
+  "tombstone-1991-impel-marvel-universe-67": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Tombstone",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/5/59/Daredevil_Vol_5_24_Textless.jpg"
+  },
+  "carol-danvers-1977-fx-schmid-7b": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Carol Danvers",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Carol_Danvers_%28Earth-616%29_from_Captain_Marvel_Vol_12_2_Stormbreakers_Variant_cover.jpg"
+  },
+  "carol-danvers-1980-terrabusi-85": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Carol Danvers",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Carol_Danvers_%28Earth-616%29_from_Captain_Marvel_Vol_12_2_Stormbreakers_Variant_cover.jpg"
+  },
+  "the-wasp-1977-top-trumps": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "The Wasp",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/f/f7/Wasp_Vol_1_1_Nie_Variant_Textless.jpg"
+  },
+  "the-wasp-1980-terrabusi-84": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "The Wasp",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/f/f7/Wasp_Vol_1_1_Nie_Variant_Textless.jpg"
+  },
+  "ultron-1984-leaf-99": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Ultron",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/1f/Avengers_Vol_8_66_Timeless_Variant.jpg"
+  },
+  "ultron-1987-colossal-81": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Ultron",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/1f/Avengers_Vol_8_66_Timeless_Variant.jpg"
+  },
+  "valkyrie-1975-topps": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Valkyrie",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/bc/Brunnhilde_%28Earth-616%29_from_Asgardians_of_the_Galaxy_Vol_1_8_cover_001.jpg"
+  },
+  "valkyrie-1977-fx-schmid-6b": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Valkyrie",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/bc/Brunnhilde_%28Earth-616%29_from_Asgardians_of_the_Galaxy_Vol_1_8_cover_001.jpg"
+  },
+  "valkyrie-1980-terrabusi-58": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Valkyrie",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/b/bc/Brunnhilde_%28Earth-616%29_from_Asgardians_of_the_Galaxy_Vol_1_8_cover_001.jpg"
+  },
+  "hela-1978-dimensao-23": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Hela",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ae/Hela_Infobox.png"
+  },
+  "hela-1987-colossal-28": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Hela",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ae/Hela_Infobox.png"
+  },
+  "lady-sif-1978-dimensao-76": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Lady Sif",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/eb/Thor_Vol_6_1_Sif_Variant_Textless.jpg"
+  },
+  "lady-sif-1997-overpower-classic-double-shot": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Lady Sif",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/eb/Thor_Vol_6_1_Sif_Variant_Textless.jpg"
+  },
+  "the-collector-1978-dimensao-151": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "The Collector",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Taneleer_Tivan_%28Earth-616%29_from_Legendary_Star-Lord_Vol_1_12_001.jpg"
+  },
+  "the-collector-1987-colossal-13": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "The Collector",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Taneleer_Tivan_%28Earth-616%29_from_Legendary_Star-Lord_Vol_1_12_001.jpg"
+  },
+  "ikaris-1978-dimensao-55": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Ikaris",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9b/Ikaris_Character_Poster.jpg"
+  },
+  "ikaris-2019-flair-36": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Ikaris",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9b/Ikaris_Character_Poster.jpg"
+  },
+  "baron-zemo-1987-colossal-7": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Baron Zemo",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d5/TF%26TWS_Textless_Character_Posters_02.jpg"
+  },
+  "leader-1966-donruss-52": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "The Leader",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c4/Samuel_Sterns_Infobox.jpg"
+  },
+  "taskmaster-1987-colossal-78": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Taskmaster",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/c/c5/Anthony_Masters_%28Earth-616%29_from_Daredevil_Vol_8_23_001.jpg"
+  },
+  "modok-1987-colossal-51": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "M.O.D.O.K.",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c6/MODOK_%28Darren_Cross%29_Infobox.jpg"
+  },
+  "klaw-1978-solaris-75": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Klaw",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Ulysses_Klaw_%28Earth-616%29_from_Superior_Carnage_Vol_1_1_001.jpg"
+  },
+  "klaw-1987-colossal-37": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Klaw",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/1/10/Ulysses_Klaw_%28Earth-616%29_from_Superior_Carnage_Vol_1_1_001.jpg"
+  },
+  "abomination-1977-top-trumps": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Abomination",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/7/77/Incredible_Hulk_Vol_6_30_Hotz_Second_Printing_Variant.jpg"
+  },
+  "abomination-1987-colossal-1": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Abomination",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/7/77/Incredible_Hulk_Vol_6_30_Hotz_Second_Printing_Variant.jpg"
+  },
+  "yellowjacket-1977-fx-schmid-5c": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Yellowjacket",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/ea/Henry_Pym_%28Yellowjacket%29_%28Earth-TRN883%29_from_Marvel_Future_Revolution_001.jpg"
+  },
+  "yellowjacket-1980-terrabusi-89": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Yellowjacket",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/e/ea/Henry_Pym_%28Yellowjacket%29_%28Earth-TRN883%29_from_Marvel_Future_Revolution_001.jpg"
+  },
+  "surtur-1987-colossal-77": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Surtur",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/90/Surtur_Infobox.png"
+  },
+  "iron-monger-2008-rittenhouse-4": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "Iron Monger",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ad/Obadiah_Stane.png"
+  },
+  "monica-rambeau-1984-leaf-55": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Monica Rambeau",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Monica_Rambeau_Photon_Vol_1_1_Textless.jpg"
+  },
+  "monica-rambeau-1987-comic-images-36": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Monica Rambeau",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/3/35/Monica_Rambeau_Photon_Vol_1_1_Textless.jpg"
+  },
+  "red-guardian-1984-ultra-figus-151": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Red Guardian",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/82/Alexei_Shostakov_%28Earth-616%29_from_Thunderbolts_Vol_6_1_0001.jpg"
+  },
+  "red-guardian-2011-beginnings-76": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Red Guardian",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/8/82/Alexei_Shostakov_%28Earth-616%29_from_Thunderbolts_Vol_6_1_0001.jpg"
+  },
+  "mole-man-1976-corno": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Mole Man",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/4/4f/Harvey_Elder_%28Earth-616%29_from_Fantastic_Four_Vol_7_27_cover_001.jpg"
+  },
+  "mole-man-1987-colossal-53": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Mole Man",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/4/4f/Harvey_Elder_%28Earth-616%29_from_Fantastic_Four_Vol_7_27_cover_001.jpg"
+  },
+  "us-agent-1988-heroic-origins-10": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "U.S. Agent",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/ba/U.S._Agent_Infobox.png"
+  },
+  "high-evolutionary-1990-impel-77": {
+    "source": "fandom",
+    "wiki": "marvelcinematicuniverse",
+    "article": "High Evolutionary",
+    "file": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c2/High_Evolutionary_Infobox.png"
+  },
+  "whiplash-1990-team-up-43": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Whiplash",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/7/75/Marco_Scarlotti_%28Earth-616%29_from_Iron_Man_Vol_7_8_001.jpg"
+  },
+  "whiplash-1996-marvel-vision-95": {
+    "source": "fandom",
+    "wiki": "marvel",
+    "article": "Whiplash",
+    "file": "https://static.wikia.nocookie.net/marveldatabase/images/7/75/Marco_Scarlotti_%28Earth-616%29_from_Iron_Man_Vol_7_8_001.jpg"
   }
 }

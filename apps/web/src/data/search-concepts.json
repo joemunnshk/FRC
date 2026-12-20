@@ -119,7 +119,22 @@
     "Colossus",
     "Havok",
     "Emma Frost",
-    "Cable"
+    "Cable",
+    "Rogue",
+    "Kitty Pryde",
+    "Nightcrawler",
+    "Psylocke",
+    "Jubilee",
+    "Bishop",
+    "Domino",
+    "X-23",
+    "Negasonic Teenage Warhead",
+    "Mystique",
+    "Pyro",
+    "Sabretooth",
+    "Toad",
+    "Apocalypse",
+    "Cassandra Nova"
   ],
   "x men": [
     "Wolverine",
@@ -135,7 +150,13 @@
     "Colossus",
     "Havok",
     "Emma Frost",
-    "Cable"
+    "Cable",
+    "Rogue",
+    "Kitty Pryde",
+    "Nightcrawler",
+    "Psylocke",
+    "Jubilee",
+    "Bishop"
   ],
   "justice league": [
     "Superman",
@@ -299,7 +320,19 @@
     "Balthazar",
     "Kaos",
     "Kingpin",
-    "Kang"
+    "Kang",
+    "Mystique",
+    "Juggernaut",
+    "Sabretooth",
+    "Apocalypse",
+    "Ultron",
+    "Hela",
+    "Baron Zemo",
+    "Mysterio",
+    "Scorpion",
+    "Commander Zhao",
+    "Mole Man",
+    "Lady Deathstrike"
   ],
   "princess": [
     "Princess Leia",
@@ -351,7 +384,9 @@
     "Alucard",
     "Angel",
     "Spike",
-    "The Count"
+    "The Count",
+    "Blade",
+    "Morbius"
   ],
   "dog": [
     "Pluto",
@@ -590,7 +625,35 @@
     "Nebula",
     "Yondu",
     "Cosmo",
-    "Kraglin"
+    "Kraglin",
+    "Carol Danvers",
+    "The Wasp",
+    "Ultron",
+    "Valkyrie",
+    "Hela",
+    "Lady Sif",
+    "The Collector",
+    "Ikaris",
+    "Baron Zemo",
+    "The Leader",
+    "Taskmaster",
+    "M.O.D.O.K.",
+    "Klaw",
+    "Abomination",
+    "Yellowjacket",
+    "Surtur",
+    "Iron Monger",
+    "Monica Rambeau",
+    "Red Guardian",
+    "U.S. Agent",
+    "High Evolutionary",
+    "Whiplash",
+    "Mysterio",
+    "Scorpion",
+    "Shocker",
+    "Scarlet Witch",
+    "Quicksilver",
+    "Blade"
   ],
   "starter": [
     "Bulbasaur",
@@ -640,7 +703,12 @@
     "Mantis",
     "Sentry",
     "Spider-Woman",
-    "She-Hulk"
+    "She-Hulk",
+    "Carol Danvers",
+    "The Wasp",
+    "Monica Rambeau",
+    "Yellowjacket",
+    "U.S. Agent"
   ],
   "guardians of the galaxy": [
     "Groot",
@@ -660,7 +728,8 @@
     "Human Torch",
     "The Thing",
     "Doctor Doom",
-    "God Emperor Doom"
+    "God Emperor Doom",
+    "Mole Man"
   ],
   "sinister six": [
     "Doctor Octopus",
@@ -669,7 +738,8 @@
     "Sandman",
     "Electro",
     "The Vulture",
-    "Kraven the Hunter"
+    "Kraven the Hunter",
+    "Mysterio"
   ],
   "defenders": [
     "Daredevil",
@@ -687,7 +757,12 @@
     "Heimdall"
   ],
   "brotherhood of mutants": [
-    "Magneto"
+    "Magneto",
+    "Mystique",
+    "Pyro",
+    "Toad",
+    "Scarlet Witch",
+    "Quicksilver"
   ],
   "spider family": [
     "Spider-Man",
@@ -703,7 +778,24 @@
     "Miles Morales",
     "Spider-Gwen",
     "Spider-Man 2099",
-    "Kingpin"
+    "Kingpin",
+    "Mary Jane Watson",
+    "Gwen Stacy",
+    "Aunt May",
+    "J. Jonah Jameson",
+    "Harry Osborn",
+    "Mysterio",
+    "Scorpion",
+    "Shocker",
+    "Prowler",
+    "Morbius",
+    "Madame Web",
+    "The Spot",
+    "Spider-Ham",
+    "Spider-Punk",
+    "Spider-Man Noir",
+    "Peni Parker",
+    "Tombstone"
   ],
   "bat family": [
     "Batman",
@@ -989,7 +1081,9 @@
   "fire nation": [
     "Prince Zuko",
     "Princess Azula",
-    "Uncle Iroh"
+    "Uncle Iroh",
+    "Commander Zhao",
+    "Avatar Roku"
   ],
   "mushroom kingdom": [
     "Mario",
@@ -2560,5 +2654,17 @@
     "Wiccan",
     "Iron Lad",
     "Kate Bishop"
+  ],
+  "spider verse": [
+    "Spider-Man",
+    "Miles Morales",
+    "Spider-Gwen",
+    "Spider-Man 2099",
+    "Spider-Ham",
+    "Spider-Punk",
+    "Spider-Man Noir",
+    "Peni Parker",
+    "The Spot",
+    "Prowler"
   ]
 }

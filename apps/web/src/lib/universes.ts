@@ -121,6 +121,7 @@ export function getUniverse(franchise: string): string {
  * that print no number. It never beats an earlier date or a lower number.
  */
 export const UNIVERSE_LEAD: Record<string, string> = {
+  'Avatar: The Last Airbender': 'Aang',
   'Breaking Bad': 'Walter White',
   'Danny Phantom': 'Danny Phantom',
   'Doctor Who': 'The Doctor',
