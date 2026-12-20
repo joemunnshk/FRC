@@ -91,9 +91,14 @@ belongs to another chat, tell Joe which one.
   fixed near the window's bottom on Back to top's column. A click scrolls
   so Back to top lands exactly under the pointer. Phones: both are the
   same round button in the corner above the search bar.
-- Card page Random is the gradient Random FRC, on phones only: wider
-  screens have it in the top bar (Joe, 20 Dec).
-- Pop-up card's Random FRC and X are the same gradient style (20 Dec).
+- Random FRC on an opened card, and the pop-up's X, are the top bar's plain
+  white button, not the gradient (Joe, 20 Dec, later the same day). The card
+  page shows its Random on phones only: wider screens have the top bar's.
+- Header words (search placeholder, Press /, Daily Game, Suggest Changes) are
+  white, not grey; hover and current page are an underline (20 Dec).
+- Even rows (Joe, 20 Dec): the four switches are 4 in a line from 1024px, 2
+  over 2 below it, never 3 and 1. The six hero cards are 6 in a line, or 3
+  over 3 from 861 to 1000px, never 5 and 1.
 - Home page search box (20 Dec): "slim frame", white words on solid black
   inside a thin raised rim drawn as box-shadow. Last block in index.css.
 - Hooks (20 Dec): src/data/hooks.json holds one surprising line for each of

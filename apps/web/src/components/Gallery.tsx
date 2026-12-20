@@ -1721,18 +1721,7 @@ export function HomePage() {
               aria-label="Close entry"
             >
               <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-                <defs>
-                  {/* The stops of --ramp-ink, across the X. */}
-                  <linearGradient id="overlay-close-ramp" gradientUnits="userSpaceOnUse" x1="3" y1="0" x2="13" y2="0">
-                    <stop offset="0" stopColor="#2f86fb" />
-                    <stop offset="0.22" stopColor="#49bbf4" />
-                    <stop offset="0.42" stopColor="#f3f5e8" />
-                    <stop offset="0.6" stopColor="#f3c309" />
-                    <stop offset="0.8" stopColor="#ec7808" />
-                    <stop offset="1" stopColor="#e3262a" />
-                  </linearGradient>
-                </defs>
-                <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="url(#overlay-close-ramp)" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+                <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" fill="none" />
               </svg>
             </button>
             </div>
