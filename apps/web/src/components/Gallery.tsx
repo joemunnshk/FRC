@@ -4,11 +4,11 @@ import {
   useRouterState,
   useSearch,
 } from '@tanstack/react-router'
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import RULES from '../data/method-rules.json'
 import SIDEWAYS from '../data/sideways.json'
 import { headlinePrice } from '../lib/cardBasics'
-import { createPortal } from 'react-dom'
+import { createPortal, flushSync } from 'react-dom'
 import {
   cards,
   cardsInTab,
@@ -111,6 +111,17 @@ function warmList(path: string): Promise<void> {
   return job
 }
 
+/**
+ * A list draws its first cards and a Show more button, rather than all 1,100
+ * at once (Joe, 20 Dec 2026). Both numbers fill whole rows at 2, 3, 4, 5 and
+ * 6 across.
+ */
+const FIRST_TILES = 60
+const MORE_TILES = 120
+const SHOWN_KEY = 'frc-shown'
+/** How far each list has been opened, so Back finds the card you left. */
+let shownByList: Record<string, number> = {}
+
 const NO_CARD_LABEL: Record<CardStatus, string> = {
   named: 'Photograph still to come',
   unidentified: 'No card identified yet',
@@ -118,7 +129,7 @@ const NO_CARD_LABEL: Record<CardStatus, string> = {
 }
 
 import { getCardDisplay } from '../lib/cardDisplay'
-import { getUniverse } from '../lib/universes'
+import { firstsUniverse, getUniverse } from '../lib/universes'
 import { listTitle, NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
 import { rememberList } from '../lib/backToList'
 import { phoneJump } from '../lib/phoneJump'
@@ -473,6 +484,35 @@ export function HomePage() {
   const openCardId = typeof params.card === 'string' ? params.card : undefined
   const firstIds = useMemo(() => franchiseFirstIds(hide), [hide])
 
+  /* How many tiles of this exact list are drawn. Each combination of filters
+     keeps its own count, so a new search starts from its first cards. */
+  const listKey = JSON.stringify([tab, { ...params, card: undefined }])
+  const [shownMap, setShownMap] = useState(shownByList)
+  const shown = shownMap[listKey] ?? FIRST_TILES
+  const openTo = (count: number) => {
+    shownByList = { ...shownByList, [listKey]: count }
+    setShownMap(shownByList)
+    try {
+      sessionStorage.setItem(SHOWN_KEY, JSON.stringify(shownByList))
+    } catch {
+      /* Private mode: a reload starts from the first cards. */
+    }
+  }
+  /* After a reload the count comes back before the first paint, so the
+     browser's own scroll position still has a page long enough to land on. */
+  useLayoutEffect(() => {
+    if (Object.keys(shownByList).length) return
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(SHOWN_KEY) ?? 'null')
+      if (saved && typeof saved === 'object') {
+        shownByList = saved
+        setShownMap(saved)
+      }
+    } catch {
+      /* Nothing saved. */
+    }
+  }, [])
+
   /* A link made before the lists became paths. Resolve it to the path it
      means and replace the URL, so the old form never shows in the bar and
      never gets shared on again. */
@@ -644,7 +684,9 @@ export function HomePage() {
      and entered — see lib/eggs.ts for why Enter rather than the typing. */
   const egg = useEasterEggs({
     scrollToCard: (id) => {
-      const el = document.querySelector<HTMLElement>(`a.card-tile[href$="/cards/${id}"]`)
+      const at = filtered.findIndex((c) => c.id === id)
+      if (at >= shown) flushSync(() => openTo(FIRST_TILES + Math.ceil((at + 1 - FIRST_TILES) / MORE_TILES) * MORE_TILES))
+      const el = document.querySelector<HTMLElement>(`a.card-tile[href$="/cards/${id}/"]`)
       if (!el) return
       el.scrollIntoView({ block: 'center', behavior: 'smooth' })
       el.classList.add('egg-found')
@@ -863,7 +905,7 @@ export function HomePage() {
     if (!overlayOpen) return
     const active = document.activeElement
     returnFocus.current = active instanceof HTMLElement && active !== document.body ? active : null
-    const behind = document.querySelectorAll<HTMLElement>('.skip-link, .topbar, .hero, .toolbar, .card-grid, .site-foot, .back-top, .bottombar')
+    const behind = document.querySelectorAll<HTMLElement>('.skip-link, .topbar, .hero, .toolbar, .card-grid, .show-more, .site-foot, .back-top, .bottombar')
     behind.forEach((el) => el.setAttribute('inert', ''))
     sheetRef.current?.focus({ preventScroll: true })
     return () => {
@@ -1830,7 +1872,7 @@ export function HomePage() {
           filtered.length === 0 ? 'card-grid is-empty' : 'card-grid'
         }
       >
-        {filtered.map((card) => {
+        {filtered.slice(0, shown).map((card) => {
           if (card.virtual) {
             return (
               <DexTile
@@ -1878,7 +1920,6 @@ export function HomePage() {
               }}
             >
               <div className="tile-thumb">
-                <TileTags card={card} firstIds={firstIds} />
                 {/* The gallery draws these at about 300px wide, so it loads the
                     480px thumbnail rather than the 800px original — a third of
                     the bytes for a tile nobody can tell apart. The card's own
@@ -1984,11 +2025,30 @@ export function HomePage() {
                 </div>
               </div>
             </Link>
+            <TileTags card={card} firstIds={firstIds} />
             {card.image && <TileTurn image={card.image} name={display.title} />}
             </div>
           )
         })}
       </div>
+      {filtered.length > shown && (
+        <div className="show-more">
+          <button
+            type="button"
+            onClick={(e) => {
+              flushSync(() => openTo(shown + MORE_TILES))
+              /* From the keyboard, carry on at the first new card. */
+              if (e.detail === 0)
+                document.querySelectorAll<HTMLElement>('.card-grid .card-tile')[shown]?.focus({ preventScroll: true })
+            }}
+          >
+            Show more
+          </button>
+          <p className="tabular">
+            {shown} of {filtered.length} cards
+          </p>
+        </div>
+      )}
       <FootJump />
     </>
   )
@@ -2119,28 +2179,104 @@ function shownSort(sort: SortKey, _universe: string): SortKey {
   return sort
 }
 
-/** What kind of entry a tile is, in small tags on the photo's corner:
- *  a sticker, an oddball, a cameo, or (outside that list) a franchise first. */
+/** "First Disney card", or "First card from The Boys" where the name already
+ *  starts with an article. */
+const firstLabel = (name: string) => (/^(The|A) /.test(name) ? `First card from ${name}` : `First ${name} card`)
+
+/**
+ * What kind of entry a tile is, in small labels on the photo's corner: the
+ * first card of its franchise, a sticker, an oddball or a cameo.
+ *
+ * Each label explains itself under a mouse, a tap or the keyboard (Joe, 20
+ * Dec 2026). They sit beside the tile's link, because a button cannot live
+ * inside one.
+ */
 function TileTags({ card, firstIds }: { card: Card; firstIds: Set<string> }) {
-  /* The third value: the entry has a stand-in of the other kind, so
-     hovering the card lifts the matching switch in the toolbar a little,
-     a hint that the switch swaps it (Joe, 13 Dec). */
-  const tags: [string, string, boolean][] = []
-  /* Every franchise first carries it, on every list, and the set follows
+  const [open, setOpen] = useState<string | null>(null)
+  const ref = useRef<HTMLDivElement>(null)
+  const tipId = useId()
+  useEffect(() => {
+    if (!open) return
+    const away = (e: PointerEvent) => {
+      if (!ref.current?.contains(e.target as Node)) setOpen(null)
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(null)
+    }
+    document.addEventListener('pointerdown', away)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', away)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [open])
+
+  const tags: { kind: string; label: string; tip: string; lifts: boolean }[] = []
+  /* Every franchise first carries its label on every list, and the set follows
      the hide boxes: hiding an oddball first passes the label to the
-     franchise's next card (Joe, 13 Dec). */
-  if (firstIds.has(card.id)) tags.push(['first', 'Franchise first', true])
-  if (card.sticker) tags.push(['sticker', 'Sticker', !!card.cardInstead])
-  if (card.oddball) tags.push(['oddball', 'Oddball', !!card.ordinaryInstead])
-  if (card.cameo) tags.push(['cameo', 'Cameo', !!card.starringInstead])
+     franchise's next card (Joe, 13 Dec). `lifts`: the entry has a stand-in of
+     the other kind, so hovering the card lifts the matching switch in the
+     toolbar a little (Joe, 13 Dec). */
+  if (firstIds.has(card.id)) {
+    const name = firstsUniverse(card.franchise)
+    const article = /^(The|A) /.test(name)
+    tags.push({
+      kind: 'first',
+      label: firstLabel(name),
+      tip: `The earliest ${article ? `card from ${name}` : `${name} card`} ${isUniverseFirst(card) ? 'found so far.' : 'left with your switches off.'}`,
+      lifts: true,
+    })
+  }
+  if (card.sticker)
+    tags.push({ kind: 'sticker', label: 'Sticker', tip: 'A peel-off sticker. Stickers count as rookie cards here.', lifts: !!card.cardInstead })
+  if (card.oddball)
+    tags.push({
+      kind: 'oddball',
+      label: 'Oddball',
+      tip: 'Not a standard trading card. It may be a menko, a phone card, a playing card or a giveaway. It still counts.',
+      lifts: !!card.ordinaryInstead,
+    })
+  if (card.cameo)
+    tags.push({ kind: 'cameo', label: 'Cameo', tip: 'The character is on the card, but the card is not about them. It still counts.', lifts: !!card.starringInstead })
   if (!tags.length) return null
+  const shown = tags.find((t) => t.kind === open)
   return (
-    <span className="tile-tags">
-      {tags.map(([k, label, lifts]) => (
-        <span key={k} className={`tile-tag tag-${k}${lifts ? ' tag-lifts' : ''}`}>
-          {label}
-        </span>
+    <div className="tile-tags" ref={ref} onPointerLeave={(e) => e.pointerType === 'mouse' && setOpen(null)}>
+      {/* One line, always (Joe, 20 Dec). With three labels on a phone the
+          franchise one drops its last word; a long franchise name is cut. */}
+      <div className={tags.length > 2 ? 'tile-tag-row is-full' : 'tile-tag-row'}>
+      {tags.map((t) => (
+        <button
+          key={t.kind}
+          type="button"
+          className={`tile-tag tag-${t.kind}${t.lifts ? ' tag-lifts' : ''}`}
+          aria-expanded={open === t.kind}
+          aria-controls={open === t.kind ? tipId : undefined}
+          onPointerEnter={(e) => e.pointerType === 'mouse' && setOpen(t.kind)}
+          onClick={(e) => {
+            /* A mouse has already opened it by arriving. */
+            const mouse = (e.nativeEvent as PointerEvent).pointerType === 'mouse'
+            setOpen(!mouse && open === t.kind ? null : t.kind)
+          }}
+        >
+          <span>
+            {t.label.endsWith(' card') ? (
+              <>
+                {t.label.slice(0, -5)}
+                <span className="tag-card"> card</span>
+              </>
+            ) : (
+              t.label
+            )}
+          </span>
+        </button>
       ))}
-    </span>
+      </div>
+      {shown && (
+        <p className="tile-tip" id={tipId} role="status">
+          {shown.tip}
+        </p>
+      )}
+    </div>
   )
 }

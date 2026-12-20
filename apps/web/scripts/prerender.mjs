@@ -324,7 +324,21 @@ const homeHead = [
   `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
 ].join('\n    ')
 
-const home = await page('/', homeHead)
+/* A list page draws its first 60 cards and a Show more button. The links to
+   the rest go in a noscript block, so a crawler still finds every card and a
+   reader without JavaScript can still reach them. */
+const withEveryLink = (html, category) => {
+  const rest = cards.filter(
+    (c) => (c.categories || []).includes(category) && !html.includes(`/cards/${c.id}/"`),
+  )
+  if (!rest.length) return html
+  const links = rest.map((c) => `<li><a href="/cards/${c.id}/">${esc(c.character)} (${c.year})</a></li>`).join('')
+  const at = html.lastIndexOf('</body>')
+  if (at < 0) throw new Error('prerender: no </body> to put the list links before')
+  return `${html.slice(0, at)}<noscript><h2>More first cards</h2><ul>${links}</ul></noscript>${html.slice(at)}`
+}
+
+const home = withEveryLink(await page('/', homeHead), 'rookies')
 writeFileSync(join(dist, 'index.html'), home)
 /* The 404 page is the home page: GitHub Pages serves it with a real 404
    status for any path with no file behind it, so a mistyped URL lands on the
@@ -386,7 +400,7 @@ for (const list of LISTS) {
       `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
     ].join('\n    ')
     mkdirSync(join(dist, url.slice(1)), { recursive: true })
-    writeFileSync(join(dist, url.slice(1), 'index.html'), await page(url, head))
+    writeFileSync(join(dist, url.slice(1), 'index.html'), withEveryLink(await page(url, head), url.slice(1)))
   }
 }
 

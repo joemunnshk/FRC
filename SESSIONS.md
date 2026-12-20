@@ -134,6 +134,13 @@ belongs to another chat, tell Joe which one.
 - Daily game keeps a streak in localStorage (frc-daily-stats). Joe does not
   want it built out further for now.
 - Hooks now cover 220 cards. The first Mickey Mouse is an oddball (Joe).
+- Lists draw 60 cards, then 120 more per press of Show more (Joe, 20 Dec;
+  FIRST_TILES and MORE_TILES in Gallery.tsx). prerender.mjs puts plain links
+  to the rest in a noscript block, so search engines still reach every card.
+- Tile labels explain themselves on hover or tap, stay on one line, and
+  "Franchise first" now reads "First Disney card" (TileTags). On phones it
+  drops the word "card" when there are two or more labels.
+- The definition under the tagline uses the tagline's own font (Joe).
 - Phone search bar is position:fixed; the old script that moved it under
   the Safari URL bar made it shake. Placeholder is white. Its glass is a
   ::before that runs 160px below the bar, so it fills behind iOS 26
