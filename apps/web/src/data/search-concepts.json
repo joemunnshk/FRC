@@ -332,7 +332,12 @@
     "Scorpion",
     "Commander Zhao",
     "Mole Man",
-    "Lady Deathstrike"
+    "Lady Deathstrike",
+    "Crossbones",
+    "Ronan the Accuser",
+    "Killmonger",
+    "Baron Mordo",
+    "Gorr the God Butcher"
   ],
   "princess": [
     "Princess Leia",
@@ -653,7 +658,32 @@
     "Shocker",
     "Scarlet Witch",
     "Quicksilver",
-    "Blade"
+    "Blade",
+    "War Machine",
+    "Pepper Potts",
+    "Phil Coulson",
+    "Maria Hill",
+    "Jane Foster",
+    "Ronan the Accuser",
+    "Crossbones",
+    "Thunderbolt Ross",
+    "Red Hulk",
+    "Wong",
+    "The Ancient One",
+    "Baron Mordo",
+    "Killmonger",
+    "Shuri",
+    "Okoye",
+    "M’Baku (Man-Ape)",
+    "Yelena Belova",
+    "America Chavez",
+    "Gorr the God Butcher",
+    "Sersi",
+    "Korg",
+    "The Grandmaster",
+    "Ego the Living Planet",
+    "Ironheart",
+    "Clea"
   ],
   "starter": [
     "Bulbasaur",
@@ -708,7 +738,9 @@
     "The Wasp",
     "Monica Rambeau",
     "Yellowjacket",
-    "U.S. Agent"
+    "U.S. Agent",
+    "War Machine",
+    "Sersi"
   ],
   "guardians of the galaxy": [
     "Groot",
@@ -2666,5 +2698,12 @@
     "Peni Parker",
     "The Spot",
     "Prowler"
+  ],
+  "wakanda": [
+    "Black Panther",
+    "Shuri",
+    "Okoye",
+    "Killmonger",
+    "M’Baku (Man-Ape)"
   ]
 }
