@@ -50549,22 +50549,23 @@
     "released": "2012-06-05"
   },
   {
-    "id": "peni-parker-2020-heroclix-mp20-004",
+    "id": "peni-parker-2018-dice-masters-mighty-thor-42",
     "franchise": "Spider-Man",
     "character": "Peni Parker",
-    "year": 2020,
-    "setInfo": "WizKids Marvel HeroClix convention exclusive MP20-004 ‘SP//dr’ character card (USA, 2020)",
+    "year": 2018,
+    "setInfo": "WizKids Marvel Dice Masters, The Mighty Thor #42 ‘SP//dr, Mechanized’ (USA, January 2018, marked 2017)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "peni-parker-2018-dice-masters-mighty-thor-42.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest card found for Peni, under the name of her robot suit. It came with a game figure, so a standard pack card from 2022 follows. We have only seen the box, not the card. One seller dates it to 2021.",
+    "note": "The card shows Peni’s robot suit, SP//dr, and uses the suit’s name. Peni herself is not in view. It belongs to a dice game, so it is an oddball. The HeroClix card with the same title is from 2020.",
     "noteKind": "info",
+    "released": "2018-01",
     "oddball": true,
     "ordinaryInstead": "peni-parker-2022-metal-universe-63"
   },
@@ -52478,6 +52479,27 @@
     ]
   },
   {
+    "id": "heimdall-2009-heroclix-hammer-of-thor-036",
+    "franchise": "Marvel",
+    "character": "Heimdall",
+    "year": 2009,
+    "setInfo": "WizKids Marvel HeroClix: Hammer of Thor #036 ‘Heimdall’ character card (USA, 18 November 2009)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "heimdall-2009-heroclix-hammer-of-thor-036.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His picture is in the top left corner. The card came with a game figure, so it is an oddball. The listing photo was taken at an angle, so we straightened it. Fleer’s 1994 Heimdall 2099 is a different character.",
+    "noteKind": "info",
+    "released": "2009-11-18",
+    "oddball": true,
+    "ordinaryInstead": "heimdall-2011-upper-deck-thor-22"
+  },
+  {
     "id": "heimdall-2011-upper-deck-thor-22",
     "franchise": "Marvel",
     "character": "Heimdall",
@@ -52490,9 +52512,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "A card from Upper Deck’s set for the 2011 Thor film, showing Heimdall at his post in the Bifrost observatory. Fleer’s 1994 Heimdall 2099 is a different character.",
+    "note": "Shown when oddballs are hidden. A card from Upper Deck’s set for the 2011 Thor film, showing Heimdall at his post in the Bifrost observatory.",
     "noteKind": "info",
     "released": "2011-03-23"
   },
@@ -56629,6 +56651,27 @@
   "note": "The front is titled Spider-Man and shows the black and red suit. The back names Miles Morales. Upper Deck Marvel Beginnings Series 3 #535, from December 2012, is a later card."
 },
 {
+  "id": "spider-gwen-2015-dice-masters-amazing-spider-man-121",
+  "franchise": "Marvel",
+  "character": "Spider-Gwen",
+  "year": 2015,
+  "setInfo": "WizKids Marvel Dice Masters, The Amazing Spider-Man #121 ‘Gwen Stacy, The Amazing Spider-Gwen’ (USA, November 2015)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "spider-gwen-2015-dice-masters-amazing-spider-man-121.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Gwen fills the picture, with her hooded costume shown again below her. The card belongs to a dice game, so it is an oddball. It came out in November 2015, a few weeks before Upper Deck’s Marvel Vibranium card.",
+  "noteKind": "info",
+  "released": "2015-11",
+  "oddball": true,
+  "ordinaryInstead": "spider-gwen-2015-upper-deck-vibranium-37"
+},
+{
   "rawPriceUsd": "—",
   "priceBasis": "none",
   "image": "spider-gwen-2015-vibranium-37.jpg",
@@ -56643,9 +56686,30 @@
   "released": "2015-12-09",
   "setInfo": "Upper Deck Marvel Vibranium #37 ‘Spider-Gwen’ (USA, December 2015, 90 cards)",
   "categories": [
+    "ordinary-only"
+  ],
+  "note": "Shown when oddballs are hidden. Base card #37. The same set also has her on Rookie Heroes RH-6, which is an insert rather than a lower base number."
+},
+{
+  "id": "kamala-khan-2015-heroclix-avengers-assemble-055",
+  "franchise": "Marvel",
+  "character": "Kamala Khan",
+  "year": 2015,
+  "setInfo": "WizKids Marvel HeroClix: Avengers Assemble #055 ‘Ms. Marvel’ character card (USA, May 2015)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kamala-khan-2015-heroclix-avengers-assemble-055.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
     "rookies"
   ],
-  "note": "Base card #37. The same set also has her on Rookie Heroes RH-6, which is an insert rather than a lower base number."
+  "note": "Her picture is in the top left corner, under the name Ms. Marvel. The card came with a game figure, so it is an oddball. It came out seven months before her Marvel Vibranium card.",
+  "noteKind": "info",
+  "released": "2015-05",
+  "oddball": true,
+  "ordinaryInstead": "kamala-khan-2015-upper-deck-vibranium-rh-10"
 },
 {
   "rawPriceUsd": "—",
@@ -56662,9 +56726,9 @@
   "released": "2015-12-09",
   "setInfo": "Upper Deck Marvel Vibranium Rookie Heroes RH-10 ‘Ms. Marvel’ (USA, December 2015)",
   "categories": [
-    "rookies"
+    "ordinary-only"
   ],
-  "note": "The Rookie Heroes insert is titled Ms. Marvel. Kamala Khan had used that name since 2014. Carol Danvers is Captain Marvel on base card #2 of the same set."
+  "note": "Shown when oddballs are hidden. The Rookie Heroes insert is titled Ms. Marvel. Kamala Khan had used that name since 2014. Carol Danvers is Captain Marvel on base card #2 of the same set."
 },
 {
   "rawPriceUsd": "—",
@@ -56806,6 +56870,27 @@
   "note": "Shown when stickers are hidden. The set came out on 5 December 2012. Upper Deck Marvel Beginnings Series 3 #538 followed on 18 December 2012. The card is landscape."
 },
 {
+  "id": "rocket-raccoon-2009-heroclix-hammer-of-thor-028",
+  "franchise": "Marvel",
+  "character": "Rocket Raccoon",
+  "year": 2009,
+  "setInfo": "WizKids Marvel HeroClix: Hammer of Thor #028 ‘Rocket Raccoon’ character card (USA, 18 November 2009)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "rocket-raccoon-2009-heroclix-hammer-of-thor-028.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His picture is in the top left corner. The card came with a game figure, so it is an oddball. It came out about eleven months before his Rittenhouse card.",
+  "noteKind": "info",
+  "released": "2009-11-18",
+  "oddball": true,
+  "ordinaryInstead": "rocket-raccoon-2010-rittenhouse-heroes-and-villains-49"
+},
+{
   "rawPriceUsd": "—",
   "priceBasis": "none",
   "image": "rocket-raccoon-2010-rittenhouse-49.jpg",
@@ -56819,9 +56904,9 @@
   "year": 2010,
   "setInfo": "Rittenhouse Marvel Heroes and Villains #49 ‘Rocket Raccoon vs. Blastaar’ (USA, October 2010)",
   "categories": [
-    "rookies"
+    "ordinary-only"
   ],
-  "note": "The card pairs him with Blastaar. No earlier Rocket Raccoon card has been found. Beginnings Series 3 #369, from 2012, is later."
+  "note": "Shown when oddballs are hidden. The card pairs him with Blastaar. Beginnings Series 3 #369, from 2012, is later."
 },
 {
   "rawPriceUsd": "—",
@@ -56843,23 +56928,22 @@
   "note": "The card is titled Destroyer. The back says Arthur Douglas was known as Drax the Destroyer, and the front shows him. Card #46 is titled Drax and is the higher number, so #41 is used. Colossal Conflicts #17 is titled Destroyer and is the Asgardian armour, not Drax."
 },
 {
+  "id": "hulkling-2008-upper-deck-vs-system-mun-015",
+  "franchise": "Marvel",
+  "character": "Hulkling",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Universe MUN-015 ‘Hulkling, Teddy Altman, Young Avenger’ (USA, June 2008)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "patriot-2012-upper-deck-beginnings-2-235.jpg",
-  "noCardReason": "",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
   "mediaRank": null,
   "revenueBillions": null,
-  "noteKind": "info",
-  "id": "patriot-2012-upper-deck-beginnings-2-235",
-  "franchise": "Marvel",
-  "character": "Patriot",
-  "year": 2012,
-  "released": "2012-06-05",
-  "setInfo": "Upper Deck Marvel Beginnings Series 2 #235 ‘Patriot’ (USA, 5 June 2012)",
   "categories": [
-    "rookies"
+    "ordinary-only"
   ],
-  "note": "Eli Bradley, the Young Avenger. A 2006 Scholastic Collector’s Club card is titled Patriot. That card has not been seen, and one catalogue files it under the earlier Patriot, Jeffrey Mace, so it is not used here."
+  "note": "Shown when oddballs are hidden. The card is named for Hulkling and for Teddy Altman, and the set was sold in random packs. It is nearly three years older than his Marvel Beginnings card. We have seen it only in a watermarked shop photo, so a clean photo is wanted.",
+  "noteKind": "info"
 },
 {
   "rawPriceUsd": "—",
@@ -56877,28 +56961,27 @@
   "categories": [
     "rookies"
   ],
-  "note": "A licensed subscription card game, so it is an oddball. The checklist names Hulkling. His first ordinary card is Upper Deck Marvel Beginnings Series 1 #8, from 2011.",
+  "note": "A licensed subscription card game, so it is an oddball. The checklist names Hulkling. His first ordinary card is Vs. System MUN-015, from 2008.",
   "oddball": true,
-  "ordinaryInstead": "hulkling-2011-upper-deck-beginnings-1-8"
+  "ordinaryInstead": "hulkling-2008-upper-deck-vs-system-mun-015"
 },
 {
+  "id": "wiccan-2008-upper-deck-vs-system-mun-030",
+  "franchise": "Marvel",
+  "character": "Wiccan",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Universe MUN-030 ‘Wiccan, William Kaplan, Young Avenger’ (USA, June 2008)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "hulkling-2011-beginnings-8.jpg",
+  "image": "wiccan-2008-upper-deck-vs-system-mun-030.jpg",
   "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
-  "noteKind": "info",
-  "id": "hulkling-2011-upper-deck-beginnings-1-8",
-  "franchise": "Marvel",
-  "character": "Hulkling",
-  "year": 2011,
-  "released": "2011-05",
-  "setInfo": "Upper Deck Marvel Beginnings Series 1 #8 ‘Hulkling’ (USA, May 2011, 180 cards)",
   "categories": [
     "ordinary-only"
   ],
-  "note": "Shown when oddballs are hidden. A solo base card, drawn by Jim Cheung and John Dell."
+  "note": "Shown when oddballs are hidden. The card is named for Wiccan, with William Kaplan and Young Avenger printed below. The set was sold in random packs. It is nearly three years older than his Marvel Beginnings card.",
+  "noteKind": "info"
 },
 {
   "rawPriceUsd": "—",
@@ -56916,28 +56999,9 @@
   "categories": [
     "rookies"
   ],
-  "note": "A licensed subscription card game, so it is an oddball. The checklist names Wiccan. His first ordinary card is Upper Deck Marvel Beginnings Series 1 #160, from 2011.",
+  "note": "A licensed subscription card game, so it is an oddball. The checklist names Wiccan. His first ordinary card is Vs. System MUN-030, from 2008.",
   "oddball": true,
-  "ordinaryInstead": "wiccan-2011-upper-deck-beginnings-1-160"
-},
-{
-  "rawPriceUsd": "—",
-  "priceBasis": "none",
-  "image": "wiccan-2011-beginnings-160.jpg",
-  "noCardReason": "",
-  "mediaRank": null,
-  "revenueBillions": null,
-  "noteKind": "info",
-  "id": "wiccan-2011-upper-deck-beginnings-1-160",
-  "franchise": "Marvel",
-  "character": "Wiccan",
-  "year": 2011,
-  "released": "2011-05",
-  "setInfo": "Upper Deck Marvel Beginnings Series 1 #160 ‘Wiccan’ (USA, May 2011, 180 cards)",
-  "categories": [
-    "ordinary-only"
-  ],
-  "note": "Shown when oddballs are hidden. A solo base card, drawn by Jim Cheung and John Dell."
+  "ordinaryInstead": "wiccan-2008-upper-deck-vs-system-mun-030"
 },
 {
   "rawPriceUsd": "—",
@@ -57134,6 +57198,27 @@
   "note": "Shown when cameos are hidden. A Talent of the Guardians character card of Michael Rooker as Yondu."
 },
 {
+  "id": "cosmo-2012-heroclix-galactic-guardians-039",
+  "franchise": "Marvel",
+  "character": "Cosmo",
+  "year": 2012,
+  "setInfo": "WizKids Marvel HeroClix: Galactic Guardians #039 ‘Cosmo’ character card (USA, April 2012)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "cosmo-2012-heroclix-galactic-guardians-039.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His picture, in his space helmet, is in the top left corner. The card came with a game figure, so it is an oddball.",
+  "noteKind": "info",
+  "released": "2012-04",
+  "oddball": true,
+  "ordinaryInstead": "cosmo-2021-marvel-champions-star-lord-20"
+},
+{
   "rawPriceUsd": "—",
   "priceBasis": "none",
   "image": "cosmo-2021-marvel-champions-star-lord-20.jpg",
@@ -57148,9 +57233,9 @@
   "released": "2021-05-14",
   "setInfo": "Fantasy Flight Games Marvel Champions, Star-Lord Hero Pack #20 ‘Cosmo’ (USA, 14 May 2021)",
   "categories": [
-    "rookies"
+    "ordinary-only"
   ],
-  "note": "Ally card #20 in the Star-Lord hero pack. The same Cosmo card is also #20 in the Nebula hero pack, released 17 September 2021."
+  "note": "Shown when oddballs are hidden. Ally card #20 in the Star-Lord hero pack. The same Cosmo card is also #20 in the Nebula hero pack, released 17 September 2021. Upper Deck’s rules pages name a 2015 Cosmo card in its boxed Vs. System 2PCG game. We have not seen that card."
 },
 {
   "rawPriceUsd": "—",
@@ -58052,46 +58137,6 @@
   "noteKind": "info"
 },
 {
-  "id": "pepper-potts-2008-rittenhouse-iron-man-movie-8",
-  "franchise": "Marvel",
-  "character": "Pepper Potts",
-  "year": 2008,
-  "setInfo": "Rittenhouse Iron Man Movie #8 (USA, 30 April 2008, 70 cards)",
-  "rawPriceUsd": "—",
-  "priceBasis": "none",
-  "image": "pepper-potts-2008-rittenhouse-iron-man-movie-8.jpg",
-  "noCardReason": "",
-  "mediaRank": null,
-  "revenueBillions": null,
-  "categories": [
-    "rookies"
-  ],
-  "note": "Pepper stands beside Tony Stark’s hot rod. The card is about Tony, so #34 is her first card as the main figure.",
-  "noteKind": "info",
-  "released": "2008-04-30",
-  "cameo": true,
-  "starringInstead": "pepper-potts-2008-rittenhouse-iron-man-movie-34"
-},
-{
-  "id": "pepper-potts-2008-rittenhouse-iron-man-movie-34",
-  "franchise": "Marvel",
-  "character": "Pepper Potts",
-  "year": 2008,
-  "setInfo": "Rittenhouse Iron Man Movie #34 (USA, 30 April 2008, 70 cards)",
-  "rawPriceUsd": "—",
-  "priceBasis": "none",
-  "image": "pepper-potts-2008-rittenhouse-iron-man-movie-34.jpg",
-  "noCardReason": "",
-  "mediaRank": null,
-  "revenueBillions": null,
-  "categories": [
-    "starring-only"
-  ],
-  "note": "The first card where Pepper is clearly the main figure. She shares #20 with Rhodes and #23 with Tony.",
-  "noteKind": "info",
-  "released": "2008-04-30"
-},
-{
   "id": "phil-coulson-2008-rittenhouse-iron-man-movie-cc8",
   "franchise": "Marvel",
   "character": "Phil Coulson",
@@ -58148,24 +58193,6 @@
   "released": "2011-03-23"
 },
 {
-  "id": "ronan-the-accuser-2006-upper-deck-vs-system-heralds-of-galactus-mhg-061",
-  "franchise": "Marvel",
-  "character": "Ronan the Accuser",
-  "year": 2006,
-  "setInfo": "Upper Deck VS System, Heralds of Galactus MHG-061 ‘Ronan the Accuser, Starforce’ (USA, September 2006)",
-  "rawPriceUsd": "—",
-  "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
-  "mediaRank": null,
-  "revenueBillions": null,
-  "categories": [
-    "rookies"
-  ],
-  "note": "A trading card game card sold in random packs. MHG-062 in the same set is another Ronan card.",
-  "noteKind": "info"
-},
-{
   "id": "crossbones-1992-impel-marvel-universe-138",
   "franchise": "Marvel",
   "character": "Crossbones",
@@ -58219,24 +58246,6 @@
   "note": "This is Thunderbolt Ross in his Red Hulk form. He shares the card with Spider-Man, and his name is in the title.",
   "noteKind": "info",
   "released": "2010-10-20"
-},
-{
-  "id": "wong-2007-upper-deck-vs-system-marvel-team-up-mtu-070",
-  "franchise": "Marvel",
-  "character": "Wong",
-  "year": 2007,
-  "setInfo": "Upper Deck VS System, Marvel Team-Up MTU-070 ‘Wong, Mystical Manservant’ (USA, February 2007)",
-  "rawPriceUsd": "—",
-  "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
-  "mediaRank": null,
-  "revenueBillions": null,
-  "categories": [
-    "rookies"
-  ],
-  "note": "A trading card game card sold in random packs. A shop page confirms the name and number. The next card found is Marvel Beginnings Series 3 #513, from 2012.",
-  "noteKind": "info"
 },
 {
   "id": "the-ancient-one-1987-comic-images-magic-moments-36",
@@ -58464,6 +58473,27 @@
   "noteKind": "info"
 },
 {
+  "id": "korg-2007-heroclix-mutations-and-monsters-018",
+  "franchise": "Marvel",
+  "character": "Korg",
+  "year": 2007,
+  "setInfo": "WizKids Marvel HeroClix: Mutations and Monsters #018 ‘Korg’ character card (USA, November 2007)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "korg-2007-heroclix-mutations-and-monsters-018.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His picture is in the top left corner. The card came with a game figure, so it is an oddball.",
+  "noteKind": "info",
+  "released": "2007-11",
+  "oddball": true,
+  "ordinaryInstead": "korg-2008-upper-deck-vs-system-marvel-universe-mun-190"
+},
+{
   "id": "korg-2008-upper-deck-vs-system-marvel-universe-mun-190",
   "franchise": "Marvel",
   "character": "Korg",
@@ -58476,9 +58506,9 @@
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
-    "rookies"
+    "ordinary-only"
   ],
-  "note": "A trading card game card sold in random packs. A shop page confirms the name and number.",
+  "note": "Shown when oddballs are hidden. A trading card game card sold in random packs. A shop page confirms the name and number, but we have not seen a photo of the card.",
   "noteKind": "info"
 },
 {
@@ -58577,5 +58607,1196 @@
   "note": "Her first card that is not a sticker, and the first found that uses her name.",
   "noteKind": "info",
   "released": "2011-05-11"
+},
+{
+  "id": "patriot-2007-heroclix-avengers-010",
+  "franchise": "Marvel",
+  "character": "Patriot",
+  "year": 2007,
+  "setInfo": "WizKids Marvel HeroClix: Avengers #010 ‘Patriot’ character card (USA, June 2007)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "patriot-2007-heroclix-avengers-010.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His picture is in the top left corner. The card came with a game figure, so it is an oddball. A 2006 Scholastic card is also titled Patriot. We have not seen it, and one catalogue files it under the earlier Patriot, Jeffrey Mace.",
+  "noteKind": "info",
+  "released": "2007-06",
+  "oddball": true,
+  "ordinaryInstead": "patriot-2008-upper-deck-vs-system-mun-023"
+},
+{
+  "id": "patriot-2008-upper-deck-vs-system-mun-023",
+  "franchise": "Marvel",
+  "character": "Patriot",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Universe MUN-023 ‘Patriot, Elijah Bradley, Young Avenger’ (USA, June 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Shown when oddballs are hidden. The card is named for Patriot and for Elijah Bradley, and the set was sold in random packs. We have seen the card only in a watermarked shop photo, so a clean photo is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "cassie-lang-2007-heroclix-avengers-011",
+  "franchise": "Marvel",
+  "character": "Cassie Lang",
+  "year": 2007,
+  "setInfo": "WizKids Marvel HeroClix: Avengers #011 ‘Stature’ character card (USA, June 2007)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "cassie-lang-2007-heroclix-avengers-011.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her picture is in the top left corner, under her hero name, Stature. The card came with a game figure, so it is an oddball. Scholastic made cards of her teammates in 2006. We could not open the full checklist to see if she is in it.",
+  "noteKind": "info",
+  "released": "2007-06",
+  "oddball": true,
+  "ordinaryInstead": "cassie-lang-2008-upper-deck-vs-system-mun-027"
+},
+{
+  "id": "cassie-lang-2008-upper-deck-vs-system-mun-027",
+  "franchise": "Marvel",
+  "character": "Cassie Lang",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Universe MUN-027 ‘Stature, Cassandra Lang, Young Avenger’ (USA, June 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "cassie-lang-2008-upper-deck-vs-system-mun-027.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Shown when oddballs are hidden. The card is named for Stature, with Cassandra Lang and Young Avenger printed below. The set was sold in random packs.",
+  "noteKind": "info"
+},
+{
+  "id": "miek-2007-heroclix-mutations-and-monsters-016",
+  "franchise": "Marvel",
+  "character": "Miek",
+  "year": 2007,
+  "setInfo": "WizKids Marvel HeroClix: Mutations and Monsters #016 ‘Miek’ character card (USA, November 2007)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "miek-2007-heroclix-mutations-and-monsters-016.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His picture is in the top left corner. The card came with a game figure, so it is an oddball.",
+  "noteKind": "info",
+  "released": "2007-11",
+  "oddball": true,
+  "ordinaryInstead": "miek-2008-upper-deck-vs-system-mun-192"
+},
+{
+  "id": "miek-2008-upper-deck-vs-system-mun-192",
+  "franchise": "Marvel",
+  "character": "Miek",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Universe MUN-192 ‘Miek, The Unhived’ (USA, June 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Shown when oddballs are hidden. The set was sold in random packs. A shop page confirms the name and number, but we have not seen a photo of the card.",
+  "noteKind": "info"
+},
+{
+  "id": "ronan-the-accuser-1997-overpower-monumental-kree",
+  "franchise": "Marvel",
+  "character": "Ronan the Accuser",
+  "year": 1997,
+  "setInfo": "Fleer Marvel OverPower: Monumental, Kree special card ‘Ronan the Accuser’, code EL (USA, mid 1997)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ronan-the-accuser-1997-overpower-monumental-kree.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Ronan is alone on the card, and his name is printed up the side. The game was sold in random packs, so it counts as an ordinary card.",
+  "noteKind": "info"
+},
+{
+  "id": "wong-1997-overpower-monumental-ally",
+  "franchise": "Marvel",
+  "character": "Wong",
+  "year": 1997,
+  "setInfo": "Fleer Marvel OverPower: Monumental, universe card ‘Ally: Wong’ (USA, mid 1997)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "wong-1997-overpower-monumental-ally.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Wong, who stands in front of Doctor Strange. The game was sold in random packs, so it counts as an ordinary card.",
+  "noteKind": "info"
+},
+{
+  "id": "pepper-potts-1997-overpower-monumental-war-machine",
+  "franchise": "Marvel",
+  "character": "Pepper Potts",
+  "year": 1997,
+  "setInfo": "Fleer Marvel OverPower: Monumental, War Machine special card ‘Pepper Potts’, code JM (USA, mid 1997)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "pepper-potts-1997-overpower-monumental-war-machine.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Pepper, and she is the largest figure. War Machine is behind her. The game was sold in random packs, so it counts as an ordinary card.",
+  "noteKind": "info"
+},
+{
+  "id": "sharon-carter-1997-overpower-monumental-captain-america",
+  "franchise": "Marvel",
+  "character": "Sharon Carter",
+  "year": 1997,
+  "setInfo": "Fleer Marvel OverPower: Monumental, Captain America special card ‘Sharon Carter’, code JG (USA, mid 1997)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sharon-carter-1997-overpower-monumental-captain-america.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Sharon, who is in the foreground with Captain America behind her. The game was sold in random packs, so it counts as an ordinary card.",
+  "noteKind": "info"
+},
+{
+  "id": "yon-rogg-1997-overpower-monumental-kree",
+  "franchise": "Marvel",
+  "character": "Yon-Rogg",
+  "year": 1997,
+  "setInfo": "Fleer Marvel OverPower: Monumental, Kree special card ‘Colonel Yon-Rogg’, code GF (USA, mid 1997)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "yon-rogg-1997-overpower-monumental-kree.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is alone on the card, and his name is printed up the side. The game was sold in random packs, so it counts as an ordinary card.",
+  "noteKind": "info"
+},
+{
+  "id": "doctor-minerva-1997-overpower-classic-kree",
+  "franchise": "Marvel",
+  "character": "Doctor Minerva",
+  "year": 1997,
+  "setInfo": "Fleer Marvel OverPower: Classic, Kree special card ‘Dr. Minerva’, code JV (USA, late 1997)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "doctor-minerva-1997-overpower-classic-kree.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is alone on the card, and her name is printed up the side. The game was sold in random packs, so it counts as an ordinary card.",
+  "noteKind": "info"
+},
+{
+  "id": "edwin-jarvis-1996-overpower-mission-control-crossing-5",
+  "franchise": "Marvel",
+  "character": "Edwin Jarvis",
+  "year": 1996,
+  "setInfo": "Fleer Marvel OverPower: Mission Control, mission card ‘The Crossing’ 5 of 7 (USA, early 1996)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "edwin-jarvis-1996-overpower-mission-control-crossing-5.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Jarvis stands between Black Widow and Captain America, and all three are named on the front. The game was sold in random packs. A later card in the IQ set, from late 1996, is named for Jarvis alone.",
+  "noteKind": "info"
+},
+{
+  "id": "alicia-masters-1967-philadelphia-32",
+  "franchise": "Marvel",
+  "character": "Alicia Masters",
+  "year": 1967,
+  "setInfo": "Philadelphia Gum Marvel Super Hero Stickers #32 ‘Clyde! How you’ve changed!’ (USA, 1967, 55 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "alicia-masters-1967-philadelphia-32.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The front names only the Thing. The FirstEverMarvel directory lists the blonde woman as Alicia Masters, who is usually with him. She could also be a stock figure, as the caption is a joke. Her first card found that is not a sticker is from OverPower, in 1997.",
+  "noteKind": "open",
+  "sticker": true,
+  "cardInstead": "alicia-masters-1997-overpower-classic-puppet-master"
+},
+{
+  "id": "alicia-masters-1997-overpower-classic-puppet-master",
+  "franchise": "Marvel",
+  "character": "Alicia Masters",
+  "year": 1997,
+  "setInfo": "Fleer Marvel OverPower: Classic, Puppet Master special card ‘Alicia Masters’, code JQ (USA, late 1997)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "alicia-masters-1997-overpower-classic-puppet-master.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. The card is named for Alicia, who stands beside her stepfather, the Puppet Master. The game was sold in random packs, so it counts as an ordinary card.",
+  "noteKind": "info"
+},
+{
+  "id": "moira-mactaggert-1987-comic-images-history-of-the-x-men-7",
+  "franchise": "Marvel",
+  "character": "Moira MacTaggert",
+  "year": 1987,
+  "setInfo": "Comic Images The History of the X-Men sticker #7 (USA, 1987)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "moira-mactaggert-1987-comic-images-history-of-the-x-men-7.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The sticker shows Charles Xavier with a dark-haired woman. The FirstEverMarvel directory lists her as Moira, whom he loved when he was a student. Her name is not on the front. Her first clear card that is not a sticker is from 1995.",
+  "noteKind": "open",
+  "sticker": true,
+  "cardInstead": "moira-mactaggert-1995-flair-marvel-annual-35"
+},
+{
+  "id": "moira-mactaggert-1995-flair-marvel-annual-35",
+  "franchise": "Marvel",
+  "character": "Moira MacTaggert",
+  "year": 1995,
+  "setInfo": "Fleer Flair Marvel Annual ’95 #35 ‘Legacy Virus’ (USA, 1995)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "moira-mactaggert-1995-flair-marvel-annual-35.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. Moira is the red-haired scientist on the left. The directory also lists Comic Images Uncanny X-Men #37, from 1990, which shows the cover of X-Men #128. We could not pick Moira out on it, so it is not used here. The first card with her name on the front is an OverPower IQ card, from late 1996.",
+  "noteKind": "open"
+},
+{
+  "id": "echo-2005-upper-deck-vs-system-mmk-097",
+  "franchise": "Marvel",
+  "character": "Echo",
+  "year": 2005,
+  "setInfo": "Upper Deck VS System, Marvel Knights MMK-097 ‘Echo, Maya Lopez’ (USA, February 2005)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "echo-2005-upper-deck-vs-system-mmk-097.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Echo, with Maya Lopez printed below. The set was sold in random packs, so it counts as an ordinary card. We have found no earlier card.",
+  "noteKind": "info"
+},
+{
+  "id": "daisy-johnson-2008-upper-deck-vs-system-mun-089",
+  "franchise": "Marvel",
+  "character": "Daisy Johnson",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Universe MUN-089 ‘Daisy Johnson, Agent of S.H.I.E.L.D.’ (USA, June 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card uses her own name. She is also known as Quake. The set was sold in random packs, so it counts as an ordinary card. One website lists an Upper Deck ‘Secret War’ Quake card from 2004, but we found no proof that it exists. We have seen it only in a watermarked shop photo, so a clean photo is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "elsa-bloodstone-2008-upper-deck-vs-system-mun-265",
+  "franchise": "Marvel",
+  "character": "Elsa Bloodstone",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Universe MUN-265 ‘Elsa Bloodstone, Foulmouthed Bombshell’ (USA, June 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Elsa Bloodstone. The set was sold in random packs, so it counts as an ordinary card. We have found no earlier card. We have seen it only in a watermarked shop photo, so a clean photo is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "skaar-2008-upper-deck-vs-system-mun-291",
+  "franchise": "Marvel",
+  "character": "Skaar",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Universe MUN-291 ‘Skaar, Son of Hulk’ (USA, June 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Skaar, the son of the Hulk. The set was sold in random packs, so it counts as an ordinary card. We have found no earlier card. We have seen it only in a watermarked shop photo, so a clean photo is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "chase-stein-2008-upper-deck-vs-system-mev-219",
+  "franchise": "Marvel",
+  "character": "Chase Stein",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Evolution MEV-219 ‘Chase Stein, Talkback’ (USA, November 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "chase-stein-2008-upper-deck-vs-system-mev-219.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Chase Stein, with his code name, Talkback, printed below. The set was sold in random packs, so it counts as an ordinary card. We have found no earlier card.",
+  "noteKind": "info"
+},
+{
+  "id": "alex-wilder-2008-upper-deck-vs-system-mev-218",
+  "franchise": "Marvel",
+  "character": "Alex Wilder",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Evolution MEV-218 ‘Alex Wilder, Child Prodigy’ (USA, November 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Alex Wilder of the Runaways. The set was sold in random packs. We have found no earlier card. A shop page confirms the name and number, but we have not seen a photo of the card.",
+  "noteKind": "info"
+},
+{
+  "id": "amadeus-cho-2008-upper-deck-vs-system-mun-191",
+  "franchise": "Marvel",
+  "character": "Amadeus Cho",
+  "year": 2008,
+  "setInfo": "Upper Deck VS System, Marvel Universe MUN-191 ‘Mastermind Excello, Amadeus Cho’ (USA, June 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Mastermind Excello, with Amadeus Cho below. The set was sold in random packs. A 2007 HeroClix piece of him is a token, which does not count. A shop page confirms the name and number, but we have not seen a photo of the card.",
+  "noteKind": "info"
+},
+{
+  "id": "toxin-2006-upper-deck-vs-system-mxm-206",
+  "franchise": "Marvel",
+  "character": "Toxin",
+  "year": 2006,
+  "setInfo": "Upper Deck VS System, X-Men MXM-206 ‘Toxin, Patrick Mulligan’ (USA, February 2006)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "toxin-2006-upper-deck-vs-system-mxm-206.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Toxin, with Patrick Mulligan printed below. The set was sold in random packs, so it counts as an ordinary card. We have found no earlier card. This copy is a foil.",
+  "noteKind": "info"
+},
+{
+  "id": "ezekiel-sims-2004-upper-deck-vs-system-msm-038",
+  "franchise": "Marvel",
+  "character": "Ezekiel Sims",
+  "year": 2004,
+  "setInfo": "Upper Deck VS System, Web of Spider-Man MSM-038 ‘Ezekiel, Spirit of the Spider’ (USA, September 2004)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ezekiel-sims-2004-upper-deck-vs-system-msm-038.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for Ezekiel. The set was sold in random packs, so it counts as an ordinary card. We have found no earlier card.",
+  "noteKind": "info"
+},
+{
+  "id": "bolivar-trask-2004-upper-deck-vs-system-mor-138",
+  "franchise": "Marvel",
+  "character": "Bolivar Trask",
+  "year": 2004,
+  "setInfo": "Upper Deck VS System, Marvel Origins MOR-138 ‘Boliver Trask, Creator of the Sentinel Program’ (USA, April 2004)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bolivar-trask-2004-upper-deck-vs-system-mor-138.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card prints his first name as ‘Boliver’. The set was sold in random packs, so it counts as an ordinary card. Fleer Ultra X-Men #42, from 1995, is sometimes sold as a Trask card, but it shows only a Sentinel.",
+  "noteKind": "info"
+},
+{
+  "id": "herbie-2005-upper-deck-vs-system-mff-002",
+  "franchise": "Marvel",
+  "character": "H.E.R.B.I.E.",
+  "year": 2005,
+  "setInfo": "Upper Deck VS System, Fantastic Four Starter Deck MFF-002 ‘H.E.R.B.I.E., Humanoid Experimental Robot B-Type Integrated Electronics’ (USA, June 2005)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "herbie-2005-upper-deck-vs-system-mff-002.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for H.E.R.B.I.E., the robot helper of the Fantastic Four. It came in a fixed starter deck, not a random pack. We have found no earlier card.",
+  "noteKind": "info"
+},
+{
+  "id": "knull-2020-heroclix-absolute-carnage-052",
+  "franchise": "Marvel",
+  "character": "Knull",
+  "year": 2020,
+  "setInfo": "WizKids Marvel HeroClix: Spider-Man and Venom: Absolute Carnage #052 ‘Knull’ character card (USA, September 2020)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "knull-2020-heroclix-absolute-carnage-052.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His portrait is in the circle at the top right. The card came with a game figure, so a standard pack card from 2021 follows. The back shows him on the cover of Venom #4. In this photo the figure hides part of the bottom edge.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "knull-2021-panini-marvel-versus-c4"
+},
+{
+  "id": "knull-2021-panini-marvel-versus-c4",
+  "franchise": "Marvel",
+  "character": "Knull",
+  "year": 2021,
+  "setInfo": "Panini Marvel Versus #C4 ‘Knull’ card (Brazil, 29 October 2021)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "knull-2021-panini-marvel-versus-c4.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Shown when oddballs are hidden. He walks alone through a field of bones, and his name is on the back. Brazil had the collection before Europe. The photo shows a copy printed in Italy. A Vs. System 2PCG Knull came out two days earlier, on 27 October 2021, but it was sold in a fixed game box.",
+  "noteKind": "info",
+  "released": "2021-10-29"
+},
+{
+  "id": "banshee-1978-dimensao-228",
+  "franchise": "Marvel",
+  "character": "Banshee",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #228 ‘Banshee’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "banshee-1978-dimensao-228.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Banshee flies alone with his cape spread, letting out his sonic scream. The album prints his name as ‘Banshee’. His first card found that is not a sticker is Terrabusi #68, from 1980.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "banshee-1980-terrabusi-68"
+},
+{
+  "id": "banshee-1980-terrabusi-68",
+  "franchise": "Marvel",
+  "character": "Banshee",
+  "year": 1980,
+  "setInfo": "Terrabusi Colección Superhéroes #68 ‘Banshee’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "banshee-1980-terrabusi-68.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/terrabusi-spain-1980"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. Banshee is the only figure, with his name and the number printed below.",
+  "noteKind": "info"
+},
+{
+  "id": "skurge-1978-dimensao-154",
+  "franchise": "Marvel",
+  "character": "Skurge",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #154 ‘O Executor’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "skurge-1978-dimensao-154.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Skurge the Executioner stands alone, without his axe. The album prints his name as ‘O Executor’. His first card found that is not a sticker is Vs. System #MAV-129, from 2005.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "skurge-2005-vs-system-mav-129"
+},
+{
+  "id": "skurge-2005-vs-system-mav-129",
+  "franchise": "Marvel",
+  "character": "Skurge",
+  "year": 2005,
+  "setInfo": "Upper Deck Vs. System: The Avengers #MAV-129 ‘Executioner, Scourge of Jotunheim’ (USA, 2005)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "skurge-2005-vs-system-mav-129.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. He holds a blade in front of a large, faint face of a woman. This is the earliest standard card found, but a 1990s card cannot be ruled out.",
+  "noteKind": "info"
+},
+{
+  "id": "fandral-1978-dimensao-208",
+  "franchise": "Marvel",
+  "character": "Fandral",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #208 ‘Fandral o Arrojado’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "fandral-1978-dimensao-208.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Fandral swings alone from a chain with a sword in his hand. The album prints his name as ‘Fandral o Arrojado’. His first card found that is not a sticker is Comic Images Marvel Universe #20, from 1987.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "fandral-1987-comic-images-marvel-universe-20"
+},
+{
+  "id": "fandral-1987-comic-images-marvel-universe-20",
+  "franchise": "Marvel",
+  "character": "Fandral",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe Series I #20 ‘Warriors Three’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "fandral-1987-comic-images-marvel-universe-20.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. He is the blond swordsman in green at the front. Hogun and Volstagg share the card equally, so it is not a cameo.",
+  "noteKind": "info"
+},
+{
+  "id": "doc-samson-1978-dimensao-148",
+  "franchise": "Marvel",
+  "character": "Doc Samson",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #148 ‘Sansão’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "doc-samson-1978-dimensao-148.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Doc Samson flexes alone with green hair and a red shirt. The album prints his name as ‘Sansão’. His first card found that is not a sticker is Comic Images Marvel Universe #86, from 1987.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "doc-samson-1987-comic-images-marvel-universe-86"
+},
+{
+  "id": "doc-samson-1987-comic-images-marvel-universe-86",
+  "franchise": "Marvel",
+  "character": "Doc Samson",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe Series I #86 ‘Doc Samson’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "doc-samson-1987-comic-images-marvel-universe-86.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. He stands alone, and his name is below the picture.",
+  "noteKind": "info"
+},
+{
+  "id": "nighthawk-1978-dimensao-86",
+  "franchise": "Marvel",
+  "character": "Nighthawk",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #86 ‘Cavaleiro da Noite’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "nighthawk-1978-dimensao-86.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Nighthawk stands alone with his red winged cape open. The album prints his name as ‘Cavaleiro da Noite’. His first card found that is not a sticker is Terrabusi #59, from 1980.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "nighthawk-1980-terrabusi-59"
+},
+{
+  "id": "nighthawk-1980-terrabusi-59",
+  "franchise": "Marvel",
+  "character": "Nighthawk",
+  "year": 1980,
+  "setInfo": "Terrabusi Colección Superhéroes #59 ‘Nighthawk’ (Argentina, 260 pieces), printed © 1980 Marvel Comics Group",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "nighthawk-1980-terrabusi-59.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/terrabusi-spain-1980"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. Nighthawk is the only figure, with his name and the number printed below.",
+  "noteKind": "info"
+},
+{
+  "id": "beetle-1978-dimensao-95",
+  "franchise": "Marvel",
+  "character": "Beetle",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #95 ‘Besouro’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "beetle-1978-dimensao-95.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The Beetle swoops down alone with his orange wings open and suckers on his fingers. The album prints his name as ‘Besouro’. His first card found that is not a sticker is Comic Images The Best of John Byrne #34, from 1989.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "beetle-1989-comic-images-best-of-byrne-34"
+},
+{
+  "id": "beetle-1989-comic-images-best-of-byrne-34",
+  "franchise": "Marvel",
+  "character": "Beetle",
+  "year": 1989,
+  "setInfo": "Comic Images The Best of John Byrne #34 ‘Beetle’ (USA, 1989)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "beetle-1989-comic-images-best-of-byrne-34.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. He stands alone in his later green and purple armour.",
+  "noteKind": "info"
+},
+{
+  "id": "madame-masque-1978-dimensao-106",
+  "franchise": "Marvel",
+  "character": "Madame Masque",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #106 ‘Madame Masque’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "madame-masque-1978-dimensao-106.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Madame Masque leaps alone in a blue suit, and no mask is drawn. The album prints her name as ‘Madame Masque’. Her first card found that is not a sticker is Rittenhouse Women of Marvel #34, from 2008.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "madame-masque-2008-rittenhouse-women-of-marvel-34"
+},
+{
+  "id": "madame-masque-2008-rittenhouse-women-of-marvel-34",
+  "franchise": "Marvel",
+  "character": "Madame Masque",
+  "year": 2008,
+  "setInfo": "Rittenhouse Women of Marvel #34 ‘Madame Masque’ (USA, 9 April 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "madame-masque-2008-rittenhouse-women-of-marvel-34.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. She stands alone in her gold mask and holds a pistol.",
+  "noteKind": "info",
+  "released": "2008-04-09"
+},
+{
+  "id": "union-jack-1978-dimensao-146",
+  "franchise": "Marvel",
+  "character": "Union Jack",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #146 ‘Union Jack’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "union-jack-1978-dimensao-146.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Union Jack kicks towards the viewer, alone, with the flag on his chest. The album prints his name as ‘Union Jack’. His first card found that is not a sticker is Impel Marvel Universe II #24, from 1991.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "union-jack-1991-impel-marvel-universe-24"
+},
+{
+  "id": "union-jack-1991-impel-marvel-universe-24",
+  "franchise": "Marvel",
+  "character": "Union Jack",
+  "year": 1991,
+  "setInfo": "Impel Marvel Universe Series II #24 ‘Union Jack’ (USA, 1991, 162 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "union-jack-1991-impel-marvel-universe-24.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. He stands alone on a rooftop at night. Three men have used the name, and the third, Joey Chapman, arrived in 1981.",
+  "noteKind": "info"
+},
+{
+  "id": "attuma-1978-dimensao-244",
+  "franchise": "Marvel",
+  "character": "Attuma",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #244 ‘Attuma’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "attuma-1978-dimensao-244.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Attuma rests alone on his sword in a horned helmet. The album prints his name as ‘Attuma’. His first card found that is not a sticker is Colossal Conflicts #5, from 1987.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "attuma-1987-colossal-5"
+},
+{
+  "id": "attuma-1987-colossal-5",
+  "franchise": "Marvel",
+  "character": "Attuma",
+  "year": 1987,
+  "setInfo": "Comic Images Marvel Universe II: Colossal Conflicts #5 ‘Attuma’ (USA, 1987, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "attuma-1987-colossal-5.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. He stands over a crowd of fallen heroes and fighters, and the card is named after him.",
+  "noteKind": "info"
+},
+{
+  "id": "shanna-the-she-devil-1978-dimensao-26",
+  "franchise": "Marvel",
+  "character": "Shanna the She-Devil",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #26 ‘She Devil’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "shanna-the-she-devil-1978-dimensao-26.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Shanna crouches alone in a leopard-print costume, with ‘She-Devil’ in big letters beside her. The album prints her name as ‘She Devil’. She is also on #169. Her first card found that is not a sticker is FTCC #27, from 1984.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "shanna-the-she-devil-1984-ftcc-27"
+},
+{
+  "id": "shanna-the-she-devil-1984-ftcc-27",
+  "franchise": "Marvel",
+  "character": "Shanna the She-Devil",
+  "year": 1984,
+  "setInfo": "FTCC Marvel Superheroes First Issue Covers #27 ‘Shanna the She-Devil’ (USA, 1984, 60 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "shanna-the-she-devil-1984-ftcc-27.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. The card shows the cover of her first issue, and she swings on a vine in the middle.",
+  "noteKind": "info"
+},
+{
+  "id": "charlie-27-1978-dimensao-118",
+  "franchise": "Marvel",
+  "character": "Charlie-27",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #118 ‘Guardião da Galáxia’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "charlie-27-1978-dimensao-118.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Charlie-27 charges forward alone in a blue suit with a star on his mask. The album prints his name as ‘Guardião da Galáxia’. His first card found that is not a sticker is Impel Marvel Universe #84, from 1990.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "charlie-27-1990-impel-marvel-universe-84"
+},
+{
+  "id": "charlie-27-1990-impel-marvel-universe-84",
+  "franchise": "Marvel",
+  "character": "Charlie-27",
+  "year": 1990,
+  "setInfo": "Impel Marvel Universe Series I #84 ‘Guardians of the Galaxy’ (USA, 1990, 162 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "yondu-1990-impel-84.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. This is a team card of the original Guardians. Charlie-27 is the big bare-chested man with grey hair. His first later card as the subject is Impel Marvel Universe III #55, from 1992.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "charlie-27-1992-impel-marvel-universe-series-iii-55"
+},
+{
+  "id": "charlie-27-1992-impel-marvel-universe-series-iii-55",
+  "franchise": "Marvel",
+  "character": "Charlie-27",
+  "year": 1992,
+  "setInfo": "Impel Marvel Universe Series III #55 ‘Charlie-27’ (USA, 1992, 200 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "charlie-27-1992-impel-marvel-universe-series-iii-55.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "Shown when cameos are hidden. Charlie-27 reaches out with one hand and holds a large gun in the other.",
+  "noteKind": "info"
+},
+{
+  "id": "starhawk-1978-dimensao-188",
+  "franchise": "Marvel",
+  "character": "Starhawk",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #188 ‘Pássaro da Galáxia’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "starhawk-1978-dimensao-188.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Starhawk flies towards the viewer, alone, with blue wings. The album prints his name as ‘Pássaro da Galáxia’. His first card found that is not a sticker is Impel Marvel Universe #84, from 1990.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "starhawk-1990-impel-marvel-universe-84"
+},
+{
+  "id": "starhawk-1990-impel-marvel-universe-84",
+  "franchise": "Marvel",
+  "character": "Starhawk",
+  "year": 1990,
+  "setInfo": "Impel Marvel Universe Series I #84 ‘Guardians of the Galaxy’ (USA, 1990, 162 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "yondu-1990-impel-84.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. This is a team card of the original Guardians. Starhawk is in blue with tall yellow fins on his head. His first later card as the subject is Impel Marvel Universe III #69, from 1992.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "starhawk-1992-impel-marvel-universe-series-iii-69"
+},
+{
+  "id": "starhawk-1992-impel-marvel-universe-series-iii-69",
+  "franchise": "Marvel",
+  "character": "Starhawk",
+  "year": 1992,
+  "setInfo": "Impel Marvel Universe Series III #69 ‘Starhawk’ (USA, 1992, 200 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "starhawk-1992-impel-marvel-universe-series-iii-69.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "Shown when cameos are hidden. Starhawk flies alone in a dark suit covered in stars.",
+  "noteKind": "info"
+},
+{
+  "id": "vance-astro-1978-dimensao-185",
+  "franchise": "Marvel",
+  "character": "Vance Astro",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #185 ‘Defensor da Galáxia’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "vance-astro-1978-dimensao-185.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/sets/dimensao-1978"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Vance Astro runs alone in his blue and red suit. The album prints his name as ‘Defensor da Galáxia’. That means ‘Defender of the Galaxy’. He later took the name Major Victory. His first card found that is not a sticker is Impel Marvel Universe #84, from 1990.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "vance-astro-1990-impel-marvel-universe-84"
+},
+{
+  "id": "vance-astro-1990-impel-marvel-universe-84",
+  "franchise": "Marvel",
+  "character": "Vance Astro",
+  "year": 1990,
+  "setInfo": "Impel Marvel Universe Series I #84 ‘Guardians of the Galaxy’ (USA, 1990, 162 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "yondu-1990-impel-84.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "Shown when stickers are hidden. This is a team card of the original Guardians. Vance Astro is in the pale blue and white suit, in front of Charlie-27. His first later card as the subject is Impel Marvel Universe III #10, from 1992.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "vance-astro-1992-impel-marvel-universe-series-iii-10"
+},
+{
+  "id": "vance-astro-1992-impel-marvel-universe-series-iii-10",
+  "franchise": "Marvel",
+  "character": "Vance Astro",
+  "year": 1992,
+  "setInfo": "Impel Marvel Universe Series III #10 ‘Major Victory’ (USA, 1992, 200 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "vance-astro-1992-impel-marvel-universe-series-iii-10.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "Shown when cameos are hidden. Vance Astro, as Major Victory, lifts Captain America’s shield over his head.",
+  "noteKind": "info"
 }
 ]
