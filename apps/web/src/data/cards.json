@@ -50929,24 +50929,29 @@
     "noteKind": "info"
   },
   {
-    "id": "sabretooth-1987-history-of-the-x-men-54",
+    "id": "sabretooth-1987-history-of-the-x-men-51",
     "franchise": "X-Men",
     "character": "Sabretooth",
     "year": 1987,
-    "setInfo": "Comic Images History of the X-Men sticker #54 (USA, 1987)",
+    "setInfo": "Comic Images History of the X-Men sticker #51, Sabretooth and Wolverine (USA, 1987)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "sabretooth-1987-history-of-the-x-men-54.jpg",
+    "image": "sabretooth-1987-history-of-the-x-men-51.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Earliest card found. Seller photos and titles name History of the X-Men as Sticker II and Colossal Conflicts as the second card series. His first non-sticker card is a team picture.",
+    "note": "Sabretooth lunges at Wolverine. He is also on #54 of the same set, where he is alone, but #51 is the lower number. Seller photos and titles name History of the X-Men as Sticker II and Colossal Conflicts as the second card series. His first non-sticker card is a team picture.",
     "noteKind": "info",
     "sticker": true,
-    "cardInstead": "sabretooth-1987-colossal-conflicts-48"
+    "cardInstead": "sabretooth-1987-colossal-conflicts-48",
+    "credit": {
+      "what": "Scan via",
+      "name": "FirstEverMarvel",
+      "url": "https://firstevermarvel.com/sets/comic-images-xmen-1987"
+    }
   },
   {
     "id": "sabretooth-1987-colossal-conflicts-48",
