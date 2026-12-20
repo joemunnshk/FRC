@@ -50071,7 +50071,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The earliest Mary Jane sticker found. The album text names her. The sticker number is not confirmed, and she appears on more than one sticker, so a lower one may exist. Her first card that is not a sticker came in 1988.",
+    "note": "The earliest Mary Jane sticker found. The album text names her. Its back cover prints © 1978, but also a Milan publishing registration from 1979, so we date it to 1979. The sticker number is not confirmed, and she appears on more than one sticker, so a lower one may exist. Her first card that is not a sticker came in 1988.",
     "noteKind": "info",
     "sticker": true,
     "cardInstead": "mary-jane-watson-1988-comic-images-heroic-origins-46"
@@ -50098,8 +50098,8 @@
     "id": "gwen-stacy-1979-solaris-225",
     "franchise": "Spider-Man",
     "character": "Gwen Stacy",
-    "year": 1979,
-    "setInfo": "Solaris ‘I Fantastici Quattro e l’Uomo Ragno’ sticker #225, Gog and Gwen Stacy (Italy, about 1979)",
+    "year": 1978,
+    "setInfo": "Solaris ‘I Fantastici Quattro e l’Uomo Ragno’ sticker #225, Gog and Gwen Stacy (Italy, 1978)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "gwen-stacy-1979-solaris-225.jpg",
@@ -50114,7 +50114,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The earliest Gwen sticker found. She is a small figure in front of the monster Gog, so it counts as a cameo. The number was worked out from numbered stickers on the same page. A sticker that stars her came in 1987.",
+    "note": "The earliest Gwen sticker found. She is a small figure in front of the monster Gog, so it counts as a cameo. The number was worked out by counting from numbered spaces on the album pages. The stickers print © 1978 and the album © 1978/79, so it may have been sold into 1979. A sticker that stars her came in 1987.",
     "noteKind": "info",
     "sticker": true,
     "cardInstead": "gwen-stacy-1992-impel-marvel-universe-197",
@@ -50341,8 +50341,8 @@
     "id": "prowler-1979-solaris-204",
     "franchise": "Spider-Man",
     "character": "Prowler",
-    "year": 1979,
-    "setInfo": "Solaris ‘I Fantastici Quattro e l’Uomo Ragno’ sticker #204, Prowler and Spider-Man (Italy, about 1979)",
+    "year": 1978,
+    "setInfo": "Solaris ‘I Fantastici Quattro e l’Uomo Ragno’ sticker #204, Prowler and Spider-Man (Italy, 1978)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "prowler-1979-solaris-204.jpg",
@@ -50357,7 +50357,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The earliest Prowler found. He has a run of stickers, and this is the lowest number. It was worked out from numbered stickers on the same page. His first card that is not a sticker came in 1989.",
+    "note": "The earliest Prowler found. He has a run of stickers, and this is the lowest number, worked out by counting from numbered spaces on the album pages. The stickers print © 1978 and the album © 1978/79, so it may have been sold into 1979. His first card that is not a sticker came in 1989.",
     "noteKind": "info",
     "sticker": true,
     "cardInstead": "prowler-1989-comic-images-mcfarlane-13"
@@ -58749,6 +58749,31 @@
   "noteKind": "info"
 },
 {
+  "id": "ronan-the-accuser-1978-dimensao-126",
+  "franchise": "Marvel",
+  "character": "Ronan the Accuser",
+  "year": 1978,
+  "setInfo": "Dimensão Cultural Figurinhas Super Heróis sticker #126 ‘Cap. Marvel em perigo’ (Brazil, 1978, 252 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ronan-the-accuser-1978-dimensao-126.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "FirstEverMarvel",
+    "url": "https://firstevermarvel.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The caption means ‘Captain Marvel in danger’ and does not name the villain. We identify him as Ronan from the green suit, the hood with long flaps and the blue skin. An Italian Solaris album, © 1978/79, has a close-up of him on sticker #50, in a story that names the Kree. His first card that is not a sticker is from 1997.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "ronan-the-accuser-1997-overpower-monumental-kree"
+},
+{
   "id": "ronan-the-accuser-1997-overpower-monumental-kree",
   "franchise": "Marvel",
   "character": "Ronan the Accuser",
@@ -58761,9 +58786,9 @@
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
-    "rookies"
+    "cards-only"
   ],
-  "note": "Ronan is alone on the card, and his name is printed up the side. The game was sold in random packs, so it counts as an ordinary card.",
+  "note": "Shown when stickers are hidden. Ronan is alone on the card, and his name is printed up the side. The game was sold in random packs, so it counts as an ordinary card.",
   "noteKind": "info"
 },
 {
