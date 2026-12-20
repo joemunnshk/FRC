@@ -111,3 +111,42 @@ Not entered, and why:
 - Rilakkuma: the 2013 deck draws the bear as a BE@RBRICK toy; needs a ruling.
 - G.I. Joe: 1985 Triple Win sticker #11 'Snake Eyes & Timber' may predate the
   Snake Eyes entry. Not seen.
+
+## Firsts not held by the lead character (20 December 2026)
+
+Joe asked why a Dalek held Doctor Who. All franchise firsts were listed and the
+ones not on the lead checked. A supporting character keeps the first when their
+card really is the lowest number.
+
+Fixed in code:
+
+- **Doctor Who**: card #1 shows the Doctor and the Daleks. File order gave it to
+  the Dalek; the Doctor has it now (`UNIVERSE_LEAD` in universes.ts, used only
+  for exact ties). With cameos hidden the Dalek keeps it, because the Doctor is
+  tagged a cameo there (seen from behind).
+- **Avatar**: the number reader took `AME071` as card 1, so Suki beat Zuko
+  (`AME003`). Codes run into the number now read in full. Release dates added:
+  Master of Elements 2006-02, the Burger King promos 28 August 2006.
+- **The Simpsons**: Marge's card #1 beats Bart's sticker #1 (a card beats a
+  sticker on the same number in the same set).
+- **One Piece, oddballs hidden**: Luffy C69, not Sanji C80 (same misreading).
+- **Wednesday**: merged into The Addams Family, where Wednesday is filed.
+
+`node scripts/first-card-audit.js` now lists any card shared by two characters
+where no lead is named.
+
+Missing entries found on the way, for Card Research:
+
+| Franchise | Missing | Why it matters |
+|---|---|---|
+| Avatar | Commander Zhao, Master of Elements AME001 | lower than Zuko AME003, so he would be the first |
+| Jujutsu Kaisen | Yuji Itadori | named and pictured on the same wafer card as Gojo; he is the lead |
+| Skylanders | Spyro | in the same October 2011 Starter Pack as Gill Grunt; he is the lead (check how he is filed against Spyro the Dragon) |
+| Star Trek | Dr McCoy, 1967 Leaf #1 | on the card with Spock |
+| The Goonies | Mikey, 1985 Topps #1 | the title card paints the four boys; only Chunk is indexed |
+| Masters of the Universe | He-Man in the 1983 Panini album | Skeletor is dated to that album (#1), He-Man still to Topps 1984 |
+
+Checked and right as they stand: Star Trek (Spock and McCoy on #1, Kirk #2),
+Looney Tunes (Sylvester and Tweety #1, Bugs #3), Scooby-Doo (Shaggy and Velma
+#6, Scooby #23), The Muppets (Miss Piggy #1, Kermit #6), Mortal Kombat (Shang
+Tsung #1), G.I. Joe (Scarlett #1), Warcraft (Boris #1), Paw Patrol (Marshall #1).

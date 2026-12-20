@@ -3,10 +3,10 @@ import raw from '../data/cards.json'
 import HEAD_IDS from '../data/heads.json'
 import POKEDEX from '../data/pokedex.json'
 import CONCEPTS from '../data/search-concepts.json'
-import { firstsUniverse, getUniverse } from './universes'
+import { UNIVERSE_LEAD, firstsUniverse, getUniverse } from './universes'
 export * from './cardBasics'
 import type { Card, Category, DexEntry, Tab, View } from './cardBasics'
-import { TAB_IDS, compareChronologically } from './cardBasics'
+import { TAB_IDS, compareChronologically, getSetKey } from './cardBasics'
 import { dexArt, setFranchiseFirstIds } from './cardBasics'
 
 export const cards = raw as Card[]
@@ -48,8 +48,13 @@ function printedNumber(setInfo: string): number | null {
   // Charizard at No.006 ahead of it.
   const text = setInfo.replace(/\bComic\s*#\s*\d+/gi, '')
   const match =
+    // #P3/S01-01T — Weiss Schwarz: title, side and set, then the card.
+    text.match(/#\s*[A-Z0-9]+\/[A-Z]{1,3}\d+-0*(\d{1,3})(?=[A-Z]?\b)/) ??
     // #OP01-001, #G4-01 — a hash, a set code, then the card.
-    text.match(/#\s*[A-Z]{1,4}\d*[-\s]?0*(\d{1,3})\b/) ??
+    text.match(/#\s*[A-Z]{1,4}\d*[-\s]0*(\d{1,3})\b/) ??
+    // #AME071, #C12 — a code run straight into the card number. Every digit
+    // is the number: reading only the last one made Suki's AME071 card 1.
+    text.match(/#\s*[A-Z]{1,4}0*(\d{1,3})\b/) ??
     // GD01-001, OP01-001 — the same shape with no hash in front of it, and
     // without this Gundam and the Lord of the Rings TCG read as having no
     // number at all when both are on their set's card 1.
@@ -143,6 +148,13 @@ function releaseKey(card: Card): string | null {
   return `${m[2]}-${String(MONTHS.indexOf(m[1]) + 1).padStart(2, '0')}`
 }
 
+/** One set, whether the entry is its card or its sticker ("Topps The Simpsons
+    sticker #1" and "Topps The Simpsons #1"). */
+function sameSet(a: Card, b: Card): boolean {
+  const key = (c: Card) => getSetKey(c.setInfo).replace(/\s*\bstickers?\b/gi, '').trim()
+  return key(a) === key(b)
+}
+
 function firstPerUniverse(pool: Card[]): Card[] {
   const best = new Map<string, Card>()
   for (const card of pool) {
@@ -176,6 +188,16 @@ function firstPerUniverse(pool: Card[]): Card[] {
     const a = printedNumber(card.setInfo) ?? Infinity
     const b = printedNumber(held.setInfo) ?? Infinity
     if (a < b) best.set(universe, card)
+    else if (a === b && sameSet(card, held)) {
+      // Same number in the same set. A card beats a sticker (Joe, 9 Dec).
+      // After that it is usually one card showing two characters, and the
+      // lead takes it: a Dalek held Doctor Who on the Doctor's own card only
+      // because its entry came first in the file (20 Dec).
+      const lead = UNIVERSE_LEAD[universe]
+      if (!!card.sticker !== !!held.sticker) {
+        if (held.sticker) best.set(universe, card)
+      } else if (lead && card.character === lead) best.set(universe, card)
+    }
   }
   return [...best.values()]
 }

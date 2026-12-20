@@ -176,6 +176,9 @@
 # Better Call Saul merged into Breaking Bad (Joe, 17 Dec 2026).
 /franchise/better-call-saul   /franchise/breaking-bad/   301
 /franchise/better-call-saul/  /franchise/breaking-bad/   301
+# Wednesday merged into The Addams Family, the same rule (20 Dec 2026).
+/franchise/wednesday   /franchise/the-addams-family/   301
+/franchise/wednesday/  /franchise/the-addams-family/   301
 
 # Dynamic rules (placeholders or *) must stay last. Cloudflare Pages counts
 # every rule below the first dynamic one against its 100 dynamic redirects

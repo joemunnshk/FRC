@@ -89,6 +89,8 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   // Prime's 2007 film #1 are already filed under the parent.
   'Better Call Saul': 'Breaking Bad',
   'Transformers (film)': 'Transformers',
+  // Wednesday herself is filed under The Addams Family (1964).
+  'Wednesday': 'The Addams Family',
   'VS System': 'Marvel',
   'OverPower': 'Marvel',
   'Dragon Ball Super Card Game': 'Dragon Ball',
@@ -111,4 +113,41 @@ export function firstsUniverse(franchise: string): string {
 export function getUniverse(franchise: string): string {
   const name = franchise.trim()
   return FRANCHISE_UNIVERSE[name] ?? name
+}
+
+/**
+ * Who the franchise is about. Used only to break an exact tie for the
+ * franchise first: two characters on the same card, or on cards of one set
+ * that print no number. It never beats an earlier date or a lower number.
+ */
+export const UNIVERSE_LEAD: Record<string, string> = {
+  'Breaking Bad': 'Walter White',
+  'Danny Phantom': 'Danny Phantom',
+  'Doctor Who': 'The Doctor',
+  'Dragon Ball': 'Son Goku',
+  'Family Guy': 'Peter Griffin',
+  'Gremlins': 'Gizmo',
+  'Harry Potter': 'Harry Potter',
+  'Jak and Daxter': 'Jak',
+  'Kingdom Hearts': 'Sora',
+  'Lost': 'Jack Shephard',
+  'Minecraft': 'Steve',
+  'Mobile Suit Gundam': 'RX-78-2 Gundam',
+  'Nintendo': 'Mario',
+  'One Piece': 'Monkey D. Luffy',
+  'Peaky Blinders': 'Thomas Shelby',
+  'Pokémon': 'Pikachu',
+  'Portal': 'Chell',
+  'Ratchet & Clank': 'Ratchet',
+  'Rick and Morty': 'Rick Sanchez',
+  'Seinfeld': 'Jerry Seinfeld',
+  'Shrek': 'Shrek',
+  'Squid Game': 'Seong Gi-hun',
+  'Stranger Things': 'Eleven',
+  'The Big Bang Theory': 'Sheldon Cooper',
+  'The Flintstones': 'Fred Flintstone',
+  'The Powerpuff Girls': 'Blossom',
+  'The Sopranos': 'Tony Soprano',
+  'The Walking Dead': 'Rick Grimes',
+  'Uncharted': 'Nathan Drake',
 }

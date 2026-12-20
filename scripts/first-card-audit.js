@@ -18,7 +18,7 @@ const cards = require(__dirname + '/../apps/web/src/data/cards.json')
   .map((c) => ({ ...c, ...details[c.id] }))
 const src = fs.readFileSync(__dirname + '/../apps/web/src/lib/universes.ts', 'utf8')
 const map = {}
-for (const line of src.split('\n')) {
+for (const line of src.split('UNIVERSE_LEAD')[0].split('\n')) {
   const g = line.match(/^\s*'([^']+)':\s*'([^']+)',/)
   if (g) map[g[1]] = g[2]
 }
@@ -28,7 +28,9 @@ const num = (s) => {
   // and card numbers come lettered as often as not (#OP01-001, #G4-01).
   const t = s.replace(/\bComic\s*#\s*\d+/gi, '')
   const a =
-    t.match(/#\s*[A-Z]{1,4}\d*[-\s]?0*(\d{1,3})\b/) ||
+    t.match(/#\s*[A-Z0-9]+\/[A-Z]{1,3}\d+-0*(\d{1,3})(?=[A-Z]?\b)/) ||
+    t.match(/#\s*[A-Z]{1,4}\d*[-\s]0*(\d{1,3})\b/) ||
+    t.match(/#\s*[A-Z]{1,4}0*(\d{1,3})\b/) ||
     t.match(/\b[A-Z]{2,4}\d{1,2}-0*(\d{1,3})\b/) ||
     t.match(/#\s*0*(\d{1,3})(?=[A-Za-z]\d)/) ||
     t.match(/#\s*0*(\d{1,3})\b/) ||
@@ -51,6 +53,10 @@ const rel = (c) => {
 // stand-ins are never firsts (lib/cards.ts isStandIn)
 const standIn = (c) => ['pokemon-tcg', 'cards-only', 'ordinary-only', 'starring-only'].some((k) => c.categories.includes(k))
 const best = new Map()
+const undecided = []
+const LEAD = {}
+for (const m of src.split('UNIVERSE_LEAD')[1].matchAll(/^\s*'((?:[^'\\]|\\.)+)': '((?:[^'\\]|\\.)+)',/gm)) LEAD[m[1].replace(/\\'/g, "'")] = m[2].replace(/\\'/g, "'")
+const tieKey = (c) => c.setInfo.split(/[#(—–'‘’"“”]/)[0].split(/[,;]/)[0].replace(/^\s*(?:c\.\s*)?\d{4}s?\b[\s:-]*/i, '').replace(/\s*\bstickers?\b/gi, '').trim()
 for (const c of cards) {
   if (standIn(c) || c.setInfo.match(/^(No trading card release|No card identified)/)) continue
   const u = U(c.franchise)
@@ -59,7 +65,16 @@ for (const c of cards) {
   if (c.year !== h.year) { if (c.year < h.year) best.set(u, c); continue }
   const ra = rel(c), rb = rel(h)
   if (ra && rb) { const n = Math.min(ra.length, rb.length); if (ra.slice(0, n) !== rb.slice(0, n)) { if (ra.slice(0, n) < rb.slice(0, n)) best.set(u, c); continue } }
-  if ((num(c.setInfo) ?? Infinity) < (num(h.setInfo) ?? Infinity)) best.set(u, c)
+  const nc = num(c.setInfo) ?? Infinity, nh = num(h.setInfo) ?? Infinity
+  if (nc < nh) best.set(u, c)
+  else if (nc === nh && tieKey(c) === tieKey(h)) {
+    // Same card, or one unnumbered set: card over sticker, then the lead.
+    if (!!c.sticker !== !!h.sticker) { if (h.sticker) best.set(u, c) }
+    else if (LEAD[u] === c.character) best.set(u, c)
+    // Two characters on one photo and nobody named as the lead: file order
+    // decides, which is how a Dalek came to hold Doctor Who.
+    else if (c.image && c.image === h.image && !LEAD[u]) undecided.push(`${u}: ${h.character} or ${c.character}`)
+  }
 }
 
 const rows = []
@@ -106,3 +121,4 @@ for (const c of cards.filter((x) => x.categories.includes('tcg'))) {
   const label = n === null ? 'no number' : '#' + n
   if (n === null || n > 1) console.log('  ' + label.padEnd(10), c.franchise.padEnd(26), c.character)
 }
+if (undecided.length) console.log(`\nOne card, two characters, no lead named in UNIVERSE_LEAD (file order decides):\n  ${undecided.join('\n  ')}`)
