@@ -11131,3 +11131,274 @@ html, body { overscroll-behavior-y: none; }
   border-color: transparent;
   background: #262b33;
 }
+
+/* ---------------------------------------------------------------------------
+   Sharing, the price up top and the daily game (Joe, 20 Dec 2026).
+   --------------------------------------------------------------------------- */
+.detail-page .detail-info > p.detail-hook,
+.detail-hook {
+  margin: 0.7rem 0 0;
+  max-width: 34ch;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+
+.detail-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.1rem;
+  margin-top: 1.1rem;
+}
+
+.detail-price {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #e8e8ec;
+}
+
+.detail-price strong,
+.hero-price strong {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--value);
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-price {
+  margin: 0.55rem 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.hero-price strong {
+  font-size: 1.1rem;
+}
+
+.share-btn,
+.daily-next {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 40px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ctl-solid-on);
+  color: var(--ink);
+  font: 500 0.88rem/1 var(--sans);
+  cursor: pointer;
+}
+
+.share-btn:hover {
+  background: #35353c;
+}
+
+.share-btn:active,
+.daily-next:active {
+  transform: scale(0.96);
+}
+
+/* The top bar: plain words, then Random as the one filled button. */
+.topbar-link {
+  color: var(--ink-soft);
+  font: 500 0.82rem/1 var(--sans);
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.topbar-link:hover,
+.topbar-link[aria-current='page'] {
+  color: #fff;
+}
+
+@media (min-width: 641px) {
+  .topbar-links .topbar-random {
+    height: 2.1rem;
+    padding: 0 0.9rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--ink);
+    box-shadow: none;
+    color: var(--bg-page);
+    font: 600 0.82rem/1 var(--sans);
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .topbar-links .topbar-random:hover { background: #fff; }
+  .topbar-links .topbar-random::after { display: none; }
+  .topbar-links .topbar-random svg { color: inherit; }
+  .topbar-links .topbar-random-text {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}
+
+@media (max-width: 860px) {
+  .topbar-links { gap: 0.8rem; }
+}
+
+/* The game. */
+.daily-page {
+  max-width: 760px;
+}
+
+.daily-page h1:focus {
+  outline: none;
+}
+
+.daily-page .new-lede {
+  margin-bottom: 1.25rem;
+}
+
+.daily-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  min-height: 400px;
+}
+
+.daily-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 1rem;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background: var(--ctl-solid);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.daily-choice:hover:not(:disabled) {
+  background: var(--ctl-solid-hover);
+}
+
+.daily-choice:focus-visible {
+  border-color: var(--ink);
+  outline: none;
+}
+
+.daily-choice:disabled {
+  cursor: default;
+}
+
+.daily-choice.is-first {
+  border-color: var(--value);
+}
+
+.daily-choice.is-second .daily-picture {
+  opacity: 0.55;
+}
+
+.daily-picture {
+  display: grid;
+  grid-template: 100% / 100%;
+  place-items: center;
+  width: 100%;
+  height: 290px;
+}
+
+.daily-face {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+}
+
+.daily-card {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.daily-name {
+  margin-top: 0.8rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.daily-year {
+  margin-top: 0.3rem;
+  min-height: 1.5em;
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+}
+
+.daily-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 44px;
+  margin-top: 1rem;
+}
+
+.daily-foot p {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.4;
+}
+
+.daily-next {
+  flex: none;
+  min-height: 44px;
+  background: var(--ink);
+  color: var(--bg-page);
+  font-weight: 600;
+}
+
+.daily-yes { color: var(--value); }
+.daily-no { color: #ff7a70; }
+
+.daily-score {
+  margin: 0.5rem 0 1rem;
+  font: 700 3rem/1 var(--condensed);
+}
+
+.daily-end {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.daily-end p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.daily-results {
+  display: grid;
+  gap: 0.8rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  line-height: 1.45;
+}
+
+.daily-results li {
+  display: grid;
+  grid-template-columns: 3.6rem 1fr;
+}
+
+.daily-results a {
+  color: var(--ink);
+  text-underline-offset: 0.18em;
+}
+
+@media (max-width: 640px) {
+  .daily-pair { min-height: 320px; gap: 0.5rem; }
+  .daily-choice { padding: 0.75rem 0.5rem; }
+  .daily-picture { height: 215px; }
+  .daily-face { width: 120px; height: 120px; }
+  .daily-foot { flex-direction: column; align-items: stretch; }
+}

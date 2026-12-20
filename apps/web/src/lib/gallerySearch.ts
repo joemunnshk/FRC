@@ -47,11 +47,11 @@ export const VIEWS: View[] = ['gallery', 'checklist']
 /** The tab the site opens on. Must be a member of TABS. */
 export const DEFAULT_TAB: Tab = 'rookies'
 
-/** Every list reads best in the order it happened. */
+/** Rookies open on the characters everyone knows (Joe, 20 Dec 2026). */
 export const DEFAULT_SORT: Record<Tab, SortKey> = {
   universe: 'oldest',
   tcg: 'oldest',
-  rookies: 'oldest',
+  rookies: 'iconic',
   // The Pokédex's own order is the one every player already knows.
   pokemon: 'dex',
 }

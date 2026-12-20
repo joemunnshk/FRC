@@ -1,8 +1,8 @@
 import { Link } from '@tanstack/react-router'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { cards } from '../lib/cards'
+import { headlinePrice } from '../lib/cardBasics'
 import { retryImage } from '../lib/retryImage'
-import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { LogoMark } from './Logo'
 import { SiteSearch } from './SiteSearch'
 
@@ -190,13 +190,11 @@ export function Hero({ onRandom, heading }: { onRandom?: () => void; heading?: s
               <span className="hero-link-arrow" aria-hidden="true">→</span>
             </button>
           )}
-          {SUBMISSIONS_OPEN && (
-            <Link to="/contribute/" search={{ kind: 'correction' }} className="hero-link">
-              <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><path d="M10.5 2.8l2.7 2.7-7.4 7.4H3.1v-2.7z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" /></svg>
-              <span>Suggest Changes</span>
-              <span className="hero-link-arrow" aria-hidden="true">→</span>
-            </Link>
-          )}
+          <Link to="/daily/" className="hero-link">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" className="hero-link-icon"><rect x="2" y="3" width="5" height="7.5" rx="1" fill="none" stroke="currentColor" strokeWidth="1.3" /><rect x="9" y="5.5" width="5" height="7.5" rx="1" fill="none" stroke="currentColor" strokeWidth="1.3" /></svg>
+            <span>Daily Game</span>
+            <span className="hero-link-arrow" aria-hidden="true">→</span>
+          </Link>
         </nav>
       </div>
 
@@ -249,6 +247,11 @@ export function Hero({ onRandom, heading }: { onRandom?: () => void; heading?: s
                 </h2>
                 <p className="hero-story">{s.story}</p>
                 <p className="hero-set">{s.set}</p>
+                {headlinePrice(s.card) && (
+                  <p className="hero-price">
+                    <strong>{headlinePrice(s.card)!.figure}</strong> {headlinePrice(s.card)!.label}
+                  </p>
+                )}
               </div>
             ))}
           </div>

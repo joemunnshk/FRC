@@ -19,6 +19,7 @@ export const METHOD_TITLE = `Definition of a rookie card | ${SITE}`
 export const CONTRIBUTE_TITLE = `Send correction/suggestion | ${SITE}`
 export const EGGS_TITLE = `What is hidden in here | ${SITE}`
 export const NEW_TITLE = `Recently added | ${SITE}`
+export const DAILY_TITLE = `Which came first? The daily rookie card game | ${SITE}`
 export const TERMS_TITLE = `Terms of use | ${SITE}`
 export const PRIVACY_TITLE = `Privacy policy | ${SITE}`
 export const NOT_FOUND_TITLE = `Page not found | ${SITE}`

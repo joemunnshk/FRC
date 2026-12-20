@@ -171,20 +171,23 @@ function RootLayout() {
           </Link>
           <SiteSearch />
           <nav className="topbar-links" aria-label="Site">
+            <Link to="/daily/" className="topbar-link" activeProps={{ 'aria-current': 'page' }}>
+              Daily Game
+            </Link>
             {SUBMISSIONS_OPEN && (
               <Link
                 to="/contribute/"
                 search={cardId ? { card: cardId, kind: 'correction' } : {}}
-                className="fix-link"
+                className="topbar-link"
                 activeProps={{ 'aria-current': 'page' }}
               >
                 Suggest Changes
               </Link>
             )}
+            <TopRandom />
           </nav>
           <MastMenu cardId={cardId} />
         </div>
-        <TopRandom />
       </header>
       {/* The gallery, the toolbar, the h1 and all 320 card pages used to sit
           outside every landmark: the page had only a header and a footer. */}
@@ -225,6 +228,7 @@ function RootLayout() {
               <Link to="/$list/" params={{ list: 'tcg' }}>Trading Card Games</Link>
               <Link to="/$list/" params={{ list: 'pokemon' }}>Pokémon</Link>
               <Link to="/new/">What&rsquo;s New</Link>
+              <Link to="/daily/">Daily Game</Link>
             </nav>
             <nav className="foot-col" aria-label="Famous firsts">
               <h2>Famous firsts</h2>
@@ -420,6 +424,9 @@ function MastMenu({ cardId }: { cardId?: string }) {
             <Link to="/$list/" params={{ list: 'tcg' }} onClick={close}>TCGs</Link>
             <Link to="/$list/" params={{ list: 'pokemon' }} onClick={close}>Pokémon</Link>
           </div>
+          <Link to="/daily/" onClick={close}>
+            Daily Game
+          </Link>
           {SUBMISSIONS_OPEN && (
             <Link to="/contribute/" search={cardId ? { card: cardId, kind: 'correction' } : {}} onClick={close}>
               Suggest Changes

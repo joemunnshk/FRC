@@ -13,6 +13,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { createHash } from 'node:crypto'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const root = join(here, '..')
@@ -145,6 +146,14 @@ function describe(c) {
 /** A Pokémon entry with a named first card but no photograph yet. */
 const isThinPokemon = (c) => (c.categories || []).some((k) => k === 'pokemon' || k === 'pokemon-tcg') && !c.image
 
+/** The card's own wide link preview (scripts/sharecards.py), or null. The hash
+    changes when the image does, so link previews fetch it again. */
+function shareImage(id) {
+  const file = join(dist, 'share', `${id}.jpg`)
+  if (!existsSync(file)) return null
+  return `${SITE}/share/${id}.jpg?v=${createHash('md5').update(readFileSync(file)).digest('hex').slice(0, 8)}`
+}
+
 function head(c) {
   /* Character and year first: that is what the page is about and what gets
      read in a tab. The set earns the next slot, because "1931 Wills Cinema
@@ -175,11 +184,12 @@ function head(c) {
      sliced to 120 characters, which on Mickey read as a catalogue line and
      described nothing. It was also the one unguarded field access in here,
      and would have taken the whole build down on a card without a setInfo. */
+  const share = shareImage(c.id)
   const imgAlt = hasPhoto
     ? `${c.character}'s card: ${setName(c)}, ${c.year}`
     : 'Fictional Rookie Cards'
-  const img = hasPhoto ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/og.jpg?v=2`
-  const dims = hasPhoto
+  const img = share ?? (hasPhoto ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/og.jpg?v=2`)
+  const dims = hasPhoto && !share
     ? [`<meta property="og:image:width" content="800" />`,
        `<meta property="og:image:height" content="1120" />`]
     : [`<meta property="og:image:width" content="1200" />`,
@@ -201,7 +211,7 @@ function head(c) {
     `<meta property="og:image" content="${esc(img)}" />`,
     ...dims,
     `<meta property="og:image:alt" content="${esc(imgAlt)}" />`,
-    `<meta name="twitter:card" content="${hasPhoto ? 'summary' : 'summary_large_image'}" />`,
+    `<meta name="twitter:card" content="${hasPhoto && !share ? 'summary' : 'summary_large_image'}" />`,
     `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(desc)}" />`,
     `<meta name="twitter:image" content="${esc(img)}" />`,
@@ -499,6 +509,33 @@ writeFileSync(
   ),
 )
 
+/* The daily game. The five pairs are drawn in the browser, for the reader's
+   own date, so the page in the build carries no puzzle. */
+const dailyTitle = 'Which came first? The daily rookie card game | Fictional Rookie Cards'
+const dailyDesc = 'Two famous characters. Which one got a trading card first? Five new pairs every day.'
+mkdirSync(join(dist, 'daily'), { recursive: true })
+writeFileSync(
+  join(dist, 'daily', 'index.html'),
+  await page(
+    '/daily',
+    [
+      `<title>${esc(dailyTitle)}</title>`,
+      `<meta name="description" content="${esc(dailyDesc)}" />`,
+      `<link rel="canonical" href="${SITE}/daily/" />`,
+      `<meta property="og:type" content="website" />`,
+      `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
+      `<meta property="og:title" content="Which came first?" />`,
+      `<meta property="og:description" content="${esc(dailyDesc)}" />`,
+      `<meta property="og:url" content="${SITE}/daily/" />`,
+      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta name="twitter:card" content="summary_large_image" />`,
+      `<meta name="twitter:title" content="Which came first?" />`,
+      `<meta name="twitter:description" content="${esc(dailyDesc)}" />`,
+      `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
+    ].join('\n    '),
+  ),
+)
+
 /* The recently added page: what changed since a visitor last came. */
 const newDesc = 'The characters most recently added to Fictional Rookie Cards, newest first, with the date each one went in.'
 mkdirSync(join(dist, 'new'), { recursive: true })
@@ -597,6 +634,7 @@ const today = new Date().toISOString().slice(0, 10)
 const urls = [
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
   `  <url><loc>${SITE}/method/</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
+  `  <url><loc>${SITE}/daily/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,
   `  <url><loc>${SITE}/new/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,
   // The lists.
   `  <url><loc>${SITE}/franchise/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,

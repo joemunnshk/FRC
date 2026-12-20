@@ -13,6 +13,8 @@ import type { CardContext } from './cardContext'
  */
 export interface CardDetail {
   description: string
+  /** The one surprising line, from src/data/hooks.json. Famous cards only. */
+  hook?: string
   funFacts: string[]
   /** The full prose valuation, shown on the card's own page. */
   estimatedValue: string

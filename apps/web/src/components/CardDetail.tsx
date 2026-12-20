@@ -12,6 +12,7 @@ import {
   MERCARI_SEARCH,
   dexArt,
   type Tab,
+  headlinePrice,
 } from '../lib/cardBasics'
 import type { CardContext, CardRef } from '../lib/cardContext'
 import type { CardDetail as CardDetailData } from '../lib/cardDetails'
@@ -20,6 +21,7 @@ import { SUBMISSIONS_OPEN } from '../lib/submit'
 import { getUniverse } from '../lib/universes'
 import { retryImage } from '../lib/retryImage'
 import { PriceLadder } from './PriceLadder'
+import { ShareButton } from './ShareButton'
 import { goBackToList, savedList } from '../lib/backToList'
 
 export interface CardDetailProps {
@@ -113,6 +115,8 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
   const pairs = context.pairs
   const dexEntry = context.dex ? { ...card, dex: context.dex } : undefined
 
+  const price = headlinePrice(card)
+
   return (
     <div className="detail-page">
       <div className="detail-top">
@@ -173,6 +177,7 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
             <span className="year">{card.year}</span>
           </div>
           <h1>{display.title}</h1>
+          {card.hook && <p className="detail-hook">{card.hook}</p>}
           {/* The universe leads, but the exact franchise is the more useful fact
               — Belle reads "Disney · Beauty and the Beast" — so keep both here. */}
           {(universe || SUBMISSIONS_OPEN) && (
@@ -185,6 +190,17 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
               )}
             </div>
           )}
+          <div className="detail-actions">
+            {price && (
+              <p className="detail-price">
+                <strong>{price.figure}</strong> {price.label}
+              </p>
+            )}
+            <ShareButton
+              path={`/cards/${card.id}/`}
+              text={`${display.title}: first card, ${card.year}.${card.hook ? ` ${card.hook}` : ''}`}
+            />
+          </div>
           {/* A set name is an identifier, not prose: "Gum Inc." and "No.006
               リザードン" have to survive a reader's auto-translate intact or
               the line stops naming the card it describes. */}

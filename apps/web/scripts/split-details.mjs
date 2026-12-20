@@ -16,13 +16,14 @@ import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const details = JSON.parse(readFileSync(join(root, 'src/data/card-details.json'), 'utf8'))
+const hooks = JSON.parse(readFileSync(join(root, 'src/data/hooks.json'), 'utf8'))
 const out = join(root, 'public/card-data')
 
 rmSync(out, { recursive: true, force: true })
 mkdirSync(out, { recursive: true })
 for (const [id, d] of Object.entries(details)) {
   if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Unsafe card id for a file name: ${id}`)
-  writeFileSync(join(out, `${id}.json`), JSON.stringify(d))
+  writeFileSync(join(out, `${id}.json`), JSON.stringify(hooks[id] ? { ...d, hook: hooks[id] } : d))
 }
 
 const all = Object.values(details)

@@ -96,6 +96,22 @@ belongs to another chat, tell Joe which one.
 - Pop-up card's Random FRC and X are the same gradient style (20 Dec).
 - Home page search box (20 Dec): "slim frame", white words on solid black
   inside a thin raised rim drawn as box-shadow. Last block in index.css.
+- Hooks (20 Dec): src/data/hooks.json holds one surprising line for each of
+  the most famous cards, taken from the entry itself. It shows under the
+  name and on the share image. After changing a hook, price, year or photo
+  of one of these, run `python3 apps/web/scripts/sharecards.py <id>` (Mac,
+  needs scripts/images/build.sh) and commit public/share. Other cards share
+  their own photo: Cloudflare's free plan stops at 20,000 files and dist has
+  about 15,400.
+- Rookies opens on Most iconic, not oldest (20 Dec). Other lists unchanged.
+- Top bar: Daily Game and Suggest Changes are plain words, Random FRC is the
+  one white button (20 Dec). Daily Game took Suggest Changes' place in the
+  four hero shortcuts.
+- Daily game at /daily/ (src/lib/daily.ts, daily-pool.json): faces only until
+  the answer, because slab labels print the year. Don't reorder or add to the
+  pool mid-day: it changes everyone's puzzle.
+- Scheduled task frc-featured-prices checks the six hero cards' prices every
+  Thursday.
 - Phone search bar is position:fixed; the old script that moved it under
   the Safari URL bar made it shake. Placeholder is white. Its glass is a
   ::before that runs 160px below the bar, so it fills behind iOS 26

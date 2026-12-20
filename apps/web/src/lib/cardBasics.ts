@@ -614,3 +614,15 @@ export function dexArt(card: Card): string | null {
 export const TAB_IDS: Tab[] = ['rookies', 'universe', 'tcg', 'pokemon']
 
 export type View = 'gallery' | 'checklist'
+
+/**
+ * The price beside a card's name, with the word that says what it is.
+ * Unlike a list, there is room here to say "graded", so those show too.
+ */
+export function headlinePrice(card: Card): { figure: string; label: string } | null {
+  if (!card.rawPriceUsd || card.rawPriceUsd === '—') return null
+  const fixed = card.priceBasis === 'graded' || card.priceBasis === 'sealed'
+  const label =
+    card.priceBasis === 'set' ? 'full set' : card.priceBasis === 'asking' ? 'asking price' : PRICE_BASIS_LABEL[card.priceBasis] || 'ungraded'
+  return { figure: fixed ? card.rawPriceUsd : (card.rawMedian ?? card.rawPriceUsd), label }
+}
