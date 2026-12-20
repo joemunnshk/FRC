@@ -65,6 +65,10 @@ for (const c of cards) {
   // ---- images ----
   if (c.image) {
     if (!onDisk.has(c.image)) add('B. image file missing', `${id} -> ${c.image}`)
+    // The grid and search load the small WebP, not the photo. Seven cards had
+    // a photo and no WebP, and showed a broken picture (20 December 2026).
+    else if (!fs.existsSync(require('path').join(__dirname, '../apps/web/public/cards/thumbs', c.image.replace(/\.jpg$/, '.webp'))))
+      add('B. thumbnail missing (run scripts/images/reprocess.sh)', `${id} -> ${c.image}`)
     ;(imgs[c.image] = imgs[c.image] || []).push(id)
   } else if (!c.noCardReason) {
     add('B. no image and no reason', id)
