@@ -3027,6 +3027,24 @@
     }
   },
   {
+    "id": "dr-mccoy-1967-leaf",
+    "franchise": "Star Trek",
+    "character": "Dr. McCoy",
+    "year": 1967,
+    "setInfo": "Leaf Star Trek #1 ‘No Time For Escape’ (USA, 1967, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "spock.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "McCoy is on the right in his medical tunic, and Spock is on the left. The caption names neither of them, but both faces are clear.",
+    "noteKind": "info"
+  },
+  {
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -7144,6 +7162,31 @@
     "ordinaryInstead": "scooby-doo-1994-cardz-46"
   },
   {
+    "id": "he-man-1983-panini-motu-7",
+    "franchise": "Masters of the Universe",
+    "character": "He-Man",
+    "year": 1983,
+    "setInfo": "Panini Masters of the Universe sticker album, sticker #7 (Italy, 1983, 216 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "he-man-1983-panini-motu-7.jpg",
+    "credit": {
+      "what": "Album scan from",
+      "name": "Internet Archive",
+      "url": "https://archive.org/details/he-man-and-the-masters-of-the-universe-panini-sticker-album"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Prince Adam turns into He-Man here. Adam in his everyday clothes is on #5. The album is dated by its 1983 copyright lines. Its release month is not known, and some countries may have got it in 1984. The photo is a sticker stuck in the Yugoslav edition.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "motu-1984-heman"
+  },
+  {
     "id": "motu-1984-heman",
     "franchise": "Masters of the Universe",
     "character": "He-Man",
@@ -7158,7 +7201,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "cards-only"
     ],
     "note": ""
   },
@@ -7390,19 +7433,38 @@
     "franchise": "Jujutsu Kaisen",
     "character": "Satoru Gojo",
     "year": 2021,
-    "setInfo": "Bandai Candy 呪術廻戦ウエハース (Jujutsu Kaisen Wafer) series 1, card number unestablished",
-    "rawPriceUsd": "$4 – $17",
-    "rawMedian": "$8",
-    "rawSales": 31,
-    "priceBasis": "raw",
-    "image": "satoru-gojo.jpg",
+    "setInfo": "Bandai Candy 呪術廻戦ウエハース (Jujutsu Kaisen Wafer) series 1 #1-08 ‘五条悟’ (Japan, January 2021, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jjk-2021-gojo-1-08.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "His lowest number in the first wafer set. This entry used to show #1-25, a gold foil card he shares with Yuji Itadori. He is also on #1-17 and #1-24.",
+    "released": "2021-01-18",
+    "noteKind": "info"
+  },
+  {
+    "id": "yuji-itadori-2021-bandai-wafer-1-01",
+    "franchise": "Jujutsu Kaisen",
+    "character": "Yuji Itadori",
+    "year": 2021,
+    "setInfo": "Bandai Candy 呪術廻戦ウエハース (Jujutsu Kaisen Wafer) series 1 #1-01 ‘虎杖悠仁’ (Japan, January 2021, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yuji-itadori-2021-bandai-wafer-1-01.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card in the first Jujutsu Kaisen wafer set. He is also on #1-15, #1-22 and #1-25, which he shares with Satoru Gojo. No earlier card was found.",
+    "noteKind": "info",
+    "released": "2021-01-18"
   },
   {
     "id": "spyfamily-2022-anya",
@@ -37785,7 +37847,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Sticker #1 shows Skeletor, and as a sticker it has a non-sticker stand-in: in the 1984 Topps set, #2 ’Like Father, Like Daughter!’ is a title card with Teela, #3 ’Within These Walls of Evil...’ shows only Snake Mountain, and #4 ’Monstrous Alliance!’ shows Skeletor and Trap Jaw at a stone table, so #4 is the first Topps Skeletor card. The album’s release month is not known, but its 1983 copyright and Filmation credit put it in late 1983, before the Topps set.",
+    "note": "Sticker #1 shows Skeletor, and as a sticker it has a non-sticker stand-in: in the 1984 Topps set, #2 ’Like Father, Like Daughter!’ is a title card with Teela, #3 ’Within These Walls of Evil...’ shows only Snake Mountain, and #4 ’Monstrous Alliance!’ shows Skeletor and Trap Jaw at a stone table, so #4 is the first Topps Skeletor card. The album is dated by its 1983 copyright lines. Its release month is not known, and some countries may have got it in 1984.",
     "sticker": true,
     "cardInstead": "skeletor-1984-topps-4",
     "noteKind": "info"
@@ -39407,7 +39469,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The title card's painting shows Sloth over the four Goonies boys, Chunk among them, so he is a small figure in a group. His own card, ‘Meet the Goonies: Chunk’, is #3 on the checklists, though one source gives it as #4.",
+    "note": "The title card's painting shows Sloth over the four Goonies boys, with Chunk on the right in a red coat, so he is a small figure in a group. His own card, ‘Meet the Goonies: Chunk’, is #3 on the checklists, though one source gives it as #4.",
     "cameo": true,
     "starringInstead": "chunk-1985-topps-the-3",
     "noteKind": "info"
@@ -39428,6 +39490,44 @@
       "starring-only"
     ],
     "note": "A Ziploc promotional Goonies sticker with Sloth and Chunk also exists from 1985; its date is unknown."
+  },
+  {
+    "id": "mikey-1985-topps-the-goonies-1",
+    "franchise": "The Goonies",
+    "character": "Mikey",
+    "year": 1985,
+    "setInfo": "Topps The Goonies #1 title card (USA, 1985)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chunk-1985-topps-the-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mikey is the boy in the yellow raincoat holding up the doubloon, as he does in the film. He is one of four boys in the painting. His own card is #2.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "mikey-1985-topps-the-goonies-2"
+  },
+  {
+    "id": "mikey-1985-topps-the-goonies-2",
+    "franchise": "The Goonies",
+    "character": "Mikey",
+    "year": 1985,
+    "setInfo": "Topps The Goonies #2 ‘Meet the Goonies: Mikey’ (USA, 1985)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mikey-1985-topps-the-goonies-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card with Mikey as its subject. Sticker #2 in the same set also shows him.",
+    "noteKind": "info"
   },
   {
     "id": "sam-witwicky-2007-topps-transformers-19",

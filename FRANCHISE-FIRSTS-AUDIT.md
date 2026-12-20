@@ -146,6 +146,22 @@ Missing entries found on the way, for Card Research:
 | The Goonies | Mikey, 1985 Topps #1 | the title card paints the four boys; only Chunk is indexed |
 | Masters of the Universe | He-Man in the 1983 Panini album | Skeletor is dated to that album (#1), He-Man still to Topps 1984 |
 
+All six settled by Card Research (20 December 2026):
+
+- **Avatar**: Zhao was already added. He does not take the first: promo APR001,
+  in the Book 1 Volume 1 DVD on 31 January 2006, came before the card game, so
+  Aang has it.
+- **Jujutsu Kaisen**: the wafer set is numbered. Yuji is #1-01 and Gojo's lowest
+  is #1-08; the card both are on is #1-25. Both entries show their own card now.
+- **Skylanders**: Spyro was already on the site, filed under Spyro the Dragon
+  with the same Starter Pack card.
+- **Star Trek**: McCoy added on #1. Spock is named the lead for the tie.
+- **The Goonies**: Mikey added on #1 (yellow raincoat, holding the doubloon),
+  tagged a cameo, with #2 as his own card. He is named the lead.
+- **Masters of the Universe**: He-Man is sticker #7 in the Panini album (Prince
+  Adam is on #5). Topps #1 is now his non-sticker stand-in. Both his and
+  Skeletor's notes say the album is dated by its 1983 copyright lines only.
+
 Checked and right as they stand: Star Trek (Spock and McCoy on #1, Kirk #2),
 Looney Tunes (Sylvester and Tweety #1, Bugs #3), Scooby-Doo (Shaggy and Velma
 #6, Scooby #23), The Muppets (Miss Piggy #1, Kermit #6), Mortal Kombat (Shang
