@@ -112,6 +112,9 @@ belongs to another chat, tell Joe which one.
   pool mid-day: it changes everyone's puzzle.
 - Scheduled task frc-featured-prices checks the six hero cards' prices every
   Thursday.
+- Fewer outlines (Joe picked "plain list", 20 Dec): hero shortcuts are words
+  with a thin line, card badges small dark labels, switches have no box.
+  Fills are the page colour so the mesh stays hidden. Last block in index.css.
 - Phone search bar is position:fixed; the old script that moved it under
   the Safari URL bar made it shake. Placeholder is white. Its glass is a
   ::before that runs 160px below the bar, so it fills behind iOS 26

@@ -11402,3 +11402,58 @@ html, body { overscroll-behavior-y: none; }
   .daily-face { width: 120px; height: 120px; }
   .daily-foot { flex-direction: column; align-items: stretch; }
 }
+
+/* ---------------------------------------------------------------------------
+   Fewer outlines: "plain list" (Joe, 20 Dec 2026, option B of three).
+
+   The four shortcuts are a list of words with a thin line under each, the
+   card badges are small dark labels, and the switches lose their boxes.
+   Fills are the page colour, not none, so the mesh never shows through a
+   control.
+   --------------------------------------------------------------------------- */
+.hero-links .hero-link::after,
+.card-tile .tile-tag::after,
+.toolbar .ticks .tick-row:has(input:checked)::after {
+  display: none;
+}
+
+.hero .hero-links {
+  gap: 0 2rem;
+}
+
+.hero .hero-links .hero-link {
+  padding-inline: 0.25rem;
+  border: 0 !important;
+  border-radius: 0;
+  background: var(--bg-page);
+  box-shadow: inset 0 -1px 0 #2b2b31;
+}
+
+.hero .hero-links .hero-link:hover {
+  background: var(--bg-page);
+  box-shadow: inset 0 -1px 0 #e8e8ec;
+}
+
+.card-grid .card-tile .tile-tag {
+  border: 0 !important;
+  border-radius: 4px;
+  background: #101013;
+}
+
+.toolbar .controls .ticks .tick-row,
+.toolbar .controls .ticks .tick-row:has(input:checked) {
+  border: 0 !important;
+  background: var(--bg-page) !important;
+  box-shadow: none !important;
+}
+
+.hero .hero-feature,
+.card-grid {
+  border-color: transparent;
+}
+
+@media (max-width: 640px) {
+  .hero .hero-links {
+    gap: 0 1.25rem;
+  }
+}
