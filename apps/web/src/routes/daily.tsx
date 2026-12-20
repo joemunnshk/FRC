@@ -12,6 +12,40 @@ export const Route = createFileRoute('/daily')({
 })
 
 const STORE = 'frc-daily'
+const STATS = 'frc-daily-stats'
+
+/** Days played in a row, kept in this browser only. */
+interface Stats {
+  /** The last puzzle finished. */
+  last: number
+  streak: number
+  best: number
+}
+
+function readStats(): Stats | null {
+  try {
+    const s = JSON.parse(localStorage.getItem(STATS) ?? 'null')
+    return s && [s.last, s.streak, s.best].every(Number.isInteger) ? s : null
+  } catch {
+    return null
+  }
+}
+
+/** Counts a finished puzzle once. A missed day starts the count again. */
+function finish(puzzle: number): Stats {
+  const old = readStats()
+  if (old?.last === puzzle) return old
+  const streak = old?.last === puzzle - 1 ? old.streak + 1 : 1
+  const stats = { last: puzzle, streak, best: Math.max(streak, old?.best ?? 0) }
+  try {
+    localStorage.setItem(STATS, JSON.stringify(stats))
+  } catch {
+    /* No storage: today still counts, tomorrow starts again. */
+  }
+  return stats
+}
+
+const days = (n: number) => `${n} ${n === 1 ? 'day' : 'days'}`
 const hooks = HOOKS as Record<string, string>
 const photo = (card: Card) => `${import.meta.env.BASE_URL}cards/${card.image}`
 
@@ -31,17 +65,20 @@ function DailyPage() {
   /* The character picked in each round so far. */
   const [picks, setPicks] = useState<string[]>([])
   const [round, setRound] = useState(0)
+  const [stats, setStats] = useState<Stats | null>(null)
   const nextButton = useRef<HTMLButtonElement>(null)
   const heading = useRef<HTMLHeadingElement>(null)
 
   useEffect(() => {
     const n = puzzleNumber()
     setPuzzle(n)
+    setStats(readStats())
     try {
       const saved = JSON.parse(localStorage.getItem(STORE) ?? 'null')
       if (saved?.puzzle === n && Array.isArray(saved.picks)) {
         setPicks(saved.picks)
         setRound(saved.picks.length)
+        if (saved.picks.length >= dailyPairs(n).length) setStats(finish(n))
       }
     } catch {
       /* No storage: the game still plays, it just forgets. */
@@ -70,6 +107,7 @@ function DailyPage() {
     } catch {
       /* As above. */
     }
+    if (puzzle !== null && all.length === pairs.length) setStats(finish(puzzle))
     requestAnimationFrame(() => nextButton.current?.focus({ preventScroll: true }))
   }
 
@@ -96,10 +134,21 @@ function DailyPage() {
               path="/daily/"
               label="Share your score"
               copyText
-              text={`Which came first? #${puzzle}: ${score}/${pairs.length}\n${right.map((r) => (r ? '🟩' : '🟥')).join('')}`}
+              text={`Which came first? #${puzzle}: ${score}/${pairs.length}\n${right.map((r) => (r ? '🟩' : '🟥')).join('')}${stats && stats.streak > 1 ? `\n${days(stats.streak)} in a row` : ''}`}
             />
             <p>Five new pairs tomorrow.</p>
           </div>
+          {stats && (
+            <div className="daily-streak">
+              <p>
+                <strong className="tabular">{days(stats.streak)}</strong> in a row
+              </p>
+              <p>
+                Best run: <strong className="tabular">{days(stats.best)}</strong>
+              </p>
+              <p className="daily-streak-next">Play tomorrow to make it {stats.streak + 1}.</p>
+            </div>
+          )}
           <ol className="daily-results">
             {pairs.map((p, i) => {
               const [a, b] = p.left.id === p.first ? [p.left, p.right] : [p.right, p.left]
@@ -117,7 +166,10 @@ function DailyPage() {
         </>
       ) : (
         <>
-          <p className="new-lede">Pick the character whose first card is older.</p>
+          <p className="new-lede">
+            Pick the character whose first card is older.
+            {stats && puzzle !== null && stats.last === puzzle - 1 && ` You have played ${days(stats.streak)} in a row.`}
+          </p>
           <div className="daily-pair">
             {pair &&
               [pair.left, pair.right].map((c) => (

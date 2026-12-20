@@ -120,6 +120,20 @@ belongs to another chat, tell Joe which one.
 - Fewer outlines (Joe picked "plain list", 20 Dec): hero shortcuts are words
   with a thin line, card badges small dark labels, switches have no box.
   Fills are the page colour so the mesh stays hidden. Last block in index.css.
+- First-visit fixes (Joe, 20 Dec): a search looks in every list unless a
+  franchise, Pokédex or Hall of Fame filter is on, best match first
+  (findElsewhere in Gallery.tsx). The hero panel and shortcuts hide while
+  searching; on a phone the whole hero does. The definition of a fictional
+  rookie card sits under the tagline. Gallery prices say "ungraded" like the
+  hero. Joe does not want the graded price shown instead.
+- Gallery cards stay upright (Joe). Tiles have a rotate button: always shown
+  on the pictures in src/data/sideways.json, on hover for the rest. After
+  adding a 90 or -90 line to rotate.tsv run
+  `python3 scripts/images/sideways.py`.
+- Phone card pages show the year, name and one-line story above the picture.
+- Daily game keeps a streak in localStorage (frc-daily-stats). Joe does not
+  want it built out further for now.
+- Hooks now cover 220 cards. The first Mickey Mouse is an oddball (Joe).
 - Phone search bar is position:fixed; the old script that moved it under
   the Safari URL bar made it shake. Placeholder is white. Its glass is a
   ::before that runs 160px below the bar, so it fills behind iOS 26

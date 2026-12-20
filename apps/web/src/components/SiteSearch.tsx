@@ -202,10 +202,6 @@ export function SiteSearch({
     if (!query) return
     void navigate({ to: '/', search: { q: query } } as never).then(() =>
       setTimeout(() => {
-        // No Rookies match but another list has some: go to that list.
-        if (!document.querySelector('a.card-tile')) {
-          document.querySelector<HTMLButtonElement>('.empty-state button.reset-filters')?.click()
-        }
         setTimeout(() => {
           const bar = document.querySelector<HTMLElement>('.toolbar')
           const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76

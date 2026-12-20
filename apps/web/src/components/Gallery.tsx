@@ -6,6 +6,8 @@ import {
 } from '@tanstack/react-router'
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import RULES from '../data/method-rules.json'
+import SIDEWAYS from '../data/sideways.json'
+import { headlinePrice } from '../lib/cardBasics'
 import { createPortal } from 'react-dom'
 import {
   cards,
@@ -18,7 +20,6 @@ import {
   TAB_BLURBS,
   compareChronologically,
   compareMostIconic,
-  PRICE_BASIS_LABEL,
   priceValue,
   listPrice,
   headSrc,
@@ -33,6 +34,8 @@ import {
   dexNumber,
   fold,
   matchesSearch,
+  searchTier,
+  iconicScore,
   type Tab,
   type View,
   type Card,
@@ -1016,11 +1019,47 @@ export function HomePage() {
     [search, isPokemon, gen, region, dexType, universe],
   )
 
+  /* A search looks in every list, not only the one on screen (Joe, 20 Dec):
+     Pikachu typed on Rookies is on Pokémon. A franchise, Pokédex or Hall of
+     Fame filter is a choice to look in one place, so it stays in charge. */
+  const searching = fold(search.trim()) !== ''
+  const narrowed = hallOn || universe !== 'All' || !!gen || !!region || !!dexType
+  const findElsewhere = useCallback(
+    (found: Card[], pictured: boolean) => {
+      const query = fold(search.trim())
+      if (query === '') return []
+      const ids = new Set(found.map((c) => c.id))
+      const names = new Set(found.map((c) => fold(c.character)))
+      const out: Card[] = []
+      for (const t of ['rookies', 'pokemon', 'tcg'] as const) {
+        if (t === tab) continue
+        const all = cardsInTab(t, hide)
+        for (const c of pictured ? withPictures(all, hide) : all) {
+          const name = fold(c.character)
+          if (ids.has(c.id) || names.has(name) || !matchesSearch(c, query)) continue
+          ids.add(c.id)
+          names.add(name)
+          out.push(c)
+        }
+      }
+      return out
+    },
+    [search, tab, hide],
+  )
+
   const filtered = useMemo(() => {
     /* Most iconic order, the same comparison as that sort. Not reshuffled. */
     if (hallOn) return hallCards.filter(matchesHall)
 
-    const result = inTab.filter(matches)
+    const here = inTab.filter(matches)
+    const result = searching && !narrowed ? [...here, ...findElsewhere(here, picturesOnly)] : here
+
+    /* Best match first, then the most famous, unless a sort was picked. */
+    if (searching && sort === DEFAULT_SORT[tab]) {
+      const query = fold(search.trim())
+      const tier = new Map(result.map((c) => [c.id, searchTier(c, query)]))
+      return result.sort((a, b) => tier.get(a.id)! - tier.get(b.id)! || iconicScore(b) - iconicScore(a) || compareChronologically(a, b))
+    }
 
     const by = shownSort(sort, universe)
 
@@ -1069,7 +1108,7 @@ export function HomePage() {
       if (by === 'oldest') return compareChronologically(a, b)
       return compareChronologically(a, b, sort === 'newest')
     })
-  }, [hallOn, hallCards, matchesHall, inTab, matches, sort, universe, tab])
+  }, [hallOn, hallCards, matchesHall, inTab, matches, sort, universe, tab, searching, narrowed, findElsewhere, picturesOnly, search])
 
   /* The open entry's Previous and Next walk the list on screen (this tab,
      these filters, this order), so the pager count matches the tab count
@@ -1101,27 +1140,26 @@ export function HomePage() {
 
   /* A search that only finds entries with no photograph says so, rather than
      claiming the character is not here. */
-  const hiddenMatches = !hallOn && filtered.length === 0 && picturesOnly ? everyInTab.filter(matches).length : 0
-  /* A search that finds nothing here may find the character on another
-     list: "Bulbasaur" typed on Rookies is on Pokémon. Counted only when the
-     gallery is empty and there is a query, so it costs nothing otherwise
-     (UI review, 12 Dec 2026). */
-  const otherTabMatches = useMemo(() => {
-    const query = fold(search.trim())
-    if (hallOn || filtered.length > 0 || query === '') return []
-    return TABS.filter((t) => t !== tab)
-      .map((t) => {
-        const list = cardsInTab(t, hide)
-        return [t, (picturesOnly ? withPictures(list, hide) : list).filter((c) => matchesSearch(c, query)).length] as const
-      })
-      .filter(([, n]) => n > 0)
-  }, [hallOn, filtered.length, search, tab, hide, picturesOnly])
+  const hiddenMatches = useMemo(() => {
+    if (hallOn || filtered.length > 0 || !picturesOnly) return 0
+    const here = everyInTab.filter(matches)
+    return here.length + (narrowed ? 0 : findElsewhere(here, false).length)
+  }, [hallOn, filtered.length, picturesOnly, everyInTab, matches, narrowed, findElsewhere])
+  /* Nothing under the current filter, but the search finds something without
+     it: offer that rather than a dead end. */
+  const unfilteredMatches = useMemo(() => {
+    if (!searching || !narrowed || filtered.length > 0) return 0
+    const here = inTab.filter((c) => matchesSearch(c, fold(search.trim())))
+    return here.length + findElsewhere(here, picturesOnly).length
+  }, [searching, narrowed, filtered.length, inTab, search, findElsewhere, picturesOnly])
 
   /* Said only when a filter has actually narrowed the list; the tab pill
      already gives the full count. Empty otherwise, in a slot that stays. */
   const countBase = hallOn ? hallCards.length : inTab.length
   const countText =
-    filtered.length !== countBase ? (
+    searching && !narrowed ? (
+      `${filtered.length} ${filtered.length === 1 ? 'match' : 'matches'}`
+    ) : filtered.length !== countBase ? (
       <>
         {/* Dropped on a phone, where the slot beside Sort is narrow. */}
         <span className="rc-word">Showing </span>
@@ -1280,7 +1318,7 @@ export function HomePage() {
       {/* The introduction belongs to the front page only: the rookies,
           as a gallery. On the other lists and in the checklist a reader is
           already working, and a hero above the controls is in the way. */}
-      {showHero && <Hero onRandom={openRandom} heading={tab === 'rookies' ? undefined : TAB_LABELS[tab]} />}
+      {showHero && <Hero onRandom={openRandom} heading={tab === 'rookies' ? undefined : TAB_LABELS[tab]} searching={searching} />}
       {/* Off the front page, the list names itself in a big condensed title
           with its count under it, as octagon.cards heads its pages (Joe,
           13 Dec). */}
@@ -1678,11 +1716,14 @@ export function HomePage() {
               ? `${hiddenMatches === 1 ? '1 match has' : `${hiddenMatches} matches have`} no picture yet.`
               : 'No cards match your search.'}
           </p>
-          {otherTabMatches.map(([t, n]) => (
-            <button key={t} className="reset-filters" onClick={() => goTo(t, 'gallery', { q: params.q })}>
-              {n === 1 ? '1 match' : `${n} matches`} in {TAB_LABELS[t]} →
+          {unfilteredMatches > 0 && (
+            <button
+              className="reset-filters"
+              onClick={() => update({ universe: undefined, gen: undefined, region: undefined, type: undefined, hall: undefined })}
+            >
+              {unfilteredMatches === 1 ? '1 match' : `${unfilteredMatches} matches`} in the whole collection →
             </button>
-          ))}
+          )}
           {hiddenMatches > 0 && (
             <button className="reset-filters" onClick={() => update({ nopics: true })}>
               Show cards without pictures
@@ -1799,10 +1840,13 @@ export function HomePage() {
               />
             )
           }
-          const display = getCardDisplay(card, tab)
+          /* Franchise Firsts headlines the franchise; a card a search brought in
+             from another list is headed by its character. */
+          const display = getCardDisplay(card, tab === 'universe' && !firstIds.has(card.id) ? 'rookies' : tab)
+          const price = listPrice(card) ? headlinePrice(card) : null
           return (
+            <div className="tile-cell" key={card.id}>
             <Link
-              key={card.id}
               to="/cards/$cardId/"
               params={{ cardId: card.id }}
               /* Only read by the "first" easter egg, which stamps them. */
@@ -1930,12 +1974,9 @@ export function HomePage() {
                     sealed figure is left to the entry, where it can say which
                     grade it is. */}
                 <div className="tile-value">
-                  {listPrice(card) ? (
+                  {price ? (
                     <>
-                      {PRICE_BASIS_LABEL[card.priceBasis] && (
-                        <span className="price-basis">{PRICE_BASIS_LABEL[card.priceBasis]}</span>
-                      )}
-                      {listPrice(card)}
+                      {price.figure} <span className="tile-basis">{price.label}</span>
                     </>
                   ) : (
                     <span className="price-none">No recorded sales</span>
@@ -1943,11 +1984,40 @@ export function HomePage() {
                 </div>
               </div>
             </Link>
+            {card.image && <TileTurn image={card.image} name={display.title} />}
+            </div>
           )
         })}
       </div>
       <FootJump />
     </>
+  )
+}
+
+/**
+ * Turns a card in the gallery without opening it (Joe, 20 Dec 2026).
+ *
+ * It sits beside the tile's link, not in it, because a button cannot live
+ * inside a link. Where the artwork lies on its side the button always shows
+ * and the first press turns it the right way up; on any other card it appears
+ * under a mouse. The turn is a CSS variable on the cell, so nothing re-renders.
+ */
+function TileTurn({ image, name }: { image: string; name: string }) {
+  const way = (SIDEWAYS as Record<string, number>)[image]
+  return (
+    <button
+      type="button"
+      className={way ? 'tile-turn is-sideways' : 'tile-turn'}
+      aria-label={`Rotate ${name}`}
+      title="Rotate"
+      onClick={(e) => {
+        const cell = e.currentTarget.parentElement!
+        const turns = Number(cell.dataset.turns ?? 0) + (way ?? 1)
+        cell.dataset.turns = String(turns)
+        cell.style.setProperty('--turn', `${turns * 90}deg`)
+        cell.style.setProperty('--turn-fit', turns % 2 ? '0.714' : '1')
+      }}
+    />
   )
 }
 

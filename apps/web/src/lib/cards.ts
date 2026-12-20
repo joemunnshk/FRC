@@ -935,7 +935,9 @@ function pokemonListWithout(hide: Hidden): Card[] {
 export function cardPairs(card: Card): { label: string; card: Card }[] {
   const out: { label: string; card: Card }[] = []
   const add = (label: string, other?: Card) => {
-    if (other) out.push({ label, card: other })
+    /* A card that is both an oddball and a cameo often has one stand-in for
+       both. Name it once. */
+    if (other && !out.some((o) => o.card.id === other.id)) out.push({ label, card: other })
   }
   if (card.sticker) {
     add('First card that is not a sticker', cards.find((c) => c.id === card.cardInstead))

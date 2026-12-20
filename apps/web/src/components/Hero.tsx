@@ -65,7 +65,7 @@ const DWELL_MS = 2730
 /** The longest a change waits for its picture to decode before going anyway. */
 const DECODE_CAP_MS = 600
 
-export function Hero({ onRandom, heading }: { onRandom?: () => void; heading?: string } = {}) {
+export function Hero({ onRandom, heading, searching = false }: { onRandom?: () => void; heading?: string; searching?: boolean } = {}) {
   const slides = SLIDES.map((s) => ({ ...s, card: cards.find((c) => c.id === s.id)! })).filter(
     (s) => s.card,
   )
@@ -131,7 +131,9 @@ export function Hero({ onRandom, heading }: { onRandom?: () => void; heading?: s
   return (
     <section
       ref={root}
-      className="hero"
+      /* While a search is typed the introduction steps aside, so the results
+         are the first thing under the box (Joe, 20 Dec). */
+      className={searching ? 'hero is-searching' : 'hero'}
       aria-labelledby="hero-title"
       /* Hover pauses the rotation for a mouse only. A finger has no hover:
          on a phone pointerenter fires on the first touch and pointerleave
@@ -168,6 +170,10 @@ export function Hero({ onRandom, heading }: { onRandom?: () => void; heading?: s
             The definitive archive of every single Fictional Rookie Card.
           </h1>
         )}
+        <p className="hero-define">
+          Athletes have rookie cards. So do Batman, Mario and Pikachu. A fictional rookie card is the first
+          official card ever made of a character.
+        </p>
         </div>
         <div className="hero-search">
           <SiteSearch id="site-search-hero" placeholder="Search characters, franchises, sets" shortcut={false} />

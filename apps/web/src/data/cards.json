@@ -444,7 +444,7 @@
       "media",
       "rookies"
     ],
-    "note": "Two things about this entry are arguable and neither is hidden. The Mickey on the card is a merchandise doll in a photograph rather than a drawing. A doll made as the character counts here as a picture of him. And whether Wills's held a Disney licence could not be established; cigarette card sets of film people in 1931 routinely used press photographs without one, which would fail this collection's second test. It is here because it is the earliest card showing him, it is graded as a Mickey Mouse card by every grader, and the market calls it his rookie. His first drawn card is the 1935 Gum, Inc. (R89) #1.",
+    "note": "He is a doll in a photograph, so this card counts as an oddball as well as a cameo. A doll made as the character counts here as a picture of him. Whether Wills's held a Disney licence is not known. The card is here because it is the earliest one that shows him, the grading companies label it as a Mickey Mouse card, and collectors call it his rookie. His first drawn card is the 1935 Gum, Inc. (R89) #1.",
     "extraImages": [
       {
         "file": "mickey-wills-1931-back.jpg",
@@ -453,7 +453,9 @@
     ],
     "noteKind": "info",
     "cameo": true,
-    "starringInstead": "mickey-mouse-1935-gum-inc-r89-1"
+    "starringInstead": "mickey-mouse-1935-gum-inc-r89-1",
+    "oddball": true,
+    "ordinaryInstead": "mickey-mouse-1935-gum-inc-r89-1"
   },
   {
     "id": "winnie-the-pooh-1965-card-library",
@@ -53542,7 +53544,8 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "starring-only"
+      "starring-only",
+      "ordinary-only"
     ],
     "note": "Mickey rolls a hoop with Pluto beside him. His first drawn card.",
     "noteKind": "info"
