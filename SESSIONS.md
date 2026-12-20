@@ -91,7 +91,8 @@ belongs to another chat, tell Joe which one.
   fixed near the window's bottom on Back to top's column. A click scrolls
   so Back to top lands exactly under the pointer. Phones: both are the
   same round button in the corner above the search bar.
-- Card page Random is the gradient Random FRC, phones included.
+- Card page Random is the gradient Random FRC, on phones only: wider
+  screens have it in the top bar (Joe, 20 Dec).
 - Home page search box (20 Dec): "slim frame", white words on solid black
   inside a thin raised rim drawn as box-shadow. Last block in index.css.
 - Phone search bar is position:fixed; the old script that moved it under

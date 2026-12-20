@@ -11021,6 +11021,11 @@ html, body { overscroll-behavior-y: none; }
 @media (max-width: 640px) {
   .detail-random.topbar-random { height: 2.75rem; padding: 0 1.1rem; }
 }
+/* Off phones the top bar already has Random FRC, so the card page does not
+   repeat it (Joe, 20 Dec). */
+@media (min-width: 641px) {
+  .detail-random.topbar-random { display: none; }
+}
 
 /* Phone bar glass reaches the bottom of the screen (Joe, 16 Dec). Newer
    iPhone Safari floats its address bar over the page, so the strip under
