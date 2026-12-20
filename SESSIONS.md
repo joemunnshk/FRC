@@ -92,6 +92,8 @@ belongs to another chat, tell Joe which one.
   so Back to top lands exactly under the pointer. Phones: both are the
   same round button in the corner above the search bar.
 - Card page Random is the gradient Random FRC, phones included.
+- Home page search box (20 Dec): "slim frame", white words on solid black
+  inside a thin raised rim drawn as box-shadow. Last block in index.css.
 - Phone search bar is position:fixed; the old script that moved it under
   the Safari URL bar made it shake. Placeholder is white. Its glass is a
   ::before that runs 160px below the bar, so it fills behind iOS 26

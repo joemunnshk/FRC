@@ -11070,3 +11070,22 @@ html, body { overscroll-behavior-y: none; }
     background: var(--bg-page);
   }
 }
+
+/* The home page search box, "slim frame" (Joe, 20 Dec): white words on
+   solid black, sunk inside a thin raised rim. The rim is drawn as shadow,
+   so the box keeps its size. With the cursor in it, the rim's outer line
+   turns white. */
+.hero-search .topbar-search,
+.hero-search .topbar-search:hover,
+.hero-search .topbar-search:focus-within {
+  border-color: transparent;
+  background: #000;
+  box-shadow:
+    inset 0 3px 7px #000,
+    0 0 0 1px #000,
+    0 0 0 3px #1f1f24,
+    0 0 0 4px var(--search-rim, #3a3a43);
+}
+.hero-search .topbar-search:focus-within { --search-rim: var(--ink); }
+.hero-search .topbar-search-icon { color: var(--ink); }
+.hero-search .topbar-search input::placeholder { color: var(--ink); opacity: 1; }
