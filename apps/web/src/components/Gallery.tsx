@@ -2237,7 +2237,7 @@ function TileTags({ card, firstIds }: { card: Card; firstIds: Set<string> }) {
       lifts: !!card.ordinaryInstead,
     })
   if (card.cameo)
-    tags.push({ kind: 'cameo', label: 'Cameo', tip: 'The character is on the card, but the card is not about them. It still counts.', lifts: !!card.starringInstead })
+    tags.push({ kind: 'cameo', label: 'Cameo', tip: 'The character is on the card, but the card is not about them.', lifts: !!card.starringInstead })
   if (!tags.length) return null
   const shown = tags.find((t) => t.kind === open)
   return (
