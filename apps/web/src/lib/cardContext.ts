@@ -3,6 +3,7 @@ import {
   cardPairs,
   cardsInTab,
   compareChronologically,
+  iconicScore,
   pokemonList,
   withPictures,
   type Card,
@@ -99,15 +100,14 @@ export function cardContext(card: Card): CardContext {
       c.character !== card.character,
   )
 
-  // More first cards from the franchise, the nearest in time first, with a
-  // photograph where there is one: a row of question marks sells nothing.
+  // More first cards from the franchise: the ones with a photograph, most
+  // iconic first (Joe, 20 Dec). A card with no photograph is the last resort.
   const universe = getUniverse(card.franchise)
   const skip = new Set([card.id, ...paired, ...sameCard.map((c) => c.id)])
   const related = cards
     .filter((c) => c.categories.includes('rookies') && !skip.has(c.id) && getUniverse(c.franchise) === universe)
-    .sort((a, b) => Number(!b.image) - Number(!a.image) || Math.abs(a.year - card.year) - Math.abs(b.year - card.year) || compareChronologically(a, b))
+    .sort((a, b) => Number(!a.image) - Number(!b.image) || iconicScore(b) - iconicScore(a) || compareChronologically(a, b))
     .slice(0, RELATED)
-    .sort((a, b) => compareChronologically(a, b))
 
   const page = franchisePages.find((f) => f.name === universe)
   const dex = card.image ? undefined : pokemonList.find((p) => p.id === card.id && p.dex)?.dex
