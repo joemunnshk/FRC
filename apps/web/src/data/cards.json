@@ -465,7 +465,7 @@
     "rawMedian": "$56",
     "rawMedianFromRange": true,
     "priceBasis": "set",
-    "image": "winnie-the-pooh-1965-card-library-audit.jpg",
+    "image": "winnie-the-pooh-1965-pepys-1.jpg", "credit": {"what":"Scan from","name":"Collecting Pepys","url":"https://www.collectingpepys.org/post/winnie-the-pooh"},
     "noCardReason": "",
     "mediaRank": 3,
     "revenueBillions": 50.2,
@@ -476,6 +476,49 @@
     "note": "",
     "oddball": true,
     "ordinaryInstead": "winnie-the-pooh-1971-anglo-45"
+  },
+  {
+    "id": "christopher-robin-1965-pepys-4",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Christopher Robin",
+    "year": 1965,
+    "setInfo": "Pepys Series by Castell Brothers Ltd., London, ‘Winnie the Pooh’, 44 cards, card #4 ‘Christopher Robin’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "christopher-robin-1965-pepys-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Collecting Pepys",
+      "url": "https://www.collectingpepys.org/post/winnie-the-pooh"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "#4 is his named card, and he is alone on it. #1 to #3 show Pooh, Piglet, and Kanga and Roo. He is also on some unnumbered scene cards in the same deck, and every card back has a white silhouette of him and Pooh. It is a card game, so an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "christopher-robin-1971-anglo-19"
+  },
+  {
+    "id": "christopher-robin-1971-anglo-19",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Christopher Robin",
+    "year": 1971,
+    "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #19 ‘Christopher Robin’ (UK, 1971, 78 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "christopher-robin-1971-anglo-19.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "He is alone on the card. It comes from the same set as the first standard cards of Pooh (#45) and Tigger (#20).",
+    "noteKind": "info"
   },
   {
     "id": "star-wars-1977-topps",
@@ -1760,6 +1803,78 @@
     "noteKind": "open"
   },
   {
+    "id": "midoranger-1975-yamakatsu-2",
+    "franchise": "Power Rangers",
+    "character": "Midoranger",
+    "year": 1975,
+    "setInfo": "Yamakatsu 秘密戦隊ゴレンジャー mini card, series 1 #2 (Japan, 1975)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "akaranger-1975-yamakatsu-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Midoranger is the green member, on the motorbike second from the left when the card is held sideways. All five share the picture, so this is not marked a cameo. His first card alone is #5, with his Midomerang. #1 shows Kiranger only. The number comes from a collector’s numbered album, not from a photo of the card back. An unnumbered photo menko of him alone, with the same © 石森プロ・NET・東映 line as the Amada cards, also exists. It is not known which came first.",
+    "noteKind": "info"
+  },
+  {
+    "id": "momoranger-1975-yamakatsu-2",
+    "franchise": "Power Rangers",
+    "character": "Momoranger",
+    "year": 1975,
+    "setInfo": "Yamakatsu 秘密戦隊ゴレンジャー mini card, series 1 #2 (Japan, 1975)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "akaranger-1975-yamakatsu-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Momoranger is the pink member, at the far left, riding in the sidecar when the card is held sideways. All five share the picture, so this is not marked a cameo. On #13 she shares the picture with Midoranger only. #1 shows Kiranger only. The number comes from a collector’s numbered album, not from a photo of the card back. Amada also made an unnumbered Gorenger menko of her alone. It is not known which came first.",
+    "noteKind": "info"
+  },
+  {
+    "id": "aoranger-1975-yamakatsu-2",
+    "franchise": "Power Rangers",
+    "character": "Aoranger",
+    "year": 1975,
+    "setInfo": "Yamakatsu 秘密戦隊ゴレンジャー mini card, series 1 #2 (Japan, 1975)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "akaranger-1975-yamakatsu-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Aoranger is the blue member, on the motorbike second from the right when the card is held sideways. All five share the picture, so this is not marked a cameo. #4 and #6 are team photos too. #1 shows Kiranger only. The number comes from a collector’s numbered album, not from a photo of the card back. Amada also made an unnumbered Gorenger menko of him alone. It is not known which came first.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kiranger-1975-yamakatsu-1",
+    "franchise": "Power Rangers",
+    "character": "Kiranger",
+    "year": 1975,
+    "setInfo": "Yamakatsu 秘密戦隊ゴレンジャー mini card, series 1 #1 (Japan, 1975)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kiranger-1975-yamakatsu-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kiranger is the yellow member, and he has #1 to himself. The number comes from a collector’s numbered album, not from a photo of the card back. Amada also made an unnumbered Gorenger menko of him alone. Neither can be dated more closely than the show’s run, so it is not known which came first.",
+    "noteKind": "info"
+  },
+  {
     "id": "middle-earth-1995-meccg",
     "franchise": "Middle-earth",
     "character": "Rivendell",
@@ -2915,6 +3030,24 @@
     }
   },
   {
+    "id": "stilt-man-1966-donruss-27",
+    "franchise": "Marvel",
+    "character": "Stilt-Man",
+    "year": 1966,
+    "setInfo": "Donruss Marvel Super Heroes #27 ‘With These Trading Stamps... You Can Get Anything!’, Daredevil run, cards 23–33 (USA, 1966, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "stilt-man-1966-donruss-27.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Stilt-Man towers over Daredevil on the left. The card does not name him. He is not on #23 to #26, the earlier cards in the Daredevil run.",
+    "noteKind": "info"
+  },
+  {
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -3376,6 +3509,24 @@
     "noteKind": "info"
   },
   {
+    "id": "sulu-1967-leaf-2",
+    "franchise": "Star Trek",
+    "character": "Hikaru Sulu",
+    "year": 1967,
+    "setInfo": "Leaf Star Trek #2 ‘Attempted Mutiny’ (USA, 1967, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kirk.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sulu is on the right, held by Kirk, and the two share the picture equally. The front does not name him. #1 shows Spock and Dr. McCoy.",
+    "noteKind": "info"
+  },
+  {
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -3759,21 +3910,21 @@
     "franchise": "Dragon Ball",
     "character": "Vegeta",
     "year": 1989,
-    "setInfo": "Bandai Dragon Ball Carddass Hondan Part 3, #90 ベジータ, prism/holo",
-    "rawPriceUsd": "$75 – $160",
-    "rawMedian": "$125",
-    "rawSales": 28,
-    "priceBasis": "raw",
-    "image": "vegeta.jpg",
+    "setInfo": "Bandai Dragon Ball Carddass Part 3 (November 1989), #87 ‘サイヤ人襲来！’ (‘The Saiyans attack!’), prism",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nappa-1989-carddass-87.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "",
+    "note": "Vegeta is on the right and Nappa on the left. The better known #90, his first Carddass to himself, is three numbers later in the same set. The card was reprinted, so look for ‘BANDAI 1989’ on the back.",
     "oddball": true,
-    "ordinaryInstead": "vegeta-1989-amada-3"
+    "ordinaryInstead": "vegeta-1989-amada-3",
+    "released": "1989-11",
+    "noteKind": "info"
   },
   {
     "id": "yoda-1980-topps",
@@ -4824,6 +4975,24 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1966/marvel-super-heroes/41488"
     },
+    "noteKind": "info"
+  },
+  {
+    "id": "absorbing-man-1966-donruss-66",
+    "franchise": "Marvel",
+    "character": "Absorbing Man",
+    "year": 1966,
+    "setInfo": "Donruss Marvel Super Heroes #66 ‘Write Your Own’, Thor run, cards 56–66 (USA, 1966, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "absorbing-man-1966-donruss-66.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The grey stone giant is Absorbing Man. The card does not name him, but his blue ball and chain runs from his right hand. Thor is the small figure flying on the left. He is not on #56 to #65, the earlier cards in the Thor run.",
     "noteKind": "info"
   },
   {
@@ -6903,8 +7072,26 @@
     "categories": [
       "rookies"
     ],
-    "note": "Cards #1, #2 and #3 show Mickey with Pluto. It is not known whether #4 shows her, which would put it before #5. She is also on #7, the first card to print her name, and on #67, the card best known to collectors.",
-    "noteKind": "open"
+    "note": "Cards #1 to #4 show Mickey and Pluto without her. She is also on #7, the first card to print her name, and on #67, the card best known to collectors.",
+    "noteKind": "info"
+  },
+  {
+    "id": "clarabelle-cow-1935-gum-inc-r89-5",
+    "franchise": "Disney",
+    "character": "Clarabelle Cow",
+    "year": 1935,
+    "setInfo": "Gum, Inc. Mickey Mouse (R89) #5 ‘Looks Funny When She Knits, Doesn’t She? / Suppose She’s a Knit-Wit?’ (USA, 1935, 96 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "disney-1935-minnie-audit.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Clarabelle stands on the left and speaks first. Cards #1 to #4 show only Mickey and Pluto. The Chad Valley Silly Symphony snap game and the Disney Old Maid game also have Clarabelle cards, as does a Spanish card numbered 21. All three are sold only as 1930s, so one of them could be earlier.",
+    "noteKind": "info"
   },
   {
     "id": "hungergames-2012-katniss",
@@ -7261,7 +7448,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Kellogg's put eight numbered Back to the Future cards in cereal boxes in 1985, probably only in Canada. They would almost certainly be earlier, but no picture or card list could be found to show which ones have Marty."
+    "note": "His first card is #1 in the 1985 Kellogg's cereal set. This is the first card of him sold in packs. He shares the picture with Doc Brown and Jennifer."
   },
   {
     "id": "calvinandhobbes-no-card",
@@ -7408,24 +7595,59 @@
     "id": "totoro-no-card",
     "franchise": "Studio Ghibli",
     "character": "Totoro",
-    "year": 1988,
-    "setInfo": "Animage ‘My Neighbour Totoro: Mei’s Picture Diary’ playing cards, 4 of spades (Japan), free with the January 1988 issue",
+    "year": 1987,
+    "setInfo": "Movic My Neighbour Totoro laminated card #1287-A (Japan, December 1987)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "totoro-1988-animage-4-spades.jpg",
+    "image": "totoro-1987-movic-1287-a.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The sheet in the case is dated 10 January 1988, three months before the film opened. No earlier card has been found, but Totoro telephone cards from the period are undated, so one could be older. The ace of spades shows part of Totoro at a window.",
-    "extraImages": [
-      {
-        "file": "totoro-1988-animage-ace-spades.jpg",
-        "caption": "The ace of spades, with Totoro looking in at the window."
-      }
+    "note": "We read ‘1287’ on the back as December 1987, the way Movic codes its other cards. It is a laminated card sold singly as merchandise, so an oddball, and no standard trading card has been found. The Animage playing cards given away with the January 1988 issue are dated 10 January 1988, so the two came out close together. Totoro telephone cards from the period are undated, so one could be older.",
+    "oddball": true,
+    "noteKind": "open"
+  },
+  {
+    "id": "satsuki-kusakabe-1987-movic-1287-d",
+    "franchise": "Studio Ghibli",
+    "character": "Satsuki Kusakabe",
+    "year": 1987,
+    "setInfo": "Movic My Neighbour Totoro laminated card #1287-D (Japan, December 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mei-kusakabe-1987-movic-1287-d.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
     ],
+    "note": "Satsuki is on the right, in yellow, and Mei is beside her. We read ‘1287’ on the back as December 1987, the way Movic codes its other cards. A laminated card sold singly as merchandise, so an oddball, and no standard trading card has been found. Card 1287-C has two small children holding on to Totoro in a painting, too loose to name. The Animage playing cards are dated 10 January 1988, so the two came out close together.",
+    "noteKind": "open",
+    "released": "1987-12",
+    "oddball": true
+  },
+  {
+    "id": "mei-kusakabe-1987-movic-1287-d",
+    "franchise": "Studio Ghibli",
+    "character": "Mei Kusakabe",
+    "year": 1987,
+    "setInfo": "Movic My Neighbour Totoro laminated card #1287-D (Japan, December 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mei-kusakabe-1987-movic-1287-d.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mei is on the left, with her hair in bunches, and Satsuki is beside her. We read ‘1287’ on the back as December 1987, the way Movic codes its other cards. A laminated card sold singly as merchandise, so an oddball, and no standard trading card has been found. Card 1287-C has two small children holding on to Totoro in a painting, too loose to name. The Animage playing cards are dated 10 January 1988, so the two came out close together.",
+    "noteKind": "open",
+    "released": "1987-12",
     "oddball": true
   },
   {
@@ -8284,6 +8506,24 @@
     "rawPriceUsd": "—"
   },
   {
+    "id": "bib-fortuna-1983-topps-return-12",
+    "franchise": "Star Wars",
+    "character": "Bib Fortuna",
+    "year": 1983,
+    "setInfo": "Topps Star Wars Return of the Jedi #12 ‘Bib Fortuna’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bib-fortuna-1983-topps-return-12.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card comes one before #13 ‘Court of Evil’, where he stands beside Jabba. The titles of #1 to #11 do not name him.",
+    "noteKind": "info"
+  },
+  {
     "franchise": "Star Wars",
     "noCardReason": "",
     "mediaRank": null,
@@ -8432,6 +8672,42 @@
     "rawPriceUsd": "—"
   },
   {
+    "id": "janice-1978-hai-1",
+    "franchise": "The Muppets",
+    "character": "Janice",
+    "year": 1978,
+    "setInfo": "Samlarsaker The Muppet Show #1 ‘Vets Hospital’ (Sweden), © H·A·I 1978",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "miss-piggy-1978-hai-v2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Janice is the blonde nurse on the right. She shares the picture equally with Miss Piggy and Rowlf, so this is not marked a cameo. The first card with her name on it is #27 ‘Floyd + Janice + Zoot’. No card in the set was found with her alone.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rowlf-1978-hai-1",
+    "franchise": "The Muppets",
+    "character": "Rowlf the Dog",
+    "year": 1978,
+    "setInfo": "Samlarsaker The Muppet Show #1 ‘Vets Hospital’ (Sweden), © H·A·I 1978",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "miss-piggy-1978-hai-v2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rowlf is in the middle in his surgical cap, as Dr. Bob. He shares the picture equally with Miss Piggy and Janice, so this is not marked a cameo. #4 is titled ‘Dr. Bob’, his name in this sketch, and #65 ‘Rowlf’ is the first titled with his own name. He was on television from 1962, but no card from the 1960s was found.",
+    "noteKind": "info"
+  },
+  {
     "id": "fozzie-bear-1978-hai",
     "year": 1978,
     "franchise": "The Muppets",
@@ -8516,6 +8792,44 @@
     "noteKind": "info",
     "cameo": true,
     "starringInstead": "animal-1978-hai-22"
+  },
+  {
+    "id": "dr-teeth-1978-hai-9",
+    "franchise": "The Muppets",
+    "character": "Dr. Teeth",
+    "year": 1978,
+    "setInfo": "Samlarsaker The Muppet Show #9 ‘The Muppet Show’ (Sweden), © H·A·I 1978",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "animal-1978-hai-ra.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Dr. Teeth is at the left of the back row, in the pale furry hat. It is a cast photo with seven main figures, so it is marked a cameo. His own card is #14 ‘Dr Teeth’.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "dr-teeth-1978-hai-14"
+  },
+  {
+    "id": "dr-teeth-1978-hai-14",
+    "franchise": "The Muppets",
+    "character": "Dr. Teeth",
+    "year": 1978,
+    "setInfo": "Samlarsaker The Muppet Show #14 ‘Dr Teeth’ (Sweden, 1978)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dr-teeth-1978-hai-14.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His first card of his own. He is also in the back row of the cast photo on #9. The same set has him again on #71 and #77.",
+    "noteKind": "info"
   },
   {
     "id": "scooter-1978-hai",
@@ -35581,6 +35895,45 @@
     "note": "Amada’s second mini card series also shows the Saiyans and is undated, so it could be earlier."
   },
   {
+    "id": "nappa-1989-carddass-87",
+    "franchise": "Dragon Ball",
+    "character": "Nappa",
+    "year": 1989,
+    "setInfo": "Bandai Dragon Ball Carddass Part 3 (November 1989), #87 ‘サイヤ人襲来！’ (‘The Saiyans attack!’), prism",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nappa-1989-carddass-87.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Nappa is on the left and Vegeta on the right. Nappa’s first Carddass to himself is #99 in the same set. The card was reprinted, so look for ‘BANDAI 1989’ on the back.",
+    "noteKind": "info",
+    "released": "1989-11",
+    "oddball": true,
+    "ordinaryInstead": "nappa-1989-amada-3"
+  },
+  {
+    "id": "nappa-1989-amada-3",
+    "franchise": "Dragon Ball",
+    "character": "Nappa",
+    "year": 1989,
+    "setInfo": "Amada Dragon Ball Z PP Card Part 1 #3 ‘サイヤジンハッケン！モウドウシヨウモナイ’ (‘Saiyans found! Nothing can be done now’), prism (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "vegeta-1989-amada-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Nappa is the larger figure on the left, and Vegeta is on the right. The month this came out is not known. Amada is listed with four PP Card sets in 1989 and this is the first of them, so it may have been out before Bandai’s Carddass #87 of November 1989, which also shows the two together. Amada’s second mini card series shows the Saiyans too and is undated.",
+    "noteKind": "open"
+  },
+  {
     "id": "sailor-moon-1992-amada-8",
     "franchise": "Sailor Moon",
     "character": "Usagi Tsukino",
@@ -35820,6 +36173,44 @@
       "cards-only"
     ],
     "note": ""
+  },
+  {
+    "id": "impa-1989-opc-34",
+    "franchise": "The Legend of Zelda",
+    "character": "Impa",
+    "year": 1989,
+    "setInfo": "O-Pee-Chee Nintendo Game Packs Series 2 sticker #34, untitled (Canada, 1989, 33 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "impa-1989-opc-34.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Impa is the old woman with white hair on the right of the altar, facing Link. She is also on #47 in the same set. The sticker has no names on the front. It is the first number in the series, so there is no lower one.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "impa-1993-merlin-85"
+  },
+  {
+    "id": "impa-1993-merlin-85",
+    "franchise": "The Legend of Zelda",
+    "character": "Impa",
+    "year": 1993,
+    "setInfo": "Merlin Collections Nintendo Collector Cards #85 ‘Adventure of Link’ (Europe, 144 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "impa-1993-merlin-85.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The card shows the same scene as the 1989 sticker, with Impa on the right. She is also on #86. No earlier Japanese card has been found, but not every Famicom card set from the 1980s could be checked.",
+    "noteKind": "open"
   },
   {
     "id": "scooby-doo-1994-cardz-46",
@@ -36181,6 +36572,129 @@
       "ordinary-only"
     ],
     "note": "From the front this looks the same as Bandai’s Carddass #28. Check the back when buying: this one has Amada’s name. Amada’s undated Dragon Ball Mini Cards could be earlier still: their art is all from the first story, shown on television in early 1986, but no dated box or flyer has been found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "puar-1987-shueisha-telephone-card",
+    "franchise": "Dragon Ball",
+    "character": "Puar",
+    "year": 1987,
+    "setInfo": "Shueisha Dragon Ball telephone card ‘1987 集英社特製’ (Japan, 1987; dealer code SJ111-0214)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dragon-ball-1988-carddass-v2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Puar is the small blue and cream animal floating beside the red logo. The same card is the first for Goku and Bulma. The month of issue is not known. Undated Amada Dragon Ball Mini Cards and Nagasakiya cards could be earlier, but nothing seen on them gives a year.",
+    "noteKind": "open",
+    "cameo": true,
+    "starringInstead": "puar-1988-amada-29",
+    "oddball": true,
+    "ordinaryInstead": "puar-1988-amada-29"
+  },
+  {
+    "id": "puar-1988-amada-29",
+    "franchise": "Dragon Ball",
+    "character": "Puar",
+    "year": 1988,
+    "setInfo": "Amada Dragon Ball PP Card Part 0 #29 ‘ヤムチャ様ーッ。今行きます！変化ッ’ (‘Yamcha! I’m coming now! Change!’) (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "puar-1988-amada-29.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "Bandai’s Carddass #29 from November 1988 has the same front. Check the back when buying: this one has Amada’s name. The 1988 date comes from a collectors’ catalogue that marks it as uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "oolong-1987-shueisha-telephone-card",
+    "franchise": "Dragon Ball",
+    "character": "Oolong",
+    "year": 1987,
+    "setInfo": "Shueisha Dragon Ball telephone card ‘1987 集英社特製’ (Japan, 1987; dealer code SJ111-0214)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dragon-ball-1988-carddass-v2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Oolong is the small pig in green behind Goku, with his cap flying off. The same card is the first for Goku and Bulma. The month of issue is not known. Undated Amada Dragon Ball Mini Cards and Nagasakiya cards could be earlier, but nothing seen on them gives a year.",
+    "noteKind": "open",
+    "cameo": true,
+    "starringInstead": "oolong-1988-amada-33",
+    "oddball": true,
+    "ordinaryInstead": "oolong-1988-amada-33"
+  },
+  {
+    "id": "oolong-1988-amada-33",
+    "franchise": "Dragon Ball",
+    "character": "Oolong",
+    "year": 1988,
+    "setInfo": "Amada Dragon Ball PP Card Part 0 #33 ‘女の子のパンティほしいっ’ (‘I want a girl’s panties’) (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "oolong-1988-amada-33.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "Bandai’s Carddass #33 from November 1988 has the same front. Check the back when buying: this one has Amada’s name. The 1988 date comes from a collectors’ catalogue that marks it as uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "yamcha-1987-shueisha-telephone-card",
+    "franchise": "Dragon Ball",
+    "character": "Yamcha",
+    "year": 1987,
+    "setInfo": "Shueisha Dragon Ball telephone card ‘1987 集英社特製’ (Japan, 1987; dealer code SJ111-0214)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dragon-ball-1988-carddass-v2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Yamcha is the small figure behind Goku in purple and yellow, with long black hair. The same card is the first for Goku and Bulma. The month of issue is not known. Undated Amada Dragon Ball Mini Cards and Nagasakiya cards could be earlier, but nothing seen on them gives a year.",
+    "noteKind": "open",
+    "cameo": true,
+    "starringInstead": "yamcha-1988-amada-11",
+    "oddball": true,
+    "ordinaryInstead": "yamcha-1988-amada-11"
+  },
+  {
+    "id": "yamcha-1988-amada-11",
+    "franchise": "Dragon Ball",
+    "character": "Yamcha",
+    "year": 1988,
+    "setInfo": "Amada Dragon Ball PP Card Part 0 #11 ‘女にはよわいがパンチは強烈だぜ！’ (‘Weak with women, but his punch is fierce!’) (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yamcha-1988-amada-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "Bandai’s Carddass #11 from November 1988 has the same front. Check the back when buying: this one has Amada’s name. The 1988 date comes from a collectors’ catalogue that marks it as uncertain. Yamcha is also on #12 and #13.",
     "noteKind": "info"
   },
   {
@@ -36724,6 +37238,82 @@
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "marty-mcfly-1989-topps"
+  },
+  {
+    "id": "jennifer-parker-1985-panini-6",
+    "franchise": "Back to the Future",
+    "character": "Jennifer Parker",
+    "year": 1985,
+    "setInfo": "Panini Back to the Future sticker #6 (1985, 180 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jennifer-parker-1985-panini-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "An album sticker, with Claudia Wells as Jennifer. Kellogg’s also made eight cereal cards in Canada in 1985. Only #1, #3 and #5 could be matched to a picture, and she is on none of them. If she is on one of the others, that card would come first.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "jennifer-parker-1989-topps-2"
+  },
+  {
+    "id": "jennifer-parker-1989-topps-2",
+    "franchise": "Back to the Future",
+    "character": "Jennifer Parker",
+    "year": 1989,
+    "setInfo": "Topps Back to the Future Part II #2 ‘Onward, to the Future!’ (USA, 1989, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "marty-mcfly-1989-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Jennifer is on the left in the blue waistcoat, played by Elisabeth Shue. She shares the picture with Marty and Doc, so this is not marked a cameo. She is named on #28 ‘The Capture of Jennifer’, but the copy seen shows Marty and Doc, not her.",
+    "noteKind": "info"
+  },
+  {
+    "id": "doc-brown-1985-kelloggs-3",
+    "franchise": "Back to the Future",
+    "character": "Doc Brown",
+    "year": 1985,
+    "setInfo": "Kellogg’s Back to the Future #3, Doc Brown and Marty (Canada, 1985, 8 cereal cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Doc is on the left with the DeLorean’s remote control, sharing the picture with Marty. No picture or description of #2 was found, so he could be on that card too. He is also Panini sticker #2 from 1985, but a card is used over a sticker from the same year. A cereal card, so it is marked oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "doc-brown-1989-topps-2"
+  },
+  {
+    "id": "doc-brown-1989-topps-2",
+    "franchise": "Back to the Future",
+    "character": "Doc Brown",
+    "year": 1989,
+    "setInfo": "Topps Back to the Future Part II #2 ‘Onward, to the Future!’ (USA, 1989, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "marty-mcfly-1989-topps.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Doc is at the right of the picture, in the yellow coat, with Marty in the middle and Jennifer on the left. All three share it, so this is not marked a cameo. #1 shows only the logo and the DeLorean.",
+    "noteKind": "info"
   },
   {
     "id": "doctor-octopus-1981-cromolandia-89",
@@ -38059,6 +38649,44 @@
     "ordinaryInstead": "velma-1994-cardz-46"
   },
   {
+    "id": "daphne-1974-wonder-bread-23",
+    "franchise": "Scooby-Doo",
+    "character": "Daphne Blake",
+    "year": 1974,
+    "setInfo": "Wonder Bread Hanna-Barbera Magic Trick Cards #23 ‘The Flip-Flop Dime’ (Daphne and Scooby) (USA, 1974, bread insert)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scoobydoo-1974-scooby-psa.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Daphne is on the left and both names are printed below the picture. The other Scooby-Doo cards in the set are #6 (Shaggy and Velma) and #12 (Fred). Bread inserts are oddballs, so the stand-in is Cardz Hanna-Barbera Classics #46 (1994).",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "daphne-1994-cardz-46"
+  },
+  {
+    "id": "daphne-1994-cardz-46",
+    "franchise": "Scooby-Doo",
+    "character": "Daphne Blake",
+    "year": 1994,
+    "setInfo": "Cardz Hanna-Barbera Classics #46 ‘Scooby-Doo, Where Are You?’ (USA, 1994, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "velma-1994-cardz-46.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The same card that stands in for Scooby-Doo, Shaggy and Velma, with the whole gang on it. Daphne is in the middle in purple, behind Fred, with one arm raised.",
+    "noteKind": "info"
+  },
+  {
     "id": "velma-1994-cardz-46",
     "franchise": "Scooby-Doo",
     "character": "Velma Dinkley",
@@ -38404,6 +39032,53 @@
     "oddball": true,
     "ordinaryInstead": "don-quixote-1884-liebig-s129",
     "noteKind": "open"
+  },
+  {
+    "id": "sancho-panza-1819-cartes-a-rire-knave-diamonds",
+    "franchise": "Don Quixote",
+    "character": "Sancho Panza",
+    "year": 1819,
+    "setInfo": "‘Cartes à Rire’ satirical transformation playing cards (‘des théâtres et des journaux’), Knave of Diamonds ‘Don-Quichotte’ (Paris, c.1819, anonymous)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "don-quixote-1819-cartes-a-rire-knave-diamonds.jpg",
+    "credit": {
+      "what": "Photo by",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/transformation/cartes-a-rire",
+      "permission": true
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is the small man in the red jacket at the bottom, behind his donkey, between Don Quixote’s legs. The card names only Don Quixote. It is not known whether the surviving copy is an original or a later facsimile.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "sancho-panza-1884-liebig-s129",
+    "oddball": true,
+    "ordinaryInstead": "sancho-panza-1884-liebig-s129"
+  },
+  {
+    "id": "sancho-panza-1884-liebig-s129",
+    "franchise": "Don Quixote",
+    "character": "Sancho Panza",
+    "year": 1884,
+    "setInfo": "Liebig S129 ‘Contes de Perrault’ (Well-Known Stories), card ‘Histoire de Don Quichotte’ (France, c.1884; unnumbered 6-card set, also issued as an 8-card version S129a)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "don-quixote-1884-liebig-s129.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "Sancho rides in the red sleeves and brown hat, next to Don Quixote. The title names only Don Quixote, but the two share the main picture. The date is approximate.",
+    "noteKind": "info"
   },
   {
     "id": "green-goblin-1990-impel-74",
@@ -38783,6 +39458,24 @@
       "cards-only"
     ],
     "note": "Earliest base card whose title names him; #1 or #2 may picture him too."
+  },
+  {
+    "id": "reverend-mother-mohiam-1984-fleer-dune-3",
+    "franchise": "Dune",
+    "character": "Reverend Mother Mohiam",
+    "year": 1984,
+    "setInfo": "Fleer Dune #3 ‘The Emperor and Reverend Mother Mohiam’ (USA, December 1984)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shaddam-iv-1984-fleer-dune-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mohiam is on the left in black, and the caption names her with the Emperor. #1 is a distant view of the throne room with veiled figures at the left, and she cannot be picked out. She is not seen on #2. #8 is her first card alone. She is also sticker #28, and is named on the backs of stickers #21, #24, #30 and #32.",
+    "noteKind": "info"
   },
   {
     "id": "princess-irulan-1984-fleer-dune-2",
@@ -39469,7 +40162,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The title card's painting shows Sloth over the four Goonies boys, with Chunk on the right in a red coat, so he is a small figure in a group. His own card, ‘Meet the Goonies: Chunk’, is #3 on the checklists, though one source gives it as #4.",
+    "note": "The title card's painting shows Sloth over the four Goonies boys, with Chunk on the right in a red coat, so he is a small figure in a group. His own card, ‘Meet the Goonies: Chunk’, is #3 on the checklists, though one source gives it as #4. General Mills put ten Goonies cards in Canadian cereal boxes in 1985, and he is on #1 of those too. Which set came first is not known, so the pack-sold Topps card is used.",
     "cameo": true,
     "starringInstead": "chunk-1985-topps-the-3",
     "noteKind": "info"
@@ -39506,10 +40199,104 @@
     "categories": [
       "rookies"
     ],
-    "note": "Mikey is the boy in the yellow raincoat holding up the doubloon, as he does in the film. He is one of four boys in the painting. His own card is #2.",
+    "note": "Mikey is the boy in the yellow raincoat holding up the doubloon, as he does in the film. He is one of four boys in the painting. His own card is #2. General Mills put ten Goonies cards in Canadian cereal boxes in 1985, and he is on #1 of those too. Which set came first is not known, so the pack-sold Topps card is used.",
     "noteKind": "info",
     "cameo": true,
     "starringInstead": "mikey-1985-topps-the-goonies-2"
+  },
+  {
+    "id": "data-1985-topps-the-goonies-1",
+    "franchise": "The Goonies",
+    "character": "Data",
+    "year": 1985,
+    "setInfo": "Topps The Goonies #1 title card (USA, 1985)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chunk-1985-topps-the-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Data is at the back, with dark hair, beside Mikey’s raised hand. He is one of four boys in the painting. His own card is #4. General Mills put ten Goonies cards in Canadian cereal boxes in 1985, and he is on #1 of those too. Which set came first is not known, so the pack-sold Topps card is used.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "data-1985-topps-the-goonies-4"
+  },
+  {
+    "id": "data-1985-topps-the-goonies-4",
+    "franchise": "The Goonies",
+    "character": "Data",
+    "year": 1985,
+    "setInfo": "Topps The Goonies #4 ‘Meet the Goonies: Data’ (USA, 1985)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "data-1985-topps-the-goonies-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His first card of his own. He is also one of the four boys on the #1 title card. The number is printed on the back.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mouth-1985-topps-the-goonies-1",
+    "franchise": "The Goonies",
+    "character": "Mouth",
+    "year": 1985,
+    "setInfo": "Topps The Goonies #1 title card (USA, 1985)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chunk-1985-topps-the-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mouth is on the left in the pale blue jacket. He is one of four boys in the painting. His own card is #5. General Mills put ten Goonies cards in Canadian cereal boxes in 1985, and he is on #1 of those too. Which set came first is not known, so the pack-sold Topps card is used.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "mouth-1985-topps-the-goonies-5"
+  },
+  {
+    "id": "mouth-1985-topps-the-goonies-5",
+    "franchise": "The Goonies",
+    "character": "Mouth",
+    "year": 1985,
+    "setInfo": "Topps The Goonies #5 ‘Meet the Goonies: Mouth’ (USA, 1985)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mouth-1985-topps-the-goonies-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His first card of his own. He is also one of the four boys on the #1 title card. The number is printed on the back.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sloth-1985-topps-the-goonies-1",
+    "franchise": "The Goonies",
+    "character": "Sloth",
+    "year": 1985,
+    "setInfo": "Topps The Goonies #1 title card (USA, 1985)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chunk-1985-topps-the-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sloth is the largest figure in the painting, with his arms round the four boys, so this is not marked a cameo. His own photo card is #8 ‘Meet “Sloth”’. General Mills also made ten Goonies cereal cards in Canada in 1985, and #9 names him. Which set came first is not known.",
+    "noteKind": "info"
   },
   {
     "id": "mikey-1985-topps-the-goonies-2",
@@ -41118,6 +41905,24 @@
       "rookies"
     ],
     "note": "She is centre frame with General Madine. #60 'The Allies Meet' shows the briefing room from too far away to pick her out; #61-62 do not show her. #64 is her name card. Topps ROTJ album stickers 106-107 also show her; their release relative to the cards is unknown, and the card is taken."
+  },
+  {
+    "id": "general-madine-1983-topps-return-63",
+    "franchise": "Star Wars",
+    "character": "General Madine",
+    "year": 1983,
+    "setInfo": "Topps Star Wars Return of the Jedi #63 ‘Mission: Destroy the Death Star!’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mon-mothma-1983-topps-return-63.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Madine is the bearded officer in the tan shirt, right of centre beside Mon Mothma. They share the picture, so this is not marked a cameo. #60 shows the briefing room from too far away to pick him out, and he is not on #61 or #62. No card in the series is titled with his name.",
+    "noteKind": "info"
   },
   {
     "id": "ross-geller-2025-kakawow-phantom-pfr-b-01",
@@ -52316,20 +53121,58 @@
     "franchise": "Cinderella",
     "character": "Cinderella",
     "year": 1951,
-    "setInfo": "Rich's Walt Disney ‘Askepot’ picture cards, 196 cards for an album (Denmark, 1951)",
+    "setInfo": "Rich's Walt Disney ‘Askepot’ picture card #1 (Denmark, 1951, 196 cards for an album)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "cinderella-1951-richs-askepot.jpg",
+    "image": "cinderella-1951-richs-askepot-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Packed with Rich's coffee substitute, so an oddball. Which card number first shows her is not yet established. Colgate-Palmolive gave out a set of twelve large Cinderella cards in Belgium in the 1950s, whose card 1 shows her in the attic; its exact year is not known.",
+    "note": "She is on #1 as a child, with her father and a horse. The photo is cropped from an album page. The cards were packed with Rich's coffee substitute, so this is an oddball. Colgate-Palmolive gave out a set of twelve large Cinderella cards in Belgium in the 1950s, whose card 1 shows her in the attic; its exact year is not known.",
     "noteKind": "open",
     "oddball": true,
     "ordinaryInstead": "cinderella-1953-lampo-2"
+  },
+  {
+    "id": "lady-tremaine-1951-richs-askepot-2",
+    "franchise": "Cinderella",
+    "character": "Lady Tremaine",
+    "year": 1951,
+    "setInfo": "Rich’s Walt Disney ‘Askepot’ picture card #2 (Denmark, 1951, 196 cards for an album)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lady-tremaine-1951-richs-askepot-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is alone on #2. #1 shows Cinderella as a child with her father. The cards came with Rich’s coffee substitute, so this is an oddball. The photo is cropped from an album page. Pepys made a ‘Stepmother’ card for its Cinderella game the same year, advertised from October 1951. Which came first is not known.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "lady-tremaine-1953-lampo-117"
+  },
+  {
+    "id": "lady-tremaine-1953-lampo-117",
+    "franchise": "Cinderella",
+    "character": "Lady Tremaine",
+    "year": 1953,
+    "setInfo": "Edizioni Lampo ‘Cenerentola’ figurine #117 (Italy, c.1953, 240 figurine)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lady-tremaine-1953-lampo-117.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The lowest number found with her so far. She is on the right in grey, leaving for the ball with her daughters. #73 to #104 have not been seen, so a lower number is possible. The year is given only by sellers. The photo is cropped from an album page.",
+    "noteKind": "info"
   },
   {
     "id": "cinderella-1953-lampo-2",
@@ -52339,8 +53182,8 @@
     "setInfo": "Edizioni Lampo ‘Cenerentola’ figurine #2 (Italy, c.1953)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "cinderella-1953-lampo-2.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -52995,6 +53838,44 @@
         "caption": "The 2005 Super Smash Bros. Melee Battle Card, Popo and Nana together."
       }
     ]
+  },
+  {
+    "id": "polar-bear-1985-amada-famicom-mini-22",
+    "franchise": "Ice Climber",
+    "character": "Polar Bear",
+    "year": 1985,
+    "setInfo": "Amada Famicom mini card #22 ‘アイスクライマー’ (‘Ice Climber’) (Japan, 1985)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ice-climbers-1985-amada-famicom-mini-22.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Polar Bear is behind the blue seal, in sunglasses and pink shorts, and the edge of the card cuts off part of the figure. The same card is the first for the Ice Climbers. It was sold by lot at Japanese sweet shops, so it is an oddball, and no standard trading card has been found.",
+    "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "topi-1985-amada-famicom-mini-22",
+    "franchise": "Ice Climber",
+    "character": "Topi",
+    "year": 1985,
+    "setInfo": "Amada Famicom mini card #22 ‘アイスクライマー’ (‘Ice Climber’) (Japan, 1985)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ice-climbers-1985-amada-famicom-mini-22.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Topi is the blue seal in the middle. The same card is the first for the Ice Climbers. It was sold by lot at Japanese sweet shops, so it is an oddball, and no standard trading card has been found.",
+    "noteKind": "open",
+    "oddball": true
   },
   {
     "id": "captain-falcon-2005-melee-battle-cards",

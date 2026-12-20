@@ -337,7 +337,11 @@
     "Ronan the Accuser",
     "Killmonger",
     "Baron Mordo",
-    "Gorr the God Butcher"
+    "Gorr the God Butcher",
+    "Stilt-Man",
+    "Absorbing Man",
+    "Lady Tremaine",
+    "Nappa"
   ],
   "princess": [
     "Princess Leia",
@@ -402,7 +406,8 @@
     "Charlie Brown & Snoopy",
     "Marshall",
     "Isabelle",
-    "Wallace"
+    "Wallace",
+    "Rowlf the Dog"
   ],
   "cat": [
     "Sylvester",
@@ -880,7 +885,8 @@
     "Hera Syndulla",
     "Saw Gerrera",
     "Baze Malbus",
-    "Chirrut Îmwe"
+    "Chirrut Îmwe",
+    "General Madine"
   ],
   "galactic empire": [
     "Darth Vader",
@@ -1044,7 +1050,8 @@
   "mystery inc": [
     "Scooby-Doo",
     "Shaggy Rogers",
-    "Velma Dinkley"
+    "Velma Dinkley",
+    "Daphne Blake"
   ],
   "sensational six": [
     "Mickey Mouse",
@@ -1073,12 +1080,14 @@
     "Son Gohan",
     "Vegeta",
     "Piccolo",
-    "Krillin"
+    "Krillin",
+    "Yamcha"
   ],
   "saiyans": [
     "Son Goku",
     "Son Gohan",
-    "Vegeta"
+    "Vegeta",
+    "Nappa"
   ],
   "team 7": [
     "Naruto Uzumaki",
@@ -1310,7 +1319,8 @@
   ],
   "hundred acre wood": [
     "Winnie-the-Pooh",
-    "Tigger"
+    "Tigger",
+    "Christopher Robin"
   ],
   "muppets": [
     "Kermit the Frog",
@@ -1320,7 +1330,10 @@
     "Animal",
     "Swedish Chef",
     "Scooter",
-    "The Count"
+    "The Count",
+    "Rowlf the Dog",
+    "Janice",
+    "Dr. Teeth"
   ],
   "smurfs": [
     "Papa Smurf",
@@ -1335,7 +1348,8 @@
     "Jabba the Hutt",
     "Boba Fett",
     "Anakin Skywalker",
-    "Obi-Wan Kenobi"
+    "Obi-Wan Kenobi",
+    "Bib Fortuna"
   ],
   "endor": [
     "Wicket the Ewok",
@@ -1690,7 +1704,11 @@
     "Krillin",
     "Bulma",
     "Master Roshi",
-    "Orange Standing Fist Punch"
+    "Orange Standing Fist Punch",
+    "Yamcha",
+    "Oolong",
+    "Puar",
+    "Nappa"
   ],
   "shadow moses": [
     "Solid Snake",
@@ -1846,7 +1864,8 @@
     "Bernadette Rostenkowski",
     "Rick Sanchez",
     "Doctor Octopus",
-    "Walter White"
+    "Walter White",
+    "Doc Brown"
   ],
   "caltech": [
     "Sheldon Cooper",
@@ -2705,5 +2724,65 @@
     "Okoye",
     "Killmonger",
     "M’Baku (Man-Ape)"
+  ],
+  "electric mayhem": [
+    "Dr. Teeth",
+    "Animal",
+    "Janice"
+  ],
+  "starfleet": [
+    "Captain Kirk",
+    "Spock",
+    "Dr. McCoy",
+    "Hikaru Sulu",
+    "Jean-Luc Picard"
+  ],
+  "enterprise": [
+    "Captain Kirk",
+    "Spock",
+    "Dr. McCoy",
+    "Hikaru Sulu",
+    "Jean-Luc Picard"
+  ],
+  "bene gesserit": [
+    "Lady Jessica",
+    "Reverend Mother Mohiam"
+  ],
+  "gorenger": [
+    "Akaranger",
+    "Aoranger",
+    "Kiranger",
+    "Momoranger",
+    "Midoranger"
+  ],
+  "super sentai": [
+    "Akaranger",
+    "Aoranger",
+    "Kiranger",
+    "Momoranger",
+    "Midoranger"
+  ],
+  "goonies": [
+    "Mikey",
+    "Chunk",
+    "Sloth",
+    "Mouth",
+    "Data"
+  ],
+  "totoro": [
+    "Totoro",
+    "Mei Kusakabe",
+    "Satsuki Kusakabe"
+  ],
+  "mickey and friends": [
+    "Mickey Mouse",
+    "Minnie Mouse",
+    "Donald Duck",
+    "Goofy",
+    "Pluto",
+    "Clarabelle Cow"
+  ],
+  "cow": [
+    "Clarabelle Cow"
   ]
 }

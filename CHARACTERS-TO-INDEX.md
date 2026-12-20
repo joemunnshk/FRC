@@ -281,26 +281,7 @@ Still open:
 
 Every pre-1990 picture on the site was looked at (385 pictures), plus scans of 65 of the 66 cards in 1966 Donruss and 18 of the 55 1967 Philadelphia stickers. A lower number in the same set, and the stand-ins, still need checking before any of these go in.
 
-Clear from the picture or the caption:
-- 1819 Don Quixote playing card, and 1884 Liebig: Sancho Panza
-- 1935 Mickey Mouse #5: Clarabelle Cow, with her own speech bubble
-- 1951 Cinderella: Lady Tremaine
-- 1965 Pepys Winnie the Pooh: Christopher Robin
-- 1966 Donruss: Stilt-Man #27, Absorbing Man #66 (probable). The Leader #52 and the Scorpion #38 are now on the site. Hercules #57 was checked and rejected: the man is blond with a moustache and no headband
-- 1967 Philadelphia #24: Clea
-- 1967 Leaf Star Trek #2: Sulu
-- 1974 Wonder Bread #23: Daphne Blake, named on the card
-- 1975 Goranger #2: the other four rangers
-- 1978 Muppet Show #1: Rowlf and Janice. #9: Dr. Teeth
-- 1983 Return of the Jedi #13: Bib Fortuna. #63: General Madine
-- 1984 Dune #3: Reverend Mother Mohiam, named on the card
-- 1985 Ice Climber: Nana, the Topi and the Polar Bear
-- 1985 Goonies #1: Sloth, Mikey, Mouth and Data
-- 1987 Dragon Ball telephone card: Yamcha, Oolong and Puar (Bulma done)
-- 1988 Totoro playing card: Mei
-- 1989 Dragon Ball Z PP Card #3: Nappa. #1: a group of about a dozen
-- 1989 Back to the Future II #2: Doc Brown and Jennifer (check the 1985 Kellogg's set first for Doc)
-- 1989 O-Pee-Chee Zelda #47: Impa
+All of the clear ones were added on 20 Dec 2026. Nana was left out: the Ice Climber card shows one climber, already covered by the Ice Climbers entry. Others on 1989 Amada PP Card Part 1 #1 that are not on the site: Tien, Chiaotzu, Ox-King, Chi-Chi, Launch, Yajirobe. Also not on the site, all in the 1965 Pepys Winnie the Pooh deck: Piglet #2, Kanga and Roo #3, and Rabbit, Eeyore and Owl on unnumbered cards.
 
 Not settled:
 - 1966 Donruss #60 and #63: FirstEverMarvel says Enchantress; the headdress does not clearly match
