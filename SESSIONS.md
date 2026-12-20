@@ -93,6 +93,7 @@ belongs to another chat, tell Joe which one.
   same round button in the corner above the search bar.
 - Card page Random is the gradient Random FRC, on phones only: wider
   screens have it in the top bar (Joe, 20 Dec).
+- Pop-up card's Random FRC and X are the same gradient style (20 Dec).
 - Home page search box (20 Dec): "slim frame", white words on solid black
   inside a thin raised rim drawn as box-shadow. Last block in index.css.
 - Phone search bar is position:fixed; the old script that moved it under
