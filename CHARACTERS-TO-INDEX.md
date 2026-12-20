@@ -276,3 +276,34 @@ Still open:
 - Club Penguin: Rookie, Dot, Jet Pack Guy and Rory have 2011 Top Trumps cards; look at 2011 Card-Jitsu Water #148 and #149 first. Shadow Guy is in the 2008 Fast Flippers game.
 - Neopets: clean photos wanted for Darkest Faerie #3, Fyora #8, Illusen #14, Jeran #16, Lord Darigan #21, Domination (Return of Dr. Sloth #3) and Soup Faerie #52. Not entered yet: King Skarl, Lisha, Kauvara, Space Faerie.
 - Skylanders: kept to the best-known characters on purpose. Photos wanted: Tree Rex's Giants stat card and Topps Giants #3, #11, #16, #17, #18, #28, #109, #111, #164. Master Eon left out: his only lead is limited card L1 from the European Topps starter pack (one blog comment). The "Kaos Rules!" stat card on the fan wiki is artwork with no proof it was printed. The UK Topps edition may have come out in September 2012, before the US one.
+
+## Unnamed side characters on pre-1990 cards (20 Dec 2026)
+
+Every pre-1990 picture on the site was looked at (385 pictures), plus scans of 65 of the 66 cards in 1966 Donruss and 18 of the 55 1967 Philadelphia stickers. A lower number in the same set, and the stand-ins, still need checking before any of these go in.
+
+Clear from the picture or the caption:
+- 1819 Don Quixote playing card, and 1884 Liebig: Sancho Panza
+- 1935 Mickey Mouse #5: Clarabelle Cow, with her own speech bubble
+- 1951 Cinderella: Lady Tremaine
+- 1965 Pepys Winnie the Pooh: Christopher Robin
+- 1966 Donruss: The Leader #52, Stilt-Man #27, the Scorpion #38, Absorbing Man #66 (probable), Hercules #57 (probable, earlier than his 1975 entry)
+- 1967 Philadelphia #24: Clea
+- 1967 Leaf Star Trek #2: Sulu
+- 1974 Wonder Bread #23: Daphne Blake, named on the card
+- 1975 Goranger #2: the other four rangers
+- 1978 Muppet Show #1: Rowlf and Janice. #9: Dr. Teeth
+- 1983 Return of the Jedi #13: Bib Fortuna. #63: General Madine
+- 1984 Dune #3: Reverend Mother Mohiam, named on the card
+- 1985 Ice Climber: Nana, the Topi and the Polar Bear
+- 1985 Goonies #1: Sloth, Mikey, Mouth and Data
+- 1987 Dragon Ball telephone card: Yamcha, Oolong and Puar (Bulma done)
+- 1988 Totoro playing card: Mei
+- 1989 Dragon Ball Z PP Card #3: Nappa. #1: a group of about a dozen
+- 1989 Back to the Future II #2: Doc Brown and Jennifer (check the 1985 Kellogg's set first for Doc)
+- 1989 O-Pee-Chee Zelda #47: Impa
+
+Not settled:
+- 1966 Donruss #60 and #63: FirstEverMarvel says Enchantress; the headdress does not clearly match
+- 1966 Donruss #8, #23, #25, #51, #59: villains not identified
+- 1966 Topps Comic Book Foldees: the same eight DC heads are printed on the Topps side of every Foldee seen, so #1 may picture Superman, Batman, Robin, Wonder Woman, Aquaman, the Flash, Hawkman and Martian Manhunter. Joe to decide if a repeated border counts.
+- 1975 Topps Comic Book Heroes puzzle (Fantastic Four #100 cover): several villains, not identified
