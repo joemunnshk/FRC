@@ -42,7 +42,7 @@ const PAGES = [
   ['card', '/cards/superman-1940-leader-novelty-1/'], ['franchises', '/franchises/'],
   ['franchise', '/franchise/breaking-bad/'], ['daily', '/daily/'], ['new', '/new/'],
   ['history', '/history/'], ['method', '/method/'], ['contribute', '/contribute/'], ['my-cards', '/my-cards/'],
-  ['privacy', '/privacy/'],
+  ['privacy', '/privacy/'], ['terms', '/terms/'],
 ]
 
 async function phone(size, offline = false) {

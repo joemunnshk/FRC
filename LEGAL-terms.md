@@ -2,17 +2,17 @@
 
 # Terms of use
 
-_Last updated: 15 December 2026_
+_Last updated: 22 December 2026_
 
-This page sets out the rules for using Fictional Rookie Cards (FRC), a free reference database at https://joemunnshk.github.io/FRC/. It also explains why the site shows photographs of copyrighted trading cards, and how a rights holder can ask for one to come down.
+This page sets out the rules for using Fictional Rookie Cards (FRC), a free reference database at https://fictionalrookiecards.com and in the FRC apps for iPhone and Android. On this page, "the site" means the website and the apps. The page also explains why the site shows photographs of copyrighted trading cards, and how a rights holder can ask for one to come down.
 
 By using the site you accept these terms. If you do not accept them, stop using the site.
 
 ## What this site is
 
-FRC catalogues the first trading card ever printed for each fictional character. There are 333 entries at the time of writing, covering characters from Pokemon, Disney, Marvel, Star Wars and other franchises. Each entry names a card, gives its set, year and number, says what the card shows, reports what copies have sold for, and lists the sources behind the claim.
+FRC catalogues the first trading card ever printed for each fictional character. There are more than 3,300 entries at the time of writing, covering characters from Pokemon, Disney, Marvel, Star Wars and other franchises. Each entry names a card, gives its set, year and number, says what the card shows, reports what copies have sold for, and lists the sources behind the claim.
 
-The site is free. It has no accounts, no login, no payments, no advertising and no subscription. One person runs it as a hobby. It is static files served by GitHub Pages.
+The site is free. It has no accounts, no login, no payments, no advertising and no subscription. It may earn a commission from eBay links, which the section on links explains. One person runs it as a hobby. The website is static files served by Cloudflare Pages.
 
 The site is a reference, not a shop. It sells nothing and it is not a marketplace, an auction house, a price guide, a grading service or an appraiser.
 
@@ -22,7 +22,7 @@ One person, from Hong Kong, under the name FRC. There is no company behind the s
 
 ## The card images
 
-Every entry shows a photograph of a trading card. The characters on those cards belong to other people. Nintendo, The Pokemon Company, Disney, Marvel, Lucasfilm, Bandai, Topps and many others own the characters, the names and the logos. The card designs themselves are copyrighted too, usually by whoever printed them. Many of the photographs come from public auction listings and from grading service records.
+Nearly every entry shows a photograph of a trading card. The characters on those cards belong to other people. Nintendo, The Pokemon Company, Disney, Marvel, Lucasfilm, Bandai, Topps and many others own the characters, the names and the logos. The card designs themselves are copyrighted too, usually by whoever printed them. Many of the photographs come from public auction listings and from grading service records.
 
 ### Why the images are here
 
@@ -32,7 +32,7 @@ FRC considers this use to be fair use under United States copyright law, and fai
 
 - The images are low resolution. They are sized for reading a web page, not for printing, reprinting or counterfeiting.
 - Each image sits next to writing about that exact card. It is evidence for a stated claim, not decoration and not a gallery.
-- The site is free and non-commercial. No advertising, no paid tier, no sponsorship.
+- The site is free to use. It has no advertising, no paid tier and no sponsorship. It sells no images. Its only possible income is a commission from eBay links.
 - The site does not substitute for anything the rights holders sell. Nobody buys a card less because a photograph of it appears here next to a paragraph about its 1938 print run.
 - Where a photograph came from an auction or grading listing, it was published there to identify and document that card, which is the same purpose it serves here.
 
@@ -112,7 +112,7 @@ Do not:
 - attempt to break into, interfere with, overload or probe the site or the services it runs on
 - use the site to do anything unlawful, or to harass anyone
 
-The site runs on GitHub Pages, so GitHub's terms of service and acceptable use policies also apply to the hosting. GitHub can act under its own rules whatever this page says.
+The website runs on Cloudflare Pages, so Cloudflare's terms of service and acceptable use policies also apply to the hosting. Cloudflare can act under its own rules whatever this page says.
 
 ## Corrections, photographs and anything else you send
 
@@ -134,7 +134,7 @@ The privacy notice explains what happens to your email address and your uploads.
 
 Entries link out to eBay and Mercari searches, to grading service lookups, and to the sources behind a claim. FRC does not control those sites, does not endorse what they sell, and is not responsible for their content, their prices, their accuracy, their privacy practices or anything you buy through them.
 
-The outbound links carry no affiliate tags at the time of writing. If that ever changes, this page and the site will say so.
+The eBay links are affiliate links. They carry a code that tells eBay the visit came from FRC, and eBay may pay FRC a commission if you buy something. The other links earn FRC nothing. If that changes, this page will say so.
 
 ## Limitation of liability
 
