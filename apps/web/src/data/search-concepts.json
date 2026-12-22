@@ -9,7 +9,8 @@
     "Kanan Jarrus",
     "Ezra Bridger",
     "Rey",
-    "Grogu"
+    "Grogu",
+    "Mace Windu"
   ],
   "sith": [
     "Darth Vader",
@@ -17,14 +18,21 @@
     "Darth Maul",
     "Count Dooku",
     "Kylo Ren",
-    "Asajj Ventress"
+    "Asajj Ventress",
+    "Supreme Leader Snoke"
   ],
   "bounty hunter": [
     "Boba Fett",
     "The Mandalorian (Din Djarin)",
     "Cad Bane",
     "Fennec Shand",
-    "Jonah Hex"
+    "Jonah Hex",
+    "Jango Fett",
+    "Greedo",
+    "IG-88",
+    "Bossk",
+    "Cara Dune",
+    "Greef Karga"
   ],
   "robot": [
     "R2-D2",
@@ -62,13 +70,20 @@
     "Doraemon",
     "WALL·E",
     "EVE",
-    "Baymax"
+    "Baymax",
+    "BB-8",
+    "K-2SO",
+    "IG-88",
+    "Genji"
   ],
   "droid": [
     "R2-D2",
     "C-3PO",
     "Chopper",
-    "General Grievous"
+    "General Grievous",
+    "BB-8",
+    "K-2SO",
+    "IG-88"
   ],
   "android": [
     "Connor",
@@ -94,7 +109,10 @@
     "Dark Magician",
     "Dark Magician Girl",
     "Rubeus Hagrid",
-    "Draco Malfoy"
+    "Draco Malfoy",
+    "Sirius Black",
+    "Remus Lupin",
+    "Newt Scamander"
   ],
   "witch": [
     "Hermione Granger",
@@ -733,7 +751,8 @@
     "Cynder",
     "Mushu",
     "Toothless",
-    "Maleficent"
+    "Maleficent",
+    "Smaug"
   ],
   "ghost": [
     "Slimer",
@@ -746,7 +765,9 @@
     "Ghostfreak",
     "Stay Puft Marshmallow Man",
     "Beetlejuice",
-    "No-Face"
+    "No-Face",
+    "Inky",
+    "Clyde"
   ],
   "clown": [
     "Krusty the Clown",
@@ -803,10 +824,16 @@
   "hobbit": [
     "Frodo Baggins",
     "Samwise Gamgee",
-    "Gollum"
+    "Gollum",
+    "Bilbo Baggins",
+    "Merry",
+    "Pippin"
   ],
   "elf": [
-    "Legolas"
+    "Legolas",
+    "Arwen",
+    "Elrond",
+    "Galadriel"
   ],
   "dwarf": [
     "Gimli",
@@ -818,7 +845,8 @@
     "Happy",
     "Bashful",
     "Sneezy",
-    "Snow White"
+    "Snow White",
+    "Thorin Oakenshield"
   ],
   "mcu": [
     "Iron Man",
@@ -1154,7 +1182,9 @@
     "Saw Gerrera",
     "Baze Malbus",
     "Chirrut Îmwe",
-    "General Madine"
+    "General Madine",
+    "Admiral Ackbar",
+    "K-2SO"
   ],
   "galactic empire": [
     "Darth Vader",
@@ -1214,7 +1244,8 @@
     "Severus Snape",
     "Minerva McGonagall",
     "Rubeus Hagrid",
-    "Draco Malfoy"
+    "Draco Malfoy",
+    "@Harry Potter"
   ],
   "gryffindor": [
     "Harry Potter",
@@ -1222,12 +1253,20 @@
     "Ron Weasley",
     "Albus Dumbledore",
     "Minerva McGonagall",
-    "Rubeus Hagrid"
+    "Rubeus Hagrid",
+    "Sirius Black",
+    "Remus Lupin",
+    "Neville Longbottom",
+    "Fred and George Weasley",
+    "Ginny Weasley"
   ],
   "slytherin": [
     "Severus Snape",
     "Draco Malfoy",
-    "Lord Voldemort"
+    "Lord Voldemort",
+    "Bellatrix Lestrange",
+    "Lucius Malfoy",
+    "Dolores Umbridge"
   ],
   "death eaters": [
     "Lord Voldemort",
@@ -1245,7 +1284,10 @@
     "Aragorn",
     "Legolas",
     "Gimli",
-    "Samwise Gamgee"
+    "Samwise Gamgee",
+    "Boromir",
+    "Merry",
+    "Pippin"
   ],
   "team rocket": [
     "Jessie",
@@ -1424,7 +1466,9 @@
   ],
   "pac man ghosts": [
     "Blinky",
-    "Pinky"
+    "Pinky",
+    "Inky",
+    "Clyde"
   ],
   "foxhound": [
     "Solid Snake",
@@ -1432,13 +1476,20 @@
     "Revolver Ocelot",
     "Psycho Mantis",
     "Gray Fox",
-    "Big Boss"
+    "Big Boss",
+    "Vulcan Raven",
+    "Sniper Wolf"
   ],
   "avalanche": [
     "Cloud Strife",
     "Tifa Lockhart",
     "Barret Wallace",
-    "Aerith Gainsborough"
+    "Aerith Gainsborough",
+    "Red XIII",
+    "Yuffie Kisaragi",
+    "Cait Sith",
+    "Vincent Valentine",
+    "Cid Highwind"
   ],
   "shadaloo": [
     "M. Bison",
@@ -1624,7 +1675,11 @@
     "Boba Fett",
     "Anakin Skywalker",
     "Obi-Wan Kenobi",
-    "Bib Fortuna"
+    "Bib Fortuna",
+    "Watto",
+    "Greedo",
+    "Tusken Raider",
+    "Sebulba"
   ],
   "endor": [
     "Wicket the Ewok",
@@ -1863,7 +1918,13 @@
     "Tifa Lockhart",
     "Aerith Gainsborough",
     "Rinoa Heartilly",
-    "Barret Wallace"
+    "Barret Wallace",
+    "Cecil Harvey",
+    "Terra Branford",
+    "Lightning",
+    "Noctis Lucis Caelum",
+    "Vivi Ornitier",
+    "Zack Fair"
   ],
   "emperor": [
     "Shaddam IV",
@@ -1998,7 +2059,11 @@
     "Liquid Snake",
     "Revolver Ocelot",
     "Psycho Mantis",
-    "Gray Fox"
+    "Gray Fox",
+    "Roy Campbell",
+    "Naomi Hunter",
+    "Vulcan Raven",
+    "Sniper Wolf"
   ],
   "south park kids": [
     "Eric Cartman",
@@ -3294,7 +3359,8 @@
     "Legolas",
     "Gimli",
     "Saruman",
-    "Sauron"
+    "Sauron",
+    "@The Lord of the Rings"
   ],
   "star trek world": [
     "Captain Kirk",
@@ -3597,5 +3663,273 @@
   ],
   "man-cub": [
     "Mowgli"
+  ],
+  "mandalorian": [
+    "Jango Fett",
+    "The Armorer",
+    "Boba Fett",
+    "The Mandalorian (Din Djarin)"
+  ],
+  "resistance": [
+    "Finn",
+    "Poe Dameron",
+    "BB-8",
+    "Rey",
+    "Maz Kanata"
+  ],
+  "first order": [
+    "Captain Phasma",
+    "Supreme Leader Snoke",
+    "Kylo Ren"
+  ],
+  "rebel": [
+    "Admiral Ackbar"
+  ],
+  "empire": [
+    "Orson Krennic"
+  ],
+  "stormtrooper": [
+    "Finn",
+    "Captain Phasma"
+  ],
+  "podracer": [
+    "Sebulba"
+  ],
+  "cloud city": [
+    "Lobot",
+    "Lando Calrissian"
+  ],
+  "mos eisley": [
+    "Greedo"
+  ],
+  "gungan": [
+    "Jar Jar Binks"
+  ],
+  "weasley": [
+    "Fred and George Weasley",
+    "Ginny Weasley",
+    "Ron Weasley"
+  ],
+  "ravenclaw": [
+    "Cho Chang",
+    "Luna Lovegood",
+    "Gilderoy Lockhart",
+    "Quirinus Quirrell"
+  ],
+  "hufflepuff": [
+    "Cedric Diggory",
+    "Newt Scamander"
+  ],
+  "death eater": [
+    "Bellatrix Lestrange",
+    "Lucius Malfoy"
+  ],
+  "malfoy": [
+    "Lucius Malfoy",
+    "Draco Malfoy"
+  ],
+  "marauder": [
+    "Sirius Black",
+    "Remus Lupin"
+  ],
+  "hogwarts teacher": [
+    "Remus Lupin",
+    "Mad-Eye Moody",
+    "Dolores Umbridge",
+    "Gilderoy Lockhart",
+    "Quirinus Quirrell",
+    "Argus Filch"
+  ],
+  "magical creature": [
+    "Buckbeak",
+    "Fluffy",
+    "Hedwig",
+    "Dobby"
+  ],
+  "owl": [
+    "Hedwig"
+  ],
+  "house elf": [
+    "Dobby"
+  ],
+  "dumbledore's army": [
+    "Luna Lovegood",
+    "Neville Longbottom",
+    "Ginny Weasley",
+    "Cho Chang"
+  ],
+  "gondor": [
+    "Boromir",
+    "Faramir"
+  ],
+  "rohan": [
+    "Éowyn",
+    "Théoden",
+    "Gríma Wormtongue"
+  ],
+  "ent": [
+    "Treebeard"
+  ],
+  "nazgul": [
+    "The Witch-king"
+  ],
+  "mordor": [
+    "The Witch-king",
+    "Shelob"
+  ],
+  "moria": [
+    "The Balrog"
+  ],
+  "spider": [
+    "Shelob"
+  ],
+  "zelda": [
+    "@The Legend of Zelda"
+  ],
+  "sage": [
+    "Darunia",
+    "Princess Ruto",
+    "Saria",
+    "Sheik"
+  ],
+  "champion": [
+    "Mipha",
+    "Urbosa",
+    "Revali",
+    "Daruk"
+  ],
+  "goron": [
+    "Darunia",
+    "Daruk"
+  ],
+  "zora": [
+    "Princess Ruto",
+    "Mipha"
+  ],
+  "hyrule": [
+    "@The Legend of Zelda"
+  ],
+  "final fantasy": [
+    "@Final Fantasy"
+  ],
+  "ffvii": [
+    "Red XIII",
+    "Yuffie Kisaragi",
+    "Cait Sith",
+    "Vincent Valentine",
+    "Cid Highwind",
+    "Zack Fair"
+  ],
+  "dragoon": [
+    "Kain Highwind",
+    "Cid Highwind"
+  ],
+  "biohazard": [
+    "@Resident Evil"
+  ],
+  "umbrella": [
+    "Albert Wesker",
+    "HUNK",
+    "Nemesis"
+  ],
+  "metal gear solid": [
+    "@Metal Gear"
+  ],
+  "organization xiii": [
+    "Axel",
+    "Roxas",
+    "Xion",
+    "Xemnas"
+  ],
+  "keyblade wielder": [
+    "Aqua",
+    "Terra",
+    "Ventus",
+    "Roxas",
+    "Xion"
+  ],
+  "kingdom hearts": [
+    "@Kingdom Hearts"
+  ],
+  "fire emblem lord": [
+    "Hector",
+    "Lyn",
+    "Edelgard",
+    "Dimitri",
+    "Claude"
+  ],
+  "three houses": [
+    "Edelgard",
+    "Dimitri",
+    "Claude",
+    "Byleth"
+  ],
+  "fire emblem": [
+    "@Fire Emblem"
+  ],
+  "investigation team": [
+    "Chie Satonaka",
+    "Yukiko Amagi",
+    "Teddie"
+  ],
+  "phantom thieves": [
+    "Morgana",
+    "Ann Takamaki",
+    "Ryuji Sakamoto",
+    "Joker"
+  ],
+  "persona": [
+    "@Persona"
+  ],
+  "pac-man ghost": [
+    "Inky",
+    "Clyde",
+    "Blinky",
+    "Pinky"
+  ],
+  "spartan": [
+    "Noble Six"
+  ],
+  "halo": [
+    "@Halo"
+  ],
+  "overwatch": [
+    "@Overwatch"
+  ],
+  "squid sisters": [
+    "Callie",
+    "Marie"
+  ],
+  "off the hook": [
+    "Pearl",
+    "Marina"
+  ],
+  "splatoon": [
+    "@Splatoon"
+  ],
+  "undertale": [
+    "@Undertale"
+  ],
+  "skeleton": [
+    "Sans",
+    "Papyrus"
+  ],
+  "elden ring": [
+    "@Elden Ring"
+  ],
+  "genshin": [
+    "@Genshin Impact"
+  ],
+  "harry potter": [
+    "@Harry Potter"
+  ],
+  "lotr": [
+    "@The Lord of the Rings"
+  ],
+  "the hobbit": [
+    "Bilbo Baggins",
+    "Smaug",
+    "Thorin Oakenshield",
+    "Gandalf"
   ]
 }

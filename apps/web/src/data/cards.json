@@ -44184,6 +44184,585 @@
     "noteKind": "open"
   },
   {
+    "id": "sirius-black-2004-artbox-azkaban-5",
+    "franchise": "Harry Potter",
+    "character": "Sirius Black",
+    "year": 2004,
+    "setInfo": "Artbox Harry Potter and the Prisoner of Azkaban #5 ‘Sirius Black’ (USA, May 2004, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sirius-black-2004-artbox-azkaban-5.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is his character card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "remus-lupin-2004-artbox-azkaban-6",
+    "franchise": "Harry Potter",
+    "character": "Remus Lupin",
+    "year": 2004,
+    "setInfo": "Artbox Harry Potter and the Prisoner of Azkaban #6 ‘Remus Lupin’ (USA, May 2004, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "remus-lupin-2004-artbox-azkaban-6.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is his character card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "buckbeak-2004-artbox-azkaban-40",
+    "franchise": "Harry Potter",
+    "character": "Buckbeak",
+    "year": 2004,
+    "setInfo": "Artbox Harry Potter and the Prisoner of Azkaban #40 ‘Introducing Buckbeak’ (USA, May 2004, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "buckbeak-2004-artbox-azkaban-40.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Only the edge of his neck is in the picture, on the left, and Harry has the rest. This is a cameo.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "buckbeak-2004-artbox-azkaban-m02"
+  },
+  {
+    "id": "buckbeak-2004-artbox-azkaban-m02",
+    "franchise": "Harry Potter",
+    "character": "Buckbeak",
+    "year": 2004,
+    "setInfo": "Artbox Harry Potter and the Prisoner of Azkaban, retail foil insert #M02 ‘Riding Buckbeak’ (USA, May 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "buckbeak-2004-artbox-azkaban-m02.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "This foil card was packed in the retail version of the same set. His whole body is shown.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cedric-diggory-2005-artbox-goblet-6",
+    "franchise": "Harry Potter",
+    "character": "Cedric Diggory",
+    "year": 2005,
+    "setInfo": "Artbox Harry Potter and the Goblet of Fire #6 ‘Cedric Diggory’ (USA, November 2005, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cedric-diggory-2005-artbox-goblet-6.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is his character card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cho-chang-2005-artbox-goblet-8",
+    "franchise": "Harry Potter",
+    "character": "Cho Chang",
+    "year": 2005,
+    "setInfo": "Artbox Harry Potter and the Goblet of Fire #8 ‘Cho Chang’ (USA, November 2005, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cho-chang-2005-artbox-goblet-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is her character card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mad-eye-moody-2005-artbox-goblet-10",
+    "franchise": "Harry Potter",
+    "character": "Mad-Eye Moody",
+    "year": 2005,
+    "setInfo": "Artbox Harry Potter and the Goblet of Fire #10 ‘Mad-Eye Moody’ (USA, November 2005, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mad-eye-moody-2005-artbox-goblet-10.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is his character card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "luna-lovegood-2007-artbox-phoenix-7",
+    "franchise": "Harry Potter",
+    "character": "Luna Lovegood",
+    "year": 2007,
+    "setInfo": "Artbox Harry Potter and the Order of the Phoenix #7 ‘Luna Lovegood’ (USA, 13 July 2007, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "luna-lovegood-2007-artbox-phoenix-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is her character card.",
+    "noteKind": "info",
+    "released": "2007-07-13"
+  },
+  {
+    "id": "dolores-umbridge-2007-artbox-phoenix-11",
+    "franchise": "Harry Potter",
+    "character": "Dolores Umbridge",
+    "year": 2007,
+    "setInfo": "Artbox Harry Potter and the Order of the Phoenix #11 ‘Dolores Umbridge’ (USA, 13 July 2007, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dolores-umbridge-2007-artbox-phoenix-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is her character card.",
+    "noteKind": "info",
+    "released": "2007-07-13"
+  },
+  {
+    "id": "bellatrix-lestrange-2007-artbox-phoenix-84",
+    "franchise": "Harry Potter",
+    "character": "Bellatrix Lestrange",
+    "year": 2007,
+    "setInfo": "Artbox Harry Potter and the Order of the Phoenix #84 ‘An Evil Cousin’ (USA, 13 July 2007, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bellatrix-lestrange-2007-artbox-phoenix-84.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is alone in the picture but quite small. The next card, #85, shows her close up.",
+    "noteKind": "info",
+    "released": "2007-07-13"
+  },
+  {
+    "id": "lucius-malfoy-2005-artbox-goblet-16",
+    "franchise": "Harry Potter",
+    "character": "Lucius Malfoy",
+    "year": 2005,
+    "setInfo": "Artbox Harry Potter and the Goblet of Fire #16 ‘Lucius Malfoy’ (USA, November 2005, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lucius-malfoy-2005-artbox-goblet-16.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The Potter Vault",
+      "url": "https://www.thepottervault.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A search result lists a 2002 Panini Chamber of Secrets sticker, #33, showing him with Draco. No picture or date for it was found, so it is not used here.",
+    "noteKind": "open"
+  },
+  {
+    "id": "quirinus-quirrell-2001-panini-album-51",
+    "franchise": "Harry Potter",
+    "character": "Quirinus Quirrell",
+    "year": 2001,
+    "setInfo": "Panini Harry Potter Sticker Album #51 (Europe, June 2001, 144 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "quirinus-quirrell-2001-panini-album-51.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The sticker has no name on it. He is known by his purple turban. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "quirinus-quirrell-2001-wizards-film-74"
+  },
+  {
+    "id": "quirinus-quirrell-2001-wizards-film-74",
+    "franchise": "Harry Potter",
+    "character": "Quirinus Quirrell",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter and the Sorcerer’s Stone film cards #74 ‘Quirrell, Defense Against the Dark Arts Professor’ (USA, 2001, 81 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "quirinus-quirrell-2001-wizards-film-74.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The exact date is not known, but the film opened on 16 November 2001. The photo is cut from a COMC picture of a graded card in its case, and the watermark was on the case. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "hedwig-2001-panini-album-94",
+    "franchise": "Harry Potter",
+    "character": "Hedwig",
+    "year": 2001,
+    "setInfo": "Panini Harry Potter Sticker Album #94 (Europe, June 2001, 144 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hedwig-2001-panini-album-94.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The sticker has no name on it. The same drawing was used on a Chocolate Frog card with Hedwig’s name. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "hedwig-2001-wizards-film-17"
+  },
+  {
+    "id": "hedwig-2001-wizards-film-17",
+    "franchise": "Harry Potter",
+    "character": "Hedwig",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter and the Sorcerer’s Stone film cards #17 ‘Harry and Hedwig’ (USA, 2001, 81 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "No usable photo was found. The number and title come from a checklist. The back of at least one other card in the set, #11, also shows a small Hedwig on Harry’s arm.",
+    "noteKind": "open"
+  },
+  {
+    "id": "fluffy-2001-panini-album-111",
+    "franchise": "Harry Potter",
+    "character": "Fluffy",
+    "year": 2001,
+    "setInfo": "Panini Harry Potter Sticker Album #111 (Europe, June 2001, 144 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fluffy-2001-panini-album-111.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The sticker has no name on it. The three heads make him easy to know. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "fluffy-2001-wizards-tcg-84"
+  },
+  {
+    "id": "fluffy-2001-wizards-tcg-84",
+    "franchise": "Harry Potter",
+    "character": "Fluffy",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #84/116 ‘Fluffy Falls Asleep’ (USA, August 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fluffy-2001-wizards-tcg-84.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Harry Potter Wiki",
+      "url": "https://harrypotter.fandom.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His creature card came later, in the Adventures at Hogwarts set of 2002.",
+    "noteKind": "info"
+  },
+  {
+    "id": "neville-longbottom-2001-wizards-tcg-77",
+    "franchise": "Harry Potter",
+    "character": "Neville Longbottom",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Base Set #77/116 ‘Boil Cure’ (USA, August 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "neville-longbottom-2001-wizards-tcg-77.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Harry Potter Wiki",
+      "url": "https://harrypotter.fandom.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The quote on the card names him. Madam Pomfrey is treating his face, so little of it can be seen.",
+    "noteKind": "info"
+  },
+  {
+    "id": "fred-and-george-weasley-2001-wizards-quidditch-cup-5",
+    "franchise": "Harry Potter",
+    "character": "Fred and George Weasley",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Quidditch Cup #5/80 ‘Fred & George Weasley’ (USA, 16 November 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fred-and-george-weasley-2001-wizards-quidditch-cup-5.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Harry Potter Wiki",
+      "url": "https://harrypotter.fandom.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Film card #52 ‘Gryffindor Quidditch Team’, from around the same time, may show them. No photo of it was found.",
+    "noteKind": "info",
+    "released": "2001-11-16"
+  },
+  {
+    "id": "argus-filch-2001-wizards-film-11",
+    "franchise": "Harry Potter",
+    "character": "Argus Filch",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter and the Sorcerer’s Stone film cards #11 ‘Filch Leads the Way’ (USA, 2001, 81 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "argus-filch-2001-wizards-film-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The exact date is not known, but the film opened on 16 November 2001.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dobby-2002-wizards-chamber-71",
+    "franchise": "Harry Potter",
+    "character": "Dobby",
+    "year": 2002,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Chamber of Secrets #71/140 ‘Keeping Dobby Quiet’ (USA, October 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dobby-2002-wizards-chamber-71.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Harry Potter Wiki",
+      "url": "https://harrypotter.fandom.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the picture with Harry. Cards #10 and #11 have his name but do not show him. The scan has a small Pojo.com mark.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ginny-weasley-2002-wizards-chamber-25",
+    "franchise": "Harry Potter",
+    "character": "Ginny Weasley",
+    "year": 2002,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Chamber of Secrets #25/140 ‘Ginny Weasley’ (USA, October 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ginny-weasley-2002-wizards-chamber-25.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Harry Potter Wiki",
+      "url": "https://harrypotter.fandom.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is her character card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gilderoy-lockhart-2002-wizards-chamber-33",
+    "franchise": "Harry Potter",
+    "character": "Gilderoy Lockhart",
+    "year": 2002,
+    "setInfo": "Wizards of the Coast Harry Potter TCG Chamber of Secrets #33/140 ‘Lockhart’s Lecture’ (USA, October 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gilderoy-lockhart-2002-wizards-chamber-33.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Harry Potter Wiki",
+      "url": "https://harrypotter.fandom.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the picture with Harry, and his name is in the title. The scan has a small Pojo.com mark.",
+    "noteKind": "info"
+  },
+  {
+    "id": "newt-scamander-2001-chocolate-frog-20",
+    "franchise": "Harry Potter",
+    "character": "Newt Scamander",
+    "year": 2001,
+    "setInfo": "Wizards of the Coast Harry Potter Chocolate Frog lenticular card #20 ‘Newt Scamander’ (USA, about 2001, 24 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "newt-scamander-2001-chocolate-frog-20.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "These cards came with Chocolate Frog sweets, so this is an oddball. Sources give the year as 2001 or 2003. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "newt-scamander-2023-kayou-hp-n02-011"
+  },
+  {
+    "id": "newt-scamander-2023-kayou-hp-n02-011",
+    "franchise": "Harry Potter",
+    "character": "Newt Scamander",
+    "year": 2023,
+    "setInfo": "Kayou Harry Potter Volume 2 #HP-N02-011 ‘Newt Scamander’ (China, 2023)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "newt-scamander-2023-kayou-hp-n02-011.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "This is the earliest standard card found so far. An older one may exist. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open"
+  },
+  {
     "id": "astro-boy-1980-amada-mini-card",
     "franchise": "Astro Boy",
     "character": "Astro Boy",
@@ -52254,6 +52833,160 @@
     "noteKind": "open"
   },
   {
+    "id": "ansem-2005-tomy-booster-4-002",
+    "franchise": "Kingdom Hearts",
+    "character": "Ansem",
+    "year": 2005,
+    "setInfo": "Tomy Kingdom Hearts Trading Card Game Booster 4 #2 ‘Ansem’ (Japan, 2005, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ansem-2005-tomy-booster-4-002.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Kingdom Hearts Wiki",
+      "url": "https://kingdomhearts.fandom.com/wiki/Kingdom_Hearts_Trading_Card_Game"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The villain of the first game. The picture shows the English version of the card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "axel-2006-tomy-booster-5-007",
+    "franchise": "Kingdom Hearts",
+    "character": "Axel",
+    "year": 2006,
+    "setInfo": "Tomy Kingdom Hearts Trading Card Game Booster 5 #007 ‘Axel’ (Japan, 2006, 162 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "axel-2006-tomy-booster-5-007.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His first card. Roxas is #009 in the same booster.",
+    "noteKind": "info"
+  },
+  {
+    "id": "roxas-2006-tomy-booster-5-009",
+    "franchise": "Kingdom Hearts",
+    "character": "Roxas",
+    "year": 2006,
+    "setInfo": "Tomy Kingdom Hearts Trading Card Game Booster 5 #009 ‘Roxas’ (Japan, 2006, 162 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "roxas-2006-tomy-booster-5-009.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Kingdom Hearts Wiki",
+      "url": "https://kingdomhearts.fandom.com/wiki/Kingdom_Hearts_Trading_Card_Game"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His first card. The picture shows the English version of the card.",
+    "noteKind": "info"
+  },
+  {
+    "id": "aqua-2022-bandai-kh-wafers-011",
+    "franchise": "Kingdom Hearts",
+    "character": "Aqua",
+    "year": 2022,
+    "setInfo": "Bandai ‘Kingdom Hearts 20th Anniversary Wafers’ card #011 ‘Aqua’ (Japan, 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aqua-2022-bandai-kh-wafers-011.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card came with a wafer biscuit.",
+    "noteKind": "info"
+  },
+  {
+    "id": "terra-2022-bandai-kh-wafers-009",
+    "franchise": "Kingdom Hearts",
+    "character": "Terra",
+    "year": 2022,
+    "setInfo": "Bandai ‘Kingdom Hearts 20th Anniversary Wafers’ card #009 ‘Terra’ (Japan, 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card came with a wafer biscuit.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ventus-2022-bandai-kh-wafers-010",
+    "franchise": "Kingdom Hearts",
+    "character": "Ventus",
+    "year": 2022,
+    "setInfo": "Bandai ‘Kingdom Hearts 20th Anniversary Wafers’ card #010 ‘Ventus’ (Japan, 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ventus-2022-bandai-kh-wafers-010.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card came with a wafer biscuit.",
+    "noteKind": "info"
+  },
+  {
+    "id": "xion-2022-bandai-kh-wafers-014",
+    "franchise": "Kingdom Hearts",
+    "character": "Xion",
+    "year": 2022,
+    "setInfo": "Bandai ‘Kingdom Hearts 20th Anniversary Wafers’ card #014 ‘Xion’ (Japan, 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "xion-2022-bandai-kh-wafers-014.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card came with a wafer biscuit.",
+    "noteKind": "info"
+  },
+  {
+    "id": "xemnas-2022-bandai-kh-wafers-016",
+    "franchise": "Kingdom Hearts",
+    "character": "Xemnas",
+    "year": 2022,
+    "setInfo": "Bandai ‘Kingdom Hearts 20th Anniversary Wafers’ card #016 ‘Xemnas, Xigbar and Xaldin’ (Japan, 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "xemnas-2022-bandai-kh-wafers-016.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Xemnas shares the card with two other members of Organization XIII. It came with a wafer biscuit.",
+    "noteKind": "info"
+  },
+  {
     "id": "ness-1999-cheestrings-nintendo",
     "franchise": "EarthBound / Mother",
     "character": "Ness",
@@ -52386,6 +53119,297 @@
     "released": "2008-04-05"
   },
   {
+    "id": "chie-satonaka-2009-bushiroad-weiss-p4-s08-t09",
+    "franchise": "Persona",
+    "character": "Chie Satonaka",
+    "year": 2009,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 4 Trial Deck #P4/S08-T09 ‘Never More’ (Japan, 24 October 2009)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chie-satonaka-2009-bushiroad-weiss-p4-s08-t09.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Weiss Schwarz",
+      "url": "https://ws-tcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Chie is one face in a group picture of the team.",
+    "noteKind": "info",
+    "released": "2009-10-24",
+    "cameo": true,
+    "starringInstead": "chie-satonaka-2009-bushiroad-weiss-p4-s08-027"
+  },
+  {
+    "id": "chie-satonaka-2009-bushiroad-weiss-p4-s08-027",
+    "franchise": "Persona",
+    "character": "Chie Satonaka",
+    "year": 2009,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 4 #P4/S08-027 (Japan, 5 December 2009)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chie-satonaka-2009-bushiroad-weiss-p4-s08-027.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Weiss Schwarz",
+      "url": "https://ws-tcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "A double rare. Its title calls her a self-styled kung fu researcher.",
+    "noteKind": "info",
+    "released": "2009-12-05"
+  },
+  {
+    "id": "yukiko-amagi-2009-bushiroad-weiss-p4-s08-t09",
+    "franchise": "Persona",
+    "character": "Yukiko Amagi",
+    "year": 2009,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 4 Trial Deck #P4/S08-T09 ‘Never More’ (Japan, 24 October 2009)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yukiko-amagi-2009-bushiroad-weiss-p4-s08-t09.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Weiss Schwarz",
+      "url": "https://ws-tcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Yukiko is one face in a group picture of the team.",
+    "noteKind": "info",
+    "released": "2009-10-24",
+    "cameo": true,
+    "starringInstead": "yukiko-amagi-2009-bushiroad-weiss-p4-s08-043"
+  },
+  {
+    "id": "yukiko-amagi-2009-bushiroad-weiss-p4-s08-043",
+    "franchise": "Persona",
+    "character": "Yukiko Amagi",
+    "year": 2009,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 4 #P4/S08-043 ‘Chie and Yukiko’ (Japan, 5 December 2009)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yukiko-amagi-2009-bushiroad-weiss-p4-s08-043.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Weiss Schwarz",
+      "url": "https://ws-tcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Yukiko shares the card equally with her best friend Chie.",
+    "noteKind": "info",
+    "released": "2009-12-05"
+  },
+  {
+    "id": "teddie-2009-bushiroad-weiss-p4-s08-t09",
+    "franchise": "Persona",
+    "character": "Teddie",
+    "year": 2009,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 4 Trial Deck #P4/S08-T09 ‘Never More’ (Japan, 24 October 2009)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "teddie-2009-bushiroad-weiss-p4-s08-t09.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Weiss Schwarz",
+      "url": "https://ws-tcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Teddie, in his human form, is one face in a group picture of the team.",
+    "noteKind": "info",
+    "released": "2009-10-24",
+    "cameo": true,
+    "starringInstead": "teddie-2009-bushiroad-weiss-p4-s08-t12"
+  },
+  {
+    "id": "teddie-2009-bushiroad-weiss-p4-s08-t12",
+    "franchise": "Persona",
+    "character": "Teddie",
+    "year": 2009,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 4 Trial Deck #P4/S08-T12 (Japan, 24 October 2009)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "teddie-2009-bushiroad-weiss-p4-s08-t12.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Weiss Schwarz",
+      "url": "https://ws-tcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Teddie in his human form. His bear suit is on #T16 in the same deck.",
+    "noteKind": "info",
+    "released": "2009-10-24"
+  },
+  {
+    "id": "morgana-2016-sony-playstation-056",
+    "franchise": "Persona",
+    "character": "Morgana",
+    "year": 2016,
+    "setInfo": "Sony PlayStation 2016 promo card #056 ‘Persona 5’ (December 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "joker-2016-sony-playstation-056.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Morgana is one of the Phantom Thieves in this group picture. It was a giveaway, so it counts as an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "morgana-2016-bushiroad-weiss-p5-s45-051",
+    "cameo": true,
+    "starringInstead": "morgana-2016-bushiroad-weiss-p5-s45-051"
+  },
+  {
+    "id": "morgana-2016-bushiroad-weiss-p5-s45-051",
+    "franchise": "Persona",
+    "character": "Morgana",
+    "year": 2016,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 5 #P5/S45-051 (Japan, 16 December 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "morgana-2016-bushiroad-weiss-p5-s45-051.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Weiss Schwarz",
+      "url": "https://ws-tcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "His own card in the first Persona 5 booster.",
+    "noteKind": "info",
+    "released": "2016-12-16"
+  },
+  {
+    "id": "ann-takamaki-2016-sony-playstation-056",
+    "franchise": "Persona",
+    "character": "Ann Takamaki",
+    "year": 2016,
+    "setInfo": "Sony PlayStation 2016 promo card #056 ‘Persona 5’ (December 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "joker-2016-sony-playstation-056.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Ann is one of the Phantom Thieves in this group picture. It was a giveaway, so it counts as an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "ann-takamaki-2016-bushiroad-weiss-p5-s45-052",
+    "cameo": true,
+    "starringInstead": "ann-takamaki-2016-bushiroad-weiss-p5-s45-052"
+  },
+  {
+    "id": "ann-takamaki-2016-bushiroad-weiss-p5-s45-052",
+    "franchise": "Persona",
+    "character": "Ann Takamaki",
+    "year": 2016,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 5 #P5/S45-052 (Japan, 16 December 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ann-takamaki-2016-bushiroad-weiss-p5-s45-052.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Weiss Schwarz",
+      "url": "https://ws-tcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "Her own card in the first Persona 5 booster.",
+    "noteKind": "info",
+    "released": "2016-12-16"
+  },
+  {
+    "id": "ryuji-sakamoto-2016-sony-playstation-056",
+    "franchise": "Persona",
+    "character": "Ryuji Sakamoto",
+    "year": 2016,
+    "setInfo": "Sony PlayStation 2016 promo card #056 ‘Persona 5’ (December 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "joker-2016-sony-playstation-056.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Ryuji is one of the Phantom Thieves in this group picture. It was a giveaway, so it counts as an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "ryuji-sakamoto-2016-bushiroad-weiss-p5-s45-002",
+    "cameo": true,
+    "starringInstead": "ryuji-sakamoto-2016-bushiroad-weiss-p5-s45-002"
+  },
+  {
+    "id": "ryuji-sakamoto-2016-bushiroad-weiss-p5-s45-002",
+    "franchise": "Persona",
+    "character": "Ryuji Sakamoto",
+    "year": 2016,
+    "setInfo": "Bushiroad Weiss Schwarz Persona 5 #P5/S45-002 (Japan, 16 December 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ryuji-sakamoto-2016-bushiroad-weiss-p5-s45-002.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Weiss Schwarz",
+      "url": "https://ws-tcg.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "His own card in the first Persona 5 booster.",
+    "noteKind": "info",
+    "released": "2016-12-16"
+  },
+  {
     "id": "captain-olimar-2004-nintendo-pikmin-d001",
     "franchise": "Pikmin",
     "character": "Captain Olimar",
@@ -52513,6 +53537,122 @@
     ],
     "note": "Bandai's 25-card plastic card wafer set is the first proper Splatoon trading card set found, and card 1 is the Inkling Boy, with the Inkling Girl at card 2. It is Bandai's only Splatoon card product of the Splatoon 2 era. The picture shows the product range, not card 1 itself.",
     "noteKind": "info"
+  },
+  {
+    "id": "callie-2016-nintendo-splatoon-joker",
+    "franchise": "Splatoon",
+    "character": "Callie",
+    "year": 2016,
+    "setInfo": "Nintendo Splatoon Trump 01 Standard playing cards, the purple Joker (Japan, July 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Marie is on the other Joker. Playing cards are oddballs.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "callie-2018-bandai-splatoon-2-wafer-03"
+  },
+  {
+    "id": "callie-2018-bandai-splatoon-2-wafer-03",
+    "franchise": "Splatoon",
+    "character": "Callie",
+    "year": 2018,
+    "setInfo": "Bandai Splatoon 2 Ikasu Card Wafer #03 ‘Aori’ (Japan, 13 August 2018, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "callie-2018-bandai-splatoon-2-wafer-03.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Called Aori in Japan.",
+    "noteKind": "info",
+    "released": "2018-08-13"
+  },
+  {
+    "id": "marie-2016-nintendo-splatoon-joker",
+    "franchise": "Splatoon",
+    "character": "Marie",
+    "year": 2016,
+    "setInfo": "Nintendo Splatoon Trump 01 Standard playing cards, the green Joker (Japan, July 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Callie is on the other Joker. Playing cards are oddballs.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "marie-2018-bandai-splatoon-2-wafer-04"
+  },
+  {
+    "id": "marie-2018-bandai-splatoon-2-wafer-04",
+    "franchise": "Splatoon",
+    "character": "Marie",
+    "year": 2018,
+    "setInfo": "Bandai Splatoon 2 Ikasu Card Wafer #04 ‘Hotaru’ (Japan, 13 August 2018, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "marie-2018-bandai-splatoon-2-wafer-04.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Called Hotaru in Japan.",
+    "noteKind": "info",
+    "released": "2018-08-13"
+  },
+  {
+    "id": "pearl-2018-bandai-splatoon-2-wafer-05",
+    "franchise": "Splatoon",
+    "character": "Pearl",
+    "year": 2018,
+    "setInfo": "Bandai Splatoon 2 Ikasu Card Wafer #05 ‘Hime’ (Japan, 13 August 2018, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pearl-2018-bandai-splatoon-2-wafer-05.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Called Hime in Japan.",
+    "noteKind": "info",
+    "released": "2018-08-13"
+  },
+  {
+    "id": "marina-2018-bandai-splatoon-2-wafer-06",
+    "franchise": "Splatoon",
+    "character": "Marina",
+    "year": 2018,
+    "setInfo": "Bandai Splatoon 2 Ikasu Card Wafer #06 ‘Iida’ (Japan, 13 August 2018, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "marina-2018-bandai-splatoon-2-wafer-06.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Called Iida in Japan.",
+    "noteKind": "info",
+    "released": "2018-08-13"
   },
   {
     "id": "john-marston-2018-rockstar-games",
@@ -57293,6 +58433,62 @@
     "noteKind": "info"
   },
   {
+    "id": "inky-1980-fleer-pac-man",
+    "franchise": "Pac-Man",
+    "character": "Inky",
+    "year": 1980,
+    "setInfo": "Fleer Pac-Man Rub-Off Game card, unnumbered (USA, 1980, 28 different)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "blinky-1980-fleer-pac-man.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "All four ghosts appear in the middle of the card. The blue ghosts on the stickers are frightened ghosts, not Inky.",
+    "noteKind": "info"
+  },
+  {
+    "id": "clyde-1980-fleer-pac-man-sticker-17",
+    "franchise": "Pac-Man",
+    "character": "Clyde",
+    "year": 1980,
+    "setInfo": "Fleer Pac-Man sticker #17 ‘How About It? / Let’s Get Together’ (USA, 1980, 54 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "clyde-1980-fleer-pac-man-sticker-17.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The orange ghost faces Pac-Man. The sticker is wider than it is tall.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "clyde-1980-fleer-pac-man"
+  },
+  {
+    "id": "clyde-1980-fleer-pac-man",
+    "franchise": "Pac-Man",
+    "character": "Clyde",
+    "year": 1980,
+    "setInfo": "Fleer Pac-Man Rub-Off Game card, unnumbered (USA, 1980, 28 different)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pinky-1980-fleer-pac-man.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "All four ghosts appear in the middle of the card. It came in the same packs as the stickers.",
+    "noteKind": "info"
+  },
+  {
     "id": "big-the-cat-1999-amada-sonic-adventure-6",
     "franchise": "Sonic the Hedgehog",
     "character": "Big the Cat",
@@ -57596,6 +58792,622 @@
     "noteKind": "open"
   },
   {
+    "id": "cecil-harvey-1991-ff4-telephone-card",
+    "franchise": "Final Fantasy",
+    "character": "Cecil Harvey",
+    "year": 1991,
+    "setInfo": "Final Fantasy IV telephone card, Yoshitaka Amano art, unnumbered (Japan, ©1991 Square)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cecil-harvey-1991-ff4-telephone-card.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card is dated 1991, the year of the game. Telephone cards are oddballs.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "cecil-harvey-2000-square-art-museum-028"
+  },
+  {
+    "id": "cecil-harvey-2000-square-art-museum-028",
+    "franchise": "Final Fantasy",
+    "character": "Cecil Harvey",
+    "year": 2000,
+    "setInfo": "Square Final Fantasy Art Museum First Edition #028 ‘Cecil Harvey’ (Japan, 2000, 144 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cecil-harvey-2000-square-art-museum-028.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Final Fantasy Wiki",
+      "url": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_Art_Museum_Trading_Card_Collection"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first card from a normal pack.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kain-highwind-2000-square-art-museum-030",
+    "franchise": "Final Fantasy",
+    "character": "Kain Highwind",
+    "year": 2000,
+    "setInfo": "Square Final Fantasy Art Museum First Edition #030 ‘Cain Highwind’ (Japan, 2000, 144 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kain-highwind-2000-square-art-museum-030.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Final Fantasy Wiki",
+      "url": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_Art_Museum_Trading_Card_Collection"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card spells his name Cain. Cecil is #028 in the same set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "chocobo-1991-ff4-minimum-album-telephone-card",
+    "franchise": "Final Fantasy",
+    "character": "Chocobo",
+    "year": 1991,
+    "setInfo": "NTT Publishing Final Fantasy IV ‘Minimum Album’ telephone card, unnumbered (Japan, ©1991 Square)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chocobo-1991-ff4-minimum-album-telephone-card.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The chocobo is one part of the picture. Telephone cards are oddballs.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "chocobo-1992-ntt-publishing-ff5-106",
+    "cameo": true,
+    "starringInstead": "chocobo-1992-ntt-publishing-ff5-106"
+  },
+  {
+    "id": "chocobo-1992-ntt-publishing-ff5-106",
+    "franchise": "Final Fantasy",
+    "character": "Chocobo",
+    "year": 1992,
+    "setInfo": "NTT Publishing Final Fantasy V Card Collections #106 (Japan, December 1992, 253 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chocobo-1992-ntt-publishing-ff5-106.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "The yellow bird has the card to itself.",
+    "noteKind": "info"
+  },
+  {
+    "id": "moogle-1994-bandai-ff6-carddass-19",
+    "franchise": "Final Fantasy",
+    "character": "Moogle",
+    "year": 1994,
+    "setInfo": "Bandai Carddass Final Fantasy VI Part 1 #19 ‘Mog’ (Japan, 1994, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "moogle-1994-bandai-ff6-carddass-19.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is Mog, the moogle who joins the party. The number comes from the order in a complete binder, and the photo is small.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "moogle-2000-square-art-museum-091"
+  },
+  {
+    "id": "moogle-2000-square-art-museum-091",
+    "franchise": "Final Fantasy",
+    "character": "Moogle",
+    "year": 2000,
+    "setInfo": "Square Final Fantasy Art Museum First Edition #091 ‘Chocobo & Mog’ (Japan, 2000, 144 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "moogle-2000-square-art-museum-091.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Final Fantasy Wiki",
+      "url": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_Art_Museum_Trading_Card_Collection"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The moogle shares the card equally with a chocobo.",
+    "noteKind": "info"
+  },
+  {
+    "id": "terra-branford-1994-bandai-ff6-carddass-2",
+    "franchise": "Final Fantasy",
+    "character": "Terra Branford",
+    "year": 1994,
+    "setInfo": "Bandai Carddass Final Fantasy VI Part 1 #2 ‘Tina’ (Japan, 1994, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "terra-branford-1994-bandai-ff6-carddass-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A foil card. Terra is called Tina in Japan.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "terra-branford-2001-square-art-museum-325"
+  },
+  {
+    "id": "terra-branford-2001-square-art-museum-325",
+    "franchise": "Final Fantasy",
+    "character": "Terra Branford",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum Third Edition #325 ‘Hollow Girl’ (Japan, 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "terra-branford-2001-square-art-museum-325.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her first card found from a normal pack.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kefka-palazzo-1994-bandai-ff6-carddass-22",
+    "franchise": "Final Fantasy",
+    "character": "Kefka",
+    "year": 1994,
+    "setInfo": "Bandai Carddass Final Fantasy VI Part 1 #22 ‘Cefca’ (Japan, 1994, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kefka-palazzo-1994-bandai-ff6-carddass-22.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The number comes from the order in a complete binder, and the photo is small.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "kefka-palazzo-2001-square-art-museum-350"
+  },
+  {
+    "id": "kefka-palazzo-2001-square-art-museum-350",
+    "franchise": "Final Fantasy",
+    "character": "Kefka",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum Third Edition #350 ‘Cefca Palazzo’ (Japan, 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kefka-palazzo-2001-square-art-museum-350.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The Japanese card spells his name Cefca.",
+    "noteKind": "info"
+  },
+  {
+    "id": "vivi-ornitier-2000-ff9-telephone-card",
+    "franchise": "Final Fantasy",
+    "character": "Vivi Ornitier",
+    "year": 2000,
+    "setInfo": "Final Fantasy IX telephone card, eight portraits, unnumbered (Japan, ©2000 Square)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "vivi-ornitier-2000-ff9-telephone-card.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Vivi is one of eight portraits. The photo shows the card in its bag.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "vivi-ornitier-2001-square-art-museum-372",
+    "cameo": true,
+    "starringInstead": "vivi-ornitier-2001-square-art-museum-372"
+  },
+  {
+    "id": "vivi-ornitier-2001-square-art-museum-372",
+    "franchise": "Final Fantasy",
+    "character": "Vivi Ornitier",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum Third Edition #372 ‘Vivi Ornitier’ (Japan, 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "His first card found from a normal pack.",
+    "noteKind": "info"
+  },
+  {
+    "id": "garnet-til-alexandros-xvii-2000-ff9-telephone-card",
+    "franchise": "Final Fantasy",
+    "character": "Garnet Til Alexandros XVII",
+    "year": 2000,
+    "setInfo": "Final Fantasy IX telephone card, eight portraits, unnumbered (Japan, ©2000 Square)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "vivi-ornitier-2000-ff9-telephone-card.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Garnet is one of eight portraits, which makes this a cameo. The bag covers her face in the photo. Telephone cards are oddballs.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "garnet-til-alexandros-xvii-2001-square-art-museum-371",
+    "cameo": true,
+    "starringInstead": "garnet-til-alexandros-xvii-2001-square-art-museum-371"
+  },
+  {
+    "id": "garnet-til-alexandros-xvii-2001-square-art-museum-371",
+    "franchise": "Final Fantasy",
+    "character": "Garnet Til Alexandros XVII",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum Third Edition #371 ‘Garnet Til Alexandros 17th’ (Japan, 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "Her first card found from a normal pack.",
+    "noteKind": "info"
+  },
+  {
+    "id": "red-xiii-1997-bandai-ff7-masters-5",
+    "franchise": "Final Fantasy",
+    "character": "Red XIII",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VII #5 ‘Red XIII’ (Japan, 1997)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "red-xiii-1997-bandai-ff7-masters-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of the numbered character cards at the start of the set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "yuffie-kisaragi-1997-bandai-ff7-masters-6",
+    "franchise": "Final Fantasy",
+    "character": "Yuffie Kisaragi",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VII #6 ‘Yuffie Kisaragi’ (Japan, 1997)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yuffie-kisaragi-1997-bandai-ff7-masters-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of the numbered character cards at the start of the set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cait-sith-1997-bandai-ff7-masters-7",
+    "franchise": "Final Fantasy",
+    "character": "Cait Sith",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VII #7 ‘Cait Sith’ (Japan, 1997)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cait-sith-1997-bandai-ff7-masters-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of the numbered character cards at the start of the set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "vincent-valentine-1997-bandai-ff7-masters-8",
+    "franchise": "Final Fantasy",
+    "character": "Vincent Valentine",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VII #8 ‘Vincent Valentine’ (Japan, 1997)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "vincent-valentine-1997-bandai-ff7-masters-8.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of the numbered character cards at the start of the set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cid-highwind-1997-bandai-ff7-masters-9",
+    "franchise": "Final Fantasy",
+    "character": "Cid Highwind",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VII #9 ‘Cid Highwind’ (Japan, 1997)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cid-highwind-1997-bandai-ff7-masters-9.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of the numbered character cards at the start of the set. He shares his surname with Kain of Final Fantasy IV.",
+    "noteKind": "info"
+  },
+  {
+    "id": "zack-fair-2000-square-art-museum-118",
+    "franchise": "Final Fantasy",
+    "character": "Zack Fair",
+    "year": 2000,
+    "setInfo": "Square Final Fantasy Art Museum First Edition #118 ‘A false memory’ (Japan, 2000, 144 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zack-fair-2000-square-art-museum-118.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Final Fantasy Wiki",
+      "url": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_Art_Museum_Trading_Card_Collection"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Zack stands with Tifa and Sephiroth in the Nibelheim photo.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "zack-fair-2000-square-art-museum-141"
+  },
+  {
+    "id": "zack-fair-2000-square-art-museum-141",
+    "franchise": "Final Fantasy",
+    "character": "Zack Fair",
+    "year": 2000,
+    "setInfo": "Square Final Fantasy Art Museum First Edition #141 ‘Zack Special’ (Japan, 2000, 144 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zack-fair-2000-square-art-museum-141.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Final Fantasy Wiki",
+      "url": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_Art_Museum_Trading_Card_Collection"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Also numbered SP06. Zack has the card to himself.",
+    "noteKind": "info"
+  },
+  {
+    "id": "seifer-almasy-1999-bandai-ff8-carddass-1",
+    "franchise": "Final Fantasy",
+    "character": "Seifer Almasy",
+    "year": 1999,
+    "setInfo": "Bandai Final Fantasy VIII Carddass Part 1 #1 ‘Squall, Rinoa, and Seifer’ (Japan, 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rinoa-heartilly-1999-bandai-final-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Seifer shares the card with Squall and Rinoa. It came from a vending machine.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "seifer-almasy-1999-bandai-ff8-masters-g-109"
+  },
+  {
+    "id": "seifer-almasy-1999-bandai-ff8-masters-g-109",
+    "franchise": "Final Fantasy",
+    "character": "Seifer Almasy",
+    "year": 1999,
+    "setInfo": "Bandai Carddass Masters Final Fantasy VIII #G-109 ‘Seifer Almasy’ (Japan, 1999)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "seifer-almasy-1999-bandai-ff8-masters-g-109.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A copy of his card from Triple Triad, the card game inside Final Fantasy VIII.",
+    "noteKind": "info"
+  },
+  {
+    "id": "auron-2001-square-art-museum-444",
+    "franchise": "Final Fantasy",
+    "character": "Auron",
+    "year": 2001,
+    "setInfo": "Square Final Fantasy Art Museum Fourth Edition #444 ‘Auron’ (Japan, 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His character card in the first Art Museum packs to cover Final Fantasy X.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lightning-2010-square-enix-art-museum-kai-002",
+    "franchise": "Final Fantasy",
+    "character": "Lightning",
+    "year": 2010,
+    "setInfo": "Square Enix Final Fantasy Art Museum Kai First Edition #002 ‘Final Fantasy XIII Opening’ (Japan, 2010, 63 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lightning-2010-square-enix-art-museum-kai-002.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Final Fantasy Wiki",
+      "url": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_Art_Museum_Trading_Card_Collection"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Lightning’s face is small in this picture from the opening film.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "lightning-2010-square-enix-art-museum-kai-003"
+  },
+  {
+    "id": "lightning-2010-square-enix-art-museum-kai-003",
+    "franchise": "Final Fantasy",
+    "character": "Lightning",
+    "year": 2010,
+    "setInfo": "Square Enix Final Fantasy Art Museum Kai First Edition #003 ‘Lightning’ (Japan, 2010, 63 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lightning-2010-square-enix-art-museum-kai-003.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Final Fantasy Wiki",
+      "url": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_Art_Museum_Trading_Card_Collection"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Her own card, one number later.",
+    "noteKind": "info"
+  },
+  {
+    "id": "noctis-lucis-caelum-2018-square-enix-7-077l",
+    "franchise": "Final Fantasy",
+    "character": "Noctis Lucis Caelum",
+    "year": 2018,
+    "setInfo": "Square Enix Final Fantasy Trading Card Game Opus VII #7-077L ‘Noctis’ (Japan, 2018)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "noctis-lucis-caelum-2018-square-enix-7-077l.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Square Enix",
+      "url": "https://fftcg.square-enix-games.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest numbered Noctis in the official card list. No earlier promo was found.",
+    "noteKind": "open"
+  },
+  {
+    "id": "y-shtola-2010-square-enix-lord-of-vermilion-054",
+    "franchise": "Final Fantasy",
+    "character": "Y'shtola",
+    "year": 2010,
+    "setInfo": "Square Enix Lord of Vermilion II arcade card, Beast #054 ‘Y’shtola’ (Japan, 2010)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "y-shtola-2010-square-enix-lord-of-vermilion-054.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She was a guest from Final Fantasy XIV. Arcade machines gave out the cards, so it counts as an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "y-shtola-2014-square-enix-12-054s"
+  },
+  {
+    "id": "y-shtola-2014-square-enix-12-054s",
+    "franchise": "Final Fantasy",
+    "character": "Y'shtola",
+    "year": 2014,
+    "setInfo": "Square Enix Final Fantasy Trading Card Game Chapter 12 #12-054S ‘Y’shtola’ (Japan, by January 2014)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "y-shtola-2014-square-enix-12-054s.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Final Fantasy Wiki",
+      "url": "https://finalfantasy.fandom.com/wiki/Y%27shtola_Rhul"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her first card found from a normal pack.",
+    "noteKind": "info"
+  },
+  {
     "id": "meryl-silverburgh-1998-konami-metal-002",
     "franchise": "Metal Gear",
     "character": "Meryl Silverburgh",
@@ -57738,6 +59550,102 @@
     ],
     "note": "This is Raiden from Metal Gear, not the thunder god from Mortal Kombat. He is on the left with white hair, sharing the picture with Solid Snake. Konami gave the card to its shareholders in 2002. Konami’s 2001 Menko Stadium cards include Metal Gear Solid 2 characters. Raiden may be #44 or #45, but we have not seen either card.",
     "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "roy-campbell-1998-konami-metal-gear-003",
+    "franchise": "Metal Gear",
+    "character": "Roy Campbell",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #003 ‘Roy Campbell’, clear plastic (Japan, 1998, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "roy-campbell-1998-konami-metal-gear-003.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the first Metal Gear Solid card set. The cards are clear, so the background shows through in photos.",
+    "noteKind": "info"
+  },
+  {
+    "id": "naomi-hunter-1998-konami-metal-gear-004",
+    "franchise": "Metal Gear",
+    "character": "Naomi Hunter",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #004 ‘Naomi Hunter’, clear plastic (Japan, 1998, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "naomi-hunter-1998-konami-metal-gear-004.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the first Metal Gear Solid card set. The cards are clear, so the background shows through in photos.",
+    "noteKind": "info"
+  },
+  {
+    "id": "vulcan-raven-1998-konami-metal-gear-011",
+    "franchise": "Metal Gear",
+    "character": "Vulcan Raven",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #011 ‘Vulcan Raven’, clear plastic (Japan, 1998, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "vulcan-raven-1998-konami-metal-gear-011.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the first Metal Gear Solid card set. The cards are clear, so the background shows through in photos.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sniper-wolf-1998-konami-metal-gear-013",
+    "franchise": "Metal Gear",
+    "character": "Sniper Wolf",
+    "year": 1998,
+    "setInfo": "Konami Metal Gear Solid #013 ‘Sniper Wolf’, clear plastic (Japan, 1998, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sniper-wolf-1998-konami-metal-gear-013.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the first Metal Gear Solid card set. The cards are clear, so the background shows through in photos.",
+    "noteKind": "info"
+  },
+  {
+    "id": "eva-2008-konami-mgs4-playing-cards-queen-of-diamonds",
+    "franchise": "Metal Gear",
+    "character": "EVA",
+    "year": 2008,
+    "setInfo": "Konami ‘Metal Gear Solid 4: Guns of the Patriots’ playing cards, the queen of diamonds (Japan, 2008)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "eva-2008-konami-mgs4-playing-cards-queen-of-diamonds.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://wopc.co.uk/japan/metal-gear-solid-4-guns-of-the-patriots"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is EVA in later life, under the name Big Mama. Playing cards are oddballs.",
+    "noteKind": "info",
     "oddball": true
   },
   {
@@ -57990,6 +59898,65 @@
       "rookies"
     ],
     "note": "The Elite who leads half of Halo 2's campaign, in the character run of Topps' 2007 set. Card #9, 'Elites', shows his species but not him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ur-didact-2024-upper-deck-halo-57",
+    "franchise": "Halo",
+    "character": "Ur-Didact",
+    "year": 2024,
+    "setInfo": "Upper Deck ‘Halo Legacy Collection’ #57 ‘Ur-Didact’ (USA, 2024, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ur-didact-2024-upper-deck-halo-57.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Forerunner villain of Halo 4, usually called the Didact. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "atriox-2024-upper-deck-halo-75",
+    "franchise": "Halo",
+    "character": "Atriox",
+    "year": 2024,
+    "setInfo": "Upper Deck ‘Halo Legacy Collection’ #75 ‘Atriox’ (USA, 2024, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "atriox-2024-upper-deck-halo-75.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The leader of the Banished, first seen in Halo Wars 2.",
+    "noteKind": "info"
+  },
+  {
+    "id": "noble-six-2024-upper-deck-halo-54",
+    "franchise": "Halo",
+    "character": "Noble Six",
+    "year": 2024,
+    "setInfo": "Upper Deck ‘Halo Legacy Collection’ #54 ‘Noble Six’ (USA, 2024, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "noble-six-2024-upper-deck-halo-54.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The player’s Spartan in Halo: Reach.",
     "noteKind": "info"
   },
   {
@@ -58484,6 +60451,197 @@
     "noteKind": "info"
   },
   {
+    "id": "claire-redfield-1998-biohazard-2-telephone-card",
+    "franchise": "Resident Evil",
+    "character": "Claire Redfield",
+    "year": 1998,
+    "setInfo": "Biohazard 2 ‘Akihabara Show Room Open Memorial’ telephone card, Leon and Claire (Japan, 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "leon-s-kennedy-1998-biohazard-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Claire shares the card with Leon. Telephone cards are oddballs.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "claire-redfield-1998-bandai-all-capcom-world-110"
+  },
+  {
+    "id": "claire-redfield-1998-bandai-all-capcom-world-110",
+    "franchise": "Resident Evil",
+    "character": "Claire Redfield",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Masters ‘All Capcom World ’98’ #110 ‘Claire Redfield’ (Japan, May 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "claire-redfield-1998-bandai-all-capcom-world-110.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her first card from a normal pack.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ada-wong-1998-bandai-all-capcom-world-111",
+    "franchise": "Resident Evil",
+    "character": "Ada Wong",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Masters ‘All Capcom World ’98’ #111 ‘Ada Wong’ (Japan, May 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ada-wong-1998-bandai-all-capcom-world-111.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her first card. Claire is next to her in the set at #110.",
+    "noteKind": "info"
+  },
+  {
+    "id": "albert-wesker-2001-code-veronica-telephone-card",
+    "franchise": "Resident Evil",
+    "character": "Albert Wesker",
+    "year": 2001,
+    "setInfo": "Biohazard Code: Veronica Complete telephone card, code CCT-029-0107 (Japan, 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "albert-wesker-2001-code-veronica-telephone-card.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Wesker is one part of the picture. Telephone cards are oddballs.",
+    "noteKind": "info",
+    "oddball": true,
+    "cameo": true,
+    "starringInstead": "albert-wesker-2010-bandai-resident-evil-ch-001"
+  },
+  {
+    "id": "albert-wesker-2010-bandai-resident-evil-ch-001",
+    "franchise": "Resident Evil",
+    "character": "Albert Wesker",
+    "year": 2010,
+    "setInfo": "Bandai Resident Evil: The Deck Building Game #CH-001 ‘Albert Wesker’ (USA, December 2010, 250 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "albert-wesker-2010-bandai-resident-evil-ch-001.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Resident Evil Wiki",
+      "url": "https://residentevil.fandom.com/wiki/Resident_Evil:_The_Deck_Building_Game"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first character card in the game. The game is sold as one box, so it counts as an oddball.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "nemesis-1999-biohazard-3-telephone-card",
+    "franchise": "Resident Evil",
+    "character": "Nemesis",
+    "year": 1999,
+    "setInfo": "Biohazard 3 Last Escape telephone card, Jill and Nemesis, unnumbered (Japan, ©1999 Capcom)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nemesis-1999-biohazard-3-telephone-card.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Nemesis looms behind Jill. Telephone cards are oddballs.",
+    "noteKind": "info",
+    "oddball": true,
+    "cameo": true,
+    "starringInstead": "nemesis-2010-bandai-resident-evil-ma-007"
+  },
+  {
+    "id": "nemesis-2010-bandai-resident-evil-ma-007",
+    "franchise": "Resident Evil",
+    "character": "Nemesis",
+    "year": 2010,
+    "setInfo": "Bandai Resident Evil: The Deck Building Game #MA-007 ‘Nemesis T-Type’ (USA, December 2010, 250 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nemesis-2010-bandai-resident-evil-ma-007.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Resident Evil Wiki",
+      "url": "https://residentevil.fandom.com/wiki/Resident_Evil:_The_Deck_Building_Game"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "One of the monsters in the game. The game is sold as one box, so it counts as an oddball.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "hunk-2011-bandai-resident-evil-ch-015",
+    "franchise": "Resident Evil",
+    "character": "HUNK",
+    "year": 2011,
+    "setInfo": "Bandai Resident Evil: The Deck Building Game ‘Alliance’ #CH-015 ‘HUNK’ (USA, 22 April 2011)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hunk-2011-bandai-resident-evil-ch-015.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Resident Evil Wiki",
+      "url": "https://residentevil.fandom.com/wiki/Resident_Evil:_The_Deck_Building_Game"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The masked Umbrella agent joined the game in its first add-on.",
+    "noteKind": "info",
+    "released": "2011-04-22",
+    "oddball": true
+  },
+  {
+    "id": "ethan-winters-2026-pasela-biohazard-30th",
+    "franchise": "Resident Evil",
+    "character": "Ethan Winters",
+    "year": 2026,
+    "setInfo": "Pasela Resorts and Biohazard 30th anniversary café card, Ethan Winters, unnumbered (Japan, 13 October 2026)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A random giveaway at a themed café.",
+    "noteKind": "open",
+    "released": "2026-10-13",
+    "oddball": true
+  },
+  {
     "id": "jin-kazama-1998-namco-official-055",
     "franchise": "Tekken",
     "character": "Jin Kazama",
@@ -58831,6 +60989,239 @@
       "rookies"
     ],
     "note": "A page of six expression sketches of Winston from Blizzard's 30th anniversary set, which also came as physical Blue and Silver Foil cards. His base card #12 in the same set was digital only. He is not one of the heroes that can be picked out in the group sketch on Vault #V-26.",
+    "noteKind": "info"
+  },
+  {
+    "id": "d-va-2021-blizzard-overwatch-playing-cards",
+    "franchise": "Overwatch",
+    "character": "D.Va",
+    "year": 2021,
+    "setInfo": "Blizzard ‘Overwatch Official Playing Cards’, the ten of hearts (by November 2021, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Each hero has a card in this deck. Playing cards are oddballs.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "d-va-2023-upper-deck-blizzard-175"
+  },
+  {
+    "id": "d-va-2023-upper-deck-blizzard-175",
+    "franchise": "Overwatch",
+    "character": "D.Va",
+    "year": 2023,
+    "setInfo": "Upper Deck ‘Blizzard Legacy Collection’ #175 ‘D.Va’ (USA, 22 November 2023, 200 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her first card from a normal pack found with her as the subject.",
+    "noteKind": "info",
+    "released": "2023-11-22"
+  },
+  {
+    "id": "genji-2021-blizzard-overwatch-playing-cards",
+    "franchise": "Overwatch",
+    "character": "Genji",
+    "year": 2021,
+    "setInfo": "Blizzard ‘Overwatch Official Playing Cards’, the jack of clubs (by November 2021, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Each hero has a card in this deck. Playing cards are oddballs.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "genji-2023-upper-deck-blizzard-184"
+  },
+  {
+    "id": "genji-2023-upper-deck-blizzard-184",
+    "franchise": "Overwatch",
+    "character": "Genji",
+    "year": 2023,
+    "setInfo": "Upper Deck ‘Blizzard Legacy Collection’ #184 ‘Genji’ (USA, 22 November 2023, 200 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "genji-2023-upper-deck-blizzard-184.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first card from a normal pack found with him as the subject.",
+    "noteKind": "info",
+    "released": "2023-11-22"
+  },
+  {
+    "id": "hanzo-2021-blizzard-overwatch-playing-cards",
+    "franchise": "Overwatch",
+    "character": "Hanzo",
+    "year": 2021,
+    "setInfo": "Blizzard ‘Overwatch Official Playing Cards’, the king of diamonds (by November 2021, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Each hero has a card in this deck. Playing cards are oddballs.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "hanzo-2023-upper-deck-blizzard-145"
+  },
+  {
+    "id": "hanzo-2023-upper-deck-blizzard-145",
+    "franchise": "Overwatch",
+    "character": "Hanzo",
+    "year": 2023,
+    "setInfo": "Upper Deck ‘Blizzard Legacy Collection’ #145 ‘Hanzo’ (USA, 22 November 2023, 200 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hanzo-2023-upper-deck-blizzard-145.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The card uses his Heroes of the Storm art. His Overwatch card in the set is #178.",
+    "noteKind": "info",
+    "released": "2023-11-22"
+  },
+  {
+    "id": "reaper-2021-blizzard-overwatch-playing-cards",
+    "franchise": "Overwatch",
+    "character": "Reaper",
+    "year": 2021,
+    "setInfo": "Blizzard ‘Overwatch Official Playing Cards’, the ace of clubs (by November 2021, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Each hero has a card in this deck. Playing cards are oddballs.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "reaper-2023-upper-deck-blizzard-183"
+  },
+  {
+    "id": "reaper-2023-upper-deck-blizzard-183",
+    "franchise": "Overwatch",
+    "character": "Reaper",
+    "year": 2023,
+    "setInfo": "Upper Deck ‘Blizzard Legacy Collection’ #183 ‘Reaper’ (USA, 22 November 2023, 200 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "reaper-2023-upper-deck-blizzard-183.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "He is also in the crowd on a 2022 Upper Deck card, #V-26. This is his first card as the subject.",
+    "noteKind": "info",
+    "released": "2023-11-22"
+  },
+  {
+    "id": "reinhardt-2021-blizzard-overwatch-playing-cards",
+    "franchise": "Overwatch",
+    "character": "Reinhardt",
+    "year": 2021,
+    "setInfo": "Blizzard ‘Overwatch Official Playing Cards’, the king of hearts (by November 2021, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Each hero has a card in this deck. Playing cards are oddballs.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "reinhardt-2023-upper-deck-blizzard-174"
+  },
+  {
+    "id": "reinhardt-2023-upper-deck-blizzard-174",
+    "franchise": "Overwatch",
+    "character": "Reinhardt",
+    "year": 2023,
+    "setInfo": "Upper Deck ‘Blizzard Legacy Collection’ #174 ‘Reinhardt’ (USA, 22 November 2023, 200 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "reinhardt-2023-upper-deck-blizzard-174.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first card from a normal pack found with him as the subject.",
+    "noteKind": "info",
+    "released": "2023-11-22"
+  },
+  {
+    "id": "widowmaker-2021-blizzard-overwatch-playing-cards",
+    "franchise": "Overwatch",
+    "character": "Widowmaker",
+    "year": 2021,
+    "setInfo": "Blizzard ‘Overwatch Official Playing Cards’, the queen of hearts (by November 2021, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Each hero has a card in this deck. Playing cards are oddballs.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "widowmaker-2022-upper-deck-v-36"
+  },
+  {
+    "id": "widowmaker-2022-upper-deck-v-36",
+    "franchise": "Overwatch",
+    "character": "Widowmaker",
+    "year": 2022,
+    "setInfo": "Upper Deck Blizzard 30th Anniversary, Blizzard Vault #V-36 ‘Tracer and Widowmaker’ (USA, 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tracer-2022-upper-deck-v-36.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Widowmaker shares the card equally with Tracer.",
     "noteKind": "info"
   },
   {
@@ -61448,6 +63839,722 @@
       "rookies"
     ],
     "note": "The earliest card found that pictures him. He is the robed figure in the dark, beside a burning eye. ‘Eye of Sauron’ came out in the same set and shows the eye. The 1977 SPI game has no card for him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "boromir-1977-spi-war-of-the-ring",
+    "franchise": "The Lord of the Rings",
+    "character": "Boromir",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Boromir’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball. The rulebook lists it as a character card. A photo of the card itself has not been found.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "boromir-1995-iron-crown-wizards"
+  },
+  {
+    "id": "boromir-1995-iron-crown-wizards",
+    "franchise": "The Lord of the Rings",
+    "character": "Boromir",
+    "year": 1995,
+    "setInfo": "Iron Crown Enterprises Middle-earth: The Wizards (Limited, black border) ‘Boromir II’, unnumbered (USA, December 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "boromir-1995-iron-crown-wizards.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Council of Rivendell",
+      "url": "https://github.com/council-of-rivendell/meccg-remaster"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found of him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bilbo-baggins-1978-milton-bradley-recall-game",
+    "franchise": "The Lord of the Rings",
+    "character": "Bilbo Baggins",
+    "year": 1978,
+    "setInfo": "Milton Bradley The Lord of the Rings Recall Game, ‘Bilbo’ card, unnumbered (USA, 1978)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bilbo-baggins-1978-milton-bradley-recall-game.jpg",
+    "credit": {
+      "what": "Photograph from",
+      "name": "Tolkien Board Game Collecting",
+      "url": "http://webzoom.freewebs.com/tolkienboardgamecollecting/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is a card from a children’s memory game, so it is an oddball. The style follows the 1978 animated film.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "bilbo-baggins-1992-eclipse-hobbit-2"
+  },
+  {
+    "id": "bilbo-baggins-1992-eclipse-hobbit-2",
+    "franchise": "The Lord of the Rings",
+    "character": "Bilbo Baggins",
+    "year": 1992,
+    "setInfo": "Eclipse J.R.R. Tolkien’s The Hobbit #2 ‘Bilbo Baggins’ (USA, 1992, 36 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bilbo-baggins-1992-eclipse-hobbit-2.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Bball Collector",
+      "url": "https://bballcollector.wordpress.com/tag/david-wenzel/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found of him. The number follows the order of the scans, as the backs were not seen.",
+    "noteKind": "info"
+  },
+  {
+    "id": "arwen-1994-comic-images-hildebrandt-foil-4",
+    "franchise": "The Lord of the Rings",
+    "character": "Arwen",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards, foil insert #F4 ‘Many Illustrators Have Had An Effect’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "arwen-1994-comic-images-hildebrandt-foil-4.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card does not name anyone. It shows a crowned king taking the hand of a veiled bride at a castle, which looks like the wedding of Aragorn and Arwen. The scene is crowded, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "cameo": true,
+    "starringInstead": "arwen-1995-iron-crown-wizards"
+  },
+  {
+    "id": "arwen-1995-iron-crown-wizards",
+    "franchise": "The Lord of the Rings",
+    "character": "Arwen",
+    "year": 1995,
+    "setInfo": "Iron Crown Enterprises Middle-earth: The Wizards (Limited, black border) ‘Arwen’, unnumbered (USA, December 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "arwen-1995-iron-crown-wizards.jpg",
+    "credit": {
+      "what": "Card image from",
+      "name": "Council of Rivendell",
+      "url": "https://github.com/council-of-rivendell/meccg-remaster"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card found with her name on it.",
+    "noteKind": "info"
+  },
+  {
+    "id": "elrond-1977-spi-war-of-the-ring",
+    "franchise": "The Lord of the Rings",
+    "character": "Elrond",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Elrond’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lotr-1977-spi-war-of-the-ring-sheet.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball. The photo shows an uncut sheet from the game with this card on it.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "elrond-1992-eclipse-hobbit-9"
+  },
+  {
+    "id": "elrond-1992-eclipse-hobbit-9",
+    "franchise": "The Lord of the Rings",
+    "character": "Elrond",
+    "year": 1992,
+    "setInfo": "Eclipse J.R.R. Tolkien’s The Hobbit #9 ‘Moon-Letters’ (USA, 1992, 36 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "elrond-1992-eclipse-hobbit-9.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Bball Collector",
+      "url": "https://bballcollector.wordpress.com/tag/david-wenzel/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found of him. He is the tall figure in purple holding up the map. The number follows the order of the scans, as the backs were not seen.",
+    "noteKind": "info"
+  },
+  {
+    "id": "galadriel-1977-spi-war-of-the-ring",
+    "franchise": "The Lord of the Rings",
+    "character": "Galadriel",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Galadriel’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lotr-1977-spi-war-of-the-ring-sheet.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball. The photo shows an uncut sheet from the game with this card on it.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "galadriel-1992-comic-images-hildebrandt-19"
+  },
+  {
+    "id": "galadriel-1992-comic-images-hildebrandt-19",
+    "franchise": "The Lord of the Rings",
+    "character": "Galadriel",
+    "year": 1992,
+    "setInfo": "Comic Images Hildebrandt Collector Cards #19 ‘The Gift of the Elf-Queen’ (USA, 1992)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "galadriel-1992-comic-images-hildebrandt-19.jpg",
+    "credit": {
+      "what": "Photograph from",
+      "name": "Tolkien Visual Collecting Guide",
+      "url": "https://tolkienvisualcollectingguide.blogspot.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found of her. The card says ‘Elf-Queen’ and not Galadriel. #20 ‘The Ring of the Elf-Queen’ shows her alone.",
+    "noteKind": "info"
+  },
+  {
+    "id": "merry-1977-spi-war-of-the-ring",
+    "franchise": "The Lord of the Rings",
+    "character": "Merry",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Meriadoc Brandybuck’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lotr-1977-spi-war-of-the-ring-sheet.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball. The photo shows an uncut sheet from the game with this card on it.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "merry-1994-comic-images-hildebrandt-73"
+  },
+  {
+    "id": "merry-1994-comic-images-hildebrandt-73",
+    "franchise": "The Lord of the Rings",
+    "character": "Merry",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards #73 ‘Treebeard’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "merry-1994-comic-images-hildebrandt-73.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Tain the Meat",
+      "url": "https://tainthemeat.wordpress.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "He and Pippin are small behind the table, and the card is about Treebeard. This is a cameo.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "merry-1994-fpg-kaluta-81"
+  },
+  {
+    "id": "merry-1994-fpg-kaluta-81",
+    "franchise": "The Lord of the Rings",
+    "character": "Merry",
+    "year": 1994,
+    "setInfo": "FPG Michael Kaluta #81 ‘Meriadoc the Magnificent’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "merry-1994-fpg-kaluta-81.jpg",
+    "credit": {
+      "what": "Photograph from",
+      "name": "Tolkien Visual Collecting Guide",
+      "url": "https://tolkienvisualcollectingguide.blogspot.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first standard card found that is about him. He is older here, telling a story to children.",
+    "noteKind": "info"
+  },
+  {
+    "id": "pippin-1977-spi-war-of-the-ring",
+    "franchise": "The Lord of the Rings",
+    "character": "Pippin",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Peregrin Took’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball. The rulebook lists it as a character card. A photo of the card itself has not been found.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "pippin-1994-comic-images-hildebrandt-73"
+  },
+  {
+    "id": "pippin-1994-comic-images-hildebrandt-73",
+    "franchise": "The Lord of the Rings",
+    "character": "Pippin",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards #73 ‘Treebeard’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pippin-1994-comic-images-hildebrandt-73.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Tain the Meat",
+      "url": "https://tainthemeat.wordpress.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "He and Merry are small behind the table, and the card is about Treebeard. This is a cameo.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "pippin-1994-fpg-kaluta-77"
+  },
+  {
+    "id": "pippin-1994-fpg-kaluta-77",
+    "franchise": "The Lord of the Rings",
+    "character": "Pippin",
+    "year": 1994,
+    "setInfo": "FPG Michael Kaluta #77 ‘The Entmoot’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pippin-1994-fpg-kaluta-77.jpg",
+    "credit": {
+      "what": "Photograph from",
+      "name": "Tolkien Visual Collecting Guide",
+      "url": "https://tolkienvisualcollectingguide.blogspot.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "He and Merry share the picture equally, held by an Ent. The card does not name them.",
+    "noteKind": "info"
+  },
+  {
+    "id": "eowyn-1977-spi-war-of-the-ring",
+    "franchise": "The Lord of the Rings",
+    "character": "Éowyn",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Éowyn’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball. The rulebook lists it as a character card. A photo of the card itself has not been found.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "eowyn-1994-comic-images-hildebrandt-23"
+  },
+  {
+    "id": "eowyn-1994-comic-images-hildebrandt-23",
+    "franchise": "The Lord of the Rings",
+    "character": "Éowyn",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards #23 ‘Healing of Eowyn’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "eowyn-1994-comic-images-hildebrandt-23.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Tain the Meat",
+      "url": "https://tainthemeat.wordpress.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found of her. She is lying in bed, and #83 shows her fighting.",
+    "noteKind": "info"
+  },
+  {
+    "id": "faramir-1977-spi-war-of-the-ring",
+    "franchise": "The Lord of the Rings",
+    "character": "Faramir",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Faramir’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lotr-1977-spi-war-of-the-ring-sheet.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball. The photo shows an uncut sheet from the game with this card on it.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "faramir-1994-comic-images-hildebrandt-56"
+  },
+  {
+    "id": "faramir-1994-comic-images-hildebrandt-56",
+    "franchise": "The Lord of the Rings",
+    "character": "Faramir",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards #56 ‘Faramir’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frodo-1994-comic-images-hildebrandt-56.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Tain the Meat",
+      "url": "https://tainthemeat.wordpress.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found of him. He is on the left in green. The picture is already on the site under Frodo.",
+    "noteKind": "info"
+  },
+  {
+    "id": "theoden-1977-spi-war-of-the-ring",
+    "franchise": "The Lord of the Rings",
+    "character": "Théoden",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Théoden’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball. The rulebook lists it as a character card. A photo of the card itself has not been found.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "theoden-1994-comic-images-hildebrandt-53"
+  },
+  {
+    "id": "theoden-1994-comic-images-hildebrandt-53",
+    "franchise": "The Lord of the Rings",
+    "character": "Théoden",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards #53 ‘King Theoden and Wormtongue’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "theoden-1994-comic-images-hildebrandt-53.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Tain the Meat",
+      "url": "https://tainthemeat.wordpress.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found of him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "treebeard-1978-milton-bradley-recall-game",
+    "franchise": "The Lord of the Rings",
+    "character": "Treebeard",
+    "year": 1978,
+    "setInfo": "Milton Bradley The Lord of the Rings Recall Game, ‘Treebeard’ card, unnumbered (USA, 1978)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is a card from a children’s memory game, so it is an oddball. Only tiny pictures of the card were found.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "treebeard-1994-comic-images-hildebrandt-73"
+  },
+  {
+    "id": "treebeard-1994-comic-images-hildebrandt-73",
+    "franchise": "The Lord of the Rings",
+    "character": "Treebeard",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards #73 ‘Treebeard’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "treebeard-1994-comic-images-hildebrandt-73.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Tain the Meat",
+      "url": "https://tainthemeat.wordpress.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found of him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-balrog-1994-fpg-ploog-47",
+    "franchise": "The Lord of the Rings",
+    "character": "The Balrog",
+    "year": 1994,
+    "setInfo": "FPG Mike Ploog #47 ‘The Balrog’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-balrog-1994-fpg-ploog-47.jpg",
+    "credit": {
+      "what": "Photograph from",
+      "name": "Tolkien Visual Collecting Guide",
+      "url": "https://tolkienvisualcollectingguide.blogspot.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A Hildebrandt chase card, Creatures of Tolkien #3 ‘Balrog’, is also from 1994. It is not known which came first.",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-witch-king-1977-spi-war-of-the-ring",
+    "franchise": "The Lord of the Rings",
+    "character": "The Witch-king",
+    "year": 1977,
+    "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, ‘Lord of the Nazgul’ character card (USA, November 1977), licensed by Tolkien Enterprises",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lotr-1977-spi-war-of-the-ring-sheet.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A board-game card, so an oddball. The photo shows an uncut sheet from the game with this card on it.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "the-witch-king-1994-comic-images-hildebrandt-83"
+  },
+  {
+    "id": "the-witch-king-1994-comic-images-hildebrandt-83",
+    "franchise": "The Lord of the Rings",
+    "character": "The Witch-king",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards #83 ‘Eowyn and The Nazgul’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-witch-king-1994-comic-images-hildebrandt-83.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Tain the Meat",
+      "url": "https://tainthemeat.wordpress.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found of him. He shares it with Éowyn.",
+    "noteKind": "info"
+  },
+  {
+    "id": "grima-wormtongue-1994-comic-images-hildebrandt-53",
+    "franchise": "The Lord of the Rings",
+    "character": "Gríma Wormtongue",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards #53 ‘King Theoden and Wormtongue’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "grima-wormtongue-1994-comic-images-hildebrandt-53.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Tain the Meat",
+      "url": "https://tainthemeat.wordpress.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the card with Théoden, and his name is in the title.",
+    "noteKind": "info"
+  },
+  {
+    "id": "shelob-1994-comic-images-creatures-of-tolkien-2",
+    "franchise": "The Lord of the Rings",
+    "character": "Shelob",
+    "year": 1994,
+    "setInfo": "Comic Images The Brothers Hildebrandt Collector Cards, Creatures of Tolkien insert #2 ‘Shelob the Spider’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shelob-1994-comic-images-creatures-of-tolkien-2.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The insert set also has Smaug, #1, and the Balrog, #3. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "smaug-1992-eclipse-hobbit-24",
+    "franchise": "The Lord of the Rings",
+    "character": "Smaug",
+    "year": 1992,
+    "setInfo": "Eclipse J.R.R. Tolkien’s The Hobbit #24 ‘Smaug’ (USA, 1992, 36 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "smaug-1992-eclipse-hobbit-24.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Bball Collector",
+      "url": "https://bballcollector.wordpress.com/tag/david-wenzel/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The number follows the order of the scans, as the backs were not seen.",
+    "noteKind": "info"
+  },
+  {
+    "id": "thorin-oakenshield-1992-eclipse-hobbit-4",
+    "franchise": "The Lord of the Rings",
+    "character": "Thorin Oakenshield",
+    "year": 1992,
+    "setInfo": "Eclipse J.R.R. Tolkien’s The Hobbit #4 ‘An Unexpected Party’ (USA, 1992, 36 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "thorin-oakenshield-1992-eclipse-hobbit-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Bball Collector",
+      "url": "https://bballcollector.wordpress.com/tag/david-wenzel/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is one of a crowd of dwarves at Bilbo’s table, so this is a cameo. The number follows the order of the scans, as the backs were not seen.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "thorin-oakenshield-1992-eclipse-hobbit-27"
+  },
+  {
+    "id": "thorin-oakenshield-1992-eclipse-hobbit-27",
+    "franchise": "The Lord of the Rings",
+    "character": "Thorin Oakenshield",
+    "year": 1992,
+    "setInfo": "Eclipse J.R.R. Tolkien’s The Hobbit #27 ‘The First Payment’ (USA, 1992, 36 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "thorin-oakenshield-1992-eclipse-hobbit-27.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Bball Collector",
+      "url": "https://bballcollector.wordpress.com/tag/david-wenzel/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The card does not name him. In the book it is Thorin who seizes Bilbo in this scene. The number follows the order of the scans, as the backs were not seen.",
     "noteKind": "info"
   },
   {
@@ -66044,6 +69151,547 @@
     "noteKind": "info"
   },
   {
+    "id": "finn-2015-topps-journey-force-awakens-81",
+    "franchise": "Star Wars",
+    "character": "Finn",
+    "year": 2015,
+    "setInfo": "Topps Star Wars Journey to The Force Awakens #81 ‘Finn on the run’ (USA, 4 September 2015, 110 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "finn-2015-topps-journey-force-awakens-81.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the first card in the set from the new film. It shows Finn in the desert in stormtrooper armour.",
+    "noteKind": "info",
+    "released": "2015-09-04"
+  },
+  {
+    "id": "poe-dameron-2015-topps-journey-force-awakens-90",
+    "franchise": "Star Wars",
+    "character": "Poe Dameron",
+    "year": 2015,
+    "setInfo": "Topps Star Wars Journey to The Force Awakens #90 ‘Poe pilots the X-wing’ (USA, 4 September 2015, 110 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "poe-dameron-2015-topps-journey-force-awakens-90.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cards #81 to #89 are about other characters. He has a second card in the set, #94 ‘Poe Dameron’s excitement’.",
+    "noteKind": "info",
+    "released": "2015-09-04"
+  },
+  {
+    "id": "bb-8-2015-topps-journey-force-awakens-82",
+    "franchise": "Star Wars",
+    "character": "BB-8",
+    "year": 2015,
+    "setInfo": "Topps Star Wars Journey to The Force Awakens #82 ‘BB-8 rolls into action’ (USA, 4 September 2015, 110 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bb-8-2015-topps-journey-force-awakens-82.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #81 before it shows only Finn.",
+    "noteKind": "info",
+    "released": "2015-09-04"
+  },
+  {
+    "id": "captain-phasma-2015-topps-journey-force-awakens-103",
+    "franchise": "Star Wars",
+    "character": "Captain Phasma",
+    "year": 2015,
+    "setInfo": "Topps Star Wars Journey to The Force Awakens #103 ‘Captain Phasma’ (USA, 4 September 2015, 110 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "captain-phasma-2015-topps-journey-force-awakens-103.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #97 ‘The First Order’ has not been seen, so she could be in the background there.",
+    "noteKind": "info",
+    "released": "2015-09-04"
+  },
+  {
+    "id": "mace-windu-1999-topps-widevision-54",
+    "franchise": "Star Wars",
+    "character": "Mace Windu",
+    "year": 1999,
+    "setInfo": "Topps Star Wars Episode I Widevision Series One #54 ‘Qui-Gon and the Jedi Council’ (USA, 1999, 80 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mace-windu-1999-topps-widevision-54.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is seated among the Council members, next to Yoda. The card is about Qui-Gon, so this is a cameo.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "mace-windu-1999-topps-widevision-58"
+  },
+  {
+    "id": "mace-windu-1999-topps-widevision-58",
+    "franchise": "Star Wars",
+    "character": "Mace Windu",
+    "year": 1999,
+    "setInfo": "Topps Star Wars Episode I Widevision Series One #58 ‘Facing Mace Windu’ (USA, 1999, 80 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mace-windu-1999-topps-widevision-58.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His name is in the title and he is alone in the picture. #56 is another wide view of the Council, and #57 has not been seen.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jar-jar-binks-1999-topps-widevision-7",
+    "franchise": "Star Wars",
+    "character": "Jar Jar Binks",
+    "year": 1999,
+    "setInfo": "Topps Star Wars Episode I Widevision Series One #7 ‘An Awkward Introduction’ (USA, 1999, 80 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jar-jar-binks-1999-topps-widevision-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the picture with Qui-Gon, who has just knocked him over. #6 ‘Over Naboo Swampland’ has not been seen.",
+    "noteKind": "info"
+  },
+  {
+    "id": "watto-1999-topps-widevision-25",
+    "franchise": "Star Wars",
+    "character": "Watto",
+    "year": 1999,
+    "setInfo": "Topps Star Wars Episode I Widevision Series One #25 ‘Bargaining With Watto’ (USA, 1999, 80 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "watto-1999-topps-widevision-25.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the picture with Qui-Gon, and his name is in the title. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sebulba-1999-topps-widevision-29",
+    "franchise": "Star Wars",
+    "character": "Sebulba",
+    "year": 1999,
+    "setInfo": "Topps Star Wars Episode I Widevision Series One #29 ‘Snagged by Sebulba’ (USA, 1999, 80 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sebulba-1999-topps-widevision-29.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is on the left, holding Jar Jar.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jango-fett-2002-topps-attack-of-the-clones-10",
+    "franchise": "Star Wars",
+    "character": "Jango Fett",
+    "year": 2002,
+    "setInfo": "Topps Star Wars: Attack of the Clones #10 ‘Jango Fett’ (USA, 23 April 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jango-fett-2002-topps-attack-of-the-clones-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is his character card. Card #1 is a title card with artwork that has not been seen.",
+    "noteKind": "info",
+    "released": "2002-04-23"
+  },
+  {
+    "id": "greedo-1977-topps-star-wars-305",
+    "franchise": "Star Wars",
+    "character": "Greedo",
+    "year": 1977,
+    "setInfo": "Topps Star Wars Series 5 (Orange Border) #305 ‘Director George Lucas and “Greedo”’ (USA, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "greedo-1977-topps-star-wars-305.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is a photo from the film set, with George Lucas beside him. The card prints © 1977, and the exact release date is not known. Series 3 has an earlier card named after Greedo, #162, but it only shows Han Solo.",
+    "noteKind": "info"
+  },
+  {
+    "id": "admiral-ackbar-1983-topps-return-of-the-jedi-124",
+    "franchise": "Star Wars",
+    "character": "Admiral Ackbar",
+    "year": 1983,
+    "setInfo": "Topps Star Wars Return of the Jedi Series 1 #124 ‘Military Leader Admiral Ackbar’ (USA, 1983, 132 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "admiral-ackbar-1983-topps-return-of-the-jedi-124.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He may be in the crowd on #60 ‘The Allies Meet’, but he cannot be picked out there.",
+    "noteKind": "info"
+  },
+  {
+    "id": "supreme-leader-snoke-2016-topps-force-awakens-series-2-first-order-11",
+    "franchise": "Star Wars",
+    "character": "Supreme Leader Snoke",
+    "year": 2016,
+    "setInfo": "Topps Star Wars: The Force Awakens Series 2, Power of the First Order insert #11 ‘Supreme Leader Snoke’ (USA, 23 March 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "supreme-leader-snoke-2016-topps-force-awakens-series-2-first-order-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Base card #75 ‘Reporting to Supreme Leader Snoke’ is from the same release. The only photo found of it is too dark to tell whether he is in the picture.",
+    "noteKind": "info",
+    "released": "2016-03-23"
+  },
+  {
+    "id": "maz-kanata-2015-topps-force-awakens-101",
+    "franchise": "Star Wars",
+    "character": "Maz Kanata",
+    "year": 2015,
+    "setInfo": "Topps Star Wars: The Force Awakens Series 1 #101 ‘Maz Kanata’, Target store giveaway (USA, December 2015)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maz-kanata-2015-topps-force-awakens-101.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This card was given away at Target stores and is not one of the 100 cards in the main set, so it is an oddball. The set came out on 18 December 2015.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "maz-kanata-2016-topps-force-awakens-series-2-50"
+  },
+  {
+    "id": "maz-kanata-2016-topps-force-awakens-series-2-50",
+    "franchise": "Star Wars",
+    "character": "Maz Kanata",
+    "year": 2016,
+    "setInfo": "Topps Star Wars: The Force Awakens Series 2 #50 ‘Maz’s Castle’ (USA, 23 March 2016, 100 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maz-kanata-2016-topps-force-awakens-series-2-50.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "She is small in the middle of the picture, with Rey on the left, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "released": "2016-03-23",
+    "cameo": true,
+    "starringInstead": "maz-kanata-2016-topps-force-awakens-series-2-mazs-castle-1"
+  },
+  {
+    "id": "maz-kanata-2016-topps-force-awakens-series-2-mazs-castle-1",
+    "franchise": "Star Wars",
+    "character": "Maz Kanata",
+    "year": 2016,
+    "setInfo": "Topps Star Wars: The Force Awakens Series 2, Maz’s Castle insert #1 ‘Maz Kanata’ (USA, 23 March 2016, 9 inserts)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maz-kanata-2016-topps-force-awakens-series-2-mazs-castle-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "This is the first pack card that is about her.",
+    "noteKind": "info",
+    "released": "2016-03-23"
+  },
+  {
+    "id": "k-2so-2016-topps-mission-briefing-foil-2",
+    "franchise": "Star Wars",
+    "character": "K-2SO",
+    "year": 2016,
+    "setInfo": "Topps Star Wars: Rogue One Mission Briefing, Character Foil insert #2 ‘K-2SO’ (USA, 30 September 2016, 9 inserts)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "k-2so-2016-topps-mission-briefing-foil-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "None of the 110 base cards is named after him. The same release has a sticker of him, #3, and a comic strip card, #11.",
+    "noteKind": "info",
+    "released": "2016-09-30"
+  },
+  {
+    "id": "orson-krennic-2016-topps-mission-briefing-107",
+    "franchise": "Star Wars",
+    "character": "Orson Krennic",
+    "year": 2016,
+    "setInfo": "Topps Star Wars: Rogue One Mission Briefing #107 ‘The Evil Director Krennic’ (USA, 30 September 2016, 110 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "orson-krennic-2016-topps-mission-briefing-107.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The same release has a comic strip insert of him, #3, and a sticker, #15. The base card is used here.",
+    "noteKind": "info",
+    "released": "2016-09-30"
+  },
+  {
+    "id": "cara-dune-2019-topps-now-trailer-2",
+    "franchise": "Star Wars",
+    "character": "Cara Dune",
+    "year": 2019,
+    "setInfo": "Topps Now Star Wars: The Mandalorian Trailer Set #2 ‘Cara Dune’ (USA, 2019, 10 cards sold as a set, print run 1,425)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set was sold on Topps’s website after the trailer came out in August 2019, before the series started. No usable photo was found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "greef-karga-2019-topps-mandalorian-trailer-3",
+    "franchise": "Star Wars",
+    "character": "Greef Karga",
+    "year": 2019,
+    "setInfo": "Topps Now Star Wars: The Mandalorian Trailer Set #3 ‘Greef Carga’ (USA, 2019, 10 cards sold as a set, print run 1,425)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "greef-karga-2019-topps-mandalorian-trailer-3.jpg",
+    "credit": {
+      "what": "Topps product image from",
+      "name": "Fantha Tracks",
+      "url": "https://www.fanthatracks.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set was sold on Topps’s website after the trailer came out in August 2019, before the series started. The front says ‘The Mandalorian’ and does not give his name. The checklist spells it ‘Greef Carga’. The photo is Topps’s own product picture.",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-armorer-2019-topps-now-37",
+    "franchise": "Star Wars",
+    "character": "The Armorer",
+    "year": 2019,
+    "setInfo": "Topps Now Star Wars: The Mandalorian, Season 1 // Chapter 8, #37 ‘Receiving the Jetpack’ (USA, December 2019, sold as a five-card set, #36 to #40, print run 2,219)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-armorer-2019-topps-now-37.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Topps Now cards count as standard here. The title is about the jetpack, but she is the only person clearly in the picture.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ig-88-1980-topps-empire-strikes-back-73",
+    "franchise": "Star Wars",
+    "character": "IG-88",
+    "year": 1980,
+    "setInfo": "Topps The Empire Strikes Back Series 1 #73 ‘A Gathering of Evils’ (USA, 1980, 132 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ig-88-1980-topps-empire-strikes-back-73.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is in the middle of the line of bounty hunters. The figures are small, so this is a cameo.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "ig-88-1980-topps-empire-strikes-back-75"
+  },
+  {
+    "id": "ig-88-1980-topps-empire-strikes-back-75",
+    "franchise": "Star Wars",
+    "character": "IG-88",
+    "year": 1980,
+    "setInfo": "Topps The Empire Strikes Back Series 1 #75 ‘IG-88 and Boba Fett’ (USA, 1980, 132 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ig-88-1980-topps-empire-strikes-back-75.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "He shares the picture equally with Boba Fett, and his name is in the title.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bossk-1980-topps-empire-strikes-back-73",
+    "franchise": "Star Wars",
+    "character": "Bossk",
+    "year": 1980,
+    "setInfo": "Topps The Empire Strikes Back Series 1 #73 ‘A Gathering of Evils’ (USA, 1980, 132 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bossk-1980-topps-empire-strikes-back-73.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is in the line of bounty hunters on the walkway. The figures are small, so this is a cameo.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "bossk-1980-topps-empire-strikes-back-74"
+  },
+  {
+    "id": "bossk-1980-topps-empire-strikes-back-74",
+    "franchise": "Star Wars",
+    "character": "Bossk",
+    "year": 1980,
+    "setInfo": "Topps The Empire Strikes Back Series 1 #74 ‘The Bounty Hunters’ (USA, 1980, 132 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bossk-1980-topps-empire-strikes-back-74.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "He is in the foreground, larger than anyone else. His name is not on the front.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lobot-1980-topps-empire-strikes-back-80",
+    "franchise": "Star Wars",
+    "character": "Lobot",
+    "year": 1980,
+    "setInfo": "Topps The Empire Strikes Back Series 1 #80 ‘Calrissian’s Main Man’ (USA, 1980, 132 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lobot-1980-topps-empire-strikes-back-80.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His name is not on the front. #77 and #79 do not show him.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tusken-raider-1977-topps-star-wars-20",
+    "franchise": "Star Wars",
+    "character": "Tusken Raider",
+    "year": 1977,
+    "setInfo": "Topps Star Wars Series 1 (Blue Border) #20 ‘Hunted by the Sandpeople!’ (USA, 1977, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tusken-raider-1977-topps-star-wars-20.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The raider is small and partly hidden behind the bantha, so this is a cameo.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "tusken-raider-1977-topps-star-wars-21"
+  },
+  {
+    "id": "tusken-raider-1977-topps-star-wars-21",
+    "franchise": "Star Wars",
+    "character": "Tusken Raider",
+    "year": 1977,
+    "setInfo": "Topps Star Wars Series 1 (Blue Border) #21 ‘The Tusken Raiders’ (USA, 1977, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tusken-raider-1977-topps-star-wars-21.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The raider is alone in the picture. The same series has a sticker, number 10.",
+    "noteKind": "info"
+  },
+  {
     "id": "momo-2006-upperdeck-ame117",
     "franchise": "Avatar: The Last Airbender",
     "character": "Momo",
@@ -66426,6 +70074,249 @@
     "noteKind": "info"
   },
   {
+    "id": "tiki-2004-ntt-publishing-fire-emblem-6-008",
+    "franchise": "Fire Emblem",
+    "character": "Tiki",
+    "year": 2004,
+    "setInfo": "NTT Publishing Fire Emblem Trading Card Game Series 6 ‘Heroes of Archanea’ #6-008 ‘Tiki’ (Japan, 10 December 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tiki-2004-ntt-publishing-fire-emblem-6-008.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki (Fandom)",
+      "url": "https://fireemblem.fandom.com/wiki/Tiki"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Tiki as a young girl, as she looks in the first games.",
+    "noteKind": "info",
+    "released": "2004-12-10"
+  },
+  {
+    "id": "camilla-2015-nintendo-cipher-b02-058",
+    "franchise": "Fire Emblem",
+    "character": "Camilla",
+    "year": 2015,
+    "setInfo": "Intelligent Systems Fire Emblem Cipher Series 2 #B02-058SR ‘Beautiful Reaper, Camilla’ (Japan, 17 September 2015)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "camilla-2015-nintendo-cipher-b02-058.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/Fire_Emblem_Cipher"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is also in a starter deck sold the same day. The booster card has the lower set code.",
+    "noteKind": "info",
+    "released": "2015-09-17"
+  },
+  {
+    "id": "hector-2016-nintendo-cipher-b07-004",
+    "franchise": "Fire Emblem",
+    "character": "Hector",
+    "year": 2016,
+    "setInfo": "Intelligent Systems Fire Emblem Cipher Series 7 #B07-004SR ‘The Great General, Hector’ (Japan, 8 December 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hector-2016-nintendo-cipher-b07-004.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/Fire_Emblem_Cipher"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His lowest numbered card in the series. The scan carries a grey SAMPLE mark.",
+    "noteKind": "info",
+    "released": "2016-12-08"
+  },
+  {
+    "id": "lyn-2016-nintendo-cipher-b07-007",
+    "franchise": "Fire Emblem",
+    "character": "Lyn",
+    "year": 2016,
+    "setInfo": "Intelligent Systems Fire Emblem Cipher Series 7 #B07-007SR ‘Spirited Sword Princess, Lyn’ (Japan, 8 December 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lyn-2016-nintendo-cipher-b07-007.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/Fire_Emblem_Cipher"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her lowest numbered card in the series. The scan carries a grey SAMPLE mark.",
+    "noteKind": "info",
+    "released": "2016-12-08"
+  },
+  {
+    "id": "edelgard-2019-nintendo-cipher-p16-012",
+    "franchise": "Fire Emblem",
+    "character": "Edelgard",
+    "year": 2019,
+    "setInfo": "Intelligent Systems Fire Emblem Cipher promo #P16-012PR ‘Edelgard’ (Japan, 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "edelgard-2019-nintendo-cipher-p16-012.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/Fire_Emblem_Cipher"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "An event giveaway from the run-up to Three Houses, so it counts as an oddball. The scan carries a grey SAMPLE mark.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "edelgard-2019-nintendo-cipher-b17-110"
+  },
+  {
+    "id": "edelgard-2019-nintendo-cipher-b17-110",
+    "franchise": "Fire Emblem",
+    "character": "Edelgard",
+    "year": 2019,
+    "setInfo": "Intelligent Systems Fire Emblem Cipher Series 17 #B17-110HN ‘Edelgard’ (Japan, 27 June 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "edelgard-2019-nintendo-cipher-b17-110.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/Fire_Emblem_Cipher"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first card from a normal pack. The scan carries a grey SAMPLE mark.",
+    "noteKind": "info",
+    "released": "2019-06-27"
+  },
+  {
+    "id": "dimitri-2019-nintendo-cipher-p16-013",
+    "franchise": "Fire Emblem",
+    "character": "Dimitri",
+    "year": 2019,
+    "setInfo": "Intelligent Systems Fire Emblem Cipher promo #P16-013PR ‘Dimitri’ (Japan, 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dimitri-2019-nintendo-cipher-p16-013.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/Fire_Emblem_Cipher"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "An event giveaway from the run-up to Three Houses, so it counts as an oddball. The scan carries a grey SAMPLE mark.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "dimitri-2019-nintendo-cipher-b17-111"
+  },
+  {
+    "id": "dimitri-2019-nintendo-cipher-b17-111",
+    "franchise": "Fire Emblem",
+    "character": "Dimitri",
+    "year": 2019,
+    "setInfo": "Intelligent Systems Fire Emblem Cipher Series 17 #B17-111HN ‘Dimitri’ (Japan, 27 June 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dimitri-2019-nintendo-cipher-b17-111.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/Fire_Emblem_Cipher"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first card from a normal pack. The scan carries a grey SAMPLE mark.",
+    "noteKind": "info",
+    "released": "2019-06-27"
+  },
+  {
+    "id": "claude-2019-nintendo-cipher-p16-014",
+    "franchise": "Fire Emblem",
+    "character": "Claude",
+    "year": 2019,
+    "setInfo": "Intelligent Systems Fire Emblem Cipher promo #P16-014PR ‘Claude’ (Japan, 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "claude-2019-nintendo-cipher-p16-014.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/Fire_Emblem_Cipher"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "An event giveaway from the run-up to Three Houses, so it counts as an oddball. The scan carries a grey SAMPLE mark.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "claude-2019-nintendo-cipher-b17-112"
+  },
+  {
+    "id": "claude-2019-nintendo-cipher-b17-112",
+    "franchise": "Fire Emblem",
+    "character": "Claude",
+    "year": 2019,
+    "setInfo": "Intelligent Systems Fire Emblem Cipher Series 17 #B17-112HN ‘Claude’ (Japan, 27 June 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "claude-2019-nintendo-cipher-b17-112.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/Fire_Emblem_Cipher"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first card from a normal pack. The scan carries a grey SAMPLE mark.",
+    "noteKind": "info",
+    "released": "2019-06-27"
+  },
+  {
     "id": "ganondorf-2007-enterplay-tp-23",
     "franchise": "The Legend of Zelda",
     "character": "Ganondorf",
@@ -66462,6 +70353,343 @@
     "note": "This is the Link of The Wind Waker, a different person from the first Link. It was a free gift, so it is an oddball. How it was given out and the exact date are not known. No standard card has been found.",
     "noteKind": "info",
     "oddball": true
+  },
+  {
+    "id": "zant-2007-enterplay-twilight-princess-24",
+    "franchise": "The Legend of Zelda",
+    "character": "Zant",
+    "year": 2007,
+    "setInfo": "Enterplay ‘The Legend of Zelda: Twilight Princess’ Trading Card Fun Pak #24 ‘Usurper King: Zant’ (USA, 2007, 86 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zant-2007-enterplay-twilight-princess-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Zant stands alone in his helmet and long robe. A second card in the set, #26, shows Phantom Zant.",
+    "noteKind": "info"
+  },
+  {
+    "id": "skull-kid-2007-enterplay-twilight-princess-30",
+    "franchise": "The Legend of Zelda",
+    "character": "Skull Kid",
+    "year": 2007,
+    "setInfo": "Enterplay ‘The Legend of Zelda: Twilight Princess’ Trading Card Fun Pak #30 ‘Skull Kid’ (USA, 2007, 86 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "skull-kid-2007-enterplay-twilight-princess-30.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "Coleka",
+      "url": "https://thumbs.coleka.com/media/item/201802/06/zelda-twilight-princess-skull-kid-30-50.webp"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the Skull Kid of Twilight Princess, who guards the Sacred Grove. The masked Skull Kid of Majora’s Mask is on Enterplay’s 2016 card #25.",
+    "noteKind": "info"
+  },
+  {
+    "id": "epona-1999-bandai-ocarina-carddass-01",
+    "franchise": "The Legend of Zelda",
+    "character": "Epona",
+    "year": 1999,
+    "setInfo": "Bandai Carddass ‘The Legend of Zelda: Ocarina of Time’ #01 ‘Prologue’ (Japan, 1999, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "epona-1999-bandai-ocarina-carddass-01.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Epona appears with Link on her back, in a group picture. She has her own card in the set, #20.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "epona-2007-enterplay-twilight-princess-s4",
+    "cameo": true,
+    "starringInstead": "epona-2007-enterplay-twilight-princess-s4"
+  },
+  {
+    "id": "epona-2007-enterplay-twilight-princess-s4",
+    "franchise": "The Legend of Zelda",
+    "character": "Epona",
+    "year": 2007,
+    "setInfo": "Enterplay ‘The Legend of Zelda: Twilight Princess’ Trading Card Fun Pak #S4 ‘Riding Epona’ (USA, 2007, 86 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "epona-2007-enterplay-twilight-princess-s4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "A silver foil card from the packs. Epona fills the picture.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tingle-2016-enterplay-zelda-24",
+    "franchise": "The Legend of Zelda",
+    "character": "Tingle",
+    "year": 2016,
+    "setInfo": "Enterplay ‘The Legend of Zelda’ Trading Cards #24 ‘Tingle’ (USA, September 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tingle-2016-enterplay-zelda-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Tingle holds one of his maps. The card belongs to the Majora’s Mask part of the set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "darunia-1999-bandai-ocarina-carddass-13",
+    "franchise": "The Legend of Zelda",
+    "character": "Darunia",
+    "year": 1999,
+    "setInfo": "Bandai Carddass ‘The Legend of Zelda: Ocarina of Time’ #13 ‘Darunia’ (Japan, 1999, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "darunia-1999-bandai-ocarina-carddass-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The leader of the Gorons has his own vending machine card. He is not on the group card, #01.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "darunia-2016-enterplay-zelda-6"
+  },
+  {
+    "id": "darunia-2016-enterplay-zelda-6",
+    "franchise": "The Legend of Zelda",
+    "character": "Darunia",
+    "year": 2016,
+    "setInfo": "Enterplay ‘The Legend of Zelda’ Trading Cards #6 ‘Darunia’ (USA, September 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "darunia-2016-enterplay-zelda-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first card from a normal pack.",
+    "noteKind": "info"
+  },
+  {
+    "id": "princess-ruto-1999-bandai-ocarina-carddass-16",
+    "franchise": "The Legend of Zelda",
+    "character": "Princess Ruto",
+    "year": 1999,
+    "setInfo": "Bandai Carddass ‘The Legend of Zelda: Ocarina of Time’ #16 ‘Princess Ruto’ (Japan, 1999, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "princess-ruto-1999-bandai-ocarina-carddass-16.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Zora princess has her own vending machine card. She is not on the group card, #01.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "princess-ruto-2016-enterplay-zelda-5"
+  },
+  {
+    "id": "princess-ruto-2016-enterplay-zelda-5",
+    "franchise": "The Legend of Zelda",
+    "character": "Princess Ruto",
+    "year": 2016,
+    "setInfo": "Enterplay ‘The Legend of Zelda’ Trading Cards #5 ‘Princess Ruto’ (USA, September 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "princess-ruto-2016-enterplay-zelda-5.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "PriceCharting",
+      "url": "https://www.pricecharting.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her first card from a normal pack.",
+    "noteKind": "info"
+  },
+  {
+    "id": "saria-1999-bandai-ocarina-carddass-09",
+    "franchise": "The Legend of Zelda",
+    "character": "Saria",
+    "year": 1999,
+    "setInfo": "Bandai Carddass ‘The Legend of Zelda: Ocarina of Time’ #09 ‘Saria’ (Japan, 1999, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "saria-1999-bandai-ocarina-carddass-09.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Link’s childhood friend from Kokiri Forest. No card of her from a normal pack was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "malon-1999-bandai-ocarina-carddass-12",
+    "franchise": "The Legend of Zelda",
+    "character": "Malon",
+    "year": 1999,
+    "setInfo": "Bandai Carddass ‘The Legend of Zelda: Ocarina of Time’ #12 ‘Malon’ (Japan, 1999, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "malon-1999-bandai-ocarina-carddass-12.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The ranch girl from Lon Lon Ranch. No card of her from a normal pack was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "mipha-2018-bandai-breath-of-the-wild-06",
+    "franchise": "The Legend of Zelda",
+    "character": "Mipha",
+    "year": 2018,
+    "setInfo": "Bandai ‘The Legend of Zelda: Breath of the Wild’ Card Candy #06 ‘Mipha’ (Japan, 8 October 2018, 26 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mipha-2018-bandai-breath-of-the-wild-06.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The four Champions have cards #04 to #07. The cards came with sweets.",
+    "noteKind": "info"
+  },
+  {
+    "id": "urbosa-2018-bandai-breath-of-the-wild-05",
+    "franchise": "The Legend of Zelda",
+    "character": "Urbosa",
+    "year": 2018,
+    "setInfo": "Bandai ‘The Legend of Zelda: Breath of the Wild’ Card Candy #05 ‘Urbosa’ (Japan, 8 October 2018, 26 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "urbosa-2018-bandai-breath-of-the-wild-05.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The four Champions have cards #04 to #07. The cards came with sweets.",
+    "noteKind": "info"
+  },
+  {
+    "id": "revali-2018-bandai-breath-of-the-wild-04",
+    "franchise": "The Legend of Zelda",
+    "character": "Revali",
+    "year": 2018,
+    "setInfo": "Bandai ‘The Legend of Zelda: Breath of the Wild’ Card Candy #04 ‘Revali’ (Japan, 8 October 2018, 26 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "revali-2018-bandai-breath-of-the-wild-04.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The four Champions have cards #04 to #07. The cards came with sweets.",
+    "noteKind": "info"
+  },
+  {
+    "id": "daruk-2018-bandai-breath-of-the-wild-07",
+    "franchise": "The Legend of Zelda",
+    "character": "Daruk",
+    "year": 2018,
+    "setInfo": "Bandai ‘The Legend of Zelda: Breath of the Wild’ Card Candy #07 ‘Daruk’ (Japan, 8 October 2018, 26 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "daruk-2018-bandai-breath-of-the-wild-07.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The four Champions have cards #04 to #07. The cards came with sweets.",
+    "noteKind": "info"
+  },
+  {
+    "id": "fi-2016-enterplay-zelda-57",
+    "franchise": "The Legend of Zelda",
+    "character": "Fi",
+    "year": 2016,
+    "setInfo": "Enterplay ‘The Legend of Zelda’ Trading Cards #57 ‘Fi’ (USA, September 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fi-2016-enterplay-zelda-57.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "PriceCharting",
+      "url": "https://www.pricecharting.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the Skyward Sword part of the set. That game came out in 2011, and no earlier card was found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "groose-2016-enterplay-zelda-59",
+    "franchise": "The Legend of Zelda",
+    "character": "Groose",
+    "year": 2016,
+    "setInfo": "Enterplay ‘The Legend of Zelda’ Trading Cards #59 ‘Groose’ (USA, September 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "groose-2016-enterplay-zelda-59.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "PriceCharting",
+      "url": "https://www.pricecharting.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "From the Skyward Sword part of the set. That game came out in 2011, and no earlier card was found.",
+    "noteKind": "info"
   },
   {
     "id": "pit-2008-corocoro-smash-x-5",
@@ -78195,5 +82423,239 @@
   ],
   "note": "His first card. It only calls him an ‘Ice Age mammal’. His acorn card is #24. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
+},
+{
+  "id": "sans-2016-fangamer-undertale-tarot",
+  "franchise": "Undertale",
+  "character": "Sans",
+  "year": 2016,
+  "setInfo": "Fangamer ‘UNDERTALE Tarot Prints’, the Sans card (USA, 1 February 2016, 36 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sans-2016-fangamer-undertale-tarot.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Undertale Wiki",
+    "url": "https://undertale.fandom.com/wiki/UNDERTALE_Tarot_Cards"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "An official set of large tarot cards, sold as a complete set. It is numbered XX. No pack card was found.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "papyrus-2016-fangamer-undertale-tarot",
+  "franchise": "Undertale",
+  "character": "Papyrus",
+  "year": 2016,
+  "setInfo": "Fangamer ‘UNDERTALE Tarot Prints’, the Papyrus card (USA, 1 February 2016, 36 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "papyrus-2016-fangamer-undertale-tarot.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Undertale Wiki",
+    "url": "https://undertale.fandom.com/wiki/UNDERTALE_Tarot_Cards"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "An official set of large tarot cards, sold as a complete set. It is numbered V. No pack card was found.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "frisk-2016-fangamer-undertale-tarot",
+  "franchise": "Undertale",
+  "character": "Frisk",
+  "year": 2016,
+  "setInfo": "Fangamer ‘UNDERTALE Tarot Prints’, the Frisk card (USA, 1 February 2016, 36 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "frisk-2016-fangamer-undertale-tarot.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Undertale Wiki",
+    "url": "https://undertale.fandom.com/wiki/UNDERTALE_Tarot_Cards"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "An official set of large tarot cards, sold as a complete set. It is numbered 0. No pack card was found.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "toriel-2016-fangamer-undertale-tarot",
+  "franchise": "Undertale",
+  "character": "Toriel",
+  "year": 2016,
+  "setInfo": "Fangamer ‘UNDERTALE Tarot Prints’, the Toriel card (USA, 1 February 2016, 36 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "toriel-2016-fangamer-undertale-tarot.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Undertale Wiki",
+    "url": "https://undertale.fandom.com/wiki/UNDERTALE_Tarot_Cards"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "An official set of large tarot cards, sold as a complete set. It is numbered III. No pack card was found.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "undyne-2016-fangamer-undertale-tarot",
+  "franchise": "Undertale",
+  "character": "Undyne",
+  "year": 2016,
+  "setInfo": "Fangamer ‘UNDERTALE Tarot Prints’, the Undyne card (USA, 1 February 2016, 36 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "undyne-2016-fangamer-undertale-tarot.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Undertale Wiki",
+    "url": "https://undertale.fandom.com/wiki/UNDERTALE_Tarot_Cards"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "An official set of large tarot cards, sold as a complete set. It is numbered XI. No pack card was found.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "malenia-2025-bandai-elden-ring-7",
+  "franchise": "Elden Ring",
+  "character": "Malenia",
+  "year": 2025,
+  "setInfo": "Bandai ‘Elden Ring Twin Wafer’ #ERT-7 ‘Malenia’ (Japan, 13 October 2025, 26 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "malenia-2025-bandai-elden-ring-7.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card came with a wafer biscuit. No card from a normal pack was found.",
+  "noteKind": "info",
+  "released": "2025-10-13"
+},
+{
+  "id": "ranni-the-witch-2025-bandai-elden-ring-10",
+  "franchise": "Elden Ring",
+  "character": "Ranni",
+  "year": 2025,
+  "setInfo": "Bandai ‘Elden Ring Twin Wafer’ #ERT-10 ‘Ranni’ (Japan, 13 October 2025, 26 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ranni-the-witch-2025-bandai-elden-ring-10.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card came with a wafer biscuit. No card from a normal pack was found.",
+  "noteKind": "info",
+  "released": "2025-10-13"
+},
+{
+  "id": "paimon-2021-bandai-metal-card-03",
+  "franchise": "Genshin Impact",
+  "character": "Paimon",
+  "year": 2021,
+  "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #03 ‘Paimon’ (Japan, 3 July 2021, 32 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "paimon-2021-bandai-metal-card-03.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her first card. The number follows Bandai’s line-up order.",
+  "noteKind": "info",
+  "released": "2021-07-03"
+},
+{
+  "id": "zhongli-2021-bandai-metal-card-29",
+  "franchise": "Genshin Impact",
+  "character": "Zhongli",
+  "year": 2021,
+  "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #29 ‘Zhongli’ (Japan, 3 July 2021, 32 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "zhongli-2021-bandai-metal-card-29.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His first card. The number follows Bandai’s line-up order.",
+  "noteKind": "info",
+  "released": "2021-07-03"
+},
+{
+  "id": "hu-tao-2022-bandai-genshin-wafer-2-r09",
+  "franchise": "Genshin Impact",
+  "character": "Hu Tao",
+  "year": 2022,
+  "setInfo": "Bandai ‘Genshin Impact Wafer 2’ #R 09 ‘Hu Tao’ (Japan, 23 May 2022, 24 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hu-tao-2022-bandai-genshin-wafer-2-r09.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card came with a wafer biscuit.",
+  "noteKind": "info",
+  "released": "2022-05-23"
+},
+{
+  "id": "raiden-shogun-2022-bandai-genshin-wafer-2-r12",
+  "franchise": "Genshin Impact",
+  "character": "Raiden Shogun",
+  "year": 2022,
+  "setInfo": "Bandai ‘Genshin Impact Wafer 2’ #R 12 ‘Raiden Shogun’ (Japan, 23 May 2022, 24 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card came with a wafer biscuit. The number follows the line-up order.",
+  "noteKind": "info",
+  "released": "2022-05-23"
 }
 ]
