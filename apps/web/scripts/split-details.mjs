@@ -10,7 +10,8 @@
 //
 // Both outputs are generated, not edited: card-details.json stays the one
 // place the prose lives. Runs before every dev and build (see package.json).
-import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -51,4 +52,22 @@ console.log(`card-data: ${all.length} files; stats ${JSON.stringify(stats)}`)
   const since = new Date(Date.now() - 6 * 86400000).toISOString().slice(0, 10)
   const site = { total: cards.length, latest, since, latestCount: shown.filter((d) => d >= since).length }
   writeFileSync(join(root, 'src/data/site-stats.json'), JSON.stringify(site) + '\n')
+}
+
+// Face icons that are exact copies of each other, as positions in heads.json:
+// { copy: original }. The built site serves the original for both, and
+// prerender.mjs leaves the copies out, to stay under Cloudflare's file limit.
+{
+  const ids = JSON.parse(readFileSync(join(root, 'src/data/heads.json'), 'utf8'))
+  const first = new Map()
+  const shares = {}
+  ids.forEach((id, i) => {
+    const file = join(root, 'public/cards/heads', `${id}.webp`)
+    if (!existsSync(file)) return
+    const hash = createHash('sha256').update(readFileSync(file)).digest('hex')
+    if (first.has(hash)) shares[i] = first.get(hash)
+    else first.set(hash, i)
+  })
+  writeFileSync(join(root, 'src/data/head-shares.json'), JSON.stringify(shares) + '\n')
+  console.log(`faces: ${ids.length} cards share ${first.size} pictures`)
 }

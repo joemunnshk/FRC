@@ -752,7 +752,16 @@ console.log(
       cut++
     }
   }
+  // Faces that are copies of another card's (see split-details.mjs).
+  const headIds = JSON.parse(readFileSync(join(dataSrc, 'heads.json'), 'utf8'))
+  const shares = JSON.parse(readFileSync(join(dataSrc, 'head-shares.json'), 'utf8'))
+  const served = new Set(headIds.filter((_, i) => !(i in shares)))
+  for (const f of readdirSync(join(dist, 'cards/heads'))) {
+    if (served.has(f.replace(/\.webp$/, ''))) continue
+    rmSync(join(dist, 'cards/heads', f))
+    cut++
+  }
   const total = readdirSync(dist, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).length
-  console.log(`site files: ${total} of 20000 allowed; ${cut} unused pictures left out`)
+  console.log(`site files: ${total} of 20000 allowed; ${cut} unused or repeated pictures left out`)
   if (total > 20000) throw new Error('Too many files for Cloudflare Pages')
 }

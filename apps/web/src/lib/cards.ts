@@ -1,6 +1,7 @@
 import fameData from '../data/fame.json'
 import raw from '../data/cards.json'
 import HEAD_IDS from '../data/heads.json'
+import HEAD_SHARES from '../data/head-shares.json'
 import POKEDEX from '../data/pokedex.json'
 import CONCEPTS from '../data/search-concepts.json'
 import { UNIVERSE_LEAD, firstsUniverse, getUniverse } from './universes'
@@ -814,6 +815,21 @@ export function listPrice(card: Card): string | null {
 const HEADS = new Set<string>(HEAD_IDS)
 
 /**
+ * Which file a face is served from. Cards of one character often carry the
+ * same picture, so the build keeps one copy of each and the rest point at it:
+ * head-shares.json pairs positions in heads.json, and is written before every
+ * build by scripts/split-details.mjs. In development every card has its own.
+ */
+const SHARED = new Map<string, string>(
+  import.meta.env.PROD
+    ? Object.entries(HEAD_SHARES as Record<string, number>).map(([from, to]) => [
+        HEAD_IDS[Number(from)],
+        HEAD_IDS[to],
+      ])
+    : [],
+)
+
+/**
  * The round headshot beside a character's name, or null.
  *
  * 220 of the 317 cards with a photograph have one. The rest were ruled out by
@@ -828,7 +844,7 @@ export function headSrc(card: Card): string | null {
   if (card.dex) return dexArt(card)
   // A sticker and the card that stands in for it are the same character.
   const id = HEADS.has(card.id) ? card.id : cardPairs(card).find((p) => HEADS.has(p.card.id))?.card.id
-  return id && HEADS.has(id) ? `${import.meta.env.BASE_URL}cards/heads/${id}.webp` : null
+  return id && HEADS.has(id) ? `${import.meta.env.BASE_URL}cards/heads/${SHARED.get(id) ?? id}.webp` : null
 }
 
 

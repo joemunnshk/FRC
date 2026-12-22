@@ -26,4 +26,5 @@ Post-cereal-postcards.jpg
 # Generated from card-details.json by apps/web/scripts/split-details.mjs
 apps/web/public/card-data/
 apps/web/src/data/detail-stats.json
+apps/web/src/data/head-shares.json
 mockups/
