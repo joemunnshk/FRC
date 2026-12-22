@@ -7183,14 +7183,15 @@
     "setInfo": "Artbox Finding Nemo FilmCardz #01 ‘Father Marlin’ (USA, 2003, 72 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "findingnemo-2003-nemo.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The main picture shows his father Marlin. A small Nemo is printed in the bottom border beside the Finding Nemo logo, so this is a cameo. A small picture counts here. His first card as the subject is #02 ‘Nemo’.",
+    "note": "The main picture shows his father Marlin. A small Nemo is printed in the bottom border beside the Finding Nemo logo, so this is a cameo. A small picture counts here. His first card as the subject is #02 ‘Nemo’. The photo carries a COMC watermark, so a clean one is wanted.",
     "cameo": true,
     "starringInstead": "findingnemo-2003-nemo-02",
     "noteKind": "info"
@@ -10754,14 +10755,15 @@
     "setInfo": "Impel DC Cosmic Cards #81 ‘Black Manta’ (USA, 1992)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "black-manta-1992-impel-dc-cosmic-cards-81.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "A villain card from Impel’s first DC set, printed © 1991.",
+    "note": "A villain card from Impel’s first DC set, printed © 1991. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info"
   },
   {
@@ -49452,21 +49454,22 @@
     "noteKind": "info"
   },
   {
-    "id": "castiel-2016-cryptozoic-supernatural-3",
+    "id": "castiel-2016-cryptozoic-supernatural-26",
     "franchise": "Supernatural",
     "character": "Castiel",
     "year": 2016,
-    "setInfo": "Cryptozoic Supernatural Seasons 4-6 #3 'Contacting Castiel' (USA, March 2016)",
+    "setInfo": "Cryptozoic Supernatural Seasons 4-6 #26 ‘Dean’s New Partner’ (USA, March 2016)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "castiel-2016-cryptozoic-supernatural-26.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Castiel debuted in September 2008, after Inkworks' last Supernatural set, so his first card is in Cryptozoic's Seasons 4-6 set of 2 March 2016. Its #1 title card shows only Sam and Dean and #2 is about Dean's resurrection, so #3 'Contacting Castiel' should be his first, though the picture on its front is still unconfirmed.",
+    "note": "The first card in the set confirmed to show Castiel. Card #3 is called ‘Contacting Castiel’ but shows only Dean. Card #18, ‘The Return of Jimmy’, shows Jimmy Novak, the man whose body Castiel uses. We have not seen the fronts of #2, #4, #7, #17, #22 or #23. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -56143,14 +56146,15 @@
     "setInfo": "Upper Deck Deadpool ‘Meet the Pools!’ #MTP8 (USA, 2019, insert)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "negasonic-teenage-warhead-2019-upper-deck-deadpool-mtp8.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first standard card found. It is an insert, not part of the base set.",
+    "note": "The first standard card found. It is an insert, not part of the base set. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info"
   },
   {
@@ -58118,7 +58122,7 @@
     "character": "Tiana",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -58128,8 +58132,9 @@
     "id": "tiana-2013-topps-disney-princess-91",
     "year": 2013,
     "setInfo": "Topps Disney Princess Trading Card Game #91 ‘Tiana’ (UK and Spain, December 2013)",
-    "note": "Tiana in her green gown, the first of her two cards in Topps Europe’s 170-card game, sold in starter packs and six-card booster packs.",
-    "image": ""
+    "note": "Tiana in her green gown, the first of her cards in Topps Europe’s 170-card game, sold in starter packs and six-card booster packs. The photo carries a COMC watermark, so a clean one is wanted.",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "image": "tiana-2013-topps-disney-princess-91.jpg"
   },
   {
     "id": "rapunzel-2010-auchan-19",
@@ -58156,7 +58161,7 @@
     "character": "Rapunzel",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -58166,8 +58171,9 @@
     "id": "rapunzel-2013-topps-disney-princess-73",
     "year": 2013,
     "setInfo": "Topps Disney Princess Trading Card Game #73 ‘Rapunzel’ (UK and Spain, December 2013)",
-    "note": "The first of five Rapunzel cards in Topps Europe’s 170-card game, sold in starter packs and six-card booster packs; #78 is Flynn Rider.",
-    "image": ""
+    "note": "The first of her cards in Topps Europe’s 170-card game, sold in starter packs and six-card booster packs. Flynn Rider is #78. The photo carries a COMC watermark, so a clean one is wanted.",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "image": "rapunzel-2013-topps-disney-princess-73.jpg"
   },
   {
     "id": "cranky-kong-1995-amada-super-donkey-kong-6",
@@ -58557,14 +58563,15 @@
     "setInfo": "Fright-Rags Chucky (Child's Play) trading cards #2 ‘A Real Good Guy’ (USA, 2018, 78 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "chucky-2018-fright-rags-2.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "Sold in 10-card packs, 24 packs a box. Card #1 is the Child's Play 2 title card; if it pictures Chucky, it would come first.",
+    "note": "Sold in 10-card packs, 24 packs a box. Card #1 is the Child's Play 2 title card; if it pictures Chucky, it would come first. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -58770,14 +58777,14 @@
     "setInfo": "Bandai Carddass The Legend of Zelda: Ocarina of Time #08 'Sheik' (Japan, 1999, 42 cards)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "sheik-1999-carddass-08.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Carddass cards came from vending machines, so this is an oddball. #08 is the card titled Sheik. No standard trading card of Sheik has been found.",
+    "note": "Carddass cards came from vending machines, so this is an oddball. The name is misspelt ‘Shiek’ on the card. No standard trading card of Sheik has been found.",
     "oddball": true,
     "noteKind": "open"
   },
@@ -58845,14 +58852,15 @@
     "setInfo": "Enterplay The Legend of Zelda: Twilight Princess Trading Card Fun Pak #23 'Dark Lord: Ganondorf' (USA, 2007, 86 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "ganondorf-2007-enterplay-tp-23.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Twilight Princess came out in late 2006, and Enterplay's card set for it the next year puts Ganondorf at #23, the first of the enemy cards. A gold foil in the same set, G1 of 9, uses the same title. No Ganondorf card from the Ocarina of Time years has turned up.",
+    "note": "Twilight Princess came out in late 2006, and Enterplay's card set for it the next year puts Ganondorf at #23, the first of the enemy cards. A gold foil in the same set, G1 of 9, uses the same title. No Ganondorf card from the Ocarina of Time years has turned up. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info"
   },
   {
@@ -59067,14 +59075,15 @@
     "setInfo": "Topps Disney Neon #1 ‘Phineas’ (USA, 17 April 2026)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "phineas-2026-topps-neon.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first standard trading card. Base #2 in the same set is Ferb. Topps Chrome Disney #115, also Phineas, came out on 17 June 2026.",
+    "note": "The first standard trading card. Base #2 in the same set is Ferb. Topps Chrome Disney #115, also Phineas, came out on 17 June 2026. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info",
     "released": "2026-04-17"
   },
@@ -59105,14 +59114,15 @@
     "setInfo": "Topps Disney Neon #2 ‘Ferb’ (USA, 17 April 2026)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "ferb-2026-topps-neon.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first standard trading card named Ferb. Base #1 in the same set is named Phineas. Topps Chrome Disney #116, also Ferb, came out on 17 June 2026.",
+    "note": "The first standard trading card named Ferb. Base #1 in the same set is named Phineas. Topps Chrome Disney #116, also Ferb, came out on 17 June 2026. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info",
     "released": "2026-04-17"
   },
@@ -60754,14 +60764,15 @@
     "setInfo": "Wizards of the Coast Neopets TCG Base Set #3/234 ‘The Darkest Faerie’ (USA, 19 September 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "darkest-faerie-2003-wotc-neopets-base-3.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "A holofoil villain card from the first Neopets set. A clean photo is still wanted.",
+    "note": "A holofoil villain card from the first Neopets set. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open",
     "released": "2003-09-19"
   },
@@ -60773,14 +60784,15 @@
     "setInfo": "Wizards of the Coast Neopets TCG Base Set #8/234 ‘Fyora the Faerie Queen’ (USA, 19 September 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "fyora-2003-wotc-neopets-base-8.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "A holofoil hero card from the first Neopets set. A clean photo is still wanted.",
+    "note": "A holofoil hero card from the first Neopets set. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open",
     "released": "2003-09-19"
   },
@@ -60792,14 +60804,15 @@
     "setInfo": "Wizards of the Coast Neopets TCG Base Set #14/234 ‘Illusen’ (USA, 19 September 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "illusen-2003-wotc-neopets-base-14.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "A holofoil hero card from the first Neopets set, three numbers before her rival Jhudora. A clean photo is still wanted.",
+    "note": "A holofoil hero card from the first Neopets set, three numbers before her rival Jhudora. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open",
     "released": "2003-09-19"
   },
@@ -60849,14 +60862,15 @@
     "setInfo": "Wizards of the Coast Neopets TCG Base Set #21/234 ‘Lord Darigan’ (USA, 19 September 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "lord-darigan-2003-wotc-neopets-base-21.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "A holofoil villain card, four months before the Battle for Meridell expansion. A clean photo is still wanted.",
+    "note": "A holofoil villain card, four months before the Battle for Meridell expansion. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open",
     "released": "2003-09-19"
   },
@@ -60887,14 +60901,15 @@
     "setInfo": "Wizards of the Coast Neopets TCG Return of Dr. Sloth #3/100 ‘Domination’ (USA, 30 April 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "dr-sloth-2004-wotc-neopets-return-of-dr-sloth-3.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "He is the main figure, holding up a captured Grundo. The card with his name is the next one, #4. The 2003 base set shows only his hand (#81) and a robot copy (#110). A clean photo is still wanted.",
+    "note": "He is the main figure, holding up a captured Grundo. The card with his name is the next one, #4. The 2003 base set shows only his hand (#81) and a robot copy (#110). The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open",
     "released": "2004-04-30"
   },
@@ -60983,14 +60998,15 @@
     "setInfo": "Topps Skylanders Giants #3 ‘Gill Grunt’ (USA, November 2012)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "gill-grunt-2012-topps-skylanders-3.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first pack-sold trading card naming Gill Grunt. The number comes from the checklist in the official album, and a photo is wanted.",
+    "note": "The first pack-sold trading card naming Gill Grunt. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -61059,14 +61075,15 @@
     "setInfo": "Topps Skylanders Giants #11 ‘Eruptor’ (USA, November 2012)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "eruptor-2012-topps-skylanders-11.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first pack-sold trading card naming Eruptor. The number comes from the checklist in the official album, and a photo is wanted.",
+    "note": "The first pack-sold trading card naming Eruptor. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -61097,14 +61114,15 @@
     "setInfo": "Topps Skylanders Giants #28 ‘Stealth Elf’ (USA, November 2012)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "stealth-elf-2012-topps-skylanders-28.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first pack-sold trading card naming Stealth Elf. The number comes from the checklist in the official album, and a photo is wanted.",
+    "note": "The first pack-sold trading card naming Stealth Elf. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -61173,14 +61191,15 @@
     "setInfo": "Topps Skylanders Giants #17 ‘Cynder’ (USA, November 2012)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "cynder-2012-topps-skylanders-17.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first pack-sold trading card naming Cynder. The number comes from the checklist in the official album, and a photo is wanted.",
+    "note": "The first pack-sold trading card naming Cynder. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -61212,14 +61231,15 @@
     "setInfo": "Topps Skylanders Giants #164 ‘Tree Rex’ (USA, November 2012)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "tree-rex-2012-topps-skylanders-164.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first pack-sold trading card naming him, at the head of the eight Giants. A lower number may show him in the background. The number comes from the checklist in the official album, and a photo is wanted.",
+    "note": "The first pack-sold trading card naming him, at the head of the eight Giants. A lower number may show him in the background. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -63355,14 +63375,15 @@
   "setInfo": "Upper Deck VS System, Marvel Universe MUN-190 ‘Korg, Kronan Warrior’ (USA, June 2008)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "korg-2008-upper-deck-vs-system-marvel-universe-mun-190.jpg",
+  "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "ordinary-only"
   ],
-  "note": "Shown when oddballs are hidden. A trading card game card sold in random packs. A shop page confirms the name and number, but we have not seen a photo of the card.",
+  "note": "Shown when oddballs are hidden. A trading card game card sold in random packs. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
 },
 {
@@ -63574,14 +63595,15 @@
   "setInfo": "Upper Deck VS System, Marvel Universe MUN-192 ‘Miek, The Unhived’ (USA, June 2008)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "miek-2008-upper-deck-vs-system-mun-192.jpg",
+  "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "ordinary-only"
   ],
-  "note": "Shown when oddballs are hidden. The set was sold in random packs. A shop page confirms the name and number, but we have not seen a photo of the card.",
+  "note": "Shown when oddballs are hidden. The set was sold in random packs. The Hulk stands behind him. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
 },
 {
@@ -66612,14 +66634,15 @@
   "setInfo": "Topps Zorro #1 ‘Zorro!’ (USA, 1958, 88 cards)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "zorro-1958-topps-1.jpg",
+  "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "rookies"
   ],
-  "note": "Zorro films were being made decades before this set, so an older film card may still turn up. We have not found one yet.",
+  "note": "Zorro films were being made decades before this set, so an older film card may still turn up. We have not found one yet. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
 },
 {
@@ -66630,32 +66653,34 @@
   "setInfo": "Gum, Inc. Lone Ranger (R83) #1 ‘A Silver Bullet Stops a Hanging’ (USA, 1940, 48 cards)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "lone-ranger-1940-gum-inc-1.jpg",
+  "credit": {"what": "Scan from", "name": "SkyTamer", "url": "https://www.skytamer.com/R83-1.html"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "rookies"
   ],
-  "note": "In 1938 the same company posted out five large Lone Ranger pictures in return for gum wrappers. They are older, but too big for a normal card holder.",
+  "note": "In 1938 the same company posted out five large Lone Ranger pictures in return for gum wrappers. They are older, but too big for a normal card holder. The scan leaves out the card’s white border.",
   "noteKind": "info"
 },
 {
-  "id": "beavis-1994-fleer-ultra-0069",
+  "id": "beavis-1994-fleer-ultra-0169",
   "franchise": "Beavis and Butt-Head",
   "character": "Beavis",
   "year": 1994,
-  "setInfo": "Fleer Ultra Beavis and Butt-Head #0069 ‘Clean House’ (USA, 1994, 150 cards)",
+  "setInfo": "Fleer Ultra Beavis and Butt-Head #0169 ‘Scared Straight’ (USA, 1994, 150 cards)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "beavis-1994-fleer-ultra-0169.jpg",
+  "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "rookies"
   ],
-  "note": "Topps sold a 132-card set in Britain in the same year, using the same pictures. We do not know which came out first.",
+  "note": "The set starts at #0069, but that card shows only Butt-Head, so this is the first with Beavis. Topps sold a 132-card set in Britain in the same year, using the same pictures. We do not know which came out first. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
 },
 {
@@ -66666,14 +66691,15 @@
   "setInfo": "Fleer Ultra Beavis and Butt-Head #0069 ‘Clean House’ (USA, 1994, 150 cards)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "butt-head-1994-fleer-ultra-0069.jpg",
+  "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "rookies"
   ],
-  "note": "Topps sold a 132-card set in Britain in the same year, using the same pictures. We do not know which came out first.",
+  "note": "Only Butt-Head is on this card. Beavis comes on the next one, #0169. Topps sold a 132-card set in Britain in the same year, using the same pictures. We do not know which came out first. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
 }
 ]
