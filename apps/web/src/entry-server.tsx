@@ -46,3 +46,4 @@ export async function render(url: string): Promise<string> {
     </StrictMode>,
   )
 }
+export { cardBundle } from './lib/cardBundle'

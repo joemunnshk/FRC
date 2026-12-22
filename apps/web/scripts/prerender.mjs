@@ -10,7 +10,7 @@
 // Each file carries the app exactly as the built index.html does, plus a head
 // written for that card and a <noscript> copy of its facts so there is
 // something to read without JavaScript. The app takes over on load.
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { createHash } from 'node:crypto'
@@ -54,7 +54,7 @@ globalThis.window ??= {
    is rendered through this and written into the shell, so a deployed page is
    the real page rather than an empty div waiting for 132KB of JavaScript.
    The browser hydrates what is already there. */
-const { render, cardPagePayload, franchisePages } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
+const { render, cardPagePayload, cardBundle, franchisePages } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
 
 /**
  * The rendered app, in the shell, with the page's own head.
@@ -202,7 +202,7 @@ function head(c) {
        src/lib/cardDetails.ts). Asked for here, it downloads alongside the
        scripts instead of after them. crossorigin matches fetch()'s mode, or
        the browser fetches it twice. */
-    `<link rel="preload" href="${BASE}/card-data/${esc(c.id)}.json" as="fetch" crossorigin="anonymous" />`,
+    `<link rel="preload" href="${BASE}/card-data/${cardBundle(c.id)}.json" as="fetch" crossorigin="anonymous" />`,
     `<meta property="og:type" content="article" />`,
     `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
     `<meta property="og:title" content="${esc(title)}" />`,
@@ -580,6 +580,7 @@ writeFileSync(
    card page fetches this one file and never the whole collection. */
 {
   const dataDir = join(dist, 'card-data')
+  const bundles = new Map()
   let n = 0
   for (const c of cards) {
     const file = join(dataDir, `${c.id}.json`)
@@ -587,9 +588,14 @@ writeFileSync(
     const payload = cardPagePayload(c.id)
     if (!payload) continue
     const detail = JSON.parse(readFileSync(file, 'utf8'))
-    writeFileSync(file, JSON.stringify({ ...detail, card: payload.card, context: payload.context }))
+    const b = cardBundle(c.id)
+    if (!bundles.has(b)) bundles.set(b, {})
+    bundles.get(b)[c.id] = { ...detail, card: payload.card, context: payload.context }
     n++
   }
+  rmSync(dataDir, { recursive: true, force: true })
+  mkdirSync(dataDir, { recursive: true })
+  for (const [b, all] of bundles) writeFileSync(join(dataDir, `${b}.json`), JSON.stringify(all))
   console.log(`card-data: ${n} files now carry their card and context`)
 }
 
@@ -728,3 +734,25 @@ writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${S
 console.log(
   `prerendered ${written} card pages, home page, sitemap (${urls.length} urls) and robots.txt`,
 )
+
+/* Cloudflare Pages refuses a deploy of more than 20,000 files, and says so
+   only in its own log. Pictures no data file names are left out, and a build
+   over the limit fails here, where it can be seen. */
+{
+  const dataSrc = join(dist, '../src/data')
+  const known = readdirSync(dataSrc)
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => readFileSync(join(dataSrc, f), 'utf8'))
+    .join('\n')
+  let cut = 0
+  for (const [dir, ext] of [['cards', '.jpg'], ['cards/thumbs', '.webp']]) {
+    for (const f of readdirSync(join(dist, dir))) {
+      if (!f.endsWith(ext) || known.includes(f.slice(0, -ext.length))) continue
+      rmSync(join(dist, dir, f))
+      cut++
+    }
+  }
+  const total = readdirSync(dist, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).length
+  console.log(`site files: ${total} of 20000 allowed; ${cut} unused pictures left out`)
+  if (total > 20000) throw new Error('Too many files for Cloudflare Pages')
+}

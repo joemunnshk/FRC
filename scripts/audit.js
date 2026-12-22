@@ -496,8 +496,17 @@ function builtSite() {
     const m = to.match(/^\/cards\/([^/]+)\//)
     if (m && !ids.has(m[1])) add('built site: redirect to a missing card', line.trim())
   }
+  // The same sum as src/lib/cardBundle.ts.
+  const bundles = {}
+  const inBundle = (id) => {
+    let h = 0
+    for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0
+    const f = `${D}/card-data/${h % 512}.json`
+    bundles[f] ??= fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}
+    return !!bundles[f][id]
+  }
   for (const c of cards)
-    if (!fs.existsSync(`${D}/card-data/${c.id}.json`)) add('built site: card data file missing', c.id)
+    if (!inBundle(c.id)) add('built site: card data file missing', c.id)
   const bad = new Map()
   const walk = (dir) => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

@@ -11693,6 +11693,313 @@
     "oddball": true
   },
   {
+    "id": "kiki-1989-animage-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Kiki",
+    "year": 1989,
+    "setInfo": "Tokuma Shoten ‘Kiki’ playing cards, given away with Animage September 1989, Ace of Spades (Japan, August 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kiki-1989-animage-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card from a magazine, so an oddball. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "jiji-1989-animage-joker",
+    "franchise": "Studio Ghibli",
+    "character": "Jiji",
+    "year": 1989,
+    "setInfo": "Tokuma Shoten ‘Kiki’ playing cards, given away with Animage September 1989, Joker (Japan, August 1989)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jiji-1989-animage-joker.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card from a magazine, so an oddball. Jiji has both jokers. He is also small on some of the number cards with Kiki. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "catbus-1988-animage-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Catbus",
+    "year": 1988,
+    "setInfo": "Tokuma Shoten ‘Mei’s Picture Diary’ playing cards, given away with Animage January 1988, Ace of Spades (back) (Japan, January 1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "catbus-1988-animage-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The small drawings on the back of every card include the Catbus, so the Ace of Spades is his first, as a cameo. A playing card from a magazine is also an oddball. His own card is the Joker.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "catbus-1988-animage-joker",
+    "oddball": true
+  },
+  {
+    "id": "catbus-1988-animage-joker",
+    "franchise": "Studio Ghibli",
+    "character": "Catbus",
+    "year": 1988,
+    "setInfo": "Tokuma Shoten ‘Mei’s Picture Diary’ playing cards, given away with Animage January 1988, Joker (Japan, January 1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "catbus-1988-animage-joker.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card about him. A playing card from a magazine, so an oddball. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "soot-sprites-1988-animage-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Soot Sprites",
+    "year": 1988,
+    "setInfo": "Tokuma Shoten ‘Mei’s Picture Diary’ playing cards, given away with Animage January 1988, Ace of Spades (back) (Japan, January 1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "soot-sprites-1988-animage-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The small drawings on the back of every card include soot sprites, so the Ace of Spades is their first, as a cameo. A playing card from a magazine is also an oddball. No card about them alone was found.",
+    "noteKind": "info",
+    "oddball": true,
+    "cameo": true
+  },
+  {
+    "id": "san-1997-amada-ace-of-hearts",
+    "franchise": "Studio Ghibli",
+    "character": "Princess Mononoke (San)",
+    "year": 1997,
+    "setInfo": "Amada Printing ‘Princess Mononoke’ playing cards, Ace of Hearts (Japan, © 1997)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "san-1997-amada-ace-of-hearts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card, so an oddball. She is also on the card back in some versions. A magazine card of her came in January 1999, and it is an oddball too.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "ashitaka-1997-amada-ace-of-clubs",
+    "franchise": "Studio Ghibli",
+    "character": "Ashitaka",
+    "year": 1997,
+    "setInfo": "Amada Printing ‘Princess Mononoke’ playing cards, Ace of Clubs (Japan, © 1997)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ashitaka-1997-amada-ace-of-clubs.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card, so an oddball. The Ace of Spades also seems to show him, but our photo hides his face. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "kodama-1997-amada-joker",
+    "franchise": "Studio Ghibli",
+    "character": "Kodama",
+    "year": 1997,
+    "setInfo": "Amada Printing ‘Princess Mononoke’ playing cards, Joker (Japan, © 1997)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kodama-1997-amada-joker.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card, so an oddball. The photo was taken through the window of the box. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "chihiro-2001-amada-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Chihiro",
+    "year": 2001,
+    "setInfo": "Amada Printing ‘Spirited Away’ playing cards, Ace of Spades (Japan, about 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chihiro-2001-amada-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card, so an oddball. Chihiro and Haku share it equally. The box says © 2001, but the month is not confirmed. The convenience store Lawson also gave away a pack that year. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "haku-2001-amada-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Haku (Spirited Away)",
+    "year": 2001,
+    "setInfo": "Amada Printing ‘Spirited Away’ playing cards, Ace of Spades (Japan, about 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "haku-2001-amada-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card, so an oddball. Haku and Chihiro share it equally. The box says © 2001, but the month is not confirmed. The convenience store Lawson also gave away a pack that year. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "howl-2004-amada-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Howl",
+    "year": 2004,
+    "setInfo": "Amada Printing ‘Howl’s Moving Castle’ playing cards, Ace of Spades (Japan, 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "howl-2004-amada-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card, so an oddball. Howl and Sophie share it equally. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "sophie-2004-amada-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Sophie",
+    "year": 2004,
+    "setInfo": "Amada Printing ‘Howl’s Moving Castle’ playing cards, Ace of Spades (Japan, 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sophie-2004-amada-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card, so an oddball. Howl and Sophie share it equally. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "ponyo-2008-ensky-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Ponyo",
+    "year": 2008,
+    "setInfo": "Ensky ‘Ponyo’ playing cards, Ace of Spades (back) (Japan, © 2008)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ponyo-2008-ensky-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Ponyo’s face is on the back of every card, so the Ace of Spades is her first. A playing card, so an oddball. No standard trading card was found.",
+    "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "sheeta-1986-animage-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Sheeta",
+    "year": 1986,
+    "setInfo": "Tokuma Shoten ‘Sheeta’ playing cards, given away with Animage September 1986, Ace of Spades (Japan, August 1986)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sheeta-1986-animage-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card from a magazine, so an oddball. Sheeta and Pazu share it equally. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "pazu-1986-animage-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Pazu",
+    "year": 1986,
+    "setInfo": "Tokuma Shoten ‘Sheeta’ playing cards, given away with Animage September 1986, Ace of Spades (Japan, August 1986)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pazu-1986-animage-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card from a magazine, so an oddball. Pazu and Sheeta share it equally. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "nausicaa-1984-animage-ace-of-spades",
+    "franchise": "Studio Ghibli",
+    "character": "Nausicaä",
+    "year": 1984,
+    "setInfo": "Tokuma Shoten Nausicaä playing cards, given away with Animage April 1984, Ace of Spades (Japan, March 1984)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nausicaa-1984-animage-ace-of-spades.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A playing card from a magazine, so an oddball. The magazine is the April 1984 issue. No standard trading card was found.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
     "id": "jjk-2021-gojo",
     "franchise": "Jujutsu Kaisen",
     "character": "Satoru Gojo",
@@ -48960,6 +49267,169 @@
     "noteKind": "info"
   },
   {
+    "id": "uncle-fester-1964-donruss-2",
+    "franchise": "The Addams Family",
+    "character": "Uncle Fester",
+    "year": 1964,
+    "setInfo": "Donruss The Addams Family #2 ‘Somebody Drank My Embalming Fluid!’ (USA, 1964, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "uncle-fester-1964-donruss-2.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He has the card to himself. #1 is Gomez. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lurch-1964-donruss-3",
+    "franchise": "The Addams Family",
+    "character": "Lurch",
+    "year": 1964,
+    "setInfo": "Donruss The Addams Family #3 ‘Feeding the Tropical Fish’ (USA, 1964, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lurch-1964-donruss-3.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is on the left, with Gomez and Uncle Fester watching. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "morticia-addams-1964-donruss-12",
+    "franchise": "The Addams Family",
+    "character": "Morticia Addams",
+    "year": 1964,
+    "setInfo": "Donruss The Addams Family #12 ‘Only 3 More and the Cemetery Is Full’ (USA, 1964, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "morticia-addams-1964-donruss-12.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card in the set that shows her. She is on the right with Gomez and a visitor. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "thing-1964-donruss-13",
+    "franchise": "The Addams Family",
+    "character": "Thing (The Addams Family)",
+    "year": 1964,
+    "setInfo": "Donruss The Addams Family #13 ‘Next Time… Use Your Zip Code!’ (USA, 1964, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "thing-1964-donruss-13.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Thing is the hand coming out of the letter box to take the post. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "pugsley-addams-1964-donruss-27",
+    "franchise": "The Addams Family",
+    "character": "Pugsley Addams",
+    "year": 1964,
+    "setInfo": "Donruss The Addams Family #27 ‘Your Kids Ate My Spiders’ (USA, 1964, 66 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pugsley-addams-1964-donruss-27.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card in the set that shows him. He is in the striped shirt, with Morticia and Wednesday. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cousin-itt-1974-wonder-bread-2",
+    "franchise": "The Addams Family",
+    "character": "Cousin Itt",
+    "year": 1974,
+    "setInfo": "Wonder Bread Hanna-Barbera Magic Tricks #2 ‘X-Ray Glasses’ (USA, 1974)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cousin-itt-1974-wonder-bread-2.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A card packed with bread, so an oddball. He shares it with Pugsley. His first standard card came in 1991. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "cousin-itt-1991-topps-75"
+  },
+  {
+    "id": "cousin-itt-1991-topps-75",
+    "franchise": "The Addams Family",
+    "character": "Cousin Itt",
+    "year": 1991,
+    "setInfo": "Topps The Addams Family #75 ‘Romanced by Cousin It’ (USA, 1991)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cousin-itt-1991-topps-75.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "rambo-1985-topps-1",
     "franchise": "Rambo",
     "character": "John Rambo",
@@ -51708,6 +52178,857 @@
     "noteKind": "info"
   },
   {
+    "id": "scotty-1975-morris-3",
+    "franchise": "Star Trek",
+    "character": "Scotty",
+    "year": 1975,
+    "setInfo": "Morris National Sales Star Trek sticker #3 ‘Montgomery Scott’ (Canada, 1975, 33 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scotty-1975-morris-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Collecting Trek",
+      "url": "https://collectingtrek.ca"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A sticker, and the first item we found that clearly shows him. He is not on any of the 72 Leaf cards of 1967. His first card that is not a sticker came a year later.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "scotty-1976-topps-5"
+  },
+  {
+    "id": "scotty-1976-topps-5",
+    "franchise": "Star Trek",
+    "character": "Scotty",
+    "year": 1976,
+    "setInfo": "Topps Star Trek #5 ‘Engineer Scott’ (USA, 1976, 88 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scotty-1976-topps-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first card that is not a sticker. Cards #1 to #4 show other people.",
+    "noteKind": "info"
+  },
+  {
+    "id": "pavel-chekov-1976-topps-7",
+    "franchise": "Star Trek",
+    "character": "Pavel Chekov",
+    "year": 1976,
+    "setInfo": "Topps Star Trek #7 ‘Ensign Chekov’ (USA, 1976, 88 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pavel-chekov-1976-topps-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His first card, and he has it to himself. Sticker #6 in a Canadian set of 1975 has his name in its caption, but the picture is from ‘Arena’, an episode he is not in.",
+    "noteKind": "info"
+  },
+  {
+    "id": "christopher-pike-1976-topps-50",
+    "franchise": "Star Trek",
+    "character": "Christopher Pike",
+    "year": 1976,
+    "setInfo": "Topps Star Trek #50 ‘Fate of Captain Pike’ (USA, 1976, 88 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "christopher-pike-1976-topps-50.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found of him. It shows him after the accident that scarred him, in his wheelchair.",
+    "noteKind": "info"
+  },
+  {
+    "id": "william-riker-1987-cheerios",
+    "franchise": "Star Trek",
+    "character": "William Riker",
+    "year": 1987,
+    "setInfo": "General Mills Cheerios Star Trek: The Next Generation sticker, ‘Commander William Riker’, unnumbered, one of six (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "william-riker-1987-cheerios.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A sticker packed in cereal boxes, sold from 15 September 1987, before the show began. His first card that is not a sticker came in 1991.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "william-riker-1991-impel-14",
+    "oddball": true,
+    "ordinaryInstead": "william-riker-1991-impel-14"
+  },
+  {
+    "id": "william-riker-1991-impel-14",
+    "franchise": "Star Trek",
+    "character": "William Riker",
+    "year": 1991,
+    "setInfo": "Impel Star Trek 25th Anniversary Series 1 #14 ‘Lonely Among Us’ (USA, 1991, 160 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "william-riker-1991-impel-14.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only",
+      "ordinary-only"
+    ],
+    "note": "His first card that is not a sticker. He stands in the middle, facing us, with Dr Crusher and Captain Picard beside him. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "deanna-troi-1987-cheerios",
+    "franchise": "Star Trek",
+    "character": "Deanna Troi",
+    "year": 1987,
+    "setInfo": "General Mills Cheerios Star Trek: The Next Generation sticker, ‘Counselor Troi’, unnumbered, one of six (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "deanna-troi-1987-cheerios.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A sticker packed in cereal boxes, sold from 15 September 1987, before the show began. Her first card that is not a sticker came in 1991.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "deanna-troi-1991-impel-6",
+    "oddball": true,
+    "ordinaryInstead": "deanna-troi-1991-impel-6"
+  },
+  {
+    "id": "deanna-troi-1991-impel-6",
+    "franchise": "Star Trek",
+    "character": "Deanna Troi",
+    "year": 1991,
+    "setInfo": "Impel Star Trek 25th Anniversary Series 1 #6 ‘Haven’ (USA, 1991, 160 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "deanna-troi-1991-impel-6.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only",
+      "ordinary-only"
+    ],
+    "note": "Her first card that is not a sticker. The scene is about her arranged marriage. Captain Picard’s first card is the same one. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "geordi-la-forge-1987-cheerios",
+    "franchise": "Star Trek",
+    "character": "Geordi La Forge",
+    "year": 1987,
+    "setInfo": "General Mills Cheerios Star Trek: The Next Generation sticker, ‘Lt. Geordi La Forge’, unnumbered, one of six (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "geordi-la-forge-1987-cheerios.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A sticker packed in cereal boxes, sold from 15 September 1987, before the show began. His first card that is not a sticker came in 1991.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "geordi-la-forge-1991-impel-38",
+    "oddball": true,
+    "ordinaryInstead": "geordi-la-forge-1991-impel-38"
+  },
+  {
+    "id": "geordi-la-forge-1991-impel-38",
+    "franchise": "Star Trek",
+    "character": "Geordi La Forge",
+    "year": 1991,
+    "setInfo": "Impel Star Trek 25th Anniversary Series 1 #38 ‘Elementary, Dear Data’ (USA, 1991, 160 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "geordi-la-forge-1991-impel-38.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only",
+      "ordinary-only"
+    ],
+    "note": "His first card that is not a sticker. He is on the left, dressed for the Sherlock Holmes story. Three people share the picture equally. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "wesley-crusher-1987-cheerios",
+    "franchise": "Star Trek",
+    "character": "Wesley Crusher",
+    "year": 1987,
+    "setInfo": "General Mills Cheerios Star Trek: The Next Generation sticker, ‘Wesley Crusher’, unnumbered, one of six (USA, 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wesley-crusher-1987-cheerios.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A sticker packed in cereal boxes, sold from 15 September 1987, before the show began. His first card that is not a sticker came in 1991.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "wesley-crusher-1991-impel-4",
+    "oddball": true,
+    "ordinaryInstead": "wesley-crusher-1991-impel-4"
+  },
+  {
+    "id": "wesley-crusher-1991-impel-4",
+    "franchise": "Star Trek",
+    "character": "Wesley Crusher",
+    "year": 1991,
+    "setInfo": "Impel Star Trek 25th Anniversary Series 1 #4 ‘Where No One Has Gone Before’ (USA, 1991, 160 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wesley-crusher-1991-impel-4.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only",
+      "ordinary-only"
+    ],
+    "note": "His first card that is not a sticker. He shares it with the Traveler, the alien who sees his talent. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "beverly-crusher-1987-panini-33",
+    "franchise": "Star Trek",
+    "character": "Beverly Crusher",
+    "year": 1987,
+    "setInfo": "Panini Star Trek: The Next Generation album sticker #33 ‘Riker meeting Dr. Beverly Crusher and her son Wesley’ (Italy, © 1987, 240 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "beverly-crusher-1987-panini-33.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Wixiban",
+      "url": "https://www.wixiban.com/trading-cards/panini-tng-stickers.htm"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A sticker. She is in the middle, seen from the side. Her first card that is not a sticker came in 1991. She was not one of the six Cheerios stickers of 1987.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "beverly-crusher-1991-impel-10"
+  },
+  {
+    "id": "beverly-crusher-1991-impel-10",
+    "franchise": "Star Trek",
+    "character": "Beverly Crusher",
+    "year": 1991,
+    "setInfo": "Impel Star Trek 25th Anniversary Series 1 #10 ‘The Naked Now’ (USA, 1991, 160 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "beverly-crusher-1991-impel-10.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "Her first card that is not a sticker. She and Captain Picard share it equally. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "q-1987-panini-8",
+    "franchise": "Star Trek",
+    "character": "Q (Star Trek)",
+    "year": 1987,
+    "setInfo": "Panini Star Trek: The Next Generation album sticker #8 (Italy, © 1987, 240 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "q-1987-panini-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Wixiban",
+      "url": "https://www.wixiban.com/trading-cards/panini-tng-stickers.htm"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A sticker from the pages about the first episode. He is dressed as an old sea captain. His first card that is not a sticker came in 1991.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "q-1991-impel-12"
+  },
+  {
+    "id": "q-1991-impel-12",
+    "franchise": "Star Trek",
+    "character": "Q (Star Trek)",
+    "year": 1991,
+    "setInfo": "Impel Star Trek 25th Anniversary Series 1 #12 ‘Encounter at Farpoint’ (USA, 1991, 160 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "q-1991-impel-12.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "His first card that is not a sticker. It shows him as a judge in the first episode. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "guinan-1991-impel-96",
+    "franchise": "Star Trek",
+    "character": "Guinan",
+    "year": 1991,
+    "setInfo": "Impel Star Trek 25th Anniversary Series 1 #96 ‘Ten-Forward’ (USA, 1991, 160 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "guinan-1991-impel-96.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found of her. She and Data share it equally. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "benjamin-sisko-1993-skybox-3",
+    "franchise": "Star Trek",
+    "character": "Benjamin Sisko",
+    "year": 1993,
+    "setInfo": "SkyBox Star Trek: Deep Space Nine Series Premiere #3 ‘Surveying His New Crew’ (USA, 1993, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "benjamin-sisko-1993-skybox-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found of him. He is alone in the picture.",
+    "noteKind": "info"
+  },
+  {
+    "id": "odo-1993-skybox-5",
+    "franchise": "Star Trek",
+    "character": "Odo",
+    "year": 1993,
+    "setInfo": "SkyBox Star Trek: Deep Space Nine Series Premiere #5 ‘Odo Transforms’ (USA, 1993, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "odo-1993-skybox-5.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found of him. He is changing shape, so his head and shoulders are liquid gold.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kira-nerys-1993-skybox-7",
+    "franchise": "Star Trek",
+    "character": "Kira Nerys",
+    "year": 1993,
+    "setInfo": "SkyBox Star Trek: Deep Space Nine Series Premiere #7 ‘Discussing Bajor’s Future’ (USA, 1993, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kira-nerys-1993-skybox-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found of her. She and Commander Sisko share it equally.",
+    "noteKind": "info"
+  },
+  {
+    "id": "quark-1993-skybox-11",
+    "franchise": "Star Trek",
+    "character": "Quark",
+    "year": 1993,
+    "setInfo": "SkyBox Star Trek: Deep Space Nine Series Premiere #11 ‘Business as Usual’ (USA, 1993, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "quark-1993-skybox-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found of him. He shares it with Commander Sisko.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jadzia-dax-1993-skybox-12",
+    "franchise": "Star Trek",
+    "character": "Jadzia Dax",
+    "year": 1993,
+    "setInfo": "SkyBox Star Trek: Deep Space Nine Series Premiere #12 ‘Old Friends Reunited’ (USA, 1993, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jadzia-dax-1993-skybox-12.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found of her. She and Commander Sisko share it equally.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kathryn-janeway-1995-skybox-n1",
+    "franchise": "Star Trek",
+    "character": "Kathryn Janeway",
+    "year": 1995,
+    "setInfo": "SkyBox Star Trek: Voyager Season One prototype promo #N1 (USA, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kathryn-janeway-1995-skybox-n1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promo with the whole crew, given away in Non-Sport Update magazine in 1995. She is at the front, in the middle. So this is a cameo. Her own card came in June 1995.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "kathryn-janeway-1995-skybox-6",
+    "oddball": true,
+    "ordinaryInstead": "kathryn-janeway-1995-skybox-6"
+  },
+  {
+    "id": "kathryn-janeway-1995-skybox-6",
+    "franchise": "Star Trek",
+    "character": "Kathryn Janeway",
+    "year": 1995,
+    "setInfo": "SkyBox Star Trek: Voyager Season One, Series One #6 ‘A Second Chance’ (USA, June 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kathryn-janeway-1995-skybox-6.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "The first card about her. She talks with Tom Paris, who shares it equally.",
+    "noteKind": "info",
+    "released": "1995-06-07"
+  },
+  {
+    "id": "the-doctor-1995-skybox-n1",
+    "franchise": "Star Trek",
+    "character": "The Doctor (Voyager)",
+    "year": 1995,
+    "setInfo": "SkyBox Star Trek: Voyager Season One prototype promo #N1 (USA, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-doctor-1995-skybox-n1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promo with the whole crew, given away in Non-Sport Update magazine in 1995. He is at the back, on the right. So this is a cameo. His own card came in June 1995.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "the-doctor-1995-skybox-22",
+    "oddball": true,
+    "ordinaryInstead": "the-doctor-1995-skybox-22"
+  },
+  {
+    "id": "the-doctor-1995-skybox-22",
+    "franchise": "Star Trek",
+    "character": "The Doctor (Voyager)",
+    "year": 1995,
+    "setInfo": "SkyBox Star Trek: Voyager Season One, Series One #22 ‘Holographic Help’ (USA, June 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-doctor-1995-skybox-22.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "The first card about him, and he has it to himself.",
+    "noteKind": "info",
+    "released": "1995-06-07"
+  },
+  {
+    "id": "tuvok-1995-skybox-n1",
+    "franchise": "Star Trek",
+    "character": "Tuvok",
+    "year": 1995,
+    "setInfo": "SkyBox Star Trek: Voyager Season One prototype promo #N1 (USA, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tuvok-1995-skybox-n1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promo with the whole crew, given away in Non-Sport Update magazine in 1995. He is at the back, in the middle. So this is a cameo. His own card came in June 1995.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "tuvok-1995-skybox-39",
+    "oddball": true,
+    "ordinaryInstead": "tuvok-1995-skybox-39"
+  },
+  {
+    "id": "tuvok-1995-skybox-39",
+    "franchise": "Star Trek",
+    "character": "Tuvok",
+    "year": 1995,
+    "setInfo": "SkyBox Star Trek: Voyager Season One, Series One #39 ‘Logical Counsel’ (USA, June 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tuvok-1995-skybox-39.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "The first card about him. He and Captain Janeway share it equally.",
+    "noteKind": "info",
+    "released": "1995-06-07"
+  },
+  {
+    "id": "seven-of-nine-1998-skybox-promo",
+    "franchise": "Star Trek",
+    "character": "Seven of Nine",
+    "year": 1998,
+    "setInfo": "SkyBox Star Trek: Voyager Profiles promo ‘Voyager Crew’, unnumbered (USA, 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "seven-of-nine-1998-skybox-promo.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Wixiban",
+      "url": "https://www.wixiban.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promo for the set, with the whole crew. She is on the left in silver, one of nine, so this is a cameo. Her own card came out in September 1998.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "seven-of-nine-1998-skybox-55",
+    "oddball": true,
+    "ordinaryInstead": "seven-of-nine-1998-skybox-55"
+  },
+  {
+    "id": "seven-of-nine-1998-skybox-55",
+    "franchise": "Star Trek",
+    "character": "Seven of Nine",
+    "year": 1998,
+    "setInfo": "SkyBox Star Trek: Voyager Profiles #55 ‘Crew Manifest’ (USA, September 1998, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "seven-of-nine-1998-skybox-55.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Wixiban",
+      "url": "https://www.wixiban.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "The first card about her. She is also on #26 with Tom Paris and #52 with Harry Kim, but those cards are about them.",
+    "noteKind": "info"
+  },
+  {
+    "id": "borg-queen-1996-skybox-26",
+    "franchise": "Star Trek",
+    "character": "The Borg Queen",
+    "year": 1996,
+    "setInfo": "SkyBox Star Trek: First Contact #26 ‘Borg Queen’ (USA, November 1996, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "borg-queen-1996-skybox-26.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She first appeared in this film, and this is the first card in its set that shows her. Data lies in front of her. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "released": "1996-11-19"
+  },
+  {
+    "id": "jonathan-archer-2002-rittenhouse-1",
+    "franchise": "Star Trek",
+    "character": "Jonathan Archer",
+    "year": 2002,
+    "setInfo": "Rittenhouse Star Trek: Enterprise Preview Set #1 ‘Enterprise Crew’ (USA, April 2002, 9 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jonathan-archer-2002-rittenhouse-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is in the middle of a line of seven, so this is a cameo. His own card is next in the same set.",
+    "noteKind": "info",
+    "released": "2002-04-24",
+    "cameo": true,
+    "starringInstead": "jonathan-archer-2002-rittenhouse-2"
+  },
+  {
+    "id": "jonathan-archer-2002-rittenhouse-2",
+    "franchise": "Star Trek",
+    "character": "Jonathan Archer",
+    "year": 2002,
+    "setInfo": "Rittenhouse Star Trek: Enterprise Preview Set #2 ‘Captain Jonathan Archer’ (USA, April 2002, 9 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jonathan-archer-2002-rittenhouse-2.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card about him.",
+    "noteKind": "info",
+    "released": "2002-04-24"
+  },
+  {
+    "id": "tpol-2002-rittenhouse-1",
+    "franchise": "Star Trek",
+    "character": "T’Pol",
+    "year": 2002,
+    "setInfo": "Rittenhouse Star Trek: Enterprise Preview Set #1 ‘Enterprise Crew’ (USA, April 2002, 9 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tpol-2002-rittenhouse-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is third from the left in a line of seven, so this is a cameo. Her own card is in the same set.",
+    "noteKind": "info",
+    "released": "2002-04-24",
+    "cameo": true,
+    "starringInstead": "tpol-2002-rittenhouse-3"
+  },
+  {
+    "id": "tpol-2002-rittenhouse-3",
+    "franchise": "Star Trek",
+    "character": "T’Pol",
+    "year": 2002,
+    "setInfo": "Rittenhouse Star Trek: Enterprise Preview Set #3 ‘Sub-Commander T’Pol’ (USA, April 2002, 9 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tpol-2002-rittenhouse-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Memory Alpha",
+      "url": "https://memory-alpha.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card about her.",
+    "noteKind": "info",
+    "released": "2002-04-24"
+  },
+  {
+    "id": "michael-burnham-2019-rittenhouse-1",
+    "franchise": "Star Trek",
+    "character": "Michael Burnham",
+    "year": 2019,
+    "setInfo": "Rittenhouse Star Trek: Discovery Season One #1 ‘The Vulcan Hello’ (USA, 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "michael-burnham-2019-rittenhouse-1.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She and Captain Georgiou share it equally. An earlier preview card, DP1 (July 2018), has her name but only shows a dark hooded shape, so we have not counted it. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "ken-1993-topps-8",
     "franchise": "Street Fighter",
     "character": "Ken Masters",
@@ -52626,6 +53947,468 @@
     "note": "House Targaryen first appeared in A Flight of Dragons, the fourth Westeros-block set, so Drogo is not in the base set. Card Guide dates the set to 2002; the exact month, and whether it slipped into early 2003, is not confirmed."
   },
   {
+    "id": "joffrey-baratheon-2002-fantasy-flight-119",
+    "franchise": "Game of Thrones",
+    "character": "Joffrey Baratheon",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #119 ‘Joffrey Baratheon’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "joffrey-baratheon-2002-fantasy-flight-119.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books.",
+    "noteKind": "info"
+  },
+  {
+    "id": "brienne-of-tarth-2002-fantasy-flight-6",
+    "franchise": "Game of Thrones",
+    "character": "Brienne of Tarth",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #6 ‘Brienne of Tarth’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "brienne-of-tarth-2002-fantasy-flight-6.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books.",
+    "noteKind": "info"
+  },
+  {
+    "id": "theon-greyjoy-2002-fantasy-flight-145",
+    "franchise": "Game of Thrones",
+    "character": "Theon Greyjoy",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #145 ‘Spoils of War’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "theon-greyjoy-2002-fantasy-flight-145.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books. The card quotes Theon, and the man raising his sword over a castle is him. His own named card is #186.",
+    "noteKind": "info"
+  },
+  {
+    "id": "night-king-2016-rittenhouse-24",
+    "franchise": "Game of Thrones",
+    "character": "The Night King",
+    "year": 2016,
+    "setInfo": "Rittenhouse Game of Thrones Season Five #24 ‘Hardhome’ (USA, June 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "night-king-2016-rittenhouse-24.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He was made up for the TV show, so he is not in the older card game. He has a second card, #98, in the same set. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bran-stark-2002-fantasy-flight-22",
+    "franchise": "Game of Thrones",
+    "character": "Bran Stark",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #22 ‘Bran Stark’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bran-stark-2002-fantasy-flight-22.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books.",
+    "noteKind": "info"
+  },
+  {
+    "id": "catelyn-stark-2002-fantasy-flight-23",
+    "franchise": "Game of Thrones",
+    "character": "Catelyn Stark",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #23 ‘Catelyn Stark’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "catelyn-stark-2002-fantasy-flight-23.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books.",
+    "noteKind": "info"
+  },
+  {
+    "id": "melisandre-2002-fantasy-flight-42",
+    "franchise": "Game of Thrones",
+    "character": "Melisandre",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #42 ‘Melisandre’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "melisandre-2002-fantasy-flight-42.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books.",
+    "noteKind": "info"
+  },
+  {
+    "id": "samwell-tarly-2002-fantasy-flight-177",
+    "franchise": "Game of Thrones",
+    "character": "Samwell Tarly",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #177 ‘Samwell Tarly’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "samwell-tarly-2002-fantasy-flight-177.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gregor-clegane-2002-fantasy-flight-120",
+    "franchise": "Game of Thrones",
+    "character": "The Mountain",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #120 ‘Ser Gregor Clegane’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gregor-clegane-2002-fantasy-flight-120.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books. The Mountain is the nickname of Ser Gregor Clegane.",
+    "noteKind": "info"
+  },
+  {
+    "id": "hodor-2002-fantasy-flight-26",
+    "franchise": "Game of Thrones",
+    "character": "Hodor",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #26 ‘Hodor’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hodor-2002-fantasy-flight-26.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books. He is carrying Bran, who has his own card at #22.",
+    "noteKind": "info"
+  },
+  {
+    "id": "petyr-baelish-2002-fantasy-flight-154",
+    "franchise": "Game of Thrones",
+    "character": "Petyr Baelish",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #154 ‘Treachery’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "petyr-baelish-2002-fantasy-flight-154.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books. The card quotes him, and he is holding the knife to Ned Stark’s throat. His own named card is #175 ‘Littlefinger’.",
+    "noteKind": "info"
+  },
+  {
+    "id": "varys-2002-fantasy-flight-188",
+    "franchise": "Game of Thrones",
+    "character": "Varys",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #188 ‘Varys’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "varys-2002-fantasy-flight-188.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bronn-2002-fantasy-flight-86",
+    "franchise": "Game of Thrones",
+    "character": "Bronn",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #86 ‘Bronn’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bronn-2002-fantasy-flight-86.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books.",
+    "noteKind": "info"
+  },
+  {
+    "id": "stannis-baratheon-2002-fantasy-flight-46",
+    "franchise": "Game of Thrones",
+    "character": "Stannis Baratheon",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #46 ‘Stannis Baratheon’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "stannis-baratheon-2002-fantasy-flight-46.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "First card for the character, from the first set of the 2002 card game based on the books.",
+    "noteKind": "info"
+  },
+  {
+    "id": "drogon-2002-fantasy-flight-64",
+    "franchise": "Game of Thrones",
+    "character": "Drogon",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #64 ‘Drogon’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "drogon-2002-fantasy-flight-64.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is one of the three dragons raised by Daenerys.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jorah-mormont-2002-fantasy-flight-69",
+    "franchise": "Game of Thrones",
+    "character": "Jorah Mormont",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #69 ‘Ser Jorah Mormont’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jorah-mormont-2002-fantasy-flight-69.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set followed Westeros Edition in the same year.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ygritte-2005-fantasy-flight-140",
+    "franchise": "Game of Thrones",
+    "character": "Ygritte",
+    "year": 2005,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Winter Edition #140 ‘Ygritte’ (USA, 2005)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ygritte-2005-fantasy-flight-140.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card of her, eight years before the first TV cards that could show her.",
+    "noteKind": "info"
+  },
+  {
+    "id": "oberyn-martell-2004-fantasy-flight-73",
+    "franchise": "Game of Thrones",
+    "character": "Oberyn Martell",
+    "year": 2004,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Crown of Suns #73 ‘The Red Viper’ (USA, 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "oberyn-martell-2004-fantasy-flight-73.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is called by his nickname, the Red Viper. A promo of him, P17, came out in the same year, and which came first is not known.",
+    "noteKind": "info"
+  },
+  {
+    "id": "margaery-tyrell-2004-fantasy-flight-p23",
+    "franchise": "Game of Thrones",
+    "character": "Margaery Tyrell",
+    "year": 2004,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG promo #P23 ‘Margaery Tyrell’ (USA, July 2004)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "margaery-tyrell-2004-fantasy-flight-p23.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promo from tournaments in July 2004, so an oddball. Her first standard card came in 2006.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "margaery-tyrell-2006-fantasy-flight-63"
+  },
+  {
+    "id": "margaery-tyrell-2006-fantasy-flight-63",
+    "franchise": "Game of Thrones",
+    "character": "Margaery Tyrell",
+    "year": 2006,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A House of Thorns #63 ‘Margaery Tyrell’ (USA, 2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "margaery-tyrell-2006-fantasy-flight-63.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Guide",
+      "url": "https://cardguide.fandom.com"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her first standard card.",
+    "noteKind": "info"
+  },
+  {
     "id": "paul-atreides-1984-fleer-dune-s2",
     "franchise": "Dune",
     "character": "Paul Atreides",
@@ -53468,6 +55251,118 @@
       "starring-only"
     ],
     "note": ""
+  },
+  {
+    "id": "daryl-dixon-2011-cryptozoic-44",
+    "franchise": "The Walking Dead",
+    "character": "Daryl Dixon",
+    "year": 2011,
+    "setInfo": "Cryptozoic The Walking Dead Season 1 #44 ‘Plan of Attack’ (USA, December 2011, 81 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "daryl-dixon-2011-cryptozoic-44.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Daryl is on the left with his crossbow. Four people share the picture equally. The earlier cast promo of April 2011 does not show him. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "released": "2011-12-16"
+  },
+  {
+    "id": "michonne-2012-cryptozoic-46",
+    "franchise": "The Walking Dead",
+    "character": "Michonne",
+    "year": 2012,
+    "setInfo": "Cryptozoic The Walking Dead Comic Book Series 1 #46 ‘Michonne’ (USA, July 2012, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "michonne-2012-cryptozoic-46.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found of her. The photo is of the shiny foil version. The ordinary card has the same picture. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "negan-2013-cryptozoic-stf-8",
+    "franchise": "The Walking Dead",
+    "character": "Negan",
+    "year": 2013,
+    "setInfo": "Cryptozoic The Walking Dead Comic Book Series 2, ‘Something to Fear’ insert #STF-8 (USA, June 2013)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "negan-2013-cryptozoic-stf-8.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found of him, an insert from packs. Some base cards in the same set were not seen. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "released": "2013-06-05"
+  },
+  {
+    "id": "maggie-greene-2012-cryptozoic-22",
+    "franchise": "The Walking Dead",
+    "character": "Maggie Greene",
+    "year": 2012,
+    "setInfo": "Cryptozoic The Walking Dead Comic Book Series 1 #22 ‘Maggie’ (USA, July 2012, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first standard card with her name. We have not found a photograph of it. Card #23 ‘Wedding’ also shows her.",
+    "noteKind": "open"
+  },
+  {
+    "id": "carol-peletier-2012-cryptozoic-kia3",
+    "franchise": "The Walking Dead",
+    "character": "Carol Peletier",
+    "year": 2012,
+    "setInfo": "Cryptozoic The Walking Dead Comic Book Series 1 #KIA3 ‘Carol’ (USA, July 2012, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "carol-peletier-2012-cryptozoic-kia3.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we found that is certainly her. It is an insert from packs, and shows Carol from the comic. The 2011 TV set may have her in a group. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
   },
   {
     "id": "chunk-1985-topps-the-1",
@@ -58914,6 +60809,287 @@
     ],
     "note": "Topps' Netflix-licensed Stranger Kids set came out on 4 October 2018, before the main Season 1 set. The December 2017 Loot Crate pack may show Steve in a group scene or on its poster card, which would make that the first card, but this is still open.",
     "noteKind": "open"
+  },
+  {
+    "id": "demogorgon-2018-topps-stranger-7a",
+    "franchise": "Stranger Things",
+    "character": "Demogorgon",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #7a ‘Demo GORDON’ (USA, October 2018)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we could confirm. The card is a cartoon joke on the character. The card number comes from the order of the published list. Loot Crate’s 11-card pack of December 2017 may hold an earlier one. No photo of it has been found yet.",
+    "noteKind": "info",
+    "released": "2018-10-04"
+  },
+  {
+    "id": "mind-flayer-2018-topps-stranger-19a",
+    "franchise": "Stranger Things",
+    "character": "Mind Flayer",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #19a ‘SHAD Ow Monster’ (USA, October 2018)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we could confirm. The card is a cartoon joke on the character. The card number comes from the order of the published list. Loot Crate’s 11-card pack of December 2017 may hold an earlier one. No photo of it has been found yet.",
+    "noteKind": "info",
+    "released": "2018-10-04"
+  },
+  {
+    "id": "billy-hargrove-2018-topps-stranger-16a",
+    "franchise": "Stranger Things",
+    "character": "Billy Hargrove",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #16a ‘Bully BILLY’ (USA, October 2018)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we could confirm. The card is a cartoon joke on the character. The card number comes from the order of the published list. Loot Crate’s 11-card pack of December 2017 may hold an earlier one. No photo of it has been found yet.",
+    "noteKind": "info",
+    "released": "2018-10-04"
+  },
+  {
+    "id": "jonathan-byers-2018-topps-stranger-14a",
+    "franchise": "Stranger Things",
+    "character": "Jonathan Byers",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #14a ‘Joyous JONATHAN’ (USA, October 2018)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we could confirm. The card is a cartoon joke on the character. The card number comes from the order of the published list. Loot Crate’s 11-card pack of December 2017 may hold an earlier one. No photo of it has been found yet.",
+    "noteKind": "info",
+    "released": "2018-10-04"
+  },
+  {
+    "id": "dr-brenner-2018-topps-stranger-12a",
+    "franchise": "Stranger Things",
+    "character": "Dr. Brenner",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #12a ‘Manipulating MARTIN’ (USA, October 2018)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we could confirm. The card is a cartoon joke on the character. The card number comes from the order of the published list. Loot Crate’s 11-card pack of December 2017 may hold an earlier one. No photo of it has been found yet.",
+    "noteKind": "info",
+    "released": "2018-10-04"
+  },
+  {
+    "id": "barb-2018-topps-stranger-13a",
+    "franchise": "Stranger Things",
+    "character": "Barb",
+    "year": 2018,
+    "setInfo": "Topps Stranger Things: Stranger Kids #13a ‘Bye Bye BARB’ (USA, October 2018)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card we could confirm. The card is a cartoon joke on the character. The card number comes from the order of the published list. Loot Crate’s 11-card pack of December 2017 may hold an earlier one. No photo of it has been found yet.",
+    "noteKind": "info",
+    "released": "2018-10-04"
+  },
+  {
+    "id": "erica-sinclair-2019-topps-st-13",
+    "franchise": "Stranger Things",
+    "character": "Erica Sinclair",
+    "year": 2019,
+    "setInfo": "Topps Stranger Things Season 2 #ST-13 ‘Nerd’ (USA, 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "erica-sinclair-2019-topps-st-13.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card of her in the set for the season she joined. She shares it with her mother. Topps’ weekly cards of July 2019 also have her. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "eddie-munson-2022-zerocool-nscc-2",
+    "franchise": "Stranger Things",
+    "character": "Eddie Munson",
+    "year": 2022,
+    "setInfo": "Zerocool Stranger Things National Convention promo #2 ‘Eddie’ (USA, 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "eddie-munson-2022-zerocool-nscc-2.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promo given out at a card show in 2022, so an oddball. His standard card with the same picture came later that year. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "eddie-munson-2022-zerocool-2"
+  },
+  {
+    "id": "eddie-munson-2022-zerocool-2",
+    "franchise": "Stranger Things",
+    "character": "Eddie Munson",
+    "year": 2022,
+    "setInfo": "Zerocool Stranger Things Butcher Billy Artist Series, Character Card #2 ‘Eddie’ (USA, November 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "eddie-munson-2022-zerocool-2.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The same picture as the promo, with the character’s name at the top. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "vecna-2022-zerocool-nscc-9",
+    "franchise": "Stranger Things",
+    "character": "Vecna",
+    "year": 2022,
+    "setInfo": "Zerocool Stranger Things National Convention promo #9 ‘Vecna’ (USA, 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "vecna-2022-zerocool-nscc-9.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promo given out at a card show in 2022, so an oddball. His standard card with the same picture came later that year. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "vecna-2022-zerocool-9"
+  },
+  {
+    "id": "vecna-2022-zerocool-9",
+    "franchise": "Stranger Things",
+    "character": "Vecna",
+    "year": 2022,
+    "setInfo": "Zerocool Stranger Things Butcher Billy Artist Series, Character Card #9 ‘Vecna’ (USA, November 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "vecna-2022-zerocool-9.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The same picture as the promo, with the character’s name at the top. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "robin-buckley-2022-zerocool-nscc-14",
+    "franchise": "Stranger Things",
+    "character": "Robin Buckley",
+    "year": 2022,
+    "setInfo": "Zerocool Stranger Things National Convention promo #14 ‘Robin’ (USA, 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "robin-buckley-2022-zerocool-nscc-14.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promo given out at a card show in 2022, so an oddball. Her standard card with the same picture came later that year. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "robin-buckley-2022-zerocool-14"
+  },
+  {
+    "id": "robin-buckley-2022-zerocool-14",
+    "franchise": "Stranger Things",
+    "character": "Robin Buckley",
+    "year": 2022,
+    "setInfo": "Zerocool Stranger Things Butcher Billy Artist Series, Character Card #14 ‘Robin’ (USA, November 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "robin-buckley-2022-zerocool-14.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The same picture as the promo, with the character’s name at the top. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
   },
   {
     "id": "seong-gi-hun-2022-funko-games",
@@ -94679,6 +96855,31 @@
   "noteKind": "info"
 },
 {
+  "id": "gordon-tracy-1966-somportex-38",
+  "franchise": "Thunderbirds",
+  "character": "Gordon Tracy",
+  "year": 1966,
+  "setInfo": "Somportex Thunderbirds #38 ‘International Rescue Headquarters Lounge’ (UK, 1966, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lady-penelope-1966-somportex-38.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "All five Tracy brothers are in the lounge with Jeff, Brains, Tin-Tin and Lady Penelope. Gordon is one of nine, so this is a cameo. The caption does not name anyone. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "gordon-tracy-1966-somportex-42"
+},
+{
   "id": "gordon-tracy-1966-somportex-42",
   "franchise": "Thunderbirds",
   "character": "Gordon Tracy",
@@ -94696,10 +96897,35 @@
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
+    "starring-only"
+  ],
+  "note": "The first card with him alone and named. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "alan-tracy-1966-somportex-38",
+  "franchise": "Thunderbirds",
+  "character": "Alan Tracy",
+  "year": 1966,
+  "setInfo": "Somportex Thunderbirds #38 ‘International Rescue Headquarters Lounge’ (UK, 1966, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lady-penelope-1966-somportex-38.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
     "rookies"
   ],
-  "note": "The lowest number found that names him. The photo carries a COMC watermark, so a clean one is wanted.",
-  "noteKind": "info"
+  "note": "All five Tracy brothers are in the lounge with Jeff, Brains, Tin-Tin and Lady Penelope. Alan is one of nine, so this is a cameo. The caption does not name anyone. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "alan-tracy-1966-somportex-43"
 },
 {
   "id": "alan-tracy-1966-somportex-43",
@@ -94719,20 +96945,20 @@
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
-    "rookies"
+    "starring-only"
   ],
-  "note": "The lowest number found that names him. The photo carries a COMC watermark, so a clean one is wanted.",
+  "note": "The first card with him alone and named. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
 },
 {
-  "id": "lady-penelope-1966-somportex-51",
+  "id": "lady-penelope-1966-somportex-38",
   "franchise": "Thunderbirds",
   "character": "Lady Penelope",
   "year": 1966,
-  "setInfo": "Somportex Thunderbirds #51 (UK, 1966, 72 cards)",
+  "setInfo": "Somportex Thunderbirds #38 ‘International Rescue Headquarters Lounge’ (UK, 1966, 72 cards)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "lady-penelope-1966-somportex-51.jpg",
+  "image": "lady-penelope-1966-somportex-38.jpg",
   "credit": {
     "what": "Photo from",
     "name": "COMC",
@@ -94744,18 +96970,43 @@
   "categories": [
     "rookies"
   ],
-  "note": "The lowest number found with her. Card #7 shows only her house. The photo carries a COMC watermark, so a clean one is wanted.",
+  "note": "She is the small figure standing on the left in white, one of nine people, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "lady-penelope-1966-somportex-40"
+},
+{
+  "id": "lady-penelope-1966-somportex-40",
+  "franchise": "Thunderbirds",
+  "character": "Lady Penelope",
+  "year": 1966,
+  "setInfo": "Somportex Thunderbirds #40 ‘Interior of FAB 1’ (UK, 1966, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lady-penelope-1966-somportex-40.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about her. She sits in the back of her pink Rolls-Royce with Parker driving. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
 },
 {
-  "id": "parker-1966-somportex-52",
+  "id": "parker-1966-somportex-40",
   "franchise": "Thunderbirds",
   "character": "Parker (Thunderbirds)",
   "year": 1966,
-  "setInfo": "Somportex Thunderbirds #52 (UK, 1966, 72 cards)",
+  "setInfo": "Somportex Thunderbirds #40 ‘Interior of FAB 1’ (UK, 1966, 72 cards)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "parker-1966-somportex-52.jpg",
+  "image": "parker-1966-somportex-40.jpg",
   "credit": {
     "what": "Photo from",
     "name": "COMC",
@@ -94767,7 +97018,7 @@
   "categories": [
     "rookies"
   ],
-  "note": "The lowest number found with him. The photo carries a COMC watermark, so a clean one is wanted.",
+  "note": "The caption names him. He and Lady Penelope share it equally. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
 },
 {
@@ -94857,5 +97108,909 @@
   "note": "The lowest number with him in the first set found that shows him on a printed card. Upper Deck’s earlier Blizzard 30th Anniversary card V-13 is titled ‘Diablo Lord of Terror’, but it pictures the Skeleton King, and card #2 in that set was digital only. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info",
   "released": "2023-11-22"
+},
+{
+  "id": "malcolm-reynolds-2005-inkworks-sp-1",
+  "franchise": "Firefly",
+  "character": "Malcolm Reynolds",
+  "year": 2005,
+  "setInfo": "Inkworks Serenity promo #SP-1 (USA, 2005)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "malcolm-reynolds-2005-inkworks-sp-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A promo with the whole crew. Mal is one face in the group, so this is a cameo. Other Serenity promos came out in 2005, and their order is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "malcolm-reynolds-2005-inkworks-1",
+  "oddball": true,
+  "ordinaryInstead": "malcolm-reynolds-2005-inkworks-1"
+},
+{
+  "id": "malcolm-reynolds-2005-inkworks-1",
+  "franchise": "Firefly",
+  "character": "Malcolm Reynolds",
+  "year": 2005,
+  "setInfo": "Inkworks Serenity #1 (USA, September 2005, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "malcolm-reynolds-2005-inkworks-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only",
+    "ordinary-only"
+  ],
+  "note": "The title card. Mal’s face is large on the right, beside River. Card #2 is his portrait. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "released": "2005-09-21"
+},
+{
+  "id": "adama-1978-topps-1",
+  "franchise": "Battlestar Galactica",
+  "character": "Commander Adama",
+  "year": 1978,
+  "setInfo": "Topps Battlestar Galactica #1 ‘Lorne Greene is Commander Adama’ (USA, 1978, 132 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "adama-1978-topps-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in the first set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "starbuck-1978-topps-2",
+  "franchise": "Battlestar Galactica",
+  "character": "Starbuck (Battlestar Galactica)",
+  "year": 1978,
+  "setInfo": "Topps Battlestar Galactica #2 ‘Dirk Benedict is Lt. Starbuck’ (USA, 1978, 132 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "starbuck-1978-topps-2.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "This is the original Starbuck, not the one from the 2000s show. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "apollo-1978-topps-3",
+  "franchise": "Battlestar Galactica",
+  "character": "Apollo (Battlestar Galactica)",
+  "year": 1978,
+  "setInfo": "Topps Battlestar Galactica #3 ‘Richard Hatch is Captain Apollo’ (USA, 1978, 132 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "apollo-1978-topps-3.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is not on #1 or #2. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "cylon-centurion-1978-topps-6",
+  "franchise": "Battlestar Galactica",
+  "character": "Cylon Centurion",
+  "year": 1978,
+  "setInfo": "Topps Battlestar Galactica #6 ‘Preparing to Blast a Battlestar!’ (USA, 1978, 132 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "cylon-centurion-1978-topps-6.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Dark Cylon helmets are seen from behind, looking out at the Atlantia, so this is a cameo. The Cylons have their own card at #20. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "cylon-centurion-1978-topps-20"
+},
+{
+  "id": "cylon-centurion-1978-topps-20",
+  "franchise": "Battlestar Galactica",
+  "character": "Cylon Centurion",
+  "year": 1978,
+  "setInfo": "Topps Battlestar Galactica #20 ‘The Cylon Centurions’ (USA, 1978, 132 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "cylon-centurion-1978-topps-20.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about them. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "michael-knight-1982-donruss-1",
+  "franchise": "Knight Rider",
+  "character": "Michael Knight",
+  "year": 1982,
+  "setInfo": "Donruss Knight Rider #1 (USA, © 1982, 55 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "michael-knight-1982-donruss-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in the set, and he has it to himself. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "kitt-1982-donruss-1",
+  "franchise": "Knight Rider",
+  "character": "KITT",
+  "year": 1982,
+  "setInfo": "Donruss Knight Rider #1 (USA, © 1982, 55 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kitt-1982-donruss-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A drawing of KITT is in the logo in the corner, so this is a cameo. The first card about him is #4. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "kitt-1982-donruss-4"
+},
+{
+  "id": "kitt-1982-donruss-4",
+  "franchise": "Knight Rider",
+  "character": "KITT",
+  "year": 1982,
+  "setInfo": "Donruss Knight Rider #4 (USA, © 1982, 55 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kitt-1982-donruss-4.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about the car. He is bursting through a building, so the picture is blurred. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "ba-baracus-1983-topps-1",
+  "franchise": "The A-Team",
+  "character": "B.A. Baracus",
+  "year": 1983,
+  "setInfo": "Topps The A-Team #1 ‘Introducing the A-Team’ (USA, 1983, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ba-baracus-1983-topps-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "All five share this card, so it is a cameo. His own card is in the same set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "ba-baracus-1983-topps-2"
+},
+{
+  "id": "ba-baracus-1983-topps-2",
+  "franchise": "The A-Team",
+  "character": "B.A. Baracus",
+  "year": 1983,
+  "setInfo": "Topps The A-Team #2 ‘He’s Bad!’ (USA, 1983, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ba-baracus-1983-topps-2.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about him. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "hannibal-smith-1983-topps-1",
+  "franchise": "The A-Team",
+  "character": "Hannibal Smith",
+  "year": 1983,
+  "setInfo": "Topps The A-Team #1 ‘Introducing the A-Team’ (USA, 1983, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hannibal-smith-1983-topps-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "All five share this card, so it is a cameo. His own card is in the same set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "hannibal-smith-1983-topps-11"
+},
+{
+  "id": "hannibal-smith-1983-topps-11",
+  "franchise": "The A-Team",
+  "character": "Hannibal Smith",
+  "year": 1983,
+  "setInfo": "Topps The A-Team #11 ‘“No Sweat!”’ (USA, 1983, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hannibal-smith-1983-topps-11.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about him. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "face-1983-topps-1",
+  "franchise": "The A-Team",
+  "character": "Face (The A-Team)",
+  "year": 1983,
+  "setInfo": "Topps The A-Team #1 ‘Introducing the A-Team’ (USA, 1983, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "face-1983-topps-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "All five share this card, so it is a cameo. His own card is in the same set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "face-1983-topps-10"
+},
+{
+  "id": "face-1983-topps-10",
+  "franchise": "The A-Team",
+  "character": "Face (The A-Team)",
+  "year": 1983,
+  "setInfo": "Topps The A-Team #10 ‘“Are You Nuts?”’ (USA, 1983, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "face-1983-topps-10.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about him. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "murdock-1983-topps-1",
+  "franchise": "The A-Team",
+  "character": "Murdock",
+  "year": 1983,
+  "setInfo": "Topps The A-Team #1 ‘Introducing the A-Team’ (USA, 1983, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "murdock-1983-topps-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "All five share this card, so it is a cameo. His own card is in the same set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "murdock-1983-topps-17"
+},
+{
+  "id": "murdock-1983-topps-17",
+  "franchise": "The A-Team",
+  "character": "Murdock",
+  "year": 1983,
+  "setInfo": "Topps The A-Team #17 ‘Too Bad for Howling Mad!’ (USA, 1983, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "murdock-1983-topps-17.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card that is certainly about him. The caption uses his nickname. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "sabrina-duncan-1977-topps-1",
+  "franchise": "Charlie’s Angels",
+  "character": "Sabrina Duncan",
+  "year": 1977,
+  "setInfo": "Topps Charlie’s Angels #1 ‘A Job Well Done!’ (USA, 1977)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sabrina-duncan-1977-topps-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is on the left and shares the card equally with Jill Munroe. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "jill-munroe-1977-topps-1",
+  "franchise": "Charlie’s Angels",
+  "character": "Jill Munroe",
+  "year": 1977,
+  "setInfo": "Topps Charlie’s Angels #1 ‘A Job Well Done!’ (USA, 1977)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "jill-munroe-1977-topps-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is on the right and shares the card equally with Sabrina Duncan. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "kelly-garrett-1977-topps-2",
+  "franchise": "Charlie’s Angels",
+  "character": "Kelly Garrett",
+  "year": 1977,
+  "setInfo": "Topps Charlie’s Angels #2 ‘Charlie’s Beautiful Angels’ (USA, 1977)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kelly-garrett-1977-topps-2.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "All three Angels share it equally. She is not on #1. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "herman-munster-1964-leaf-1",
+  "franchise": "The Munsters",
+  "character": "Herman Munster",
+  "year": 1964,
+  "setInfo": "Leaf The Munsters #1 ‘Let Hearse Put You in the Driver’s Seat!’ (USA, 1964, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "herman-munster-1964-leaf-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is small, riding on the back of the family car, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "herman-munster-1964-leaf-5"
+},
+{
+  "id": "herman-munster-1964-leaf-5",
+  "franchise": "The Munsters",
+  "character": "Herman Munster",
+  "year": 1964,
+  "setInfo": "Leaf The Munsters #5 ‘I’m Telling You the One That Got Away Was This Big’ (USA, 1964, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "herman-munster-1964-leaf-5.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about him. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "lily-munster-1964-leaf-1",
+  "franchise": "The Munsters",
+  "character": "Lily Munster",
+  "year": 1964,
+  "setInfo": "Leaf The Munsters #1 ‘Let Hearse Put You in the Driver’s Seat!’ (USA, 1964, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lily-munster-1964-leaf-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is small, riding on the back of the family car, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "lily-munster-1964-leaf-4"
+},
+{
+  "id": "lily-munster-1964-leaf-4",
+  "franchise": "The Munsters",
+  "character": "Lily Munster",
+  "year": 1964,
+  "setInfo": "Leaf The Munsters #4 ‘One Lump or Two?’ (USA, 1964, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lily-munster-1964-leaf-4.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about her. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "grandpa-munster-1964-leaf-1",
+  "franchise": "The Munsters",
+  "character": "Grandpa Munster",
+  "year": 1964,
+  "setInfo": "Leaf The Munsters #1 ‘Let Hearse Put You in the Driver’s Seat!’ (USA, 1964, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "grandpa-munster-1964-leaf-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is small, riding on the back of the family car, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "grandpa-munster-1964-leaf-2"
+},
+{
+  "id": "grandpa-munster-1964-leaf-2",
+  "franchise": "The Munsters",
+  "character": "Grandpa Munster",
+  "year": 1964,
+  "setInfo": "Leaf The Munsters #2 ‘It’ll Never Fit Over the Bat Wings!’ (USA, 1964, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "grandpa-munster-1964-leaf-2.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about him. He shares it with a woman who is knitting. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "eddie-munster-1964-leaf-9",
+  "franchise": "The Munsters",
+  "character": "Eddie Munster",
+  "year": 1964,
+  "setInfo": "Leaf The Munsters #9 ‘Don’t Worry, Eddie…’ (USA, 1964, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "eddie-munster-1964-leaf-9.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The joke is addressed to him. He and Herman share the card. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "xena-1996-topps-hercules-p1",
+  "franchise": "Xena: Warrior Princess",
+  "character": "Xena",
+  "year": 1996,
+  "setInfo": "Topps Hercules: The Legendary Journeys promo #P1 (USA, 1996)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "xena-1996-topps-hercules-p1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A promo, so an oddball. She and Hercules share it equally. Her first standard card came in the set it advertised. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "xena-1996-topps-hercules-6"
+},
+{
+  "id": "xena-1996-topps-hercules-6",
+  "franchise": "Xena: Warrior Princess",
+  "character": "Xena",
+  "year": 1996,
+  "setInfo": "Topps Hercules: The Legendary Journeys #6 ‘Xena’ (USA, 1996, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "xena-1996-topps-hercules-6.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Her first standard card, and she has it to herself. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "gabrielle-1998-topps-3",
+  "franchise": "Xena: Warrior Princess",
+  "character": "Gabrielle",
+  "year": 1998,
+  "setInfo": "Topps Xena: Warrior Princess Series 1 #3 ‘Allies: Gabrielle’ (USA, 1998, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "gabrielle-1998-topps-3.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card we found of her. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "george-taylor-1969-topps-4",
+  "franchise": "Planet of the Apes",
+  "character": "George Taylor",
+  "year": 1969,
+  "setInfo": "Topps Planet of the Apes #4 ‘Spaceman George Taylor!’ (USA, 1969, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "george-taylor-1969-topps-4.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "pota.goatley.com",
+    "url": "https://pota.goatley.com/cards/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card with his name and a clear face. The photo is the British A&BC version, which has a black border. Topps’ date is given as 1968 or 1969.",
+  "noteKind": "info"
+},
+{
+  "id": "dr-zaius-1969-topps-1",
+  "franchise": "Planet of the Apes",
+  "character": "Dr. Zaius",
+  "year": 1969,
+  "setInfo": "Topps Planet of the Apes #1 ‘Crash Landing!’ (back) (USA, 1969, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "dr-zaius-1969-topps-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "pota.goatley.com",
+    "url": "https://pota.goatley.com/cards/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is drawn on the back of every card in the set, so #1 is his first. The card is about a crash, so this is a cameo. The photo is the back of the British A&BC version.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "dr-zaius-1969-topps-23"
+},
+{
+  "id": "dr-zaius-1969-topps-23",
+  "franchise": "Planet of the Apes",
+  "character": "Dr. Zaius",
+  "year": 1969,
+  "setInfo": "Topps Planet of the Apes #23 ‘Words of Anger!’ (USA, 1969, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "dr-zaius-1969-topps-23.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "pota.goatley.com",
+    "url": "https://pota.goatley.com/cards/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about him. He shares it with Zira. The photo is the British A&BC version.",
+  "noteKind": "info"
+},
+{
+  "id": "zira-1969-topps-18",
+  "franchise": "Planet of the Apes",
+  "character": "Zira",
+  "year": 1969,
+  "setInfo": "Topps Planet of the Apes #18 ‘Ape Surgeon!’ (USA, 1969, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "zira-1969-topps-18.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "pota.goatley.com",
+    "url": "https://pota.goatley.com/cards/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is in the middle, and the back names her. The photo is the British A&BC version. Two chimpanzees are drawn on the back of every card, but they are not named.",
+  "noteKind": "info"
+},
+{
+  "id": "cornelius-1969-topps-26",
+  "franchise": "Planet of the Apes",
+  "character": "Cornelius",
+  "year": 1969,
+  "setInfo": "Topps Planet of the Apes #26 ‘Ape Scientist!’ (USA, 1969, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "cornelius-1969-topps-26.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "pota.goatley.com",
+    "url": "https://pota.goatley.com/cards/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card about him. The photo is the British A&BC version. Two chimpanzees are drawn on the back of every card, but they are not named.",
+  "noteKind": "info"
+},
+{
+  "id": "caesar-1999-inkworks-42",
+  "franchise": "Planet of the Apes",
+  "character": "Caesar (Planet of the Apes)",
+  "year": 1999,
+  "setInfo": "Inkworks The Planet of the Apes Archives #42 ‘Zira’s Blessed Event’ (USA, 1999, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "caesar-1999-inkworks-42.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "pota.goatley.com",
+    "url": "https://pota.goatley.com/cards/inkworks/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is the baby in Zira’s arms, still called Milo, so this is a cameo. He takes the name Caesar in the next film.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "caesar-1999-inkworks-46"
+},
+{
+  "id": "caesar-1999-inkworks-46",
+  "franchise": "Planet of the Apes",
+  "character": "Caesar (Planet of the Apes)",
+  "year": 1999,
+  "setInfo": "Inkworks The Planet of the Apes Archives #46 ‘Conquest of the Planet of the Apes’ (USA, 1999, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "caesar-1999-inkworks-46.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "pota.goatley.com",
+    "url": "https://pota.goatley.com/cards/inkworks/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card with him grown up and as the main figure.",
+  "noteKind": "info"
 }
 ]

@@ -1,3 +1,4 @@
+import { cardBundle } from './cardBundle'
 import type { Card, ExampleCert, GradedPrice, Source } from './cardBasics'
 import type { CardContext } from './cardContext'
 
@@ -81,9 +82,14 @@ export function loadDetail(id: string): Promise<CardDetail> {
       >
       detail = all[id]
     } else {
-      const res = await fetch(`${import.meta.env.BASE_URL}card-data/${id}.json`)
+      // Built sites pack the files into bundles (see cardBundle.ts).
+      const name = import.meta.env.PROD ? cardBundle(id) : id
+      const res = await fetch(`${import.meta.env.BASE_URL}card-data/${name}.json`)
       if (!res.ok) throw new Error(`Card detail ${id}: HTTP ${res.status}`)
-      const { card: listCard, context, ...rest } = (await res.json()) as CardDetail & Partial<CardPageExtra>
+      const body = await res.json()
+      const found = (import.meta.env.PROD ? body[id] : body) as (CardDetail & Partial<CardPageExtra>) | undefined
+      if (!found) throw new Error(`Card detail ${id}: not in its bundle`)
+      const { card: listCard, context, ...rest } = found
       detail = rest as CardDetail
       if (listCard && context) pages.set(id, { card: listCard, context })
     }
