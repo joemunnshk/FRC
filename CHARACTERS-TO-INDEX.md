@@ -288,3 +288,18 @@ Not settled:
 - 1966 Donruss #8, #23, #25, #51, #59: villains not identified
 - 1966 Topps Comic Book Foldees: the same eight DC heads are printed on the Topps side of every Foldee seen, so #1 may picture Superman, Batman, Robin, Wonder Woman, Aquaman, the Flash, Hawkman and Martian Manhunter. Joe to decide if a repeated border counts.
 - 1975 Topps Comic Book Heroes puzzle (Fantastic Four #100 cover): several villains, not identified
+
+## Gap sweep, 22 Dec 2026
+
+A name check of about 230 well-known characters against the index. Added without a photo, each still to be checked against a real copy: Zorro (1958 Topps #1), the Lone Ranger (1940 Gum, Inc. #1), Beavis and Butt-Head (1994 Fleer Ultra #0069). Nobody has yet looked at the front of these four, so a cameo or a missing face is possible.
+
+Not added. What each one still needs:
+- **Dick Tracy.** TCDB has nothing before 1934: General Gum Funnies (R56), unnumbered, 'Hot Dog! Look at Dick Tracy and Junior', and Goudey Big Thrill Booklets (R24) #1 'Saved in the Nick of Time'. Joe to rule whether a Big Thrill folding booklet counts, and which came first. A price site lists a Willard's Chocolates set as 1930, which is before the strip began in October 1931, so that date is wrong; the set itself may still be the earliest.
+- **Buck Rogers.** TCDB's earliest is Goudey Big Thrill Booklets #1 'Thwarting Ancient Demons', 1934. Same ruling as above.
+- **Flash Gordon.** 1937 Big Little Series (R23) has at least twenty. Anything from 1934 to 1936 is unchecked.
+- **Samurai Jack and Aku.** 2002 Artbox #1; TCDB calls it 'Samurai Jack', Trader Cracks calls it 'Aku's Destruction'. A 2002 Topps Cartoon Network card (#24 'Hornet Swarm') may be earlier.
+- **Judge Dredd.** Edge Entertainment 1995 has several sets, including promo #1. British cards from the 1980s are unchecked.
+- **Tintin.** 'Voir et Savoir' chromos from about 1953 (Automobile, series 1, no. 1). Size and first series unsettled.
+- **Hellboy, Johnny Bravo.** Searched once, nothing dated or numbered found.
+
+Also not in the index, not yet searched: Asterix, Obelix, Lucky Luke, Moomin, Miffy, Felix the Cat, Robin Hood, Bambi, Dumbo, George Jetson, Edward Elric, Light Yagami, Spike Spiegel, Vash, Saitama, Inuyasha, Conan Edogawa, Lupin, Gromit, Shaun the Sheep, Postman Pat, Hiccup, Toothless, Coraline, Edward Scissorhands, Elvira, Invincible, Scott Pilgrim, Tank Girl, Bender, Bojack, Daria, Finn.

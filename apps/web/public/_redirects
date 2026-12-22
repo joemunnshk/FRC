@@ -6,6 +6,8 @@
 # Universe Firsts was renamed Franchise Firsts, address included.
 /universe             /franchise/             301
 /universe/            /franchise/             301
+/cards/sailor-moon-1992-carddass  /cards/usagi-tsukino-1992-nakayoshi-trump-ah/  301
+/cards/sailor-moon-1992-carddass/  /cards/usagi-tsukino-1992-nakayoshi-trump-ah/  301
 /cards/batman-beyond-2013-cryptozoic-batman-the-legend-46  /cards/batman-beyond-2000-imagics-batman-of-the-future-1/  301
 /cards/batman-beyond-2013-cryptozoic-batman-the-legend-46/  /cards/batman-beyond-2000-imagics-batman-of-the-future-1/  301
 /cards/black-canary-1989-mayfair-dc-heroes  /cards/black-canary-1977-russell-wonder-woman-5/  301
@@ -208,6 +210,10 @@
 /cards/wiccan-2011-upper-deck-beginnings-1-160/  /cards/wiccan-2008-upper-deck-vs-system-mun-030/  301
 /cards/sabretooth-1987-history-of-the-x-men-54  /cards/sabretooth-1987-history-of-the-x-men-51/  301
 /cards/sabretooth-1987-history-of-the-x-men-54/  /cards/sabretooth-1987-history-of-the-x-men-51/  301
+/cards/jiminy-cricket-1940-pinocchio-circus-bread  /cards/jiminy-cricket-1939-whitman-pinocchio-j/  301
+/cards/jiminy-cricket-1940-pinocchio-circus-bread/  /cards/jiminy-cricket-1939-whitman-pinocchio-j/  301
+/cards/iris-west-2016-cryptozoic-flash-season-1-18  /cards/iris-west-2016-cryptozoic-flash-season-1-9/  301
+/cards/iris-west-2016-cryptozoic-flash-season-1-18/  /cards/iris-west-2016-cryptozoic-flash-season-1-9/  301
 # Dynamic rules (placeholders or *) must stay last. Cloudflare Pages counts
 # every rule below the first dynamic one against its 100 dynamic redirects
 # and silently drops the rest; 49 card redirects were lost that way.

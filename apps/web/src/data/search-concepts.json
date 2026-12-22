@@ -57,7 +57,9 @@
     "H.E.R.B.I.E.",
     "Data",
     "The Tin Man",
-    "The Engineer"
+    "The Engineer",
+    "M3GAN",
+    "Doraemon"
   ],
   "droid": [
     "R2-D2",
@@ -72,7 +74,8 @@
     "C-3PO",
     "The Terminator",
     "T-1000",
-    "Data"
+    "Data",
+    "M3GAN"
   ],
   "wizard": [
     "Gandalf",
@@ -437,7 +440,18 @@
     "Khan Noonien Singh",
     "The Wicked Witch of the West",
     "Stay Puft Marshmallow Man",
-    "The Engineer"
+    "The Engineer",
+    "Leatherface",
+    "Ghostface",
+    "Pennywise",
+    "Pinhead",
+    "Art the Clown",
+    "Billy the Puppet",
+    "Count Orlok",
+    "M3GAN",
+    "Frieza",
+    "Cell",
+    "Majin Buu"
   ],
   "princess": [
     "Princess Leia",
@@ -475,7 +489,16 @@
     "Stay Puft Marshmallow Man",
     "Doomsday",
     "Gollum",
-    "Starro"
+    "Starro",
+    "The Wolf Man",
+    "The Mummy",
+    "The Creature",
+    "The Invisible Man",
+    "The Phantom",
+    "The Bride",
+    "Count Orlok",
+    "The Predator",
+    "Pennywise"
   ],
   "horror": [
     "Freddy Krueger",
@@ -487,7 +510,25 @@
     "Xenomorph",
     "BOB",
     "Stripe",
-    "Man-Thing"
+    "Man-Thing",
+    "The Wolf Man",
+    "The Mummy",
+    "The Creature",
+    "The Invisible Man",
+    "The Phantom",
+    "The Bride",
+    "Leatherface",
+    "Ghostface",
+    "Pennywise",
+    "Pinhead",
+    "Art the Clown",
+    "Billy the Puppet",
+    "Count Orlok",
+    "The Predator",
+    "Beetlejuice",
+    "Regan MacNeil",
+    "Annabelle",
+    "M3GAN"
   ],
   "vampire": [
     "Dracula",
@@ -496,7 +537,8 @@
     "Spike",
     "The Count",
     "Blade",
-    "Morbius"
+    "Morbius",
+    "Count Orlok"
   ],
   "dog": [
     "Pluto",
@@ -518,7 +560,9 @@
     "Big the Cat",
     "Jibanyan",
     "Puss in Boots",
-    "The Cat in the Hat"
+    "The Cat in the Hat",
+    "Doraemon",
+    "Hachiware"
   ],
   "mouse": [
     "Mickey Mouse",
@@ -543,7 +587,8 @@
   ],
   "rabbit": [
     "Bugs Bunny",
-    "Cream the Rabbit"
+    "Cream the Rabbit",
+    "Usagi"
   ],
   "bunny": [
     "Bugs Bunny",
@@ -572,7 +617,9 @@
     "Sub-Zero",
     "Gray Fox",
     "Sensei",
-    "Stealth Elf"
+    "Stealth Elf",
+    "Itachi Uchiha",
+    "Gaara"
   ],
   "turtle": [
     "Leonardo",
@@ -593,7 +640,9 @@
     "Shanks",
     "Buggy",
     "Jack Sparrow",
-    "Rockhopper"
+    "Rockhopper",
+    "Nico Robin",
+    "Portgas D. Ace"
   ],
   "detective": [
     "Sherlock Holmes",
@@ -641,7 +690,8 @@
     "Brainiac",
     "Lobo",
     "Starro",
-    "General Zod"
+    "General Zod",
+    "The Predator"
   ],
   "dragon": [
     "Blue-Eyes White Dragon",
@@ -667,12 +717,16 @@
     "Vlad Plasmius",
     "Skulker",
     "Ghostfreak",
-    "Stay Puft Marshmallow Man"
+    "Stay Puft Marshmallow Man",
+    "Beetlejuice",
+    "No-Face"
   ],
   "clown": [
     "Krusty the Clown",
     "The Joker",
-    "Buggy"
+    "Buggy",
+    "Pennywise",
+    "Art the Clown"
   ],
   "mob": [
     "Tony Soprano",
@@ -1267,7 +1321,8 @@
     "Son Goku",
     "Son Gohan",
     "Vegeta",
-    "Nappa"
+    "Nappa",
+    "Trunks"
   ],
   "team 7": [
     "Naruto Uzumaki",
@@ -2751,7 +2806,8 @@
     "Sentinel"
   ],
   "duelist": [
-    "Yugi Muto"
+    "Yugi Muto",
+    "Seto Kaiba"
   ],
   "penguin": [
     "Rockhopper",
@@ -3126,7 +3182,8 @@
     "Chilli"
   ],
   "puppet": [
-    "Pinocchio"
+    "Pinocchio",
+    "Billy the Puppet"
   ],
   "teen titans go": [
     "Robin",
@@ -3255,5 +3312,85 @@
   ],
   "cowboys": [
     "Jonah Hex"
+  ],
+  "universal monsters": [
+    "The Wolf Man",
+    "The Mummy",
+    "The Creature",
+    "The Invisible Man",
+    "The Phantom",
+    "The Bride",
+    "Dracula",
+    "Frankenstein's Monster"
+  ],
+  "classic monsters": [
+    "The Wolf Man",
+    "The Mummy",
+    "The Creature",
+    "The Invisible Man",
+    "The Phantom",
+    "The Bride",
+    "Dracula",
+    "Frankenstein's Monster",
+    "Count Orlok"
+  ],
+  "slasher": [
+    "Leatherface",
+    "Ghostface",
+    "Art the Clown",
+    "Freddy Krueger",
+    "Jason Voorhees",
+    "Michael Myers",
+    "Chucky"
+  ],
+  "werewolf": [
+    "The Wolf Man"
+  ],
+  "killer doll": [
+    "Annabelle",
+    "M3GAN",
+    "Chucky"
+  ],
+  "doll": [
+    "Annabelle",
+    "M3GAN",
+    "Billy the Puppet"
+  ],
+  "sailor guardians": [
+    "Usagi Tsukino",
+    "Sailor Mercury",
+    "Sailor Mars",
+    "Sailor Jupiter",
+    "Sailor Venus",
+    "Tuxedo Mask"
+  ],
+  "magical girl": [
+    "Usagi Tsukino",
+    "Sailor Mercury",
+    "Sailor Mars",
+    "Sailor Jupiter",
+    "Sailor Venus"
+  ],
+  "mecha pilot": [
+    "Shinji Ikari",
+    "Asuka Langley Soryu",
+    "Rei Ayanami"
+  ],
+  "eva pilot": [
+    "Shinji Ikari",
+    "Asuka Langley Soryu",
+    "Rei Ayanami"
+  ],
+  "virtual singer": [
+    "Hatsune Miku"
+  ],
+  "designer toy": [
+    "Labubu"
+  ],
+  "kawaii": [
+    "Chiikawa",
+    "Hachiware",
+    "Usagi",
+    "Labubu"
   ]
 }
