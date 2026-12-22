@@ -27,3 +27,13 @@ Post-cereal-postcards.jpg
 apps/web/public/card-data/
 apps/web/src/data/detail-stats.json
 mockups/
+
+# The app build of the website (apps/mobile)
+apps/web/dist-app/
+
+# Signing keys for the phone apps
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision

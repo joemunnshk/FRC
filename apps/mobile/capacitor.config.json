@@ -1,0 +1,10 @@
+{
+  "appId": "com.fictionalrookiecards.app",
+  "appName": "Rookie Cards",
+  "webDir": "../web/dist-app",
+  "backgroundColor": "#101010",
+  "ios": { "contentInset": "never" },
+  "plugins": {
+    "SystemBars": { "style": "DARK", "insetsHandling": "css", "initialViewportFitValueHint": "cover" }
+  }
+}

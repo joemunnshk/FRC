@@ -1,4 +1,5 @@
 import { createFileRoute, Link, notFound } from '@tanstack/react-router'
+import { MEDIA_BASE } from '../lib/platform'
 import { franchiseTitle, usePageTitle } from '../lib/pageTitle'
 import type { Card } from '../lib/cards'
 import { headSrc } from '../lib/cards'
@@ -16,7 +17,7 @@ export const Route = createFileRoute('/franchise/$slug')({
 })
 
 const thumbSrc = (image: string) =>
-  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
+  `${MEDIA_BASE}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
 /**
  * One franchise's first cards, oldest first: every Marvel character's first

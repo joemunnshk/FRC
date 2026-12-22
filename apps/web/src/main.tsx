@@ -5,6 +5,8 @@ import './index.css'
 import './eggs.css'
 import { routeTree } from './routeTree.gen'
 
+if (import.meta.env.MODE === 'app') void import('./appStart')
+
 const router = createRouter({
   /* Every page is served at a trailing-slash address (that is where the
      prerendered files live and what the canonicals say), so links are built

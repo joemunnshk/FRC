@@ -1,4 +1,5 @@
 import { Link } from '@tanstack/react-router'
+import { MEDIA_BASE } from '../lib/platform'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { cards } from '../lib/cards'
 import { headlinePrice } from '../lib/cardBasics'
@@ -126,7 +127,7 @@ export function Hero({ onRandom, heading, searching = false }: { onRandom?: () =
   }, [chosen, paused, slides.length, show])
 
   const card = slides[at].card
-  const base = import.meta.env.BASE_URL
+  const base = MEDIA_BASE
 
   return (
     <section

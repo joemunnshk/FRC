@@ -4,6 +4,7 @@ import {
   useRouterState,
   useSearch,
 } from '@tanstack/react-router'
+import { IS_APP, MEDIA_BASE } from '../lib/platform'
 import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import RULES from '../data/method-rules.json'
 import SIDEWAYS from '../data/sideways.json'
@@ -60,7 +61,7 @@ import { retryImage } from '../lib/retryImage'
 import type { FullCard } from '../lib/cardDetails'
 /** A tile's thumbnail. */
 const thumbSrc = (image: string) =>
-  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
+  `${MEDIA_BASE}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
 /**
  * The first rows of another list's pictures, fetched before they are needed.
@@ -84,6 +85,8 @@ for (const c of cards) {
 const WARM_TILES = 18
 const warmed = new Map<string, Promise<void>>()
 function warmList(path: string): Promise<void> {
+  // The apps have no prerendered pages to read picture names from.
+  if (IS_APP) return Promise.resolve()
   let job = warmed.get(path)
   if (job) return job
   job = fetch(path)

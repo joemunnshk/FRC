@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
+import { publicHref } from '../lib/platform'
 import { useEffect, useMemo, useState } from 'react'
 import { cards } from '../lib/cards'
 import {
@@ -70,7 +71,7 @@ function ContributePage() {
       '_subject',
       `FRC ${kind}${prefilled ? `: ${prefilled.character} (${prefilled.year})` : ''}`,
     )
-    body.set('page', typeof window === 'undefined' ? '' : window.location.href)
+    body.set('page', typeof window === 'undefined' ? '' : publicHref())
     try {
       const res = await fetch(SUBMIT_ENDPOINT, {
         method: 'POST',
@@ -310,7 +311,7 @@ function TallyForm({
     document.body.appendChild(script)
   }, [])
 
-  const page = typeof window === 'undefined' ? '' : window.location.href
+  const page = typeof window === 'undefined' ? '' : publicHref()
 
   return (
     <div className="tally-wrap">

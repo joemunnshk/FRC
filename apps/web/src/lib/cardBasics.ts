@@ -1,4 +1,5 @@
 import { getUniverse } from './universes'
+import { MEDIA_BASE } from './platform'
 
 /*
  * The card types and the helpers that need no card data.
@@ -607,7 +608,7 @@ export interface DexEntry {
 }
 /** The official artwork for a Pokémon, or null for anything else. */
 export function dexArt(card: Card): string | null {
-  return card.dex ? `${import.meta.env.BASE_URL}cards/pokemon/${card.dex.no}.webp` : null
+  return card.dex ? `${MEDIA_BASE}cards/pokemon/${card.dex.no}.webp` : null
 }
 
 /** The lists, in the order their pills appear. */

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { IS_APP, publicOrigin } from '../lib/platform'
 
 /**
  * Shares a page: the phone's own share sheet where there is a finger to use
@@ -24,7 +25,17 @@ export function ShareButton({
   }, [path, text])
 
   async function share() {
-    const url = `${window.location.origin}${path}`
+    const url = `${publicOrigin()}${path}`
+    if (IS_APP) {
+      try {
+        // Android's web view has no navigator.share, so both apps use the plugin.
+        const { Share } = await import('@capacitor/share')
+        await Share.share({ text, url })
+      } catch {
+        /* Closing the share sheet rejects here too. */
+      }
+      return
+    }
     if (typeof navigator.share === 'function' && window.matchMedia('(pointer: coarse)').matches) {
       try {
         await navigator.share({ text, url })

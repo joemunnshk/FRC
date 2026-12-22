@@ -21,10 +21,10 @@ import base from './vite.config'
  * The proper fix is the router's own SSR integration rather than a hand-made
  * renderToString, which would also let the client skip the second render.
  */
-export default mergeConfig(
-  base,
-  defineConfig({
+export default defineConfig((env) => mergeConfig(
+  base(env),
+  {
     ssr: { target: 'node', noExternal: true },
     build: { ssr: 'src/entry-server.tsx', outDir: 'dist-ssr', emptyOutDir: true },
-  }),
-)
+  },
+))

@@ -1,3 +1,5 @@
+import { IS_APP } from './platform'
+
 /**
  * The site-wide fix for pages that flash on arrival (Joe, 13 Dec).
  *
@@ -50,6 +52,7 @@ export function warmPage(path: string): Promise<void> {
 
 /** Wait for the next page's pictures, but never longer than the cap. */
 export function warmBeforeLeaving(path: string): Promise<void> {
-  if (typeof window === 'undefined') return Promise.resolve()
+  // The apps have no prerendered pages to read picture names from.
+  if (IS_APP || typeof window === 'undefined') return Promise.resolve()
   return Promise.race([warmPage(path), new Promise<void>((r) => setTimeout(r, CAP_MS))])
 }

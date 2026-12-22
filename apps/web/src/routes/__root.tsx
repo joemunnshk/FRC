@@ -108,7 +108,12 @@ function PhoneChromeInset() {
     window.visualViewport?.addEventListener('resize', schedule)
     window.visualViewport?.addEventListener('scroll', schedule)
     window.addEventListener('resize', schedule)
+    /* A long title in its stand-in font can be wider than the screen, which
+       stretches the layout viewport and reads as something covering the page.
+       It shrinks back once the real font arrives, and no resize event says so. */
+    document.fonts?.addEventListener('loadingdone', schedule)
     return () => {
+      document.fonts?.removeEventListener('loadingdone', schedule)
       if (frame) window.cancelAnimationFrame(frame)
       phone.removeEventListener('change', schedule)
       window.visualViewport?.removeEventListener('resize', schedule)

@@ -1,0 +1,69 @@
+# Compiles the iPhone and Android apps. Signs and uploads nothing to a store,
+# and needs no secrets. The Android job leaves a test app to install by hand.
+name: Phone apps
+on:
+  push:
+    branches: [mobile-app]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mobile-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci
+      - run: npm run sync --workspace=apps/mobile
+      - run: ./gradlew assembleDebug --no-daemon
+        working-directory: apps/mobile/android
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rookie-cards-android-test
+          path: apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk
+
+  iphone:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run sync --workspace=apps/mobile
+      - name: Build for the simulator
+        working-directory: apps/mobile/ios/App
+        run: >
+          xcodebuild -project App.xcodeproj -scheme App -configuration Debug
+          -destination 'generic/platform=iOS Simulator' -derivedDataPath build
+          CODE_SIGNING_ALLOWED=NO build
+      - name: Run it and take a picture
+        working-directory: apps/mobile/ios/App
+        run: |
+          PHONE=$(xcrun simctl create shot 'iPhone 17 Pro')
+          xcrun simctl boot "$PHONE"
+          xcrun simctl bootstatus "$PHONE" -b >/dev/null
+          xcrun simctl install "$PHONE" build/Build/Products/Debug-iphonesimulator/App.app
+          xcrun simctl launch "$PHONE" com.fictionalrookiecards.app
+          sleep 25
+          xcrun simctl io "$PHONE" screenshot "$RUNNER_TEMP/iphone.png"
+          RUNNING=$(xcrun simctl spawn "$PHONE" launchctl list)
+          grep -q com.fictionalrookiecards.app <<<"$RUNNING"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iphone-picture
+          path: ${{ runner.temp }}/iphone.png

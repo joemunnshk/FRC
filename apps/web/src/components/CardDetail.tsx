@@ -1,4 +1,5 @@
 import { Link, useNavigate } from '@tanstack/react-router'
+import { MEDIA_BASE } from '../lib/platform'
 import { mercariQuery } from '../lib/mercari'
 import { useEffect, useMemo, useState } from 'react'
 import {
@@ -558,7 +559,7 @@ function CardPhotos({ card }: { card: Card }) {
         /* Every card file is 800x1120. A supporting photograph keeps the
            shape it was shot at and is letterboxed into the same frame by
            object-fit, so the box never changes size between pictures. */
-        src={`${import.meta.env.BASE_URL}cards/${photo.file}`}
+        src={`${MEDIA_BASE}cards/${photo.file}`}
         onError={retryImage}
         alt={show === 0 ? `${card.character}’s first card: ${card.setInfo}` : `${card.character}: ${photo.caption}`}
         width={800}
@@ -650,7 +651,7 @@ function CardPhotos({ card }: { card: Card }) {
 }
 
 const thumbSrc = (image: string) =>
-  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
+  `${MEDIA_BASE}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
 function RelatedRow({
   title,

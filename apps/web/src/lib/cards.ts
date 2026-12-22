@@ -1,4 +1,5 @@
 import fameData from '../data/fame.json'
+import { MEDIA_BASE } from './platform'
 import raw from '../data/cards.json'
 import HEAD_IDS from '../data/heads.json'
 import POKEDEX from '../data/pokedex.json'
@@ -828,7 +829,7 @@ export function headSrc(card: Card): string | null {
   if (card.dex) return dexArt(card)
   // A sticker and the card that stands in for it are the same character.
   const id = HEADS.has(card.id) ? card.id : cardPairs(card).find((p) => HEADS.has(p.card.id))?.card.id
-  return id && HEADS.has(id) ? `${import.meta.env.BASE_URL}cards/heads/${id}.webp` : null
+  return id && HEADS.has(id) ? `${MEDIA_BASE}cards/heads/${id}.webp` : null
 }
 
 

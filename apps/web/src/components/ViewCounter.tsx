@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { IS_APP } from '../lib/platform'
 
 /**
  * The site's page-view total, in the footer, for fun. Each page opened adds
@@ -10,6 +11,8 @@ let lastCounted = ''
 export function ViewCounter({ path }: { path: string }) {
   const [views, setViews] = useState<number | null>(null)
   useEffect(() => {
+    // The counter is for website pages, and its server refuses other origins.
+    if (IS_APP) return
     // "/pokemon" and "/pokemon/" are one page, and one opening counts once.
     const page = path.replace(/\/+$/, '') || '/'
     if (page === lastCounted) return

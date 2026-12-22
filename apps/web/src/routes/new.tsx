@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { MEDIA_BASE } from '../lib/platform'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { cards, hasPicture, headSrc, type Card } from '../lib/cards'
 import added from '../data/added.json'
@@ -24,7 +25,7 @@ const DATES = added as Record<string, string>
 const STEP = 120
 
 const thumbSrc = (image: string) =>
-  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
+  `${MEDIA_BASE}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
 const fmt = (day: string) =>
   new Date(`${day}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
