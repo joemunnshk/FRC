@@ -11912,3 +11912,428 @@ html, body { overscroll-behavior-y: none; }
   font-size: 0.85rem;
   color: var(--ink-soft);
 }
+
+/* ---------------------------------------------------------------------------
+   History as one timeline (Joe, 22 Dec 2026): the oldest cards, then the
+   first cards of famous characters, on a blue-to-red line with a large year
+   that follows the scroll.
+   --------------------------------------------------------------------------- */
+.timeline {
+  --tl-ramp: #0D57FB, #0B82F9, #49BBF4, #F3F5E8, #FDF5D6, #F3C309, #F7B70D, #EC7808, #D4090B;
+  overflow-x: clip;
+}
+
+.timeline h1,
+.timeline h2,
+.tl-year,
+.tl-date,
+.tl-bars b {
+  font-family: var(--display);
+  font-weight: 400;
+  margin: 0;
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.tl-top {
+  position: relative;
+  display: grid;
+  align-content: center;
+  min-height: calc(92svh - var(--header-h, 80px));
+  padding: 24px clamp(18px, 5vw, 72px);
+  overflow: hidden;
+}
+
+.tl-top h1 {
+  position: relative;
+  z-index: 2;
+  max-width: 9ch;
+  font-size: clamp(52px, 9.5vw, 132px);
+}
+
+.tl-top p {
+  position: relative;
+  z-index: 2;
+  max-width: 36ch;
+  margin: 22px 0 0;
+  font-size: 19px;
+  line-height: 1.5;
+  color: #d5d5dc;
+}
+
+.tl-fan {
+  position: absolute;
+  top: 50%;
+  right: clamp(-40px, 2vw, 60px);
+  width: min(52vw, 640px);
+  height: 560px;
+  transform: translateY(-50%);
+}
+
+.tl-fan img {
+  position: absolute;
+  left: 32%;
+  top: 12%;
+  width: 36%;
+  aspect-ratio: 5 / 7;
+  object-fit: contain;
+  border-radius: 8px;
+  background: var(--bg-surface);
+  box-shadow: 0 18px 60px #000;
+  transform-origin: 50% 130%;
+}
+
+.tl-line {
+  position: relative;
+  padding: 8vh 0 10vh;
+}
+
+.tl-line::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  margin-left: -2px;
+  background: linear-gradient(#55534c, #8c8a80 18%, var(--tl-ramp));
+}
+
+.tl-year {
+  position: sticky;
+  top: calc(50vh - 0.5em);
+  z-index: 0;
+  height: 0;
+  font-size: min(40vw, 440px);
+  text-align: center;
+  color: #1a1a20;
+  pointer-events: none;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.tl-stop {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(36px, 8vw, 120px);
+  align-items: center;
+  max-width: 1120px;
+  margin: 0 auto 16vh;
+  padding: 0 24px;
+}
+
+.tl-stop::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18px;
+  height: 18px;
+  margin: -9px;
+  border-radius: 50%;
+  background: var(--bg-page);
+  border: 4px solid var(--k);
+}
+
+.tl-pic {
+  display: flex;
+  justify-content: flex-end;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.6s;
+}
+
+.tl-group:nth-child(odd) .tl-pic {
+  order: 2;
+  justify-content: flex-start;
+}
+
+.tl-group:nth-child(odd) .tl-text {
+  text-align: right;
+}
+
+.timeline.is-live .tl-stop:not(.is-in) .tl-pic {
+  opacity: 0;
+  transform: translateY(60px) rotate(var(--r));
+}
+
+/* A card sits in the site's own photo frame; its picture is padded to that
+   colour. Old cards are shown as photographed. */
+.tl-frame {
+  display: block;
+  width: min(100%, calc(62vh * var(--q, 0.714)));
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tl-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tl-frame.is-card {
+  background: var(--bg-surface);
+}
+
+/* Turned back to lie as it was printed. */
+.tl-frame.is-turned {
+  position: relative;
+  width: min(100%, calc(62vh * 1.4));
+  aspect-ratio: 7 / 5;
+}
+
+.tl-frame.is-turned img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 71.43%;
+  transform: translate(-50%, -50%) rotate(var(--turn));
+}
+
+.tl-none {
+  display: grid;
+  place-items: center;
+  width: min(100%, 300px);
+  aspect-ratio: 5 / 7;
+  border-radius: 8px;
+  background: var(--bg-surface);
+  color: var(--ink-faint);
+  font-size: 0.9rem;
+}
+
+.tl-date {
+  font-size: 34px;
+  color: var(--k);
+}
+
+.tl-text h2 {
+  margin: 4px 0 12px;
+  font-size: clamp(34px, 4.6vw, 58px);
+}
+
+.tl-text h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tl-text h2 a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.12em;
+}
+
+.tl-hook {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.4;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+
+.tl-old .tl-hook {
+  font-size: 17px;
+  line-height: 1.55;
+  color: #d5d5dc;
+}
+
+.tl-small {
+  margin: 14px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #a9a9b3;
+}
+
+.tl-small a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+.tl-turn {
+  position: relative;
+  z-index: 1;
+  max-width: 34rem;
+  margin: 0 auto 16vh;
+  padding: 2.25rem 1.75rem;
+  border-radius: 12px;
+  background: var(--bg-page);
+  text-align: center;
+}
+
+.tl-turn h2 {
+  font-size: clamp(36px, 5vw, 60px);
+}
+
+.tl-turn p {
+  margin: 16px 0 0;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #d5d5dc;
+}
+
+.tl-end {
+  padding: clamp(48px, 9vw, 110px) clamp(18px, 5vw, 72px);
+  background: #f3f5e8;
+  color: #0b0b0d;
+}
+
+.tl-end h2 {
+  max-width: 16ch;
+  font-size: clamp(38px, 6vw, 76px);
+}
+
+.tl-end p {
+  max-width: 56ch;
+  margin: 18px 0 0;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.tl-bars {
+  display: grid;
+  gap: 7px;
+  margin: 36px 0 28px;
+}
+
+.tl-bars > div {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+.tl-bars span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tl-bars i {
+  display: block;
+  height: 30px;
+  min-width: 3px;
+  background: var(--k);
+}
+
+.tl-bars b {
+  font-size: 24px;
+}
+
+.tl-cta {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 8px;
+  background: #0b0b0d;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tl-cta:hover {
+  background: #26262c;
+}
+
+.timeline a:focus-visible {
+  outline: 3px solid #49BBF4;
+  outline-offset: 6px;
+  border-radius: 6px;
+}
+
+@media (max-width: 760px) {
+  .tl-top {
+    align-content: end;
+    padding-bottom: 44px;
+  }
+
+  .tl-fan {
+    top: 4vh;
+    left: 3vw;
+    right: auto;
+    width: 94vw;
+    height: 46vh;
+    transform: none;
+  }
+
+  .tl-fan img {
+    top: 8%;
+    width: 30%;
+  }
+}
+
+@media (max-width: 700px) {
+  .tl-line::before,
+  .tl-stop::before {
+    left: 22px;
+  }
+
+  .tl-stop {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin-bottom: 12vh;
+    padding: 0 20px 0 48px;
+  }
+
+  .tl-stop::before {
+    top: 22px;
+  }
+
+  .tl-pic,
+  .tl-group:nth-child(odd) .tl-pic {
+    order: 0;
+    justify-content: flex-start;
+  }
+
+  .tl-group:nth-child(odd) .tl-text {
+    text-align: left;
+  }
+
+  .tl-frame {
+    width: min(100%, calc(54vh * var(--q, 0.714)));
+  }
+
+  .tl-frame.is-turned {
+    width: min(100%, calc(54vh * 1.4));
+  }
+
+  .tl-turn {
+    margin-left: 48px;
+    margin-right: 20px;
+    padding-inline: 0;
+    text-align: left;
+  }
+
+  .tl-year {
+    font-size: 46vw;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-pic {
+    transition: none;
+  }
+
+  .timeline.is-live .tl-stop:not(.is-in) .tl-pic {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* The site's page headings are condensed capitals; the timeline keeps the
+   wordmark's serif, and the big year stays inside the line. */
+.timeline .tl-top h1,
+.timeline .tl-end h2,
+.timeline .tl-text h2,
+.timeline .tl-turn h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.timeline .tl-end h2 {
+  color: inherit;
+}
+
+.tl-line {
+  overflow: clip;
+}

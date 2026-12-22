@@ -141,6 +141,10 @@ belongs to another chat, tell Joe which one.
   "Franchise first" now reads "First Disney card" (TileTags). On phones it
   drops the word "card" when there are two or more labels.
 - The definition under the tagline uses the tagline's own font (Joe).
+- /history/ is one scrolling timeline (Joe, 22 Dec): the old cards from
+  history.json, then about 56 famous first cards. Data is
+  src/data/timeline.json, written by `python3 apps/web/scripts/timeline.py`
+  (edit FEATURED there; run it after changing hooks or history.json).
 - Phone search bar is position:fixed; the old script that moved it under
   the Safari URL bar made it shake. Placeholder is white. Its glass is a
   ::before that runs 160px below the bar, so it fills behind iOS 26

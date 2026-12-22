@@ -637,8 +637,8 @@ writeFileSync(
   await page(
     '/history/',
     franchiseHead(
-      'Before the first rookie card: the oldest playing cards | Fictional Rookie Cards',
-      'The oldest cards that survive, from a Chinese card of about 1400 and the hunting packs of the 1430s to the Cloisters deck and the 1679 Popish Plot pack.',
+      'A thousand years of cards | Fictional Rookie Cards',
+      'The oldest cards that survive, from a Chinese card of about 1400 to the Cloisters deck, then the first card of famous characters, from Don Quixote in 1819 to Mickey Mouse, Batman and Pikachu.',
       '/history/',
     ),
   ),
