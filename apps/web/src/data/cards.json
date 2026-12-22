@@ -2573,7 +2573,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "Sonic is not on any of the set's 33 base cards, which show the robots he fights. The set's stickers do show him.",
+    "note": "Sonic is not on any of the set's 33 base cards, which show the robots he fights. The set's stickers do show him. Panini’s Sega Super Play cards (UK) show Sonic from #31. They are usually dated 1992, but card #116 quotes sales for the whole of that year, so they were probably printed in 1993. Which set came first is not settled.",
     "noteKind": "info"
   },
   {
@@ -7110,6 +7110,31 @@
     "noteKind": "info"
   },
   {
+    "id": "scorpion-1992-acclaim-midway-7",
+    "franchise": "Mortal Kombat",
+    "character": "Scorpion",
+    "year": 1992,
+    "setInfo": "Acclaim and Midway Mortal Kombat #7 ‘Scorpion’ (USA, 1992, 7 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scorpion-1992-acclaim-midway-7.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of seven cards older than Classic’s 1994 set. CGC and COMC date them to 1992. Acclaim made the home versions, which came out in September 1993, so they may be from that year. How they were given out is not known, so they are treated as promos. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "mortalkombat-1994-scorpion"
+  },
+  {
     "id": "mortalkombat-1994-scorpion",
     "franchise": "Mortal Kombat",
     "character": "Scorpion",
@@ -7124,9 +7149,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": ""
+    "note": "Scorpion’s first standard card. A set of seven from Acclaim and Midway is older."
   },
   {
     "id": "disney-1935-minnie",
@@ -42605,6 +42630,31 @@
     "starringInstead": "the-doctor-1964-cadet-17"
   },
   {
+    "id": "sub-zero-1992-acclaim-midway-6",
+    "franchise": "Mortal Kombat",
+    "character": "Sub-Zero",
+    "year": 1992,
+    "setInfo": "Acclaim and Midway Mortal Kombat #6 ‘Sub-Zero’ (USA, 1992, 7 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sub-zero-1992-acclaim-midway-6.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of seven cards older than Classic’s 1994 set. CGC and COMC date them to 1992. Acclaim made the home versions, which came out in September 1993, so they may be from that year. How they were given out is not known, so they are treated as promos. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "sub-zero-1994-classic-6"
+  },
+  {
     "id": "sub-zero-1994-classic-6",
     "franchise": "Mortal Kombat",
     "character": "Sub-Zero",
@@ -42617,9 +42667,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "Cards #1 to #5 are single-character portraits of Shang Tsung, Goro, Liu Kang, Kano and Rayden, so #6 is the first with Sub-Zero; Scorpion is #7 in the same set. It is not known whether any of the set’s promo cards (P1 to P4, or P1 to P5) shows Sub-Zero; if one does and came out before the set, it would be an earlier oddball, and the same applies to Scorpion.",
+    "note": "Cards #1 to #5 show other fighters, so #6 is the first with Sub-Zero in this set. It is his first standard card; a set of seven from Acclaim and Midway is older.",
     "noteKind": "open"
   },
   {
@@ -54236,7 +54286,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Shang Tsung is #1. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Shang Tsung is #1. The older set of seven from Acclaim and Midway has no card of this boss.",
     "noteKind": "info"
   },
   {
@@ -54254,8 +54304,33 @@
     "categories": [
       "rookies"
     ],
-    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Goro is #2. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Goro is #2. The older set of seven from Acclaim and Midway has no card of this boss.",
     "noteKind": "info"
+  },
+  {
+    "id": "liu-kang-1992-acclaim-midway-1",
+    "franchise": "Mortal Kombat",
+    "character": "Liu Kang",
+    "year": 1992,
+    "setInfo": "Acclaim and Midway Mortal Kombat #1 ‘Liu Kang’ (USA, 1992, 7 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "liu-kang-1992-acclaim-midway-1.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of seven cards older than Classic’s 1994 set. CGC and COMC date them to 1992. Acclaim made the home versions, which came out in September 1993, so they may be from that year. How they were given out is not known, so they are treated as promos. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "liu-kang-1994-classic-games-3"
   },
   {
     "id": "liu-kang-1994-classic-games-3",
@@ -54270,10 +54345,35 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Liu Kang is #3. It is the first standard card; a set of seven from Acclaim and Midway is older.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kano-1992-acclaim-midway-3",
+    "franchise": "Mortal Kombat",
+    "character": "Kano",
+    "year": 1992,
+    "setInfo": "Acclaim and Midway Mortal Kombat #3 ‘Kano’ (USA, 1992, 7 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kano-1992-acclaim-midway-3.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Liu Kang is #3. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
-    "noteKind": "info"
+    "note": "One of seven cards older than Classic’s 1994 set. CGC and COMC date them to 1992. Acclaim made the home versions, which came out in September 1993, so they may be from that year. How they were given out is not known, so they are treated as promos. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "kano-1994-classic-games-4"
   },
   {
     "id": "kano-1994-classic-games-4",
@@ -54288,10 +54388,35 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Kano is #4. It is the first standard card; a set of seven from Acclaim and Midway is older.",
+    "noteKind": "info"
+  },
+  {
+    "id": "raiden-1992-acclaim-midway-5",
+    "franchise": "Mortal Kombat",
+    "character": "Raiden",
+    "year": 1992,
+    "setInfo": "Acclaim and Midway Mortal Kombat #5 ‘Rayden’ (USA, 1992, 7 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "raiden-1992-acclaim-midway-5.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Kano is #4. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
-    "noteKind": "info"
+    "note": "One of seven cards older than Classic’s 1994 set. The card spells his name Rayden, as the first game did. CGC and COMC date them to 1992. Acclaim made the home versions, which came out in September 1993, so they may be from that year. How they were given out is not known, so they are treated as promos. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "raiden-1994-classic-games-5"
   },
   {
     "id": "raiden-1994-classic-games-5",
@@ -54306,10 +54431,35 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Raiden is #5. The set spells his name Rayden, as the first game did. It is the first standard card; a set of seven from Acclaim and Midway is older.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sonya-blade-1992-acclaim-midway-4",
+    "franchise": "Mortal Kombat",
+    "character": "Sonya Blade",
+    "year": 1992,
+    "setInfo": "Acclaim and Midway Mortal Kombat #4 ‘Sonya Blade’ (USA, 1992, 7 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sonya-blade-1992-acclaim-midway-4.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Raiden is #5. The set spells his name Rayden, as the first game did. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
-    "noteKind": "info"
+    "note": "One of seven cards older than Classic’s 1994 set. CGC and COMC date them to 1992. Acclaim made the home versions, which came out in September 1993, so they may be from that year. How they were given out is not known, so they are treated as promos. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "sonya-blade-1994-classic-games-8"
   },
   {
     "id": "sonya-blade-1994-classic-games-8",
@@ -54324,10 +54474,35 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Sonya Blade is #8. It is the first standard card; a set of seven from Acclaim and Midway is older.",
+    "noteKind": "info"
+  },
+  {
+    "id": "johnny-cage-1992-acclaim-midway-2",
+    "franchise": "Mortal Kombat",
+    "character": "Johnny Cage",
+    "year": 1992,
+    "setInfo": "Acclaim and Midway Mortal Kombat #2 ‘Johnny Cage’ (USA, 1992, 7 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "johnny-cage-1992-acclaim-midway-2.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Sonya Blade is #8. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
-    "noteKind": "info"
+    "note": "One of seven cards older than Classic’s 1994 set. CGC and COMC date them to 1992. Acclaim made the home versions, which came out in September 1993, so they may be from that year. How they were given out is not known, so they are treated as promos. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "johnny-cage-1994-classic-games-9"
   },
   {
     "id": "johnny-cage-1994-classic-games-9",
@@ -54342,9 +54517,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only"
     ],
-    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Johnny Cage is #9. No Mortal Kombat card from before 1994 has been found; Tiger's Barcodzz handheld cards came later that year.",
+    "note": "The first Mortal Kombat cards opened with a run of character profiles, and Johnny Cage is #9. It is the first standard card; a set of seven from Acclaim and Midway is older.",
     "noteKind": "info"
   },
   {
@@ -54523,6 +54698,126 @@
     ],
     "note": "Cyrax’s first card found. Midway gave these cards out to promote the game, so they are oddballs. No standard card of him has been found. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "kabal-1995-midway-mk3-ka",
+    "franchise": "Mortal Kombat",
+    "character": "Kabal",
+    "year": 1995,
+    "setInfo": "Midway Mortal Kombat 3 #KA ‘Kabal’ (USA, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kabal-1995-midway-mk3-ka.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card found of Kabal, from the set that introduced the new fighters of Mortal Kombat 3. It looks like a promotional card, so it is an oddball. No standard card has been found yet. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "nightwolf-1995-midway-mk3-niwo",
+    "franchise": "Mortal Kombat",
+    "character": "Nightwolf",
+    "year": 1995,
+    "setInfo": "Midway Mortal Kombat 3 #NIWO ‘Night Wolf’ (USA, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nightwolf-1995-midway-mk3-niwo.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card found of Nightwolf, from the set that introduced the new fighters of Mortal Kombat 3. It looks like a promotional card, so it is an oddball. No standard card has been found yet. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "sheeva-1995-midway-mk3-sh",
+    "franchise": "Mortal Kombat",
+    "character": "Sheeva",
+    "year": 1995,
+    "setInfo": "Midway Mortal Kombat 3 #SH ‘Sheeva’ (USA, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sheeva-1995-midway-mk3-sh.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card found of Sheeva, from the set that introduced the new fighters of Mortal Kombat 3. It looks like a promotional card, so it is an oddball. No standard card has been found yet. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "sindel-1995-midway-mk3-si",
+    "franchise": "Mortal Kombat",
+    "character": "Sindel",
+    "year": 1995,
+    "setInfo": "Midway Mortal Kombat 3 #SI ‘Sindel’ (USA, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sindel-1995-midway-mk3-si.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card found of Sindel, from the set that introduced the new fighters of Mortal Kombat 3. It looks like a promotional card, so it is an oddball. No standard card has been found yet. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "kurtis-stryker-1995-midway-mk3-st",
+    "franchise": "Mortal Kombat",
+    "character": "Kurtis Stryker",
+    "year": 1995,
+    "setInfo": "Midway Mortal Kombat 3 #ST ‘Stryker’ (USA, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kurtis-stryker-1995-midway-mk3-st.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card found of Kurtis Stryker, from the set that introduced the new fighters of Mortal Kombat 3. It looks like a promotional card, so it is an oddball. No standard card has been found yet. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
     "oddball": true
   },
   {
@@ -71938,7 +72233,7 @@
   "categories": [
     "rookies"
   ],
-  "note": "His lowest number in the set. He is also on 82 and has a character card at 113.",
+  "note": "His lowest number in the set. He is also on 82 and has a character card at 113. The set is usually dated 1992, but card #116 quotes sales for the whole of that year, so early 1993 is possible.",
   "noteKind": "info"
 },
 {
