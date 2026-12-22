@@ -58,7 +58,8 @@
     "Data",
     "The Tin Man",
     "The Engineer",
-    "M3GAN"
+    "M3GAN",
+    "Doraemon"
   ],
   "droid": [
     "R2-D2",
@@ -447,7 +448,10 @@
     "Art the Clown",
     "Billy the Puppet",
     "Count Orlok",
-    "M3GAN"
+    "M3GAN",
+    "Frieza",
+    "Cell",
+    "Majin Buu"
   ],
   "princess": [
     "Princess Leia",
@@ -556,7 +560,9 @@
     "Big the Cat",
     "Jibanyan",
     "Puss in Boots",
-    "The Cat in the Hat"
+    "The Cat in the Hat",
+    "Doraemon",
+    "Hachiware"
   ],
   "mouse": [
     "Mickey Mouse",
@@ -581,7 +587,8 @@
   ],
   "rabbit": [
     "Bugs Bunny",
-    "Cream the Rabbit"
+    "Cream the Rabbit",
+    "Usagi"
   ],
   "bunny": [
     "Bugs Bunny",
@@ -610,7 +617,9 @@
     "Sub-Zero",
     "Gray Fox",
     "Sensei",
-    "Stealth Elf"
+    "Stealth Elf",
+    "Itachi Uchiha",
+    "Gaara"
   ],
   "turtle": [
     "Leonardo",
@@ -631,7 +640,9 @@
     "Shanks",
     "Buggy",
     "Jack Sparrow",
-    "Rockhopper"
+    "Rockhopper",
+    "Nico Robin",
+    "Portgas D. Ace"
   ],
   "detective": [
     "Sherlock Holmes",
@@ -707,7 +718,8 @@
     "Skulker",
     "Ghostfreak",
     "Stay Puft Marshmallow Man",
-    "Beetlejuice"
+    "Beetlejuice",
+    "No-Face"
   ],
   "clown": [
     "Krusty the Clown",
@@ -1309,7 +1321,8 @@
     "Son Goku",
     "Son Gohan",
     "Vegeta",
-    "Nappa"
+    "Nappa",
+    "Trunks"
   ],
   "team 7": [
     "Naruto Uzumaki",
@@ -2793,7 +2806,8 @@
     "Sentinel"
   ],
   "duelist": [
-    "Yugi Muto"
+    "Yugi Muto",
+    "Seto Kaiba"
   ],
   "penguin": [
     "Rockhopper",
@@ -3341,5 +3355,42 @@
     "Annabelle",
     "M3GAN",
     "Billy the Puppet"
+  ],
+  "sailor guardians": [
+    "Usagi Tsukino",
+    "Sailor Mercury",
+    "Sailor Mars",
+    "Sailor Jupiter",
+    "Sailor Venus",
+    "Tuxedo Mask"
+  ],
+  "magical girl": [
+    "Usagi Tsukino",
+    "Sailor Mercury",
+    "Sailor Mars",
+    "Sailor Jupiter",
+    "Sailor Venus"
+  ],
+  "mecha pilot": [
+    "Shinji Ikari",
+    "Asuka Langley Soryu",
+    "Rei Ayanami"
+  ],
+  "eva pilot": [
+    "Shinji Ikari",
+    "Asuka Langley Soryu",
+    "Rei Ayanami"
+  ],
+  "virtual singer": [
+    "Hatsune Miku"
+  ],
+  "designer toy": [
+    "Labubu"
+  ],
+  "kawaii": [
+    "Chiikawa",
+    "Hachiware",
+    "Usagi",
+    "Labubu"
   ]
 }

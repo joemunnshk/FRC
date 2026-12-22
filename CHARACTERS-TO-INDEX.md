@@ -300,6 +300,6 @@ Not added. What each one still needs:
 - **Samurai Jack and Aku.** 2002 Artbox #1; TCDB calls it 'Samurai Jack', Trader Cracks calls it 'Aku's Destruction'. A 2002 Topps Cartoon Network card (#24 'Hornet Swarm') may be earlier.
 - **Judge Dredd.** Edge Entertainment 1995 has several sets, including promo #1. British cards from the 1980s are unchecked.
 - **Tintin.** 'Voir et Savoir' chromos from about 1953 (Automobile, series 1, no. 1). Size and first series unsettled.
-- **Doraemon, Hellboy, Johnny Bravo.** Searched once, nothing dated or numbered found.
+- **Hellboy, Johnny Bravo.** Searched once, nothing dated or numbered found.
 
 Also not in the index, not yet searched: Asterix, Obelix, Lucky Luke, Moomin, Miffy, Felix the Cat, Robin Hood, Bambi, Dumbo, George Jetson, Edward Elric, Light Yagami, Spike Spiegel, Vash, Saitama, Inuyasha, Conan Edogawa, Lupin, Gromit, Shaun the Sheep, Postman Pat, Hiccup, Toothless, Coraline, Edward Scissorhands, Elvira, Invincible, Scott Pilgrim, Tank Girl, Bender, Bojack, Daria, Finn.

@@ -122,6 +122,25 @@
     "ordinaryInstead": "blue-eyes-1999-starter-box"
   },
   {
+    "id": "yugi-muto-1998-amada-trading-collection-1",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Yugi Muto",
+    "year": 1998,
+    "setInfo": "Amada Yu-Gi-Oh! Trading Collection #1 ‘武藤遊戯’ (‘Yugi Muto’) (Japan, December 1998, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yugi-muto-1998-amada-trading-collection-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of Yugi. The set was sold in packs. It came out three months after Bandai’s cards.",
+    "noteKind": "info",
+    "released": "1998-12"
+  },
+  {
     "id": "yugi-muto-1998-bandai-1",
     "franchise": "Yu-Gi-Oh!",
     "character": "Yugi Muto",
@@ -136,9 +155,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Card #1 of Bandai’s first Yu-Gi-Oh! set shows the everyday Yugi with the Millennium Puzzle. #2 has the same title but shows his other self, Yami Yugi. Bandai’s cards came out before Konami’s game, and no standard card of Yugi himself has been found yet.",
+    "note": "Card #1 of Bandai’s first Yu-Gi-Oh! set shows the everyday Yugi with the Millennium Puzzle. #2 has the same title but shows his other self, Yami Yugi. Bandai’s cards came out before Konami’s game. They came from vending machines, so this is an oddball. A standard card follows.",
     "noteKind": "info",
-    "oddball": true
+    "oddball": true,
+    "ordinaryInstead": "yugi-muto-1998-amada-trading-collection-1"
   },
   {
     "id": "mario-1981-amada-donkey-kong-menko",
@@ -4577,25 +4597,6 @@
     "noteKind": "info"
   },
   {
-    "id": "sailor-moon-1992-carddass",
-    "franchise": "Sailor Moon",
-    "character": "Usagi Tsukino",
-    "year": 1992,
-    "setInfo": "Bandai Sailor Moon Carddass set 1 #1 'Sailor Moon' (prism)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "sailormoon.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "",
-    "oddball": true,
-    "ordinaryInstead": "sailor-moon-1992-amada-8"
-  },
-  {
     "id": "fred-flintstone-monty-gum",
     "franchise": "The Flintstones",
     "character": "Fred Flintstone",
@@ -7273,6 +7274,29 @@
     "noteKind": "info"
   },
   {
+    "id": "rei-ayanami-1995-movic-1095-c",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Rei Ayanami",
+    "year": 1995,
+    "setInfo": "Movic Neon Genesis Evangelion laminated card #1095-C (Japan, October 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rei-ayanami-1995-movic-1095-c.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rei is in white behind Misato, in a group with Asuka and Ritsuko. We read ‘1095’ on the back as October 1995, the way Movic codes its other cards. A laminated card sold singly as merchandise, so an oddball. A standard card about her follows.",
+    "noteKind": "info",
+    "released": "1995-10",
+    "oddball": true,
+    "ordinaryInstead": "evangelion-1996-rei",
+    "cameo": true,
+    "starringInstead": "evangelion-1996-rei"
+  },
+  {
     "id": "evangelion-1996-rei",
     "franchise": "Neon Genesis Evangelion",
     "character": "Rei Ayanami",
@@ -7293,10 +7317,94 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "ordinary-only",
+      "starring-only"
     ],
     "note": "Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
     "noteKind": "info"
+  },
+  {
+    "id": "shinji-ikari-1995-movic-1095-b",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Shinji Ikari",
+    "year": 1995,
+    "setInfo": "Movic Neon Genesis Evangelion laminated card #1095-B (Japan, October 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shinji-ikari-1995-movic-1095-b.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "We read ‘1095’ on the back as October 1995, the way Movic codes its other cards. A laminated card sold singly as merchandise, so an oddball. A Movic phone card with the same code also shows him. A standard card follows.",
+    "noteKind": "info",
+    "released": "1995-10",
+    "oddball": true,
+    "ordinaryInstead": "shinji-ikari-1996-bandai-carddass-masters-sp1"
+  },
+  {
+    "id": "shinji-ikari-1996-bandai-carddass-masters-sp1",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Shinji Ikari",
+    "year": 1996,
+    "setInfo": "Bandai Carddass Masters Neon Genesis Evangelion, Volume 1 #SP1 ‘碇シンジ’ (‘Shinji Ikari’), gold special (Japan, 31 August 1996, 172 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shinji-ikari-1996-bandai-carddass-masters-sp1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of Shinji. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info",
+    "released": "1996-08-31"
+  },
+  {
+    "id": "asuka-langley-soryu-1995-movic-1095-c",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Asuka Langley Soryu",
+    "year": 1995,
+    "setInfo": "Movic Neon Genesis Evangelion laminated card #1095-C (Japan, October 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "asuka-langley-soryu-1995-movic-1095-c.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Asuka is at the back left in red, in a group with Misato, Rei and Ritsuko. We read ‘1095’ on the back as October 1995, the way Movic codes its other cards. A laminated card sold singly as merchandise, so an oddball. A standard card about her follows.",
+    "noteKind": "info",
+    "released": "1995-10",
+    "oddball": true,
+    "ordinaryInstead": "asuka-langley-soryu-1996-bandai-carddass-masters-sp3",
+    "cameo": true,
+    "starringInstead": "asuka-langley-soryu-1996-bandai-carddass-masters-sp3"
+  },
+  {
+    "id": "asuka-langley-soryu-1996-bandai-carddass-masters-sp3",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Asuka Langley Soryu",
+    "year": 1996,
+    "setInfo": "Bandai Carddass Masters Neon Genesis Evangelion, Volume 1 #SP3 ‘惣流・アスカ・ラングレー’ (‘Asuka Langley Soryu’), gold special (Japan, 31 August 1996, 172 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "asuka-langley-soryu-1996-bandai-carddass-masters-sp3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "The first standard card we found with Asuka as the subject. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info",
+    "released": "1996-08-31"
   },
   {
     "id": "animalcrossing-2002-tomnook",
@@ -8021,6 +8129,25 @@
     "note": "Mei is on the left, with her hair in bunches, and Satsuki is beside her. We read ‘1287’ on the back as December 1987, the way Movic codes its other cards. A laminated card sold singly as merchandise, so an oddball, and no standard trading card has been found. Card 1287-C has two small children holding on to Totoro in a painting, too loose to name. The Animage playing cards are dated 10 January 1988, so the two came out close together.",
     "noteKind": "open",
     "released": "1987-12",
+    "oddball": true
+  },
+  {
+    "id": "no-face-2001-tenkei-playing-cards-qc",
+    "franchise": "Studio Ghibli",
+    "character": "No-Face",
+    "year": 2001,
+    "setInfo": "Amada Printing ‘Spirited Away’ playing cards, Queen of Clubs (Japan, about 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "no-face-2001-tenkei-playing-cards-qc.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest card we could find that clearly shows No-Face. He is also on the King of Clubs and King of Diamonds. The box says ©2001, but the month and the exact year of sale are not confirmed. Playing cards are an oddball, and we found no standard trading card of him.",
+    "noteKind": "open",
     "oddball": true
   },
   {
@@ -38892,6 +39019,27 @@
     "noteKind": "open"
   },
   {
+    "id": "usagi-tsukino-1992-nakayoshi-trump-ah",
+    "franchise": "Sailor Moon",
+    "character": "Usagi Tsukino",
+    "year": 1992,
+    "setInfo": "Kodansha Nakayoshi ‘Fantastic Playing Cards’, August 1992 supplement, Ace of Hearts (Japan, 1992, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "usagi-tsukino-1992-nakayoshi-trump-ah.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is on all four aces and many more cards in the deck. It came free with the August 1992 issue of Nakayoshi, the magazine that ran Sailor Moon. Bandai’s first Sailor Moon Carddass cards came later, in late 1992. Playing cards are an oddball, so a standard card follows. Movic laminated cards coded July 1992 are very close in date.",
+    "noteKind": "info",
+    "released": "1992-08",
+    "oddball": true,
+    "ordinaryInstead": "sailor-moon-1992-amada-8"
+  },
+  {
     "id": "sailor-moon-1992-amada-8",
     "franchise": "Sailor Moon",
     "character": "Usagi Tsukino",
@@ -38907,6 +39055,261 @@
       "ordinary-only"
     ],
     "note": "Card #1 shows Sailor Moon alone, but the prisms in this set (#1 to #6 and #43 to #48) are described as peel-off stickers. #8 is the lowest ordinary card known with her on it.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sailor-mercury-1992-nakayoshi-trump-9s",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Mercury",
+    "year": 1992,
+    "setInfo": "Kodansha Nakayoshi ‘Fantastic Playing Cards’, August 1992 supplement, Nine of Spades (Japan, 1992, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-mercury-1992-nakayoshi-trump-9s.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is also on the Queen and King of Spades. The deck came free with the August 1992 issue of Nakayoshi, the magazine that ran Sailor Moon. Playing cards are an oddball, so a standard card follows. Movic laminated cards coded July 1992 are very close in date.",
+    "noteKind": "info",
+    "released": "1992-08",
+    "oddball": true,
+    "ordinaryInstead": "sailor-mercury-1992-amada-pp1-14"
+  },
+  {
+    "id": "sailor-mercury-1992-amada-pp1-14",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Mercury",
+    "year": 1992,
+    "setInfo": "Amada Sailor Moon PP Card Part 1 #14 ‘３人の素顔’ (‘The three without disguise’) (Japan, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-mercury-1992-amada-pp1-14.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Ami is behind Usagi on the left, in her school uniform. Usagi is the main subject, so a card about Ami follows. Amada PP Cards were sold in paper packs, so they count as standard cards.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "sailor-mercury-1992-amada-pp1-29"
+  },
+  {
+    "id": "sailor-mercury-1992-amada-pp1-29",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Mercury",
+    "year": 1992,
+    "setInfo": "Amada Sailor Moon PP Card Part 1 #29 ‘亜美＆うさぎ’ (‘Ami and Usagi’) (Japan, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-mercury-1992-amada-pp1-29.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first standard card we found with Ami as the subject. She is not in her Sailor Mercury costume here. Usagi is partly hidden behind her.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sailor-mars-1992-nakayoshi-trump-9d",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Mars",
+    "year": 1992,
+    "setInfo": "Kodansha Nakayoshi ‘Fantastic Playing Cards’, August 1992 supplement, Nine of Diamonds (Japan, 1992, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-mars-1992-nakayoshi-trump-9d.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is also on the Queen and King of Diamonds. The deck came free with the August 1992 issue of Nakayoshi, the magazine that ran Sailor Moon. Playing cards are an oddball, so a standard card follows. Movic laminated cards coded July 1992 are very close in date.",
+    "noteKind": "info",
+    "released": "1992-08",
+    "oddball": true,
+    "ordinaryInstead": "sailor-mars-1992-amada-pp1-8"
+  },
+  {
+    "id": "sailor-mars-1992-amada-pp1-8",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Mars",
+    "year": 1992,
+    "setInfo": "Amada Sailor Moon PP Card Part 1 #8 ‘うさぎの怒り’ (‘Usagi’s Anger’) (Japan, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-mars-1992-amada-pp1-8.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Sailor Mars is on the back, next to a fortune in her name. The front is all Usagi, so a card about Rei follows. The photo shows the back. Amada PP Cards were sold in paper packs, so they count as standard cards.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "sailor-mars-1992-amada-pp1-41"
+  },
+  {
+    "id": "sailor-mars-1992-amada-pp1-41",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Mars",
+    "year": 1992,
+    "setInfo": "Amada Sailor Moon PP Card Part 1 #41 ‘内緒話し’ (‘A secret talk’) (Japan, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-mars-1992-amada-pp1-41.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first standard card we found where Rei has an equal share of the picture. She is in her school uniform, not her Sailor Mars costume.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sailor-jupiter-1992-nakayoshi-trump-9c",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Jupiter",
+    "year": 1992,
+    "setInfo": "Kodansha Nakayoshi ‘Fantastic Playing Cards’, August 1992 supplement, Nine of Clubs (Japan, 1992, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-jupiter-1992-nakayoshi-trump-9c.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is also on the Queen and King of Clubs. The deck came free with the August 1992 issue of Nakayoshi, the magazine that ran Sailor Moon. Playing cards are an oddball, so a standard card follows. Movic laminated cards coded July 1992 are very close in date.",
+    "noteKind": "info",
+    "released": "1992-08",
+    "oddball": true,
+    "ordinaryInstead": "sailor-jupiter-1992-amada-pp2-58"
+  },
+  {
+    "id": "sailor-jupiter-1992-amada-pp2-58",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Jupiter",
+    "year": 1992,
+    "setInfo": "Amada Sailor Moon PP Card Part 2 #58 ‘ジュピターに変身！’ (‘Transform into Jupiter!’) (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-jupiter-1992-amada-pp2-58.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of Sailor Jupiter. Her card in Part 1 is a peel-off sticker. We think Part 2 is from 1992, but the date is not confirmed. Amada PP Cards were sold in paper packs, so they count as standard cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sailor-venus-1992-nakayoshi-trump-2s",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Venus",
+    "year": 1992,
+    "setInfo": "Kodansha Nakayoshi ‘Fantastic Playing Cards’, August 1992 supplement, Two of Spades (Japan, 1992, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-venus-1992-nakayoshi-trump-2s.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is Minako Aino, her everyday name. She is on the other twos as well, and is Sailor V on the eights. The deck came free with the August 1992 issue of Nakayoshi, the magazine that ran Sailor Moon. Playing cards are an oddball, so a standard card follows. Movic laminated cards coded July 1992 are very close in date.",
+    "noteKind": "info",
+    "released": "1992-08",
+    "oddball": true,
+    "ordinaryInstead": "sailor-venus-1992-amada-pp2-85"
+  },
+  {
+    "id": "sailor-venus-1992-amada-pp2-85",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Venus",
+    "year": 1992,
+    "setInfo": "Amada Sailor Moon PP Card Part 2 #85 ‘プチソルジャーズ’ (‘Petit Soldiers’) (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-venus-1992-amada-pp2-85.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "She is one of five small figures, so another card follows. Her card in Part 1 is a peel-off sticker. We think Part 2 is from 1992, but the date is not confirmed. Amada PP Cards were sold in paper packs, so they count as standard cards.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "sailor-venus-1992-amada-pp2-88"
+  },
+  {
+    "id": "sailor-venus-1992-amada-pp2-88",
+    "franchise": "Sailor Moon",
+    "character": "Sailor Venus",
+    "year": 1992,
+    "setInfo": "Amada Sailor Moon PP Card Part 2 #88 ‘私たちをヨ・ロ・シ・ク’ (‘Look after us’) (Japan, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sailor-venus-1992-amada-pp2-88.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Venus, Moon and Jupiter share this picture equally. It is the first standard card we found where she is more than one face in a big group.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tuxedo-mask-1992-nakayoshi-trump-7s",
+    "franchise": "Sailor Moon",
+    "character": "Tuxedo Mask",
+    "year": 1992,
+    "setInfo": "Kodansha Nakayoshi ‘Fantastic Playing Cards’, August 1992 supplement, Seven of Spades (Japan, 1992, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tuxedo-mask-1992-nakayoshi-trump-7s.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is on the other three sevens as well. The deck came free with the August 1992 issue of Nakayoshi, the magazine that ran Sailor Moon. Playing cards are an oddball, so a standard card follows. Movic laminated cards coded July 1992 are very close in date.",
+    "noteKind": "info",
+    "released": "1992-08",
+    "oddball": true,
+    "ordinaryInstead": "tuxedo-mask-1992-amada-pp1-20"
+  },
+  {
+    "id": "tuxedo-mask-1992-amada-pp1-20",
+    "franchise": "Sailor Moon",
+    "character": "Tuxedo Mask",
+    "year": 1992,
+    "setInfo": "Amada Sailor Moon PP Card Part 1 #20 ‘地場衛’ (‘Mamoru Chiba’) (Japan, 48 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tuxedo-mask-1992-amada-pp1-20.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of him. It shows him as Mamoru Chiba, his everyday self, without the mask. Amada PP Cards were sold in paper packs, so they count as standard cards.",
     "noteKind": "info"
   },
   {
@@ -39019,6 +39422,64 @@
     "note": "The set was sold in shops as a starter box and booster packs, and from 100-yen machines, all from the same day.",
     "noteKind": "info",
     "released": "2002-12-13"
+  },
+  {
+    "id": "itachi-uchiha-2004-bandai-naruto-card-game-203",
+    "franchise": "Naruto",
+    "character": "Itachi Uchiha",
+    "year": 2004,
+    "setInfo": "Bandai Naruto Card Game Vol.9 ‘暁の凶星 編’ (‘Evil Stars of the Dawn’) #忍-203 ‘うちはイタチ’ (‘Itachi Uchiha’) (Japan, September 2004, 57 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "itachi-uchiha-2004-bandai-naruto-card-game-203.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest card of Itachi we could date. The game was sold in packs, so it is a standard card. Two V Jump promo cards from 2004 have no known month and could be earlier.",
+    "noteKind": "info",
+    "released": "2004-09"
+  },
+  {
+    "id": "gaara-2001-shueisha-jump-illust-13",
+    "franchise": "Naruto",
+    "character": "Gaara",
+    "year": 2001,
+    "setInfo": "Shueisha Weekly Jump Illust. Collection, Jump Festa 2002 No.13, Naruto and Gaara (Japan, December 2001)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gaara-2001-shueisha-jump-illust-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Gaara is the large red figure behind Naruto. The card was a promo from the Jump Festa event, so it is an oddball. A standard card follows.",
+    "noteKind": "info",
+    "released": "2001-12",
+    "oddball": true,
+    "ordinaryInstead": "gaara-2003-bandai-naruto-card-game-58"
+  },
+  {
+    "id": "gaara-2003-bandai-naruto-card-game-58",
+    "franchise": "Naruto",
+    "character": "Gaara",
+    "year": 2003,
+    "setInfo": "Bandai Naruto Card Game Vol.3 ‘挑戦者集結！編’ (‘The challengers gather!’) #忍-58 ‘砂瀑の我愛羅’ (‘Gaara of the Sand’) (Japan, 2003, 57 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gaara-2003-bandai-naruto-card-game-58.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of Gaara. TV Tokyo dates the set to 28 February 2003 and another list says May 2003, so we give only the year.",
+    "noteKind": "info"
   },
   {
     "id": "luigi-1989-opc-scratch-off",
@@ -39692,6 +40153,162 @@
     "noteKind": "info"
   },
   {
+    "id": "frieza-1990-bandai-carddass-148",
+    "franchise": "Dragon Ball",
+    "character": "Frieza",
+    "year": 1990,
+    "setInfo": "Bandai Dragon Ball Carddass Part 4 #148 ‘フリーザとその一味’ (‘Frieza and his gang’), prism (Japan, April 1990, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frieza-1990-bandai-carddass-148.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Frieza is in the centre, between Dodoria and Zarbon. This is the 1990 first print. A 1991 reprint has a pink scouter box on the front. Carddass cards came from vending machines, so this is an oddball. A standard card follows.",
+    "noteKind": "info",
+    "released": "1990-04",
+    "oddball": true,
+    "ordinaryInstead": "frieza-1990-amada-pp7-254"
+  },
+  {
+    "id": "frieza-1990-amada-pp7-254",
+    "franchise": "Dragon Ball",
+    "character": "Frieza",
+    "year": 1990,
+    "setInfo": "Amada Dragon Ball Z PP Card Part 7 #254 ‘フリーザ’ (‘Frieza’), prism (Japan, 1990, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frieza-1990-amada-pp7-254.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found with Frieza as the subject. Amada PP Cards were sold in paper packs, so they count as standard cards. The month is not known.",
+    "noteKind": "info"
+  },
+  {
+    "id": "trunks-1991-bandai-carddass-374",
+    "franchise": "Dragon Ball",
+    "character": "Trunks",
+    "year": 1991,
+    "setInfo": "Bandai Dragon Ball Carddass Part 9 #374 ‘トランクス’ (‘Trunks’), prism (Japan, November 1991, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "trunks-1991-bandai-carddass-374.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the older Trunks who comes back from the future. He is also on Super Battle Part 1 #12, from the same month, so the two are tied. Carddass cards came from vending machines, so this is an oddball. A standard card follows.",
+    "noteKind": "info",
+    "released": "1991-11",
+    "oddball": true,
+    "ordinaryInstead": "trunks-1992-amada-pp15-635"
+  },
+  {
+    "id": "trunks-1992-amada-pp15-635",
+    "franchise": "Dragon Ball",
+    "character": "Trunks",
+    "year": 1992,
+    "setInfo": "Amada Dragon Ball Z PP Card Part 15 #635 ‘トランクス’ (‘Trunks’), prism (Japan, 1992, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "trunks-1992-amada-pp15-635.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of Trunks. He is a Super Saiyan here, which is why his hair is gold. Amada PP Cards were sold in paper packs, so they count as standard cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cell-1992-bandai-super-battle-122",
+    "franchise": "Dragon Ball",
+    "character": "Cell",
+    "year": 1992,
+    "setInfo": "Bandai Dragon Ball Z Super Battle Part 3 #122 ‘シッポの先から吸収!!!’ (‘Absorbs with the tip of his tail!!!’), double prism (Japan, July 1992, 44 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cell-1992-bandai-super-battle-122.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cell is in his first form. This came out a month before his first card in the main Carddass set, Part 12. Super Battle cards came from vending machines, so this is an oddball. A standard card follows.",
+    "noteKind": "info",
+    "released": "1992-07",
+    "oddball": true,
+    "ordinaryInstead": "cell-1992-amada-pp18-760"
+  },
+  {
+    "id": "cell-1992-amada-pp18-760",
+    "franchise": "Dragon Ball",
+    "character": "Cell",
+    "year": 1992,
+    "setInfo": "Amada Dragon Ball Z PP Card Part 18 #760 ‘コンピュータの生んだ怪物’ (‘The monster born from a computer’), prism (Japan, 1992, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cell-1992-amada-pp18-760.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of Cell. He is in his first form. Amada PP Cards were sold in paper packs, so they count as standard cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "majin-buu-1994-bandai-carddass-124",
+    "franchise": "Dragon Ball",
+    "character": "Majin Buu",
+    "year": 1994,
+    "setInfo": "Bandai Dragon Ball Carddass Part 19 #124 ‘魔人ブウ’ (‘Majin Buu’), prism (Japan, July 1994, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "majin-buu-1994-bandai-carddass-124.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the big, round Buu who hatches first. Two slightly earlier cards show only the ball he was sealed in, so they do not count. Carddass cards came from vending machines, so this is an oddball. A standard card follows.",
+    "noteKind": "info",
+    "released": "1994-07",
+    "oddball": true,
+    "ordinaryInstead": "majin-buu-1994-amada-pp24-1039"
+  },
+  {
+    "id": "majin-buu-1994-amada-pp24-1039",
+    "franchise": "Dragon Ball",
+    "character": "Majin Buu",
+    "year": 1994,
+    "setInfo": "Amada Dragon Ball Z PP Card Part 24 #1039 ‘魔人ブウ復活！！’ (‘Majin Buu returns!!’), prism (Japan, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "majin-buu-1994-amada-pp24-1039.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of Majin Buu. Amada PP Cards were sold in paper packs, so they count as standard cards.",
+    "noteKind": "info"
+  },
+  {
     "id": "luffy-2000-grand-box-c69",
     "franchise": "One Piece",
     "character": "Monkey D. Luffy",
@@ -40008,6 +40625,106 @@
     "released": "1998-01-05"
   },
   {
+    "id": "nico-robin-2001-bandai-hyper-battle-s100",
+    "franchise": "One Piece",
+    "character": "Nico Robin",
+    "year": 2001,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Line Part 1 #S100 ‘ミス・オールサンデー 謎の最高司令官’ (‘Miss All Sunday, mysterious commander’), holo (Japan, June 2001, 43 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nico-robin-2001-bandai-hyper-battle-s100.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is under her code name, Miss All Sunday, from her days with Baroque Works. Carddass cards came from vending machines, so this is an oddball. A standard card follows.",
+    "noteKind": "info",
+    "released": "2001-06",
+    "oddball": true,
+    "ordinaryInstead": "nico-robin-2001-bandai-hyper-battle-h26"
+  },
+  {
+    "id": "nico-robin-2001-bandai-hyper-battle-h26",
+    "franchise": "One Piece",
+    "character": "Nico Robin",
+    "year": 2001,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box 5 #H26 ‘陰謀’ (‘Conspiracy’) (Japan, October 2001, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nico-robin-2001-bandai-hyper-battle-h26.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Robin is at the front left, in a group with Crocodile and his agents. Grand Box sets were sold boxed in shops, so this is a standard card. She is one of a group, so a card about her follows.",
+    "noteKind": "info",
+    "released": "2001-10",
+    "cameo": true,
+    "starringInstead": "nico-robin-2001-bandai-hyper-battle-c541"
+  },
+  {
+    "id": "nico-robin-2001-bandai-hyper-battle-c541",
+    "franchise": "One Piece",
+    "character": "Nico Robin",
+    "year": 2001,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Box DX #C541 ‘ミス・オールサンデー レディー’ (‘Miss All Sunday, Lady’) (Japan, December 2001, 65 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nico-robin-2001-bandai-hyper-battle-c541.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first standard card we found with Robin as the subject. The set was sold boxed in shops.",
+    "noteKind": "info",
+    "released": "2001-12"
+  },
+  {
+    "id": "portgas-d-ace-2001-bandai-hyper-battle-c513",
+    "franchise": "One Piece",
+    "character": "Portgas D. Ace",
+    "year": 2001,
+    "setInfo": "Bandai One Piece Carddass Hyper Battle Grand Line Part 3 #C513 ‘エース 豪炎の大海賊’ (‘Ace, great pirate of the blazing fire’), holo (Japan, November 2001, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "portgas-d-ace-2001-bandai-hyper-battle-c513.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The date is late November 2001 in one list and December in another. A Visual Adventure card of Ace is dated only winter 2001, so it could be close. Carddass cards came from vending machines, so this is an oddball. A standard card follows.",
+    "noteKind": "info",
+    "released": "2001-11",
+    "oddball": true,
+    "ordinaryInstead": "portgas-d-ace-2002-bandai-card-game-lk-c05"
+  },
+  {
+    "id": "portgas-d-ace-2002-bandai-card-game-lk-c05",
+    "franchise": "One Piece",
+    "character": "Portgas D. Ace",
+    "year": 2002,
+    "setInfo": "Bandai One Piece Card Game ‘海賊王への航路’ (‘Voyage to the Pirate King’) #LK-C05 ‘エース 高みで待つ者’ (‘Ace, the one who waits at the top’), holo (Japan, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "portgas-d-ace-2002-bandai-card-game-lk-c05.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of Ace. The game came out in February 2002 from machines and in March 2002 as a boxed starter. We have not confirmed that this card was in the box.",
+    "noteKind": "info"
+  },
+  {
     "id": "papa-smurf-1979-smurfarna-44",
     "franchise": "The Smurfs",
     "character": "Papa Smurf",
@@ -40170,6 +40887,46 @@
         "caption": "The Rare version, given to players who placed second to seventh."
       }
     ]
+  },
+  {
+    "id": "seto-kaiba-1998-bandai-4",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Seto Kaiba",
+    "year": 1998,
+    "setInfo": "Bandai Yu-Gi-Oh! 1st Generation #4 ‘海馬瀬人’ (‘Seto Kaiba’) (Japan, September 1998, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "seto-kaiba-1998-bandai-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is in the same set as this site’s first Yugi card. The cards came from vending machines, so this is an oddball. A standard card follows.",
+    "noteKind": "info",
+    "released": "1998-09",
+    "oddball": true,
+    "ordinaryInstead": "seto-kaiba-1998-amada-trading-collection-7"
+  },
+  {
+    "id": "seto-kaiba-1998-amada-trading-collection-7",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Seto Kaiba",
+    "year": 1998,
+    "setInfo": "Amada Yu-Gi-Oh! Trading Collection #7 ‘英才教育を受けているゲームの天才。’ (‘A gaming genius with an elite education’) (Japan, December 1998, 54 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "seto-kaiba-1998-amada-trading-collection-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card we found of Kaiba. The set was sold in packs.",
+    "noteKind": "info",
+    "released": "1998-12"
   },
   {
     "id": "smurfette-1979-smurfarna-79",
@@ -65647,6 +66404,199 @@
   ],
   "note": "The lowest number that clearly shows Art. Card #1 ‘Workshop’ shows a figure from behind that is probably Art, but his face cannot be seen. The set came out around October 2025; the exact day is not known.",
   "noteKind": "info"
+},
+{
+  "id": "doraemon-1973-shogakukan-tv-trump-joker",
+  "franchise": "Doraemon",
+  "character": "Doraemon",
+  "year": 1973,
+  "setInfo": "Shogakukan ‘デラックステレビトランプ’ (‘Deluxe TV Playing Cards’), Kindergarten magazine supplement, Joker (Japan, December 1973)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "doraemon-1973-shogakukan-tv-trump-joker.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card we could find of Doraemon. The deck was a free gift with a children’s magazine, so it is an oddball. In the photo the deck is still sealed and another item covers part of the card. A standard card follows.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "doraemon-1979-amada-collection-1"
+},
+{
+  "id": "doraemon-1979-amada-collection-1",
+  "franchise": "Doraemon",
+  "character": "Doraemon",
+  "year": 1979,
+  "setInfo": "Amada Doraemon Collection Card, first series #1 ‘ドラえもん’ (‘Doraemon’) (Japan, about 1979, 120 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "doraemon-1979-amada-collection-1.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card we found of Doraemon. It was sold in 20 yen packs. The TV Asahi credit means it is from April 1979 or later, but the exact date is not confirmed. The photo shows a copy mounted in the album.",
+  "noteKind": "open"
+},
+{
+  "id": "nobita-nobi-1979-amada-collection-3",
+  "franchise": "Doraemon",
+  "character": "Nobita Nobi",
+  "year": 1979,
+  "setInfo": "Amada Doraemon Collection Card, first series #3 ‘のび太’ (‘Nobita’) (Japan, about 1979, 120 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "nobita-nobi-1979-amada-collection-3.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card we could find of Nobita. It was sold in 20 yen packs. It is from April 1979 or later, but the exact date is not confirmed. He may be in a January 1974 magazine karuta set that we could not see. The photo shows a copy mounted in the album.",
+  "noteKind": "open"
+},
+{
+  "id": "hatsune-miku-2009-sega-phone-card-1039",
+  "franchise": "Vocaloid",
+  "character": "Hatsune Miku",
+  "year": 2009,
+  "setInfo": "Sega ‘Hatsune Miku: Project DIVA’ shop bonus phone card #SPB-T-1039 (Japan, 2 July 2009)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hatsune-miku-2009-sega-phone-card-1039.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest official card of Miku we could date. Shops gave it to people who ordered the first Project DIVA game. Other shops had different phone cards the same day. Fan-made phone cards from 2007 do not count. It is an oddball, so a standard card follows.",
+  "noteKind": "info",
+  "released": "2009-07-02",
+  "oddball": true,
+  "ordinaryInstead": "hatsune-miku-2013-movic-precious-memories-01-001"
+},
+{
+  "id": "hatsune-miku-2013-movic-precious-memories-01-001",
+  "franchise": "Vocaloid",
+  "character": "Hatsune Miku",
+  "year": 2013,
+  "setInfo": "Movic Precious Memories ‘Hatsune Miku’ #01-001 ‘初音 ミク’ (‘Hatsune Miku’) (Japan, 9 March 2013)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hatsune-miku-2013-movic-precious-memories-01-001.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card we found of Miku. The Weiss Schwarz Project DIVA f trial deck came out the same day, so the two are tied. That date is Miku Day, because 3 and 9 can be read as ‘mi-ku’ in Japanese.",
+  "noteKind": "info",
+  "released": "2013-03-09"
+},
+{
+  "id": "chiikawa-2022-bandai-collection-card-gummy-1",
+  "franchise": "Chiikawa",
+  "character": "Chiikawa",
+  "year": 2022,
+  "setInfo": "Bandai Chiikawa Collection Card Gummy #01 ‘ちいかわ’ (‘Chiikawa’) (Japan, 13 June 2022, 30 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "chiikawa-2022-bandai-collection-card-gummy-1.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card set of the series we found. The cards were sold in packs with a gummy sweet, so this site counts them as standard, like gum cards. The picture is Bandai’s own.",
+  "noteKind": "info",
+  "released": "2022-06-13"
+},
+{
+  "id": "hachiware-2022-bandai-collection-card-gummy-1",
+  "franchise": "Chiikawa",
+  "character": "Hachiware",
+  "year": 2022,
+  "setInfo": "Bandai Chiikawa Collection Card Gummy #01 ‘ちいかわ’ (‘Chiikawa’) (Japan, 13 June 2022, 30 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hachiware-2022-bandai-collection-card-gummy-1.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Hachiware is in one of the comic panels on the back, on the right with blue ears. The card is about Chiikawa, so a card about Hachiware follows. The photo shows the back. The cards were sold in packs with a gummy sweet, so this site counts them as standard, like gum cards.",
+  "noteKind": "info",
+  "released": "2022-06-13",
+  "cameo": true,
+  "starringInstead": "hachiware-2022-bandai-collection-card-gummy-2"
+},
+{
+  "id": "hachiware-2022-bandai-collection-card-gummy-2",
+  "franchise": "Chiikawa",
+  "character": "Hachiware",
+  "year": 2022,
+  "setInfo": "Bandai Chiikawa Collection Card Gummy #02 ‘ハチワレ’ (‘Hachiware’) (Japan, 13 June 2022, 30 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hachiware-2022-bandai-collection-card-gummy-2.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card with Hachiware as the subject. The picture is Bandai’s own.",
+  "noteKind": "info",
+  "released": "2022-06-13"
+},
+{
+  "id": "usagi-2022-bandai-collection-card-gummy-3",
+  "franchise": "Chiikawa",
+  "character": "Usagi",
+  "year": 2022,
+  "setInfo": "Bandai Chiikawa Collection Card Gummy #03 ‘うさぎ’ (‘Usagi’) (Japan, 13 June 2022, 30 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "usagi-2022-bandai-collection-card-gummy-3.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card we found of Usagi, the rabbit from Chiikawa. This is not Usagi from Sailor Moon. The cards were sold in packs with a gummy sweet, so this site counts them as standard, like gum cards. The picture is Bandai’s own.",
+  "noteKind": "info",
+  "released": "2022-06-13"
+},
+{
+  "id": "labubu-2022-how2work-the-monsters-5",
+  "franchise": "The Monsters",
+  "character": "Labubu",
+  "year": 2022,
+  "setInfo": "How2Work The Monsters Series 1 #HW 05/84 ‘Labubu Original’ (Hong Kong, 1 December 2022, 84 cards and secret cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "labubu-2022-how2work-the-monsters-5.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest trading card found of Labubu, from the first card set for Kasing Lung’s The Monsters. The set seems to open with one ‘Original’ card for each monster: #03 is Tycoco and #04 is Spooky. We have not seen #01 and #02. Pop Mart figures also come with cards, and an early one could be older.",
+  "noteKind": "open",
+  "released": "2022-12-01"
 },
 {
   "id": "zorro-1958-topps-1",
