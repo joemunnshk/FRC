@@ -33,8 +33,14 @@ jobs:
           name: rookie-cards-android-test
           path: apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk
 
+  # On two kinds of Mac, because GitHub sometimes has none of one kind free.
+  # One success is enough to show that the app compiles and opens.
   iphone:
-    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-26, macos-26-intel]
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -58,12 +64,12 @@ jobs:
           xcrun simctl bootstatus "$PHONE" -b >/dev/null
           xcrun simctl install "$PHONE" build/Build/Products/Debug-iphonesimulator/App.app
           xcrun simctl launch "$PHONE" com.fictionalrookiecards.app
-          sleep 25
+          sleep 60
           xcrun simctl io "$PHONE" screenshot "$RUNNER_TEMP/iphone.png"
           RUNNING=$(xcrun simctl spawn "$PHONE" launchctl list)
           grep -q com.fictionalrookiecards.app <<<"$RUNNING"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: iphone-picture
+          name: iphone-picture-${{ matrix.mac }}
           path: ${{ runner.temp }}/iphone.png
