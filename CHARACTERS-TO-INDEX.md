@@ -302,4 +302,4 @@ Not added. What each one still needs:
 - **Tintin.** 'Voir et Savoir' chromos from about 1953 (Automobile, series 1, no. 1). Size and first series unsettled.
 - **Doraemon, Hellboy, Johnny Bravo.** Searched once, nothing dated or numbered found.
 
-Also not in the index, not yet searched: Asterix, Obelix, Lucky Luke, Moomin, Miffy, Felix the Cat, Robin Hood, Bambi, Dumbo, George Jetson, Edward Elric, Light Yagami, Spike Spiegel, Vash, Saitama, Inuyasha, Conan Edogawa, Lupin, Gromit, Shaun the Sheep, Postman Pat, Hiccup, Toothless, Coraline, Beetlejuice, Edward Scissorhands, Elvira, Ghostface, Pinhead, Leatherface, Invincible, Scott Pilgrim, Tank Girl, Bender, Bojack, Daria, Finn.
+Also not in the index, not yet searched: Asterix, Obelix, Lucky Luke, Moomin, Miffy, Felix the Cat, Robin Hood, Bambi, Dumbo, George Jetson, Edward Elric, Light Yagami, Spike Spiegel, Vash, Saitama, Inuyasha, Conan Edogawa, Lupin, Gromit, Shaun the Sheep, Postman Pat, Hiccup, Toothless, Coraline, Edward Scissorhands, Elvira, Invincible, Scott Pilgrim, Tank Girl, Bender, Bojack, Daria, Finn.

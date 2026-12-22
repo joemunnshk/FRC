@@ -57,7 +57,8 @@
     "H.E.R.B.I.E.",
     "Data",
     "The Tin Man",
-    "The Engineer"
+    "The Engineer",
+    "M3GAN"
   ],
   "droid": [
     "R2-D2",
@@ -72,7 +73,8 @@
     "C-3PO",
     "The Terminator",
     "T-1000",
-    "Data"
+    "Data",
+    "M3GAN"
   ],
   "wizard": [
     "Gandalf",
@@ -437,7 +439,15 @@
     "Khan Noonien Singh",
     "The Wicked Witch of the West",
     "Stay Puft Marshmallow Man",
-    "The Engineer"
+    "The Engineer",
+    "Leatherface",
+    "Ghostface",
+    "Pennywise",
+    "Pinhead",
+    "Art the Clown",
+    "Billy the Puppet",
+    "Count Orlok",
+    "M3GAN"
   ],
   "princess": [
     "Princess Leia",
@@ -475,7 +485,16 @@
     "Stay Puft Marshmallow Man",
     "Doomsday",
     "Gollum",
-    "Starro"
+    "Starro",
+    "The Wolf Man",
+    "The Mummy",
+    "The Creature",
+    "The Invisible Man",
+    "The Phantom",
+    "The Bride",
+    "Count Orlok",
+    "The Predator",
+    "Pennywise"
   ],
   "horror": [
     "Freddy Krueger",
@@ -487,7 +506,25 @@
     "Xenomorph",
     "BOB",
     "Stripe",
-    "Man-Thing"
+    "Man-Thing",
+    "The Wolf Man",
+    "The Mummy",
+    "The Creature",
+    "The Invisible Man",
+    "The Phantom",
+    "The Bride",
+    "Leatherface",
+    "Ghostface",
+    "Pennywise",
+    "Pinhead",
+    "Art the Clown",
+    "Billy the Puppet",
+    "Count Orlok",
+    "The Predator",
+    "Beetlejuice",
+    "Regan MacNeil",
+    "Annabelle",
+    "M3GAN"
   ],
   "vampire": [
     "Dracula",
@@ -496,7 +533,8 @@
     "Spike",
     "The Count",
     "Blade",
-    "Morbius"
+    "Morbius",
+    "Count Orlok"
   ],
   "dog": [
     "Pluto",
@@ -641,7 +679,8 @@
     "Brainiac",
     "Lobo",
     "Starro",
-    "General Zod"
+    "General Zod",
+    "The Predator"
   ],
   "dragon": [
     "Blue-Eyes White Dragon",
@@ -667,12 +706,15 @@
     "Vlad Plasmius",
     "Skulker",
     "Ghostfreak",
-    "Stay Puft Marshmallow Man"
+    "Stay Puft Marshmallow Man",
+    "Beetlejuice"
   ],
   "clown": [
     "Krusty the Clown",
     "The Joker",
-    "Buggy"
+    "Buggy",
+    "Pennywise",
+    "Art the Clown"
   ],
   "mob": [
     "Tony Soprano",
@@ -3126,7 +3168,8 @@
     "Chilli"
   ],
   "puppet": [
-    "Pinocchio"
+    "Pinocchio",
+    "Billy the Puppet"
   ],
   "teen titans go": [
     "Robin",
@@ -3255,5 +3298,48 @@
   ],
   "cowboys": [
     "Jonah Hex"
+  ],
+  "universal monsters": [
+    "The Wolf Man",
+    "The Mummy",
+    "The Creature",
+    "The Invisible Man",
+    "The Phantom",
+    "The Bride",
+    "Dracula",
+    "Frankenstein's Monster"
+  ],
+  "classic monsters": [
+    "The Wolf Man",
+    "The Mummy",
+    "The Creature",
+    "The Invisible Man",
+    "The Phantom",
+    "The Bride",
+    "Dracula",
+    "Frankenstein's Monster",
+    "Count Orlok"
+  ],
+  "slasher": [
+    "Leatherface",
+    "Ghostface",
+    "Art the Clown",
+    "Freddy Krueger",
+    "Jason Voorhees",
+    "Michael Myers",
+    "Chucky"
+  ],
+  "werewolf": [
+    "The Wolf Man"
+  ],
+  "killer doll": [
+    "Annabelle",
+    "M3GAN",
+    "Chucky"
+  ],
+  "doll": [
+    "Annabelle",
+    "M3GAN",
+    "Billy the Puppet"
   ]
 }
