@@ -103,8 +103,8 @@
 /franchise/super-mario/  /franchise/nintendo/   301
 
 # The Splatoon sticker wafer came after the playing cards (13 Dec 2026).
-/cards/inkling-2016-bandai-splatoon   /cards/inkling-2016-nintendo-splatoon/   301
-/cards/inkling-2016-bandai-splatoon/  /cards/inkling-2016-nintendo-splatoon/   301
+/cards/inkling-2016-bandai-splatoon   /cards/inkling-2016-nintendo-splatoon-ace-of-spades/   301
+/cards/inkling-2016-bandai-splatoon/  /cards/inkling-2016-nintendo-splatoon-ace-of-spades/   301
 
 # Earlier Naughty Dog cards found (13 Dec 2026).
 /cards/joel-2025-secret-lair   /cards/joel-2025-panini-ps30/   301
@@ -232,6 +232,28 @@
 /cards/kazuya-mishima-1998-namco-official-001  /cards/kazuya-mishima-1996-ohsato-tekken-2-3/  301
 /cards/kazuya-mishima-1998-namco-official-001/  /cards/kazuya-mishima-1996-ohsato-tekken-2-3/  301
 
+/cards/inkling-2016-nintendo-splatoon   /cards/inkling-2016-nintendo-splatoon-ace-of-spades/   301
+/cards/inkling-2016-nintendo-splatoon/  /cards/inkling-2016-nintendo-splatoon-ace-of-spades/   301
+/cards/sora-2004-tomy-kingdom-p01   /cards/sora-2002-tomy-sticker-1/   301
+/cards/sora-2004-tomy-kingdom-p01/  /cards/sora-2002-tomy-sticker-1/   301
+/cards/riku-2004-tomy-kingdom-p09   /cards/riku-2002-tomy-sticker-2/   301
+/cards/riku-2004-tomy-kingdom-p09/  /cards/riku-2002-tomy-sticker-2/   301
+/cards/scoobydoo-1974-scooby   /cards/scooby-doo-1971-mattel-scooby-doo/   301
+/cards/scoobydoo-1974-scooby/  /cards/scooby-doo-1971-mattel-scooby-doo/   301
+/cards/shaggy-1974-wonder-bread-6   /cards/shaggy-1971-mattel-scooby-doo/   301
+/cards/shaggy-1974-wonder-bread-6/  /cards/shaggy-1971-mattel-scooby-doo/   301
+/cards/velma-1974-wonder-bread-6   /cards/velma-1971-mattel-scooby-doo-title/   301
+/cards/velma-1974-wonder-bread-6/  /cards/velma-1971-mattel-scooby-doo-title/   301
+/cards/daphne-1974-wonder-bread-23   /cards/daphne-1971-mattel-scooby-doo/   301
+/cards/daphne-1974-wonder-bread-23/  /cards/daphne-1971-mattel-scooby-doo/   301
+/cards/krusty-the-clown-1990-diamond-the-89   /cards/krusty-the-clown-1990-topps-2/   301
+/cards/krusty-the-clown-1990-diamond-the-89/  /cards/krusty-the-clown-1990-topps-2/   301
+/cards/milhouse-van-houten-1991-panini-the-68   /cards/milhouse-van-houten-1990-topps-25/   301
+/cards/milhouse-van-houten-1991-panini-the-68/  /cards/milhouse-van-houten-1990-topps-25/   301
+/cards/edna-krabappel-1991-panini-the-71   /cards/edna-krabappel-1990-topps-25/   301
+/cards/edna-krabappel-1991-panini-the-71/  /cards/edna-krabappel-1990-topps-25/   301
+/cards/barney-gumble-1991-panini-the-128   /cards/barney-gumble-1990-topps-25/   301
+/cards/barney-gumble-1991-panini-the-128/  /cards/barney-gumble-1990-topps-25/   301
 # Dynamic rules (placeholders or *) must stay last. Cloudflare Pages counts
 # every rule below the first dynamic one against its 100 dynamic redirects
 # and silently drops the rest; 49 card redirects were lost that way.

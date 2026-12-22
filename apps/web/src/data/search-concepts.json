@@ -74,7 +74,10 @@
     "BB-8",
     "K-2SO",
     "IG-88",
-    "Genji"
+    "Genji",
+    "K-9",
+    "Rosie",
+    "Alpha 5"
   ],
   "droid": [
     "R2-D2",
@@ -93,7 +96,11 @@
     "The Terminator",
     "T-1000",
     "Data",
-    "M3GAN"
+    "M3GAN",
+    "Android 18",
+    "Android 17",
+    "Android 16",
+    "Android 8"
   ],
   "wizard": [
     "Gandalf",
@@ -660,7 +667,8 @@
     "Sensei",
     "Stealth Elf",
     "Itachi Uchiha",
-    "Gaara"
+    "Gaara",
+    "@Naruto"
   ],
   "turtle": [
     "Leonardo",
@@ -670,7 +678,10 @@
     "Leonardo, Michelangelo, Donatello & Raphael",
     "Koopa Troopa",
     "Bowser",
-    "Draciel"
+    "Draciel",
+    "Splinter",
+    "April O’Neil",
+    "Casey Jones"
   ],
   "pirate": [
     "Monkey D. Luffy",
@@ -684,7 +695,8 @@
     "Rockhopper",
     "Nico Robin",
     "Portgas D. Ace",
-    "Captain Hook"
+    "Captain Hook",
+    "@One Piece"
   ],
   "detective": [
     "Sherlock Holmes",
@@ -733,7 +745,8 @@
     "Lobo",
     "Starro",
     "General Zod",
-    "The Predator"
+    "The Predator",
+    "Kang and Kodos"
   ],
   "dragon": [
     "Blue-Eyes White Dragon",
@@ -752,7 +765,9 @@
     "Mushu",
     "Toothless",
     "Maleficent",
-    "Smaug"
+    "Smaug",
+    "Shenron",
+    "Red-Eyes Black Dragon"
   ],
   "ghost": [
     "Slimer",
@@ -767,7 +782,9 @@
     "Beetlejuice",
     "No-Face",
     "Inky",
-    "Clyde"
+    "Clyde",
+    "Casper",
+    "Spooky"
   ],
   "clown": [
     "Krusty the Clown",
@@ -800,7 +817,9 @@
   ],
   "dinosaur": [
     "Dino",
-    "Yoshi"
+    "Yoshi",
+    "Tyrannosaurus Rex",
+    "Velociraptor"
   ],
   "spidey": [
     "Spider-Man",
@@ -1356,13 +1375,16 @@
     "Donatello",
     "Raphael",
     "Leonardo, Michelangelo, Donatello & Raphael",
-    "The Shredder"
+    "The Shredder",
+    "@Teenage Mutant Ninja Turtles"
   ],
   "mystery inc": [
     "Scooby-Doo",
     "Shaggy Rogers",
     "Velma Dinkley",
-    "Daphne Blake"
+    "Daphne Blake",
+    "Fred Jones",
+    "Scrappy-Doo"
   ],
   "sensational six": [
     "Mickey Mouse",
@@ -1627,7 +1649,8 @@
     "Mr. Krabs",
     "Plankton",
     "Sandy Cheeks",
-    "Gary the Snail"
+    "Gary the Snail",
+    "@SpongeBob SquarePants"
   ],
   "pride lands": [
     "Simba",
@@ -1730,7 +1753,9 @@
     "Edna Krabappel",
     "Groundskeeper Willie",
     "Kent Brockman",
-    "Nelson Muntz"
+    "Nelson Muntz",
+    "@The Simpsons",
+    "Itchy & Scratchy"
   ],
   "springfield elementary": [
     "Bart Simpson",
@@ -1787,7 +1812,9 @@
     "Foghorn Leghorn",
     "Pepé Le Pew",
     "Speedy Gonzales",
-    "Tasmanian Devil"
+    "Tasmanian Devil",
+    "@Looney Tunes",
+    "Lola Bunny"
   ],
   "acme": [
     "Wile E. Coyote",
@@ -1967,7 +1994,9 @@
   "arcane": [
     "Jinx",
     "Vi",
-    "Jayce"
+    "Jayce",
+    "Caitlyn",
+    "Ekko"
   ],
   "ionia": [
     "Ahri",
@@ -2050,7 +2079,8 @@
     "Yamcha",
     "Oolong",
     "Puar",
-    "Nappa"
+    "Nappa",
+    "@Dragon Ball"
   ],
   "shadow moses": [
     "Solid Snake",
@@ -2320,7 +2350,9 @@
   ],
   "blizzard": [
     "@Warcraft",
-    "@Overwatch"
+    "@Overwatch",
+    "@StarCraft",
+    "@Diablo"
   ],
   "riot games": [
     "@League of Legends"
@@ -2393,7 +2425,11 @@
     "@The Legend of Korra",
     "@Teenage Mutant Ninja Turtles",
     "@Dora the Explorer",
-    "@Paw Patrol"
+    "@Paw Patrol",
+    "@The Fairly OddParents",
+    "@The Ren & Stimpy Show",
+    "@Rugrats",
+    "Reptar"
   ],
   "hbo": [
     "@Game of Thrones",
@@ -2915,7 +2951,14 @@
   ],
   "duelist": [
     "Yugi Muto",
-    "Seto Kaiba"
+    "Seto Kaiba",
+    "Joey Wheeler (Katsuya Jonouchi)",
+    "Téa Gardner",
+    "Maximillion Pegasus",
+    "Mai Valentine",
+    "Jaden Yuki",
+    "Yami Marik",
+    "Yami Bakura"
   ],
   "penguin": [
     "Rockhopper",
@@ -3381,7 +3424,8 @@
     "Peter Venkman",
     "Ray Stantz",
     "Egon Spengler",
-    "Winston Zeddemore"
+    "Winston Zeddemore",
+    "@Ghostbusters"
   ],
   "ghostbusters": [
     "Peter Venkman",
@@ -3400,7 +3444,8 @@
     "Big Bird",
     "Cookie Monster",
     "Elmo",
-    "The Count"
+    "The Count",
+    "@Sesame Street"
   ],
   "oz": [
     "Dorothy Gale",
@@ -3637,7 +3682,9 @@
     "Bullseye"
   ],
   "fairy": [
-    "Tinker Bell"
+    "Tinker Bell",
+    "Cosmo",
+    "Wanda"
   ],
   "fish": [
     "Marlin",
@@ -3931,5 +3978,375 @@
     "Smaug",
     "Thorin Oakenshield",
     "Gandalf"
+  ],
+  "saiyan": [
+    "Raditz",
+    "Goten",
+    "Gotenks",
+    "Vegito",
+    "Gogeta",
+    "Broly",
+    "Bardock"
+  ],
+  "fusion": [
+    "Gotenks",
+    "Vegito",
+    "Gogeta"
+  ],
+  "z fighter": [
+    "Tien Shinhan",
+    "Chiaotzu",
+    "Goten",
+    "Videl"
+  ],
+  "ginyu force": [
+    "Captain Ginyu"
+  ],
+  "god of destruction": [
+    "Beerus"
+  ],
+  "straw hat": [
+    "Franky",
+    "Brook",
+    "Jinbe",
+    "Nefertari Vivi"
+  ],
+  "warlord of the sea": [
+    "Boa Hancock",
+    "Trafalgar Law",
+    "Donquixote Doflamingo",
+    "Crocodile",
+    "Dracule Mihawk",
+    "Jinbe",
+    "Blackbeard"
+  ],
+  "yonko": [
+    "Kaido",
+    "Big Mom",
+    "Whitebeard",
+    "Blackbeard"
+  ],
+  "emperor of the sea": [
+    "Kaido",
+    "Big Mom",
+    "Whitebeard",
+    "Blackbeard"
+  ],
+  "supernova": [
+    "Trafalgar Law"
+  ],
+  "one piece": [
+    "@One Piece"
+  ],
+  "hidden leaf": [
+    "Hinata Hyuga",
+    "Rock Lee",
+    "Shikamaru Nara",
+    "Jiraiya",
+    "Tsunade",
+    "Minato Namikaze",
+    "Might Guy",
+    "Neji Hyuga"
+  ],
+  "sannin": [
+    "Jiraiya",
+    "Tsunade",
+    "Orochimaru"
+  ],
+  "hokage": [
+    "Tsunade",
+    "Minato Namikaze"
+  ],
+  "akatsuki": [
+    "Obito Uchiha",
+    "Pain"
+  ],
+  "uchiha": [
+    "Madara Uchiha",
+    "Obito Uchiha"
+  ],
+  "hyuga": [
+    "Hinata Hyuga",
+    "Neji Hyuga"
+  ],
+  "tailed beast": [
+    "Kurama"
+  ],
+  "hashira": [
+    "Giyu Tomioka",
+    "Kyojuro Rengoku",
+    "Shinobu Kocho",
+    "Tengen Uzui"
+  ],
+  "demon slayer corps": [
+    "Zenitsu Agatsuma",
+    "Inosuke Hashibira",
+    "Giyu Tomioka",
+    "Kyojuro Rengoku"
+  ],
+  "demon": [
+    "Nezuko Kamado",
+    "Muzan Kibutsuji",
+    "Akaza"
+  ],
+  "jujutsu sorcerer": [
+    "Megumi Fushiguro",
+    "Nobara Kugisaki",
+    "Kento Nanami",
+    "Yuta Okkotsu",
+    "Suguru Geto"
+  ],
+  "curse": [
+    "Ryomen Sukuna"
+  ],
+  "duel monster": [
+    "Kuriboh",
+    "Red-Eyes Black Dragon"
+  ],
+  "soul reaper": [
+    "Rukia Kuchiki",
+    "Renji Abarai",
+    "Byakuya Kuchiki",
+    "Toshiro Hitsugaya",
+    "Sosuke Aizen",
+    "Kenpachi Zaraki"
+  ],
+  "bleach": [
+    "@Bleach"
+  ],
+  "class 1-a": [
+    "Katsuki Bakugo",
+    "Shoto Todoroki",
+    "Ochaco Uraraka"
+  ],
+  "my hero": [
+    "@My Hero Academia"
+  ],
+  "hunter": [
+    "@Hunter x Hunter"
+  ],
+  "digimon": [
+    "@Digimon"
+  ],
+  "digidestined": [
+    "Tai Kamiya",
+    "Matt Ishida"
+  ],
+  "forger family": [
+    "Loid Forger",
+    "Yor Forger",
+    "Bond"
+  ],
+  "devil hunter": [
+    "Power",
+    "Makima",
+    "Aki Hayakawa"
+  ],
+  "chainsaw man": [
+    "@Chainsaw Man"
+  ],
+  "yu yu hakusho": [
+    "@Yu Yu Hakusho"
+  ],
+  "sailor scout": [
+    "Sailor Pluto",
+    "Sailor Uranus",
+    "Sailor Neptune",
+    "Sailor Saturn"
+  ],
+  "sailor soldier": [
+    "Sailor Pluto",
+    "Sailor Uranus",
+    "Sailor Neptune",
+    "Sailor Saturn"
+  ],
+  "sailor moon": [
+    "@Sailor Moon"
+  ],
+  "joestar": [
+    "Joseph Joestar",
+    "Josuke Higashikata",
+    "Giorno Giovanna",
+    "Jolyne Cujoh"
+  ],
+  "jojo": [
+    "@JoJo's Bizarre Adventure"
+  ],
+  "south park": [
+    "@South Park"
+  ],
+  "bedrock": [
+    "@The Flintstones"
+  ],
+  "muppet": [
+    "@The Muppets",
+    "@Sesame Street"
+  ],
+  "hanna-barbera": [
+    "@Yogi Bear",
+    "@Huckleberry Hound",
+    "@Quick Draw McGraw",
+    "@Top Cat",
+    "@Wacky Races",
+    "@The Jetsons",
+    "@The Flintstones",
+    "Rosie",
+    "Fred Jones",
+    "Scrappy-Doo",
+    "George Jetson"
+  ],
+  "jetson": [
+    "@The Jetsons",
+    "Rosie",
+    "George Jetson"
+  ],
+  "animaniacs": [
+    "@Animaniacs"
+  ],
+  "cartoon network": [
+    "@The Powerpuff Girls",
+    "@Dexter's Laboratory",
+    "@Adventure Time",
+    "@Steven Universe",
+    "@Samurai Jack",
+    "@Johnny Bravo",
+    "@Ed, Edd n Eddy",
+    "@Regular Show",
+    "@The Amazing World of Gumball"
+  ],
+  "pony": [
+    "@My Little Pony"
+  ],
+  "mane six": [
+    "Twilight Sparkle",
+    "Pinkie Pie",
+    "Applejack",
+    "Rainbow Dash",
+    "Rarity",
+    "Fluttershy"
+  ],
+  "champion of runeterra": [
+    "@League of Legends"
+  ],
+  "assassin": [
+    "@Assassin's Creed"
+  ],
+  "warcraft": [
+    "@Warcraft"
+  ],
+  "starcraft": [
+    "@StarCraft"
+  ],
+  "mass effect": [
+    "@Mass Effect"
+  ],
+  "foot clan": [
+    "Bebop",
+    "Rocksteady",
+    "Krang",
+    "Baxter Stockman"
+  ],
+  "autobot": [
+    "Jazz (Transformers)",
+    "Ironhide",
+    "Ratchet (Transformers)",
+    "Prowl",
+    "Grimlock",
+    "Jetfire",
+    "Hot Rod",
+    "Arcee"
+  ],
+  "decepticon": [
+    "Starscream",
+    "Soundwave",
+    "Shockwave"
+  ],
+  "transformers": [
+    "@Transformers"
+  ],
+  "g.i. joe": [
+    "@G.I. Joe"
+  ],
+  "cobra": [
+    "Cobra Commander",
+    "Storm Shadow",
+    "Baroness",
+    "Destro"
+  ],
+  "eternia": [
+    "@Masters of the Universe"
+  ],
+  "power rangers": [
+    "@Power Rangers"
+  ],
+  "doctor who": [
+    "@Doctor Who"
+  ],
+  "indiana jones": [
+    "@Indiana Jones"
+  ],
+  "jurassic park": [
+    "@Jurassic Park"
+  ],
+  "terminator": [
+    "@Terminator"
+  ],
+  "matrix": [
+    "@The Matrix"
+  ],
+  "peanuts": [
+    "@Peanuts"
+  ],
+  "smurf": [
+    "@The Smurfs"
+  ],
+  "popeye": [
+    "@Popeye"
+  ],
+  "hunger games": [
+    "@The Hunger Games"
+  ],
+  "bond villain": [
+    "Goldfinger",
+    "Oddjob",
+    "Jaws (James Bond)"
+  ],
+  "james bond": [
+    "@James Bond"
+  ],
+  "mi6": [
+    "M (James Bond)",
+    "Q (James Bond)",
+    "Miss Moneypenny"
+  ],
+  "thundercats": [
+    "@ThunderCats"
+  ],
+  "adventure time": [
+    "@Adventure Time"
+  ],
+  "crystal gem": [
+    "Garnet (Steven Universe)",
+    "Amethyst (Steven Universe)",
+    "Pearl (Steven Universe)"
+  ],
+  "thunderbird": [
+    "@Thunderbirds"
+  ],
+  "tracy brother": [
+    "Virgil Tracy",
+    "John Tracy",
+    "Scott Tracy",
+    "Gordon Tracy",
+    "Alan Tracy"
+  ],
+  "moomin": [
+    "@Moomin"
+  ],
+  "woody woodpecker": [
+    "@Woody Woodpecker"
+  ],
+  "gaul": [
+    "@Asterix"
   ]
 }
