@@ -15,6 +15,7 @@ EXTRA = {
     "spiderman-1966-donruss-psa.jpg": 1,
     "avengers-1966-donruss-psa.jpg": 1,
     "superman-1940-gum-inc-psa.jpg": 1,
+    "superman-1940-leader-novelty-1-cgc.jpg": 1,
     "catwoman-1966-topps-psa.jpg": 1,
     "lisa-simpson-1990-topps-psa.jpg": 1,
     "buzz-lightyear-1995-skybox-psa.jpg": 1,
