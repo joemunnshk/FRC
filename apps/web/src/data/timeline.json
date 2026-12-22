@@ -283,17 +283,21 @@
  },
  {
   "kind": "first",
-  "id": "disney-princess-1938-menier",
-  "year": 1938,
-  "date": "1938",
+  "id": "snow-white-1937-pepys-1",
+  "year": 1937,
+  "date": "1937",
   "name": "Snow White",
-  "text": "Her first cards came free with French chocolate bars.",
-  "set": "Chocolat Menier Snow White and the Seven Dwarfs trade cards (France), shown: N° 60, asleep in the dwarfs’ beds",
-  "credit": null,
-  "image": "cards/disneyprincess.jpg",
+  "text": "Her first card is from a British family card game.",
+  "set": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 1 ‘Snow White’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+  "credit": {
+   "what": "Scan from",
+   "name": "The World of Playing Cards",
+   "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+  },
+  "image": "cards/snow-white-1937-pepys-1.jpg",
   "w": 800,
   "h": 1120,
-  "turn": -1
+  "turn": 0
  },
  {
   "kind": "first",

@@ -59,7 +59,10 @@
     "The Tin Man",
     "The Engineer",
     "M3GAN",
-    "Doraemon"
+    "Doraemon",
+    "WALL·E",
+    "EVE",
+    "Baymax"
   ],
   "droid": [
     "R2-D2",
@@ -451,7 +454,18 @@
     "M3GAN",
     "Frieza",
     "Cell",
-    "Majin Buu"
+    "Majin Buu",
+    "The Evil Queen",
+    "Maleficent",
+    "Ursula",
+    "Cruella de Vil",
+    "Captain Hook",
+    "Gaston",
+    "Shere Khan",
+    "Hades",
+    "Hans",
+    "Lotso",
+    "Syndrome"
   ],
   "princess": [
     "Princess Leia",
@@ -550,7 +564,9 @@
     "Marshall",
     "Isabelle",
     "Wallace",
-    "Rowlf the Dog"
+    "Rowlf the Dog",
+    "Slinky Dog",
+    "Dug"
   ],
   "cat": [
     "Sylvester",
@@ -562,7 +578,8 @@
     "Puss in Boots",
     "The Cat in the Hat",
     "Doraemon",
-    "Hachiware"
+    "Hachiware",
+    "The Cheshire Cat"
   ],
   "mouse": [
     "Mickey Mouse",
@@ -583,12 +600,18 @@
     "Paddington Bear",
     "Rilakkuma",
     "Tenderheart Bear",
-    "Herbert P. Bear"
+    "Herbert P. Bear",
+    "Baloo",
+    "Lotso"
   ],
   "rabbit": [
     "Bugs Bunny",
     "Cream the Rabbit",
-    "Usagi"
+    "Usagi",
+    "Thumper",
+    "The White Rabbit",
+    "Rabbit",
+    "Judy Hopps"
   ],
   "bunny": [
     "Bugs Bunny",
@@ -642,7 +665,8 @@
     "Jack Sparrow",
     "Rockhopper",
     "Nico Robin",
-    "Portgas D. Ace"
+    "Portgas D. Ace",
+    "Captain Hook"
   ],
   "detective": [
     "Sherlock Holmes",
@@ -706,7 +730,10 @@
     "Drago",
     "Hydranoid",
     "Naga",
-    "Cynder"
+    "Cynder",
+    "Mushu",
+    "Toothless",
+    "Maleficent"
   ],
   "ghost": [
     "Slimer",
@@ -783,7 +810,15 @@
   ],
   "dwarf": [
     "Gimli",
-    "Boris Brightbeard"
+    "Boris Brightbeard",
+    "Dopey",
+    "Grumpy",
+    "Doc",
+    "Sleepy",
+    "Happy",
+    "Bashful",
+    "Sneezy",
+    "Snow White"
   ],
   "mcu": [
     "Iron Man",
@@ -1550,12 +1585,14 @@
     "Scar",
     "Timon",
     "Pumbaa",
-    "Rafiki"
+    "Rafiki",
+    "@The Lion King"
   ],
   "hundred acre wood": [
     "Winnie-the-Pooh",
     "Tigger",
-    "Christopher Robin"
+    "Christopher Robin",
+    "@Winnie-the-Pooh"
   ],
   "muppets": [
     "Kermit the Frog",
@@ -2268,7 +2305,13 @@
     "@Monsters, Inc.",
     "@Finding Nemo",
     "@The Incredibles",
-    "@Cars"
+    "@Cars",
+    "@Up",
+    "@WALL·E",
+    "@Ratatouille",
+    "@Inside Out",
+    "@Coco",
+    "@Brave"
   ],
   "hanna barbera": [
     "@The Flintstones",
@@ -3036,7 +3079,8 @@
     "Donald Duck",
     "Goofy",
     "Pluto",
-    "Clarabelle Cow"
+    "Clarabelle Cow",
+    "@Disney"
   ],
   "cow": [
     "Clarabelle Cow"
@@ -3305,7 +3349,8 @@
     "The Cowardly Lion"
   ],
   "shark": [
-    "King Shark"
+    "King Shark",
+    "Bruce"
   ],
   "gunslinger": [
     "Jonah Hex"
@@ -3392,5 +3437,165 @@
     "Hachiware",
     "Usagi",
     "Labubu"
+  ],
+  "seven dwarfs": [
+    "Dopey",
+    "Grumpy",
+    "Doc",
+    "Sleepy",
+    "Happy",
+    "Bashful",
+    "Sneezy",
+    "Snow White"
+  ],
+  "dwarfs": [
+    "Dopey",
+    "Grumpy",
+    "Doc",
+    "Sleepy",
+    "Happy",
+    "Bashful",
+    "Sneezy"
+  ],
+  "snow white and the seven dwarfs": [
+    "Dopey",
+    "Grumpy",
+    "Doc",
+    "Sleepy",
+    "Happy",
+    "Bashful",
+    "Sneezy",
+    "Snow White",
+    "The Evil Queen"
+  ],
+  "dreamworks": [
+    "@Shrek",
+    "@How to Train Your Dragon",
+    "@Kung Fu Panda"
+  ],
+  "disney villain": [
+    "The Evil Queen",
+    "Maleficent",
+    "Ursula",
+    "Jafar",
+    "Scar",
+    "Cruella de Vil",
+    "Captain Hook",
+    "Gaston",
+    "Shere Khan",
+    "Kaa",
+    "Hades",
+    "Hans",
+    "Iago",
+    "Lotso",
+    "Syndrome",
+    "Randall Boggs",
+    "The Queen of Hearts"
+  ],
+  "pooh": [
+    "@Winnie-the-Pooh"
+  ],
+  "duck family": [
+    "Donald Duck",
+    "Daisy Duck",
+    "Scrooge McDuck",
+    "Huey, Dewey and Louie"
+  ],
+  "emotion": [
+    "Joy",
+    "Sadness",
+    "Anger",
+    "Fear",
+    "Disgust",
+    "Anxiety"
+  ],
+  "andy's toys": [
+    "@Toy Story"
+  ],
+  "pixar toy": [
+    "@Toy Story"
+  ],
+  "toy": [
+    "Woody",
+    "Buzz Lightyear",
+    "Jessie",
+    "Rex",
+    "Hamm",
+    "Slinky Dog",
+    "Mr. Potato Head",
+    "Bo Peep",
+    "Bullseye",
+    "Lotso",
+    "Forky",
+    "The Aliens"
+  ],
+  "superhero family": [
+    "Mr. Incredible",
+    "Elastigirl",
+    "Violet Parr",
+    "Dash Parr",
+    "Jack-Jack"
+  ],
+  "parr family": [
+    "Mr. Incredible",
+    "Elastigirl",
+    "Violet Parr",
+    "Dash Parr",
+    "Jack-Jack"
+  ],
+  "incredible": [
+    "@The Incredibles"
+  ],
+  "hyena": [
+    "Shenzi, Banzai and Ed"
+  ],
+  "arendelle": [
+    "@Frozen"
+  ],
+  "agrabah": [
+    "@Aladdin"
+  ],
+  "enchanted castle": [
+    "@Beauty and the Beast"
+  ],
+  "under the sea": [
+    "@The Little Mermaid"
+  ],
+  "wonderland": [
+    "@Alice in Wonderland"
+  ],
+  "neverland": [
+    "@Peter Pan"
+  ],
+  "horse": [
+    "Bullseye"
+  ],
+  "fairy": [
+    "Tinker Bell"
+  ],
+  "fish": [
+    "Marlin",
+    "Dory",
+    "Nemo",
+    "Flounder"
+  ],
+  "clownfish": [
+    "Marlin",
+    "Nemo"
+  ],
+  "panda": [
+    "Po"
+  ],
+  "gingerbread": [
+    "Gingerbread Man"
+  ],
+  "puyo": [
+    "@Puyo Puyo"
+  ],
+  "jungle book": [
+    "@The Jungle Book"
+  ],
+  "man-cub": [
+    "Mowgli"
   ]
 }

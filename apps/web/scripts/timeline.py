@@ -17,7 +17,7 @@ data = lambda f: json.load(open(os.path.join(WEB, 'src/data', f)))
 FEATURED = """
 don-quixote-1819-cartes-a-rire-knave-diamonds sherlock-holmes-1902-ogdens-432
 peter-pan-1911-international-card-co dorothy-gale-1925-exhibit-w404 mickey-mouse-1935-gum-inc
-popeye-1933-orbit tarzan-1934-schutter-johnson-isis-1 donald-duck-1938-castell disney-princess-1938-menier
+popeye-1933-orbit tarzan-1934-schutter-johnson-isis-1 donald-duck-1938-castell snow-white-1937-pepys-1
 superman-1940-leader-novelty-1 lex-luthor-1940-gum-inc frankenstein-1947-hollywood-starstamps-u4
 woody-1953-carnation godzilla-1950s-menko bugs-bunny-1964-primrose james-bond-1965-philadelphia
 avengers-1966-donruss spiderman-1966-donruss mcu-1966-donruss-ironman hulk-1966-donruss batman-1966-topps

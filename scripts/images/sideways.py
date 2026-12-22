@@ -12,6 +12,7 @@ import json, os
 here = os.path.dirname(os.path.abspath(__file__))
 # Sideways inside an upright slab or photo. 1 = clockwise, -1 = anticlockwise.
 EXTRA = {
+    'ridley-1989-opc-metroid-6': 1, 'alex-kidd-1996-sega-freaks-97': -1,
     "spiderman-1966-donruss-psa.jpg": 1,
     "avengers-1966-donruss-psa.jpg": 1,
     "superman-1940-gum-inc-psa.jpg": 1,

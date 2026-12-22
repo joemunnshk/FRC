@@ -587,11 +587,36 @@
     }
   },
   {
+    "id": "snow-white-1937-pepys-1",
+    "franchise": "Disney Princess",
+    "character": "Snow White",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 1 ‘Snow White’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snow-white-1937-pepys-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card of the game. It was ready by late 1937 or early 1938, before the French Menier cards of December 1938. The same picture is #1 in all four suits. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "disney-princess-1938-menier"
+  },
+  {
     "id": "disney-princess-1938-menier",
     "franchise": "Disney Princess",
     "character": "Snow White",
     "year": 1938,
-    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs trade cards (France), shown: N° 60, asleep in the dwarfs’ beds",
+    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs #2 (France, December 1938, 180 cards), shown: N° 60, asleep in the dwarfs’ beds",
     "rawPriceUsd": "$6 – $20",
     "rawMedian": "$11",
     "rawMedianFromRange": true,
@@ -602,9 +627,582 @@
     "revenueBillions": 45.4,
     "categories": [
       "media",
+      "ordinary-only"
+    ],
+    "note": "Her first standard card. Card #1 shows only the castle, and #2 shows Snow White on her own. The photo is of #60. The Pepys card game is older, but it is a family card game."
+  },
+  {
+    "id": "the-evil-queen-1937-pepys-6",
+    "franchise": "Disney Princess",
+    "character": "The Evil Queen",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 6 ‘The Queen and Huntsman’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-evil-queen-1937-pepys-6.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "The game was ready by late 1937 or early 1938. She sits on the throne and shares the picture with the huntsman. A family card game, so it is an oddball. The same picture is #6 in all four suits.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "the-evil-queen-1938-menier-3"
+  },
+  {
+    "id": "the-evil-queen-1938-menier-3",
+    "franchise": "Disney Princess",
+    "character": "The Evil Queen",
+    "year": 1938,
+    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs #3 (France, December 1938, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-evil-queen-1938-menier-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Snow White Museum",
+      "url": "https://snowwhitemuseum.com/merchandising/food/chocolat-meniers-1938-snow-white-albums-and-merchandise/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her first standard card found. It is the first card of her in the set, after the castle and Snow White. Barratt’s British Snow White cards came later, in about 1940.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dopey-1937-pepys-7",
+    "franchise": "Disney Princess",
+    "character": "Dopey",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 7 ‘The Seven Dwarfs’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dopey-1937-pepys-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The game was ready by late 1937 or early 1938. All seven dwarfs are on the card, so each is only one of a group. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "dopey-1937-pepys-10",
+    "oddball": true,
+    "ordinaryInstead": "dopey-1938-menier-64"
+  },
+  {
+    "id": "dopey-1937-pepys-10",
+    "franchise": "Disney Princess",
+    "character": "Dopey",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 10 ‘Dopey’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dopey-1937-pepys-10.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own card in the same game. It is still an oddball, so a standard card follows.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "dopey-1938-menier-64"
+  },
+  {
+    "id": "dopey-1938-menier-64",
+    "franchise": "Disney Princess",
+    "character": "Dopey",
+    "year": 1938,
+    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs #64 (France, December 1938, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dopey-1938-menier-64.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Snow White Museum",
+      "url": "https://snowwhitemuseum.com/merchandising/food/chocolat-meniers-1938-snow-white-albums-and-merchandise/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. Each dwarf is also one of the group on lower numbers, such as #62.",
+    "noteKind": "info"
+  },
+  {
+    "id": "grumpy-1937-pepys-7",
+    "franchise": "Disney Princess",
+    "character": "Grumpy",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 7 ‘The Seven Dwarfs’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "grumpy-1937-pepys-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The game was ready by late 1937 or early 1938. All seven dwarfs are on the card, so each is only one of a group. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "grumpy-1937-pepys-11",
+    "oddball": true,
+    "ordinaryInstead": "grumpy-1938-menier-68"
+  },
+  {
+    "id": "grumpy-1937-pepys-11",
+    "franchise": "Disney Princess",
+    "character": "Grumpy",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 11 ‘Grumpy’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "grumpy-1937-pepys-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own card in the same game. It is still an oddball, so a standard card follows.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "grumpy-1938-menier-68"
+  },
+  {
+    "id": "grumpy-1938-menier-68",
+    "franchise": "Disney Princess",
+    "character": "Grumpy",
+    "year": 1938,
+    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs #68 (France, December 1938, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "grumpy-1938-menier-68.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Snow White Museum",
+      "url": "https://snowwhitemuseum.com/merchandising/food/chocolat-meniers-1938-snow-white-albums-and-merchandise/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. Each dwarf is also one of the group on lower numbers, such as #62.",
+    "noteKind": "info"
+  },
+  {
+    "id": "doc-1937-pepys-7",
+    "franchise": "Disney Princess",
+    "character": "Doc",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 7 ‘The Seven Dwarfs’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "doc-1937-pepys-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The game was ready by late 1937 or early 1938. All seven dwarfs are on the card, so each is only one of a group. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "doc-1937-pepys-10",
+    "oddball": true,
+    "ordinaryInstead": "doc-1938-menier-75"
+  },
+  {
+    "id": "doc-1937-pepys-10",
+    "franchise": "Disney Princess",
+    "character": "Doc",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 10 ‘Doc’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "doc-1937-pepys-10.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own card in the same game. It is still an oddball, so a standard card follows.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "doc-1938-menier-75"
+  },
+  {
+    "id": "doc-1938-menier-75",
+    "franchise": "Disney Princess",
+    "character": "Doc",
+    "year": 1938,
+    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs #75 (France, December 1938, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "doc-1938-menier-75.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Snow White Museum",
+      "url": "https://snowwhitemuseum.com/merchandising/food/chocolat-meniers-1938-snow-white-albums-and-merchandise/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. He shares it with Sneezy. Each dwarf is also one of the group on lower numbers, such as #62.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sleepy-1937-pepys-7",
+    "franchise": "Disney Princess",
+    "character": "Sleepy",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 7 ‘The Seven Dwarfs’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sleepy-1937-pepys-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The game was ready by late 1937 or early 1938. All seven dwarfs are on the card, so each is only one of a group. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "sleepy-1937-pepys-12",
+    "oddball": true,
+    "ordinaryInstead": "sleepy-1938-menier-97"
+  },
+  {
+    "id": "sleepy-1937-pepys-12",
+    "franchise": "Disney Princess",
+    "character": "Sleepy",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 12 ‘Sleepy’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sleepy-1937-pepys-12.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own card in the same game. It is still an oddball, so a standard card follows.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "sleepy-1938-menier-97"
+  },
+  {
+    "id": "sleepy-1938-menier-97",
+    "franchise": "Disney Princess",
+    "character": "Sleepy",
+    "year": 1938,
+    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs #97 (France, December 1938, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sleepy-1938-menier-97.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Snow White Museum",
+      "url": "https://snowwhitemuseum.com/merchandising/food/chocolat-meniers-1938-snow-white-albums-and-merchandise/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. He shares it with Snow White and Bashful. Each dwarf is also one of the group on lower numbers, such as #62.",
+    "noteKind": "info"
+  },
+  {
+    "id": "happy-1937-pepys-7",
+    "franchise": "Disney Princess",
+    "character": "Happy",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 7 ‘The Seven Dwarfs’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "happy-1937-pepys-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The game was ready by late 1937 or early 1938. All seven dwarfs are on the card, so each is only one of a group. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "happy-1937-pepys-8",
+    "oddball": true,
+    "ordinaryInstead": "happy-1938-menier-71"
+  },
+  {
+    "id": "happy-1937-pepys-8",
+    "franchise": "Disney Princess",
+    "character": "Happy",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 8 ‘Happy’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "happy-1937-pepys-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own card in the same game. It is still an oddball, so a standard card follows.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "happy-1938-menier-71"
+  },
+  {
+    "id": "happy-1938-menier-71",
+    "franchise": "Disney Princess",
+    "character": "Happy",
+    "year": 1938,
+    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs #71 (France, December 1938, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "happy-1938-menier-71.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Snow White Museum",
+      "url": "https://snowwhitemuseum.com/merchandising/food/chocolat-meniers-1938-snow-white-albums-and-merchandise/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. Each dwarf is also one of the group on lower numbers, such as #62.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bashful-1937-pepys-7",
+    "franchise": "Disney Princess",
+    "character": "Bashful",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 7 ‘The Seven Dwarfs’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bashful-1937-pepys-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The game was ready by late 1937 or early 1938. All seven dwarfs are on the card, so each is only one of a group. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "bashful-1937-pepys-8",
+    "oddball": true,
+    "ordinaryInstead": "bashful-1938-menier-97"
+  },
+  {
+    "id": "bashful-1937-pepys-8",
+    "franchise": "Disney Princess",
+    "character": "Bashful",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 8 ‘Bashful’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bashful-1937-pepys-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own card in the same game. It is still an oddball, so a standard card follows.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "bashful-1938-menier-97"
+  },
+  {
+    "id": "bashful-1938-menier-97",
+    "franchise": "Disney Princess",
+    "character": "Bashful",
+    "year": 1938,
+    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs #97 (France, December 1938, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bashful-1938-menier-97.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Snow White Museum",
+      "url": "https://snowwhitemuseum.com/merchandising/food/chocolat-meniers-1938-snow-white-albums-and-merchandise/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. He shares it with Snow White and Sleepy. Each dwarf is also one of the group on lower numbers, such as #62.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sneezy-1937-pepys-7",
+    "franchise": "Disney Princess",
+    "character": "Sneezy",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 7 ‘The Seven Dwarfs’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sneezy-1937-pepys-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The game was ready by late 1937 or early 1938. All seven dwarfs are on the card, so each is only one of a group. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "sneezy-1937-pepys-11",
+    "oddball": true,
+    "ordinaryInstead": "sneezy-1938-menier-72"
+  },
+  {
+    "id": "sneezy-1937-pepys-11",
+    "franchise": "Disney Princess",
+    "character": "Sneezy",
+    "year": 1937,
+    "setInfo": "Pepys ‘Snow White and the Seven Dwarfs’ card game, first edition, 11 ‘Sneezy’ (Castell Brothers, UK, late 1937 or early 1938, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sneezy-1937-pepys-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/snow-white-1st-edition"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own card in the same game. It is still an oddball, so a standard card follows.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "sneezy-1938-menier-72"
+  },
+  {
+    "id": "sneezy-1938-menier-72",
+    "franchise": "Disney Princess",
+    "character": "Sneezy",
+    "year": 1938,
+    "setInfo": "Chocolat Menier Snow White and the Seven Dwarfs #72 (France, December 1938, 180 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sneezy-1938-menier-72.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Snow White Museum",
+      "url": "https://snowwhitemuseum.com/merchandising/food/chocolat-meniers-1938-snow-white-albums-and-merchandise/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. Each dwarf is also one of the group on lower numbers, such as #62.",
+    "noteKind": "info"
   },
   {
     "id": "anpanman-1991-carddass",
@@ -941,6 +1539,104 @@
     ],
     "note": "The nine cards came on a perforated sheet in Sports Illustrated for Kids, May 2006, so this is an oddball. Panini's Cars sticker album came out earlier, in April 2006, but those are stickers.",
     "noteKind": "info"
+  },
+  {
+    "id": "mater-2006-pixar-cars-promo-2",
+    "franchise": "Cars",
+    "character": "Mater",
+    "year": 2006,
+    "setInfo": "Disney/Pixar Cars promotional card #2 ‘Mater’ (2006, 9 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mater-2006-pixar-cars-promo-2.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Printed for the film’s launch, so it is an oddball. Panini’s Cars sticker album and the Airheads sweet cards also came out in 2006, and their exact dates were not found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "mater-2022-bushiroad-weiss-pxr-s94-e050"
+  },
+  {
+    "id": "mater-2022-bushiroad-weiss-pxr-s94-e050",
+    "franchise": "Cars",
+    "character": "Mater",
+    "year": 2022,
+    "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E050 ‘Greatest Teamwork, McQueen & Mater’ (Japan, October 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mater-2022-bushiroad-weiss-pxr-s94-e050.jpg",
+    "credit": {
+      "what": "Picture from",
+      "name": "Weiss Schwarz official card list",
+      "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E050&title=185&view=text"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found. He shares it with Lightning McQueen.",
+    "noteKind": "info",
+    "released": "2022-10-21"
+  },
+  {
+    "id": "sally-2006-pixar-cars-promo-3",
+    "franchise": "Cars",
+    "character": "Sally",
+    "year": 2006,
+    "setInfo": "Disney/Pixar Cars promotional card #3 ‘Sally’ (2006, 9 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sally-2006-pixar-cars-promo-3.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Printed for the film’s launch, so it is an oddball. Panini’s Cars sticker album and the Airheads sweet cards also came out in 2006, and their exact dates were not found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "sally-2022-bushiroad-weiss-pxr-s94-e056"
+  },
+  {
+    "id": "sally-2022-bushiroad-weiss-pxr-s94-e056",
+    "franchise": "Cars",
+    "character": "Sally",
+    "year": 2022,
+    "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E056 ‘Talking About Dreams, Sally & McQueen’ (Japan, October 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sally-2022-bushiroad-weiss-pxr-s94-e056.jpg",
+    "credit": {
+      "what": "Picture from",
+      "name": "Weiss Schwarz official card list",
+      "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E056&title=185&view=text"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found. She shares it with Lightning McQueen.",
+    "noteKind": "info",
+    "released": "2022-10-21"
   },
   {
     "id": "candy-crush-2016-top-trumps",
@@ -3940,6 +4636,393 @@
     }
   },
   {
+    "id": "jessie-2004-upper-deck-pixar-treasures-18",
+    "franchise": "Toy Story",
+    "character": "Jessie",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-18 ‘Jessie’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jessie-2004-upper-deck-pixar-treasures-18.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Her first card found with a confirmed number. Panini sold Toy Story 2 stickers around 1999 to 2000, and McDonald’s Japan gave out cards in 1999, but no Jessie from either could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rex-1995-skybox-4",
+    "franchise": "Toy Story",
+    "character": "Rex",
+    "year": 1995,
+    "setInfo": "SkyBox Toy Story #4 ‘What Is It!?’ (USA, 1995, 90-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rex-1995-skybox-4.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Rex and Hamm share the picture equally, so this is the first card of both. The S1 promo only shows Woody and Buzz. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "hamm-1995-skybox-4",
+    "franchise": "Toy Story",
+    "character": "Hamm",
+    "year": 1995,
+    "setInfo": "SkyBox Toy Story #4 ‘What Is It!?’ (USA, 1995, 90-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hamm-1995-skybox-4.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hamm and Rex share the picture equally, so this is the first card of both. The S1 promo only shows Woody and Buzz. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mr-potato-head-1995-skybox-10",
+    "franchise": "Toy Story",
+    "character": "Mr. Potato Head",
+    "year": 1995,
+    "setInfo": "SkyBox Toy Story #10 ‘Hit the Dirt!’ (USA, 1995, 90-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mr-potato-head-1995-skybox-10.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is small at the bottom right, in a line of toys. Card #7 was not seen. His own card is #34. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "mr-potato-head-1995-skybox-34"
+  },
+  {
+    "id": "mr-potato-head-1995-skybox-34",
+    "franchise": "Toy Story",
+    "character": "Mr. Potato Head",
+    "year": 1995,
+    "setInfo": "SkyBox Toy Story #34 ‘Mr. Potato Head’ (USA, 1995, 90-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mr-potato-head-1995-skybox-34.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own portrait card, and the first in the set where he is the subject. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "slinky-dog-1995-skybox-28",
+    "franchise": "Toy Story",
+    "character": "Slinky Dog",
+    "year": 1995,
+    "setInfo": "SkyBox Toy Story #28 ‘Slinky! Hang On!!’ (USA, 1995, 90-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "slinky-dog-1995-skybox-28.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He and Woody share the picture. Slinky’s own portrait card is #33. Cards #7, #13 and #20 were not seen. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bo-peep-1995-skybox-10",
+    "franchise": "Toy Story",
+    "character": "Bo Peep",
+    "year": 1995,
+    "setInfo": "SkyBox Toy Story #10 ‘Hit the Dirt!’ (USA, 1995, 90-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bo-peep-1995-skybox-10.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She stands behind Mr. Potato Head at the right of the line of toys. Card #7 was not seen. Her own card is #36. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "bo-peep-1995-skybox-36"
+  },
+  {
+    "id": "bo-peep-1995-skybox-36",
+    "franchise": "Toy Story",
+    "character": "Bo Peep",
+    "year": 1995,
+    "setInfo": "SkyBox Toy Story #36 ‘Bo Peep’ (USA, 1995, 90-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bo-peep-1995-skybox-36.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Her own portrait card, and the first in the set where she is the subject. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bullseye-1999-mcdonalds-toy-story-2-mcdonalds",
+    "franchise": "Toy Story",
+    "character": "Bullseye",
+    "year": 1999,
+    "setInfo": "McDonald’s Japan Toy Story 2 Happy Meal card ‘Bullseye’ (Japan, 1999, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bullseye-1999-mcdonalds-toy-story-2-mcdonalds.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A Japanese McDonald’s Happy Meal card, so it is an oddball. The cards have no numbers. Panini’s Toy Story 2 stickers may be about as early, but none could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "bullseye-2004-upper-deck-pixar-treasures-21"
+  },
+  {
+    "id": "bullseye-2004-upper-deck-pixar-treasures-21",
+    "franchise": "Toy Story",
+    "character": "Bullseye",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-21 ‘Bullseye’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bullseye-2004-upper-deck-pixar-treasures-21.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lotso-2010-pixar-projectionist-toy-story-3-1",
+    "franchise": "Toy Story",
+    "character": "Lotso",
+    "year": 2010,
+    "setInfo": "Disney Pixar Toy Story 3 Projectionist Information Cards #1 ‘Toy Story 3’ (USA, 2010, promotional)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lotso-2010-pixar-projectionist-toy-story-3-1.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A dark poster picture with the whole cast. Lotso is one of the larger toys at the right. Panini’s sticker album for the film came out at about the same time. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "lotso-2010-pixar-projectionist-toy-story-3-8",
+    "oddball": true,
+    "ordinaryInstead": "lotso-2022-bushiroad-weiss-pxr-s94-te20"
+  },
+  {
+    "id": "lotso-2010-pixar-projectionist-toy-story-3-8",
+    "franchise": "Toy Story",
+    "character": "Lotso",
+    "year": 2010,
+    "setInfo": "Disney Pixar Toy Story 3 Projectionist Information Cards #8 ‘Lotso & Buzz’ (USA, 2010, promotional)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lotso-2010-pixar-projectionist-toy-story-3-8.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His first card as a subject, shared with Buzz Lightyear. It is a promotional card, so a standard one follows. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "lotso-2022-bushiroad-weiss-pxr-s94-te20"
+  },
+  {
+    "id": "lotso-2022-bushiroad-weiss-pxr-s94-te20",
+    "franchise": "Toy Story",
+    "character": "Lotso",
+    "year": 2022,
+    "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-TE20 ‘Lotso’ (Japan, October 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lotso-2022-bushiroad-weiss-pxr-s94-te20.jpg",
+    "credit": {
+      "what": "Picture from",
+      "name": "Weiss Schwarz official card list",
+      "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-TE20&title=185&view=text"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found. It comes from the trial deck sold with the set.",
+    "noteKind": "info",
+    "released": "2022-10-21"
+  },
+  {
+    "id": "forky-2019-panini-3",
+    "franchise": "Toy Story",
+    "character": "Forky",
+    "year": 2019,
+    "setInfo": "Panini Disney Pixar Toy Story 4 sticker album #3 (2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "forky-2019-panini-3.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Forky is small at the bottom left, and Bo Peep is the main figure. The order of this album and the 2019 Sainsbury’s card #63 was not confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "forky-2022-bushiroad-weiss-pxr-s94-e007",
+    "cameo": true,
+    "starringInstead": "forky-2022-bushiroad-weiss-pxr-s94-e007"
+  },
+  {
+    "id": "forky-2022-bushiroad-weiss-pxr-s94-e007",
+    "franchise": "Toy Story",
+    "character": "Forky",
+    "year": 2022,
+    "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E007 ‘Bonnie’s Favorite, Forky’ (Japan, October 2022)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "forky-2022-bushiroad-weiss-pxr-s94-e007.jpg",
+    "credit": {
+      "what": "Picture from",
+      "name": "Weiss Schwarz official card list",
+      "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E007&title=185&view=text"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only",
+      "starring-only"
+    ],
+    "note": "His first standard card found.",
+    "noteKind": "info",
+    "released": "2022-10-21"
+  },
+  {
+    "id": "the-aliens-1995-skybox-15",
+    "franchise": "Toy Story",
+    "character": "The Aliens",
+    "year": 1995,
+    "setInfo": "SkyBox Toy Story #15 ‘The Claw’ (USA, 1995, 90-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-aliens-1995-skybox-15.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Pizza Planet aliens fill the card. Cards #7 and #13 were not seen, but the aliens first appear at this point in the story. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "bowser-1989-topps",
     "franchise": "Super Mario",
     "character": "Bowser",
@@ -4144,6 +5227,144 @@
       "rookies"
     ],
     "note": "Card #1 is the film's poster art: Belle and the Beast dancing in the ballroom, lit from behind. A silhouette only counts here when it is plainly the character, and the gown and the dance make this plainly Belle, as the bicycle in the moon makes E.T. plainly E.T. on his Topps #1. #5 'A Peculiar Mademoiselle', Belle walking through the village with a book, is the first card to show her face clearly.",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-beast-1992-pro-set-1",
+    "franchise": "Beauty and the Beast",
+    "character": "The Beast",
+    "year": 1992,
+    "setInfo": "Pro Set Beauty and the Beast #1 (USA, 1992, 95 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-beast-1992-pro-set-1.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The film poster. He and Belle share it equally, and this is also Belle’s first card. Panini’s stickers for the film were not dated, so they are not ruled out. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gaston-1992-pro-set-7",
+    "franchise": "Beauty and the Beast",
+    "character": "Gaston",
+    "year": 1992,
+    "setInfo": "Pro Set Beauty and the Beast #7 (USA, 1992, 95 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gaston-1992-pro-set-7.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number that shows Gaston. LeFou is beside him. Panini’s stickers for the film were not dated, so they are not ruled out. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lumiere-1992-pro-set-31",
+    "franchise": "Beauty and the Beast",
+    "character": "Lumière",
+    "year": 1992,
+    "setInfo": "Pro Set Beauty and the Beast #31 (USA, 1992, 95 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lumiere-1992-pro-set-31.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is at the left, with the Beast and Mrs. Potts. Card #26 and #29 were not seen. Panini’s stickers for the film were not dated, so they are not ruled out. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cogsworth-1992-pro-set-14",
+    "franchise": "Beauty and the Beast",
+    "character": "Cogsworth",
+    "year": 1992,
+    "setInfo": "Pro Set Beauty and the Beast #14 (USA, 1992, 95 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cogsworth-1992-pro-set-14.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Maurice holds him up, and they share the picture. Cards #8 to #11 were not seen, but Cogsworth is not in the story until the castle. Panini’s stickers for the film were not dated, so they are not ruled out. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mrs-potts-1992-pro-set-22",
+    "franchise": "Beauty and the Beast",
+    "character": "Mrs. Potts",
+    "year": 1992,
+    "setInfo": "Pro Set Beauty and the Beast #22 (USA, 1992, 95 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mrs-potts-1992-pro-set-22.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She shares the card with Chip, and it is the first card of both. Panini’s stickers for the film were not dated, so they are not ruled out. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "chip-1992-pro-set-22",
+    "franchise": "Beauty and the Beast",
+    "character": "Chip",
+    "year": 1992,
+    "setInfo": "Pro Set Beauty and the Beast #22 (USA, 1992, 95 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chip-1992-pro-set-22.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the card with Mrs. Potts, and it is the first card of both. Panini’s stickers for the film were not dated, so they are not ruled out. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info"
   },
   {
@@ -5432,6 +6653,75 @@
     "note": ""
   },
   {
+    "id": "abu-1993-skybox-7",
+    "franchise": "Aladdin",
+    "character": "Abu",
+    "year": 1993,
+    "setInfo": "SkyBox Aladdin #7 ‘Abu’ (USA, 1993, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "abu-1993-skybox-7.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number that shows him, on his own portrait card. A promo card, S1, also shows him, but it has no date. Panini’s stickers for the film were not dated either. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "iago-1993-skybox-8",
+    "franchise": "Aladdin",
+    "character": "Iago",
+    "year": 1993,
+    "setInfo": "SkyBox Aladdin #8 ‘Iago’ (USA, 1993, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "iago-1993-skybox-8.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number that shows him, on his own portrait card. A promo card, S1, has no date. Panini’s stickers for the film were not dated either. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "the-sultan-1993-skybox-4",
+    "franchise": "Aladdin",
+    "character": "The Sultan",
+    "year": 1993,
+    "setInfo": "SkyBox Aladdin #4 ‘Sultan’ (USA, 1993, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "the-sultan-1993-skybox-4.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number that shows him, on his own portrait card. A promo card, S1, has no date. Panini’s stickers for the film were not dated either. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -5503,6 +6793,75 @@
     "priceBasis": "none",
     "image": "olaf-2014-topps.jpg",
     "note": ""
+  },
+  {
+    "id": "kristoff-2014-topps-12",
+    "franchise": "Frozen",
+    "character": "Kristoff",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #12 ‘Kristoff’ (UK and Europe, 2014, 170 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kristoff-2014-topps-12.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number seen with Kristoff. Not every low number in this set was seen, so a smaller picture on a lower card is possible. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sven-2014-topps-10",
+    "franchise": "Frozen",
+    "character": "Sven",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #10 ‘Sven’ (UK and Europe, 2014, 170 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sven-2014-topps-10.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number seen with Sven the reindeer. Not every low number in this set was seen, so a smaller picture on a lower card is possible. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "hans-2014-topps-41",
+    "franchise": "Frozen",
+    "character": "Hans",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #41 (UK and Europe, 2014, 170 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hans-2014-topps-41.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He walks with Anna, and they share the picture. Not every low number in this set was seen, so a smaller picture on a lower card is possible. His own foil card is #112. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open"
   },
   {
     "mediaRank": null,
@@ -6533,8 +7892,8 @@
     "setInfo": "O-Pee-Chee Nintendo Game Packs Series 2 scratch-off card, Metroid Screen 6 of 9 (Canada, 1989, numbered within each game)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "ridley-1989-opc-metroid-6.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -7293,6 +8652,100 @@
     "note": ""
   },
   {
+    "id": "marlin-2003-artbox-filmcardz-01",
+    "franchise": "Finding Nemo",
+    "character": "Marlin",
+    "year": 2003,
+    "setInfo": "Artbox Finding Nemo FilmCardz #01 ‘Father Marlin’ (USA, 2003, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "marlin-2003-artbox-filmcardz-01.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first card of the set. A promo card, P1, also shows him, but its date was not found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "crush-2003-disney-pixar-promo",
+    "franchise": "Finding Nemo",
+    "character": "Crush",
+    "year": 2003,
+    "setInfo": "Disney/Pixar Finding Nemo promotional card ‘Crush’ (USA, 2003, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "crush-2003-disney-pixar-promo.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promotional card from a perforated sheet, made before the film opened. THQ gave out the same picture to promote its video game. He may also be in Artbox’s 2003 set, but no number was found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "crush-2004-upper-deck-pixar-treasures-71"
+  },
+  {
+    "id": "crush-2004-upper-deck-pixar-treasures-71",
+    "franchise": "Finding Nemo",
+    "character": "Crush",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-71 ‘Crush’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "crush-2004-upper-deck-pixar-treasures-71.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bruce-2003-artbox-filmcardz-04",
+    "franchise": "Finding Nemo",
+    "character": "Bruce",
+    "year": 2003,
+    "setInfo": "Artbox Finding Nemo FilmCardz #04 ‘Bruce’ (USA, 2003, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bruce-2003-artbox-filmcardz-04.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number that shows Bruce the shark. A promo card, P2, shows him with Chum and Anchor, but its date was not found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "halo-2007-masterchief",
     "franchise": "Halo",
     "character": "Master Chief",
@@ -7501,6 +8954,192 @@
       "rookies"
     ],
     "note": ""
+  },
+  {
+    "id": "elastigirl-2004-upper-deck-pixar-treasures-83",
+    "franchise": "The Incredibles",
+    "character": "Elastigirl",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-83 ‘Mr. Incredible’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "elastigirl-2004-upper-deck-pixar-treasures-83.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is the small figure in the red border at the left. Every Incredibles card in the set has it, and this is the lowest number. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "elastigirl-2004-upper-deck-pixar-treasures-84"
+  },
+  {
+    "id": "elastigirl-2004-upper-deck-pixar-treasures-84",
+    "franchise": "The Incredibles",
+    "character": "Elastigirl",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-84 ‘Elastigirl’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "elastigirl-2004-upper-deck-pixar-treasures-84.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Her own card, the next number in the set. Pixar’s promotional cards for cinemas came out for the film’s opening in November. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "violet-parr-2004-upper-deck-pixar-treasures-85",
+    "franchise": "The Incredibles",
+    "character": "Violet Parr",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-85 ‘Violet Parr’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "violet-parr-2004-upper-deck-pixar-treasures-85.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came out in October 2004, before the film. Pixar’s promotional cards for cinemas and Panini’s sticker album followed with the film. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jack-jack-2004-upper-deck-pixar-treasures-86",
+    "franchise": "The Incredibles",
+    "character": "Jack-Jack",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-86 ‘Jack-Jack’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jack-jack-2004-upper-deck-pixar-treasures-86.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came out in October 2004, before the film. Pixar’s promotional cards for cinemas and Panini’s sticker album followed with the film. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dash-parr-2004-upper-deck-pixar-treasures-87",
+    "franchise": "The Incredibles",
+    "character": "Dash Parr",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-87 ‘Dash Parr’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dash-parr-2004-upper-deck-pixar-treasures-87.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came out in October 2004, before the film. Pixar’s promotional cards for cinemas and Panini’s sticker album followed with the film. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "frozone-2004-upper-deck-pixar-treasures-88",
+    "franchise": "The Incredibles",
+    "character": "Frozone",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-88 ‘Frozone’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frozone-2004-upper-deck-pixar-treasures-88.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came out in October 2004, before the film. Pixar’s promotional cards for cinemas and Panini’s sticker album followed with the film. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "edna-mode-2004-upper-deck-pixar-treasures-89",
+    "franchise": "The Incredibles",
+    "character": "Edna Mode",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-89 ‘Edna Mode’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "edna-mode-2004-upper-deck-pixar-treasures-89.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came out in October 2004, before the film. Pixar’s promotional cards for cinemas and Panini’s sticker album followed with the film. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "syndrome-2004-upper-deck-pixar-treasures-90",
+    "franchise": "The Incredibles",
+    "character": "Syndrome",
+    "year": 2004,
+    "setInfo": "Upper Deck Disney-Pixar Treasures DPT-90 ‘Syndrome’ (USA, October 2004, 100-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "syndrome-2004-upper-deck-pixar-treasures-90.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came out in October 2004, before the film. Pixar’s promotional cards for cinemas and Panini’s sticker album followed with the film. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
   },
   {
     "id": "slimer-1984-parssine-group-sticker",
@@ -40032,6 +41671,120 @@
     "noteKind": "info"
   },
   {
+    "id": "lord-farquaad-2001-dart-1",
+    "franchise": "Shrek",
+    "character": "Lord Farquaad",
+    "year": 2001,
+    "setInfo": "Dart FlipCards Shrek #1 ‘Shrek Trading Cards’ (USA and Canada, 2001, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lord-farquaad-2001-dart-1.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is in the small red picture at the left of the title card. His own card is #5. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "lord-farquaad-2001-dart-5"
+  },
+  {
+    "id": "lord-farquaad-2001-dart-5",
+    "franchise": "Shrek",
+    "character": "Lord Farquaad",
+    "year": 2001,
+    "setInfo": "Dart FlipCards Shrek #5 ‘Lord Farquaad’ (USA and Canada, 2001, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lord-farquaad-2001-dart-5.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own card, and the first in the set where he is the subject. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gingerbread-man-2001-dart-8",
+    "franchise": "Shrek",
+    "character": "Gingerbread Man",
+    "year": 2001,
+    "setInfo": "Dart FlipCards Shrek #8 ‘Duloc Dungeon’ (USA and Canada, 2001, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gingerbread-man-2001-dart-8.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He lies on the baking tray, and Lord Farquaad is the main figure. The back of his head is also at the edge of card #5. Card #6 was not seen. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "gingerbread-man-2001-dart-ac-4"
+  },
+  {
+    "id": "gingerbread-man-2001-dart-ac-4",
+    "franchise": "Shrek",
+    "character": "Gingerbread Man",
+    "year": 2001,
+    "setInfo": "Dart FlipCards Shrek #AC-4 ‘Sad Cookie’ (USA and Canada, 2001, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gingerbread-man-2001-dart-ac-4.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card about him. It is one of the clear plastic cards from the same packs. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "prince-charming-2004-comic-images-shrek-2-8",
+    "franchise": "Shrek",
+    "character": "Prince Charming",
+    "year": 2004,
+    "setInfo": "Comic Images Shrek 2 #8 ‘Prince Charming’ (USA, 2004, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card, and the first with his name. The front was not seen in this American set. Cards Inc’s British set of the same year uses the same number for him.",
+    "noteKind": "info"
+  },
+  {
     "id": "albus-dumbledore-2000-mystery-at-hogwarts",
     "franchise": "Harry Potter",
     "character": "Albus Dumbledore",
@@ -41544,6 +43297,52 @@
     "ordinaryInstead": "mike-wazowski-2001-topps-1"
   },
   {
+    "id": "boo-2001-topps-14",
+    "franchise": "Monsters, Inc.",
+    "character": "Boo",
+    "year": 2001,
+    "setInfo": "Topps Monsters, Inc. #14 ‘The Little Invader’ (USA, 2001, 50-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "boo-2001-topps-14.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number seen with Boo. Cards #10, #12 and #13 were not seen, so a lower one is possible. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "randall-boggs-2001-topps-8",
+    "franchise": "Monsters, Inc.",
+    "character": "Randall Boggs",
+    "year": 2001,
+    "setInfo": "Topps Monsters, Inc. #8 ‘A Boastful Blender’ (USA, 2001, 50-card base set)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "randall-boggs-2001-topps-8.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the picture with Mike and Sulley, and the title is about him. Cards #3, #4, #6 and #7 were not seen. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "ryu-1993-topps-10",
     "franchise": "Street Fighter",
     "character": "Ryu",
@@ -41836,6 +43635,54 @@
     "note": "A card in the Heroes run of Upper Deck’s first Disney Treasures series, with Stitch alone on the front. The back gives his first appearance as 2002."
   },
   {
+    "id": "lilo-2002-disney-picture-cards-picture-card",
+    "franchise": "Lilo & Stitch",
+    "character": "Lilo",
+    "year": 2002,
+    "setInfo": "Disney Picture Cards ‘Lilo’ (Japan, 2002, unnumbered)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lilo-2002-disney-picture-cards-picture-card.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A Japanese ‘Picture Card’ with no number. How it was sold was not found, so it is treated as an oddball. Panini’s 2002 stickers could not be checked. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "lilo-2003-upper-deck-treasures-2-131"
+  },
+  {
+    "id": "lilo-2003-upper-deck-treasures-2-131",
+    "franchise": "Lilo & Stitch",
+    "character": "Lilo",
+    "year": 2003,
+    "setInfo": "Upper Deck Disney Treasures Series 2 (Donald Duck) #131 ‘Lilo’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lilo-2003-upper-deck-treasures-2-131.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "sherlock-holmes-1902-ogdens-432",
     "franchise": "Sherlock Holmes",
     "character": "Sherlock Holmes",
@@ -41891,6 +43738,100 @@
     "note": "His first standard card. The earlier 1910 card game is an oddball.",
     "noteKind": "info",
     "released": "1924-04"
+  },
+  {
+    "id": "tinker-bell-1939-pepys-8",
+    "franchise": "Peter Pan",
+    "character": "Tinker Bell",
+    "year": 1939,
+    "setInfo": "Pepys ‘Peter Pan’ card game, pale blue 8 (Castell Brothers, UK, 1939, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tinker-bell-1939-pepys-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/peter-pan"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is the small winged figure in the glow at the top right. Peter Pan is the main figure. Red card #7 shows a dancer with a light, and it may also be her.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "tinker-bell-1955-barratt-32",
+    "oddball": true,
+    "ordinaryInstead": "tinker-bell-1955-barratt-32"
+  },
+  {
+    "id": "tinker-bell-1955-barratt-32",
+    "franchise": "Peter Pan",
+    "character": "Tinker Bell",
+    "year": 1955,
+    "setInfo": "Barratt & Co. Walt Disney Characters #32 ‘Tinker Bell’ (UK, 1955, 35 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tinker-bell-1955-barratt-32.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Filmic Light",
+      "url": "https://filmic-light.blogspot.com/search/label/barratt%20%26%20co"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only",
+      "ordinary-only"
+    ],
+    "note": "Her first card as the subject, two years after the Disney film.",
+    "noteKind": "info"
+  },
+  {
+    "id": "captain-hook-1911-international-card-co-1",
+    "franchise": "Peter Pan",
+    "character": "Captain Hook",
+    "year": 1911,
+    "setInfo": "The International Card Co. ‘Peter Pan’ card game, 1 ‘Captain Hook’ (UK, 1911 or a little before, 52 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Each of the thirteen characters has four cards, numbered 1 to 4, and the museum’s record lists him. No photo of his card was found. A later edition by Gibson uses the same drawing.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "captain-hook-1924-carreras-figures-of-fiction-7"
+  },
+  {
+    "id": "captain-hook-1924-carreras-figures-of-fiction-7",
+    "franchise": "Peter Pan",
+    "character": "Captain Hook",
+    "year": 1924,
+    "setInfo": "Carreras Figures of Fiction #7 ‘Captain Hook’ (UK, April 1924, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "captain-hook-1924-carreras-figures-of-fiction-7.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. It comes before Peter Pan’s own card, #19, in the same set. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
   },
   {
     "id": "elmo-1989-bantam-early-learning-games-red",
@@ -43200,6 +45141,241 @@
     ],
     "note": "#20 shows Tigger alone and is the only Tigger card below #45, Pooh’s first. Tigger is not in the 1965 Pepys Winnie the Pooh card game, whose characters (Pooh, Piglet, Kanga and Roo, Christopher Robin, Eeyore, Rabbit and Owl) come from Disney’s 1966 featurette, made before Tigger’s Disney debut, and no card of Milne and Shepard’s Tigger before the Disney era, or from 1968 to 1970, is known. The set is usually dated 1971, though it is sometimes given as 1970.",
     "noteKind": "info"
+  },
+  {
+    "id": "piglet-1965-pepys-2",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Piglet",
+    "year": 1965,
+    "setInfo": "Pepys Series by Castell Brothers Ltd., London, ‘Winnie the Pooh’, #2 (UK, 1965, 44 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "piglet-1965-pepys-2.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/winnie-the-pooh"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His named card in the same game as Pooh’s first card. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "piglet-1971-anglo-51"
+  },
+  {
+    "id": "piglet-1971-anglo-51",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Piglet",
+    "year": 1971,
+    "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #51 ‘Piglet’ (UK, 1971, 78 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "piglet-1971-anglo-51.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "eeyore-1965-pepys-scene-tail",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Eeyore",
+    "year": 1965,
+    "setInfo": "Pepys Series by Castell Brothers Ltd., London, ‘Winnie the Pooh’, scene card (UK, 1965, 44 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "eeyore-1965-pepys-scene-tail.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/winnie-the-pooh"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the picture with Christopher Robin. The scene cards in this game have no number or name. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "eeyore-1971-anglo-35"
+  },
+  {
+    "id": "eeyore-1971-anglo-35",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Eeyore",
+    "year": 1971,
+    "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #35 ‘Eeyore’ (UK, 1971, 78 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "eeyore-1971-anglo-35.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rabbit-1965-pepys-scene-table",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Rabbit",
+    "year": 1965,
+    "setInfo": "Pepys Series by Castell Brothers Ltd., London, ‘Winnie the Pooh’, scene card (UK, 1965, 44 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rabbit-1965-pepys-scene-table.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/winnie-the-pooh"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Pooh is stuck in the hole at the right, so only his back is seen. The scene cards in this game have no number or name. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "rabbit-1971-anglo-10"
+  },
+  {
+    "id": "rabbit-1971-anglo-10",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Rabbit",
+    "year": 1971,
+    "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #10 ‘Rabbit’ (UK, 1971, 78 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rabbit-1971-anglo-10.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The card is only called ‘Rabbit’. It is taken to be the one from the Pooh stories, as elsewhere on this site. Upper Deck’s 2003 card #151 is a certain one. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "owl-1965-pepys-scene-rabbits-house",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Owl",
+    "year": 1965,
+    "setInfo": "Pepys Series by Castell Brothers Ltd., London, ‘Winnie the Pooh’, scene card (UK, 1965, 44 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "owl-1965-pepys-scene-rabbits-house.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/winnie-the-pooh"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the picture with Pooh. The scene cards in this game have no number or name. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "owl-1971-anglo-24"
+  },
+  {
+    "id": "owl-1971-anglo-24",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Owl",
+    "year": 1971,
+    "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #24 ‘Owl’ (UK, 1971, 78 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His first standard card, going by the checklist. No photo was found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kanga-and-roo-1965-pepys-3",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Kanga and Roo",
+    "year": 1965,
+    "setInfo": "Pepys Series by Castell Brothers Ltd., London, ‘Winnie the Pooh’, #3 (UK, 1965, 44 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kanga-and-roo-1965-pepys-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/winnie-the-pooh"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Their named card in the same game as Pooh’s first card. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "kanga-and-roo-2003-upper-deck-treasures-2-126"
+  },
+  {
+    "id": "kanga-and-roo-2003-upper-deck-treasures-2-126",
+    "franchise": "Winnie-the-Pooh",
+    "character": "Kanga and Roo",
+    "year": 2003,
+    "setInfo": "Upper Deck Disney Treasures Series 2 (Donald Duck) #126 ‘Kanga And Roo’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kanga-and-roo-2003-upper-deck-treasures-2-126.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card confirmed. The 1971 Anglo gum cards may have one, as a few of those numbers were not seen. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open"
   },
   {
     "id": "rick-sanchez-2018-cryptozoic-season-1-01",
@@ -50179,14 +52355,14 @@
     "setInfo": "Bushiroad Weiss Schwarz Persona 3 Trial Deck #P3/S01-01T ‘天田&カーラ・ネミ’ (‘Ken Amada & Kala-Nemi’) (Japan, 5 April 2008)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "ken-amada-2008-bushiroad-weiss-p3-s01-01t.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "From the Persona 3 trial deck, released in April 2008, nearly two months before the booster set of 29 May. A clean photo of the card is still wanted.",
+    "note": "From the Persona 3 trial deck, released in April 2008, nearly two months before the booster set of 29 May.",
     "noteKind": "open",
     "released": "2008-04-05"
   },
@@ -58267,14 +60443,15 @@
     "setInfo": "FiGPiN Cybercel Sonic the Hedgehog Series 1 #SON-01-19 (USA, 2024)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "blaze-the-cat-2024-cybercel-son-01-19.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first standard card found of Blaze the Cat. The series was planned for 21 June 2024. No clear photo of this card has been found yet.",
+    "note": "The first standard card found of Blaze the Cat. The series was planned for 21 June 2024. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -58325,14 +60502,15 @@
     "setInfo": "FiGPiN Cybercel Sonic the Hedgehog Series 1 #SON-01-21 (USA, 2024)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "silver-the-hedgehog-2024-cybercel-son-01-21.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first standard card found of Silver the Hedgehog. The series was planned for 21 June 2024. No clear photo of this card has been found yet.",
+    "note": "The first standard card found of Silver the Hedgehog. The series was planned for 21 June 2024. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -58456,17 +60634,17 @@
     "franchise": "Sonic the Hedgehog",
     "character": "Charmy Bee",
     "year": 2010,
-    "setInfo": "Great Eastern Entertainment Sonic the Hedgehog playing cards, 6 (USA, 2010, 54 cards)",
+    "setInfo": "Great Eastern Entertainment Sonic the Hedgehog playing cards, 6 of spades (USA, 2010, 54 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "charmy-bee-2010-gee-playing-card-6.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "cards-only"
     ],
-    "note": "The first non-sticker card found of Charmy Bee. It is one of the four 6s in a 2010 deck of playing cards.",
+    "note": "The first non-sticker card found of Charmy Bee, from a 2010 deck of playing cards. He is on the 6 of spades, and Super Sonic is on the 6 of hearts.",
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "charmy-bee-2024-panini-45"
@@ -58598,17 +60776,17 @@
     "franchise": "Sonic the Hedgehog",
     "character": "E-123 Omega",
     "year": 2010,
-    "setInfo": "Great Eastern Entertainment Sonic the Hedgehog playing cards, 5 (USA, 2010, 54 cards)",
+    "setInfo": "Great Eastern Entertainment Sonic the Hedgehog playing cards, 5 of spades (USA, 2010, 54 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "e-123-omega-2010-gee-playing-card-5.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "cards-only"
     ],
-    "note": "The first non-sticker card found of E-123 Omega. It is one of the four 5s in a 2010 deck of playing cards.",
+    "note": "The first non-sticker card found of E-123 Omega, from a 2010 deck of playing cards. He is on the 5 of spades, and Metal Sonic is on the 5 of hearts.",
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "e-123-omega-2024-panini-50"
@@ -58656,17 +60834,17 @@
     "franchise": "Sonic the Hedgehog",
     "character": "Jet the Hawk",
     "year": 2010,
-    "setInfo": "Great Eastern Entertainment Sonic the Hedgehog playing cards, 3 (USA, 2010, 54 cards)",
+    "setInfo": "Great Eastern Entertainment Sonic the Hedgehog playing cards, 3 of hearts (USA, 2010, 54 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "jet-the-hawk-2010-gee-playing-card-3.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "cards-only"
     ],
-    "note": "The first non-sticker card found of Jet the Hawk. It is one of the four 3s in a 2010 deck of playing cards.",
+    "note": "The first non-sticker card found of Jet the Hawk, from a 2010 deck of playing cards. He is on the 3 of hearts.",
     "noteKind": "info",
     "oddball": true
   },
@@ -58921,14 +61099,15 @@
     "setInfo": "FiGPiN Cybercel Sonic the Hedgehog Series 2 #SON-02-09 (USA, 2024)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "cubot-2024-cybercel-son-02-09.jpg",
+    "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The first card found of Cubot. A shop listed the series on 27 December 2024, and the exact release date is not confirmed. It may have been beaten by a boss card in the 2019 Monopoly Gamer Sonic board game, which we have not seen.",
+    "note": "The first card found of Cubot. A shop listed the series on 27 December 2024, and the exact release date is not confirmed. It may have been beaten by a boss card in the 2019 Monopoly Gamer Sonic board game, which we have not seen. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "open"
   },
   {
@@ -62410,6 +64589,121 @@
     ]
   },
   {
+    "id": "ursula-1991-pro-set-49",
+    "franchise": "The Little Mermaid",
+    "character": "Ursula",
+    "year": 1991,
+    "setInfo": "Pro Set The Little Mermaid #49 (USA, 1991, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ursula-1991-pro-set-49.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number seen with Ursula. Card #48 was not seen. The site dates Panini’s sticker album to 1990, and it should show this character too, but no sticker number could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sebastian-1991-pro-set-4",
+    "franchise": "The Little Mermaid",
+    "character": "Sebastian",
+    "year": 1991,
+    "setInfo": "Pro Set The Little Mermaid #4 (USA, 1991, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sebastian-1991-pro-set-4.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is alone on the card. The site dates Panini’s sticker album to 1990, and it should show this character too, but no sticker number could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "flounder-1991-pro-set-6",
+    "franchise": "The Little Mermaid",
+    "character": "Flounder",
+    "year": 1991,
+    "setInfo": "Pro Set The Little Mermaid #6 (USA, 1991, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "flounder-1991-pro-set-6.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He and Ariel share the picture. The site dates Panini’s sticker album to 1990, and it should show this character too, but no sticker number could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "prince-eric-1991-pro-set-20",
+    "franchise": "The Little Mermaid",
+    "character": "Prince Eric",
+    "year": 1991,
+    "setInfo": "Pro Set The Little Mermaid #20 (USA, 1991, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "prince-eric-1991-pro-set-20.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is alone on the card, and its text calls him Prince Eric himself. The site dates Panini’s sticker album to 1990, and it should show this character too, but no sticker number could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "king-triton-1991-pro-set-2",
+    "franchise": "The Little Mermaid",
+    "character": "King Triton",
+    "year": 1991,
+    "setInfo": "Pro Set The Little Mermaid #2 (USA, 1991, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "king-triton-1991-pro-set-2.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is small, but the card is about his arrival. The site dates Panini’s sticker album to 1990, and it should show this character too, but no sticker number could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "rawPriceUsd": "$13–$21",
     "priceBasis": "asking",
     "noCardReason": "",
@@ -62505,6 +64799,54 @@
     ]
   },
   {
+    "id": "mushu-1998-belgacom-phone-card",
+    "franchise": "Mulan",
+    "character": "Mushu",
+    "year": 1998,
+    "setInfo": "Belgacom Telecard ‘Mulan’ phone card, Mushu (Belgium, c.1998, 200 francs)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mushu-1998-belgacom-phone-card.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A Belgian phone card, so it is an oddball. Its exact month was not found. Panini’s stickers for the film are from the same year, but no number was found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "mushu-2003-upper-deck-treasures-2-142"
+  },
+  {
+    "id": "mushu-2003-upper-deck-treasures-2-142",
+    "franchise": "Mulan",
+    "character": "Mushu",
+    "year": 2003,
+    "setInfo": "Upper Deck Disney Treasures Series 2 (Donald Duck) #142 ‘Mushu’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mushu-2003-upper-deck-treasures-2-142.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "aurora-1960-richs-tornerose-56",
     "franchise": "Sleeping Beauty",
     "character": "Princess Aurora",
@@ -62541,6 +64883,54 @@
     "categories": [
       "ordinary-only"
     ]
+  },
+  {
+    "id": "maleficent-1960-richs-125",
+    "franchise": "Sleeping Beauty",
+    "character": "Maleficent",
+    "year": 1960,
+    "setInfo": "Rich’s ‘Tornerose’ (Sleeping Beauty) #125 (Denmark, c.1960, 196 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maleficent-1960-richs-125.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number seen with her. Most of the 196 cards were not seen, so an earlier one is likely. The cards came with coffee substitute, so this is an oddball. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "maleficent-2003-upper-deck-treasures-2-137"
+  },
+  {
+    "id": "maleficent-2003-upper-deck-treasures-2-137",
+    "franchise": "Sleeping Beauty",
+    "character": "Maleficent",
+    "year": 2003,
+    "setInfo": "Upper Deck Disney Treasures Series 2 (Donald Duck) #137 ‘Maleficent’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maleficent-2003-upper-deck-treasures-2-137.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found. A Spanish Fher picture, #95 (1973), and a Disney World villains card, #12 (1997), come before it, but neither is a standard card. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
   },
   {
     "rawPriceUsd": "$15",
@@ -62810,6 +65200,30 @@
     ],
     "note": "Released about four weeks before the film opened on 23 November 2016. P17 in the same set also shows her.",
     "noteKind": "info"
+  },
+  {
+    "id": "maui-2016-upper-deck-p05",
+    "franchise": "Moana",
+    "character": "Maui",
+    "year": 2016,
+    "setInfo": "Upper Deck Disney Moana Tattoo #P05 ‘Maui’ (USA, 26 October 2016, 20 cards and 12 tattoos)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maui-2016-upper-deck-p05.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number seen with Maui. Cards P02 to P04 were not seen. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "released": "2016-10-26"
   },
   {
     "id": "pocahontas-1995-skybox-central-park-2",
@@ -63429,6 +65843,77 @@
       "starring-only"
     ],
     "note": "Timon alone, holding up a leaf of bugs. On #38 and #39 Pumbaa takes up most of the picture. His character card is #73.",
+    "noteKind": "info"
+  },
+  {
+    "id": "zazu-1994-skybox-3",
+    "franchise": "The Lion King",
+    "character": "Zazu",
+    "year": 1994,
+    "setInfo": "SkyBox The Lion King Series 1 #3 ‘The Animals Wait’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zazu-1994-skybox-3.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number that shows Zazu, alone in flight. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "shenzi-banzai-ed-1994-skybox-17",
+    "franchise": "The Lion King",
+    "character": "Shenzi, Banzai and Ed",
+    "year": 1994,
+    "setInfo": "SkyBox The Lion King Series 1 #17 (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shenzi-banzai-ed-1994-skybox-17.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The three hyenas are small on the rocks in the elephant graveyard. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "shenzi-banzai-ed-1994-skybox-18"
+  },
+  {
+    "id": "shenzi-banzai-ed-1994-skybox-18",
+    "franchise": "The Lion King",
+    "character": "Shenzi, Banzai and Ed",
+    "year": 1994,
+    "setInfo": "SkyBox The Lion King Series 1 #18 ‘Did We Order This Dinner to Go?’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shenzi-banzai-ed-1994-skybox-18.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The first card where they are the subject. Two of the three are shown. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info"
   },
   {
@@ -64073,6 +66558,77 @@
     "noteKind": "info"
   },
   {
+    "id": "daisy-duck-1938-pepys-shuffled-symphonies-donna-duck",
+    "franchise": "Disney",
+    "character": "Daisy Duck",
+    "year": 1938,
+    "setInfo": "Pepys ‘Shuffled Symphonies’ card game, ‘Donna Duck’ (Castell Brothers, UK, c.1938 to 1939, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "daisy-duck-1938-pepys-shuffled-symphonies-donna-duck.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "The World of Playing Cards",
+      "url": "https://www.wopc.co.uk/uk/pepys/shuffled-symphonies"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is called Donna Duck here. Disney used that name in ‘Don Donald’ (1937), and counts it as an early version of Daisy. A family card game, so it is an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "daisy-duck-1957-barratt-35"
+  },
+  {
+    "id": "daisy-duck-1957-barratt-35",
+    "franchise": "Disney",
+    "character": "Daisy Duck",
+    "year": 1957,
+    "setInfo": "Barratt & Co. Walt Disney Characters, second series #35 ‘Daisy Duck’ (UK, 1957, 50 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "daisy-duck-1957-barratt-35.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first standard card found, and it uses her own name. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "chip-n-dale-1955-barratt-8",
+    "franchise": "Disney",
+    "character": "Chip ’n’ Dale",
+    "year": 1955,
+    "setInfo": "Barratt & Co. Walt Disney Characters #8 ‘Chip’ (UK, 1955, 35 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chip-n-dale-1955-barratt-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Filmic Light",
+      "url": "https://filmic-light.blogspot.com/search/label/barratt%20%26%20co"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Chip is on this card and Dale is on the next one, #9. No earlier card of either was found.",
+    "noteKind": "info"
+  },
+  {
     "id": "blossom-2000-artbox-1",
     "franchise": "The Powerpuff Girls",
     "character": "Blossom",
@@ -64177,6 +66733,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "buttercup-2000-artbox-13.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -72029,14 +74586,14 @@
   "setInfo": "Sega ‘Sega Freaks’ trading cards #32 ‘NiGHTS’ (Japan, about 1996)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "nights-1996-sega-freaks-32.jpg",
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "ordinary-only"
   ],
-  "note": "The number is counted from a full set laid out in order, between numbered cards 31 and 41. Card 33 is a foil NiGHTS. The year comes from the newest games on the cards. Some sellers date the cards 1997.",
+  "note": "This is a foil card. The number is printed on the back. The year comes from the newest games on the cards. Some sellers date the cards 1997.",
   "noteKind": "info"
 },
 {
@@ -72047,14 +74604,14 @@
   "setInfo": "Sega ‘Sega Freaks’ trading cards #37 ‘NiGHTS: Reala’ (Japan, about 1996)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "reala-1996-sega-freaks-37.jpg",
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "rookies"
   ],
-  "note": "The number is counted from a full set laid out in order, with Jackle at 41. The year comes from the newest games on the cards. Some sellers date the cards 1997.",
+  "note": "The number is printed on the back. The year comes from the newest games on the cards. Some sellers date the cards 1997.",
   "noteKind": "info"
 },
 {
@@ -72085,14 +74642,14 @@
   "setInfo": "Sega ‘Sega Freaks’ trading cards #97 ‘Alex Kidd BMX Trial’ (Japan, about 1996)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "alex-kidd-1996-sega-freaks-97.jpg",
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "ordinary-only"
   ],
-  "note": "The number is counted from a full set laid out in order, just before OutRun at 98. Card 96 shows an Alex Kidd pencil case. The year comes from the newest games on the cards. Some sellers date the cards 1997.",
+  "note": "The number is printed on the back. Card 96 shows an Alex Kidd pencil case. The year comes from the newest games on the cards. Some sellers date the cards 1997.",
   "noteKind": "open"
 },
 {
@@ -72226,14 +74783,15 @@
   "setInfo": "Panini Sega Super Play #20 ‘Ecco’ (UK, 1992, 120 cards)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "ecco-1992-panini-super-play-20.jpg",
+  "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "rookies"
   ],
-  "note": "His lowest number in the set. He is also on 82 and has a character card at 113. The set is usually dated 1992, but card #116 quotes sales for the whole of that year, so early 1993 is possible.",
+  "note": "His lowest number in the set. He is also on 82 and has a character card at 113. The set is usually dated 1992, but card #116 quotes sales for the whole of that year, so early 1993 is possible. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "info"
 },
 {
@@ -72275,6 +74833,24 @@
   "noteKind": "info"
 },
 {
+  "id": "arle-1994-kabaya-puyo-puyo-1",
+  "franchise": "Puyo Puyo",
+  "character": "Arle Nadja",
+  "year": 1994,
+  "setInfo": "Kabaya Puyo Puyo sweets card, Special #1 ‘Arle Nadja’ (Japan, about 1994)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "arle-1994-kabaya-puyo-puyo-1.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found, sold with Kabaya sweets. The card has no date. One seller says 1994, so it could be older than the Bandai card. Carbuncle is beside her, so it may be an early card of Carbuncle too.",
+  "noteKind": "open"
+},
+{
   "id": "arle-1994-bandai-carddass-1",
   "franchise": "Puyo Puyo",
   "character": "Arle Nadja",
@@ -72292,26 +74868,7 @@
   "note": "Carddass cards came from vending machines, so they are oddballs. Undated Puyo Puyo cards from Kabaya sweets may be earlier.",
   "noteKind": "info",
   "oddball": true,
-  "ordinaryInstead": "arle-2016-bushiroad-weiss-py-s38-001"
-},
-{
-  "id": "arle-2016-bushiroad-weiss-py-s38-001",
-  "franchise": "Puyo Puyo",
-  "character": "Arle Nadja",
-  "year": 2016,
-  "setInfo": "Bushiroad Weiss Schwarz Puyo Puyo booster #PY/S38-001 ‘大勝利! アルル’ (‘Great Victory! Arle’) (Japan, 4 February 2016)",
-  "rawPriceUsd": "—",
-  "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
-  "mediaRank": null,
-  "revenueBillions": null,
-  "categories": [
-    "ordinary-only"
-  ],
-  "note": "The lowest number in the booster. Carbuncle dances beside her.",
-  "noteKind": "info",
-  "released": "2016-02-04"
+  "ordinaryInstead": "arle-1994-kabaya-puyo-puyo-1"
 },
 {
   "id": "carbuncle-1994-bandai-carddass-7",
@@ -72363,8 +74920,8 @@
   "setInfo": "Bushiroad Weiss Schwarz Puyo Puyo booster #PY/S38-008 ‘気まぐれ カーバンクル’ (‘Whimsical Carbuncle’) (Japan, 4 February 2016)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "carbuncle-2016-bushiroad-weiss-py-s38-008.jpg",
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
@@ -72747,14 +75304,15 @@
   "setInfo": "Kakawow Phantom Disney 100 Years of Wonder #PD-B-114 ‘Vanellope’ (China, 2023)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "vanellope-2023-kakawow-phantom-pd-b-114.jpg",
+  "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "cards-only"
   ],
-  "note": "The first standard card found that is not a sticker.",
+  "note": "The first standard card found that is not a sticker. The photo carries a COMC watermark, so a clean one is wanted.",
   "noteKind": "open"
 },
 {
@@ -73203,14 +75761,14 @@
   "setInfo": "Takara Barcode Battler II Fatal Fury #05 ‘Andy Bogard’ (Japan, 1992)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "andy-bogard-1992-takara-barcode-battler-5.jpg",
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "rookies"
   ],
-  "note": "Andy’s lowest numbered card in the set. These cards were made to swipe through the Barcode Battler II machine, so they are oddballs. No photo of the whole card has been found.",
+  "note": "Andy’s lowest numbered card in the set. These cards were made to swipe through the Barcode Battler II machine, so they are oddballs.",
   "noteKind": "info",
   "oddball": true,
   "ordinaryInstead": "andy-bogard-1997-gamest-snk-unnumbered"
@@ -73718,5 +76276,1924 @@
   "note": "Ryu holds his sword ready on this telephone card. It has no date, so the year is that of the game. It is an oddball, and no standard card of him has been found.",
   "noteKind": "open",
   "oddball": true
+},
+{
+  "id": "carl-fredricksen-2021-tenyo-pixar-playing-cards-kd",
+  "franchise": "Up",
+  "character": "Carl Fredricksen",
+  "year": 2021,
+  "setInfo": "Tenyo Pixar Stained Glass Playing Cards, King of Diamonds ‘Carl’ (Japan, 2021)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "carl-fredricksen-2021-tenyo-pixar-playing-cards-kd.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A Chilean sticker album by Salo came out for the film in 2009, but no sticker of this character could be confirmed. This is the earliest card confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "carl-fredricksen-2022-bushiroad-weiss-pxr-s94-e081"
+},
+{
+  "id": "carl-fredricksen-2022-bushiroad-weiss-pxr-s94-e081",
+  "franchise": "Up",
+  "character": "Carl Fredricksen",
+  "year": 2022,
+  "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E081 ‘Reason to Embark on a Journey, Carl & Ellie’ (Japan, October 2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "carl-fredricksen-2022-bushiroad-weiss-pxr-s94-e081.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz official card list",
+    "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E081&title=185&view=text"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card where he is a main subject. #E076 in the same set shows him in a group of four.",
+  "noteKind": "info",
+  "released": "2022-10-21"
+},
+{
+  "id": "russell-2021-tenyo-pixar-playing-cards-qd",
+  "franchise": "Up",
+  "character": "Russell",
+  "year": 2021,
+  "setInfo": "Tenyo Pixar Stained Glass Playing Cards, Queen of Diamonds ‘Russell’ (Japan, 2021)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "russell-2021-tenyo-pixar-playing-cards-qd.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A Chilean sticker album by Salo came out for the film in 2009, but no sticker of this character could be confirmed. This is the earliest card confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "russell-2023-kakawow-cosmos-disney-100-157"
+},
+{
+  "id": "russell-2023-kakawow-cosmos-disney-100-157",
+  "franchise": "Up",
+  "character": "Russell",
+  "year": 2023,
+  "setInfo": "Kakawow Cosmos Disney 100 All-Star #CDQ-B-157 ‘Russell’ (China, 2023)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "russell-2023-kakawow-cosmos-disney-100-157.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found where he is the subject. Weiss Schwarz #E076 (2022) shows him in a group of four. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "dug-2022-bushiroad-weiss-pxr-s94-e076",
+  "franchise": "Up",
+  "character": "Dug",
+  "year": 2022,
+  "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E076 ‘Greatest Adventure, Carl & Russel & Dug & Kevin’ (Japan, October 2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "dug-2022-bushiroad-weiss-pxr-s94-e076.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz official card list",
+    "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E076&title=185&view=text"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A Chilean sticker album by Salo came out for the film in 2009, but no sticker of this character could be confirmed. Dug is one of four on this card, low down in the picture. This is the earliest card confirmed.",
+  "noteKind": "open",
+  "released": "2022-10-21",
+  "cameo": true,
+  "starringInstead": "dug-2023-kakawow-cosmos-disney-100-160"
+},
+{
+  "id": "dug-2023-kakawow-cosmos-disney-100-160",
+  "franchise": "Up",
+  "character": "Dug",
+  "year": 2023,
+  "setInfo": "Kakawow Cosmos Disney 100 All-Star #CDQ-B-160 ‘Dug’ (China, 2023)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "dug-2023-kakawow-cosmos-disney-100-160.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card found where he is the subject. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "wall-e-2008-pixar-projectionist-wall-e-1",
+  "franchise": "WALL·E",
+  "character": "WALL·E",
+  "year": 2008,
+  "setInfo": "Disney Pixar WALL-E Projectionist Information Cards #1 ‘Projectionist Information Trading Cards’ (USA, 2008, promotional)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "wall-e-2008-pixar-projectionist-wall-e-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card of a promotional set for cinemas. Panini’s album for the film was not confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "wall-e-2022-bushiroad-weiss-pxr-s94-e029"
+},
+{
+  "id": "wall-e-2022-bushiroad-weiss-pxr-s94-e029",
+  "franchise": "WALL·E",
+  "character": "WALL·E",
+  "year": 2022,
+  "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E029 ‘29th Century Love Story, WALL・E & EVE’ (Japan, October 2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "wall-e-2022-bushiroad-weiss-pxr-s94-e029.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz official card list",
+    "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E029&title=185&view=text"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. He shares it with EVE.",
+  "noteKind": "info",
+  "released": "2022-10-21"
+},
+{
+  "id": "eve-2008-pixar-projectionist-wall-e-1",
+  "franchise": "WALL·E",
+  "character": "EVE",
+  "year": 2008,
+  "setInfo": "Disney Pixar WALL-E Projectionist Information Cards #1 ‘Projectionist Information Trading Cards’ (USA, 2008, promotional)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "eve-2008-pixar-projectionist-wall-e-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is the small white figure in the sky at the top left. Panini’s album for the film was not confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "eve-2008-pixar-projectionist-wall-e-2",
+  "oddball": true,
+  "ordinaryInstead": "eve-2022-bushiroad-weiss-pxr-s94-e029"
+},
+{
+  "id": "eve-2008-pixar-projectionist-wall-e-2",
+  "franchise": "WALL·E",
+  "character": "EVE",
+  "year": 2008,
+  "setInfo": "Disney Pixar WALL-E Projectionist Information Cards #2 ‘EVE’ (USA, 2008, promotional)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "eve-2008-pixar-projectionist-wall-e-2.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "Her own card, the next number in the same promotional set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "eve-2022-bushiroad-weiss-pxr-s94-e029"
+},
+{
+  "id": "eve-2022-bushiroad-weiss-pxr-s94-e029",
+  "franchise": "WALL·E",
+  "character": "EVE",
+  "year": 2022,
+  "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E029 ‘29th Century Love Story, WALL・E & EVE’ (Japan, October 2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "eve-2022-bushiroad-weiss-pxr-s94-e029.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz official card list",
+    "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E029&title=185&view=text"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. She shares it with WALL·E.",
+  "noteKind": "info",
+  "released": "2022-10-21"
+},
+{
+  "id": "remy-2007-pixar-promo-projectionist",
+  "franchise": "Ratatouille",
+  "character": "Remy",
+  "year": 2007,
+  "setInfo": "Disney Pixar Ratatouille promotional card ‘Remy’ (USA, 2007, unnumbered, from a sheet of six)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "remy-2007-pixar-promo-projectionist.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A promotional card from a perforated sheet of six characters. Panini’s album for the film was not confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "remy-2022-bushiroad-weiss-pxr-s94-e001"
+},
+{
+  "id": "remy-2022-bushiroad-weiss-pxr-s94-e001",
+  "franchise": "Ratatouille",
+  "character": "Remy",
+  "year": 2022,
+  "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E001 ‘Dream Recipe, Remy & Linguini’ (Japan, October 2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "remy-2022-bushiroad-weiss-pxr-s94-e001.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz official card list",
+    "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E001&title=185&view=text"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first card of the first standard set found with him. He sits in Linguini’s hand, and both are named. #E014 shows Remy alone.",
+  "noteKind": "info",
+  "released": "2022-10-21"
+},
+{
+  "id": "joy-2015-disney-infinity-3-joy-anger",
+  "franchise": "Inside Out",
+  "character": "Joy",
+  "year": 2015,
+  "setInfo": "Disney Infinity 3.0 web code card ‘Joy and Anger’ (2015, packed with the game figure)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "joy-2015-disney-infinity-3-joy-anger.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She shares the card with Anger. It came with a game figure, so it is an oddball. No 2015 sticker album could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "joy-2022-bushiroad-weiss-pxr-s94-e012"
+},
+{
+  "id": "joy-2022-bushiroad-weiss-pxr-s94-e012",
+  "franchise": "Inside Out",
+  "character": "Joy",
+  "year": 2022,
+  "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E012 ‘World Inside One’s Head, Joy & Bing Bong’ (Japan, October 2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "joy-2022-bushiroad-weiss-pxr-s94-e012.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz official card list",
+    "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E012&title=185&view=text"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card where she is a main subject. #E010 shows her in a group of five.",
+  "noteKind": "info",
+  "released": "2022-10-21"
+},
+{
+  "id": "sadness-2015-disney-infinity-3-sadness",
+  "franchise": "Inside Out",
+  "character": "Sadness",
+  "year": 2015,
+  "setInfo": "Disney Infinity 3.0 web code card ‘Sadness’ (2015, packed with the game figure)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sadness-2015-disney-infinity-3-sadness.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "It came with a game figure, so it is an oddball. No 2015 sticker album could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "sadness-2022-bushiroad-weiss-pxr-s94-e017"
+},
+{
+  "id": "sadness-2022-bushiroad-weiss-pxr-s94-e017",
+  "franchise": "Inside Out",
+  "character": "Sadness",
+  "year": 2022,
+  "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E017 ‘World Full of Colors and Surprises, Joy & Sadness’ (Japan, October 2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sadness-2022-bushiroad-weiss-pxr-s94-e017.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz official card list",
+    "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E017&title=185&view=text"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card where she is a main subject. #E010 shows her in a group of five.",
+  "noteKind": "info",
+  "released": "2022-10-21"
+},
+{
+  "id": "anger-2015-disney-infinity-3-joy-anger",
+  "franchise": "Inside Out",
+  "character": "Anger",
+  "year": 2015,
+  "setInfo": "Disney Infinity 3.0 web code card ‘Joy and Anger’ (2015, packed with the game figure)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "anger-2015-disney-infinity-3-joy-anger.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He shares the card with Joy. It came with a game figure, so it is an oddball. No 2015 sticker album could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "anger-2023-kakawow-cosmos-disney-100-184"
+},
+{
+  "id": "anger-2023-kakawow-cosmos-disney-100-184",
+  "franchise": "Inside Out",
+  "character": "Anger",
+  "year": 2023,
+  "setInfo": "Kakawow Cosmos Disney 100 All-Star #CDQ-B-184 ‘Anger’ (China, 2023)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "anger-2023-kakawow-cosmos-disney-100-184.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found where he is the subject. Weiss Schwarz #E010 (2022) shows him in a group of five. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "disgust-2015-disney-infinity-3-disgust",
+  "franchise": "Inside Out",
+  "character": "Disgust",
+  "year": 2015,
+  "setInfo": "Disney Infinity 3.0 web code card ‘Disgust’ (2015, packed with the game figure)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "disgust-2015-disney-infinity-3-disgust.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "It came with a game figure, so it is an oddball. No 2015 sticker album could be confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "disgust-2023-kakawow-cosmos-disney-100-185"
+},
+{
+  "id": "disgust-2023-kakawow-cosmos-disney-100-185",
+  "franchise": "Inside Out",
+  "character": "Disgust",
+  "year": 2023,
+  "setInfo": "Kakawow Cosmos Disney 100 All-Star #CDQ-B-185 ‘Disgust’ (China, 2023)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "disgust-2023-kakawow-cosmos-disney-100-185.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found where she is the subject. Weiss Schwarz #E010 (2022) shows her in a group of five. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "fear-2018-panini-favourite-friends-148",
+  "franchise": "Inside Out",
+  "character": "Fear",
+  "year": 2018,
+  "setInfo": "Panini Disney Favourite Friends #148 ‘Fear’ (Europe, 2018, sticker)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "fear-2018-panini-favourite-friends-148.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest item confirmed. Disney Infinity also made a Fear figure in 2015, and it should have a card like the others, but none was seen. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "sticker": true,
+  "cardInstead": "fear-2023-kakawow-cosmos-disney-100-186"
+},
+{
+  "id": "fear-2023-kakawow-cosmos-disney-100-186",
+  "franchise": "Inside Out",
+  "character": "Fear",
+  "year": 2023,
+  "setInfo": "Kakawow Cosmos Disney 100 All-Star #CDQ-B-186 ‘Fear’ (China, 2023)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "fear-2023-kakawow-cosmos-disney-100-186.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "The first card found where he is the subject. Weiss Schwarz #E010 (2022) shows him in a group of five. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "bing-bong-2019-sainsburys-disney-heroes-118",
+  "franchise": "Inside Out",
+  "character": "Bing Bong",
+  "year": 2019,
+  "setInfo": "Sainsbury’s Disney Heroes #118 ‘Bing Bong’ (UK, 2019, supermarket giveaway)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bing-bong-2019-sainsburys-disney-heroes-118.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A supermarket giveaway, so it is an oddball. No earlier sticker or card was confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "bing-bong-2022-bushiroad-weiss-pxr-s94-e012"
+},
+{
+  "id": "bing-bong-2022-bushiroad-weiss-pxr-s94-e012",
+  "franchise": "Inside Out",
+  "character": "Bing Bong",
+  "year": 2022,
+  "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E012 ‘World Inside One’s Head, Joy & Bing Bong’ (Japan, October 2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bing-bong-2022-bushiroad-weiss-pxr-s94-e012.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz official card list",
+    "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E012&title=185&view=text"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. He shares it with Joy.",
+  "noteKind": "info",
+  "released": "2022-10-21"
+},
+{
+  "id": "anxiety-2024-cardfun-iot01-mr09",
+  "franchise": "Inside Out",
+  "character": "Anxiety",
+  "year": 2024,
+  "setInfo": "CardFun Disney Pixar Inside Out 2 #IOT01-MR09 ‘Anxiety’ (China, 2024)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "anxiety-2024-cardfun-iot01-mr09.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The lowest number found for her in the Chinese set for Inside Out 2. Its exact release date was not found. Panini’s sticker album for the film also came out in 2024. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "miguel-2019-sainsburys-disney-heroes-34",
+  "franchise": "Coco",
+  "character": "Miguel",
+  "year": 2019,
+  "setInfo": "Sainsbury’s Disney Heroes #34 ‘Miguel’ (UK, 2019, supermarket giveaway)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "miguel-2019-sainsburys-disney-heroes-34.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card confirmed. Panini also made a Coco album, but its date and numbers were not confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "miguel-2022-bushiroad-weiss-pxr-s94-e013"
+},
+{
+  "id": "miguel-2022-bushiroad-weiss-pxr-s94-e013",
+  "franchise": "Coco",
+  "character": "Miguel",
+  "year": 2022,
+  "setInfo": "Bushiroad Weiss Schwarz PIXAR CHARACTERS #PXR/S94-E013 ‘Strong Family Bond, Miguel & Coco’ (Japan, October 2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "miguel-2022-bushiroad-weiss-pxr-s94-e013.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz official card list",
+    "url": "https://en.ws-tcg.com/cardlist/?cardno=PXR/S94-E013&title=185&view=text"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card where he is a main subject. #E005 shows him with Héctor and Dante.",
+  "noteKind": "info",
+  "released": "2022-10-21"
+},
+{
+  "id": "dumbo-1941-pepys-1",
+  "franchise": "Dumbo",
+  "character": "Dumbo",
+  "year": 1941,
+  "setInfo": "Pepys ‘Dumbo’ card game #1 (Castell Brothers, UK, c.1941 to 1942, 45 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "dumbo-1941-pepys-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/uk/pepys/dumbo"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first number in the diamond suit. He is also on #1 in another suit. A family card game, so it is an oddball. The game has no printed date, but it cannot be older than the 1941 film.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "dumbo-1955-barratt-16"
+},
+{
+  "id": "dumbo-1955-barratt-16",
+  "franchise": "Dumbo",
+  "character": "Dumbo",
+  "year": 1955,
+  "setInfo": "Barratt & Co. Walt Disney Characters #16 ‘Dumbo’ (UK, 1955, 35 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "dumbo-1955-barratt-16.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Filmic Light",
+    "url": "https://filmic-light.blogspot.com/search/label/barratt%20%26%20co"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His first standard card found.",
+  "noteKind": "info"
+},
+{
+  "id": "bambi-1946-russell-a",
+  "franchise": "Bambi",
+  "character": "Bambi",
+  "year": 1946,
+  "setInfo": "Russell Manufacturing Bambi card game, A ‘Bambi’ (USA, 1946, Mickey Mouse Library of Games, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bambi-1946-russell-a.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The game spells his name, and he is on the A, B, I and M cards. A card game, so it is an oddball. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "bambi-1955-barratt-14"
+},
+{
+  "id": "bambi-1955-barratt-14",
+  "franchise": "Bambi",
+  "character": "Bambi",
+  "year": 1955,
+  "setInfo": "Barratt & Co. Walt Disney Characters #14 ‘Bambi’ (UK, 1955, 35 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bambi-1955-barratt-14.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Filmic Light",
+    "url": "https://filmic-light.blogspot.com/search/label/barratt%20%26%20co"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His first standard card found.",
+  "noteKind": "info"
+},
+{
+  "id": "thumper-1946-russell-4",
+  "franchise": "Bambi",
+  "character": "Thumper",
+  "year": 1946,
+  "setInfo": "Russell Manufacturing Bambi card game, 4 ‘Thumper’ (USA, 1946, Mickey Mouse Library of Games, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "thumper-1946-russell-4.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A card game, so it is an oddball. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "thumper-1955-barratt-10"
+},
+{
+  "id": "thumper-1955-barratt-10",
+  "franchise": "Bambi",
+  "character": "Thumper",
+  "year": 1955,
+  "setInfo": "Barratt & Co. Walt Disney Characters #10 ‘Thumper’ (UK, 1955, 35 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "thumper-1955-barratt-10.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Filmic Light",
+    "url": "https://filmic-light.blogspot.com/search/label/barratt%20%26%20co"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His first standard card found.",
+  "noteKind": "info"
+},
+{
+  "id": "alice-1898-de-la-rue-1",
+  "franchise": "Alice in Wonderland",
+  "character": "Alice",
+  "year": 1898,
+  "setInfo": "Thomas De La Rue ‘Alice in Wonderland’ card game, set 1, ‘Alice Telescoping’ (UK, c.1898 to 1900, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "alice-1898-de-la-rue-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/delarue/alice-in-wonderland"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is on the first card of the first set. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "alice-1930-carreras-1"
+},
+{
+  "id": "alice-1930-carreras-1",
+  "franchise": "Alice in Wonderland",
+  "character": "Alice",
+  "year": 1930,
+  "setInfo": "Carreras Alice in Wonderland #1 ‘Alice Telescoping’ (UK, 1930, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "alice-1930-carreras-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Her first standard card found, and the first card of the set. Carreras’s 1924 Figures of Fiction set does not have her. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "the-mad-hatter-1898-de-la-rue-12",
+  "franchise": "Alice in Wonderland",
+  "character": "The Mad Hatter",
+  "year": 1898,
+  "setInfo": "Thomas De La Rue ‘Alice in Wonderland’ card game, set 12, ‘The Hatter Leaving the Court’ (UK, c.1898 to 1900, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-mad-hatter-1898-de-la-rue-12.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/delarue/alice-in-wonderland"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The lowest number that shows him. He is also on #14. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "the-mad-hatter-1924-carreras-figures-of-fiction-5"
+},
+{
+  "id": "the-mad-hatter-1924-carreras-figures-of-fiction-5",
+  "franchise": "Alice in Wonderland",
+  "character": "The Mad Hatter",
+  "year": 1924,
+  "setInfo": "Carreras Figures of Fiction #5 ‘The Mad Hatter’ (UK, April 1924, 25 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-mad-hatter-1924-carreras-figures-of-fiction-5.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His first standard card found, six years before Carreras’s own Alice set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "the-cheshire-cat-1898-de-la-rue-5",
+  "franchise": "Alice in Wonderland",
+  "character": "The Cheshire Cat",
+  "year": 1898,
+  "setInfo": "Thomas De La Rue ‘Alice in Wonderland’ card game, set 5, ‘The Duchess with Baby’ (UK, c.1898 to 1900, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-cheshire-cat-1898-de-la-rue-5.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/delarue/alice-in-wonderland"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The cat sits at the left, by the Duchess’s feet. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "the-cheshire-cat-1898-de-la-rue-9",
+  "oddball": true,
+  "ordinaryInstead": "the-cheshire-cat-1930-carreras-27"
+},
+{
+  "id": "the-cheshire-cat-1898-de-la-rue-9",
+  "franchise": "Alice in Wonderland",
+  "character": "The Cheshire Cat",
+  "year": 1898,
+  "setInfo": "Thomas De La Rue ‘Alice in Wonderland’ card game, set 9, ‘The Grin’ (UK, c.1898 to 1900, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-cheshire-cat-1898-de-la-rue-9.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/delarue/alice-in-wonderland"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The first card about the cat himself, as he fades away. He is easier to see on #14, with Alice.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "the-cheshire-cat-1930-carreras-27"
+},
+{
+  "id": "the-cheshire-cat-1930-carreras-27",
+  "franchise": "Alice in Wonderland",
+  "character": "The Cheshire Cat",
+  "year": 1930,
+  "setInfo": "Carreras Alice in Wonderland #27 ‘The Grin’ (UK, 1930, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-cheshire-cat-1930-carreras-27.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card about the cat. #15 in the same set shows him small, beside the Duchess. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "the-queen-of-hearts-1898-de-la-rue-6",
+  "franchise": "Alice in Wonderland",
+  "character": "The Queen of Hearts",
+  "year": 1898,
+  "setInfo": "Thomas De La Rue ‘Alice in Wonderland’ card game, set 6, ‘Off With Their Heads’ (UK, c.1898 to 1900, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-queen-of-hearts-1898-de-la-rue-6.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/delarue/alice-in-wonderland"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The lowest number that shows her. She is also on #15. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "the-queen-of-hearts-1930-carreras-16"
+},
+{
+  "id": "the-queen-of-hearts-1930-carreras-16",
+  "franchise": "Alice in Wonderland",
+  "character": "The Queen of Hearts",
+  "year": 1930,
+  "setInfo": "Carreras Alice in Wonderland #16 ‘Off With Their Heads’ (UK, 1930, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-queen-of-hearts-1930-carreras-16.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Her first standard card found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "the-white-rabbit-1898-de-la-rue-1",
+  "franchise": "Alice in Wonderland",
+  "character": "The White Rabbit",
+  "year": 1898,
+  "setInfo": "Thomas De La Rue ‘Alice in Wonderland’ card game, set 1, ‘The Rabbit Running Away’ (UK, c.1898 to 1900, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-white-rabbit-1898-de-la-rue-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/delarue/alice-in-wonderland"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is seen from behind, in the first set of three. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "the-white-rabbit-1930-carreras-3"
+},
+{
+  "id": "the-white-rabbit-1930-carreras-3",
+  "franchise": "Alice in Wonderland",
+  "character": "The White Rabbit",
+  "year": 1930,
+  "setInfo": "Carreras Alice in Wonderland #3 ‘The Rabbit Running Away’ (UK, 1930, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-white-rabbit-1930-carreras-3.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His first standard card found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "mowgli-1967-pepys-1",
+  "franchise": "The Jungle Book",
+  "character": "Mowgli",
+  "year": 1967,
+  "setInfo": "Pepys ‘The Jungle Book’ card game #1 ‘Mowgli’ (Castell Brothers, UK, 1967, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mowgli-1967-pepys-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/uk/pepys/jungle-book"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The number is the same in all four suits. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "mowgli-1971-anglo-78"
+},
+{
+  "id": "mowgli-1971-anglo-78",
+  "franchise": "The Jungle Book",
+  "character": "Mowgli",
+  "year": 1971,
+  "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #78 ‘Mowgli’ (UK, 1971, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mowgli-1971-anglo-78.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. Dutch gum cards of the film exist, but their date is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "baloo-1967-pepys-4",
+  "franchise": "The Jungle Book",
+  "character": "Baloo",
+  "year": 1967,
+  "setInfo": "Pepys ‘The Jungle Book’ card game #4 ‘Baloo’ (Castell Brothers, UK, 1967, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "baloo-1967-pepys-4.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/uk/pepys/jungle-book"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The number is the same in all four suits. A family card game, so it is an oddball. Mowgli shares the picture.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "baloo-1971-anglo-31"
+},
+{
+  "id": "baloo-1971-anglo-31",
+  "franchise": "The Jungle Book",
+  "character": "Baloo",
+  "year": 1971,
+  "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #31 ‘Baloo’ (UK, 1971, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "baloo-1971-anglo-31.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. Dutch gum cards of the film exist, but their date is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "bagheera-1967-pepys-3",
+  "franchise": "The Jungle Book",
+  "character": "Bagheera",
+  "year": 1967,
+  "setInfo": "Pepys ‘The Jungle Book’ card game #3 ‘Bagheera’ (Castell Brothers, UK, 1967, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bagheera-1967-pepys-3.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/uk/pepys/jungle-book"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The number is the same in all four suits. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "bagheera-1971-anglo-70"
+},
+{
+  "id": "bagheera-1971-anglo-70",
+  "franchise": "The Jungle Book",
+  "character": "Bagheera",
+  "year": 1971,
+  "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #70 ‘Bagheera’ (UK, 1971, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bagheera-1971-anglo-70.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. Dutch gum cards of the film exist, but their date is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "shere-khan-1967-pepys-2",
+  "franchise": "The Jungle Book",
+  "character": "Shere Khan",
+  "year": 1967,
+  "setInfo": "Pepys ‘The Jungle Book’ card game #2 ‘Shere Khan’ (Castell Brothers, UK, 1967, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "shere-khan-1967-pepys-2.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/uk/pepys/jungle-book"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The number is the same in all four suits. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "shere-khan-1971-anglo-73"
+},
+{
+  "id": "shere-khan-1971-anglo-73",
+  "franchise": "The Jungle Book",
+  "character": "Shere Khan",
+  "year": 1971,
+  "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #73 ‘Shere Khan’ (UK, 1971, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "shere-khan-1971-anglo-73.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. Dutch gum cards of the film exist, but their date is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "king-louie-1967-pepys-7",
+  "franchise": "The Jungle Book",
+  "character": "King Louie",
+  "year": 1967,
+  "setInfo": "Pepys ‘The Jungle Book’ card game #7 ‘King Louie’ (Castell Brothers, UK, 1967, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "king-louie-1967-pepys-7.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/uk/pepys/jungle-book"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The number is the same in all four suits. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "king-louie-1971-anglo-60"
+},
+{
+  "id": "king-louie-1971-anglo-60",
+  "franchise": "The Jungle Book",
+  "character": "King Louie",
+  "year": 1971,
+  "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #60 ‘King Louie’ (UK, 1971, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "king-louie-1971-anglo-60.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. Dutch gum cards of the film exist, but their date is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "kaa-1967-pepys-5",
+  "franchise": "The Jungle Book",
+  "character": "Kaa",
+  "year": 1967,
+  "setInfo": "Pepys ‘The Jungle Book’ card game #5 ‘Kaa’ (Castell Brothers, UK, 1967, 44 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kaa-1967-pepys-5.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/uk/pepys/jungle-book"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The number is the same in all four suits. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "kaa-1971-anglo-58"
+},
+{
+  "id": "kaa-1971-anglo-58",
+  "franchise": "The Jungle Book",
+  "character": "Kaa",
+  "year": 1971,
+  "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #58 ‘Kaa’ (UK, 1971, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kaa-1971-anglo-58.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. Dutch gum cards of the film exist, but their date is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "cruella-de-vil-1971-anglo-11",
+  "franchise": "101 Dalmatians",
+  "character": "Cruella de Vil",
+  "year": 1971,
+  "setInfo": "Anglo Confectionery Walt Disney Characters (‘Walt Disney Parade’) #11 ‘Cruella De Vil’ (UK, 1971, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "cruella-de-vil-1971-anglo-11.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card found, ten years after the film. A Dutch album of the film may be older, but it could not be dated or checked. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "mirabel-2022-panini-31",
+  "franchise": "Encanto",
+  "character": "Mirabel",
+  "year": 2022,
+  "setInfo": "Panini Disney Encanto ‘Magic Awaits You’ #31 (2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mirabel-2022-panini-31.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The lowest number seen with Mirabel. She shares it with her mother, Julieta. Most lower numbers were not seen, so an earlier card is likely. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "bruno-2022-panini-36",
+  "franchise": "Encanto",
+  "character": "Bruno",
+  "year": 2022,
+  "setInfo": "Panini Disney Encanto ‘Magic Awaits You’ #36 (2022)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bruno-2022-panini-36.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The lowest number seen with Bruno. Some lower numbers were not seen. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "judy-hopps-2019-sainsburys-disney-heroes-5",
+  "franchise": "Zootopia",
+  "character": "Judy Hopps",
+  "year": 2019,
+  "setInfo": "Sainsbury’s Disney Heroes #5 ‘Judy Hopps’ (UK, 2019, supermarket giveaway)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "judy-hopps-2019-sainsburys-disney-heroes-5.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card confirmed. Panini’s Zootropolis sticker album (2016) is older and should show her, but no number was found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "judy-hopps-2023-kakawow-cosmos-disney-100-31"
+},
+{
+  "id": "judy-hopps-2023-kakawow-cosmos-disney-100-31",
+  "franchise": "Zootopia",
+  "character": "Judy Hopps",
+  "year": 2023,
+  "setInfo": "Kakawow Cosmos Disney 100 All-Star #CDQ-B-31 ‘Judy Hopps’ (China, 2023)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "judy-hopps-2023-kakawow-cosmos-disney-100-31.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. Other Disney 100 sets came out in 2023, and their exact order was not confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "nick-wilde-2016-disney-infinity-3-nick-wilde",
+  "franchise": "Zootopia",
+  "character": "Nick Wilde",
+  "year": 2016,
+  "setInfo": "Disney Infinity 3.0 web code card ‘Nick Wilde’ (2016, packed with the game figure)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "nick-wilde-2016-disney-infinity-3-nick-wilde.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "It came with a game figure, so it is an oddball. Panini’s Zootropolis sticker album is from the same year, but no number was found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "nick-wilde-2023-kakawow-cosmos-disney-100-32"
+},
+{
+  "id": "nick-wilde-2023-kakawow-cosmos-disney-100-32",
+  "franchise": "Zootopia",
+  "character": "Nick Wilde",
+  "year": 2023,
+  "setInfo": "Kakawow Cosmos Disney 100 All-Star #CDQ-B-32 ‘Nick Wilde’ (China, 2023)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "nick-wilde-2023-kakawow-cosmos-disney-100-32.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. Other Disney 100 sets came out in 2023, and their exact order was not confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "baymax-2014-disney-infinity-2-armored-baymax",
+  "franchise": "Big Hero 6",
+  "character": "Baymax",
+  "year": 2014,
+  "setInfo": "Disney Infinity 2.0 web code card ‘Armored Baymax’ (2014, packed with the game figure)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "baymax-2014-disney-infinity-2-armored-baymax.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He wears his red armour. It came with a game figure, so it is an oddball. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "baymax-2023-kakawow-cosmos-disney-100-54"
+},
+{
+  "id": "baymax-2023-kakawow-cosmos-disney-100-54",
+  "franchise": "Big Hero 6",
+  "character": "Baymax",
+  "year": 2023,
+  "setInfo": "Kakawow Cosmos Disney 100 All-Star #CDQ-B-54 ‘Baymax’ (China, 2023)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "baymax-2023-kakawow-cosmos-disney-100-54.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first standard card found. Other Disney 100 sets came out in 2023, and their exact order was not confirmed. Topps Chrome Disney 100 has him at #27. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "hercules-1997-skybox-1",
+  "franchise": "Hercules",
+  "character": "Hercules",
+  "year": 1997,
+  "setInfo": "SkyBox Disney’s Hercules #1 ‘Hercules’ (USA, 1997, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card of the set, and named after him. The card itself was not seen. A promo card, P1, also shows him, but its date was not found. Panini’s stickers are from the same year.",
+  "noteKind": "info"
+},
+{
+  "id": "hades-1997-skybox-14",
+  "franchise": "Hercules",
+  "character": "Hades",
+  "year": 1997,
+  "setInfo": "SkyBox Disney’s Hercules #14 ‘Hades Makes an Offer’ (USA, 1997, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first title in the checklist that names Hades. The card itself was not seen, so a smaller picture on a lower card is possible. His character card is #28 and his pop-out card is #77.",
+  "noteKind": "open"
+},
+{
+  "id": "huey-dewey-and-louie-1939-pepys-mickeys-fun-fair-7",
+  "franchise": "DuckTales",
+  "character": "Huey, Dewey and Louie",
+  "year": 1939,
+  "setInfo": "Pepys ‘Mickey’s Fun Fair’ card game, red 7 ‘Donald and Caddie’ (Castell Brothers, UK, 1939)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "huey-dewey-and-louie-1939-pepys-mickeys-fun-fair-7.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "The World of Playing Cards",
+    "url": "https://www.wopc.co.uk/uk/pepys/mickeys-fun-fair"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "One of the three nephews carries Donald’s golf bag. The card only calls him the caddie. A family card game, so it is an oddball.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "huey-dewey-and-louie-1955-barratt-3",
+  "oddball": true,
+  "ordinaryInstead": "huey-dewey-and-louie-1955-barratt-3"
+},
+{
+  "id": "huey-dewey-and-louie-1955-barratt-3",
+  "franchise": "DuckTales",
+  "character": "Huey, Dewey and Louie",
+  "year": 1955,
+  "setInfo": "Barratt & Co. Walt Disney Characters #3 ‘Huey’ (UK, 1955, 35 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "huey-dewey-and-louie-1955-barratt-3.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Filmic Light",
+    "url": "https://filmic-light.blogspot.com/search/label/barratt%20%26%20co"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only",
+    "ordinary-only"
+  ],
+  "note": "The first standard card found of any of the three. Louie is #4 and Dewey is #35 in the same set.",
+  "noteKind": "info"
+},
+{
+  "id": "launchpad-mcquack-1987-panini-90",
+  "franchise": "DuckTales",
+  "character": "Launchpad McQuack",
+  "year": 1987,
+  "setInfo": "Panini DuckTales sticker album #90 (1987)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "launchpad-mcquack-1987-panini-90.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The lowest number seen with him. Most of the album was not seen. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "launchpad-mcquack-2026-topps-neon-124"
+},
+{
+  "id": "launchpad-mcquack-2026-topps-neon-124",
+  "franchise": "DuckTales",
+  "character": "Launchpad McQuack",
+  "year": 2026,
+  "setInfo": "Topps Disney Neon #124 ‘Launchpad McQuack’ (USA, 17 April 2026)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "launchpad-mcquack-2026-topps-neon-124.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "The first standard card found. A Pro Set colouring promo from 1992, #5, lists him with Tuskerninni. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "released": "2026-04-17"
+},
+{
+  "id": "hiccup-2014-topps-r1",
+  "franchise": "How to Train Your Dragon",
+  "character": "Hiccup",
+  "year": 2014,
+  "setInfo": "Topps How to Train Your Dragon 2 #R1 ‘Hiccup’ (USA, 2014, 100-card base set)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hiccup-2014-topps-r1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first rider card of the set. No card set for the 2010 film was found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "toothless-2014-topps-s18",
+  "franchise": "How to Train Your Dragon",
+  "character": "Toothless",
+  "year": 2014,
+  "setInfo": "Topps How to Train Your Dragon 2 #S18 ‘Cloud Chasers’ (USA, 2014, 100-card base set)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "toothless-2014-topps-s18.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The lowest number seen with Toothless, with Hiccup on his back. Dragon card D1 is probably his own card, but it was not seen. No card set for the 2010 film was found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "po-2008-inkworks-1",
+  "franchise": "Kung Fu Panda",
+  "character": "Po",
+  "year": 2008,
+  "setInfo": "Inkworks Kung Fu Panda #1 (USA, 2008, 50 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "po-2008-inkworks-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The title card of the set. Two promo cards, P-1 and P-i, also show him, but their dates were not found. His character card is #2. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "manny-2002-hero-factory-1",
+  "franchise": "Ice Age",
+  "character": "Manny",
+  "year": 2002,
+  "setInfo": "Hero Factory Ice Age #1 ‘Ice Puzzle: Diego’ (USA, 2002)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "manny-2002-hero-factory-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is the small mammoth in the picture at the top right. Diego is the main figure. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "manny-2002-hero-factory-3"
+},
+{
+  "id": "manny-2002-hero-factory-3",
+  "franchise": "Ice Age",
+  "character": "Manny",
+  "year": 2002,
+  "setInfo": "Hero Factory Ice Age #3 ‘Ice Puzzle: Manny’ (USA, 2002)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "manny-2002-hero-factory-3.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "His own card, and the first in the set where he is the subject. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "sid-2002-hero-factory-1",
+  "franchise": "Ice Age",
+  "character": "Sid",
+  "year": 2002,
+  "setInfo": "Hero Factory Ice Age #1 ‘Ice Puzzle: Diego’ (USA, 2002)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sid-2002-hero-factory-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is the tiny long-necked figure at the far right of the picture, behind Manny and Diego. Diego is the main figure. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "sid-2002-hero-factory-4"
+},
+{
+  "id": "sid-2002-hero-factory-4",
+  "franchise": "Ice Age",
+  "character": "Sid",
+  "year": 2002,
+  "setInfo": "Hero Factory Ice Age #4 ‘Ice Puzzle: Sid’ (USA, 2002)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sid-2002-hero-factory-4.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "His own card, and the first in the set where he is the subject. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "scrat-2002-hero-factory-6",
+  "franchise": "Ice Age",
+  "character": "Scrat",
+  "year": 2002,
+  "setInfo": "Hero Factory Ice Age #6 ‘Ice Puzzle: Ice Age Mammal’ (USA, 2002)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "scrat-2002-hero-factory-6.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "COMC",
+    "url": "https://www.comc.com/"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His first card. It only calls him an ‘Ice Age mammal’. His acorn card is #24. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
 }
 ]
