@@ -213,11 +213,6 @@
     "page": "https://en.wikipedia.org/wiki/Chun-Li",
     "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Chun-Li.png"
   },
-  "demon-slayer-cards": {
-    "source": "wikipedia",
-    "article": "Tanjiro Kamado",
-    "file": "Tanjirou_manga.png"
-  },
   "jurassic-park-1993-topps": {
     "source": "wikipedia",
     "article": "Ian Malcolm (Jurassic Park)",
@@ -5630,16 +5625,6 @@
     "page": "https://hunterxhunter.fandom.com/wiki/Gon_Freecss",
     "file": "HxH2011_EP147_Gon_Portrait.png"
   },
-  "gon-freecss-2000-carddass-masters-001": {
-    "source": "fandom",
-    "page": "https://hunterxhunter.fandom.com/wiki/Gon_Freecss",
-    "file": "HxH2011_EP147_Gon_Portrait.png"
-  },
-  "yusuke-urameshi-1993-movic-0193a": {
-    "source": "fandom",
-    "page": "https://yuyuhakusho.fandom.com/wiki/Yusuke_Urameshi",
-    "file": "Yusuke_OVA_2018.png"
-  },
   "yusuke-urameshi-1993-amada-hero-collection-1": {
     "source": "fandom",
     "page": "https://yuyuhakusho.fandom.com/wiki/Yusuke_Urameshi",
@@ -5695,27 +5680,12 @@
     "page": "https://gundam.fandom.com/wiki/RX-78-2_Gundam",
     "file": "01._RX-78-2_Gundam.jpg"
   },
-  "rx-78-2-gundam-1999-gundam-war-u-1": {
-    "source": "fandom",
-    "page": "https://gundam.fandom.com/wiki/RX-78-2_Gundam",
-    "file": "01._RX-78-2_Gundam.jpg"
-  },
   "amuro-ray-1979-trump-cards": {
     "source": "fandom",
     "page": "https://gundam.fandom.com/wiki/Amuro_Ray",
     "file": "MSG-Amuro.png"
   },
-  "amuro-ray-1999-gundam-war-ch-1": {
-    "source": "fandom",
-    "page": "https://gundam.fandom.com/wiki/Amuro_Ray",
-    "file": "MSG-Amuro.png"
-  },
   "pegasus-seiya-1988-carddass-part1": {
-    "source": "wikipedia",
-    "page": "https://en.wikipedia.org/wiki/Pegasus_Seiya",
-    "file": "Saint_seiya_tapa_02-1.jpg"
-  },
-  "pegasus-seiya-2000-amada-trading-collection-1": {
     "source": "wikipedia",
     "page": "https://en.wikipedia.org/wiki/Pegasus_Seiya",
     "file": "Saint_seiya_tapa_02-1.jpg"
@@ -15850,12 +15820,6 @@
     "article": "Téa Gardner",
     "file": "https://static.wikia.nocookie.net/yugioh/images/0/08/T%C3%A9a_Gardner.png/revision/latest?cb=20140520004117"
   },
-  "maximillion-pegasus-2021-token-pack-3-tk03-jp005": {
-    "source": "fandom",
-    "wiki": "yugioh",
-    "article": "Maximillion Pegasus",
-    "file": "https://static.wikia.nocookie.net/yugioh/images/c/c8/MaximillionPegasus.jpg/revision/latest?cb=20230811131959"
-  },
   "kuriboh-2000-konami-vol-7": {
     "source": "fandom",
     "wiki": "yugioh",
@@ -15874,23 +15838,11 @@
     "article": "File:RedEyesBlackDragon-V3-JP-UR.jpg",
     "file": "https://img.yugipedia.com/8/81/RedEyesBlackDragon-V3-JP-UR.jpg"
   },
-  "yami-marik-2020-token-pack-2-tk02-jp003": {
-    "source": "fandom",
-    "wiki": "yugioh",
-    "article": "Yami Marik",
-    "file": "https://static.wikia.nocookie.net/yugioh/images/9/93/Yami_marik6.png/revision/latest?cb=20160312234525"
-  },
   "yami-bakura-1998-amada-trading-collection-12": {
     "source": "fandom",
     "wiki": "yugioh",
     "article": "Yami Bakura",
     "file": "https://static.wikia.nocookie.net/yugioh/images/d/d6/Yami_Bakura.png/revision/latest?cb=20230811134226"
-  },
-  "mai-valentine-2020-token-pack-2-tk02-jp005": {
-    "source": "fandom",
-    "wiki": "yugioh",
-    "article": "Mai Valentine",
-    "file": "https://static.wikia.nocookie.net/yugioh/images/4/42/MaiValentine-DULI.png/revision/latest?cb=20180331132700"
   },
   "jaden-yuki-2014-token-promo-prev-jp002": {
     "source": "fandom",
@@ -19269,5 +19221,1375 @@
     "wiki": "thunderbirds",
     "article": "Aloysius Parker",
     "file": "https://static.wikia.nocookie.net/thunderbirds/images/e/e2/Parker.jpg/revision/latest?cb=20130105190127"
+  },
+  "eren-yeager-2013-siegkrone-at-023": {
+    "source": "fandom",
+    "wiki": "shingekinokyojin",
+    "article": "Eren Yeager",
+    "file": "https://static.wikia.nocookie.net/shingekinokyojin/images/8/88/Eren_Yeager_character_image_%28850%29.png/revision/latest?cb=20190710044413"
+  },
+  "mikasa-ackerman-2013-siegkrone-at-029": {
+    "source": "fandom",
+    "wiki": "shingekinokyojin",
+    "article": "Mikasa Ackerman",
+    "file": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/00/Mikasa_Ackerman_character_image_%28850%29.png/revision/latest?cb=20171204011537"
+  },
+  "mikasa-ackerman-2013-siegkrone-at-042": {
+    "source": "fandom",
+    "wiki": "shingekinokyojin",
+    "article": "Mikasa Ackerman",
+    "file": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/00/Mikasa_Ackerman_character_image_%28850%29.png/revision/latest?cb=20171204011537"
+  },
+  "armin-arlert-2013-siegkrone-at-029": {
+    "source": "fandom",
+    "wiki": "shingekinokyojin",
+    "article": "Armin Arlert",
+    "file": "https://static.wikia.nocookie.net/shingekinokyojin/images/b/b2/Armin_Arlert_character_image_%28850%29.png/revision/latest?cb=20180819020938"
+  },
+  "levi-ackerman-2013-siegkrone-at-069": {
+    "source": "fandom",
+    "wiki": "shingekinokyojin",
+    "article": "Levi Ackerman",
+    "file": "https://static.wikia.nocookie.net/shingekinokyojin/images/f/f9/Levi_Ackerman_character_image_%28850%29.png/revision/latest?cb=20200802170040"
+  },
+  "annie-leonhart-2013-siegkrone-at-022": {
+    "source": "fandom",
+    "wiki": "shingekinokyojin",
+    "article": "Annie Leonhart",
+    "file": "https://static.wikia.nocookie.net/shingekinokyojin/images/e/e2/Annie_Leonhart_character_image_%28850%29.png/revision/latest?cb=20200207032658"
+  },
+  "erwin-smith-2013-siegkrone-at-081": {
+    "source": "fandom",
+    "wiki": "shingekinokyojin",
+    "article": "Erwin Smith",
+    "file": "https://static.wikia.nocookie.net/shingekinokyojin/images/1/18/Erwin_Smith_character_image.png/revision/latest?cb=20190514212751"
+  },
+  "edward-elric-2004-carddass-masters-1-01": {
+    "source": "fandom",
+    "wiki": "fma",
+    "article": "Edward Elric",
+    "file": "https://static.wikia.nocookie.net/fma/images/b/b4/EdwardManga.png/revision/latest?cb=20250220063707"
+  },
+  "alphonse-elric-2004-carddass-masters-1-01": {
+    "source": "fandom",
+    "wiki": "fma",
+    "article": "Alphonse Elric",
+    "file": "https://static.wikia.nocookie.net/fma/images/c/c3/AlManga.png/revision/latest?cb=20250220110739"
+  },
+  "alphonse-elric-2004-carddass-masters-1-02": {
+    "source": "fandom",
+    "wiki": "fma",
+    "article": "Alphonse Elric",
+    "file": "https://static.wikia.nocookie.net/fma/images/c/c3/AlManga.png/revision/latest?cb=20250220110739"
+  },
+  "roy-mustang-2004-carddass-masters-1-05": {
+    "source": "fandom",
+    "wiki": "fma",
+    "article": "Roy Mustang",
+    "file": "https://static.wikia.nocookie.net/fma/images/5/5b/MustangManga.png/revision/latest?cb=20250220111436"
+  },
+  "roy-mustang-2004-carddass-masters-1-09": {
+    "source": "fandom",
+    "wiki": "fma",
+    "article": "Roy Mustang",
+    "file": "https://static.wikia.nocookie.net/fma/images/5/5b/MustangManga.png/revision/latest?cb=20250220111436"
+  },
+  "riza-hawkeye-2004-carddass-masters-1-05": {
+    "source": "fandom",
+    "wiki": "fma",
+    "article": "Riza Hawkeye",
+    "file": "https://static.wikia.nocookie.net/fma/images/b/ba/RizaManga.png/revision/latest?cb=20250220112828"
+  },
+  "riza-hawkeye-2004-carddass-masters-1-33": {
+    "source": "fandom",
+    "wiki": "fma",
+    "article": "Riza Hawkeye",
+    "file": "https://static.wikia.nocookie.net/fma/images/b/ba/RizaManga.png/revision/latest?cb=20250220112828"
+  },
+  "light-yagami-2003-jump-festa-17": {
+    "source": "fandom",
+    "wiki": "deathnote",
+    "article": "Light Yagami",
+    "file": "https://static.wikia.nocookie.net/deathnote/images/0/05/299276.jpg/revision/latest?cb=20160609084120"
+  },
+  "light-yagami-2006-konami-1-01": {
+    "source": "fandom",
+    "wiki": "deathnote",
+    "article": "Light Yagami",
+    "file": "https://static.wikia.nocookie.net/deathnote/images/0/05/299276.jpg/revision/latest?cb=20160609084120"
+  },
+  "ryuk-2003-jump-festa-17": {
+    "source": "fandom",
+    "wiki": "deathnote",
+    "article": "Ryuk",
+    "file": "https://static.wikia.nocookie.net/deathnote/images/a/a8/Ryuk_DN_Coloured.png/revision/latest?cb=20170621011059"
+  },
+  "ryuk-2006-konami-1-01": {
+    "source": "fandom",
+    "wiki": "deathnote",
+    "article": "Ryuk",
+    "file": "https://static.wikia.nocookie.net/deathnote/images/a/a8/Ryuk_DN_Coloured.png/revision/latest?cb=20170621011059"
+  },
+  "l-2004-jump-festa-13": {
+    "source": "fandom",
+    "wiki": "deathnote",
+    "article": "L (character)",
+    "file": "https://static.wikia.nocookie.net/deathnote/images/7/76/299276L.jpg/revision/latest?cb=20160609084420"
+  },
+  "l-2006-konami-1-04": {
+    "source": "fandom",
+    "wiki": "deathnote",
+    "article": "L (character)",
+    "file": "https://static.wikia.nocookie.net/deathnote/images/7/76/299276L.jpg/revision/latest?cb=20160609084420"
+  },
+  "misa-amane-2006-konami-1-02": {
+    "source": "fandom",
+    "wiki": "deathnote",
+    "article": "Misa Amane",
+    "file": "https://static.wikia.nocookie.net/deathnote/images/6/60/295978.jpg/revision/latest?cb=20160609083641"
+  },
+  "misa-amane-2006-konami-1-09": {
+    "source": "fandom",
+    "wiki": "deathnote",
+    "article": "Misa Amane",
+    "file": "https://static.wikia.nocookie.net/deathnote/images/6/60/295978.jpg/revision/latest?cb=20160609083641"
+  },
+  "misato-katsuragi-1995-movic-1095-a": {
+    "source": "fandom",
+    "wiki": "evangelion",
+    "article": "Misato Katsuragi",
+    "file": "https://static.wikia.nocookie.net/evangelion/images/6/6a/Misato_Katsuragi_NGE_Illustration.png/revision/latest?cb=20210211091233"
+  },
+  "misato-katsuragi-1996-carddass-masters-1-sp-4": {
+    "source": "fandom",
+    "wiki": "evangelion",
+    "article": "Misato Katsuragi",
+    "file": "https://static.wikia.nocookie.net/evangelion/images/6/6a/Misato_Katsuragi_NGE_Illustration.png/revision/latest?cb=20210211091233"
+  },
+  "evangelion-unit-01-1995-movic-1095-b": {
+    "source": "fandom",
+    "wiki": "evangelion",
+    "article": "Evangelion Unit-01",
+    "file": "https://static.wikia.nocookie.net/evangelion/images/2/2c/Evangelion_Unit-01_front1.png/revision/latest?cb=20190520193846"
+  },
+  "evangelion-unit-01-1996-carddass-masters-1-op-11": {
+    "source": "fandom",
+    "wiki": "evangelion",
+    "article": "Evangelion Unit-01",
+    "file": "https://static.wikia.nocookie.net/evangelion/images/2/2c/Evangelion_Unit-01_front1.png/revision/latest?cb=20190520193846"
+  },
+  "kaworu-nagisa-1996-carddass-masters-1-gr-8": {
+    "source": "fandom",
+    "wiki": "evangelion",
+    "article": "Kaworu Nagisa",
+    "file": "https://static.wikia.nocookie.net/evangelion/images/3/3e/Tabris.png/revision/latest?cb=20120202213806"
+  },
+  "spike-spiegel-1998-carddass-masters-sp1": {
+    "source": "fandom",
+    "wiki": "cowboybebop",
+    "article": "Spike Spiegel",
+    "file": "https://static.wikia.nocookie.net/cowboybebop/images/b/b2/Spike_Spiegel_Main.png/revision/latest?cb=20250315014957"
+  },
+  "faye-valentine-1998-carddass-masters-sp2": {
+    "source": "fandom",
+    "wiki": "cowboybebop",
+    "article": "Faye Valentine",
+    "file": "https://static.wikia.nocookie.net/cowboybebop/images/b/b7/Faye_Valentine_Main.webp/revision/latest?cb=20250315012906"
+  },
+  "edward-wong-1999-carddass-masters-72": {
+    "source": "fandom",
+    "wiki": "cowboybebop",
+    "article": "Edward",
+    "file": "https://static.wikia.nocookie.net/cowboybebop/images/9/9d/9_EdFlyBebop2.png/revision/latest?cb=20090406042712"
+  },
+  "char-aznable-1980-mini-card-28": {
+    "source": "fandom",
+    "wiki": "gundam",
+    "article": "Char Aznable",
+    "file": "https://static.wikia.nocookie.net/gundam/images/a/a8/CharAznable-G40.png/revision/latest?cb=20260122043032"
+  },
+  "heero-yuy-1995-banpre-card-10": {
+    "source": "fandom",
+    "wiki": "gundam",
+    "article": "Heero Yuy",
+    "file": "https://static.wikia.nocookie.net/gundam/images/a/a4/NMRGW-Heero-%28AC-195%29.png/revision/latest?cb=20260223101029"
+  },
+  "inuyasha-2001-carddass-masters-ex2": {
+    "source": "fandom",
+    "wiki": "inuyasha",
+    "article": "Inuyasha",
+    "file": "https://static.wikia.nocookie.net/inuyasha/images/e/e3/Inuyasha_Anime.png/revision/latest?cb=20231203035501"
+  },
+  "kagome-higurashi-2001-carddass-masters-ex2": {
+    "source": "fandom",
+    "wiki": "inuyasha",
+    "article": "Kagome Higurashi",
+    "file": "https://static.wikia.nocookie.net/inuyasha/images/a/a2/Kagome_Higurashi_Anime.png/revision/latest?cb=20241109031918"
+  },
+  "sesshomaru-2001-carddass-masters-52": {
+    "source": "fandom",
+    "wiki": "inuyasha",
+    "article": "Sesshōmaru",
+    "file": "https://static.wikia.nocookie.net/inuyasha/images/d/d3/Sesshomaru.png/revision/latest?cb=20190112040955"
+  },
+  "ranma-saotome-1988-movic-0888-b": {
+    "source": "fandom",
+    "wiki": "ranma",
+    "article": "Ranma Saotome",
+    "file": "https://static.wikia.nocookie.net/ranma/images/5/5b/RanmaMaleFemaleRW1.jpg/revision/latest?cb=20241103035126"
+  },
+  "ranma-saotome-1996-epoch-104": {
+    "source": "fandom",
+    "wiki": "ranma",
+    "article": "Ranma Saotome",
+    "file": "https://static.wikia.nocookie.net/ranma/images/5/5b/RanmaMaleFemaleRW1.jpg/revision/latest?cb=20241103035126"
+  },
+  "akane-tendo-1988-movic-1288-d": {
+    "source": "fandom",
+    "wiki": "ranma",
+    "article": "Akane Tendo",
+    "file": "https://static.wikia.nocookie.net/ranma/images/8/85/Akane_Tendo.png/revision/latest?cb=20241006184359"
+  },
+  "akane-tendo-1996-epoch-108": {
+    "source": "fandom",
+    "wiki": "ranma",
+    "article": "Akane Tendo",
+    "file": "https://static.wikia.nocookie.net/ranma/images/8/85/Akane_Tendo.png/revision/latest?cb=20241006184359"
+  },
+  "shampoo-1990-carddass-1-18": {
+    "source": "fandom",
+    "wiki": "ranma",
+    "article": "Shampoo",
+    "file": "https://static.wikia.nocookie.net/ranma/images/b/bb/Shampoo.png/revision/latest?cb=20241123074625"
+  },
+  "lum-1982-amada-100": {
+    "source": "fandom",
+    "wiki": "urusei",
+    "article": "Lum",
+    "file": "https://static.wikia.nocookie.net/urusei/images/8/80/Lum_wikia.jpg/revision/latest?cb=20210717072234"
+  },
+  "lum-1996-epoch-008": {
+    "source": "fandom",
+    "wiki": "urusei",
+    "article": "Lum",
+    "file": "https://static.wikia.nocookie.net/urusei/images/8/80/Lum_wikia.jpg/revision/latest?cb=20210717072234"
+  },
+  "lupin-iii-1979-mini-card-9": {
+    "source": "fandom",
+    "wiki": "lupin",
+    "article": "Lupin III",
+    "file": "https://static.wikia.nocookie.net/lupin/images/d/d2/MangaLupin.webp/revision/latest?cb=20231130075732"
+  },
+  "daisuke-jigen-1979-mini-card-3": {
+    "source": "fandom",
+    "wiki": "lupin",
+    "article": "Daisuke Jigen",
+    "file": "https://static.wikia.nocookie.net/lupin/images/2/2e/JigenMangaColor.png/revision/latest?cb=20230405024352"
+  },
+  "goemon-ishikawa-1979-mini-card-11": {
+    "source": "fandom",
+    "wiki": "lupin",
+    "article": "Goemon Ishikawa XIII",
+    "file": "https://static.wikia.nocookie.net/lupin/images/2/2a/GoemonMangaColor.png/revision/latest?cb=20230405024312"
+  },
+  "fujiko-mine-1979-mini-card-16": {
+    "source": "fandom",
+    "file": "https://auctions.yahoo.co.jp/jp/auction/x1012997576"
+  },
+  "koichi-zenigata-1979-mini-card-21": {
+    "source": "fandom",
+    "wiki": "lupin",
+    "article": "Koichi Zenigata",
+    "file": "https://static.wikia.nocookie.net/lupin/images/e/ef/ZenigataMangaColor.png/revision/latest?cb=20230405024449"
+  },
+  "kenshiro-1986-seika-512": {
+    "source": "fandom",
+    "wiki": "hokuto",
+    "article": "Kenshiro",
+    "file": "https://static.wikia.nocookie.net/hokuto/images/6/68/Kenshiro-profile.jpg/revision/latest?cb=20121108215600"
+  },
+  "kenshiro-2001-card-battle-1-01": {
+    "source": "fandom",
+    "wiki": "hokuto",
+    "article": "Kenshiro",
+    "file": "https://static.wikia.nocookie.net/hokuto/images/6/68/Kenshiro-profile.jpg/revision/latest?cb=20121108215600"
+  },
+  "raoh-1986-seika-512": {
+    "source": "fandom",
+    "wiki": "hokuto",
+    "article": "Raoh",
+    "file": "https://static.wikia.nocookie.net/hokuto/images/6/62/Captureraoh.JPG/revision/latest?cb=20101107062205"
+  },
+  "raoh-2001-card-battle-1-39": {
+    "source": "fandom",
+    "wiki": "hokuto",
+    "article": "Raoh",
+    "file": "https://static.wikia.nocookie.net/hokuto/images/6/62/Captureraoh.JPG/revision/latest?cb=20101107062205"
+  },
+  "dragon-shiryu-1988-carddass-2-3": {
+    "source": "fandom",
+    "wiki": "saintseiya",
+    "article": "Dragon Shiryu",
+    "file": "https://static.wikia.nocookie.net/saintseiya/images/0/01/Bronze_-_Dragon_Shiryu_V1.jpg/revision/latest?cb=20100126003735"
+  },
+  "dragon-shiryu-1988-fujiya-gum": {
+    "source": "fandom",
+    "wiki": "saintseiya",
+    "article": "Dragon Shiryu",
+    "file": "https://static.wikia.nocookie.net/saintseiya/images/0/01/Bronze_-_Dragon_Shiryu_V1.jpg/revision/latest?cb=20100126003735"
+  },
+  "cygnus-hyoga-1988-carddass-2-2": {
+    "source": "fandom",
+    "wiki": "saintseiya",
+    "article": "Cygnus Hyoga",
+    "file": "https://static.wikia.nocookie.net/saintseiya/images/3/39/Cygnus_Hyoga.jpg/revision/latest?cb=20100920163146"
+  },
+  "cygnus-hyoga-2000-amada-trading-collection-03": {
+    "source": "fandom",
+    "wiki": "saintseiya",
+    "article": "Cygnus Hyoga",
+    "file": "https://static.wikia.nocookie.net/saintseiya/images/3/39/Cygnus_Hyoga.jpg/revision/latest?cb=20100920163146"
+  },
+  "andromeda-shun-1988-carddass-2-4": {
+    "source": "fandom",
+    "wiki": "saintseiya",
+    "article": "Andromeda Shun",
+    "file": "https://static.wikia.nocookie.net/saintseiya/images/3/34/Andromeda_Shun_V1.jpg/revision/latest?cb=20130530021941"
+  },
+  "andromeda-shun-1988-fujiya-gum": {
+    "source": "fandom",
+    "wiki": "saintseiya",
+    "article": "Andromeda Shun",
+    "file": "https://static.wikia.nocookie.net/saintseiya/images/3/34/Andromeda_Shun_V1.jpg/revision/latest?cb=20130530021941"
+  },
+  "phoenix-ikki-1988-carddass-2-9": {
+    "source": "fandom",
+    "wiki": "saintseiya",
+    "article": "Phoenix Ikki",
+    "file": "https://static.wikia.nocookie.net/saintseiya/images/d/d4/Phoenix_Ikki_2.jpg/revision/latest?cb=20140425125912"
+  },
+  "phoenix-ikki-1988-fujiya-gum": {
+    "source": "fandom",
+    "wiki": "saintseiya",
+    "article": "Phoenix Ikki",
+    "file": "https://static.wikia.nocookie.net/saintseiya/images/d/d4/Phoenix_Ikki_2.jpg/revision/latest?cb=20140425125912"
+  },
+  "kaede-rukawa-1994-carddass-1-1": {
+    "source": "fandom",
+    "wiki": "slamdunk",
+    "article": "Kaede Rukawa",
+    "file": "https://static.wikia.nocookie.net/slamdunk/images/9/96/Rukawa.png/revision/latest?cb=20140507205338"
+  },
+  "kaede-rukawa-1994-hero-collection-1-10": {
+    "source": "fandom",
+    "wiki": "slamdunk",
+    "article": "Kaede Rukawa",
+    "file": "https://static.wikia.nocookie.net/slamdunk/images/9/96/Rukawa.png/revision/latest?cb=20140507205338"
+  },
+  "ryo-saeba-1989-movic-1289-c": {
+    "source": "fandom",
+    "wiki": "cityhunter",
+    "article": "Ryo Saeba",
+    "file": "https://static.wikia.nocookie.net/cityhunter/images/d/d6/Ryo_Saeba.jpg/revision/latest?cb=20210313095007"
+  },
+  "conan-edogawa-1996-amada-pp-1-1": {
+    "source": "fandom",
+    "wiki": "caseclosed",
+    "article": "Conan Edogawa",
+    "file": "https://static.wikia.nocookie.net/caseclosed/images/4/43/Edogawa_Conan_image.webp/revision/latest?cb=20220920051842"
+  },
+  "ran-mori-1996-amada-pp-1-4": {
+    "source": "fandom",
+    "wiki": "caseclosed",
+    "article": "Ran Mouri",
+    "file": "https://static.wikia.nocookie.net/caseclosed/images/b/b6/Ran_Mouri_%28Transparent%29.png/revision/latest?cb=20220712035707"
+  },
+  "shinnosuke-nohara-1992-prism-vending-3": {
+    "source": "fandom",
+    "wiki": "crayonshinchan",
+    "article": "Shinnosuke Nohara",
+    "file": "https://static.wikia.nocookie.net/crayonshinchan/images/6/6d/SHIN.png/revision/latest?cb=20200609184539"
+  },
+  "shinnosuke-nohara-1993-amada-pp-6": {
+    "source": "fandom",
+    "wiki": "crayonshinchan",
+    "article": "Shinnosuke Nohara",
+    "file": "https://static.wikia.nocookie.net/crayonshinchan/images/6/6d/SHIN.png/revision/latest?cb=20200609184539"
+  },
+  "dorami-1979-amada-collection-2": {
+    "source": "fandom",
+    "wiki": "doraemon",
+    "article": "Dorami",
+    "file": "https://static.wikia.nocookie.net/doraemon/images/5/5a/Dorami2005R.png/revision/latest?cb=20260806024513&path-prefix=en"
+  },
+  "shizuka-minamoto-1979-amada-collection-4": {
+    "source": "fandom",
+    "wiki": "doraemon",
+    "article": "Shizuka Minamoto",
+    "file": "https://static.wikia.nocookie.net/doraemon/images/7/7c/ShizukaMinamoto2005R.png/revision/latest?cb=20260806024519&path-prefix=en"
+  },
+  "gian-1979-amada-collection-5": {
+    "source": "fandom",
+    "wiki": "doraemon",
+    "article": "Takeshi Gouda",
+    "file": "https://static.wikia.nocookie.net/doraemon/images/1/1e/TakeshiGouda2005R.png/revision/latest?cb=20260806024517&path-prefix=en"
+  },
+  "suneo-honekawa-1979-amada-collection-6": {
+    "source": "fandom",
+    "wiki": "doraemon",
+    "article": "Suneo Honekawa",
+    "file": "https://static.wikia.nocookie.net/doraemon/images/8/80/SuneoHonekawa2005R.png/revision/latest?cb=20260806024515&path-prefix=en"
+  },
+  "sakura-kinomoto-1998-movic-0498-a": {
+    "source": "fandom",
+    "wiki": "ccs",
+    "article": "Sakura Kinomoto",
+    "file": "https://static.wikia.nocookie.net/ccs/images/0/06/CCS_IC_V3_PG62.jpg/revision/latest?cb=20190910071122"
+  },
+  "sakura-kinomoto-1998-trading-collection-1-01": {
+    "source": "fandom",
+    "wiki": "ccs",
+    "article": "Sakura Kinomoto",
+    "file": "https://static.wikia.nocookie.net/ccs/images/0/06/CCS_IC_V3_PG62.jpg/revision/latest?cb=20190910071122"
+  },
+  "kero-1998-movic-0498-a": {
+    "source": "fandom",
+    "wiki": "ccs",
+    "article": "Cerberus",
+    "file": "https://static.wikia.nocookie.net/ccs/images/5/5f/Kero-chan_Clear_Card_Arc_Anime.png/revision/latest?cb=20170921004656"
+  },
+  "kero-1998-trading-collection-1-09": {
+    "source": "fandom",
+    "wiki": "ccs",
+    "article": "Cerberus",
+    "file": "https://static.wikia.nocookie.net/ccs/images/5/5f/Kero-chan_Clear_Card_Arc_Anime.png/revision/latest?cb=20170921004656"
+  },
+  "syaoran-li-1998-movic-0698-c": {
+    "source": "fandom",
+    "wiki": "ccs",
+    "article": "Syaoran Li",
+    "file": "https://static.wikia.nocookie.net/ccs/images/5/53/CCS_IC_V1_PG31.jpg/revision/latest?cb=20190213121632"
+  },
+  "syaoran-li-1998-trading-collection-1-08": {
+    "source": "fandom",
+    "wiki": "ccs",
+    "article": "Syaoran Li",
+    "file": "https://static.wikia.nocookie.net/ccs/images/5/53/CCS_IC_V1_PG31.jpg/revision/latest?cb=20190213121632"
+  },
+  "natsu-dragneel-2010-weiss-schwarz-ft-s09-t09": {
+    "source": "fandom",
+    "wiki": "fairytail",
+    "article": "Natsu Dragneel",
+    "file": "https://static.wikia.nocookie.net/fairytail/images/c/ca/Natsu_X792.png/revision/latest?cb=20181111122101"
+  },
+  "lucy-heartfilia-2010-weiss-schwarz-ft-s09-t02": {
+    "source": "fandom",
+    "wiki": "fairytail",
+    "article": "Lucy Heartfilia",
+    "file": "https://static.wikia.nocookie.net/fairytail/images/9/9c/Lucy_X792_image.png/revision/latest?cb=20190106110751"
+  },
+  "happy-2010-weiss-schwarz-ft-s09-t05": {
+    "source": "fandom",
+    "wiki": "fairytail",
+    "article": "Happy",
+    "file": "https://static.wikia.nocookie.net/fairytail/images/4/41/Happy_proposal.png/revision/latest?cb=20190204191609"
+  },
+  "gray-fullbuster-2010-weiss-schwarz-ft-s09-077": {
+    "source": "fandom",
+    "wiki": "fairytail",
+    "article": "Gray Fullbuster",
+    "file": "https://static.wikia.nocookie.net/fairytail/images/c/c6/Gray_in_Alvarez_Empire_arc.png/revision/latest?cb=20190519091455"
+  },
+  "erza-scarlet-2010-weiss-schwarz-ft-s09-001": {
+    "source": "fandom",
+    "wiki": "fairytail",
+    "article": "Erza Scarlet",
+    "file": "https://static.wikia.nocookie.net/fairytail/images/c/c3/Erza%27s_picture.png/revision/latest?cb=20190929085837"
+  },
+  "asta-2017-grimoire-battle-1-002": {
+    "source": "fandom",
+    "wiki": "blackclover",
+    "article": "Asta",
+    "file": "https://static.wikia.nocookie.net/blackclover/images/9/98/Asta_profile.png/revision/latest?cb=20220731212646"
+  },
+  "asta-2018-wafer-1": {
+    "source": "fandom",
+    "wiki": "blackclover",
+    "article": "Asta",
+    "file": "https://static.wikia.nocookie.net/blackclover/images/9/98/Asta_profile.png/revision/latest?cb=20220731212646"
+  },
+  "yuno-2017-grimoire-battle-1-008": {
+    "source": "fandom",
+    "wiki": "blackclover",
+    "article": "Yuno Grinberryall",
+    "file": "https://static.wikia.nocookie.net/blackclover/images/e/eb/Yuno_profile.png/revision/latest?cb=20220731212525"
+  },
+  "yuno-2018-wafer-2": {
+    "source": "fandom",
+    "wiki": "blackclover",
+    "article": "Yuno Grinberryall",
+    "file": "https://static.wikia.nocookie.net/blackclover/images/e/eb/Yuno_profile.png/revision/latest?cb=20220731212525"
+  },
+  "saitama-2015-hacha-mecha-1-oh-01-001": {
+    "source": "fandom",
+    "wiki": "onepunchman",
+    "article": "Saitama",
+    "file": "https://static.wikia.nocookie.net/onepunchman/images/f/ff/Saitama_Manga_Profile.png/revision/latest?cb=20220825051134"
+  },
+  "genos-2015-hacha-mecha-1-oh-01-002": {
+    "source": "fandom",
+    "wiki": "onepunchman",
+    "article": "Genos",
+    "file": "https://static.wikia.nocookie.net/onepunchman/images/5/5b/Genos_Profile.png/revision/latest?cb=20210325171010"
+  },
+  "frieren-2024-ensky-gum-01": {
+    "source": "fandom",
+    "wiki": "frieren",
+    "article": "Frieren",
+    "file": "https://static.wikia.nocookie.net/frieren/images/3/35/Frieren_anime_profile.png/revision/latest?cb=20230521074853"
+  },
+  "fern-2024-ensky-gum-02": {
+    "source": "fandom",
+    "wiki": "frieren",
+    "article": "Fern",
+    "file": "https://static.wikia.nocookie.net/frieren/images/3/3a/Fern_anime_profile.png/revision/latest?cb=20230807091524"
+  },
+  "stark-2024-ensky-gum-03": {
+    "source": "fandom",
+    "wiki": "frieren",
+    "article": "Stark",
+    "file": "https://static.wikia.nocookie.net/frieren/images/4/45/Stark_anime_profile.png/revision/latest?cb=20230807091552"
+  },
+  "ai-hoshino-2023-wafer-sp01": {
+    "source": "fandom",
+    "wiki": "oshi_no_ko",
+    "article": "Ai Hoshino",
+    "file": "https://static.wikia.nocookie.net/oshi_no_ko/images/5/57/Ai_Hoshino_Anime.png/revision/latest?cb=20221211122701"
+  },
+  "rem-2017-weiss-schwarz-rz-s46-t10": {
+    "source": "fandom",
+    "wiki": "rezero",
+    "article": "Rem",
+    "file": "https://static.wikia.nocookie.net/rezero/images/0/02/Rem_Anime.png/revision/latest?cb=20210916151323"
+  },
+  "emilia-2017-weiss-schwarz-rz-s46-t12": {
+    "source": "fandom",
+    "wiki": "rezero",
+    "article": "Emilia",
+    "file": "https://static.wikia.nocookie.net/rezero/images/7/7c/Emilia_S3_anime_PV2_1st.png/revision/latest?cb=20240324181945"
+  },
+  "kirito-2013-weiss-schwarz-sao-s20-t07": {
+    "source": "fandom",
+    "wiki": "swordartonline",
+    "article": "Kirigaya Kazuto",
+    "file": "https://static.wikia.nocookie.net/swordartonline/images/7/7d/Kazuto.png/revision/latest?cb=20140228021321"
+  },
+  "asuna-yuuki-2013-weiss-schwarz-sao-s20-t01": {
+    "source": "fandom",
+    "wiki": "swordartonline",
+    "article": "Yuuki Asuna",
+    "file": "https://static.wikia.nocookie.net/swordartonline/images/0/06/Asuna_with_Yui_Biprobe.png/revision/latest?cb=20141220180221"
+  },
+  "momo-ayase-2025-wafer": {
+    "source": "fandom",
+    "wiki": "dandadan",
+    "article": "Momo Ayase",
+    "file": "https://static.wikia.nocookie.net/dandadan/images/c/ce/Momo_Ayase_Anime_Infobox_2.png/revision/latest?cb=20241116233954"
+  },
+  "okarun-2025-wafer": {
+    "source": "fandom",
+    "wiki": "dandadan",
+    "article": "Okarun",
+    "file": "https://static.wikia.nocookie.net/dandadan/images/e/e0/Okarun_Anime_Infobox_2.png/revision/latest?cb=20261221100732"
+  },
+  "sung-jinwoo-2025-universus-sl01-1-20": {
+    "source": "fandom",
+    "wiki": "solo-leveling",
+    "article": "Sung Jinwoo",
+    "file": "https://static.wikia.nocookie.net/solo-leveling/images/8/84/Sung_Jinwoo_Season_2_CV.png/revision/latest?cb=20250302061610"
+  },
+  "shotaro-kaneda-1994-cornerstone-1": {
+    "source": "fandom",
+    "file": "http://www.animecollection.fr/cartes/206/442/h3000_18452_carte.jpg"
+  },
+  "tetsuo-shima-1994-cornerstone-4": {
+    "source": "fandom",
+    "wiki": "akira",
+    "article": "Tetsuo Shima",
+    "file": "https://static.wikia.nocookie.net/akira/images/4/48/Tetsuo-0.jpg/revision/latest?cb=20200615101113"
+  },
+  "motoko-kusanagi-1997-carddass-masters-010": {
+    "source": "fandom",
+    "wiki": "ghostintheshell",
+    "article": "Motoko Kusanagi",
+    "file": "https://static.wikia.nocookie.net/ghostintheshell/images/6/60/Motoko_Kus_Manga_Profile.jpg/revision/latest?cb=20200330163151&path-prefix=en"
+  },
+  "tanjiro-kamado-2020-wafer-1-1": {
+    "source": "wikipedia",
+    "article": "Tanjiro Kamado",
+    "file": "Tanjirou_manga.png"
+  },
+  "gon-freecss-2000-premium-pack-01": {
+    "source": "fandom",
+    "page": "https://hunterxhunter.fandom.com/wiki/Gon_Freecss",
+    "file": "HxH2011_EP147_Gon_Portrait.png"
+  },
+  "yusuke-urameshi-1992-special-carddass-1": {
+    "source": "fandom",
+    "page": "https://yuyuhakusho.fandom.com/wiki/Yusuke_Urameshi",
+    "file": "Yusuke_OVA_2018.png"
+  },
+  "blue-eyes-white-dragon-1998-monster-capsule": {
+    "source": "supplied",
+    "page": "https://yugioh.fandom.com/wiki/Blue-Eyes_White_Dragon",
+    "image": "https://static.wikia.nocookie.net/yugioh/images/4/42/BlueEyesWhiteDragon-LOB-EN-UR-UE.png/revision/latest"
+  },
+  "maximillion-pegasus-2019-speed-duel-ss01-encs1": {
+    "source": "fandom",
+    "wiki": "yugioh",
+    "article": "Maximillion Pegasus",
+    "file": "https://static.wikia.nocookie.net/yugioh/images/c/c8/MaximillionPegasus.jpg/revision/latest?cb=20230811131959"
+  },
+  "mai-valentine-2019-speed-duel-ss02-encs1": {
+    "source": "fandom",
+    "wiki": "yugioh",
+    "article": "Mai Valentine",
+    "file": "https://static.wikia.nocookie.net/yugioh/images/4/42/MaiValentine-DULI.png/revision/latest?cb=20180331132700"
+  },
+  "yami-marik-2020-speed-duel-ss05-ens03": {
+    "source": "fandom",
+    "wiki": "yugioh",
+    "article": "Yami Marik",
+    "file": "https://static.wikia.nocookie.net/yugioh/images/9/93/Yami_marik6.png/revision/latest?cb=20160312234525"
+  },
+  "himiko-toga-2018-tag-card-game-ha-p-062": {
+    "source": "fandom",
+    "wiki": "bokunoheroacademia",
+    "article": "Himiko Toga",
+    "file": "https://static.wikia.nocookie.net/bokunoheroacademia/images/e/e0/Himiko_Toga_Anime_Action_5.png/revision/latest?cb=20240615230138"
+  },
+  "himiko-toga-2019-wafer-1-1-10": {
+    "source": "fandom",
+    "wiki": "bokunoheroacademia",
+    "article": "Himiko Toga",
+    "file": "https://static.wikia.nocookie.net/bokunoheroacademia/images/e/e0/Himiko_Toga_Anime_Action_5.png/revision/latest?cb=20240615230138"
+  },
+  "rx-78-2-gundam-1980-mini-card-4": {
+    "source": "fandom",
+    "page": "https://gundam.fandom.com/wiki/RX-78-2_Gundam",
+    "file": "01._RX-78-2_Gundam.jpg"
+  },
+  "amuro-ray-1980-mini-card-20": {
+    "source": "fandom",
+    "page": "https://gundam.fandom.com/wiki/Amuro_Ray",
+    "file": "MSG-Amuro.png"
+  },
+  "pegasus-seiya-1988-fujiya-gum": {
+    "source": "wikipedia",
+    "page": "https://en.wikipedia.org/wiki/Pegasus_Seiya",
+    "file": "Saint_seiya_tapa_02-1.jpg"
+  },
+  "willie-scott-1984-topps-temple-of-doom-2": {
+    "source": "fandom",
+    "wiki": "indianajones",
+    "article": "Willie Scott",
+    "file": "https://static.wikia.nocookie.net/indianajones/images/c/c2/WillieScott.jpg/revision/latest?cb=20230207083604"
+  },
+  "rene-belloq-1981-topps-raiders-4": {
+    "source": "fandom",
+    "wiki": "indianajones",
+    "article": "René Emile Belloq",
+    "file": "https://static.wikia.nocookie.net/indianajones/images/2/27/Belloq.jpg/revision/latest?cb=20080517003902"
+  },
+  "henry-jones-sr-1992-pro-set-young-indiana-jones-1": {
+    "source": "fandom",
+    "wiki": "indianajones",
+    "article": "Henry Walton Jones, Senior",
+    "file": "https://static.wikia.nocookie.net/indianajones/images/3/3e/Henry_Jones.jpg/revision/latest?cb=20250820163424"
+  },
+  "honey-ryder-1964-somportex-film-scenes-4": {
+    "source": "fandom",
+    "wiki": "jamesbond",
+    "article": "Honey Ryder (Ursula Andress)",
+    "file": "https://static.wikia.nocookie.net/jamesbond/images/4/42/Honey_Ryder_%28Ursula_Andress%29_-_Profile.png/revision/latest?cb=20210419121651"
+  },
+  "pussy-galore-1964-somportex-film-scenes-7": {
+    "source": "fandom",
+    "wiki": "jamesbond",
+    "article": "Pussy Galore (Honor Blackman)",
+    "file": "https://static.wikia.nocookie.net/jamesbond/images/c/cf/Pussy_Galore_%28Honor_Blackman%29_-_Profile.png/revision/latest?cb=20210419123537"
+  },
+  "dr-no-1965-somportex-exciting-world-1": {
+    "source": "wikipedia",
+    "article": "Julius No",
+    "file": "https://upload.wikimedia.org/wikipedia/en/6/6c/DrJuliusNo.jpg"
+  },
+  "blofeld-1969-anglo-ohmss": {
+    "source": "wikipedia",
+    "article": "Ernst Stavro Blofeld",
+    "file": "https://upload.wikimedia.org/wikipedia/en/6/68/Donald_Pleasence_as_Ernst_Stavro_Blofeld%2C_%27%27You_Only_Live_Twice%27%27.jpg"
+  },
+  "will-turner-2006-panini-dead-mans-chest-59": {
+    "source": "fandom",
+    "wiki": "pirates",
+    "article": "William Turner Jr.",
+    "file": "https://static.wikia.nocookie.net/pirates/images/f/fd/Will_Turner_curseless.jpg/revision/latest?cb=20250812184009"
+  },
+  "elizabeth-swann-2007-panini-at-worlds-end-1": {
+    "source": "fandom",
+    "wiki": "pirates",
+    "article": "Elizabeth Swann",
+    "file": "https://static.wikia.nocookie.net/pirates/images/3/3d/DMTNT_Elizabeth_Swann_cropped.png/revision/latest?cb=20170907064751"
+  },
+  "davy-jones-2007-panini-at-worlds-end-5": {
+    "source": "fandom",
+    "wiki": "pirates",
+    "article": "Davy Jones",
+    "file": "https://static.wikia.nocookie.net/pirates/images/8/88/Jones_with_music_box.png/revision/latest?cb=20111104042429"
+  },
+  "barbossa-2007-panini-at-worlds-end-11": {
+    "source": "fandom",
+    "wiki": "pirates",
+    "article": "Hector Barbossa",
+    "file": "https://static.wikia.nocookie.net/pirates/images/e/e2/Barbossa_thinks.jpg/revision/latest?cb=20170807175437"
+  },
+  "barbossa-2023-kakawow-phantom-disney-100-145": {
+    "source": "fandom",
+    "wiki": "pirates",
+    "article": "Hector Barbossa",
+    "file": "https://static.wikia.nocookie.net/pirates/images/e/e2/Barbossa_thinks.jpg/revision/latest?cb=20170807175437"
+  },
+  "adrian-1979-topps-rocky-ii-2": {
+    "source": "fandom",
+    "wiki": "rocky",
+    "article": "Adrian Balboa",
+    "file": "https://static.wikia.nocookie.net/rocky/images/7/79/437d3704fa3c4ec72c07a9e5cf1f435f.jpg/revision/latest?cb=20230312045647"
+  },
+  "mickey-goldmill-1979-topps-rocky-ii-16": {
+    "source": "fandom",
+    "wiki": "rocky",
+    "article": "Mickey Goldmill",
+    "file": "https://static.wikia.nocookie.net/rocky/images/6/63/MV5BMTMxOTk3MzY2OF5BMl5BanBnXkFtZTcwNTI3NTMyNA%40%40._V1_.jpg/revision/latest?cb=20260531133014"
+  },
+  "apollo-creed-1979-topps-rocky-ii-19": {
+    "source": "fandom",
+    "wiki": "rocky",
+    "article": "Apollo Creed",
+    "file": "https://static.wikia.nocookie.net/rocky/images/8/8c/Apollo-creed.jpg/revision/latest?cb=20120911071350"
+  },
+  "ivan-drago-1985-topps-rocky-iv-6": {
+    "source": "fandom",
+    "wiki": "rocky",
+    "article": "Ivan Drago",
+    "file": "https://static.wikia.nocookie.net/rocky/images/5/5c/Capture-0.PNG/revision/latest?cb=20181007110924"
+  },
+  "clubber-lang-1982-cromo-crom-61": {
+    "source": "fandom",
+    "wiki": "rocky",
+    "article": "James \"Clubber\" Lang",
+    "file": "https://static.wikia.nocookie.net/rocky/images/d/d6/Screen_Shot_2018-10-02_at_8.08.50_AM.png/revision/latest?cb=20181001221001"
+  },
+  "clubber-lang-2016-topps-rocky-40th-112": {
+    "source": "fandom",
+    "wiki": "rocky",
+    "article": "James \"Clubber\" Lang",
+    "file": "https://static.wikia.nocookie.net/rocky/images/d/d6/Screen_Shot_2018-10-02_at_8.08.50_AM.png/revision/latest?cb=20181001221001"
+  },
+  "george-mcfly-1985-panini-25": {
+    "source": "fandom",
+    "wiki": "backtothefuture",
+    "article": "George McFly",
+    "file": "https://static.wikia.nocookie.net/bttf/images/0/06/George_McFly_1985.jpg/revision/latest?cb=20260504095013"
+  },
+  "george-mcfly-1989-topps-bttf-ii-33": {
+    "source": "fandom",
+    "wiki": "backtothefuture",
+    "article": "George McFly",
+    "file": "https://static.wikia.nocookie.net/bttf/images/0/06/George_McFly_1985.jpg/revision/latest?cb=20260504095013"
+  },
+  "lorraine-mcfly-1985-panini-29": {
+    "source": "fandom",
+    "wiki": "backtothefuture",
+    "article": "Lorraine Baines McFly",
+    "file": "https://static.wikia.nocookie.net/bttf/images/3/3f/LorraineMcFly1985%281%29.png/revision/latest?cb=20260503050522"
+  },
+  "lorraine-mcfly-1989-topps-bttf-ii-33": {
+    "source": "fandom",
+    "wiki": "backtothefuture",
+    "article": "Lorraine Baines McFly",
+    "file": "https://static.wikia.nocookie.net/bttf/images/3/3f/LorraineMcFly1985%281%29.png/revision/latest?cb=20260503050522"
+  },
+  "einstein-1985-panini-32": {
+    "source": "fandom",
+    "wiki": "backtothefuture",
+    "article": "Einstein",
+    "file": "https://static.wikia.nocookie.net/bttf/images/3/3a/EinsteinMall.jpg/revision/latest?cb=20151213065933"
+  },
+  "einstein-1989-topps-bttf-ii-34": {
+    "source": "fandom",
+    "wiki": "backtothefuture",
+    "article": "Einstein",
+    "file": "https://static.wikia.nocookie.net/bttf/images/3/3a/EinsteinMall.jpg/revision/latest?cb=20151213065933"
+  },
+  "einstein-1989-topps-bttf-ii-88": {
+    "source": "fandom",
+    "wiki": "backtothefuture",
+    "article": "Einstein",
+    "file": "https://static.wikia.nocookie.net/bttf/images/3/3a/EinsteinMall.jpg/revision/latest?cb=20151213065933"
+  },
+  "dilophosaurus-1993-topps-jurassic-park-4": {
+    "source": "fandom",
+    "wiki": "jurassicpark",
+    "article": "Dilophosaurus",
+    "file": "https://static.wikia.nocookie.net/jurassicpark/images/a/a7/Dilophosaurus_Open_Frills.png/revision/latest?cb=20240214114411"
+  },
+  "owen-grady-2018-fallen-kingdom-film-cards-8": {
+    "source": "fandom",
+    "wiki": "jurassicpark",
+    "article": "Owen Grady",
+    "file": "https://static.wikia.nocookie.net/jurassicpark/images/4/44/Owen_Grady_2022.png/revision/latest?cb=20240123225324"
+  },
+  "vigo-1989-topps-ghostbusters-ii-10": {
+    "source": "fandom",
+    "wiki": "ghostbusters",
+    "article": "Vigo",
+    "file": "https://static.wikia.nocookie.net/ghostbusters/images/b/be/Vigo01.png/revision/latest?cb=20090808055954"
+  },
+  "vigo-1989-topps-ghostbusters-ii-11": {
+    "source": "fandom",
+    "wiki": "ghostbusters",
+    "article": "Vigo",
+    "file": "https://static.wikia.nocookie.net/ghostbusters/images/b/be/Vigo01.png/revision/latest?cb=20090808055954"
+  },
+  "gozer-2016-cryptozoic-ghostbusters-36": {
+    "source": "fandom",
+    "wiki": "ghostbusters",
+    "article": "Gozer",
+    "file": "https://static.wikia.nocookie.net/ghostbusters/images/f/fc/GB1film1999chapter26sc022.png/revision/latest?cb=20111206045141"
+  },
+  "kyle-reese-2009-topps-terminator-salvation-4": {
+    "source": "fandom",
+    "wiki": "terminator",
+    "article": "Kyle Reese",
+    "file": "https://static.wikia.nocookie.net/terminator/images/8/86/Kyle_Reese.png/revision/latest?cb=20250117153751"
+  },
+  "ash-1979-topps-alien-11": {
+    "source": "fandom",
+    "wiki": "avp",
+    "article": "Ash",
+    "file": "https://static.wikia.nocookie.net/avp/images/7/70/Ash.jpg/revision/latest?cb=20140921214325"
+  },
+  "alien-queen-1988-topps-fright-flicks-11": {
+    "source": "fandom",
+    "wiki": "avp",
+    "article": "Queen (caste)",
+    "file": "https://static.wikia.nocookie.net/avp/images/7/74/Promo07.PNG/revision/latest?cb=20120527102557"
+  },
+  "bishop-1988-topps-fright-flicks-64": {
+    "source": "fandom",
+    "wiki": "avp",
+    "article": "Lance Bishop",
+    "file": "https://static.wikia.nocookie.net/avp/images/f/f0/Bishop.png/revision/latest?cb=20190523171354"
+  },
+  "newt-1998-inkworks-alien-legacy-15": {
+    "source": "fandom",
+    "wiki": "avp",
+    "article": "Rebecca \"Newt\" Jorden",
+    "file": "https://static.wikia.nocookie.net/avp/images/7/77/Newt.png/revision/latest?cb=20180424224754"
+  },
+  "gale-hawthorne-2012-neca-hunger-games-1": {
+    "source": "fandom",
+    "wiki": "thehungergames",
+    "article": "Gale Hawthorne",
+    "file": "https://static.wikia.nocookie.net/thehungergames/images/d/d6/GaleD13Portrait.jpg/revision/latest?cb=20190306042858"
+  },
+  "gale-hawthorne-2012-neca-hunger-games-4": {
+    "source": "fandom",
+    "wiki": "thehungergames",
+    "article": "Gale Hawthorne",
+    "file": "https://static.wikia.nocookie.net/thehungergames/images/d/d6/GaleD13Portrait.jpg/revision/latest?cb=20190306042858"
+  },
+  "haymitch-abernathy-2012-neca-hunger-games-6": {
+    "source": "fandom",
+    "wiki": "thehungergames",
+    "article": "Haymitch Abernathy",
+    "file": "https://static.wikia.nocookie.net/thehungergames/images/8/80/HaymitchMJ.png/revision/latest?cb=20231107224727"
+  },
+  "rue-2012-neca-hunger-games-10": {
+    "source": "fandom",
+    "wiki": "thehungergames",
+    "article": "Rue",
+    "file": "https://static.wikia.nocookie.net/thehungergames/images/7/7e/Rue_tribute_portrait.jpg/revision/latest?cb=20120207225858"
+  },
+  "president-snow-2012-neca-hunger-games-11": {
+    "source": "fandom",
+    "wiki": "thehungergames",
+    "article": "Coriolanus Snow",
+    "file": "https://static.wikia.nocookie.net/thehungergames/images/7/7b/SnowCapitolCouture.jpg/revision/latest?cb=20231107225829"
+  },
+  "effie-trinket-2012-neca-hunger-games-33": {
+    "source": "fandom",
+    "wiki": "thehungergames",
+    "article": "Effie Trinket",
+    "file": "https://static.wikia.nocookie.net/thehungergames/images/7/7d/Effie_trinket_promo.jpg/revision/latest?cb=20120405064654"
+  },
+  "bella-swan-2008-neca-twilight-1": {
+    "source": "fandom",
+    "wiki": "twilightsaga",
+    "article": "Bella Swan",
+    "file": "https://static.wikia.nocookie.net/twilightsaga/images/a/a4/Bella-306318_429619423747956_93621998_n.jpg/revision/latest?cb=20130824013830"
+  },
+  "edward-cullen-2008-neca-twilight-1": {
+    "source": "fandom",
+    "wiki": "twilightsaga",
+    "article": "Edward Cullen",
+    "file": "https://static.wikia.nocookie.net/twilightsaga/images/8/8a/Edward-376194_429619737081258_1836140990_n.jpg/revision/latest?cb=20120728050624"
+  },
+  "jacob-black-2008-neca-twilight-4": {
+    "source": "fandom",
+    "wiki": "twilightsaga",
+    "article": "Jacob Black",
+    "file": "https://static.wikia.nocookie.net/twilightsaga/images/7/7f/Jacob-555644_429620497081182_285483444_n.jpg/revision/latest?cb=20120728050833"
+  },
+  "alice-cullen-2008-neca-twilight-9": {
+    "source": "fandom",
+    "wiki": "twilightsaga",
+    "article": "Alice Cullen",
+    "file": "https://static.wikia.nocookie.net/twilightsaga/images/c/c2/Alice-561432_429619343747964_2023403356_n.jpg/revision/latest?cb=20120728140258"
+  },
+  "rick-deckard-1983-super-exito-50": {
+    "source": "fandom",
+    "wiki": "bladerunner",
+    "article": "Rick Deckard",
+    "file": "https://static.wikia.nocookie.net/bladerunner/images/b/bb/Deckard2049.jpg/revision/latest?cb=20190519045421"
+  },
+  "rick-deckard-1994-marketing-directo-47": {
+    "source": "fandom",
+    "wiki": "bladerunner",
+    "article": "Rick Deckard",
+    "file": "https://static.wikia.nocookie.net/bladerunner/images/b/bb/Deckard2049.jpg/revision/latest?cb=20190519045421"
+  },
+  "tron-1982-donruss-tron-8": {
+    "source": "fandom",
+    "wiki": "tron",
+    "article": "Tron",
+    "file": "https://static.wikia.nocookie.net/tron/images/e/eb/Tron_Program.png/revision/latest?cb=20130119022842"
+  },
+  "kevin-flynn-1982-donruss-tron-20": {
+    "source": "fandom",
+    "wiki": "tron",
+    "article": "Kevin Flynn",
+    "file": "https://static.wikia.nocookie.net/tron/images/6/60/Tron_Ares_Textless_Character_Posters_02.jpg/revision/latest?cb=20250920030823"
+  },
+  "clu-1982-donruss-tron-2": {
+    "source": "fandom",
+    "wiki": "tron",
+    "article": "Clu",
+    "file": "https://static.wikia.nocookie.net/tron/images/9/9c/Clu_Program.png/revision/latest?cb=20201117182906"
+  },
+  "ed-209-1990-topps-robocop-2-2": {
+    "source": "fandom",
+    "wiki": "robocop",
+    "article": "ED-209",
+    "file": "https://static.wikia.nocookie.net/robocop/images/8/84/Ed_209.jpg/revision/latest?cb=20121019233622"
+  },
+  "clarence-boddicker-1990-topps-robocop-2-5": {
+    "source": "fandom",
+    "wiki": "robocop",
+    "article": "Clarence Boddicker",
+    "file": "https://static.wikia.nocookie.net/robocop/images/d/dc/ClarenceBoddicker.jpg/revision/latest?cb=20220319050035"
+  },
+  "jen-1982-donruss-dark-crystal-3": {
+    "source": "fandom",
+    "wiki": "darkcrystal",
+    "article": "Jen",
+    "file": "https://static.wikia.nocookie.net/darkcrystal/images/6/6f/Jen_profile.jpg/revision/latest?cb=20190911223928"
+  },
+  "kira-1982-donruss-dark-crystal-28": {
+    "source": "fandom",
+    "wiki": "darkcrystal",
+    "article": "Kira",
+    "file": "https://static.wikia.nocookie.net/darkcrystal/images/1/1b/Kira.png/revision/latest?cb=20190911223708"
+  },
+  "aughra-1982-donruss-dark-crystal-20": {
+    "source": "fandom",
+    "wiki": "darkcrystal",
+    "article": "Aughra",
+    "file": "https://static.wikia.nocookie.net/darkcrystal/images/c/cf/Aughra_photo.jpg/revision/latest?cb=20080528154506"
+  },
+  "chamberlain-1982-donruss-dark-crystal-16": {
+    "source": "fandom",
+    "wiki": "darkcrystal",
+    "article": "SkekSil",
+    "file": "https://static.wikia.nocookie.net/darkcrystal/images/8/8f/Beneath_the_Dark_Crystal_-_SkekSil.png/revision/latest?cb=20190921160113"
+  },
+  "fizzgig-1982-donruss-dark-crystal-27": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/fizzgig-1982-donruss-dark-crystal-27.jpg"
+  },
+  "danny-zuko-1978-topps-grease-1": {
+    "source": "fandom",
+    "wiki": "grease",
+    "article": "Danny Zuko",
+    "file": "https://static.wikia.nocookie.net/grease/images/3/31/Danny_zuko.jpg/revision/latest?cb=20100602083136"
+  },
+  "sandy-olsson-1978-topps-grease-1": {
+    "source": "fandom",
+    "wiki": "grease",
+    "article": "Sandy Olsson",
+    "file": "https://static.wikia.nocookie.net/grease/images/3/37/Sandy-grease-2.jpeg/revision/latest?cb=20121226055242"
+  },
+  "kevin-mccallister-1992-topps-home-alone-2-1": {
+    "source": "fandom",
+    "wiki": "homealone",
+    "article": "Kevin McCallister",
+    "file": "https://static.wikia.nocookie.net/homealone/images/a/a6/Kevin_ha1.jpg/revision/latest?cb=20231214034246"
+  },
+  "harry-1992-topps-home-alone-2-1": {
+    "source": "fandom",
+    "wiki": "homealone",
+    "article": "Harry Lyme",
+    "file": "https://static.wikia.nocookie.net/homealone/images/9/9c/1_Harry.jpg/revision/latest?cb=20220528182451"
+  },
+  "marv-1992-topps-home-alone-2-1": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/marv-1992-topps-home-alone-2-1.jpg"
+  },
+  "sally-1993-skybox-7": {
+    "source": "fandom",
+    "wiki": "disney",
+    "article": "Sally",
+    "file": "https://static.wikia.nocookie.net/disney/images/8/8f/Profile_-_Sally.jpeg/revision/latest?cb=20190710035651"
+  },
+  "zero-1993-skybox-8": {
+    "source": "fandom",
+    "wiki": "disney",
+    "article": "Zero",
+    "file": "https://static.wikia.nocookie.net/disney/images/d/dc/Profile_-_Zero.jpg/revision/latest?cb=20201203153014"
+  },
+  "oogie-boogie-1993-skybox-65": {
+    "source": "fandom",
+    "wiki": "disney",
+    "article": "Oogie Boogie",
+    "file": "https://static.wikia.nocookie.net/disney/images/3/32/Profile_-_Oogie_Boogie.jpeg/revision/latest?cb=20261105051308"
+  },
+  "agent-j-1997-inkworks-men-in-black-1": {
+    "source": "fandom",
+    "wiki": "meninblack",
+    "article": "Agent J",
+    "file": "https://static.wikia.nocookie.net/men-in-black/images/f/f8/Agent_J.jpg/revision/latest?cb=20110503130406"
+  },
+  "agent-k-1997-inkworks-men-in-black-1": {
+    "source": "fandom",
+    "wiki": "meninblack",
+    "article": "Agent K",
+    "file": "https://static.wikia.nocookie.net/men-in-black/images/c/cb/Agent_K.jpg/revision/latest?cb=20110502202919"
+  },
+  "austin-powers-1999-cornerstone-01": {
+    "source": "fandom",
+    "wiki": "austinpowers",
+    "article": "Austin Powers",
+    "file": "https://static.wikia.nocookie.net/austinpowers/images/1/10/Austin_Powers_render.png/revision/latest?cb=20240727094405"
+  },
+  "dr-evil-1999-cornerstone-02": {
+    "source": "fandom",
+    "wiki": "austinpowers",
+    "article": "Dr. Evil",
+    "file": "https://static.wikia.nocookie.net/austinpowers/images/4/4c/Dr._Evil_%28Mike_Myers%29_-_Profile.jpg/revision/latest?cb=20191223085707"
+  },
+  "mini-me-1999-cornerstone-10": {
+    "source": "fandom",
+    "wiki": "austinpowers",
+    "article": "Mini-Me",
+    "file": "https://static.wikia.nocookie.net/austinpowers/images/0/02/Mini_Me_and_Dr._Evil_4.jpg/revision/latest?cb=20120510162436"
+  },
+  "rufio-1991-topps-hook-28": {
+    "source": "fandom",
+    "wiki": "peterpan",
+    "article": "Rufio",
+    "file": "https://static.wikia.nocookie.net/peterpan/images/c/ca/Rufio.jpg/revision/latest?cb=20180722211141"
+  },
+  "rufio-1991-topps-hook-29": {
+    "source": "fandom",
+    "wiki": "peterpan",
+    "article": "Rufio",
+    "file": "https://static.wikia.nocookie.net/peterpan/images/c/ca/Rufio.jpg/revision/latest?cb=20180722211141"
+  },
+  "victor-van-dort-2024-kakawow-phantom-warner-bros-179": {
+    "source": "fandom",
+    "wiki": "timburton",
+    "article": "Victor Van Dort",
+    "file": "https://static.wikia.nocookie.net/timburton/images/2/2d/Vlcsnap-2012-04-26-03h59m52s171_%282%29.png/revision/latest?cb=20120916232815"
+  },
+  "emily-2024-kakawow-phantom-warner-bros-180": {
+    "source": "fandom",
+    "wiki": "timburton",
+    "article": "Emily",
+    "file": "https://static.wikia.nocookie.net/timburton/images/d/d6/Profile-Emily_%28Corpse_Bride%29.jpg/revision/latest?cb=20250209004252"
+  },
+  "willy-wonka-2005-artbox-02": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/willy-wonka-2005-artbox-02.jpg"
+  },
+  "charlie-bucket-2005-artbox-03": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/charlie-bucket-2005-artbox-03.jpg"
+  },
+  "oompa-loompas-2005-artbox-16": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/oompa-loompas-2005-artbox-16.jpg"
+  },
+  "bill-s-preston-1991-pro-set-1": {
+    "source": "fandom",
+    "wiki": "billandted",
+    "article": "Bill Preston",
+    "file": "https://static.wikia.nocookie.net/billandted/images/c/cb/Bill.PNG/revision/latest?cb=20200611101343"
+  },
+  "ted-logan-1991-pro-set-1": {
+    "source": "fandom",
+    "wiki": "billandted",
+    "article": "Ted Logan",
+    "file": "https://static.wikia.nocookie.net/billandted/images/2/26/Ted.PNG/revision/latest?cb=20200611100844"
+  },
+  "ace-ventura-1995-donruss-1": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/ace-ventura-1995-donruss-1.jpg"
+  },
+  "alan-parrish-1995-skybox-jumanji-07": {
+    "source": "fandom",
+    "wiki": "jumanji",
+    "article": "Alan Parrish",
+    "file": "https://static.wikia.nocookie.net/jumanji/images/8/84/Alan_Parrish_Clean.jpg/revision/latest?cb=20171231203833"
+  },
+  "the-mask-1994-cardz-15": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/the-mask-1994-cardz-15.jpg"
+  },
+  "maverick-1986-ediciones-estadio-221": {
+    "source": "fandom",
+    "wiki": "topgun",
+    "article": "Pete Mitchell",
+    "file": "https://static.wikia.nocookie.net/topgun/images/2/2e/Maverick_2022.jpg/revision/latest?cb=20231111180343"
+  },
+  "jake-blues-1980-ediciones-este-tele-pop-193": {
+    "source": "wikipedia",
+    "article": "The Blues Brothers",
+    "file": "https://upload.wikimedia.org/wikipedia/en/f/f5/BluesBrothers.jpg"
+  },
+  "jake-blues-1992-star-pics-saturday-night-live-62": {
+    "source": "wikipedia",
+    "article": "The Blues Brothers",
+    "file": "https://upload.wikimedia.org/wikipedia/en/f/f5/BluesBrothers.jpg"
+  },
+  "elwood-blues-1980-ediciones-este-tele-pop-193": {
+    "source": "wikipedia",
+    "article": "The Blues Brothers",
+    "file": "https://upload.wikimedia.org/wikipedia/en/f/f5/BluesBrothers.jpg"
+  },
+  "elwood-blues-1992-star-pics-saturday-night-live-62": {
+    "source": "wikipedia",
+    "article": "The Blues Brothers",
+    "file": "https://upload.wikimedia.org/wikipedia/en/f/f5/BluesBrothers.jpg"
+  },
+  "tony-manero-1978-donruss-saturday-night-fever-1": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/tony-manero-1978-donruss-saturday-night-fever-1.jpg"
+  },
+  "johnny-castle-1993-screen-magazine": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/johnny-castle-1993-screen-magazine.jpg"
+  },
+  "baby-houseman-1993-screen-magazine": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/baby-houseman-1993-screen-magazine.jpg"
+  },
+  "mad-max-1983-reyauca-salo-68": {
+    "source": "fandom",
+    "wiki": "madmax",
+    "article": "Max Rockatansky",
+    "file": "https://static.wikia.nocookie.net/roadwarrior/images/b/b1/1979_MM_MAX_1.jpg/revision/latest?cb=20240524165906"
+  },
+  "coraline-jones-2008-carls-jr-war-of-the-worlds-11": {
+    "source": "fandom",
+    "wiki": "coraline",
+    "article": "Coraline Jones",
+    "file": "https://static.wikia.nocookie.net/coraline/images/1/1f/Coraline_Jones.jpg/revision/latest?cb=20130605033436"
+  },
+  "napoleon-dynamite-2005-neca-numchuck-skills": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/napoleon-dynamite-2005-neca-numchuck-skills.jpg"
+  },
+  "ron-burgundy-2011-dreamworks-anchorman-1": {
+    "source": "fandom",
+    "wiki": "anchorman",
+    "article": "Ron Burgundy",
+    "file": "https://static.wikia.nocookie.net/anchorman/images/1/10/Ron_burgundy.jpg/revision/latest?cb=20120329160125"
+  },
+  "buddy-the-elf-2019-aquarius-playing-cards-10s": {
+    "source": "fandom",
+    "wiki": "christmas-specials",
+    "article": "Buddy",
+    "file": "https://static.wikia.nocookie.net/christmasspecials/images/8/8a/BuddytheElf.jpg/revision/latest?cb=20101209211124"
+  },
+  "buddy-the-elf-2024-kakawow-phantom-warner-bros-172": {
+    "source": "fandom",
+    "wiki": "christmas-specials",
+    "article": "Buddy",
+    "file": "https://static.wikia.nocookie.net/christmasspecials/images/8/8a/BuddytheElf.jpg/revision/latest?cb=20101209211124"
+  },
+  "mary-poppins-1964-walt-disney-productions": {
+    "source": "fandom",
+    "wiki": "disney",
+    "article": "Mary Poppins",
+    "file": "https://static.wikia.nocookie.net/disney/images/e/e7/Marypoppins-disneyscreencaps_com-11.jpg/revision/latest?cb=20111112214043"
+  },
+  "bert-1964-walt-disney-productions": {
+    "source": "fandom",
+    "wiki": "disney",
+    "article": "Bert",
+    "file": "https://static.wikia.nocookie.net/disney/images/8/8c/Bert.jpg/revision/latest?cb=20160212082942"
+  },
+  "westley-2014-albino-dragon-playing-cards": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/westley-2014-albino-dragon-playing-cards.jpg"
+  },
+  "buttercup-2014-albino-dragon-playing-cards": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/buttercup-2014-albino-dragon-playing-cards.jpg"
+  },
+  "vizzini-2014-albino-dragon-playing-cards": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/vizzini-2014-albino-dragon-playing-cards.jpg"
+  },
+  "daniel-larusso-1988-roadshow-magazine": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/daniel-larusso-1988-roadshow-magazine.jpg"
+  },
+  "dr-watson-1923-turf-conan-doyle-characters-3": {
+    "source": "wikipedia",
+    "article": "Dr. Watson",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/7/77/Sherlock_Holmes_%26_Watson_-_The_Greek_Interpreter_-_Sidney_Paget.jpg"
+  },
+  "professor-moriarty-1923-turf-conan-doyle-characters-7": {
+    "source": "wikipedia",
+    "article": "Professor Moriarty",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/1b/The_Adventure_of_the_Final_Problem_03.jpg"
+  },
+  "artful-dodger-1900-copes-dickens-gallery-15": {
+    "source": "wikipedia",
+    "article": "Artful Dodger",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/7/76/Clarke-dodger.jpg"
+  },
+  "fagin-1900-copes-dickens-gallery-16": {
+    "source": "wikipedia",
+    "article": "Fagin",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fagin_by_Kyd_1889.jpg"
+  },
+  "samuel-pickwick-1900-copes-dickens-gallery-28": {
+    "source": "wikipedia",
+    "article": "Samuel Pickwick",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Pickwick_by_Kyd_1889.jpg"
+  },
+  "oliver-twist-1893-tokalon-authors-c11": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/oliver-twist-1912-players-characters-from-dickens-4.jpg"
+  },
+  "oliver-twist-1912-players-characters-from-dickens-4": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/oliver-twist-1912-players-characters-from-dickens-4.jpg"
+  },
+  "ebenezer-scrooge-1912-players-characters-from-dickens-35": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/ebenezer-scrooge-1912-players-characters-from-dickens-35.jpg"
+  },
+  "robin-hood-1924-carreras-highwaymen-3": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/robin-hood-1924-carreras-highwaymen-3.jpg"
+  },
+  "friar-tuck-1924-carreras-highwaymen-17": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/friar-tuck-1924-carreras-highwaymen-17.jpg"
+  },
+  "maid-marian-1924-carreras-figures-of-fiction-12": {
+    "source": "wikipedia",
+    "article": "Maid Marian",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/61/Robin_Hood_and_Maid_Marian.JPG"
+  },
+  "robinson-crusoe-1924-carreras-figures-of-fiction-17": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/robinson-crusoe-1924-carreras-figures-of-fiction-17.jpg"
+  },
+  "long-john-silver-1924-carreras-figures-of-fiction-13": {
+    "source": "fandom",
+    "wiki": "",
+    "article": "",
+    "file": "photos/long-john-silver-1924-carreras-figures-of-fiction-13.jpg"
+  },
+  "hamlet-1893-tokalon-authors-c1": {
+    "source": "wikipedia",
+    "article": "Prince Hamlet",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/40/Hamlet_William_Morris_Hunt.jpeg"
+  },
+  "hamlet-1913-rj-lea-modern-miniatures-43": {
+    "source": "wikipedia",
+    "article": "Prince Hamlet",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/40/Hamlet_William_Morris_Hunt.jpeg"
+  },
+  "little-red-riding-hood-1898-stollwerck-51-1": {
+    "source": "wikipedia",
+    "article": "Little Red Riding Hood",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Little_Red_Riding_Hood_-_J._W._Smith.jpg"
+  },
+  "gulliver-1928-liebig-voyage-a-lilliput-1": {
+    "source": "wikipedia",
+    "article": "Lemuel Gulliver",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gullivers_travels.jpg"
+  },
+  "sir-lancelot-1958-snap-cards-34": {
+    "source": "wikipedia",
+    "article": "Lancelot",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lancelot.png"
   }
 }

@@ -96,8 +96,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "tcg",
-      "rookies"
+      "tcg"
     ],
     "note": "",
     "psaPop": {
@@ -2618,26 +2617,6 @@
     ]
   },
   {
-    "id": "demon-slayer-cards",
-    "franchise": "Demon Slayer",
-    "character": "Tanjiro Kamado",
-    "year": 2020,
-    "setInfo": "Bandai 鬼滅の刃ウエハース series 1, released 24 February 2020 (Japan), 26 cards; Tanjiro & Nezuko visual card, card number unestablished",
-    "rawPriceUsd": "$1 – $9",
-    "rawMedian": "$3",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "demonslayer.jpg",
-    "noCardReason": "",
-    "mediaRank": 36,
-    "revenueBillions": 10.1,
-    "categories": [
-      "media",
-      "rookies"
-    ],
-    "note": ""
-  },
-  {
     "id": "nezuko-kamado-2020-wafer-1-2",
     "franchise": "Demon Slayer",
     "character": "Nezuko Kamado",
@@ -2837,8 +2816,8 @@
     "setInfo": "Bandai 鬼滅の刃 sticker wafer, part 3 #3-08 (Japan, 1 February 2021, 30 stickers)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "akaza-2021-sticker-wafer-3-3-08.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -2858,8 +2837,8 @@
     "setInfo": "Bandai 鬼滅の刃ウエハース (Demon Slayer Wafer) series 4 #007 (Japan, 27 September 2021, 34 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "akaza-2021-wafer-4-007.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -2868,6 +2847,30 @@
     "note": "The first non-sticker card led by him that we found. He is also on series 3 #035 (24 May 2021), facing Tanjiro and Rengoku.",
     "noteKind": "info",
     "released": "2021-09-27"
+  },
+  {
+    "id": "tanjiro-kamado-2020-wafer-1-1",
+    "franchise": "Demon Slayer",
+    "character": "Tanjiro Kamado",
+    "year": 2020,
+    "setInfo": "Bandai Demon Slayer wafer series 1 #1 (Japan, 24 February 2020, 26 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tanjiro-kamado-2020-wafer-1-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=67&idc=257&ids=550"
+    },
+    "noCardReason": "",
+    "mediaRank": 36,
+    "revenueBillions": 10.1,
+    "categories": [
+      "media", "rookies"
+    ],
+    "note": "The first card in the first wafer set. He is alone on it.",
+    "noteKind": "info",
+    "released": "2020-02-24"
   },
   {
     "id": "jurassic-park-1993-topps",
@@ -3138,6 +3141,98 @@
       "rookies"
     ],
     "note": "The first card that clearly shows him. #3 and #6 were seen and do not. #5 has two tiny figures in a plane door who cannot be made out. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "honey-ryder-1964-somportex-film-scenes-4",
+    "franchise": "James Bond",
+    "character": "Honey Ryder",
+    "year": 1964,
+    "setInfo": "Somportex James Bond Film Scenes #4 ‘Ursula Andress in \"Dr. No\"’ (UK, 1964, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "honey-ryder-1964-somportex-film-scenes-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Toys of Bond",
+      "url": "https://toysofbond.co.uk/Toys-Games/james-bond-trading-cards.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card names the actress and the film. This is the first Bond gum card set from Britain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "pussy-galore-1964-somportex-film-scenes-7",
+    "franchise": "James Bond",
+    "character": "Pussy Galore",
+    "year": 1964,
+    "setInfo": "Somportex James Bond Film Scenes #7 ‘Honor Blackman as Pussy Galore in Goldfinger’ (UK, 1964, 60 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pussy-galore-1964-somportex-film-scenes-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Toys of Bond",
+      "url": "https://toysofbond.co.uk/Toys-Games/james-bond-trading-cards.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set mixes scenes from the first three Bond films. Goldfinger was new in 1964.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dr-no-1965-somportex-exciting-world-1",
+    "franchise": "James Bond",
+    "character": "Dr. No",
+    "year": 1965,
+    "setInfo": "Somportex The Exciting World of James Bond 007 #1 ‘The Sinister Dr. No’ (UK, 1965, 50 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dr-no-1965-somportex-exciting-world-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Toys of Bond",
+      "url": "https://toysofbond.co.uk/Toys-Games/james-bond-trading-cards.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Philadelphia Gum’s American set, also from 1965, has him at #13 ‘Dr. Julius No’. Which set came first is not known.",
+    "noteKind": "info"
+  },
+  {
+    "id": "blofeld-1969-anglo-ohmss",
+    "franchise": "James Bond",
+    "character": "Ernst Stavro Blofeld",
+    "year": 1969,
+    "setInfo": "Anglo Confectionery On Her Majesty’s Secret Service gum card, Blofeld facing Bond (UK, 1969, 56 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "blofeld-1969-anglo-ohmss.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Toys of Bond",
+      "url": "https://toysofbond.co.uk/Toys-Games/james-bond-trading-cards.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Telly Savalas plays him here, and he shares the card with George Lazenby’s Bond. The number is on the back and has not been seen.",
     "noteKind": "info"
   },
   {
@@ -5291,6 +5386,75 @@
     "noteKind": "info"
   },
   {
+    "id": "willie-scott-1984-topps-temple-of-doom-2",
+    "franchise": "Indiana Jones",
+    "character": "Willie Scott",
+    "year": 1984,
+    "setInfo": "Topps Indiana Jones and the Temple of Doom #2 ‘Singer Willie Scott’ (USA, 1984, 88 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "willie-scott-1984-topps-temple-of-doom-2.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1984/Topps-Indiana-Jones-and-the-Temple-of-Doom---Base/2/Singer-Willie-Scott"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #1 is the title card, so #2 is the lowest number she has. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rene-belloq-1981-topps-raiders-4",
+    "franchise": "Indiana Jones",
+    "character": "René Belloq",
+    "year": 1981,
+    "setInfo": "Topps Raiders of the Lost Ark #4 ‘Rene Belloq, Indy’s Rival’ (USA, 1981, 88 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rene-belloq-1981-topps-raiders-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1981/Topps-Raiders-of-the-Lost-Ark---Base/4/Rene-Belloq-Indys-Rival"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He gets a portrait card near the start of the set, after Indy, Marion and the title card. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "henry-jones-sr-1992-pro-set-young-indiana-jones-1",
+    "franchise": "Indiana Jones",
+    "character": "Henry Jones Sr.",
+    "year": 1992,
+    "setInfo": "Pro Set The Young Indiana Jones Chronicles #1 ‘Young Indy prepares to travel with his family’ (USA, 1992)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "henry-jones-sr-1992-pro-set-young-indiana-jones-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1992/Pro-Set-The-Young-Indiana-Jones-Chronicles---Base/1/Young-Indy-prepares-to-travel-with-his-family"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the television Henry, played by Lloyd Owen. Sean Connery’s version comes later on cards. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5436,6 +5600,29 @@
     "noteKind": "info"
   },
   {
+    "id": "kyle-reese-2009-topps-terminator-salvation-4",
+    "franchise": "Terminator",
+    "character": "Kyle Reese",
+    "year": 2009,
+    "setInfo": "Topps Terminator Salvation #4 ‘Kyle Reese’ (USA, 2009)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kyle-reese-2009-topps-terminator-salvation-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2009/Topps-Terminator-Salvation---Base/4/Kyle-Reese"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This is the young Kyle, played by Anton Yelchin. No earlier card of Michael Biehn’s version was found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -5534,6 +5721,52 @@
     "note": ""
   },
   {
+    "id": "ed-209-1990-topps-robocop-2-2",
+    "franchise": "RoboCop",
+    "character": "ED-209",
+    "year": 1990,
+    "setInfo": "Topps RoboCop 2 #2 ‘Fatal Malfunction’ (USA, 1990, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ed-209-1990-topps-robocop-2-2.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1990/Topps-RoboCop-2---Base/2/Fatal-Malfunction"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set starts with scenes from the first film. The robot lies wrecked across the front of the picture. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "clarence-boddicker-1990-topps-robocop-2-5",
+    "franchise": "RoboCop",
+    "character": "Clarence Boddicker",
+    "year": 1990,
+    "setInfo": "Topps RoboCop 2 #5 ‘Boddicker’s Butchers’ (USA, 1990, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "clarence-boddicker-1990-topps-robocop-2-5.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1990/Topps-RoboCop-2---Base/5/Boddickers-Butchers"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is on the left in glasses, with his gang. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "rocky-1979-topps",
     "franchise": "Rocky",
     "character": "Rocky Balboa",
@@ -5551,6 +5784,146 @@
       "rookies"
     ],
     "note": ""
+  },
+  {
+    "id": "adrian-1979-topps-rocky-ii-2",
+    "franchise": "Rocky",
+    "character": "Adrian Balboa",
+    "year": 1979,
+    "setInfo": "Topps Rocky II #2 ‘Rocky’s Girl, Adrian’ (USA, 1979, 99 cards and 22 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "adrian-1979-topps-rocky-ii-2.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1979/Topps-Rocky-II---Base/2/Rockys-Girl-Adrian"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Card #1 is Rocky himself, so Adrian comes second in the set. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mickey-goldmill-1979-topps-rocky-ii-16",
+    "franchise": "Rocky",
+    "character": "Mickey Goldmill",
+    "year": 1979,
+    "setInfo": "Topps Rocky II #16 ‘Rocky’s Training Technique’ (USA, 1979, 99 cards and 22 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mickey-goldmill-1979-topps-rocky-ii-16.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1979/Topps-Rocky-II---Base/16/Rockys-Training-Technique"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the card with Rocky. No lower number in the set shows him clearly. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "apollo-creed-1979-topps-rocky-ii-19",
+    "franchise": "Rocky",
+    "character": "Apollo Creed",
+    "year": 1979,
+    "setInfo": "Topps Rocky II #19 ‘Visions of Victory’ (USA, 1979, 99 cards and 22 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "apollo-creed-1979-topps-rocky-ii-19.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1979/Topps-Rocky-II---Base/19/Visions-Of-Victory"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number that shows him. His trainer stands on the right. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ivan-drago-1985-topps-rocky-iv-6",
+    "franchise": "Rocky",
+    "character": "Ivan Drago",
+    "year": 1985,
+    "setInfo": "Topps Rocky IV #6 ‘The Man Called Drago’ (USA, 1985, 66 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ivan-drago-1985-topps-rocky-iv-6.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1985/Topps-Rocky-IV---Base/6/The-Man-Called-Drago"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His introduction card. The set was sold for the film’s release. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "clubber-lang-1982-cromo-crom-61",
+    "franchise": "Rocky",
+    "character": "Clubber Lang",
+    "year": 1982,
+    "setInfo": "Cromo Crom Show de Estrellas album picture #61 ‘Rocky III’ (1982)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "clubber-lang-1982-cromo-crom-61.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1982/Cromo-Show-de-Estrellas---Base/61/Rocky-III"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A Spanish-language album picture. The country is not confirmed. He and Rocky share it equally. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "clubber-lang-2016-topps-rocky-40th-112"
+  },
+  {
+    "id": "clubber-lang-2016-topps-rocky-40th-112",
+    "franchise": "Rocky",
+    "character": "Clubber Lang",
+    "year": 2016,
+    "setInfo": "Topps Rocky 40th Anniversary #112 ‘Rocky III: Clubber’ (USA, 2016, sold online)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "clubber-lang-2016-topps-rocky-40th-112.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2016/Topps-Rocky-40th-Anniversary---Online-Exclusive-Base/112/Rocky-III---Clubber"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The first ordinary card of him found. Topps made no Rocky III set in 1982. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
   },
   {
     "id": "road-runner-1990-comic-ball",
@@ -10378,6 +10751,146 @@
     "noteKind": "info"
   },
   {
+    "id": "gale-hawthorne-2012-neca-hunger-games-1",
+    "franchise": "The Hunger Games",
+    "character": "Gale Hawthorne",
+    "year": 2012,
+    "setInfo": "NECA The Hunger Games #1 (USA, 2012, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gale-hawthorne-2012-neca-hunger-games-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2012/NECA-The-Hunger-Games---Base/1/The-Hunger-Games"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is behind Katniss on the title card, with Peeta on the other side, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "gale-hawthorne-2012-neca-hunger-games-4"
+  },
+  {
+    "id": "gale-hawthorne-2012-neca-hunger-games-4",
+    "franchise": "The Hunger Games",
+    "character": "Gale Hawthorne",
+    "year": 2012,
+    "setInfo": "NECA The Hunger Games #4 ‘Gale Hawthorne’ (USA, 2012, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gale-hawthorne-2012-neca-hunger-games-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2012/NECA-The-Hunger-Games---Base/4/Gale-Hawthorne"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "His own portrait card. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "haymitch-abernathy-2012-neca-hunger-games-6",
+    "franchise": "The Hunger Games",
+    "character": "Haymitch Abernathy",
+    "year": 2012,
+    "setInfo": "NECA The Hunger Games #6 ‘Haymitch Abernathy’ (USA, 2012, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "haymitch-abernathy-2012-neca-hunger-games-6.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2012/NECA-The-Hunger-Games---Base/6/Haymitch-Abernathy"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A character portrait, and the lowest number that shows him. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "rue-2012-neca-hunger-games-10",
+    "franchise": "The Hunger Games",
+    "character": "Rue",
+    "year": 2012,
+    "setInfo": "NECA The Hunger Games #10 ‘Rue’ (USA, 2012, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rue-2012-neca-hunger-games-10.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2012/NECA-The-Hunger-Games---Base/10/Rue"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A character portrait, and the lowest number that shows her. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "president-snow-2012-neca-hunger-games-11",
+    "franchise": "The Hunger Games",
+    "character": "President Snow",
+    "year": 2012,
+    "setInfo": "NECA The Hunger Games #11 ‘President Snow’ (USA, 2012, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "president-snow-2012-neca-hunger-games-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2012/NECA-The-Hunger-Games---Base/11/President-Snow"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A character portrait, and the lowest number that shows him. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "effie-trinket-2012-neca-hunger-games-33",
+    "franchise": "The Hunger Games",
+    "character": "Effie Trinket",
+    "year": 2012,
+    "setInfo": "NECA The Hunger Games #33 ‘Effie Trinket’ (USA, 2012, 72 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "effie-trinket-2012-neca-hunger-games-33.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2012/NECA-The-Hunger-Games---Base/33/Effie-Trinket"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She has no portrait card among the first cards. She is not on the earlier Reaping cards that were seen. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "monstersinc-2001-sulley",
     "franchise": "Monsters, Inc.",
     "character": "Sulley",
@@ -10722,6 +11235,128 @@
       "starring-only"
     ],
     "note": "The first standard card we found with Asuka as the subject. Carddass Masters cards were sold in packs in shops, so this site counts them as standard cards, though some collectors class every Carddass as an oddball.",
+    "noteKind": "info",
+    "released": "1996-08-31"
+  },
+  {
+    "id": "misato-katsuragi-1995-movic-1095-a",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Misato Katsuragi",
+    "year": 1995,
+    "setInfo": "Movic Evangelion laminated card #1095-A (Japan, October 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "misato-katsuragi-1995-movic-1095-a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=20&idc=101&ids=232"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sold in the month the television series began.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "misato-katsuragi-1996-carddass-masters-1-sp-4"
+  },
+  {
+    "id": "misato-katsuragi-1996-carddass-masters-1-sp-4",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Misato Katsuragi",
+    "year": 1996,
+    "setInfo": "Bandai Evangelion Carddass Masters Vol. 1 #SP-4 (Japan, 31 August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "misato-katsuragi-1996-carddass-masters-1-sp-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=20&idc=61&ids=561"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A special card from the first Carddass Masters set. She wears her dress uniform.",
+    "noteKind": "info",
+    "released": "1996-08-31"
+  },
+  {
+    "id": "evangelion-unit-01-1995-movic-1095-b",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Evangelion Unit-01",
+    "year": 1995,
+    "setInfo": "Movic Evangelion laminated card #1095-B (Japan, October 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "evangelion-unit-01-1995-movic-1095-b.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=20&idc=101&ids=232"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sold in the month the television series began. Shinji is in front of it.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "evangelion-unit-01-1996-carddass-masters-1-op-11"
+  },
+  {
+    "id": "evangelion-unit-01-1996-carddass-masters-1-op-11",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Evangelion Unit-01",
+    "year": 1996,
+    "setInfo": "Bandai Evangelion Carddass Masters Vol. 1 #OP-11 ‘Opening 11’ (Japan, 31 August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "evangelion-unit-01-1996-carddass-masters-1-op-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=20&idc=61&ids=561"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A still from the opening titles. Unit-01 fills the top half.",
+    "noteKind": "info",
+    "released": "1996-08-31"
+  },
+  {
+    "id": "kaworu-nagisa-1996-carddass-masters-1-gr-8",
+    "franchise": "Neon Genesis Evangelion",
+    "character": "Kaworu Nagisa",
+    "year": 1996,
+    "setInfo": "Bandai Evangelion Carddass Masters Vol. 1 #GR-8 (Japan, 31 August 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kaworu-nagisa-1996-carddass-masters-1-gr-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=20&idc=61&ids=561"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the card with Shinji, and both are large in the picture.",
     "noteKind": "info",
     "released": "1996-08-31"
   },
@@ -11369,6 +12004,77 @@
       "rookies"
     ],
     "note": "Janine is the woman in bed, acting in the Ghostbusters’ own advert. She is small but is the only person shown. No lower card is titled for her, but they were not all seen. #50 ‘Janine’s New Scheme’ is titled for her. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "vigo-1989-topps-ghostbusters-ii-10",
+    "franchise": "Ghostbusters",
+    "character": "Vigo",
+    "year": 1989,
+    "setInfo": "Topps Ghostbusters II #10 ‘A New Job for Dana’ (USA, 1989, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "vigo-1989-topps-ghostbusters-ii-10.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1989/Topps-Ghostbusters-II---Base/10/A-New-Job-for-Dana"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His portrait hangs behind Dana at the museum, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "vigo-1989-topps-ghostbusters-ii-11"
+  },
+  {
+    "id": "vigo-1989-topps-ghostbusters-ii-11",
+    "franchise": "Ghostbusters",
+    "character": "Vigo",
+    "year": 1989,
+    "setInfo": "Topps Ghostbusters II #11 ‘Janosz’ Secret’ (USA, 1989, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "vigo-1989-topps-ghostbusters-ii-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1989/Topps-Ghostbusters-II---Base/11/Janosz-Secret"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "He shares this one with Janosz, and his face fills half the card. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gozer-2016-cryptozoic-ghostbusters-36",
+    "franchise": "Ghostbusters",
+    "character": "Gozer",
+    "year": 2016,
+    "setInfo": "Cryptozoic Ghostbusters #36 ‘Gozer the Gozerian’ (USA, 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gozer-2016-cryptozoic-ghostbusters-36.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2016/Cryptozoic-Ghostbusters---Base/36/Gozer-the-Gozerian"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest card found of Gozer in human form. The Stay Puft Marshmallow Man, Gozer’s other form, is listed on his own. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info"
   },
   {
@@ -12099,15 +12805,20 @@
     "setInfo": "Bandai Candy 呪術廻戦ウエハース (Jujutsu Kaisen Wafer) series 1 #1-07 (Japan, January 2021, 25 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "kento-nanami-2021-wafer-1-1-07.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
     "note": "His lowest number in the first wafer set.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photo from",
+      "name": "Bandai Candy",
+      "url": "https://www.bandai.co.jp/candy/products/2021/4549660551485000.html"
+    }
   },
   {
     "id": "yuta-okkotsu-2022-sticker-wafer-0-0-01",
@@ -12250,8 +12961,8 @@
     "setInfo": "Bandai SPY×FAMILY ウエハース (Wafer) #004 (Japan, 7 November 2022, 27 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "bond-2022-bandai-wafer-004.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -12259,7 +12970,12 @@
     ],
     "note": "His first card found, a month after he joined the television series.",
     "noteKind": "info",
-    "released": "2022-11-07"
+    "released": "2022-11-07",
+    "credit": {
+      "what": "Photo from",
+      "name": "Bandai Candy",
+      "url": "https://www.bandai.co.jp/candy/products/2022/4549660835509000.html"
+    }
   },
   {
     "id": "doctorwho-1965-dalek",
@@ -44072,6 +44788,32 @@
     "note": ""
   },
   {
+    "id": "blue-eyes-white-dragon-1998-monster-capsule",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Blue-Eyes White Dragon",
+    "year": 1998,
+    "setInfo": "Konami Monster Capsule: Breed and Battle collector’s card ‘Blue-Eyes White Dragon’ (Japan, 23 July 1998, 10 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "blue-eyes-white-dragon-1998-monster-capsule.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Yugipedia",
+      "url": "https://yugipedia.com/wiki/Blue-Eyes_White_Dragon_(collector%27s_card)"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Given with a PlayStation game two months before the first Bandai cards. A bigger photo is wanted.",
+    "noteKind": "info",
+    "released": "1998-07-23",
+    "oddball": true,
+    "ordinaryInstead": "blue-eyes-1999-starter-box"
+  },
+  {
     "id": "blue-eyes-1999-starter-box",
     "franchise": "Yu-Gi-Oh!",
     "character": "Blue-Eyes White Dragon",
@@ -47543,6 +48285,126 @@
     "noteKind": "open"
   },
   {
+    "id": "will-turner-2006-panini-dead-mans-chest-59",
+    "franchise": "Pirates of the Caribbean",
+    "character": "Will Turner",
+    "year": 2006,
+    "setInfo": "Panini Pirates of the Caribbean: Dead Man’s Chest album sticker #59 (2006)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "will-turner-2006-panini-dead-mans-chest-59.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2006/Panini-Pirates-of-the-Caribbean-Dead-Mans-Chest-Album-Stickers---Base/59/Will-Turner"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest picture of him found. It is an album sticker, and no ordinary card of him has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "sticker": true
+  },
+  {
+    "id": "elizabeth-swann-2007-panini-at-worlds-end-1",
+    "franchise": "Pirates of the Caribbean",
+    "character": "Elizabeth Swann",
+    "year": 2007,
+    "setInfo": "Panini Pirates of the Caribbean: At World’s End album sticker #1 (2007)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "elizabeth-swann-2007-panini-at-worlds-end-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2007/Panini-Pirates-of-the-Caribbean-At-Worlds-End-Album-Stickers---Base/1/The-story-so-far---James-Norrington-Captain-Jack-Sparrow-Elizabeth-Swann"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is on the right, sharing the sticker with Norrington and Jack Sparrow. #10 shows her alone. No ordinary card of her has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "sticker": true
+  },
+  {
+    "id": "davy-jones-2007-panini-at-worlds-end-5",
+    "franchise": "Pirates of the Caribbean",
+    "character": "Davy Jones",
+    "year": 2007,
+    "setInfo": "Panini Pirates of the Caribbean: At World’s End album sticker #5 (2007)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "davy-jones-2007-panini-at-worlds-end-5.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2007/Panini-Pirates-of-the-Caribbean-At-Worlds-End-Album-Stickers---Base/5/The-story-so-far---Captain-Davy-Jones"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He first appeared in the 2006 film, so a 2006 sticker is likely but has not been seen. No ordinary card has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "sticker": true
+  },
+  {
+    "id": "barbossa-2007-panini-at-worlds-end-11",
+    "franchise": "Pirates of the Caribbean",
+    "character": "Hector Barbossa",
+    "year": 2007,
+    "setInfo": "Panini Pirates of the Caribbean: At World’s End album sticker #11 (2007)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "barbossa-2007-panini-at-worlds-end-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2007/Panini-Pirates-of-the-Caribbean-At-Worlds-End-Album-Stickers---Base/11/The-story-so-far---Captain-Barbossa"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The earliest picture of him found. It is an album sticker. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open",
+    "sticker": true,
+    "cardInstead": "barbossa-2023-kakawow-phantom-disney-100-145"
+  },
+  {
+    "id": "barbossa-2023-kakawow-phantom-disney-100-145",
+    "franchise": "Pirates of the Caribbean",
+    "character": "Hector Barbossa",
+    "year": 2023,
+    "setInfo": "Kakawow Phantom Disney 100 Years of Wonder #PD-B-145 ‘Captain Barbossa’ (2023)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "barbossa-2023-kakawow-phantom-disney-100-145.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2023/Kakawow-Phantom-Disney-100-Years-of-Wonder---Base/PD-B-145/Captain-Barbossa"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The first ordinary card of him found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open"
+  },
+  {
     "id": "dark-magician-girl-2000-g3-11",
     "franchise": "Yu-Gi-Oh!",
     "character": "Dark Magician Girl",
@@ -47700,30 +48562,6 @@
     "noteKind": "info"
   },
   {
-    "id": "maximillion-pegasus-2021-token-pack-3-tk03-jp005",
-    "franchise": "Yu-Gi-Oh!",
-    "character": "Maximillion Pegasus",
-    "year": 2021,
-    "setInfo": "Konami Yu-Gi-Oh! Token Pack Vol.3 #TK03-JP005 ‘Token: Pegasus and Relinquished’ (Japan, 26 June 2021, 30 cards)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "maximillion-pegasus-2021-token-pack-3-tk03-jp005.jpg",
-    "credit": {
-      "what": "Scan from",
-      "name": "Yugipedia",
-      "url": "https://yugipedia.com/wiki/File:Token-TK03-JP-R-PegasusandRelinquished.png"
-    },
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "The first card found that shows him. He dates from the 1990s, so an earlier picture card is likely.",
-    "noteKind": "open",
-    "released": "2021-06-26"
-  },
-  {
     "id": "kuriboh-2000-konami-vol-7",
     "franchise": "Yu-Gi-Oh!",
     "character": "Kuriboh",
@@ -47797,30 +48635,6 @@
     "released": "1999-05-27"
   },
   {
-    "id": "yami-marik-2020-token-pack-2-tk02-jp003",
-    "franchise": "Yu-Gi-Oh!",
-    "character": "Yami Marik",
-    "year": 2020,
-    "setInfo": "Konami Yu-Gi-Oh! Token Pack Vol.2 #TK02-JP003 ‘Token: Yami Marik and The Winged Dragon of Ra’ (Japan, 5 December 2020)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "yami-marik-2020-token-pack-2-tk02-jp003.jpg",
-    "credit": {
-      "what": "Scan from",
-      "name": "Yugipedia",
-      "url": "https://yugipedia.com/wiki/File:Token-QCDB-JP-SR-YamiMarikandTheWingedDragonofRa.png"
-    },
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "The first card found that shows him. An earlier picture card is likely. The photo is a later printing.",
-    "noteKind": "open",
-    "released": "2020-12-05"
-  },
-  {
     "id": "yami-bakura-1998-amada-trading-collection-12",
     "franchise": "Yu-Gi-Oh!",
     "character": "Yami Bakura",
@@ -47837,30 +48651,6 @@
     ],
     "note": "The first card found of him. The text on the back is about the spirit of the Millennium Ring. A lower number may also show him.",
     "noteKind": "info"
-  },
-  {
-    "id": "mai-valentine-2020-token-pack-2-tk02-jp005",
-    "franchise": "Yu-Gi-Oh!",
-    "character": "Mai Valentine",
-    "year": 2020,
-    "setInfo": "Konami Yu-Gi-Oh! Token Pack Vol.2 #TK02-JP005 ‘Token: Mai and Harpie Lady Sisters’ (Japan, 5 December 2020)",
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "image": "mai-valentine-2020-token-pack-2-tk02-jp005.jpg",
-    "credit": {
-      "what": "Scan from",
-      "name": "Yugipedia",
-      "url": "https://yugipedia.com/wiki/File:Token-TK02-JP-R-MaiandHarpieLadySisters.png"
-    },
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "The first card found that shows her. An earlier picture card is likely.",
-    "noteKind": "open",
-    "released": "2020-12-05"
   },
   {
     "id": "jaden-yuki-2014-token-promo-prev-jp002",
@@ -47910,6 +48700,78 @@
     "note": "The first standard card found that shows him.",
     "noteKind": "open",
     "released": "2020-06-20"
+  },
+  {
+    "id": "maximillion-pegasus-2019-speed-duel-ss01-encs1",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Maximillion Pegasus",
+    "year": 2019,
+    "setInfo": "Konami Speed Duel Starter Decks: Destiny Masters #SS01-ENCS1 ‘It’s a Toon World!’ (North America, 25 January 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maximillion-pegasus-2019-speed-duel-ss01-encs1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Yugipedia",
+      "url": "https://yugipedia.com/wiki/File:MaximillionPegasus-SkillCard-EN-Back-2.png"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is on the back of this Skill Card.",
+    "noteKind": "info",
+    "released": "2019-01-25"
+  },
+  {
+    "id": "mai-valentine-2019-speed-duel-ss02-encs1",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Mai Valentine",
+    "year": 2019,
+    "setInfo": "Konami Speed Duel Starter Decks: Duelists of Tomorrow #SS02-ENCS1 ‘Aroma Strategy’ (North America, 25 January 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mai-valentine-2019-speed-duel-ss02-encs1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Yugipedia",
+      "url": "https://yugipedia.com/wiki/File:MaiValentine-SkillCard-EN-Back-2.png"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is on the back of this Skill Card.",
+    "noteKind": "info",
+    "released": "2019-01-25"
+  },
+  {
+    "id": "yami-marik-2020-speed-duel-ss05-ens03",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Yami Marik",
+    "year": 2020,
+    "setInfo": "Konami Speed Duel Starter Decks: Twisted Nightmares #SS05-ENS03 ‘Shadow Reborn’ (North America, 15 May 2020)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yami-marik-2020-speed-duel-ss05-ens03.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Yugipedia",
+      "url": "https://yugipedia.com/wiki/File:YamiMarik-SkillCard-EN-Back.png"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is on the back of this Skill Card.",
+    "noteKind": "info",
+    "released": "2020-05-15"
   },
   {
     "id": "smurfette-1979-smurfarna-79",
@@ -48116,6 +48978,175 @@
     "noteKind": "info"
   },
   {
+    "id": "george-mcfly-1985-panini-25",
+    "franchise": "Back to the Future",
+    "character": "George McFly",
+    "year": 1985,
+    "setInfo": "Panini Back to the Future sticker #25 (1985, 180 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "george-mcfly-1985-panini-25.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1985/Panini-Back-To-The-Future---Base/25/George-McFly-Biff-Tannen"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He faces Biff, and the two share the sticker. Stickers #1 to #6 were not all seen. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "george-mcfly-1989-topps-bttf-ii-33"
+  },
+  {
+    "id": "george-mcfly-1989-topps-bttf-ii-33",
+    "franchise": "Back to the Future",
+    "character": "George McFly",
+    "year": 1989,
+    "setInfo": "Topps Back to the Future Part II #33 ‘Future Family’ (USA, 1989, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "george-mcfly-1989-topps-bttf-ii-33.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1989/Topps-Back-to-the-Future-Part-II---Base/33/Future-Family"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "He hangs upside down in the middle, in a brace for his bad back. This is his first ordinary card. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "lorraine-mcfly-1985-panini-29",
+    "franchise": "Back to the Future",
+    "character": "Lorraine McFly",
+    "year": 1985,
+    "setInfo": "Panini Back to the Future sticker #29 (1985, 180 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lorraine-mcfly-1985-panini-29.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1985/Panini-Back-To-The-Future---Base/29/Lorraine-Baines-McFly"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She is the unhappy 1985 Lorraine from the start of the film. Stickers #1 to #6 were not all seen. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "lorraine-mcfly-1989-topps-bttf-ii-33"
+  },
+  {
+    "id": "lorraine-mcfly-1989-topps-bttf-ii-33",
+    "franchise": "Back to the Future",
+    "character": "Lorraine McFly",
+    "year": 1989,
+    "setInfo": "Topps Back to the Future Part II #33 ‘Future Family’ (USA, 1989, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lorraine-mcfly-1989-topps-bttf-ii-33.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1989/Topps-Back-to-the-Future-Part-II---Base/33/Future-Family"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "She is on the left, as an old woman in 2015. This is her first ordinary card. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "einstein-1985-panini-32",
+    "franchise": "Back to the Future",
+    "character": "Einstein (Back to the Future)",
+    "year": 1985,
+    "setInfo": "Panini Back to the Future sticker #32 (1985, 180 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "einstein-1985-panini-32.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1985/Panini-Back-To-The-Future---Base/32/Marty-McFly-Einstein-(Bottom-Half)"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lower half of a two-sticker picture. Marty’s head and body are on #31. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "einstein-1989-topps-bttf-ii-34"
+  },
+  {
+    "id": "einstein-1989-topps-bttf-ii-34",
+    "franchise": "Back to the Future",
+    "character": "Einstein (Back to the Future)",
+    "year": 1989,
+    "setInfo": "Topps Back to the Future Part II #34 ‘A Possible Paradox?!’ (USA, 1989, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "einstein-1989-topps-bttf-ii-34.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1989/Topps-Back-to-the-Future-Part-II---Base/34/A-Possible-Paradox"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "He sits at the right edge while Doc and Marty talk, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "einstein-1989-topps-bttf-ii-88"
+  },
+  {
+    "id": "einstein-1989-topps-bttf-ii-88",
+    "franchise": "Back to the Future",
+    "character": "Einstein (Back to the Future)",
+    "year": 1989,
+    "setInfo": "Topps Back to the Future Part II #88 ‘Until Next Time…!’ (USA, 1989, 88 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "einstein-1989-topps-bttf-ii-88.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1989/Topps-Back-to-the-Future-Part-II---Base/88/Until-Next-Time"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "He poses at the front with Marty and Doc. It is the last card in the set. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "doctor-octopus-1981-cromolandia-89",
     "franchise": "Marvel",
     "character": "Doctor Octopus",
@@ -48254,6 +49285,75 @@
       "starring-only"
     ],
     "note": "The first card in the set with Jack as its subject: he stands on the graveyard wall in the moonlight beside a stone gargoyle. Cards #2 to #8 show the scarecrow, the town, Sally and Zero’s doghouse, and #6 has him only as a tiny figure in the crowd.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sally-1993-skybox-7",
+    "franchise": "The Nightmare Before Christmas",
+    "character": "Sally (The Nightmare Before Christmas)",
+    "year": 1993,
+    "setInfo": "SkyBox The Nightmare Before Christmas #7 ‘Alone Against a Tombstone’ (USA, autumn 1993, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sally-1993-skybox-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1993/SkyBox-The-Nightmare-Before-Christmas---Base/7/Alone-Against-a-Tombstone"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number that shows her. #72 is her portrait card. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "zero-1993-skybox-8",
+    "franchise": "The Nightmare Before Christmas",
+    "character": "Zero (The Nightmare Before Christmas)",
+    "year": 1993,
+    "setInfo": "SkyBox The Nightmare Before Christmas #8 ‘Jack and His Faithful Ghost Dog Zero’ (USA, autumn 1993, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zero-1993-skybox-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1993/SkyBox-The-Nightmare-Before-Christmas---Base/8/Jack-and-His-Faithful-Ghost-Dog-Zero"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The lowest number that shows him. #73 is his portrait card. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "oogie-boogie-1993-skybox-65",
+    "franchise": "The Nightmare Before Christmas",
+    "character": "Oogie Boogie",
+    "year": 1993,
+    "setInfo": "SkyBox The Nightmare Before Christmas #65 ‘The Meanest Guy in Halloween Town’ (USA, autumn 1993, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "oogie-boogie-1993-skybox-65.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1993/SkyBox-The-Nightmare-Before-Christmas---Base/65/The-Meanest-Guy-In-HalloweenTown"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the card with Santa. The story cards run in film order, so he comes late. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info"
   },
   {
@@ -49551,6 +50651,52 @@
     "noteKind": "open"
   },
   {
+    "id": "dr-watson-1923-turf-conan-doyle-characters-3",
+    "franchise": "Sherlock Holmes",
+    "character": "Dr. Watson",
+    "year": 1923,
+    "setInfo": "Turf Cigarettes (Boguslavsky) Conan Doyle Characters #3 ‘Dr. Watson’ (UK, 1923, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dr-watson-1923-turf-conan-doyle-characters-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1923/Turf-Cigarettes-Conan-Doyle-Characters---Tobacco-Base---Black-Back/3/Dr-Watson"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set covers characters from all of Conan Doyle’s books. Holmes himself is #1. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "professor-moriarty-1923-turf-conan-doyle-characters-7",
+    "franchise": "Sherlock Holmes",
+    "character": "Professor Moriarty",
+    "year": 1923,
+    "setInfo": "Turf Cigarettes (Boguslavsky) Conan Doyle Characters #7 ‘Professor Moriarty’ (UK, 1923, 25 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "professor-moriarty-1923-turf-conan-doyle-characters-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1923/Turf-Cigarettes-Conan-Doyle-Characters---Tobacco-Base---Green-Back/7/Professor-Moriarty"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set came with green or black backgrounds. This copy is green. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
     "id": "peter-pan-1911-international-card-co",
     "franchise": "Peter Pan",
     "character": "Peter Pan",
@@ -50103,6 +51249,98 @@
       "rookies"
     ],
     "note": "One number ahead of Ripley, the captain of the Nostromo has card #8. He is also on sticker #3 of the same set, but the card wins.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ash-1979-topps-alien-11",
+    "franchise": "Alien",
+    "character": "Ash (Alien)",
+    "year": 1979,
+    "setInfo": "Topps Alien #11 ‘Science Officer Ash’ (USA, 1979, 84 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ash-1979-topps-alien-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1979/Topps-Alien---Base/11/Science-Officer-Ash"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "One of the crew portraits near the start of the set. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "alien-queen-1988-topps-fright-flicks-11",
+    "franchise": "Alien",
+    "character": "Alien Queen",
+    "year": 1988,
+    "setInfo": "Topps Fright Flicks #11 ‘Open Wide and Say Aaaah!’ (USA, 1988, 90 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "alien-queen-1988-topps-fright-flicks-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1988/Topps-Fright-Flicks---Base/11/Aliens---Open-Wide-and-Say-AAAAH"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The set gives horror and science fiction stills joke captions. No card set for Aliens came out in 1986, as far as could be found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bishop-1988-topps-fright-flicks-64",
+    "franchise": "Alien",
+    "character": "Bishop (Alien)",
+    "year": 1988,
+    "setInfo": "Topps Fright Flicks #64 ‘It Takes a Lot of Guts to Do This!’ (USA, 1988, 90 cards and 11 stickers)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "bishop-1988-topps-fright-flicks-64.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1988/Topps-Fright-Flicks---Base/64/Aliens---It-Takes-A-Lot-of-Guts-to-do-This"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He has been torn in half by the Queen, and only his top half is left. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "newt-1998-inkworks-alien-legacy-15",
+    "franchise": "Alien",
+    "character": "Newt",
+    "year": 1998,
+    "setInfo": "Inkworks Alien Legacy #15 ‘Discovering Newt’ (USA, 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "newt-1998-inkworks-alien-legacy-15.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1998/Inkworks-Alien-Legacy---Base/15/Discovering-Newt"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "She shares it with Ripley. Fright Flicks #50 from 1988 has only a dark shape that may be her. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info"
   },
   {
@@ -54998,6 +56236,52 @@
     ],
     "note": "This is the raptor of the 1993 film. Blue is a later animal from Jurassic World (2015), and no first card of her was confirmed.",
     "noteKind": "info"
+  },
+  {
+    "id": "dilophosaurus-1993-topps-jurassic-park-4",
+    "franchise": "Jurassic Park",
+    "character": "Dilophosaurus",
+    "year": 1993,
+    "setInfo": "Topps Jurassic Park #4 (USA, June 1993, 88 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dilophosaurus-1993-topps-jurassic-park-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/1993/Topps-Jurassic-Park---Base/4/Dilophosaurus"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A character card with a painted portrait, among the first in the set. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "owen-grady-2018-fallen-kingdom-film-cards-8",
+    "franchise": "Jurassic Park",
+    "character": "Owen Grady",
+    "year": 2018,
+    "setInfo": "Jurassic World: Fallen Kingdom Film Cards #8 (2018)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "owen-grady-2018-fallen-kingdom-film-cards-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "COMC",
+      "url": "https://www.comc.com/Cards/Non-Sports/2018/Jurassic-Word-Fallen-Kingdom---Film-Cards/8/Claire-Dearing-Owen-Grady"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He shares the card with Claire Dearing. #30 shows him alone. The maker is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "open"
   },
   {
     "id": "walter-white-2013-cryptozoic-breaking-p1",
@@ -77792,6 +79076,44 @@
     "released": "2016-12-24"
   },
   {
+    "id": "himiko-toga-2018-tag-card-game-ha-p-062",
+    "franchise": "My Hero Academia",
+    "character": "Himiko Toga",
+    "year": 2018,
+    "setInfo": "Takara Tomy My Hero Academia Tag Card Game promo #HA-P-062 ‘Himiko Toga’ (Japan, c.2018)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "himiko-toga-2018-tag-card-game-ha-p-062.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A promo card. The year is an estimate.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "himiko-toga-2019-wafer-1-1-10"
+  },
+  {
+    "id": "himiko-toga-2019-wafer-1-1-10",
+    "franchise": "My Hero Academia",
+    "character": "Himiko Toga",
+    "year": 2019,
+    "setInfo": "Bandai My Hero Academia wafer series 1 #1-10 ‘Himiko Toga’ (Japan, c.2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "himiko-toga-2019-wafer-1-1-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Her lowest wafer number found. The year is an estimate.",
+    "noteKind": "open"
+  },
+  {
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "noCardReason": "",
@@ -77941,6 +79263,29 @@
     "noteKind": "info"
   },
   {
+    "id": "gon-freecss-2000-premium-pack-01",
+    "franchise": "Hunter x Hunter",
+    "character": "Gon Freecss",
+    "year": 2000,
+    "setInfo": "Bandai Hunter x Hunter Carddass Masters Premium Pack #01 (Japan, late January 2000, 20 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gon-freecss-2000-premium-pack-01.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=1&idc=80&ids=179"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The first card in the first pack set. It stands in for his vending-machine card.",
+    "noteKind": "info"
+  },
+  {
     "rawPriceUsd": "$380–$575",
     "priceBasis": "asking",
     "noCardReason": "",
@@ -77959,25 +79304,7 @@
       "rookies"
     ],
     "oddball": true,
-    "ordinaryInstead": "gon-freecss-2000-carddass-masters-001"
-  },
-  {
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "note": "His first standard card. Carddass Masters was sold in shop packs, so it counts as standard here, though some collectors class all Carddass as oddballs. Card 001 is the first of a nine-card picture, and Gon fills it.",
-    "noteKind": "info",
-    "id": "gon-freecss-2000-carddass-masters-001",
-    "franchise": "Hunter x Hunter",
-    "character": "Gon Freecss",
-    "year": 2000,
-    "setInfo": "Bandai Carddass Masters Hunter x Hunter Part 1 #001 (Japan, 2000)",
-    "image": "gon-freecss-2000-carddass-masters-001.jpg",
-    "categories": [
-      "ordinary-only"
-    ]
+    "ordinaryInstead": "gon-freecss-2000-premium-pack-01"
   },
   {
     "id": "killua-zoldyck-1999-carddass-hyper-battle-c10",
@@ -78172,23 +79499,27 @@
     "noteKind": "info"
   },
   {
-    "rawPriceUsd": "—",
-    "priceBasis": "none",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "note": "A laminated character card sold as merchandise, so an oddball. Bandai's first Yu Yu Hakusho Carddass and Amada's Hero Collection followed later in 1993.",
-    "noteKind": "info",
-    "id": "yusuke-urameshi-1993-movic-0193a",
+    "id": "yusuke-urameshi-1992-special-carddass-1",
     "franchise": "Yu Yu Hakusho",
     "character": "Yusuke Urameshi",
-    "year": 1993,
-    "released": "1993-01",
-    "setInfo": "Movic Yu Yu Hakusho laminated card 0193A ‘Yusuke Urameshi’ (Japan, January 1993)",
-    "image": "",
+    "year": 1992,
+    "setInfo": "Bandai Special Carddass, Jump Summer Museum #1 (Japan, July 1992, 19 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yusuke-urameshi-1992-special-carddass-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=5&idc=54&ids=118"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
     "categories": [
       "rookies"
     ],
+    "note": "Given away at a Weekly Jump show before the television series began.",
+    "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "yusuke-urameshi-1993-amada-hero-collection-1"
   },
@@ -78376,6 +79707,57 @@
     "categories": [
       "ordinary-only"
     ]
+  },
+  {
+    "id": "kaede-rukawa-1994-carddass-1-1",
+    "franchise": "Slam Dunk",
+    "character": "Kaede Rukawa",
+    "year": 1994,
+    "setInfo": "Bandai Slam Dunk Carddass Part 1 #1 ‘Team Shohoku’ (Japan, 1994, 42 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kaede-rukawa-1994-carddass-1-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=8&idc=243&ids=504"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "He is one of the team in a group picture.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "kaede-rukawa-1994-hero-collection-1-10",
+    "cameo": true,
+    "starringInstead": "kaede-rukawa-1994-hero-collection-1-10"
+  },
+  {
+    "id": "kaede-rukawa-1994-hero-collection-1-10",
+    "franchise": "Slam Dunk",
+    "character": "Kaede Rukawa",
+    "year": 1994,
+    "setInfo": "Amada Slam Dunk Hero Collection Part 1 #10 ‘Kaede Rukawa’ (Japan, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kaede-rukawa-1994-hero-collection-1-10.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=8&idc=23&ids=41"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "His own card, with his name printed below the picture.",
+    "noteKind": "info"
   },
   {
     "rawPriceUsd": "—",
@@ -78877,6 +80259,24 @@
     "noteKind": "info"
   },
   {
+    "id": "rx-78-2-gundam-1980-mini-card-4",
+    "franchise": "Mobile Suit Gundam",
+    "character": "RX-78-2 Gundam",
+    "year": 1980,
+    "setInfo": "Mobile Suit Gundam mini card #4 ‘Gundam against the Dopp’ (Japan, c.1980)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rx-78-2-gundam-1980-mini-card-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A pack-size card about 19 years older than the current stand-in. The year is an estimate.",
+    "noteKind": "open"
+  },
+  {
     "rawPriceUsd": "$15",
     "priceBasis": "asking",
     "noCardReason": "",
@@ -78894,26 +80294,25 @@
       "rookies"
     ],
     "oddball": true,
-    "ordinaryInstead": "rx-78-2-gundam-1999-gundam-war-u-1"
+    "ordinaryInstead": "rx-78-2-gundam-1980-mini-card-4"
   },
   {
-    "rawPriceUsd": "$40",
-    "priceBasis": "asking",
+    "id": "amuro-ray-1980-mini-card-20",
+    "franchise": "Mobile Suit Gundam",
+    "character": "Amuro Ray",
+    "year": 1980,
+    "setInfo": "Mobile Suit Gundam mini card #20 ‘The Komusai and Amuro’ (Japan, c.1980)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "amuro-ray-1980-mini-card-20.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
-    "note": "The first card of the Gundam in Bandai's Gundam War card game. The photo shows the not-for-sale printing of U-1.",
-    "noteKind": "info",
-    "id": "rx-78-2-gundam-1999-gundam-war-u-1",
-    "franchise": "Mobile Suit Gundam",
-    "character": "RX-78-2 Gundam",
-    "year": 1999,
-    "released": "1999-02",
-    "setInfo": "Bandai Gundam War first set U-1 ‘Gundam’ (Japan, February 1999)",
-    "image": "rx-78-2-gundam-1999-gundam-war-u-1.jpg",
     "categories": [
       "ordinary-only"
-    ]
+    ],
+    "note": "A pack-size card about 19 years older than the current stand-in. The year is an estimate.",
+    "noteKind": "open"
   },
   {
     "rawPriceUsd": "$15",
@@ -78933,26 +80332,62 @@
       "rookies"
     ],
     "oddball": true,
-    "ordinaryInstead": "amuro-ray-1999-gundam-war-ch-1"
+    "ordinaryInstead": "amuro-ray-1980-mini-card-20"
   },
   {
-    "rawPriceUsd": "$4.50",
-    "priceBasis": "asking",
+    "id": "char-aznable-1980-mini-card-28",
+    "franchise": "Mobile Suit Gundam",
+    "character": "Char Aznable",
+    "year": 1980,
+    "setInfo": "Mobile Suit Gundam mini card #28 ‘Char and the Dopp’ (Japan, c.1980)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "char-aznable-1980-mini-card-28.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
-    "note": "Character card 1 in the first set of Bandai's Gundam War.",
-    "noteKind": "info",
-    "id": "amuro-ray-1999-gundam-war-ch-1",
+    "categories": [
+      "rookies"
+    ],
+    "note": "His lowest number seen. The backs of other cards in the set have no maker’s name.",
+    "noteKind": "open"
+  },
+  {
+    "id": "heero-yuy-1995-banpre-card-10",
     "franchise": "Mobile Suit Gundam",
-    "character": "Amuro Ray",
-    "year": 1999,
-    "released": "1999-02",
-    "setInfo": "Bandai Gundam War first set CH-1 ‘Amuro Ray’, rare (Japan, February 1999)",
-    "image": "amuro-ray-1999-gundam-war-ch-1.jpg",
+    "character": "Heero Yuy",
+    "year": 1995,
+    "setInfo": "Banpresto Gundam Wing Banpre Card #10 ‘Heero Yuy’ (Japan, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "heero-yuy-1995-banpre-card-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "A prism card from a vending machine. No pack card of him has been confirmed yet.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "pegasus-seiya-1988-fujiya-gum",
+    "franchise": "Saint Seiya",
+    "character": "Pegasus Seiya",
+    "year": 1988,
+    "setInfo": "Fujiya Saint Seiya gum card ‘Seiya’, power 6267 (Japan, c.1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pegasus-seiya-1988-fujiya-gum.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
     "categories": [
       "ordinary-only"
-    ]
+    ],
+    "note": "A gum card from about 1988. A bigger photo is wanted.",
+    "noteKind": "open"
   },
   {
     "id": "pegasus-seiya-1988-carddass-part1",
@@ -78973,26 +80408,184 @@
     "noteKind": "open",
     "released": "1988-06",
     "oddball": true,
-    "ordinaryInstead": "pegasus-seiya-2000-amada-trading-collection-1"
+    "ordinaryInstead": "pegasus-seiya-1988-fujiya-gum"
   },
   {
-    "id": "pegasus-seiya-2000-amada-trading-collection-1",
+    "id": "dragon-shiryu-1988-carddass-2-3",
     "franchise": "Saint Seiya",
-    "character": "Pegasus Seiya",
-    "year": 2000,
-    "setInfo": "Amada Saint Seiya Trading Collection #1 ‘Pegasus Seiya’ (Japan, March 2000)",
+    "character": "Dragon Shiryu",
+    "year": 1988,
+    "setInfo": "Bandai Saint Seiya Carddass Part 2 #3 ‘Shiryu’ (Japan, 1988)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "pegasus-seiya-2000-amada-trading-collection-1.jpg",
+    "image": "dragon-shiryu-1988-carddass-2-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=37&idc=118&ids=271"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the second vending-machine set.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "dragon-shiryu-1988-fujiya-gum"
+  },
+  {
+    "id": "dragon-shiryu-1988-fujiya-gum",
+    "franchise": "Saint Seiya",
+    "character": "Dragon Shiryu",
+    "year": 1988,
+    "setInfo": "Fujiya Saint Seiya gum card ‘Shiryu’, power 5690 (Japan, c.1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dragon-shiryu-1988-fujiya-gum.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "His first standard card found: a 90-card set sold in packs of ten. Earlier pack-sold cards from Europe or Brazil may exist.",
-    "noteKind": "open",
-    "released": "2000-03"
+    "note": "A gum card from about 1988. Fujiya’s cards have no number.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cygnus-hyoga-1988-carddass-2-2",
+    "franchise": "Saint Seiya",
+    "character": "Cygnus Hyoga",
+    "year": 1988,
+    "setInfo": "Bandai Saint Seiya Carddass Part 2 #2 ‘Hyoga’ (Japan, 1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cygnus-hyoga-1988-carddass-2-2.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=37&idc=118&ids=271"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the second vending-machine set.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "cygnus-hyoga-2000-amada-trading-collection-03"
+  },
+  {
+    "id": "cygnus-hyoga-2000-amada-trading-collection-03",
+    "franchise": "Saint Seiya",
+    "character": "Cygnus Hyoga",
+    "year": 2000,
+    "setInfo": "Amada Saint Seiya Trading Collection #03 (Japan, March 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cygnus-hyoga-2000-amada-trading-collection-03.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=37&idc=126&ids=287"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A pack card. An older gum card may exist, but no photo has been found.",
+    "noteKind": "open"
+  },
+  {
+    "id": "andromeda-shun-1988-carddass-2-4",
+    "franchise": "Saint Seiya",
+    "character": "Andromeda Shun",
+    "year": 1988,
+    "setInfo": "Bandai Saint Seiya Carddass Part 2 #4 ‘Shun’ (Japan, 1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "andromeda-shun-1988-carddass-2-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=37&idc=118&ids=271"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the second vending-machine set.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "andromeda-shun-1988-fujiya-gum"
+  },
+  {
+    "id": "andromeda-shun-1988-fujiya-gum",
+    "franchise": "Saint Seiya",
+    "character": "Andromeda Shun",
+    "year": 1988,
+    "setInfo": "Fujiya Saint Seiya gum card ‘Shun’, power 5123 (Japan, c.1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "andromeda-shun-1988-fujiya-gum.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A gum card from about 1988. Fujiya’s cards have no number.",
+    "noteKind": "info"
+  },
+  {
+    "id": "phoenix-ikki-1988-carddass-2-9",
+    "franchise": "Saint Seiya",
+    "character": "Phoenix Ikki",
+    "year": 1988,
+    "setInfo": "Bandai Saint Seiya Carddass Part 2 #9 ‘Ikki’ (Japan, 1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "phoenix-ikki-1988-carddass-2-9.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Anime Collection",
+      "url": "http://www.animecollection.fr/cartes.php?idl=37&idc=118&ids=271"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "His own card in the second vending-machine set.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "phoenix-ikki-1988-fujiya-gum"
+  },
+  {
+    "id": "phoenix-ikki-1988-fujiya-gum",
+    "franchise": "Saint Seiya",
+    "character": "Phoenix Ikki",
+    "year": 1988,
+    "setInfo": "Fujiya Saint Seiya gum card ‘Ikki’, power 8372 (Japan, c.1988)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "phoenix-ikki-1988-fujiya-gum.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "A gum card from about 1988. Fujiya’s cards have no number.",
+    "noteKind": "info"
   },
   {
     "id": "merida-2012-panini-brave-sticker-2",
@@ -90419,6 +92012,78 @@
   "noteKind": "open"
 },
 {
+  "id": "dorami-1979-amada-collection-2",
+  "franchise": "Doraemon",
+  "character": "Dorami",
+  "year": 1979,
+  "setInfo": "Amada Doraemon Collection Card #2 ‘Dorami’ (Japan, c.1979, 120 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "dorami-1979-amada-collection-2.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The second card, straight after her brother Doraemon.",
+  "noteKind": "info"
+},
+{
+  "id": "shizuka-minamoto-1979-amada-collection-4",
+  "franchise": "Doraemon",
+  "character": "Shizuka Minamoto",
+  "year": 1979,
+  "setInfo": "Amada Doraemon Collection Card #4 ‘Shizuka’ (Japan, c.1979, 120 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "shizuka-minamoto-1979-amada-collection-4.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She follows Doraemon, Dorami and Nobita.",
+  "noteKind": "info"
+},
+{
+  "id": "gian-1979-amada-collection-5",
+  "franchise": "Doraemon",
+  "character": "Gian",
+  "year": 1979,
+  "setInfo": "Amada Doraemon Collection Card #5 ‘Gian’ (Japan, c.1979, 120 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "gian-1979-amada-collection-5.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His own card, though a small Nobita stands beside him.",
+  "noteKind": "info"
+},
+{
+  "id": "suneo-honekawa-1979-amada-collection-6",
+  "franchise": "Doraemon",
+  "character": "Suneo Honekawa",
+  "year": 1979,
+  "setInfo": "Amada Doraemon Collection Card #6 ‘Suneo’ (Japan, c.1979, 120 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "suneo-honekawa-1979-amada-collection-6.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The sixth card in the set.",
+  "noteKind": "info"
+},
+{
   "id": "hatsune-miku-2009-sega-phone-card-1039",
   "franchise": "Vocaloid",
   "character": "Hatsune Miku",
@@ -98012,5 +99677,3430 @@
   ],
   "note": "The first card with him grown up and as the main figure.",
   "noteKind": "info"
+},
+{
+  "id": "eren-yeager-2013-siegkrone-at-023",
+  "franchise": "Attack on Titan",
+  "character": "Eren Yeager",
+  "year": 2013,
+  "setInfo": "GREE Entertainment Products SiegKrone Attack on Titan #AT-023 ‘Eren, Arrow of the Counterattack’ (Japan, 14 November 2013 booster)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "eren-yeager-2013-siegkrone-at-023.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His lowest number seen in the booster. A starter deck came out earlier and may show him.",
+  "noteKind": "open",
+  "released": "2013-11-14"
+},
+{
+  "id": "mikasa-ackerman-2013-siegkrone-at-029",
+  "franchise": "Attack on Titan",
+  "character": "Mikasa Ackerman",
+  "year": 2013,
+  "setInfo": "GREE Entertainment Products SiegKrone Attack on Titan #AT-029 ‘Armin, Childhood’ (Japan, 14 November 2013 booster)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mikasa-ackerman-2013-siegkrone-at-029.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She stands on the left with Armin and Eren, all as children. The card is Armin’s.",
+  "noteKind": "open",
+  "released": "2013-11-14",
+  "cameo": true,
+  "starringInstead": "mikasa-ackerman-2013-siegkrone-at-042"
+},
+{
+  "id": "mikasa-ackerman-2013-siegkrone-at-042",
+  "franchise": "Attack on Titan",
+  "character": "Mikasa Ackerman",
+  "year": 2013,
+  "setInfo": "GREE Entertainment Products SiegKrone Attack on Titan #AT-042 ‘Mikasa, Quiet Anger’ (Japan, 14 November 2013 booster)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mikasa-ackerman-2013-siegkrone-at-042.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "Her lowest number seen where she is the subject.",
+  "noteKind": "open",
+  "released": "2013-11-14"
+},
+{
+  "id": "armin-arlert-2013-siegkrone-at-029",
+  "franchise": "Attack on Titan",
+  "character": "Armin Arlert",
+  "year": 2013,
+  "setInfo": "GREE Entertainment Products SiegKrone Attack on Titan #AT-029 ‘Armin, Childhood’ (Japan, 14 November 2013 booster)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "armin-arlert-2013-siegkrone-at-029.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is the subject, shown as a child between Mikasa and Eren. A starter deck came out earlier and may show him.",
+  "noteKind": "open",
+  "released": "2013-11-14"
+},
+{
+  "id": "levi-ackerman-2013-siegkrone-at-069",
+  "franchise": "Attack on Titan",
+  "character": "Levi Ackerman",
+  "year": 2013,
+  "setInfo": "GREE Entertainment Products SiegKrone Attack on Titan #AT-069 ‘Levi, Pulling Closer’ (Japan, 14 November 2013 booster)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "levi-ackerman-2013-siegkrone-at-069.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His lowest number seen. He shares the picture with Eren, and the card is his.",
+  "noteKind": "open",
+  "released": "2013-11-14"
+},
+{
+  "id": "annie-leonhart-2013-siegkrone-at-022",
+  "franchise": "Attack on Titan",
+  "character": "Annie Leonhart",
+  "year": 2013,
+  "setInfo": "GREE Entertainment Products SiegKrone Attack on Titan #AT-022 ‘Annie, Lonely Eyes’ (Japan, 14 November 2013 booster)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "annie-leonhart-2013-siegkrone-at-022.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her lowest number seen. A starter deck came out earlier and may show her.",
+  "noteKind": "open",
+  "released": "2013-11-14"
+},
+{
+  "id": "erwin-smith-2013-siegkrone-at-081",
+  "franchise": "Attack on Titan",
+  "character": "Erwin Smith",
+  "year": 2013,
+  "setInfo": "GREE Entertainment Products SiegKrone Attack on Titan #AT-081 ‘Erwin, Commander of the Survey Corps’ (Japan, 14 November 2013 booster)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "erwin-smith-2013-siegkrone-at-081.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His lowest number seen. He looks out beside Eren, and the card is his.",
+  "noteKind": "open",
+  "released": "2013-11-14"
+},
+{
+  "id": "edward-elric-2004-carddass-masters-1-01",
+  "franchise": "Fullmetal Alchemist",
+  "character": "Edward Elric",
+  "year": 2004,
+  "setInfo": "Bandai Fullmetal Alchemist Carddass Masters Part 1 #01 (Japan, March 2004, 81 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "edward-elric-2004-carddass-masters-1-01.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=15&idc=27&ids=52"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in the first set. He is in front, with Alphonse behind him.",
+  "noteKind": "info"
+},
+{
+  "id": "alphonse-elric-2004-carddass-masters-1-01",
+  "franchise": "Fullmetal Alchemist",
+  "character": "Alphonse Elric",
+  "year": 2004,
+  "setInfo": "Bandai Fullmetal Alchemist Carddass Masters Part 1 #01 (Japan, March 2004, 81 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "alphonse-elric-2004-carddass-masters-1-01.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=15&idc=27&ids=52"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He stands behind Edward, who is the subject.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "alphonse-elric-2004-carddass-masters-1-02"
+},
+{
+  "id": "alphonse-elric-2004-carddass-masters-1-02",
+  "franchise": "Fullmetal Alchemist",
+  "character": "Alphonse Elric",
+  "year": 2004,
+  "setInfo": "Bandai Fullmetal Alchemist Carddass Masters Part 1 #02 (Japan, March 2004, 81 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "alphonse-elric-2004-carddass-masters-1-02.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=15&idc=27&ids=52"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "He is shown as a child, before he lost his body. He shares the card equally with Edward.",
+  "noteKind": "info"
+},
+{
+  "id": "roy-mustang-2004-carddass-masters-1-05",
+  "franchise": "Fullmetal Alchemist",
+  "character": "Roy Mustang",
+  "year": 2004,
+  "setInfo": "Bandai Fullmetal Alchemist Carddass Masters Part 1 #05 (Japan, March 2004, 81 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "roy-mustang-2004-carddass-masters-1-05.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=15&idc=27&ids=52"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "One of six people in a group picture. The card is mostly about Edward.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "roy-mustang-2004-carddass-masters-1-09"
+},
+{
+  "id": "roy-mustang-2004-carddass-masters-1-09",
+  "franchise": "Fullmetal Alchemist",
+  "character": "Roy Mustang",
+  "year": 2004,
+  "setInfo": "Bandai Fullmetal Alchemist Carddass Masters Part 1 #09 (Japan, March 2004, 81 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "roy-mustang-2004-carddass-masters-1-09.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=15&idc=27&ids=52"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "His lowest number where he is a main subject. The Elric brothers are behind him.",
+  "noteKind": "info"
+},
+{
+  "id": "riza-hawkeye-2004-carddass-masters-1-05",
+  "franchise": "Fullmetal Alchemist",
+  "character": "Riza Hawkeye",
+  "year": 2004,
+  "setInfo": "Bandai Fullmetal Alchemist Carddass Masters Part 1 #05 (Japan, March 2004, 81 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "riza-hawkeye-2004-carddass-masters-1-05.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=15&idc=27&ids=52"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "One of six people in a group picture. The card is mostly about Edward.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "riza-hawkeye-2004-carddass-masters-1-33"
+},
+{
+  "id": "riza-hawkeye-2004-carddass-masters-1-33",
+  "franchise": "Fullmetal Alchemist",
+  "character": "Riza Hawkeye",
+  "year": 2004,
+  "setInfo": "Bandai Fullmetal Alchemist Carddass Masters Part 1 #33 ‘Riza Hawkeye’ (Japan, March 2004, 81 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "riza-hawkeye-2004-carddass-masters-1-33.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=15&idc=27&ids=52"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "Her own character card, with her name in large letters.",
+  "noteKind": "info"
+},
+{
+  "id": "light-yagami-2003-jump-festa-17",
+  "franchise": "Death Note",
+  "character": "Light Yagami",
+  "year": 2003,
+  "setInfo": "Shueisha Weekly Jump illust collection, Jump Festa 2004 #17 ‘Death Note’ (Japan, December 2003)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "light-yagami-2003-jump-festa-17.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "Death Note Wiki",
+    "url": "https://deathnote.fandom.com/wiki/Other_cards"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Given away at Jump Festa in December 2003, weeks after the manga began. The back shows him again.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "light-yagami-2006-konami-1-01"
+},
+{
+  "id": "light-yagami-2006-konami-1-01",
+  "franchise": "Death Note",
+  "character": "Light Yagami",
+  "year": 2006,
+  "setInfo": "Konami Death Note Trading Card Vol. 1 #01 (Japan, 17 June 2006, 45 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "light-yagami-2006-konami-1-01.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=42&idc=154&ids=326"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first card in the first pack set, shared with Ryuk. The photo shows the 2007 reprint.",
+  "noteKind": "info",
+  "released": "2006-06-17"
+},
+{
+  "id": "ryuk-2003-jump-festa-17",
+  "franchise": "Death Note",
+  "character": "Ryuk",
+  "year": 2003,
+  "setInfo": "Shueisha Weekly Jump illust collection, Jump Festa 2004 #17 ‘Death Note’ (Japan, December 2003)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ryuk-2003-jump-festa-17.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "Death Note Wiki",
+    "url": "https://deathnote.fandom.com/wiki/Other_cards"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The upside-down face with sharp teeth is taken to be Ryuk. The card does not name him.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "ryuk-2006-konami-1-01"
+},
+{
+  "id": "ryuk-2006-konami-1-01",
+  "franchise": "Death Note",
+  "character": "Ryuk",
+  "year": 2006,
+  "setInfo": "Konami Death Note Trading Card Vol. 1 #01 (Japan, 17 June 2006, 45 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ryuk-2006-konami-1-01.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=42&idc=154&ids=326"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first card in the first pack set, shared equally with Light. The photo shows the 2007 reprint.",
+  "noteKind": "info",
+  "released": "2006-06-17"
+},
+{
+  "id": "l-2004-jump-festa-13",
+  "franchise": "Death Note",
+  "character": "L",
+  "year": 2004,
+  "setInfo": "Shueisha Weekly Jump illust collection, Jump Festa 2005 #13 ‘Death Note’ (Japan, December 2004)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "l-2004-jump-festa-13.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "Death Note Wiki",
+    "url": "https://deathnote.fandom.com/wiki/Other_cards"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Given away at Jump Festa in December 2004. He and Light share the picture equally.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "l-2006-konami-1-04"
+},
+{
+  "id": "l-2006-konami-1-04",
+  "franchise": "Death Note",
+  "character": "L",
+  "year": 2006,
+  "setInfo": "Konami Death Note Trading Card Vol. 1 #04 (Japan, 17 June 2006, 45 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "l-2006-konami-1-04.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=42&idc=154&ids=326"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His lowest number as the main subject. The photo shows the 2007 reprint.",
+  "noteKind": "info",
+  "released": "2006-06-17"
+},
+{
+  "id": "misa-amane-2006-konami-1-02",
+  "franchise": "Death Note",
+  "character": "Misa Amane",
+  "year": 2006,
+  "setInfo": "Konami Death Note Trading Card Vol. 1 #02 (Japan, 17 June 2006, 45 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "misa-amane-2006-konami-1-02.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=42&idc=154&ids=326"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is one of a group with Light and L. The photo shows the 2007 reprint.",
+  "noteKind": "info",
+  "released": "2006-06-17",
+  "cameo": true,
+  "starringInstead": "misa-amane-2006-konami-1-09"
+},
+{
+  "id": "misa-amane-2006-konami-1-09",
+  "franchise": "Death Note",
+  "character": "Misa Amane",
+  "year": 2006,
+  "setInfo": "Konami Death Note Trading Card Vol. 1 #09 (Japan, 17 June 2006, 45 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "misa-amane-2006-konami-1-09.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=42&idc=154&ids=326"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "Her lowest number as the subject. The photo shows the 2007 reprint.",
+  "noteKind": "info",
+  "released": "2006-06-17"
+},
+{
+  "id": "spike-spiegel-1998-carddass-masters-sp1",
+  "franchise": "Cowboy Bebop",
+  "character": "Spike Spiegel",
+  "year": 1998,
+  "setInfo": "Bandai Cowboy Bebop Carddass Masters #SP1 ‘Spike Spiegel’ (Japan, 1998)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The number is likely, not confirmed. Faye’s card in the same style is SP2.",
+  "noteKind": "open"
+},
+{
+  "id": "faye-valentine-1998-carddass-masters-sp2",
+  "franchise": "Cowboy Bebop",
+  "character": "Faye Valentine",
+  "year": 1998,
+  "setInfo": "Bandai Cowboy Bebop Carddass Masters #SP2 ‘Faye Valentine’ (Japan, 1998)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "faye-valentine-1998-carddass-masters-sp2.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A special card with a gold foil side. The number is read from the back.",
+  "noteKind": "info"
+},
+{
+  "id": "edward-wong-1999-carddass-masters-72",
+  "franchise": "Cowboy Bebop",
+  "character": "Edward Wong",
+  "year": 1999,
+  "setInfo": "Bandai Cowboy Bebop Carddass Masters #72 ‘Session #9 Jamming with Edward’ (Japan, 1999)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "edward-wong-1999-carddass-masters-72.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Ed’s lowest number seen. An earlier group card may exist.",
+  "noteKind": "open"
+},
+{
+  "id": "inuyasha-2001-carddass-masters-ex2",
+  "franchise": "Inuyasha",
+  "character": "Inuyasha",
+  "year": 2001,
+  "setInfo": "Bandai Inuyasha Carddass Masters #EX2 ‘Inuyasha and Kagome’ (Japan, 2001)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "inuyasha-2001-carddass-masters-ex2.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He shares the card with Kagome. Lower numbered cards may also show him.",
+  "noteKind": "open"
+},
+{
+  "id": "kagome-higurashi-2001-carddass-masters-ex2",
+  "franchise": "Inuyasha",
+  "character": "Kagome Higurashi",
+  "year": 2001,
+  "setInfo": "Bandai Inuyasha Carddass Masters #EX2 ‘Inuyasha and Kagome’ (Japan, 2001)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kagome-higurashi-2001-carddass-masters-ex2.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She shares the card with Inuyasha. Lower numbered cards may also show her.",
+  "noteKind": "open"
+},
+{
+  "id": "sesshomaru-2001-carddass-masters-52",
+  "franchise": "Inuyasha",
+  "character": "Sesshomaru",
+  "year": 2001,
+  "setInfo": "Bandai Inuyasha Carddass Masters #52 ‘Episode 7’ (Japan, 2001)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sesshomaru-2001-carddass-masters-52.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He stands with Kagome in a scene from the seventh episode. Lower numbers may show him.",
+  "noteKind": "open"
+},
+{
+  "id": "ranma-saotome-1988-movic-0888-b",
+  "franchise": "Ranma ½",
+  "character": "Ranma Saotome",
+  "year": 1988,
+  "setInfo": "Movic Ranma ½ laminated card #0888-B (Japan, August 1988)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ranma-saotome-1988-movic-0888-b.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=56&idc=254&ids=527"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Ranma is shown as a girl. Card 0888-A has not been seen.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "ranma-saotome-1996-epoch-104"
+},
+{
+  "id": "ranma-saotome-1996-epoch-104",
+  "franchise": "Ranma ½",
+  "character": "Ranma Saotome",
+  "year": 1996,
+  "setInfo": "Epoch Rumiko Takahashi Collection Card #104 (Japan, 1996)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ranma-saotome-1996-epoch-104.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "A small picture of Ranma from behind, with Akane and Genma as a panda. The back shows Ranma too.",
+  "noteKind": "open",
+  "cameo": true
+},
+{
+  "id": "akane-tendo-1988-movic-1288-d",
+  "franchise": "Ranma ½",
+  "character": "Akane Tendo",
+  "year": 1988,
+  "setInfo": "Movic Ranma ½ laminated card #1288-D (Japan, December 1988)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "akane-tendo-1988-movic-1288-d.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=56&idc=254&ids=527"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She still has her long hair. A small Ranma sits on her shoulder.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "akane-tendo-1996-epoch-108"
+},
+{
+  "id": "akane-tendo-1996-epoch-108",
+  "franchise": "Ranma ½",
+  "character": "Akane Tendo",
+  "year": 1996,
+  "setInfo": "Epoch Rumiko Takahashi Collection Card #108 ‘Akane Tendo’ (Japan, 1996)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "akane-tendo-1996-epoch-108.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Her own card, with her name along the bottom. The seller’s stand covers a little of the edge.",
+  "noteKind": "info"
+},
+{
+  "id": "shampoo-1990-carddass-1-18",
+  "franchise": "Ranma ½",
+  "character": "Shampoo",
+  "year": 1990,
+  "setInfo": "Banpresto Ranma ½ Carddass Part 1 #18 ‘Shampoo’ (Japan, 1990, 42 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "shampoo-1990-carddass-1-18.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=56&idc=209&ids=549"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A vending-machine card.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "lum-1982-amada-100",
+  "franchise": "Urusei Yatsura",
+  "character": "Lum",
+  "year": 1982,
+  "setInfo": "Amada Urusei Yatsura laminated card #100 ‘Ataru and Lum’ (Japan, 1982)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lum-1982-amada-100.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The lowest number seen in the series. Lum shares the card with Ataru.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "lum-1996-epoch-008"
+},
+{
+  "id": "lum-1996-epoch-008",
+  "franchise": "Urusei Yatsura",
+  "character": "Lum",
+  "year": 1996,
+  "setInfo": "Epoch Rumiko Takahashi Collection Card #008 ‘Ataru Moroboshi’ (Japan, 1996)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lum-1996-epoch-008.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "She is half the picture, pressed against Ataru. The card is named after him.",
+  "noteKind": "info"
+},
+{
+  "id": "lupin-iii-1979-mini-card-9",
+  "franchise": "Lupin III",
+  "character": "Lupin III",
+  "year": 1979,
+  "setInfo": "Lupin III mini card #9 (Japan, c.1979)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lupin-iii-1979-mini-card-9.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His lowest number seen. The set also gives cards to each of his gang.",
+  "noteKind": "open"
+},
+{
+  "id": "daisuke-jigen-1979-mini-card-3",
+  "franchise": "Lupin III",
+  "character": "Daisuke Jigen",
+  "year": 1979,
+  "setInfo": "Lupin III mini card #3 ‘Daisuke Jigen’ (Japan, c.1979)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "daisuke-jigen-1979-mini-card-3.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Named on the back, which calls him Lupin’s number one partner.",
+  "noteKind": "info"
+},
+{
+  "id": "goemon-ishikawa-1979-mini-card-11",
+  "franchise": "Lupin III",
+  "character": "Goemon Ishikawa",
+  "year": 1979,
+  "setInfo": "Lupin III mini card #11 (Japan, c.1979)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "goemon-ishikawa-1979-mini-card-11.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His lowest number seen.",
+  "noteKind": "open"
+},
+{
+  "id": "fujiko-mine-1979-mini-card-16",
+  "franchise": "Lupin III",
+  "character": "Fujiko Mine",
+  "year": 1979,
+  "setInfo": "Lupin III mini card #16 (Japan, c.1979)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "fujiko-mine-1979-mini-card-16.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her lowest number seen. She shares the card with Lupin.",
+  "noteKind": "open"
+},
+{
+  "id": "koichi-zenigata-1979-mini-card-21",
+  "franchise": "Lupin III",
+  "character": "Koichi Zenigata",
+  "year": 1979,
+  "setInfo": "Lupin III mini card #21 (Japan, c.1979)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "koichi-zenigata-1979-mini-card-21.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His lowest number seen.",
+  "noteKind": "open"
+},
+{
+  "id": "kenshiro-1986-seika-512",
+  "franchise": "Fist of the North Star",
+  "character": "Kenshiro",
+  "year": 1986,
+  "setInfo": "Seika Note Fist of the North Star laminated card #512 ‘Kenshiro vs. Ra-Oh’ (Japan, c.1986)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kenshiro-1986-seika-512.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A laminated card, shared with Raoh. The year is an estimate.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "kenshiro-2001-card-battle-1-01"
+},
+{
+  "id": "kenshiro-2001-card-battle-1-01",
+  "franchise": "Fist of the North Star",
+  "character": "Kenshiro",
+  "year": 2001,
+  "setInfo": "Fist of the North Star Card Battle Part 1 #01 (Japan, c.2001)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kenshiro-2001-card-battle-1-01.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=58&idc=199&ids=434"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first card in the set. A pack card from the 1980s may still turn up.",
+  "noteKind": "open"
+},
+{
+  "id": "raoh-1986-seika-512",
+  "franchise": "Fist of the North Star",
+  "character": "Raoh",
+  "year": 1986,
+  "setInfo": "Seika Note Fist of the North Star laminated card #512 ‘Kenshiro vs. Ra-Oh’ (Japan, c.1986)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "raoh-1986-seika-512.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A laminated card, shared with Kenshiro. The year is an estimate.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "raoh-2001-card-battle-1-39"
+},
+{
+  "id": "raoh-2001-card-battle-1-39",
+  "franchise": "Fist of the North Star",
+  "character": "Raoh",
+  "year": 2001,
+  "setInfo": "Fist of the North Star Card Battle Part 1 #39 ‘Raoh’ (Japan, c.2001)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "raoh-2001-card-battle-1-39.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=58&idc=199&ids=434"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "A character card from the first set. An older pack card may still turn up.",
+  "noteKind": "open"
+},
+{
+  "id": "ryo-saeba-1989-movic-1289-c",
+  "franchise": "City Hunter",
+  "character": "Ryo Saeba",
+  "year": 1989,
+  "setInfo": "Movic City Hunter laminated card #1289-C (Japan, December 1989)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ryo-saeba-1989-movic-1289-c.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A laminated card.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "conan-edogawa-1996-amada-pp-1-1",
+  "franchise": "Detective Conan",
+  "character": "Conan Edogawa",
+  "year": 1996,
+  "setInfo": "Amada Detective Conan PP Card Part 1 #1 (Japan, c.1996, 26 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "conan-edogawa-1996-amada-pp-1-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=63&idc=275&ids=575"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in Amada’s first set.",
+  "noteKind": "info"
+},
+{
+  "id": "ran-mori-1996-amada-pp-1-4",
+  "franchise": "Detective Conan",
+  "character": "Ran Mori",
+  "year": 1996,
+  "setInfo": "Amada Detective Conan PP Card Part 1 #4 (Japan, c.1996, 26 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ran-mori-1996-amada-pp-1-4.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=63&idc=275&ids=575"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is large at the front, with Shinichi and Conan behind her.",
+  "noteKind": "info"
+},
+{
+  "id": "shinnosuke-nohara-1992-prism-vending-3",
+  "franchise": "Crayon Shin-chan",
+  "character": "Shinnosuke Nohara",
+  "year": 1992,
+  "setInfo": "Crayon Shin-chan prism card #3 (Japan, c.1992)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "shinnosuke-nohara-1992-prism-vending-3.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A prism card with a big number 3. The year is an estimate.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "shinnosuke-nohara-1993-amada-pp-6"
+},
+{
+  "id": "shinnosuke-nohara-1993-amada-pp-6",
+  "franchise": "Crayon Shin-chan",
+  "character": "Shinnosuke Nohara",
+  "year": 1993,
+  "setInfo": "Amada Crayon Shin-chan PP Card #6 ‘Heart-throb Shin-chan’ (Japan, c.1993)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His lowest number seen. The shiny front can be peeled, but it is sold as a card.",
+  "noteKind": "open"
+},
+{
+  "id": "sakura-kinomoto-1998-movic-0498-a",
+  "franchise": "Cardcaptor Sakura",
+  "character": "Sakura Kinomoto",
+  "year": 1998,
+  "setInfo": "Movic Cardcaptor Sakura laminated card #0498-A (Japan, April 1998)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sakura-kinomoto-1998-movic-0498-a.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=33&idc=194&ids=422"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Sold in the month the television series began. Kero flies beside her.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "sakura-kinomoto-1998-trading-collection-1-01"
+},
+{
+  "id": "sakura-kinomoto-1998-trading-collection-1-01",
+  "franchise": "Cardcaptor Sakura",
+  "character": "Sakura Kinomoto",
+  "year": 1998,
+  "setInfo": "Cardcaptor Sakura Trading Collection Part 1 #01 (Japan, c.1998, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sakura-kinomoto-1998-trading-collection-1-01.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=33&idc=110&ids=511"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first card in the set.",
+  "noteKind": "info"
+},
+{
+  "id": "kero-1998-movic-0498-a",
+  "franchise": "Cardcaptor Sakura",
+  "character": "Kero",
+  "year": 1998,
+  "setInfo": "Movic Cardcaptor Sakura laminated card #0498-A (Japan, April 1998)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kero-1998-movic-0498-a.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=33&idc=194&ids=422"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is small, beside Sakura.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "kero-1998-trading-collection-1-09",
+  "cameo": true,
+  "starringInstead": "kero-1998-trading-collection-1-09"
+},
+{
+  "id": "kero-1998-trading-collection-1-09",
+  "franchise": "Cardcaptor Sakura",
+  "character": "Kero",
+  "year": 1998,
+  "setInfo": "Cardcaptor Sakura Trading Collection Part 1 #09 (Japan, c.1998, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kero-1998-trading-collection-1-09.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=33&idc=110&ids=511"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only",
+    "starring-only"
+  ],
+  "note": "His own card in the set.",
+  "noteKind": "info"
+},
+{
+  "id": "syaoran-li-1998-movic-0698-c",
+  "franchise": "Cardcaptor Sakura",
+  "character": "Syaoran Li",
+  "year": 1998,
+  "setInfo": "Movic Cardcaptor Sakura laminated card #0698-C (Japan, June 1998)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "syaoran-li-1998-movic-0698-c.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=33&idc=194&ids=422"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His own laminated card.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "syaoran-li-1998-trading-collection-1-08"
+},
+{
+  "id": "syaoran-li-1998-trading-collection-1-08",
+  "franchise": "Cardcaptor Sakura",
+  "character": "Syaoran Li",
+  "year": 1998,
+  "setInfo": "Cardcaptor Sakura Trading Collection Part 1 #08 (Japan, c.1998, 48 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "syaoran-li-1998-trading-collection-1-08.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=33&idc=110&ids=511"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His lowest number in the set.",
+  "noteKind": "info"
+},
+{
+  "id": "natsu-dragneel-2010-weiss-schwarz-ft-s09-t09",
+  "franchise": "Fairy Tail",
+  "character": "Natsu Dragneel",
+  "year": 2010,
+  "setInfo": "Bushiroad Weiss Schwarz Fairy Tail #FT/S09-T09 ‘Natsu Dragneel’ (Japan, c.2010)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "natsu-dragneel-2010-weiss-schwarz-ft-s09-t09.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz",
+    "url": "https://ws-tcg.com/cardlist/?cardno=FT/S09-T09"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A trial deck card. His lowest number in it.",
+  "noteKind": "info"
+},
+{
+  "id": "lucy-heartfilia-2010-weiss-schwarz-ft-s09-t02",
+  "franchise": "Fairy Tail",
+  "character": "Lucy Heartfilia",
+  "year": 2010,
+  "setInfo": "Bushiroad Weiss Schwarz Fairy Tail #FT/S09-T02 ‘Lucy Heartfilia’ (Japan, c.2010)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "lucy-heartfilia-2010-weiss-schwarz-ft-s09-t02.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz",
+    "url": "https://ws-tcg.com/cardlist/?cardno=FT/S09-T02"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A trial deck card. Her lowest number in it.",
+  "noteKind": "info"
+},
+{
+  "id": "happy-2010-weiss-schwarz-ft-s09-t05",
+  "franchise": "Fairy Tail",
+  "character": "Happy (Fairy Tail)",
+  "year": 2010,
+  "setInfo": "Bushiroad Weiss Schwarz Fairy Tail #FT/S09-T05 ‘Lucy and Happy’ (Japan, c.2010)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "happy-2010-weiss-schwarz-ft-s09-t05.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz",
+    "url": "https://ws-tcg.com/cardlist/?cardno=FT/S09-T05"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He shares the card with Lucy, and both are named on it.",
+  "noteKind": "info"
+},
+{
+  "id": "gray-fullbuster-2010-weiss-schwarz-ft-s09-077",
+  "franchise": "Fairy Tail",
+  "character": "Gray Fullbuster",
+  "year": 2010,
+  "setInfo": "Bushiroad Weiss Schwarz Fairy Tail #FT/S09-077 ‘Gray Fullbuster’ (Japan, c.2010)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "gray-fullbuster-2010-weiss-schwarz-ft-s09-077.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz",
+    "url": "https://ws-tcg.com/cardlist/?cardno=FT/S09-077"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His lowest number seen in the booster. He is also on trial deck card 105.",
+  "noteKind": "info"
+},
+{
+  "id": "erza-scarlet-2010-weiss-schwarz-ft-s09-001",
+  "franchise": "Fairy Tail",
+  "character": "Erza Scarlet",
+  "year": 2010,
+  "setInfo": "Bushiroad Weiss Schwarz Fairy Tail #FT/S09-001 ‘Erza, Magic Swordswoman’ (Japan, c.2010)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "erza-scarlet-2010-weiss-schwarz-ft-s09-001.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz",
+    "url": "https://ws-tcg.com/cardlist/?cardno=FT/S09-001"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in the booster.",
+  "noteKind": "info"
+},
+{
+  "id": "asta-2017-grimoire-battle-1-002",
+  "franchise": "Black Clover",
+  "character": "Asta",
+  "year": 2017,
+  "setInfo": "Bandai Black Clover Grimoire Battle #1-002 ‘Asta’ (Japan, 2 November 2017)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "An arcade card, so a wafer card stands in.",
+  "noteKind": "info",
+  "released": "2017-11-02",
+  "oddball": true,
+  "ordinaryInstead": "asta-2018-wafer-1"
+},
+{
+  "id": "asta-2018-wafer-1",
+  "franchise": "Black Clover",
+  "character": "Asta",
+  "year": 2018,
+  "setInfo": "Bandai Black Clover wafer #1 ‘Asta’ (Japan, 23 January 2018, 12 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "asta-2018-wafer-1.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "Bandai Candy",
+    "url": "https://www.bandai.co.jp/candy/products/2018/4549660190929000.html"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first card in the wafer set.",
+  "noteKind": "info",
+  "released": "2018-01-23"
+},
+{
+  "id": "yuno-2017-grimoire-battle-1-008",
+  "franchise": "Black Clover",
+  "character": "Yuno",
+  "year": 2017,
+  "setInfo": "Bandai Black Clover Grimoire Battle #1-008 ‘Yuno’ (Japan, 2 November 2017)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "An arcade card, so a wafer card stands in.",
+  "noteKind": "info",
+  "released": "2017-11-02",
+  "oddball": true,
+  "ordinaryInstead": "yuno-2018-wafer-2"
+},
+{
+  "id": "yuno-2018-wafer-2",
+  "franchise": "Black Clover",
+  "character": "Yuno",
+  "year": 2018,
+  "setInfo": "Bandai Black Clover wafer #2 ‘Yuno’ (Japan, 23 January 2018, 12 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "yuno-2018-wafer-2.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "Bandai Candy",
+    "url": "https://www.bandai.co.jp/candy/products/2018/4549660190929000.html"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The second card in the wafer set.",
+  "noteKind": "info",
+  "released": "2018-01-23"
+},
+{
+  "id": "saitama-2015-hacha-mecha-1-oh-01-001",
+  "franchise": "One-Punch Man",
+  "character": "Saitama",
+  "year": 2015,
+  "setInfo": "Takara Tomy One-Punch Man Hacha Mecha Card Game #OH-01-001 ‘Saitama’ (Japan, c.2015)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "saitama-2015-hacha-mecha-1-oh-01-001.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=57&idc=197&ids=428"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in the first set. The scan shows the version with a printed signature.",
+  "noteKind": "info"
+},
+{
+  "id": "genos-2015-hacha-mecha-1-oh-01-002",
+  "franchise": "One-Punch Man",
+  "character": "Genos",
+  "year": 2015,
+  "setInfo": "Takara Tomy One-Punch Man Hacha Mecha Card Game #OH-01-002 ‘Genos’ (Japan, c.2015)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "genos-2015-hacha-mecha-1-oh-01-002.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=57&idc=197&ids=428"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The second card in the first set.",
+  "noteKind": "info"
+},
+{
+  "id": "frieren-2024-ensky-gum-01",
+  "franchise": "Frieren",
+  "character": "Frieren",
+  "year": 2024,
+  "setInfo": "Ensky Frieren Clear Card Collection Gum #01 ‘Frieren’ (Japan, February 2024, 32 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is first in the official line-up.",
+  "noteKind": "info"
+},
+{
+  "id": "fern-2024-ensky-gum-02",
+  "franchise": "Frieren",
+  "character": "Fern",
+  "year": 2024,
+  "setInfo": "Ensky Frieren Clear Card Collection Gum #02 ‘Fern’ (Japan, February 2024, 32 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is second in the official line-up.",
+  "noteKind": "info"
+},
+{
+  "id": "stark-2024-ensky-gum-03",
+  "franchise": "Frieren",
+  "character": "Stark",
+  "year": 2024,
+  "setInfo": "Ensky Frieren Clear Card Collection Gum #03 ‘Stark’ (Japan, February 2024, 32 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "stark-2024-ensky-gum-03.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His first card. The number is printed in the corner.",
+  "noteKind": "info"
+},
+{
+  "id": "ai-hoshino-2023-wafer-sp01",
+  "franchise": "Oshi no Ko",
+  "character": "Ai Hoshino",
+  "year": 2023,
+  "setInfo": "Bandai Oshi no Ko wafer #SP01 ‘Ai’ (Japan, 24 July 2023, 28 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ai-hoshino-2023-wafer-sp01.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "Bandai Candy",
+    "url": "https://www.bandai.co.jp/candy/products/2023/4549660876656000.html"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A special card. The number is on the back.",
+  "noteKind": "info",
+  "released": "2023-07-24"
+},
+{
+  "id": "rem-2017-weiss-schwarz-rz-s46-t10",
+  "franchise": "Re:Zero",
+  "character": "Rem",
+  "year": 2017,
+  "setInfo": "Bushiroad Weiss Schwarz Re:Zero trial deck #RZ/S46-T10 ‘Rem, Maid of the Roswaal Mansion’ (Japan, 13 January 2017)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "rem-2017-weiss-schwarz-rz-s46-t10.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz",
+    "url": "https://ws-tcg.com/cardlist/?cardno=RZ/S46-T10"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her lowest number in the trial deck, which came out before the booster.",
+  "noteKind": "info",
+  "released": "2017-01-13"
+},
+{
+  "id": "emilia-2017-weiss-schwarz-rz-s46-t12",
+  "franchise": "Re:Zero",
+  "character": "Emilia",
+  "year": 2017,
+  "setInfo": "Bushiroad Weiss Schwarz Re:Zero trial deck #RZ/S46-T12 ‘Kind Emilia’ (Japan, 13 January 2017)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "emilia-2017-weiss-schwarz-rz-s46-t12.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz",
+    "url": "https://ws-tcg.com/cardlist/?cardno=RZ/S46-T12"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her lowest number in the trial deck, which came out before the booster.",
+  "noteKind": "info",
+  "released": "2017-01-13"
+},
+{
+  "id": "kirito-2013-weiss-schwarz-sao-s20-t07",
+  "franchise": "Sword Art Online",
+  "character": "Kirito",
+  "year": 2013,
+  "setInfo": "Bushiroad Weiss Schwarz Sword Art Online trial deck #SAO/S20-T07 ‘Kirito, the Battle Begins’ (Japan, 2013)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kirito-2013-weiss-schwarz-sao-s20-t07.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz",
+    "url": "https://ws-tcg.com/cardlist/?cardno=SAO/S20-T07"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "His lowest number in the trial deck.",
+  "noteKind": "info"
+},
+{
+  "id": "asuna-yuuki-2013-weiss-schwarz-sao-s20-t01",
+  "franchise": "Sword Art Online",
+  "character": "Asuna Yuuki",
+  "year": 2013,
+  "setInfo": "Bushiroad Weiss Schwarz Sword Art Online trial deck #SAO/S20-T01 ‘Asuna, Hasty’ (Japan, 2013)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "asuna-yuuki-2013-weiss-schwarz-sao-s20-t01.jpg",
+  "credit": {
+    "what": "Picture from",
+    "name": "Weiss Schwarz",
+    "url": "https://ws-tcg.com/cardlist/?cardno=SAO/S20-T01"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in the trial deck.",
+  "noteKind": "info"
+},
+{
+  "id": "momo-ayase-2025-wafer",
+  "franchise": "Dandadan",
+  "character": "Momo Ayase",
+  "year": 2025,
+  "setInfo": "Bandai Dandadan card wafer ‘Momo’ (Japan, 10 March 2025, 26 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "momo-ayase-2025-wafer.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "Bandai Candy",
+    "url": "https://www.bandai.co.jp/candy/products/2025/4570117915192000.html"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "She is first in the official pictures. The card number is not confirmed.",
+  "noteKind": "info",
+  "released": "2025-03-10"
+},
+{
+  "id": "okarun-2025-wafer",
+  "franchise": "Dandadan",
+  "character": "Okarun",
+  "year": 2025,
+  "setInfo": "Bandai Dandadan card wafer ‘Okarun’ (Japan, 10 March 2025, 26 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "okarun-2025-wafer.jpg",
+  "credit": {
+    "what": "Photo from",
+    "name": "Bandai Candy",
+    "url": "https://www.bandai.co.jp/candy/products/2025/4570117915192000.html"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A seller lists one of his cards as number 01. The number on this one is not confirmed.",
+  "noteKind": "info",
+  "released": "2025-03-10"
+},
+{
+  "id": "sung-jinwoo-2025-universus-sl01-1-20",
+  "franchise": "Solo Leveling",
+  "character": "Sung Jinwoo",
+  "year": 2025,
+  "setInfo": "UVS Games UniVersus Challenger Series Solo Leveling #SL01 1/20 ‘Sung Jinwoo, E Rank Hunter’ (USA, January 2025)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sung-jinwoo-2025-universus-sl01-1-20.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Trading Card Planet",
+    "url": "https://tradingcardplanet.com/products/sung-jinwoo-e-rank-hunter-sl01-1-20-slo"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in the deck.",
+  "noteKind": "info"
+},
+{
+  "id": "shotaro-kaneda-1994-cornerstone-1",
+  "franchise": "Akira",
+  "character": "Shotaro Kaneda",
+  "year": 1994,
+  "setInfo": "Cornerstone Akira #1 ‘Akira Trading Cards’ (USA, 1994, 104 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "shotaro-kaneda-1994-cornerstone-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=38&idc=206&ids=442"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The title card. He stands at the right edge with a laser rifle.",
+  "noteKind": "info"
+},
+{
+  "id": "tetsuo-shima-1994-cornerstone-4",
+  "franchise": "Akira",
+  "character": "Tetsuo Shima",
+  "year": 1994,
+  "setInfo": "Cornerstone Akira #4 (USA, 1994, 104 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "tetsuo-shima-1994-cornerstone-4.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=38&idc=206&ids=442"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He sits on Kaneda’s red bike.",
+  "noteKind": "info"
+},
+{
+  "id": "motoko-kusanagi-1997-carddass-masters-010",
+  "franchise": "Ghost in the Shell",
+  "character": "Motoko Kusanagi",
+  "year": 1997,
+  "setInfo": "Bandai Ghost in the Shell Carddass Masters #010 ‘Kusanagi Motoko’ (Japan, 1997, 139 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "motoko-kusanagi-1997-carddass-masters-010.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Anime Collection",
+    "url": "http://www.animecollection.fr/cartes.php?idl=39&idc=120&ids=276"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her own card, with her name along the bottom. Card #004 is one piece of a nine-card picture and shows only her hair and shoulder, so it is not counted.",
+  "noteKind": "info"
+},
+{
+  "id": "bella-swan-2008-neca-twilight-1",
+  "franchise": "Twilight",
+  "character": "Bella Swan",
+  "year": 2008,
+  "setInfo": "NECA Twilight #1 (USA, 2008, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bella-swan-2008-neca-twilight-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2008/NECA-Twilight---Base/1/Twilight"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The title card uses the film poster, and she shares it with Edward. Her own card is #2. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "edward-cullen-2008-neca-twilight-1",
+  "franchise": "Twilight",
+  "character": "Edward Cullen",
+  "year": 2008,
+  "setInfo": "NECA Twilight #1 (USA, 2008, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "edward-cullen-2008-neca-twilight-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2008/NECA-Twilight---Base/1/Twilight"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The title card uses the film poster, and he shares it with Bella. His own card is #3. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "jacob-black-2008-neca-twilight-4",
+  "franchise": "Twilight",
+  "character": "Jacob Black",
+  "year": 2008,
+  "setInfo": "NECA Twilight #4 ‘Jacob Black’ (USA, 2008, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "jacob-black-2008-neca-twilight-4.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2008/NECA-Twilight---Base/4/Jacob-Black"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A character portrait, with the long hair he has in the first film. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "alice-cullen-2008-neca-twilight-9",
+  "franchise": "Twilight",
+  "character": "Alice Cullen",
+  "year": 2008,
+  "setInfo": "NECA Twilight #9 ‘Alice Cullen’ (USA, 2008, 72 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "alice-cullen-2008-neca-twilight-9.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2008/NECA-Twilight---Base/9/Alice-Cullen"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A character portrait, one of the run of Cullen family cards. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "rick-deckard-1983-super-exito-50",
+  "franchise": "Blade Runner",
+  "character": "Rick Deckard",
+  "year": 1983,
+  "setInfo": "Super Éxito album picture #50 ‘Blade Runner’ (1983)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "rick-deckard-1983-super-exito-50.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1983/Super-Exito---Base/50/Blade-Runner"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A Spanish-language album picture of the film poster. The country is not confirmed. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "sticker": true,
+  "cardInstead": "rick-deckard-1994-marketing-directo-47"
+},
+{
+  "id": "rick-deckard-1994-marketing-directo-47",
+  "franchise": "Blade Runner",
+  "character": "Rick Deckard",
+  "year": 1994,
+  "setInfo": "Marketing Directo Historia de Tus Películas #47 ‘Blade Runner’ (1994)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "rick-deckard-1994-marketing-directo-47.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1994/Marketing-Directo-Historia-de-Tus-Peliculas---Base/47/Blade-Runner"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "A card of the film poster, and the first ordinary card of him found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "tron-1982-donruss-tron-8",
+  "franchise": "Tron",
+  "character": "Tron",
+  "year": 1982,
+  "setInfo": "Donruss Tron #8 ‘Tron Deflecting Disc’ (USA, 1982, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "tron-1982-donruss-tron-8.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1982/Donruss-Tron---Base/8/Tron-Deflecting-Disc"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He kneels on the right. Earlier numbers show other programs. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "kevin-flynn-1982-donruss-tron-20",
+  "franchise": "Tron",
+  "character": "Kevin Flynn",
+  "year": 1982,
+  "setInfo": "Donruss Tron #20 ‘Flynn and Guard’ (USA, 1982, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kevin-flynn-1982-donruss-tron-20.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1982/Donruss-Tron---Base/20/Flynn-and-Guard"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card that names him. #11 and #15 may show him, but the faces are not clear. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "clu-1982-donruss-tron-2",
+  "franchise": "Tron",
+  "character": "Clu",
+  "year": 1982,
+  "setInfo": "Donruss Tron #2 (USA, 1982, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "clu-1982-donruss-tron-2.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1982/Donruss-Tron---Base/2/Tron"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is titled only ‘Tron’. The yellow light on the armour marks him as Clu, the program Flynn wrote. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "jen-1982-donruss-dark-crystal-3",
+  "franchise": "The Dark Crystal",
+  "character": "Jen",
+  "year": 1982,
+  "setInfo": "Donruss The Dark Crystal #3 ‘The Mystic Ritual Guardian’ (USA, 1982, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "jen-1982-donruss-dark-crystal-3.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1982/Donruss-The-Dark-Crystal---Base/3/The-Mystic-Ritual-Guardian"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is on the left, with a Mystic. #6 is his portrait card. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "kira-1982-donruss-dark-crystal-28",
+  "franchise": "The Dark Crystal",
+  "character": "Kira",
+  "year": 1982,
+  "setInfo": "Donruss The Dark Crystal #28 ‘Another Gelfling’ (USA, 1982, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kira-1982-donruss-dark-crystal-28.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1982/Donruss-The-Dark-Crystal---Base/28/Another-Gelfling"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her first card is about Jen learning that he is not the last Gelfling. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "aughra-1982-donruss-dark-crystal-20",
+  "franchise": "The Dark Crystal",
+  "character": "Aughra",
+  "year": 1982,
+  "setInfo": "Donruss The Dark Crystal #20 ‘Aughra, Keeper of Secrets’ (USA, 1982, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "aughra-1982-donruss-dark-crystal-20.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1982/Donruss-The-Dark-Crystal---Base/20/Aughra-Keeper-of-Secrets"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Her introduction card, followed by two more about her. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "chamberlain-1982-donruss-dark-crystal-16",
+  "franchise": "The Dark Crystal",
+  "character": "The Chamberlain",
+  "year": 1982,
+  "setInfo": "Donruss The Dark Crystal #16 ‘The Skeksis Chamberlain’ (USA, 1982, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "chamberlain-1982-donruss-dark-crystal-16.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1982/Donruss-The-Dark-Crystal---Base/16/The-Skeksis-Chamberlain"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card to name him. #2 shows Skeksis who cannot be told apart. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "fizzgig-1982-donruss-dark-crystal-27",
+  "franchise": "The Dark Crystal",
+  "character": "Fizzgig",
+  "year": 1982,
+  "setInfo": "Donruss The Dark Crystal #27 ‘Fizzgig’ (USA, 1982, 78 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "fizzgig-1982-donruss-dark-crystal-27.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1982/Donruss-The-Dark-Crystal---Base/27/Fizzgig"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is named for him and comes one before Kira’s. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "danny-zuko-1978-topps-grease-1",
+  "franchise": "Grease",
+  "character": "Danny Zuko",
+  "year": 1978,
+  "setInfo": "Topps Grease #1 ‘Danny and Sandy’ (USA, 1978)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "danny-zuko-1978-topps-grease-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1978/Topps-Grease---Base/1/Danny-and-Sandy"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in the set, shared equally with Sandy. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "sandy-olsson-1978-topps-grease-1",
+  "franchise": "Grease",
+  "character": "Sandy Olsson",
+  "year": 1978,
+  "setInfo": "Topps Grease #1 ‘Danny and Sandy’ (USA, 1978)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sandy-olsson-1978-topps-grease-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1978/Topps-Grease---Base/1/Danny-and-Sandy"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card in the set, shared equally with Danny. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "kevin-mccallister-1992-topps-home-alone-2-1",
+  "franchise": "Home Alone",
+  "character": "Kevin McCallister",
+  "year": 1992,
+  "setInfo": "Topps Home Alone 2: Lost in New York #1 ‘Home Alone… Again!’ (USA, 1992, 66 cards and 11 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kevin-mccallister-1992-topps-home-alone-2-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1992/Topps-Home-Alone-2-Lost-in-New-York---Base/1/Home-Alone-Again"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He shares the card with Harry and Marv. No card set for the first film was found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "harry-1992-topps-home-alone-2-1",
+  "franchise": "Home Alone",
+  "character": "Harry (Home Alone)",
+  "year": 1992,
+  "setInfo": "Topps Home Alone 2: Lost in New York #1 ‘Home Alone… Again!’ (USA, 1992, 66 cards and 11 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "harry-1992-topps-home-alone-2-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1992/Topps-Home-Alone-2-Lost-in-New-York---Base/1/Home-Alone-Again"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is on the left, with Marv and Kevin. No card set for the first film was found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "marv-1992-topps-home-alone-2-1",
+  "franchise": "Home Alone",
+  "character": "Marv (Home Alone)",
+  "year": 1992,
+  "setInfo": "Topps Home Alone 2: Lost in New York #1 ‘Home Alone… Again!’ (USA, 1992, 66 cards and 11 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "marv-1992-topps-home-alone-2-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1992/Topps-Home-Alone-2-Lost-in-New-York---Base/1/Home-Alone-Again"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is on the right, with Harry and Kevin. No card set for the first film was found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "agent-j-1997-inkworks-men-in-black-1",
+  "franchise": "Men in Black",
+  "character": "Agent J",
+  "year": 1997,
+  "setInfo": "Inkworks Men in Black #1 ‘Men in Black’ (USA, 1997, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "agent-j-1997-inkworks-men-in-black-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1997/Inkworks-Men-in-Black---Base/1/Men-in-Black"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He shares the title card with his partner. A promo card also shows both, but its date is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "agent-k-1997-inkworks-men-in-black-1",
+  "franchise": "Men in Black",
+  "character": "Agent K",
+  "year": 1997,
+  "setInfo": "Inkworks Men in Black #1 ‘Men in Black’ (USA, 1997, 90 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "agent-k-1997-inkworks-men-in-black-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1997/Inkworks-Men-in-Black---Base/1/Men-in-Black"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He shares the title card with his partner. A promo card also shows both, but its date is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "austin-powers-1999-cornerstone-01",
+  "franchise": "Austin Powers",
+  "character": "Austin Powers",
+  "year": 1999,
+  "setInfo": "Cornerstone Austin Powers: The Spy Who Shagged Me #01 (USA, 1999)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "austin-powers-1999-cornerstone-01.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1999/Cornerstone-Austin-Powers-The-Spy-Who-Shagged-Me---Base/01/Title-Card"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The title card. He shares it with Felicity Shagwell. Promo cards for the set exist, but their dates are not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "dr-evil-1999-cornerstone-02",
+  "franchise": "Austin Powers",
+  "character": "Dr. Evil",
+  "year": 1999,
+  "setInfo": "Cornerstone Austin Powers: The Spy Who Shagged Me #02 (USA, 1999)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "dr-evil-1999-cornerstone-02.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1999/Cornerstone-Austin-Powers-The-Spy-Who-Shagged-Me---Base/02/Somewhere-in-space-1999"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He has the card to himself. Promo cards for the set exist, but their dates are not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "mini-me-1999-cornerstone-10",
+  "franchise": "Austin Powers",
+  "character": "Mini-Me",
+  "year": 1999,
+  "setInfo": "Cornerstone Austin Powers: The Spy Who Shagged Me #10 (USA, 1999)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mini-me-1999-cornerstone-10.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1999/Cornerstone-Austin-Powers-The-Spy-Who-Shagged-Me---Base/10/The-truly-evil-murder-with-style"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He shares it with Dr. Evil inside the time machine. The nine lower numbers do not show him. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "rufio-1991-topps-hook-28",
+  "franchise": "Hook",
+  "character": "Rufio",
+  "year": 1991,
+  "setInfo": "Topps Hook #28 ‘Leader of the Pack’ (USA, 1991, 99 cards and 11 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "rufio-1991-topps-hook-28.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1991/Topps-Hook---Base/28/Leader-Of-The-Pack"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is a small figure in the distance, so this is a cameo. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "cameo": true,
+  "starringInstead": "rufio-1991-topps-hook-29"
+},
+{
+  "id": "rufio-1991-topps-hook-29",
+  "franchise": "Hook",
+  "character": "Rufio",
+  "year": 1991,
+  "setInfo": "Topps Hook #29 ‘Enter… Rufio!’ (USA, 1991, 99 cards and 11 stickers)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "rufio-1991-topps-hook-29.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1991/Topps-Hook---Base/29/EnterRufio"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "starring-only"
+  ],
+  "note": "The next card is about him. Sticker #5 in the same packs is a portrait of him. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "victor-van-dort-2024-kakawow-phantom-warner-bros-179",
+  "franchise": "Corpse Bride",
+  "character": "Victor Van Dort",
+  "year": 2024,
+  "setInfo": "Kakawow Phantom Warner Bros. 100th Anniversary #PW-B-179 ‘Victor’ (2024)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "victor-van-dort-2024-kakawow-phantom-warner-bros-179.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2024/Kakawow-Phantom-Warner-Bros-100th-Anniversary---Base/PW-B-179/Victor"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card found, nineteen years after the film. Kakawow’s Cosmos set from the same year has one too. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "emily-2024-kakawow-phantom-warner-bros-180",
+  "franchise": "Corpse Bride",
+  "character": "Emily (Corpse Bride)",
+  "year": 2024,
+  "setInfo": "Kakawow Phantom Warner Bros. 100th Anniversary #PW-B-180 ‘Corpse Bride’ (2024)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "emily-2024-kakawow-phantom-warner-bros-180.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2024/Kakawow-Phantom-Warner-Bros-100th-Anniversary---Base/PW-B-180/Corpse-Bride"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card found, nineteen years after the film. Kakawow’s Cosmos set from the same year has one too. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "willy-wonka-2005-artbox-02",
+  "franchise": "Willy Wonka",
+  "character": "Willy Wonka",
+  "year": 2005,
+  "setInfo": "Artbox Charlie and the Chocolate Factory #02 ‘Willy Wonka’ (USA, 2005)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "willy-wonka-2005-artbox-02.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2005/Artbox-Charlie-and-the-Chocolate-Factory---Base/02/Willy-Wonka"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "This is Johnny Depp’s Wonka from the 2005 film. No card of Gene Wilder’s Wonka from 1971 was found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "charlie-bucket-2005-artbox-03",
+  "franchise": "Willy Wonka",
+  "character": "Charlie Bucket",
+  "year": 2005,
+  "setInfo": "Artbox Charlie and the Chocolate Factory #03 ‘Charlie Bucket’ (USA, 2005)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "charlie-bucket-2005-artbox-03.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2005/Artbox-Charlie-and-the-Chocolate-Factory---Base/03/Charlie-Bucket"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A character card from the 2005 film. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "oompa-loompas-2005-artbox-16",
+  "franchise": "Willy Wonka",
+  "character": "Oompa Loompas",
+  "year": 2005,
+  "setInfo": "Artbox Charlie and the Chocolate Factory #16 ‘Oompa-Loompas’ (USA, 2005)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "oompa-loompas-2005-artbox-16.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2005/Artbox-Charlie-and-the-Chocolate-Factory---Base/16/Oompa-Loompas"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "One actor, Deep Roy, plays every Oompa Loompa in the 2005 film. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "bill-s-preston-1991-pro-set-1",
+  "franchise": "Bill & Ted",
+  "character": "Bill S. Preston, Esq.",
+  "year": 1991,
+  "setInfo": "Pro Set Bill & Ted’s Most Atypical Movie Cards #1 ‘Bill & Ted Speak’ (USA, 1991)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bill-s-preston-1991-pro-set-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1991/Pro-Set-Bill--Teds-Most-Atypical-Movie-Set---Base/1/Bill--Ted-Speak"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The two friends share the first card in the set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "ted-logan-1991-pro-set-1",
+  "franchise": "Bill & Ted",
+  "character": "Ted “Theodore” Logan",
+  "year": 1991,
+  "setInfo": "Pro Set Bill & Ted’s Most Atypical Movie Cards #1 ‘Bill & Ted Speak’ (USA, 1991)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ted-logan-1991-pro-set-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1991/Pro-Set-Bill--Teds-Most-Atypical-Movie-Set---Base/1/Bill--Ted-Speak"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The two friends share the first card in the set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "ace-ventura-1995-donruss-1",
+  "franchise": "Ace Ventura",
+  "character": "Ace Ventura",
+  "year": 1995,
+  "setInfo": "Donruss Ace Ventura: When Nature Calls #1 ‘Ace Ventura Pet Detective: Ace on the Job’ (USA, 1995)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ace-ventura-1995-donruss-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1995/Donruss-Ace-Ventura-When-Nature-Calls---Base/1/Ace-Ventura-Pet-Detective---Ace-on-the-Job"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The set begins with scenes from the first film. A prototype card shows only a drawing of his face in the logo. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "alan-parrish-1995-skybox-jumanji-07",
+  "franchise": "Jumanji",
+  "character": "Alan Parrish",
+  "year": 1995,
+  "setInfo": "SkyBox Jumanji #07 ‘A Hidden Find’ (USA, 1995)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "alan-parrish-1995-skybox-jumanji-07.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1995/SkyBox-Jumanji---Base/07/A-Hidden-Find"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is a boy here. The first card found of him as a man, played by Robin Williams, is #21. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "the-mask-1994-cardz-15",
+  "franchise": "The Mask",
+  "character": "The Mask",
+  "year": 1994,
+  "setInfo": "Cardz The Mask #15 ‘Feeling the Urge to Party Hearty…’ (USA, 1994)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "the-mask-1994-cardz-15.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1994/CARDZ-The-Mask---Base/15/Feeling-the-Urge-to-Party-Hearty%E2%80%A6"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first card with the green face. Stanley Ipkiss, the man under the mask, is on #3. Promo P2 also shows the Mask, but its date is not known. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "maverick-1986-ediciones-estadio-221",
+  "franchise": "Top Gun",
+  "character": "Maverick",
+  "year": 1986,
+  "setInfo": "Ediciones Estadio Super Stars sticker #221 (1986)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "maverick-1986-ediciones-estadio-221.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1986/Ediciones-Estadio-Super-Stars-Stickers---Base/221/Tom-Cruise-Top-Gun"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "An album sticker from a Spanish-language set of stars. No ordinary card of him has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "sticker": true
+},
+{
+  "id": "jake-blues-1980-ediciones-este-tele-pop-193",
+  "franchise": "The Blues Brothers",
+  "character": "Jake Blues",
+  "year": 1980,
+  "setInfo": "Ediciones Este Tele-Pop album sticker #193 ‘The Blues Brothers’ (Spain, 1980)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "jake-blues-1980-ediciones-este-tele-pop-193.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1980/Ediciones-Este-Tele-Pop---Base/193/The-Blues-Brothers"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He shares the sticker with Elwood. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "jake-blues-1992-star-pics-saturday-night-live-62"
+},
+{
+  "id": "jake-blues-1992-star-pics-saturday-night-live-62",
+  "franchise": "The Blues Brothers",
+  "character": "Jake Blues",
+  "year": 1992,
+  "setInfo": "Star Pics Saturday Night Live #62 ‘The Blues Brothers’ (USA, 1992)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "jake-blues-1992-star-pics-saturday-night-live-62.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1992/Star-Pics-Saturday-Night-Live---Base/62/The-Blues-Brothers"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "The first ordinary card of the pair. They began as a Saturday Night Live act. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "elwood-blues-1980-ediciones-este-tele-pop-193",
+  "franchise": "The Blues Brothers",
+  "character": "Elwood Blues",
+  "year": 1980,
+  "setInfo": "Ediciones Este Tele-Pop album sticker #193 ‘The Blues Brothers’ (Spain, 1980)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "elwood-blues-1980-ediciones-este-tele-pop-193.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1980/Ediciones-Este-Tele-Pop---Base/193/The-Blues-Brothers"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He shares the sticker with Jake. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "sticker": true,
+  "cardInstead": "elwood-blues-1992-star-pics-saturday-night-live-62"
+},
+{
+  "id": "elwood-blues-1992-star-pics-saturday-night-live-62",
+  "franchise": "The Blues Brothers",
+  "character": "Elwood Blues",
+  "year": 1992,
+  "setInfo": "Star Pics Saturday Night Live #62 ‘The Blues Brothers’ (USA, 1992)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "elwood-blues-1992-star-pics-saturday-night-live-62.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1992/Star-Pics-Saturday-Night-Live---Base/62/The-Blues-Brothers"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "cards-only"
+  ],
+  "note": "The first ordinary card of the pair. They began as a Saturday Night Live act. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "tony-manero-1978-donruss-saturday-night-fever-1",
+  "franchise": "Saturday Night Fever",
+  "character": "Tony Manero",
+  "year": 1978,
+  "setInfo": "Donruss Saturday Night Fever #1 (USA, 1978, 66 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "tony-manero-1978-donruss-saturday-night-fever-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1977/Saturday-Night-Fever---Base/1/John-Travolta"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card is copyright 1977, the year of the film. The set is thought to have gone on sale in 1978. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "johnny-castle-1993-screen-magazine",
+  "franchise": "Dirty Dancing",
+  "character": "Johnny Castle",
+  "year": 1993,
+  "setInfo": "Screen magazine card ‘Dirty Dancing’, unnumbered (Japan, 1993)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "johnny-castle-1993-screen-magazine.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1993/Screen-Magazine---Base/-DIDA/Dirty-Dancing"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A card given with a Japanese film magazine, so it is an oddball. It is shared with Baby, and no ordinary card has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "oddball": true
+},
+{
+  "id": "baby-houseman-1993-screen-magazine",
+  "franchise": "Dirty Dancing",
+  "character": "Baby Houseman",
+  "year": 1993,
+  "setInfo": "Screen magazine card ‘Dirty Dancing’, unnumbered (Japan, 1993)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "baby-houseman-1993-screen-magazine.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1993/Screen-Magazine---Base/-DIDA/Dirty-Dancing"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A card given with a Japanese film magazine, so it is an oddball. It is shared with Johnny, and no ordinary card has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "oddball": true
+},
+{
+  "id": "mad-max-1983-reyauca-salo-68",
+  "franchise": "Mad Max",
+  "character": "Max Rockatansky",
+  "year": 1983,
+  "setInfo": "Agencia Reyauca/Salo movie sticker #68 ‘Mad Max’ (1983)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mad-max-1983-reyauca-salo-68.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1983/Agencia-ReyaucaSalo-Movie-Stickers---Base/68/Mad-Max"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A drawn sticker based on the film poster. No ordinary card of him has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "sticker": true
+},
+{
+  "id": "coraline-jones-2008-carls-jr-war-of-the-worlds-11",
+  "franchise": "Coraline",
+  "character": "Coraline Jones",
+  "year": 2008,
+  "setInfo": "Carl’s Jr. Coraline War of the Worlds card game #11 (USA, 2008)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "coraline-jones-2008-carls-jr-war-of-the-worlds-11.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2008/Carls-Jr-Coraline-War-of-the-Worlds---Base/11/Coraline"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "From a card game given out by a fast-food chain, so it is an oddball. Coraline is small. No ordinary card has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "napoleon-dynamite-2005-neca-numchuck-skills",
+  "franchise": "Napoleon Dynamite",
+  "character": "Napoleon Dynamite",
+  "year": 2005,
+  "setInfo": "NECA Napoleon Dynamite ‘Numchuck Skills…’, unnumbered (USA, 2005)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "napoleon-dynamite-2005-neca-numchuck-skills.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2005/NECA-Napoleon-Dynamite---Base/NUSK/Numchuck-Skills%E2%80%A6"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The cards have no numbers, so a clear picture of him was chosen. A Fox promotional set may be a little older. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "ron-burgundy-2011-dreamworks-anchorman-1",
+  "franchise": "Anchorman",
+  "character": "Ron Burgundy",
+  "year": 2011,
+  "setInfo": "DreamWorks Anchorman: The Legend of Ron Burgundy #1 ‘Ron Burgundy’ (USA, 2011, 12 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ron-burgundy-2011-dreamworks-anchorman-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2011/DreamWorks-Anchorman-The-Legend-of-Ron-Burgundy---Base/1/Ron-Burgundy"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The cards were packed with a Blu-ray, so this is an oddball. No ordinary card has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "buddy-the-elf-2019-aquarius-playing-cards-10s",
+  "franchise": "Elf",
+  "character": "Buddy the Elf",
+  "year": 2019,
+  "setInfo": "Aquarius Elf playing cards, Ten of Spades (USA, 2019)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "buddy-the-elf-2019-aquarius-playing-cards-10s.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2019/Aquarius-Elf-Playing-Cards---Base/10S/Buddy-Hobbs"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Playing cards are oddballs. He is on many cards in the deck, and this is one clear picture. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "buddy-the-elf-2024-kakawow-phantom-warner-bros-172"
+},
+{
+  "id": "buddy-the-elf-2024-kakawow-phantom-warner-bros-172",
+  "franchise": "Elf",
+  "character": "Buddy the Elf",
+  "year": 2024,
+  "setInfo": "Kakawow Phantom Warner Bros. 100th Anniversary #PW-B-172 ‘Buddy Hobbs’ (2024)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "buddy-the-elf-2024-kakawow-phantom-warner-bros-172.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2024/Kakawow-Phantom-Warner-Bros-100th-Anniversary---Base/PW-B-172/Buddy-Hobbs"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The first ordinary card of him found, twenty-one years after the film. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "mary-poppins-1964-walt-disney-productions",
+  "franchise": "Mary Poppins",
+  "character": "Mary Poppins",
+  "year": 1964,
+  "setInfo": "Walt Disney Productions Mary Poppins gum card type, unnumbered, Mary Poppins with a bird (1964)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mary-poppins-1964-walt-disney-productions.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1964/Walt-Disney-Productions-Mary-Poppins---Base/-JUAN/Julie-Andrews"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card has a 1964 Disney copyright line and no maker’s name. The date of sale may be a little later. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "bert-1964-walt-disney-productions",
+  "franchise": "Mary Poppins",
+  "character": "Bert (Mary Poppins)",
+  "year": 1964,
+  "setInfo": "Walt Disney Productions Mary Poppins gum card type, unnumbered, Bert with farm animals (1964)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "bert-1964-walt-disney-productions.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1964/Walt-Disney-Productions-Mary-Poppins---Base/-DVDY/Dick-Van-Dyke"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The card has a 1964 Disney copyright line and no maker’s name. Another card in the set shows him with Mary. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "westley-2014-albino-dragon-playing-cards",
+  "franchise": "The Princess Bride",
+  "character": "Westley",
+  "year": 2014,
+  "setInfo": "Albino Dragon The Princess Bride playing cards, King of Hearts (USA, 2014)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "westley-2014-albino-dragon-playing-cards.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2014/Albino-Dragon-The-Princess-Bride-Playing-Cards---The-Brute-Squad/KH/Westley"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Playing cards are oddballs. The drawings are based on the film. No ordinary card has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "buttercup-2014-albino-dragon-playing-cards",
+  "franchise": "The Princess Bride",
+  "character": "Princess Buttercup",
+  "year": 2014,
+  "setInfo": "Albino Dragon The Princess Bride playing cards, Queen of Diamonds (USA, 2014)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "buttercup-2014-albino-dragon-playing-cards.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2014/Albino-Dragon-The-Princess-Bride-Playing-Cards---The-Brute-Squad/QD/Princess-Buttercup"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Playing cards are oddballs. The drawings are based on the film. No ordinary card has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "vizzini-2014-albino-dragon-playing-cards",
+  "franchise": "The Princess Bride",
+  "character": "Vizzini",
+  "year": 2014,
+  "setInfo": "Albino Dragon The Princess Bride playing cards, King of Diamonds (USA, 2014)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "vizzini-2014-albino-dragon-playing-cards.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/2014/Albino-Dragon-The-Princess-Bride-Playing-Cards---The-Brute-Squad/KD/Vizzini"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Playing cards are oddballs. The drawings are based on the film. No ordinary card has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "daniel-larusso-1988-roadshow-magazine",
+  "franchise": "The Karate Kid",
+  "character": "Daniel LaRusso",
+  "year": 1988,
+  "setInfo": "Roadshow magazine card ‘The Moment of Truth’, unnumbered (Japan, 1988)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "daniel-larusso-1988-roadshow-magazine.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1988/Roadshow-Magazine-Movies---Base/-MOTR/The-Moment-of-Truth-(Karate-Kid)"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A card given with a Japanese film magazine, so it is an oddball. No ordinary card has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "oddball": true
+},
+{
+  "id": "artful-dodger-1900-copes-dickens-gallery-15",
+  "franchise": "Charles Dickens",
+  "character": "The Artful Dodger",
+  "year": 1900,
+  "setInfo": "Cope’s Cigarettes Dickens Gallery #15 ‘The Artful Dodger’ (UK, 1900, 50 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "artful-dodger-1900-copes-dickens-gallery-15.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1900/Copes-Cigarettes-Dickens-Gallery---Tobacco-Base/15/The-Artful-Dodger"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The front has a line from the book, and the cards run in name order. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "fagin-1900-copes-dickens-gallery-16",
+  "franchise": "Charles Dickens",
+  "character": "Fagin",
+  "year": 1900,
+  "setInfo": "Cope’s Cigarettes Dickens Gallery #16 ‘Fagin’ (UK, 1900, 50 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "fagin-1900-copes-dickens-gallery-16.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1900/Copes-Cigarettes-Dickens-Gallery---Tobacco-Base/16/Fagin"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The front has a line from the book. He comes straight after the Artful Dodger. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "samuel-pickwick-1900-copes-dickens-gallery-28",
+  "franchise": "Charles Dickens",
+  "character": "Samuel Pickwick",
+  "year": 1900,
+  "setInfo": "Cope’s Cigarettes Dickens Gallery #28 ‘Samuel Pickwick’ (UK, 1900, 50 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "samuel-pickwick-1900-copes-dickens-gallery-28.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1900/Copes-Cigarettes-Dickens-Gallery---Tobacco-Base/28/Samuel-Pickwick"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The front has a line from The Pickwick Papers. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "oliver-twist-1893-tokalon-authors-c11",
+  "franchise": "Charles Dickens",
+  "character": "Oliver Twist",
+  "year": 1893,
+  "setInfo": "Tokalon Series Authors Illustrated card game #C11 ‘Oliver Twist’ (USA, 1893)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "oliver-twist-1893-tokalon-authors-c11.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1893/Tokalon-Series-Authors-Illustrated---Base/C11/Oliver-Twist"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "From a family card game, so it is an oddball. He is small in the picture. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "oliver-twist-1912-players-characters-from-dickens-4"
+},
+{
+  "id": "oliver-twist-1912-players-characters-from-dickens-4",
+  "franchise": "Charles Dickens",
+  "character": "Oliver Twist",
+  "year": 1912,
+  "setInfo": "Player’s Cigarettes Characters from Dickens #4 ‘Oliver Twist’ (UK, 1912, 25 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "oliver-twist-1912-players-characters-from-dickens-4.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1912/Players-Characters-from-Dickens-A-Series-of-25---Tobacco-Base/4/Oliver-Twist"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "His first ordinary card found. Kardov’s Dickens cards, also dated 1912, have him at #12. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "ebenezer-scrooge-1912-players-characters-from-dickens-35",
+  "franchise": "Charles Dickens",
+  "character": "Ebenezer Scrooge",
+  "year": 1912,
+  "setInfo": "Player’s Cigarettes Characters from Dickens, second series #35 ‘Scrooge’ (UK, 1912)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ebenezer-scrooge-1912-players-characters-from-dickens-35.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1912/Players-Characters-from-Dickens-Series-2---Tobacco-Base/35/Scrooge"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The caption names A Christmas Carol. Older cards of him were not found. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "robin-hood-1924-carreras-highwaymen-3",
+  "franchise": "Robin Hood",
+  "character": "Robin Hood",
+  "year": 1924,
+  "setInfo": "Carreras Highwaymen #3 ‘Robin Hood’ (UK, 1924)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "robin-hood-1924-carreras-highwaymen-3.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1924/Carreras-Highwaymen---Tobacco-Base/3/Robin-Hood"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card of him found. He is listed here among real and legendary outlaws. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "friar-tuck-1924-carreras-highwaymen-17",
+  "franchise": "Robin Hood",
+  "character": "Friar Tuck",
+  "year": 1924,
+  "setInfo": "Carreras Highwaymen #17 ‘Friar Tuck’ (UK, 1924)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "friar-tuck-1924-carreras-highwaymen-17.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1924/Carreras-Highwaymen---Tobacco-Base/17/Friar-Tuck"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "He is in the same set as Robin Hood, who is #3. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "maid-marian-1924-carreras-figures-of-fiction-12",
+  "franchise": "Robin Hood",
+  "character": "Maid Marian",
+  "year": 1924,
+  "setInfo": "Carreras Figures of Fiction #12 ‘Maid Marian’ (UK, 1924, 25 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "maid-marian-1924-carreras-figures-of-fiction-12.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1924/Carreras-Figures-of-Fiction---Tobacco-Base/12/Maid-Marion"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card of her found, from a set of characters from books and tales. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "robinson-crusoe-1924-carreras-figures-of-fiction-17",
+  "franchise": "Robinson Crusoe",
+  "character": "Robinson Crusoe",
+  "year": 1924,
+  "setInfo": "Carreras Figures of Fiction #17 ‘Robinson Crusoe’ (UK, 1924, 25 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "robinson-crusoe-1924-carreras-figures-of-fiction-17.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1924/Carreras-Figures-of-Fiction---Tobacco-Base/17/Robinson-Crusoe"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card of him found. Older ones may exist. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "long-john-silver-1924-carreras-figures-of-fiction-13",
+  "franchise": "Treasure Island",
+  "character": "Long John Silver",
+  "year": 1924,
+  "setInfo": "Carreras Figures of Fiction #13 ‘Long John Silver’ (UK, 1924, 25 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "long-john-silver-1924-carreras-figures-of-fiction-13.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1924/Carreras-Figures-of-Fiction---Tobacco-Base/13/Long-John-Silver"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The earliest card of him found. Jim Hawkins is #2 in the same set. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "hamlet-1893-tokalon-authors-c1",
+  "franchise": "Shakespeare",
+  "character": "Hamlet",
+  "year": 1893,
+  "setInfo": "Tokalon Series Authors Illustrated card game #C1 ‘Hamlet’ (USA, 1893)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hamlet-1893-tokalon-authors-c1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1893/Tokalon-Series-Authors-Illustrated---Base/C1/Hamlet"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "From a family card game, so it is an oddball. The scene is small, and the figures are not named. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "hamlet-1913-rj-lea-modern-miniatures-43"
+},
+{
+  "id": "hamlet-1913-rj-lea-modern-miniatures-43",
+  "franchise": "Shakespeare",
+  "character": "Hamlet",
+  "year": 1913,
+  "setInfo": "R. J. Lea Modern Miniatures #43 ‘Mr. Matheson Lang as Hamlet’ (UK, 1913)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "hamlet-1913-rj-lea-modern-miniatures-43.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1913/RJ-Lea-Modern-Miniatures---Tobacco-Base/43/Mr-Matheson-Lang-as-Hamlet"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The actor Matheson Lang in the part. Cope’s Shakespeare Gallery of 1900 is older and should have him, but his card has not been seen. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "little-red-riding-hood-1898-stollwerck-51-1",
+  "franchise": "Little Red Riding Hood",
+  "character": "Little Red Riding Hood",
+  "year": 1898,
+  "setInfo": "Stollwerck Chocolate Album 2, group 51 #1 (Germany, 1898)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "little-red-riding-hood-1898-stollwerck-51-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1898/Stollwerck-Chocolates-Album-2---Food-Issue-Base---Text-Back/51-1/Little-Red-Riding-Hood"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "A picture card sold with chocolate, from group 51 of the maker’s second album. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "info"
+},
+{
+  "id": "gulliver-1928-liebig-voyage-a-lilliput-1",
+  "franchise": "Gulliver’s Travels",
+  "character": "Lemuel Gulliver",
+  "year": 1928,
+  "setInfo": "Liebig Voyage de Gulliver à Lilliput #1 (French edition, 1928, 6 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "gulliver-1928-liebig-voyage-a-lilliput-1.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1928/Liebig-Voyage-de-Gulliver-a-Lilliput---Base---French/1/Voyage-de-Gulliver-a-Lilliput"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The first of six cards that tell the Lilliput story. A 1912 Piedmont tobacco stamp shows him too, but its picture is dark and small. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
+},
+{
+  "id": "sir-lancelot-1958-snap-cards-34",
+  "franchise": "King Arthur",
+  "character": "Sir Lancelot",
+  "year": 1958,
+  "setInfo": "Snap Card Products Associated Television Series 1 #34 ‘William Russell, Sir Lancelot’ (UK, 1958)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "sir-lancelot-1958-snap-cards-34.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "COMC",
+    "url": "https://www.comc.com/Cards/Non-Sports/1958/Snap-Card-ATV-Series-1---Base/34/William-Russell-Sir-Lancelot"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "This is the television Lancelot, played by William Russell. Older cards of the knight may exist. The photo carries a COMC watermark, so a clean one is wanted.",
+  "noteKind": "open"
 }
 ]

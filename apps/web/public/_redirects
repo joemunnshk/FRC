@@ -254,6 +254,24 @@
 /cards/edna-krabappel-1991-panini-the-71/  /cards/edna-krabappel-1990-topps-25/   301
 /cards/barney-gumble-1991-panini-the-128   /cards/barney-gumble-1990-topps-25/   301
 /cards/barney-gumble-1991-panini-the-128/  /cards/barney-gumble-1990-topps-25/   301
+/cards/gon-freecss-2000-carddass-masters-001 /cards/gon-freecss-2000-premium-pack-01/ 301
+/cards/gon-freecss-2000-carddass-masters-001/ /cards/gon-freecss-2000-premium-pack-01/ 301
+/cards/yusuke-urameshi-1993-movic-0193a /cards/yusuke-urameshi-1992-special-carddass-1/ 301
+/cards/yusuke-urameshi-1993-movic-0193a/ /cards/yusuke-urameshi-1992-special-carddass-1/ 301
+/cards/maximillion-pegasus-2021-token-pack-3-tk03-jp005 /cards/maximillion-pegasus-2019-speed-duel-ss01-encs1/ 301
+/cards/maximillion-pegasus-2021-token-pack-3-tk03-jp005/ /cards/maximillion-pegasus-2019-speed-duel-ss01-encs1/ 301
+/cards/mai-valentine-2020-token-pack-2-tk02-jp005 /cards/mai-valentine-2019-speed-duel-ss02-encs1/ 301
+/cards/mai-valentine-2020-token-pack-2-tk02-jp005/ /cards/mai-valentine-2019-speed-duel-ss02-encs1/ 301
+/cards/yami-marik-2020-token-pack-2-tk02-jp003 /cards/yami-marik-2020-speed-duel-ss05-ens03/ 301
+/cards/yami-marik-2020-token-pack-2-tk02-jp003/ /cards/yami-marik-2020-speed-duel-ss05-ens03/ 301
+/cards/rx-78-2-gundam-1999-gundam-war-u-1 /cards/rx-78-2-gundam-1980-mini-card-4/ 301
+/cards/rx-78-2-gundam-1999-gundam-war-u-1/ /cards/rx-78-2-gundam-1980-mini-card-4/ 301
+/cards/amuro-ray-1999-gundam-war-ch-1 /cards/amuro-ray-1980-mini-card-20/ 301
+/cards/amuro-ray-1999-gundam-war-ch-1/ /cards/amuro-ray-1980-mini-card-20/ 301
+/cards/pegasus-seiya-2000-amada-trading-collection-1 /cards/pegasus-seiya-1988-fujiya-gum/ 301
+/cards/pegasus-seiya-2000-amada-trading-collection-1/ /cards/pegasus-seiya-1988-fujiya-gum/ 301
+/cards/demon-slayer-cards /cards/tanjiro-kamado-2020-wafer-1-1/ 301
+/cards/demon-slayer-cards/ /cards/tanjiro-kamado-2020-wafer-1-1/ 301
 # Dynamic rules (placeholders or *) must stay last. Cloudflare Pages counts
 # every rule below the first dynamic one against its 100 dynamic redirects
 # and silently drops the rest; 49 card redirects were lost that way.

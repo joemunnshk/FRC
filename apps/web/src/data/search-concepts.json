@@ -79,7 +79,11 @@
     "Rosie",
     "Alpha 5",
     "Cylon Centurion",
-    "KITT"
+    "KITT",
+    "ED-209",
+    "Bishop (Alien)",
+    "Ash (Alien)",
+    "Dorami"
   ],
   "droid": [
     "R2-D2",
@@ -579,7 +583,9 @@
     "The Count",
     "Blade",
     "Morbius",
-    "Count Orlok"
+    "Count Orlok",
+    "Edward Cullen",
+    "Alice Cullen"
   ],
   "dog": [
     "Pluto",
@@ -593,7 +599,9 @@
     "Wallace",
     "Rowlf the Dog",
     "Slinky Dog",
-    "Dug"
+    "Dug",
+    "Einstein (Back to the Future)",
+    "Zero (The Nightmare Before Christmas)"
   ],
   "cat": [
     "Sylvester",
@@ -606,7 +614,9 @@
     "The Cat in the Hat",
     "Doraemon",
     "Hachiware",
-    "The Cheshire Cat"
+    "The Cheshire Cat",
+    "Happy (Fairy Tail)",
+    "Dorami"
   ],
   "mouse": [
     "Mickey Mouse",
@@ -698,7 +708,9 @@
     "Nico Robin",
     "Portgas D. Ace",
     "Captain Hook",
-    "@One Piece"
+    "@One Piece",
+    "@Pirates of the Caribbean",
+    "Long John Silver"
   ],
   "detective": [
     "Sherlock Holmes",
@@ -708,7 +720,9 @@
     "Batman",
     "Scooby-Doo",
     "Shaggy Rogers",
-    "Velma Dinkley"
+    "Velma Dinkley",
+    "@Sherlock Holmes",
+    "@Detective Conan"
   ],
   "spy": [
     "James Bond",
@@ -748,7 +762,8 @@
     "Starro",
     "General Zod",
     "The Predator",
-    "Kang and Kodos"
+    "Kang and Kodos",
+    "@Alien"
   ],
   "dragon": [
     "Blue-Eyes White Dragon",
@@ -787,7 +802,9 @@
     "Inky",
     "Clyde",
     "Casper",
-    "Spooky"
+    "Spooky",
+    "Zero (The Nightmare Before Christmas)",
+    "Vigo"
   ],
   "clown": [
     "Krusty the Clown",
@@ -822,7 +839,8 @@
     "Dino",
     "Yoshi",
     "Tyrannosaurus Rex",
-    "Velociraptor"
+    "Velociraptor",
+    "Dilophosaurus"
   ],
   "spidey": [
     "Spider-Man",
@@ -855,7 +873,9 @@
     "Legolas",
     "Arwen",
     "Elrond",
-    "Galadriel"
+    "Galadriel",
+    "Buddy the Elf",
+    "Frieren"
   ],
   "dwarf": [
     "Gimli",
@@ -3519,7 +3539,8 @@
     "Chucky"
   ],
   "werewolf": [
-    "The Wolf Man"
+    "The Wolf Man",
+    "Jacob Black"
   ],
   "killer doll": [
     "Annabelle",
@@ -3544,7 +3565,8 @@
     "Sailor Mercury",
     "Sailor Mars",
     "Sailor Jupiter",
-    "Sailor Venus"
+    "Sailor Venus",
+    "Sakura Kinomoto"
   ],
   "mecha pilot": [
     "Shinji Ikari",
@@ -4414,5 +4436,129 @@
   "warrior princess": [
     "Xena",
     "Gabrielle"
+  ],
+  "xenomorph": [
+    "@Alien"
+  ],
+  "boxer": [
+    "@Rocky"
+  ],
+  "boxing": [
+    "@Rocky"
+  ],
+  "tribute": [
+    "@The Hunger Games"
+  ],
+  "panem": [
+    "@The Hunger Games"
+  ],
+  "back to the future": [
+    "@Back to the Future"
+  ],
+  "time travel": [
+    "@Back to the Future"
+  ],
+  "007": [
+    "@James Bond"
+  ],
+  "bond": [
+    "@James Bond"
+  ],
+  "dark crystal": [
+    "@The Dark Crystal"
+  ],
+  "jim henson": [
+    "@The Dark Crystal"
+  ],
+  "twilight": [
+    "@Twilight"
+  ],
+  "titan": [
+    "@Attack on Titan"
+  ],
+  "survey corps": [
+    "@Attack on Titan"
+  ],
+  "anime": [
+    "@Attack on Titan",
+    "@Doraemon",
+    "@Fairy Tail",
+    "@Lupin III",
+    "@Death Note",
+    "@Cowboy Bebop",
+    "@Neon Genesis Evangelion",
+    "@Fullmetal Alchemist",
+    "@Saint Seiya",
+    "@Inuyasha",
+    "@Ranma ½",
+    "@Cardcaptor Sakura",
+    "@Ghost in the Shell",
+    "@Akira",
+    "@Sword Art Online",
+    "@One-Punch Man",
+    "@Re:Zero",
+    "@Black Clover",
+    "@Detective Conan",
+    "@Crayon Shin-chan",
+    "@Frieren",
+    "@Dandadan",
+    "@Solo Leveling",
+    "@Oshi no Ko",
+    "@City Hunter",
+    "@Urusei Yatsura",
+    "@Fist of the North Star",
+    "@Mobile Suit Gundam",
+    "@Slam Dunk"
+  ],
+  "doraemon": [
+    "@Doraemon"
+  ],
+  "mecha": [
+    "@Mobile Suit Gundam",
+    "@Neon Genesis Evangelion"
+  ],
+  "knights of the zodiac": [
+    "@Saint Seiya"
+  ],
+  "archaeologist": [
+    "@Indiana Jones"
+  ],
+  "literature": [
+    "@Charles Dickens",
+    "@Shakespeare",
+    "@Sherlock Holmes",
+    "@Robin Hood",
+    "@Treasure Island",
+    "@Robinson Crusoe",
+    "@Gulliver’s Travels"
+  ],
+  "book": [
+    "@Charles Dickens",
+    "@Shakespeare",
+    "@Sherlock Holmes",
+    "@Robin Hood",
+    "@Treasure Island",
+    "@Robinson Crusoe",
+    "@Gulliver’s Travels"
+  ],
+  "case closed": [
+    "@Detective Conan"
+  ],
+  "christmas": [
+    "@Home Alone",
+    "@Elf",
+    "@The Nightmare Before Christmas",
+    "Ebenezer Scrooge"
+  ],
+  "halloween": [
+    "@The Nightmare Before Christmas",
+    "@Corpse Bride"
+  ],
+  "tim burton": [
+    "@The Nightmare Before Christmas",
+    "@Corpse Bride"
+  ],
+  "basketball": [
+    "@Slam Dunk"
   ]
 }

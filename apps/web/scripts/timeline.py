@@ -29,7 +29,7 @@ barbie-1990-mattel homer-simpson-1990-topps deadpool-1991-impel-x-force-3 harley
 lion-king-1994-skybox toy-story-1995-skybox pikachu-1996-club charizard-1996-club
 harry-potter-2000-mystery-at-hogwarts naruto-2002-bandai spongebob-2003-upper-deck potc-2004-sparrow
 got-2012-daenerys walter-white-2013-cryptozoic-breaking-p1 frozen-2014-topps minecraft-2015-steve
-grogu-2019-topps-now-11 demon-slayer-cards lorcana-2023-first-chapter rachel-green-2025-kakawow-phantom-pfr-b-02
+grogu-2019-topps-now-11 tanjiro-kamado-2020-wafer-1-1 lorcana-2023-first-chapter rachel-green-2025-kakawow-phantom-pfr-b-02
 """.split()
 
 TEXT = {

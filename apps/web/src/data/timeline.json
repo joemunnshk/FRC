@@ -921,17 +921,21 @@
  },
  {
   "kind": "first",
-  "id": "demon-slayer-cards",
+  "id": "tanjiro-kamado-2020-wafer-1-1",
   "year": 2020,
   "date": "2020",
   "name": "Tanjiro Kamado",
   "text": "His first card came with a wafer.",
-  "set": "Bandai 鬼滅の刃ウエハース series 1, released 24 February 2020 (Japan), 26 cards; Tanjiro & Nezuko visual card, card number unestablished",
-  "credit": null,
-  "image": "cards/demonslayer.jpg",
+  "set": "Bandai Demon Slayer wafer series 1 #1 (Japan, 24 February 2020, 26 cards)",
+  "credit": {
+   "what": "Scan from",
+   "name": "Anime Collection",
+   "url": "http://www.animecollection.fr/cartes.php?idl=67&idc=257&ids=550"
+  },
+  "image": "cards/tanjiro-kamado-2020-wafer-1-1.jpg",
   "w": 800,
   "h": 1120,
-  "turn": -1
+  "turn": 0
  },
  {
   "kind": "first",
