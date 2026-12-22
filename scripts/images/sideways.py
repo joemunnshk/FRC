@@ -35,7 +35,9 @@ EXTRA = {
     "lucas-sinclair-2017-loot-crate.jpg": -1,
     "dustin-henderson-2017-loot-crate.jpg": -1,
     "max-mayfield-2017-loot-crate.jpg": -1,
-    "powerpuff-2000-artbox-1.jpg": -1
+    "powerpuff-2000-artbox-1.jpg": -1,
+    "mother-brain-1989-opc-metroid-9.jpg": 1,
+    "carbuncle-1994-bandai-carddass-7.jpg": 1
 }
 # In rotate.tsv, but the artwork is upright as shown.
 UPRIGHT = ["sp-kyle.jpg", "alan-grant-1993-topps-jurassic-19.jpg"]
