@@ -234,3 +234,5 @@
 # and silently drops the rest; 49 card redirects were lost that way.
 /:list/checklist      /:list/                 301
 /:list/checklist/     /:list/                 301
+/timeline  /history/  301
+/timeline/  /history/  301
