@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "web": "npm run build:app --workspace=apps/web --prefix ../..",
+    "web": "cd ../web && npm_config_workspace= npm run build:app",
     "sync": "npm run web && cap sync",
     "test": "node scripts/test-app.mjs"
   },
