@@ -2,27 +2,43 @@
 
 # Privacy
 
-_Last updated: 15 December 2026_
+_Last updated: 22 December 2026_
 
-This page says what Fictional Rookie Cards (FRC) does with information about you. The site counts page views without identifying anyone, the company hosting it keeps server logs the way every web host does, and the correction form collects only what you choose to type into it.
+This page says what Fictional Rookie Cards (FRC) does with information about you. It covers the website, fictionalrookiecards.com, and the FRC apps for iPhone and Android. Where the apps work differently, the section on the apps says so. The site counts page views without identifying anyone, the company hosting it keeps server logs the way every web host does, and the correction form collects only what you choose to type into it.
 
 ## Who is responsible
 
-FRC is a hobby site run by one person, from Hong Kong. There is no company. Write to joe@fictionalrookiecards.com about anything on this page.
+FRC is a hobby project run by one person, from Hong Kong. There is no company. Write to joe@fictionalrookiecards.com about anything on this page.
 
-## What the site does not do
+## What the site and the apps do not do
 
 - No accounts, no login, no profiles, no personalisation.
-- No payments. The site takes no money and handles no card details.
+- No payments. FRC sells nothing and handles no card details. It may earn a commission from eBay links, which the section on links explains.
 - No advertising, no ad networks, no ad trackers.
-- No cookies set by the site.
+- No cookies set by FRC.
 - No tracking pixels, no fingerprinting scripts, no embedded social media widgets.
 - No newsletter and no mailing list.
 - No data sold or shared with anyone for marketing, because there is no data to sell.
 
-## Counting visits
+## The iPhone and Android apps
 
-The site uses Cloudflare Web Analytics, a script from Cloudflare that reports which pages are opened, the page a visitor came from, the country, the type of browser and device, and how fast pages load. Cloudflare says it uses no cookies or local storage for this and does not fingerprint visitors. FRC sees totals, not people.
+The apps carry the card details, the search and the timeline inside them, so those work without a connection. Searches run on your phone, and what you type is not sent anywhere.
+
+**Your lists.** The cards you mark as owned or wanted are saved on your phone. So are your Daily Game results. FRC never receives them. If your phone makes backups, with iCloud or Google for example, the backup may include them. Deleting the app deletes them from the phone.
+
+**Card photos.** Most photos are not inside the apps. They load from fictionalrookiecards.com as you browse, so Cloudflare receives the same technical information as when you visit the website, including your IP address and which photo you asked for. The section on server logs covers this.
+
+**No analytics.** The apps contain no analytics. They do not add to the page view total, and they do not use an advertising identifier.
+
+**Permissions.** The apps do not ask for your location, contacts or notifications. The correction form accepts photos. If you choose to take one for it, your phone may ask to let the app use the camera. The photo goes to the form and nowhere else.
+
+**Sharing.** The share button opens your phone's own share menu with a link to the card. FRC does not learn whether you shared it, or with whom.
+
+**The app stores.** Apple and Google run the stores and handle what they collect under their own privacy policies. They give FRC totals, such as the number of downloads, and crash reports from people who have agreed to share them.
+
+## Counting visits to the website
+
+The website uses Cloudflare Web Analytics, a script from Cloudflare that reports which pages are opened, the page a visitor came from, the country, the type of browser and device, and how fast pages load. Cloudflare says it uses no cookies or local storage for this and does not fingerprint visitors. FRC sees totals, not people.
 
 The footer also shows a running total of page views. It is a single number kept in a Cloudflare database. Nothing about the visitor is stored with it.
 
@@ -38,13 +54,23 @@ There is no way to read the site without your request reaching Cloudflare, in th
 
 ## Your browser's own storage
 
-The site may keep interface preferences in your browser's local storage, such as which filter or view you last used. That stays on your own device. It is not a cookie, it is not sent anywhere, and FRC never sees it. Clearing your browser's data for the site removes it.
+The website keeps two things in your browser. The Daily Game saves your picks and your results, so you can come back to them. The card lists save the search and filters you were using and how far down you had gone, so the back link returns you to the same place. Your browser forgets that when you close the tab.
 
-At the time of writing the site stores nothing in local storage at all.
+Neither is a cookie, neither is sent anywhere, and FRC never sees them. Clearing your browser's data for the site removes both.
+
+## Fonts from Google
+
+The website loads its typefaces from Google Fonts. Your browser asks Google's servers for them, so Google receives your IP address and your browser's user agent string. Google's privacy policy covers what it does with them. The apps carry their own copies and do not contact Google for fonts.
+
+## Links to eBay and other sites
+
+Card pages link to eBay, Mercari, grading companies and sources. Nothing is sent to those sites until you open a link. After that, their own privacy policies apply.
+
+The eBay links carry a code that tells eBay the visit came from FRC. If you buy something, eBay may pay FRC a commission. eBay uses its own cookies to work that out. FRC sees reports of clicks and sales from eBay, not who you are.
 
 ## The correction form
 
-The form at https://tally.so/r/EqWoXN is hosted by Tally. When you open it you are on Tally's site rather than on Cloudflare Pages, so Tally's own terms and privacy notice apply to that visit alongside this page.
+The form on the Suggest Changes page, on the website and in the apps, is run by Tally and loaded from tally.so. Opening that page contacts Tally's servers, even if you send nothing. Tally's own terms and privacy notice apply to the form alongside this page.
 
 The form collects:
 
@@ -52,7 +78,7 @@ The form collects:
 - A name or handle, if you give one, so you can be credited.
 - An email address, if you give one. It is optional. It is used to come back to you about your submission and nothing else. There is no list to be added to.
 - Any photograph or file you upload.
-- Four hidden fields that the site fills in for you, naming the card entry and the page you came from, so a report arrives attached to the right entry.
+- Four hidden fields that FRC fills in for you, naming the card entry and the page you came from, so a report arrives attached to the right entry.
 - Whatever Tally records about the submission itself, such as the time and the technical details of the request. Tally's privacy notice covers that part.
 
 Tally handles this on FRC's behalf, as a processor. Submissions arrive by email and are stored in the Tally account, where FRC can read, export and delete them.
@@ -69,7 +95,7 @@ Copyright notices and counter-notices are an exception to the general rule about
 
 ## Children
 
-The site is a reference database about trading cards, and it is fine for anyone to read. It is not aimed at children. Reading it needs no account and no personal details.
+FRC is a reference database about trading cards, and it is fine for anyone to read. Neither the site nor the apps are aimed at children. Reading it needs no account and no personal details.
 
 The correction form is different, because it asks for an optional email address and accepts uploads. Do not use the form if you are under 13, or under 16 where the law in your country sets that age. If you are a parent or guardian and you think a child has sent something through the form, write to joe@fictionalrookiecards.com and it will be deleted.
 
@@ -84,15 +110,15 @@ The correction form is different, because it asks for an optional email address 
 
 ## Your rights
 
-Wherever you live, you can write to joe@fictionalrookiecards.com and ask what the site holds about you, ask for it to be corrected, or ask for it to be deleted. If you sent a photograph and want it taken down, say so and it comes down. You do not have to give a reason, and there is no fee.
+Wherever you live, you can write to joe@fictionalrookiecards.com and ask what FRC holds about you, ask for it to be corrected, or ask for it to be deleted. The lists saved in the apps are only on your phone, so FRC has no copy to send or delete. If you sent a photograph and want it taken down, say so and it comes down. You do not have to give a reason, and there is no fee.
 
 ### If you are in the EU, the UK or Switzerland
 
-FRC is the data controller for the correction form and for email correspondence. Cloudflare and Tally handle data for their own purposes as well, so for the parts they collect themselves they are controllers in their own right.
+FRC is the data controller for the correction form and for email correspondence. Cloudflare, Tally and Google handle data for their own purposes as well, so for the parts they collect themselves they are controllers in their own right.
 
 The lawful basis for each kind of data:
 
-- Legitimate interests, under Article 6(1)(f), for running a free reference database, checking a claim before publishing it, and keeping a record of why an entry says what it says.
+- Legitimate interests, under Article 6(1)(f), for running a free reference database and counting visits to it, checking a claim before publishing it, and keeping a record of why an entry says what it says.
 - Consent, under Article 6(1)(a), for an email address you chose to give. You can withdraw that consent at any time by asking for the address to be deleted.
 - Legal obligation and legitimate interests, under Article 6(1)(c) and Article 6(1)(f), for keeping copyright notices and the correspondence about them.
 
@@ -110,7 +136,7 @@ There is no automated decision-making or profiling to object to. The site does n
 
 To use any of these rights, write to joe@fictionalrookiecards.com. The law allows a month to reply. One person reads the mailbox and the aim is days rather than weeks.
 
-Data leaving the EU and the UK: Cloudflare and Tally are the ones moving data across borders here, not FRC, and each relies on its own safeguards for that, such as standard contractual clauses. Their privacy notices set out the detail. FRC reads the mailbox in Hong Kong.
+Data leaving the EU and the UK: Cloudflare, Tally and Google are the ones moving data across borders here, not FRC, and each relies on its own safeguards for that, such as standard contractual clauses. Their privacy notices set out the detail. FRC reads the mailbox in Hong Kong.
 
 Complaints: if you think your data has been mishandled, say so at joe@fictionalrookiecards.com first, because most of it is fixable the same day. You can also complain to a data protection authority. In the UK that is the Information Commissioner's Office. In the EU it is the authority for the country you live in.
 
