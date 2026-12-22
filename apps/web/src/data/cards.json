@@ -53985,6 +53985,243 @@
     "note": "Carddass Masters were sold in shop packs, so this counts as a standard card here, although some collectors class every Carddass as an oddball. Card #43 is the Street Fighter Zero 2 artwork of Akuma, there called Gouki, face to face with Ryu; his own character card in the set is #70."
   },
   {
+    "id": "t-hawk-1994-bandai-carddass-ssf2-4",
+    "franchise": "Street Fighter",
+    "character": "T. Hawk",
+    "year": 1994,
+    "setInfo": "Bandai Carddass Super Street Fighter II #4 prism, T. Hawk (Japan, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "t-hawk-1994-bandai-carddass-ssf2-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "T. Hawk’s first card found. It is a vending-machine Carddass, so an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "t-hawk-1994-upper-deck-street-fighter-movie-45"
+  },
+  {
+    "id": "t-hawk-1994-upper-deck-street-fighter-movie-45",
+    "franchise": "Street Fighter",
+    "character": "T. Hawk",
+    "year": 1994,
+    "setInfo": "Upper Deck Street Fighter: The Movie #45 ‘T. Hawk’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "t-hawk-1994-upper-deck-street-fighter-movie-45.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "T. Hawk’s first standard card found. It shows the actor from the film. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "fei-long-1994-bandai-carddass-ssf2-5",
+    "franchise": "Street Fighter",
+    "character": "Fei Long",
+    "year": 1994,
+    "setInfo": "Bandai Carddass Super Street Fighter II #5 prism, Fei Long (Japan, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fei-long-1994-bandai-carddass-ssf2-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Fei Long’s first card found. It is a vending-machine Carddass, so an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "fei-long-1997-bandai-all-capcom-world-67"
+  },
+  {
+    "id": "fei-long-1997-bandai-all-capcom-world-67",
+    "franchise": "Street Fighter",
+    "character": "Fei Long",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters All Capcom World #67 ‘Fei Long’ (Japan, March 1997, 184 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Fei Long’s first standard card found. Carddass Masters were sold in shop packs, so this counts as a standard card here, although some collectors class every Carddass as an oddball. No good photo has been found.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dee-jay-1994-bandai-carddass-ssf2-6",
+    "franchise": "Street Fighter",
+    "character": "Dee Jay",
+    "year": 1994,
+    "setInfo": "Bandai Carddass Super Street Fighter II #6 prism, Dee Jay (Japan, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dee-jay-1994-bandai-carddass-ssf2-6.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Dee Jay’s first card found. It is a vending-machine Carddass, so an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "dee-jay-1994-upper-deck-street-fighter-movie-32"
+  },
+  {
+    "id": "dee-jay-1994-upper-deck-street-fighter-movie-32",
+    "franchise": "Street Fighter",
+    "character": "Dee Jay",
+    "year": 1994,
+    "setInfo": "Upper Deck Street Fighter: The Movie #32 ‘Dee Jay Grabs The Cash’ (USA, 1994, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dee-jay-1994-upper-deck-street-fighter-movie-32.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Dee Jay’s first standard card found. It shows the actor from the film. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "dan-hibiki-1995-bandai-carddass-sf-zero-44",
+    "franchise": "Street Fighter",
+    "character": "Dan Hibiki",
+    "year": 1995,
+    "setInfo": "Bandai Carddass Street Fighter Zero Part 2 #44 prism, Dan (Japan, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dan-hibiki-1995-bandai-carddass-sf-zero-44.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card calls Dan the thirteenth fighter. It is a vending-machine Carddass, so an oddball. An undated GAMEST telephone card also shows him with a 1995 copyright.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "dan-hibiki-1997-bandai-all-capcom-world-88"
+  },
+  {
+    "id": "dan-hibiki-1997-bandai-all-capcom-world-88",
+    "franchise": "Street Fighter",
+    "character": "Dan Hibiki",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters All Capcom World #88 ‘Dan’ (Japan, March 1997, 184 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dan-hibiki-1997-bandai-all-capcom-world-88.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Dan’s first standard card of his own. Carddass Masters were sold in shop packs, so this counts as a standard card here, although some collectors class every Carddass as an oddball. A faint drawing on the back of checklist #5 also seems to be Dan.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sakura-kasugano-1997-bandai-all-capcom-world-3",
+    "franchise": "Street Fighter",
+    "character": "Sakura Kasugano",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters All Capcom World #3 (Japan, March 1997, 184 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sakura-kasugano-1997-bandai-all-capcom-world-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Sakura is drawn on the back of card #3. The front is part of a puzzle picture. Carddass Masters were sold in shop packs, so this counts as a standard card here, although some collectors class every Carddass as an oddball. Bandai’s 1997 Street Fighter Zero 2 Carddass show her too, but their month is not known.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cody-1990-gamest-phone-card-unnumbered",
+    "franchise": "Street Fighter",
+    "character": "Cody",
+    "year": 1990,
+    "setInfo": "GAMEST Final Fight video telephone card, unnumbered (Japan, about 1990)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cody-1990-gamest-phone-card-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cody shares this card equally with the other two heroes of Final Fight. The copyright is 1989, and the 1990 date is an estimate. A telephone card is an oddball. No standard card of him has been confirmed.",
+    "noteKind": "open",
+    "oddball": true
+  },
+  {
+    "id": "guy-1990-gamest-phone-card-unnumbered",
+    "franchise": "Street Fighter",
+    "character": "Guy",
+    "year": 1990,
+    "setInfo": "GAMEST Final Fight video telephone card, unnumbered (Japan, about 1990)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "guy-1990-gamest-phone-card-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Guy shares this card equally with the other two heroes of Final Fight. The copyright is 1989, and the 1990 date is an estimate. A telephone card is an oddball.",
+    "noteKind": "open",
+    "oddball": true,
+    "ordinaryInstead": "guy-1997-bandai-all-capcom-world-82"
+  },
+  {
+    "id": "guy-1997-bandai-all-capcom-world-82",
+    "franchise": "Street Fighter",
+    "character": "Guy",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters All Capcom World #82 ‘Guy’ (Japan, March 1997, 184 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "guy-1997-bandai-all-capcom-world-82.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Guy’s first standard card of his own found. Carddass Masters were sold in shop packs, so this counts as a standard card here, although some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
+  },
+  {
     "id": "shang-tsung-1994-classic-games-1",
     "franchise": "Mortal Kombat",
     "character": "Shang Tsung",
@@ -54147,6 +54384,148 @@
     "noteKind": "info"
   },
   {
+    "id": "baraka-1994-classic-games-p5",
+    "franchise": "Mortal Kombat",
+    "character": "Baraka",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) Arcade Preview #P5 ‘Baraka’ (USA, 1994, one in six packs)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "baraka-1994-classic-games-p5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Baraka’s first card found. It is one of five insert cards that previewed Mortal Kombat II.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mileena-1994-classic-games-p2",
+    "franchise": "Mortal Kombat",
+    "character": "Mileena",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) Arcade Preview #P2 ‘Mileena’ (USA, 1994, one in six packs)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mileena-1994-classic-games-p2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mileena’s first card found. It is one of five insert cards that previewed Mortal Kombat II.",
+    "noteKind": "info"
+  },
+  {
+    "id": "reptile-1994-classic-games-p3",
+    "franchise": "Mortal Kombat",
+    "character": "Reptile",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) Arcade Preview #P3 ‘Reptile’ (USA, 1994, one in six packs)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "reptile-1994-classic-games-p3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Reptile’s first card found. It is one of five insert cards that previewed Mortal Kombat II.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kung-lao-1994-classic-games-p1",
+    "franchise": "Mortal Kombat",
+    "character": "Kung Lao",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat (First Series) Arcade Preview #P1 ‘Kung Lao’ (USA, 1994, one in six packs)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kung-lao-1994-classic-games-p1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kung Lao’s first card found. It is one of five insert cards that previewed Mortal Kombat II.",
+    "noteKind": "info"
+  },
+  {
+    "id": "jax-briggs-1994-classic-games-mkii-5",
+    "franchise": "Mortal Kombat",
+    "character": "Jax Briggs",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat II #5 ‘Jax’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jax-briggs-1994-classic-games-mkii-5.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Jax’s first card found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "noob-saibot-1994-classic-games-mkii-e3",
+    "franchise": "Mortal Kombat",
+    "character": "Noob Saibot",
+    "year": 1994,
+    "setInfo": "Classic Games Mortal Kombat II Elite #E3 ‘Noob Saibot’ (USA, 1994, 5 in 384 packs)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "noob-saibot-1994-classic-games-mkii-e3.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Noob Saibot’s first card found. He is all black in the game, so the dark figure on the left is him. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cyrax-1995-midway-mk3-cy",
+    "franchise": "Mortal Kombat",
+    "character": "Cyrax",
+    "year": 1995,
+    "setInfo": "Midway Mortal Kombat 3 #CY ‘Cyrax’ (USA, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "cyrax-1995-midway-mk3-cy.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cyrax’s first card found. Midway gave these cards out to promote the game, so they are oddballs. No standard card of him has been found. The photo carries a COMC watermark, so a clean one is wanted.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
     "id": "dr-wily-1992-bandai-rockman-4",
     "franchise": "Mega Man",
     "character": "Dr. Wily",
@@ -54223,6 +54602,109 @@
       "ordinary-only"
     ],
     "note": "His own card in Artbox's 2004 set, the first Mega Man cards sold in packs.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mega-man-x-1993-bandai-carddass-1",
+    "franchise": "Mega Man",
+    "character": "Mega Man X",
+    "year": 1993,
+    "setInfo": "Bandai Carddass Rockman X Part 1 #1 prism (Japan, 1993)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mega-man-x-1993-bandai-carddass-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "X wears his full white armour on card #1. It is a vending-machine Carddass, so an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "mega-man-x-1997-bandai-all-capcom-world-179"
+  },
+  {
+    "id": "mega-man-x-1997-bandai-all-capcom-world-179",
+    "franchise": "Mega Man",
+    "character": "Mega Man X",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters All Capcom World #179 ‘Rockman X’ (Japan, March 1997, 184 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mega-man-x-1997-bandai-all-capcom-world-179.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "X leads the cast on this Capcom game history card. Carddass Masters were sold in shop packs, so this counts as a standard card here, although some collectors class every Carddass as an oddball.",
+    "noteKind": "info"
+  },
+  {
+    "id": "zero-1993-bandai-carddass-5",
+    "franchise": "Mega Man",
+    "character": "Zero",
+    "year": 1993,
+    "setInfo": "Bandai Carddass Rockman X Part 1 #5 prism (Japan, 1993)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zero-1993-bandai-carddass-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Zero stands behind X in this group picture. His own card in the set is #14. It is a vending-machine Carddass, so an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "zero-1997-bandai-all-capcom-world-179",
+    "cameo": true,
+    "starringInstead": "zero-2004-artbox-mega-man-20"
+  },
+  {
+    "id": "zero-1997-bandai-all-capcom-world-179",
+    "franchise": "Mega Man",
+    "character": "Zero",
+    "year": 1997,
+    "setInfo": "Bandai Carddass Masters All Capcom World #179 ‘Rockman X’ (Japan, March 1997, 184 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zero-1997-bandai-all-capcom-world-179.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Zero is behind X in the same group picture. Carddass Masters were sold in shop packs, so this counts as a standard card here, although some collectors class every Carddass as an oddball.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "zero-2004-artbox-mega-man-20"
+  },
+  {
+    "id": "zero-2004-artbox-mega-man-20",
+    "franchise": "Mega Man",
+    "character": "Zero",
+    "year": 2004,
+    "setInfo": "Artbox Mega Man #20 ‘Zero’ (USA, 2004, 45 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zero-2004-artbox-mega-man-20.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Zero has the card to himself, in his later design with the beam sabre. The photo carries a COMC watermark, so a clean one is wanted.",
     "noteKind": "info"
   },
   {
@@ -55474,6 +55956,45 @@
     "noteKind": "info"
   },
   {
+    "id": "richter-belmont-1997-konami-akumajo-unnumbered",
+    "franchise": "Castlevania",
+    "character": "Richter Belmont",
+    "year": 1997,
+    "setInfo": "Konami Akumajo Dracula X: Gekka no Yasoukyoku telephone card set (CE043), Richter card, unnumbered (Japan, 20 March 1997, framed set of four with Alucard, Maria and Dracula)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Richter has his own card in the same framed set as Alucard’s. A telephone card is an oddball. No photo of it has been found.",
+    "noteKind": "info",
+    "released": "1997-03-20",
+    "oddball": true,
+    "ordinaryInstead": "richter-belmont-1999-konami-collection-14"
+  },
+  {
+    "id": "richter-belmont-1999-konami-collection-14",
+    "franchise": "Castlevania",
+    "character": "Richter Belmont",
+    "year": 1999,
+    "setInfo": "Konami Collection Card Akumajo Dracula X: Gekka no Yasoukyoku #14 (Japan, January 1999, 57 cards, 10 per pack)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "richter-belmont-1999-konami-collection-14.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "This puzzle card shows Richter’s face and joins others to make a full figure. It is his first standard card found. Card #13 should hold the other half of his face, but has not been seen.",
+    "noteKind": "open"
+  },
+  {
     "id": "leon-s-kennedy-1998-bandai-carddass-109",
     "franchise": "Resident Evil",
     "character": "Leon S. Kennedy",
@@ -55489,24 +56010,6 @@
       "ordinary-only"
     ],
     "note": "Leon's first standard card is #109 in Bandai's All Capcom World '98, a Carddass Masters set from May 1998 that gives Biohazard 2 cards #109 to #117, starting with Leon in his R.P.D. uniform. Carddass Masters is counted as a standard set on this site.",
-    "noteKind": "info"
-  },
-  {
-    "id": "kazuya-mishima-1998-namco-official-001",
-    "franchise": "Tekken",
-    "character": "Kazuya Mishima",
-    "year": 1998,
-    "setInfo": "Namco Official Collection Card Vol. 1 #001 'Introduce' (Tekken), made by Epoch (Japan, mid-January 1998)",
-    "rawPriceUsd": "",
-    "priceBasis": "none",
-    "image": "kazuya-mishima-1998-namco-official-001.jpg",
-    "noCardReason": "",
-    "mediaRank": null,
-    "revenueBillions": null,
-    "categories": [
-      "rookies"
-    ],
-    "note": "Card #001 of Namco's first Official Collection Card set introduces the original Tekken with Kazuya front and centre, fist raised, ahead of the rest of the cast. His own character card is #002. A Tokuma Shoten PlayStation magazine telephone card showing a crowd of Tekken fighters has no confirmed date and could be earlier.",
     "noteKind": "info"
   },
   {
@@ -55563,6 +56066,244 @@
       "ordinary-only"
     ],
     "note": "The first standard card we found with Heihachi as its subject. These cards were sold in small paper packs in Japanese sweet shops. He is also #25 in the same set. The backs carry a group picture of the cast, so he appears in the background on lower numbers too. The year comes from a seller, as the cards are not dated.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kazuya-mishima-1996-ohsato-tekken-2-3",
+    "franchise": "Tekken",
+    "character": "Kazuya Mishima",
+    "year": 1996,
+    "setInfo": "Ohsato Tekken 2 Super Action Card #3 ‘Kazuya’, prism (Japan, 1996, 33 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kazuya-mishima-1996-ohsato-tekken-2-3.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kazuya’s first card found, and a standard one. It is two years older than his 1998 Namco card. These cards were sold in small paper packs in Japan. The year comes from a seller, as the cards are not dated.",
+    "noteKind": "info"
+  },
+  {
+    "id": "nina-williams-1995-namco-phone-card-unnumbered",
+    "franchise": "Tekken",
+    "character": "Nina Williams",
+    "year": 1995,
+    "setInfo": "Namco Tekken 2 telephone card, Nina Williams, unnumbered (Japan, copyright 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nina-williams-1995-namco-phone-card-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Nina has this telephone card to herself. It is an oddball, and the year comes from the copyright line. She is also a small figure on Heihachi’s telephone card with the same copyright years.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "nina-williams-1996-ohsato-tekken-2-2"
+  },
+  {
+    "id": "nina-williams-1996-ohsato-tekken-2-2",
+    "franchise": "Tekken",
+    "character": "Nina Williams",
+    "year": 1996,
+    "setInfo": "Ohsato Tekken 2 Super Action Card #2 ‘Nina’, prism (Japan, 1996, 33 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nina-williams-1996-ohsato-tekken-2-2.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Nina’s first standard card found. These cards were sold in small paper packs in Japan. The year comes from a seller, as the cards are not dated. The backs carry a group picture of the cast.",
+    "noteKind": "info"
+  },
+  {
+    "id": "paul-phoenix-1995-namco-phone-card-unnumbered",
+    "franchise": "Tekken",
+    "character": "Paul Phoenix",
+    "year": 1995,
+    "setInfo": "Namco ‘Tekken 2’ telephone card, unnumbered (Japan, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "paul-phoenix-1995-namco-phone-card-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Paul is a small figure at the lower left, with his back half turned, on Heihachi’s phone card. The year comes from the copyright line, which reads 1994 and 1995. A telephone card is an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "paul-phoenix-1996-ohsato-tekken-2-7",
+    "cameo": true,
+    "starringInstead": "paul-phoenix-1996-ohsato-tekken-2-7"
+  },
+  {
+    "id": "paul-phoenix-1996-ohsato-tekken-2-7",
+    "franchise": "Tekken",
+    "character": "Paul Phoenix",
+    "year": 1996,
+    "setInfo": "Ohsato Tekken 2 Super Action Card #7 ‘Paul’, prism (Japan, 1996, 33 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "paul-phoenix-1996-ohsato-tekken-2-7.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "Paul’s first standard card found. These cards were sold in small paper packs in Japan. The year comes from a seller, as the cards are not dated. The backs carry a group picture of the cast.",
+    "noteKind": "info"
+  },
+  {
+    "id": "king-1996-namco-phone-card-unnumbered",
+    "franchise": "Tekken",
+    "character": "King",
+    "year": 1996,
+    "setInfo": "Namco ‘Tekken 2’ telephone card, unnumbered (Japan, copyright 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "king-1996-namco-phone-card-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "King is at the back on the left, in his jaguar mask, in this group picture. The card was not for sale, and the year comes from the copyright line. A telephone card is an oddball. The Ohsato cards are also from 1996, and which came first is not known.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "king-1996-ohsato-tekken-2-4",
+    "cameo": true,
+    "starringInstead": "king-1996-ohsato-tekken-2-4"
+  },
+  {
+    "id": "king-1996-ohsato-tekken-2-4",
+    "franchise": "Tekken",
+    "character": "King",
+    "year": 1996,
+    "setInfo": "Ohsato Tekken 2 Super Action Card #4 ‘King’, prism (Japan, 1996, 33 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "king-1996-ohsato-tekken-2-4.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "King’s first standard card found. These cards were sold in small paper packs in Japan. The year comes from a seller, as the cards are not dated. The backs carry a group picture of the cast.",
+    "noteKind": "info"
+  },
+  {
+    "id": "yoshimitsu-1996-namco-phone-card-unnumbered",
+    "franchise": "Tekken",
+    "character": "Yoshimitsu",
+    "year": 1996,
+    "setInfo": "Namco ‘Tekken 2’ telephone card, unnumbered (Japan, copyright 1996)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yoshimitsu-1996-namco-phone-card-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Yoshimitsu is sitting at the lower right with his sword in this group picture. The card was not for sale, and the year comes from the copyright line. A telephone card is an oddball. The Ohsato cards are also from 1996, and which came first is not known.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "yoshimitsu-1996-ohsato-tekken-2-8",
+    "cameo": true,
+    "starringInstead": "yoshimitsu-1996-ohsato-tekken-2-8"
+  },
+  {
+    "id": "yoshimitsu-1996-ohsato-tekken-2-8",
+    "franchise": "Tekken",
+    "character": "Yoshimitsu",
+    "year": 1996,
+    "setInfo": "Ohsato Tekken 2 Super Action Card #8 ‘Yoshimitsu’, prism (Japan, 1996, 33 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yoshimitsu-1996-ohsato-tekken-2-8.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "Yoshimitsu’s first standard card found. These cards were sold in small paper packs in Japan. The year comes from a seller, as the cards are not dated. The backs carry a group picture of the cast.",
+    "noteKind": "info"
+  },
+  {
+    "id": "law-1995-namco-phone-card-unnumbered",
+    "franchise": "Tekken",
+    "character": "Marshall Law",
+    "year": 1995,
+    "setInfo": "Namco ‘Tekken 2’ telephone card, unnumbered (Japan, 1995)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "law-1995-namco-phone-card-unnumbered.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Marshall Law is a small figure in black trousers at the lower left on Heihachi’s phone card. The year comes from the copyright line, which reads 1994 and 1995. A telephone card is an oddball.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "law-1996-ohsato-tekken-2-11",
+    "cameo": true,
+    "starringInstead": "law-1996-ohsato-tekken-2-11"
+  },
+  {
+    "id": "law-1996-ohsato-tekken-2-11",
+    "franchise": "Tekken",
+    "character": "Marshall Law",
+    "year": 1996,
+    "setInfo": "Ohsato Tekken 2 Super Action Card #11 ‘Marshall Law’ (Japan, 1996, 33 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "law-1996-ohsato-tekken-2-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only",
+      "starring-only"
+    ],
+    "note": "Marshall Law’s first standard card found. These cards were sold in small paper packs in Japan. The year comes from a seller, as the cards are not dated. The backs carry a group picture of the cast.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ling-xiaoyu-1998-namco-official-63",
+    "franchise": "Tekken",
+    "character": "Ling Xiaoyu",
+    "year": 1998,
+    "setInfo": "Namco Official Collection Card Vol. 1 #063 ‘Ling Xiaoyu’ (Tekken), made by Epoch (Japan, mid-January 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ling-xiaoyu-1998-namco-official-63.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Ling Xiaoyu’s first dated card, and a standard one. Undated Tekken 3 telephone cards from Namco could be earlier.",
     "noteKind": "info"
   },
   {
@@ -72120,5 +72861,567 @@
   ],
   "note": "The first card we found of Specter, from packs sold for the second game. The set is dated 2002 but the month is not known. The game came out in Japan on 18 July 2002. We found no card of him from the first game.",
   "noteKind": "info"
+},
+{
+  "id": "terry-bogard-1992-takara-barcode-battler-1",
+  "franchise": "Fatal Fury",
+  "character": "Terry Bogard",
+  "year": 1992,
+  "setInfo": "Takara Barcode Battler II Fatal Fury #01 ‘Terry Bogard’ (Japan, 1992)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Terry punches Billy Kane on card #01. These cards were made to swipe through the Barcode Battler II machine, so they are oddballs.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "terry-bogard-1997-gamest-snk-unnumbered"
+},
+{
+  "id": "terry-bogard-1997-gamest-snk-unnumbered",
+  "franchise": "Fatal Fury",
+  "character": "Terry Bogard",
+  "year": 1997,
+  "setInfo": "Shinseisha GAMEST Collection SNK Trading Cards Round 1, ‘Terry Bogard’, unnumbered (Japan, about 1997, 135 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "terry-bogard-1997-gamest-snk-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Terry Bogard’s first standard card found. It comes from the Real Bout Fatal Fury Special part of the set. The cards have no numbers, and the exact release date is not confirmed.",
+  "noteKind": "info"
+},
+{
+  "id": "andy-bogard-1992-takara-barcode-battler-5",
+  "franchise": "Fatal Fury",
+  "character": "Andy Bogard",
+  "year": 1992,
+  "setInfo": "Takara Barcode Battler II Fatal Fury #05 ‘Andy Bogard’ (Japan, 1992)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Andy’s lowest numbered card in the set. These cards were made to swipe through the Barcode Battler II machine, so they are oddballs. No photo of the whole card has been found.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "andy-bogard-1997-gamest-snk-unnumbered"
+},
+{
+  "id": "andy-bogard-1997-gamest-snk-unnumbered",
+  "franchise": "Fatal Fury",
+  "character": "Andy Bogard",
+  "year": 1997,
+  "setInfo": "Shinseisha GAMEST Collection SNK Trading Cards Round 1, ‘Andy Bogard’, unnumbered (Japan, about 1997, 135 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "andy-bogard-1997-gamest-snk-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Andy Bogard’s first standard card found. It comes from the Real Bout Fatal Fury Special part of the set. The cards have no numbers, and the exact release date is not confirmed.",
+  "noteKind": "info"
+},
+{
+  "id": "mai-shiranui-1992-yuu-fatal-fury-2-8",
+  "franchise": "Fatal Fury",
+  "character": "Mai Shiranui",
+  "year": 1992,
+  "setInfo": "YUU Fatal Fury 2 ‘Card-jan’ #08 (Japan, copyright 1992)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mai-shiranui-1992-yuu-fatal-fury-2-8.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Mai stands among eight fighters on this vending-machine card. Her own card in the set is #20. Cards #01 to #05 have not all been seen, so a lower number is possible.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "mai-shiranui-1997-gamest-snk-unnumbered",
+  "cameo": true,
+  "starringInstead": "mai-shiranui-1997-gamest-snk-unnumbered"
+},
+{
+  "id": "mai-shiranui-1997-gamest-snk-unnumbered",
+  "franchise": "Fatal Fury",
+  "character": "Mai Shiranui",
+  "year": 1997,
+  "setInfo": "Shinseisha GAMEST Collection SNK Trading Cards Round 1, ‘Mai Shiranui’, unnumbered (Japan, about 1997, 135 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mai-shiranui-1997-gamest-snk-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only",
+    "starring-only"
+  ],
+  "note": "Mai Shiranui’s first standard card found. It comes from the Real Bout Fatal Fury Special part of the set. The cards have no numbers, and the exact release date is not confirmed.",
+  "noteKind": "info"
+},
+{
+  "id": "geese-howard-1992-takara-barcode-battler-30",
+  "franchise": "Fatal Fury",
+  "character": "Geese Howard",
+  "year": 1992,
+  "setInfo": "Takara Barcode Battler II Fatal Fury #30 ‘Geese Howard’ (Japan, 1992)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "geese-howard-1992-takara-barcode-battler-30.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Geese’s own card, and the lowest number that names him. These cards were made to swipe through the Barcode Battler II machine, so they are oddballs. The photo shows the back, which pictures him too.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "geese-howard-1997-gamest-snk-unnumbered"
+},
+{
+  "id": "geese-howard-1997-gamest-snk-unnumbered",
+  "franchise": "Fatal Fury",
+  "character": "Geese Howard",
+  "year": 1997,
+  "setInfo": "Shinseisha GAMEST Collection SNK Trading Cards Round 1, ‘Geese Howard’, unnumbered (Japan, about 1997, 135 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "geese-howard-1997-gamest-snk-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Geese Howard’s first standard card found. It comes from the Real Bout Fatal Fury Special part of the set. The cards have no numbers, and the exact release date is not confirmed.",
+  "noteKind": "info"
+},
+{
+  "id": "kyo-kusanagi-1994-yuu-kof94-1",
+  "franchise": "The King of Fighters",
+  "character": "Kyo Kusanagi",
+  "year": 1994,
+  "setInfo": "YUU The King of Fighters ’94 #KOF-I ‘Hero Team’ (Japan, 1994)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kyo-kusanagi-1994-yuu-kof94-1.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Kyo stands in the middle of his team on the first card of the set, and is alone on the back. It is a vending-machine card, so an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "kyo-kusanagi-1997-gamest-snk-unnumbered"
+},
+{
+  "id": "kyo-kusanagi-1997-gamest-snk-unnumbered",
+  "franchise": "The King of Fighters",
+  "character": "Kyo Kusanagi",
+  "year": 1997,
+  "setInfo": "Shinseisha GAMEST Collection SNK Trading Cards Round 1, ‘Kyo Kusanagi’, unnumbered (Japan, about 1997, 135 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kyo-kusanagi-1997-gamest-snk-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Kyo Kusanagi’s first standard card found. It comes from the KOF ’96 Illustration Gallery part of the set. The cards have no numbers, and the exact release date is not confirmed.",
+  "noteKind": "info"
+},
+{
+  "id": "iori-yagami-1995-yuu-kof95-12",
+  "franchise": "The King of Fighters",
+  "character": "Iori Yagami",
+  "year": 1995,
+  "setInfo": "YUU The King of Fighters ’95 ‘Card-jan’ #12 (Japan, 1995)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "iori-yagami-1995-yuu-kof95-12.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Iori’s portrait is one of four on the back. The front shows Kyo. It is a vending-machine card, so an oddball. Cards #01 to #11 have not all been seen.",
+  "noteKind": "open",
+  "oddball": true,
+  "ordinaryInstead": "iori-yagami-1997-gamest-snk-unnumbered",
+  "cameo": true,
+  "starringInstead": "iori-yagami-1997-gamest-snk-unnumbered"
+},
+{
+  "id": "iori-yagami-1997-gamest-snk-unnumbered",
+  "franchise": "The King of Fighters",
+  "character": "Iori Yagami",
+  "year": 1997,
+  "setInfo": "Shinseisha GAMEST Collection SNK Trading Cards Round 1, ‘Iori Yagami’, unnumbered (Japan, about 1997, 135 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "iori-yagami-1997-gamest-snk-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only",
+    "starring-only"
+  ],
+  "note": "Iori Yagami’s first standard card found. It comes from the KOF ’97 part of the set. The cards have no numbers, and the exact release date is not confirmed.",
+  "noteKind": "info"
+},
+{
+  "id": "banjo-1997-nintendo-official-magazine-unnumbered",
+  "franchise": "Banjo-Kazooie",
+  "character": "Banjo",
+  "year": 1997,
+  "setInfo": "Nintendo All-Star Battle Cards ‘Banjo’, unnumbered (UK, 1997, 20 characters, free with Nintendo Official Magazine 63)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "banjo-1997-nintendo-official-magazine-unnumbered.jpg",
+  "credit": {
+    "what": "Scan from",
+    "name": "Super Mario Wiki",
+    "url": "https://www.mariowiki.com/Nintendo_All-Star_Battle_Cards"
+  },
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Banjo is on this card with Diddy Kong Racing art, before his own game came out. It came free with a magazine, so it is an oddball. No standard card of him has been found.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "kazooie-1998-yuu-banjo-2",
+  "franchise": "Banjo-Kazooie",
+  "character": "Kazooie",
+  "year": 1998,
+  "setInfo": "YUU N64 Card Collection Banjo to Kazooie no Daibouken #02 (Japan, 1998)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "kazooie-1998-yuu-banjo-2.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Kazooie carries Banjo on her back on this small Japanese card. It is a vending-type card, so an oddball. Card #01 has not been seen clearly. No standard card of her has been found.",
+  "noteKind": "info",
+  "oddball": true
+},
+{
+  "id": "slime-1990-bandai-carddass-17",
+  "franchise": "Dragon Quest",
+  "character": "Slime",
+  "year": 1990,
+  "setInfo": "Bandai Carddass Dragon Quest Level 1 #17 ‘Slime, Chichi & Kaka’ (Japan, 1990, 42 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "slime-1990-bandai-carddass-17.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Two slimes from the television series share this card. It came from a Carddass vending machine, so it is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "slime-1994-enix-card-collections-37"
+},
+{
+  "id": "slime-1994-enix-card-collections-37",
+  "franchise": "Dragon Quest",
+  "character": "Slime",
+  "year": 1994,
+  "setInfo": "Enix Dragon Quest I–V Card Collections #037 ‘Slime’ (Japan, 1994, 234 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "slime-1994-enix-card-collections-37.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The classic blue Slime on its own, and its first standard card found.",
+  "noteKind": "info"
+},
+{
+  "id": "erdrick-1991-bandai-carddass-89",
+  "franchise": "Dragon Quest",
+  "character": "Erdrick",
+  "year": 1991,
+  "setInfo": "Bandai Carddass Dragon Quest Chapter 3 #89 ‘Party’ (Japan, 1991)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "erdrick-1991-bandai-carddass-89.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "The hero of Dragon Quest III, who becomes Erdrick, leads his party. It is a vending-machine Carddass, so an oddball. An undated Weekly Jump telephone card for the game could be earlier.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "erdrick-1994-enix-card-collections-5"
+},
+{
+  "id": "erdrick-1994-enix-card-collections-5",
+  "franchise": "Dragon Quest",
+  "character": "Erdrick",
+  "year": 1994,
+  "setInfo": "Enix Dragon Quest I–V Card Collections #005 ‘Dragon Quest III’ (Japan, 1994, 234 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "erdrick-1994-enix-card-collections-5.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "The hero fills the centre of this Dragon Quest III title card. It is his first standard card found.",
+  "noteKind": "info"
+},
+{
+  "id": "morrigan-aensland-1994-capcom-phone-card-unnumbered",
+  "franchise": "Darkstalkers",
+  "character": "Morrigan Aensland",
+  "year": 1994,
+  "setInfo": "Capcom Vampire: The Night Warriors telephone card, unnumbered (Japan, copyright 1994)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "morrigan-aensland-1994-capcom-phone-card-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Morrigan’s face is the largest thing on this card. A telephone card is an oddball, and the year comes from the copyright line.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "morrigan-aensland-1997-bandai-all-capcom-world-2"
+},
+{
+  "id": "morrigan-aensland-1997-bandai-all-capcom-world-2",
+  "franchise": "Darkstalkers",
+  "character": "Morrigan Aensland",
+  "year": 1997,
+  "setInfo": "Bandai Carddass Masters All Capcom World #2 (Japan, March 1997, 184 cards)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "morrigan-aensland-1997-bandai-all-capcom-world-2.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Morrigan and Chun-Li fill this piece of a puzzle picture. Carddass Masters were sold in shop packs, so this counts as a standard card here, although some collectors class every Carddass as an oddball. Her own named card is #21.",
+  "noteKind": "info"
+},
+{
+  "id": "mitsurugi-1996-gamest-phone-card-unnumbered",
+  "franchise": "Soulcalibur",
+  "character": "Mitsurugi",
+  "year": 1996,
+  "setInfo": "GAMEST 10th anniversary Soul Edge telephone card, unnumbered (Japan, April 1996)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mitsurugi-1996-gamest-phone-card-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Mitsurugi is in the centre of this card. The month is printed on the card. A telephone card is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "mitsurugi-1998-namco-official-83"
+},
+{
+  "id": "mitsurugi-1998-namco-official-83",
+  "franchise": "Soulcalibur",
+  "character": "Mitsurugi",
+  "year": 1998,
+  "setInfo": "Namco Official Collection Card Vol. 1 #083 ‘Heishirou Mitsurugi’ (Soul Edge), made by Epoch (Japan, mid-January 1998)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "mitsurugi-1998-namco-official-83.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only"
+  ],
+  "note": "Mitsurugi’s first standard card of the character alone.",
+  "noteKind": "info"
+},
+{
+  "id": "taki-1996-gamest-phone-card-unnumbered",
+  "franchise": "Soulcalibur",
+  "character": "Taki",
+  "year": 1996,
+  "setInfo": "GAMEST 10th anniversary Soul Edge telephone card, unnumbered (Japan, April 1996)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "taki-1996-gamest-phone-card-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Taki is a small figure at the lower right. The month is printed on the card. A telephone card is an oddball.",
+  "noteKind": "info",
+  "oddball": true,
+  "ordinaryInstead": "taki-1998-namco-official-85",
+  "cameo": true,
+  "starringInstead": "taki-1998-namco-official-85"
+},
+{
+  "id": "taki-1998-namco-official-85",
+  "franchise": "Soulcalibur",
+  "character": "Taki",
+  "year": 1998,
+  "setInfo": "Namco Official Collection Card Vol. 1 #085 ‘Taki’ (Soul Edge), made by Epoch (Japan, mid-January 1998)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "taki-1998-namco-official-85.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "ordinary-only",
+    "starring-only"
+  ],
+  "note": "Taki’s first standard card of the character alone.",
+  "noteKind": "info"
+},
+{
+  "id": "ivy-1999-namco-official-ii-5",
+  "franchise": "Soulcalibur",
+  "character": "Ivy",
+  "year": 1999,
+  "setInfo": "Namco Official Collection Cards II #005 ‘Soulcalibur Poster Variation’, made by Epoch (Japan, January 1999)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ivy-1999-namco-official-ii-5.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Ivy’s face is the clear focus of this poster card. Her own named card is later in the same set.",
+  "noteKind": "info"
+},
+{
+  "id": "nightmare-1999-namco-official-ii-unnumbered",
+  "franchise": "Soulcalibur",
+  "character": "Nightmare",
+  "year": 1999,
+  "setInfo": "Namco Official Collection Cards II ‘Azure Nightmare’, number not confirmed, made by Epoch (Japan, January 1999)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "nightmare-1999-namco-official-ii-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Nightmare’s own card, with his name in large letters. The number on the back has not been seen. Card #005 in the same set is about Ivy, and only what looks like his armour can be seen behind her.",
+  "noteKind": "info"
+},
+{
+  "id": "kasumi-1999-shinseisha-gals-island-77",
+  "franchise": "Dead or Alive",
+  "character": "Kasumi",
+  "year": 1999,
+  "setInfo": "Shinseisha Gals Island Trading Card #77 ‘Kasumi’ (Japan, 1999)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "",
+  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Kasumi’s first dated card found, and a standard one. The only photos are of swimwear art, so none is supplied.",
+  "noteKind": "info"
+},
+{
+  "id": "ayane-2000-tecmo-phone-card-unnumbered",
+  "franchise": "Dead or Alive",
+  "character": "Ayane",
+  "year": 2000,
+  "setInfo": "Tecmo DOA2 Hard Core telephone card, Ayane, unnumbered (Japan, copyright 2000)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ayane-2000-tecmo-phone-card-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Ayane has this telephone card to herself. It was not for sale, so it is an oddball, and the year comes from the copyright line. No standard card of her has been confirmed.",
+  "noteKind": "open",
+  "oddball": true
+},
+{
+  "id": "ryu-hayabusa-1990-tecmo-phone-card-unnumbered",
+  "franchise": "Ninja Gaiden",
+  "character": "Ryu Hayabusa",
+  "year": 1990,
+  "setInfo": "Tecmo Ninja Ryukenden II telephone card, unnumbered (Japan, about 1990)",
+  "rawPriceUsd": "—",
+  "priceBasis": "none",
+  "image": "ryu-hayabusa-1990-tecmo-phone-card-unnumbered.jpg",
+  "noCardReason": "",
+  "mediaRank": null,
+  "revenueBillions": null,
+  "categories": [
+    "rookies"
+  ],
+  "note": "Ryu holds his sword ready on this telephone card. It has no date, so the year is that of the game. It is an oddball, and no standard card of him has been found.",
+  "noteKind": "open",
+  "oddball": true
 }
 ]

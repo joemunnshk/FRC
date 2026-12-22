@@ -226,6 +226,9 @@
 /cards/big-the-cat-2004-score-sonic-8/  /cards/big-the-cat-1999-amada-sonic-adventure-6/  301
 /cards/pit-2012-kid-icarus-ar-akde-001  /cards/pit-2008-corocoro-smash-x-5/  301
 /cards/pit-2012-kid-icarus-ar-akde-001/  /cards/pit-2008-corocoro-smash-x-5/  301
+/cards/kazuya-mishima-1998-namco-official-001  /cards/kazuya-mishima-1996-ohsato-tekken-2-3/  301
+/cards/kazuya-mishima-1998-namco-official-001/  /cards/kazuya-mishima-1996-ohsato-tekken-2-3/  301
+
 # Dynamic rules (placeholders or *) must stay last. Cloudflare Pages counts
 # every rule below the first dynamic one against its 100 dynamic redirects
 # and silently drops the rest; 49 card redirects were lost that way.

@@ -37,6 +37,9 @@ EXTRA = {
     "max-mayfield-2017-loot-crate.jpg": -1,
     "powerpuff-2000-artbox-1.jpg": -1,
     "mother-brain-1989-opc-metroid-9.jpg": 1,
+    "mai-shiranui-1992-yuu-fatal-fury-2-8.jpg": 1,
+    "dee-jay-1994-bandai-carddass-ssf2-6.jpg": -1,
+    "t-hawk-1994-bandai-carddass-ssf2-4.jpg": -1,
     "carbuncle-1994-bandai-carddass-7.jpg": 1
 }
 # In rotate.tsv, but the artwork is upright as shown.
