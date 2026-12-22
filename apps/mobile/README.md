@@ -5,6 +5,7 @@ The website's own code (`apps/web`), built with `--mode app` and wrapped by Capa
 
 - **Inside the app:** every page, all card data, search, fonts. About 19 MB, and it works offline.
 - **From the website:** card photos, which are over 800 MB. They need a connection.
+- **Only in the apps:** My cards, the lists of cards a person owns or wants (`apps/web/src/lib/myCards.ts`). Saved on the phone.
 - **New cards** reach people who have the app only through a new app version.
 
 From the repository root:

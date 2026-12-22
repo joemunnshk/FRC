@@ -1,5 +1,6 @@
 import { Link, useNavigate } from '@tanstack/react-router'
 import { MEDIA_BASE } from '../lib/platform'
+import { MyCardButtons } from './MyCardButtons'
 import { mercariQuery } from '../lib/mercari'
 import { useEffect, useMemo, useState } from 'react'
 import {
@@ -201,6 +202,8 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
               path={`/cards/${card.id}/`}
               text={`${display.title}: first card, ${card.year}.${card.hook ? ` ${card.hook}` : ''}`}
             />
+            {/* Written out, not IS_APP, so the website's build drops it. */}
+            {import.meta.env.MODE === 'app' && <MyCardButtons card={card} />}
           </div>
           {/* A set name is an identifier, not prose: "Gum Inc." and "No.006
               リザードン" have to survive a reader's auto-translate intact or

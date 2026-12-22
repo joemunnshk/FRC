@@ -41,7 +41,7 @@ const PAGES = [
   ['home', '/'], ['pokemon', '/pokemon/'], ['search', '/rookies/?q=mario'],
   ['card', '/cards/superman-1940-leader-novelty-1/'], ['franchises', '/franchises/'],
   ['franchise', '/franchise/breaking-bad/'], ['daily', '/daily/'], ['new', '/new/'],
-  ['history', '/history/'], ['method', '/method/'], ['contribute', '/contribute/'],
+  ['history', '/history/'], ['method', '/method/'], ['contribute', '/contribute/'], ['my-cards', '/my-cards/'],
 ]
 
 async function phone(size, offline = false) {
@@ -113,6 +113,77 @@ await Promise.all(Object.entries(PHONES).map(async ([name, size]) => {
   await p.go('/cards/superman-1940-leader-novelty-1/')
   check('offline card page has its text', (await p.page.locator('main').innerText()).length > 600)
   if (shots) await p.page.screenshot({ path: join(shots, 'offline-card.png') })
+  await p.ctx.close()
+}
+{
+  // My cards, offline throughout. In a browser, Preferences keeps to localStorage.
+  const KEY = 'CapacitorStorage.my-cards'
+  const p = await phone(PHONES.iphone, true)
+  const button = (name) => p.page.getByRole('button', { name, exact: true })
+  const lit = async (name) => (await button(name).getAttribute('aria-pressed')) === 'true'
+  const stored = () => p.page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? '[]').map((e) => `${e.list}:${e.id}`).sort().join(), KEY)
+  const S = 'superman-1940-leader-novelty-1', M = 'mickey-mouse-1935-gum-inc'
+  const text = () => p.page.locator('main').innerText()
+
+  await p.go('/my-cards/')
+  check('my cards starts empty', /Nothing saved yet/.test(await text()))
+  await p.go(`/cards/${S}/`)
+  await button('I own it').tap()
+  await p.page.waitForTimeout(200)
+  check('own is lit and stored', (await lit('I own it')) && (await stored()) === `own:${S}`, await stored())
+  const box = await button('I own it').boundingBox()
+  check('buttons are big enough to tap', box.height >= 44, `${box.height}px`)
+  if (shots) await p.page.locator('.my-card-actions').scrollIntoViewIfNeeded().then(() => p.page.screenshot({ path: join(shots, 'my-card-buttons.png') }))
+  await p.go(`/cards/${S}/`)
+  check('still lit after a restart', await lit('I own it'))
+  await button('I want it').tap()
+  await p.page.waitForTimeout(200)
+  check('want replaces own', !(await lit('I own it')) && (await stored()) === `want:${S}`, await stored())
+  await p.go(`/cards/${M}/`)
+  await button('I own it').tap()
+  await p.page.waitForTimeout(200)
+  await p.page.getByRole('button', { name: 'Menu' }).tap()
+  await p.page.locator('#mast-menu').getByRole('link', { name: 'My cards' }).tap()
+  await p.page.waitForTimeout(900)
+  const page = await text()
+  check('my cards shows both lists', /Cards I own[\s\S]*Mickey Mouse[\s\S]*Cards I want[\s\S]*Superman/i.test(page))
+  await p.go(`/cards/${M}/`)
+  await button('I own it').tap()
+  await p.page.waitForTimeout(200)
+  check('tapping again takes it off', (await stored()) === `want:${S}`, await stored())
+
+  // Two quick taps on different buttons: the last one wins, on screen and in storage.
+  await p.page.evaluate(() => { const [own, want] = document.querySelectorAll('.my-card-btn'); own.click(); want.click() })
+  await p.page.waitForTimeout(300)
+  check('quick taps keep the last choice', (await lit('I want it')) && (await stored()) === `want:${M},want:${S}`, await stored())
+
+  // A card research has since replaced.
+  await p.page.evaluate((k) => localStorage.setItem(k, JSON.stringify([{ id: 'gone-1950', list: 'own', at: 1, character: 'Old Card', year: 1950, setInfo: 'Some set #1' }])), KEY)
+  await p.go('/my-cards/')
+  check('a card that left the database is still shown', /Old Card, 1950[\s\S]*no longer listed/.test(await text()))
+  if (shots) await p.page.screenshot({ path: join(shots, 'my-cards-gone.png') })
+  await button('Remove').tap()
+  await p.page.waitForTimeout(200)
+  check('and can be removed', (await stored()) === '')
+
+  await p.page.evaluate((k) => localStorage.setItem(k, '[{"id":'), KEY)
+  await p.go('/my-cards/')
+  check('damaged data is kept aside, not lost', (await p.page.evaluate((k) => localStorage.getItem(`${k}-unreadable`), KEY)) === '[{"id":')
+
+  await p.go(`/cards/${S}/`)
+  await p.page.evaluate(() => { Storage.prototype.setItem = () => { throw new Error('full') } })
+  await button('I own it').tap()
+  await p.page.waitForTimeout(300)
+  check('a failed save says so and unlights', /That did not save/.test(await text()) && !(await lit('I own it')))
+  check('my cards has no script errors', !p.errors.length, p.errors.join(' | '))
+  await p.ctx.close()
+}
+if (shots) {
+  const p = await phone(PHONES.android)
+  await p.go('/my-cards/')
+  await p.page.evaluate(() => localStorage.setItem('CapacitorStorage.my-cards', JSON.stringify([['superman-1940-leader-novelty-1', 'own'], ['mario-1981-amada-donkey-kong-menko', 'own'], ['yugioh-bandai-1998', 'want']].map(([id, list], at) => ({ id, list, at })))))
+  await p.go('/my-cards/')
+  await p.page.screenshot({ path: join(shots, 'my-cards-full.png') })
   await p.ctx.close()
 }
 await browser.close()

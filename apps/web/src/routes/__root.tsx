@@ -429,6 +429,11 @@ function MastMenu({ cardId }: { cardId?: string }) {
             <Link to="/$list/" params={{ list: 'tcg' }} onClick={close}>TCGs</Link>
             <Link to="/$list/" params={{ list: 'pokemon' }} onClick={close}>Pokémon</Link>
           </div>
+          {import.meta.env.MODE === 'app' && (
+            <Link to="/my-cards/" onClick={close}>
+              My cards
+            </Link>
+          )}
           <Link to="/daily/" onClick={close}>
             Daily Game
           </Link>

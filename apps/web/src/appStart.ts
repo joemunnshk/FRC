@@ -1,3 +1,4 @@
+import './app.css'
 /* The apps carry their fonts, so text looks right offline. The website gets
    the same families from Google Fonts, in index.html. */
 import '@fontsource/instrument-serif/latin-400.css'

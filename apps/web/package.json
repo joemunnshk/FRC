@@ -15,6 +15,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@capacitor/preferences": "^8.0.2",
     "@capacitor/share": "^8.0.4",
     "@fontsource/barlow-condensed": "^5.3.1",
     "@fontsource/geist": "^5.3.1",

@@ -1,0 +1,46 @@
+/* Styles only the iPhone and Android apps need. Loaded by appStart.ts. */
+.my-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  flex-basis: 100%;
+}
+
+.detail-actions .share-btn,
+.my-card-gone .share-btn {
+  min-height: 44px;
+}
+
+.my-card-btn {
+  flex: 1 1 8rem;
+  max-width: 14rem;
+}
+
+.my-card-btn[aria-pressed='true'],
+.my-card-btn[aria-pressed='true']:hover {
+  background: var(--accent);
+  color: #000;
+}
+
+.my-card-error {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.my-card-gone {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  font-size: 0.88rem;
+}
+
+.my-card-gone p {
+  margin: 0;
+}
+
+.my-card-gone .share-btn {
+  flex: none;
+}
