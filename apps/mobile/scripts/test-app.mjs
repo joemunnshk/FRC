@@ -178,6 +178,53 @@ await Promise.all(Object.entries(PHONES).map(async ([name, size]) => {
   check('my cards has no script errors', !p.errors.length, p.errors.join(' | '))
   await p.ctx.close()
 }
+{
+  // The timeline, from the menu, offline: its photos and fonts ship in the app.
+  const p = await phone(PHONES.iphone, true)
+  await p.go('/')
+  await p.page.getByRole('button', { name: 'Menu' }).tap()
+  await p.page.locator('#mast-menu').getByRole('link', { name: 'Timeline' }).tap()
+  await p.page.waitForSelector('.c')
+  await p.page.waitForTimeout(500)
+  if (shots) await p.page.screenshot({ path: join(shots, 'timeline-top.png') })
+  const t = await p.page.evaluate(async () => {
+    await document.fonts.ready
+    const imgs = [...document.querySelectorAll('img')]
+    imgs.forEach((i) => (i.loading = 'eager'))
+    await Promise.all(imgs.map((i) => i.decode().catch(() => {})))
+    return {
+      cards: document.querySelectorAll('.c').length,
+      broken: imgs.filter((i) => !i.naturalWidth).length,
+      wide: document.documentElement.scrollWidth - innerWidth,
+      away: [...document.querySelectorAll('a')].filter((a) => a.origin !== location.origin).length,
+      fonts: [...document.fonts].every((f) => f.status !== 'error'),
+      sum: [...document.querySelectorAll('#bars b')].reduce((n, b) => n + Number(b.textContent), 0),
+    }
+  })
+  check('timeline shows its cards and photos offline', t.cards > 50 && !t.broken && t.fonts && t.wide <= 0, JSON.stringify(t))
+  check('timeline links stay in the app', t.away === 0)
+  await p.page.locator('.c').nth(12).scrollIntoViewIfNeeded()
+  await p.page.waitForTimeout(900)
+  const was = await p.page.evaluate(() => scrollY)
+  if (shots) await p.page.screenshot({ path: join(shots, 'timeline-card.png') })
+  await p.page.locator('.c .p').nth(12).tap()
+  await p.page.waitForURL(/\/cards\//)
+  await p.page.waitForFunction(() => document.querySelector('main')?.innerText.length > 300)
+  check('a timeline card opens its page in the app', !(await p.page.locator('main').innerText()).includes('That card isn'))
+  await p.page.goBack()
+  await p.page.waitForSelector('.c')
+  await p.page.waitForTimeout(500)
+  const back = await p.page.evaluate(() => scrollY)
+  check('going back returns to the same place', Math.abs(back - was) < 300, `${was} then ${back}`)
+  await p.page.evaluate(() => scrollTo(0, document.body.scrollHeight))
+  await p.page.waitForTimeout(700)
+  if (shots) await p.page.screenshot({ path: join(shots, 'timeline-end.png') })
+  await p.page.locator('.app-back').tap()
+  await p.page.waitForSelector('a.card-tile')
+  check('the timeline leads back to all cards', new URL(p.page.url()).pathname === '/')
+  check('timeline has no script errors', !p.errors.length && !p.missing.size, [...p.errors, ...p.missing].join(' | '))
+  await p.ctx.close()
+}
 if (shots) {
   const p = await phone(PHONES.android)
   await p.go('/my-cards/')

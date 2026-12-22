@@ -434,6 +434,8 @@ function MastMenu({ cardId }: { cardId?: string }) {
               My cards
             </Link>
           )}
+          {/* A page of its own, not a route: scripts/app-files.mjs. */}
+          {import.meta.env.MODE === 'app' && <a href="/timeline/index.html">Timeline</a>}
           <Link to="/daily/" onClick={close}>
             Daily Game
           </Link>

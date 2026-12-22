@@ -3,9 +3,10 @@
 The website's own code (`apps/web`), built with `--mode app` and wrapped by Capacitor.
 `apps/web/src/lib/platform.ts` lists what differs from the website.
 
-- **Inside the app:** every page, all card data, search, fonts. About 19 MB, and it works offline.
+- **Inside the app:** every page, all card data, search, fonts. About 25 MB, and it works offline.
 - **From the website:** card photos, which are over 800 MB. They need a connection.
 - **Only in the apps:** My cards, the lists of cards a person owns or wants (`apps/web/src/lib/myCards.ts`). Saved on the phone.
+- **Timeline:** the website's `public/timeline` page, adjusted by `apps/web/scripts/app-files.mjs`. The build stops if that page changes in a way the script does not expect.
 - **New cards** reach people who have the app only through a new app version.
 
 From the repository root:
