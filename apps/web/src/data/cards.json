@@ -8822,15 +8822,15 @@
     "setInfo": "Sanshu DC Extended Universe Series 1 #DC-C-026 ‘Nuidis Vulko’ (China, 2022, 36 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "vulko-2022-sanshu-dceu-dc-c-026.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest card found of him, known from a checklist. The set uses film pictures, so it should show Willem Dafoe. The card itself was not seen.",
-    "noteKind": "open"
+    "note": "The earliest card found of him. The name on the card is ‘Nuidis Vulko’, as in the comics.",
+    "noteKind": "info"
   },
   {
     "id": "theflash-1966-foldees",
@@ -8852,22 +8852,22 @@
     "note": ""
   },
   {
-    "id": "iris-west-2016-cryptozoic-flash-season-1-18",
+    "id": "iris-west-2016-cryptozoic-flash-season-1-9",
     "franchise": "The Flash",
     "character": "Iris West",
     "year": 2016,
-    "setInfo": "Cryptozoic The Flash Season 1 #18 ‘I Like You, Iris’ (USA, 2016, 72 cards)",
+    "setInfo": "Cryptozoic The Flash Season 1 #9 ‘I’m a Detective, Remember?’ (USA, 2016, 72 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "iris-west-2016-cryptozoic-flash-season-1-9.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest card confirmed to show her. It is a scene from the television series, with Candice Patton as Iris. Lower numbers in the set were not all seen, and one may show her too.",
-    "noteKind": "open"
+    "note": "The earliest card found of her. It is a scene from the television series, with Candice Patton as Iris. Cards 1 to 8 do not show her. Card 14 is the first with her alone.",
+    "noteKind": "info"
   },
   {
     "id": "greenlantern-1966-foldees",
@@ -9453,7 +9453,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "A card printed on the back of a candy box. No picture of the Jimmy card was found. The set list names him, and the matching Perry White card is a portrait. A gum card comes next.",
+    "note": "A card printed on the back of a candy box. Hake’s once sold a box with the Jimmy card still on it, showing his portrait, but that page is gone and we have no photo to show. A gum card comes next.",
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "jimmy-olsen-1965-topps-superman-10"
@@ -11454,8 +11454,9 @@
     "setInfo": "Cromy Super Amigos Match 4 card game #C2 ‘Dr. Fate’ (Argentina, 1985, 32 character cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "doctor-fate-1985-cromy-match-4-c2.jpg",
+    "credit": {"what": "Photo from", "name": "Barajas y Naipes", "url": "https://barajasynaipes.blogspot.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
@@ -11533,14 +11534,14 @@
     "setInfo": "Kakawow Phantom Warner Bros. 100th Anniversary #PW-B-52 ‘Cyclone’ (China, 2024)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "cyclone-2024-kakawow-phantom-pw-b-52.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "ordinary-only"
     ],
-    "note": "The first standard trading card found. It shows her from the 2022 film Black Adam. No good photo of the front has been found yet.",
+    "note": "The first standard trading card found. It shows her from the 2022 film Black Adam.",
     "noteKind": "info",
     "released": "2024-10-01"
   },
@@ -11805,14 +11806,15 @@
     "setInfo": "Cromy Super Amigos Match 4 (Nueva Edición) #F2 ‘Steppenwolf’ (Argentina, 1987, 32 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "steppenwolf-1987-cromy-super-amigos-f2.jpg",
+    "credit": {"what": "Photo from", "name": "Barajas y Naipes", "url": "https://barajasynaipes.blogspot.com/"},
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "From a boxed card game. The set list names him, but no trusted photo was found. A blog shows a card of him numbered C2, which does not match the list, so it was not used. A pack card comes next.",
+    "note": "From a boxed card game. A pack card comes next.",
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "steppenwolf-1992-impel-dc-cosmic-140"
@@ -12445,7 +12447,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "His first card found that was sold in packs. The number is from a checklist. No photo has been found.",
+    "note": "His first card found that was sold in packs. The only photo we found has a seller’s watermark across it, so it is not shown here.",
     "noteKind": "info"
   },
   {
@@ -45122,20 +45124,22 @@
     "franchise": "Batman",
     "character": "Batgirl (Barbara Gordon)",
     "year": 1970,
-    "setInfo": "Topps Comic Cover Stickers, unnumbered, ‘Batman Robin and Batgirl’ (USA, 1970, 44 stickers)",
+    "setInfo": "Topps Comic Cover Stickers, unnumbered, four covers with ‘Batman and Batgirl’ (USA, 1970, 44 stickers)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "batgirl-1970-topps-comic-cover-stickers.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest Batgirl item we found. Each sticker copies one DC comic cover, or four small ones. An auction list names this one-cover sticker and several four-cover ones headed ‘Batman and Batgirl’. We have not seen a picture of it, so how she appears is unconfirmed.",
+    "note": "The earliest Batgirl item we found. She stands at the right of the title on the small Detective Comics cover. Other four-cover stickers in the set have the same title, and none are numbered. An auction list also names a one-cover ‘Batman Robin and Batgirl’ sticker, which we have not seen.",
     "noteKind": "info",
     "sticker": true,
-    "cardInstead": "batgirl-1977-monty-gum-comic-heroes-12"
+    "cardInstead": "batgirl-1977-monty-gum-comic-heroes-12",
+    "cameo": true,
+    "starringInstead": "batgirl-1977-monty-gum-comic-heroes-12"
   },
   {
     "id": "batgirl-1977-monty-gum-comic-heroes-12",
@@ -54406,14 +54410,14 @@
     "setInfo": "SPI (Simulations Publications, Inc.) War of the Ring board game, character card #36 ‘Gollum’ (USA, November 1977), licensed by Tolkien Enterprises",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "gollum-1977-spi-war-of-the-ring-36.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "A character card from a board game. The number comes from the rulebook. No photo of this card has been found yet. His first standard card came in 1994.",
+    "note": "A character card from a board game. The number comes from the rulebook. His first standard card came in 1994.",
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "gollum-1994-comic-images-hildebrandt-29"
@@ -64810,14 +64814,14 @@
   "setInfo": "Sanshu DCEU Trading Cards Series 2 #A-010 ‘Doctor Manhattan’ (China, 2022)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "doctor-manhattan-2022-sanshu-dceu-series-2-a-010.jpg",
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "starring-only"
   ],
-  "note": "The first standard card found with this hero as the main figure. No good photo has been found yet.",
+  "note": "The first standard card found with this hero as the main figure.",
   "noteKind": "info"
 },
 {
@@ -64936,14 +64940,14 @@
   "setInfo": "Sanshu DCEU Trading Cards Series 1 #DC-D-033 ‘Comedian’ (China, 2022)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "the-comedian-2022-sanshu-dceu-dc-d-033.jpg",
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "starring-only"
   ],
-  "note": "The first standard card found with this hero as the main figure. No good photo has been found yet.",
+  "note": "The first standard card found with this hero as the main figure.",
   "noteKind": "info"
 },
 {
@@ -65069,7 +65073,7 @@
   "categories": [
     "starring-only"
   ],
-  "note": "The first standard card found with this hero as the main figure. No good photo has been found yet.",
+  "note": "The first standard card found with this hero as the main figure. No photo has been found yet. Card D-013 in the same series also says ‘Silk Spectre’, but it shows her mother Sally, who had the name first.",
   "noteKind": "info"
 },
 {
@@ -65119,8 +65123,9 @@
   "setInfo": "FilmArena John Wick Devil Edition Blu-ray character card ‘John Wick’ (Czech Republic, 2015, 7 cards), number not confirmed",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "john-wick-2015-filmarena-devil-edition-character-card.jpg",
+  "credit": {"what": "Photo from", "name": "Vorhees82 on YouTube", "url": "https://www.youtube.com/watch?v=_alpLWum9pA"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
@@ -65224,25 +65229,25 @@
   "categories": [
     "rookies"
   ],
-  "note": "This card came before the Disney film and shows the puppet from Carlo Collodi’s book. Two other Italian sets with him are also dated 1937, and we do not know which came first. The first Disney version we found is the American ‘Pinocchio Circus’ bread card set of 1939 to 1940.",
+  "note": "This card came before the Disney film and shows the puppet from Carlo Collodi’s book. Two other Italian sets with him are also dated 1937, and we do not know which came first. The first Disney versions we found are American: a Whitman card game dated 1939 and the ‘Pinocchio Circus’ bread cards of 1939 to 1940.",
   "noteKind": "info"
 },
 {
-  "id": "jiminy-cricket-1940-pinocchio-circus-bread",
+  "id": "jiminy-cricket-1939-whitman-pinocchio-j",
   "franchise": "Pinocchio",
   "character": "Jiminy Cricket",
-  "year": 1940,
-  "setInfo": "Pinocchio Circus bread card ‘Jiminy Cricket’ (USA, about 1940, 60 cards)",
+  "year": 1939,
+  "setInfo": "Whitman Pinocchio playing card game, card ‘J’, ‘Jiminy Cricket’ (USA, 1939)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "jiminy-cricket-1939-whitman-pinocchio-j.jpg",
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "rookies"
   ],
-  "note": "These cards came with bread around the release of the Disney film. The Met Museum has a Jiminy Cricket card from the set. Bread cards are an oddball here, so a Belgian card follows. We have no photo we can use.",
+  "note": "A card from a boxed Disney game. PSA and a collectors’ catalogue date it 1939, before the film opened in February 1940. The Pinocchio Circus bread cards came out at about the same time, and some dealers date those 1939 too. Game cards are an oddball here, so a Belgian card follows.",
   "noteKind": "info",
   "oddball": true,
   "ordinaryInstead": "jiminy-cricket-1940-de-beukelaer-pinocchio-2"
@@ -66179,14 +66184,15 @@
   "setInfo": "Warner Bros. IT #IT-D-013 ‘Pennywise’ (China, c.2024)",
   "rawPriceUsd": "—",
   "priceBasis": "none",
-  "image": "",
-  "noCardReason": "A card exists; this entry has no photograph yet.",
+  "image": "pennywise-2024-wb-it-d-013.jpg",
+  "credit": {"what": "Photo from", "name": "COMC", "url": "https://www.comc.com/"},
+  "noCardReason": "",
   "mediaRank": null,
   "revenueBillions": null,
   "categories": [
     "ordinary-only"
   ],
-  "note": "The lowest base card confirmed to show Pennywise. Numbers 1 to 12 were not seen, so a lower one may show him. COMC dates the set to 2024 and one seller says 2023. No usable photo of this card was found.",
+  "note": "The lowest base card confirmed to show Pennywise. Numbers 1 to 12 were not seen, so a lower one may show him. COMC dates the set to 2024 and one seller says 2023.",
   "noteKind": "open"
 },
 {

@@ -210,6 +210,10 @@
 /cards/wiccan-2011-upper-deck-beginnings-1-160/  /cards/wiccan-2008-upper-deck-vs-system-mun-030/  301
 /cards/sabretooth-1987-history-of-the-x-men-54  /cards/sabretooth-1987-history-of-the-x-men-51/  301
 /cards/sabretooth-1987-history-of-the-x-men-54/  /cards/sabretooth-1987-history-of-the-x-men-51/  301
+/cards/jiminy-cricket-1940-pinocchio-circus-bread  /cards/jiminy-cricket-1939-whitman-pinocchio-j/  301
+/cards/jiminy-cricket-1940-pinocchio-circus-bread/  /cards/jiminy-cricket-1939-whitman-pinocchio-j/  301
+/cards/iris-west-2016-cryptozoic-flash-season-1-18  /cards/iris-west-2016-cryptozoic-flash-season-1-9/  301
+/cards/iris-west-2016-cryptozoic-flash-season-1-18/  /cards/iris-west-2016-cryptozoic-flash-season-1-9/  301
 # Dynamic rules (placeholders or *) must stay last. Cloudflare Pages counts
 # every rule below the first dynamic one against its 100 dynamic redirects
 # and silently drops the rest; 49 card redirects were lost that way.
