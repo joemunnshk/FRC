@@ -23,7 +23,8 @@
     "Boba Fett",
     "The Mandalorian (Din Djarin)",
     "Cad Bane",
-    "Fennec Shand"
+    "Fennec Shand",
+    "Jonah Hex"
   ],
   "robot": [
     "R2-D2",
@@ -53,7 +54,10 @@
     "Gali",
     "Onua",
     "Pohatu",
-    "H.E.R.B.I.E."
+    "H.E.R.B.I.E.",
+    "Data",
+    "The Tin Man",
+    "The Engineer"
   ],
   "droid": [
     "R2-D2",
@@ -67,7 +71,8 @@
     "Markus",
     "C-3PO",
     "The Terminator",
-    "T-1000"
+    "T-1000",
+    "Data"
   ],
   "wizard": [
     "Gandalf",
@@ -89,7 +94,11 @@
     "Hermione Granger",
     "Minerva McGonagall",
     "Willow Rosenberg",
-    "Dark Magician Girl"
+    "Dark Magician Girl",
+    "Elphaba",
+    "Glinda",
+    "The Wicked Witch of the West",
+    "Enchantress"
   ],
   "magic": [
     "Gandalf",
@@ -174,7 +183,16 @@
     "The Atom",
     "Black Canary",
     "Black Lightning",
-    "Booster Gold"
+    "Booster Gold",
+    "Cyborg",
+    "Zatanna",
+    "Shazam",
+    "Doctor Fate",
+    "Blue Beetle (Ted Kord)",
+    "Maxwell Lord",
+    "Mera",
+    "Guy Gardner",
+    "Mister Terrific"
   ],
   "superhero": [
     "Superman",
@@ -240,7 +258,36 @@
     "Wiccan",
     "Iron Lad",
     "Kate Bishop",
-    "She-Hulk"
+    "She-Hulk",
+    "Shazam",
+    "Mary Marvel",
+    "Captain Marvel Jr.",
+    "Cyborg",
+    "Starfire",
+    "Raven",
+    "Beast Boy",
+    "Zatanna",
+    "Doctor Fate",
+    "Swamp Thing",
+    "Cyclone",
+    "Atom Smasher",
+    "Blue Beetle (Jaime Reyes)",
+    "Blue Beetle (Ted Kord)",
+    "Nightwing",
+    "Huntress (Helena Bertinelli)",
+    "Cassandra Cain",
+    "Mera",
+    "Rorschach",
+    "Doctor Manhattan",
+    "Nite Owl",
+    "Silk Spectre",
+    "Steel",
+    "Mister Terrific",
+    "Guy Gardner",
+    "Peacemaker",
+    "Katana",
+    "Vigilante",
+    "Batgirl (Barbara Gordon)"
   ],
   "villain": [
     "Darth Vader",
@@ -351,7 +398,46 @@
     "Attuma",
     "Yon-Rogg",
     "Doctor Minerva",
-    "Bolivar Trask"
+    "Bolivar Trask",
+    "Two-Face",
+    "Poison Ivy",
+    "Mr. Freeze",
+    "Killer Croc",
+    "Clayface",
+    "Carmine Falcone",
+    "Victor Zsasz",
+    "Talia al Ghul",
+    "Black Mask",
+    "Deathstroke",
+    "Doctor Sivana",
+    "Ares",
+    "Cheetah (Barbara Minerva)",
+    "Cheetah (Priscilla Rich)",
+    "Doctor Poison",
+    "Maxwell Lord",
+    "Ocean Master",
+    "Sinestro",
+    "Hector Hammond",
+    "Parallax",
+    "Ozymandias",
+    "Shego",
+    "General Zod",
+    "Brainiac",
+    "Doomsday",
+    "Darkseid",
+    "Steppenwolf",
+    "Faora",
+    "Deadshot",
+    "King Shark",
+    "Captain Boomerang",
+    "Starro",
+    "The Thinker",
+    "Polka-Dot Man",
+    "Sauron",
+    "Khan Noonien Singh",
+    "The Wicked Witch of the West",
+    "Stay Puft Marshmallow Man",
+    "The Engineer"
   ],
   "princess": [
     "Princess Leia",
@@ -384,7 +470,12 @@
     "Rathalos",
     "Goro",
     "Slimer",
-    "Man-Thing"
+    "Man-Thing",
+    "Cookie Monster",
+    "Stay Puft Marshmallow Man",
+    "Doomsday",
+    "Gollum",
+    "Starro"
   ],
   "horror": [
     "Freddy Krueger",
@@ -425,7 +516,9 @@
     "Hello Kitty",
     "Catwoman",
     "Big the Cat",
-    "Jibanyan"
+    "Jibanyan",
+    "Puss in Boots",
+    "The Cat in the Hat"
   ],
   "mouse": [
     "Mickey Mouse",
@@ -543,7 +636,12 @@
     "Stinkfly",
     "Upgrade",
     "Ghostfreak",
-    "Vilgax"
+    "Vilgax",
+    "Worf",
+    "Brainiac",
+    "Lobo",
+    "Starro",
+    "General Zod"
   ],
   "dragon": [
     "Blue-Eyes White Dragon",
@@ -568,7 +666,8 @@
     "Danny Phantom",
     "Vlad Plasmius",
     "Skulker",
-    "Ghostfreak"
+    "Ghostfreak",
+    "Stay Puft Marshmallow Man"
   ],
   "clown": [
     "Krusty the Clown",
@@ -621,7 +720,9 @@
     "Batman"
   ],
   "hobbit": [
-    "Frodo Baggins"
+    "Frodo Baggins",
+    "Samwise Gamgee",
+    "Gollum"
   ],
   "elf": [
     "Legolas"
@@ -868,7 +969,13 @@
     "James Gordon",
     "Lucius Fox",
     "Catwoman",
-    "Batman Beyond"
+    "Batman Beyond",
+    "Nightwing",
+    "Cassandra Cain",
+    "Huntress (Helena Bertinelli)",
+    "Renee Montoya",
+    "Vicki Vale",
+    "Batgirl (Barbara Gordon)"
   ],
   "rogues gallery": [
     "The Joker",
@@ -878,27 +985,72 @@
     "Harley Quinn",
     "Bane",
     "Scarecrow",
-    "Ra's al Ghul"
+    "Ra's al Ghul",
+    "Two-Face",
+    "Poison Ivy",
+    "Mr. Freeze",
+    "Killer Croc",
+    "Clayface",
+    "Carmine Falcone",
+    "Victor Zsasz",
+    "Talia al Ghul",
+    "Black Mask"
   ],
   "suicide squad": [
-    "Harley Quinn"
+    "Harley Quinn",
+    "Deadshot",
+    "Amanda Waller",
+    "King Shark",
+    "Captain Boomerang",
+    "Rick Flag",
+    "Enchantress",
+    "Katana",
+    "Bloodsport",
+    "El Diablo",
+    "Ratcatcher 2",
+    "Polka-Dot Man",
+    "Weasel",
+    "The Thinker",
+    "Slipknot",
+    "Peacemaker",
+    "Starro"
   ],
   "teen titans": [
     "Robin",
-    "Kid Flash"
+    "Kid Flash",
+    "Nightwing",
+    "Starfire",
+    "Raven",
+    "Cyborg",
+    "Beast Boy",
+    "Deathstroke",
+    "Blue Beetle (Jaime Reyes)"
   ],
   "superman family": [
     "Superman",
     "Supergirl",
     "Krypto",
     "Lex Luthor",
-    "Bizarro"
+    "Bizarro",
+    "Lois Lane",
+    "Jimmy Olsen",
+    "Perry White",
+    "Jor-El",
+    "Jonathan Kent",
+    "Martha Kent",
+    "Lana Lang",
+    "Steel",
+    "Eve Teschmacher"
   ],
   "kryptonian": [
     "Superman",
     "Supergirl",
     "Krypto",
-    "Bizarro"
+    "Bizarro",
+    "General Zod",
+    "Jor-El",
+    "Faora",
+    "Doomsday"
   ],
   "rebel alliance": [
     "Luke Skywalker",
@@ -1003,7 +1155,8 @@
     "Gandalf",
     "Aragorn",
     "Legolas",
-    "Gimli"
+    "Gimli",
+    "Samwise Gamgee"
   ],
   "team rocket": [
     "Jessie",
@@ -1360,7 +1513,10 @@
     "The Count",
     "Rowlf the Dog",
     "Janice",
-    "Dr. Teeth"
+    "Dr. Teeth",
+    "Big Bird",
+    "Cookie Monster",
+    "Elmo"
   ],
   "smurfs": [
     "Papa Smurf",
@@ -1400,7 +1556,11 @@
     "The Spectre",
     "The Atom",
     "Hawkman",
-    "Hawkgirl"
+    "Hawkgirl",
+    "Doctor Fate",
+    "Atom Smasher",
+    "Cyclone",
+    "Hippolyta"
   ],
   "blackhawks": [
     "Blackhawk"
@@ -1501,7 +1661,8 @@
     "Tweety",
     "Road Runner",
     "Foghorn Leghorn",
-    "Woody Woodpecker"
+    "Woody Woodpecker",
+    "Big Bird"
   ],
   "skunk": [
     "Pepé Le Pew"
@@ -2768,14 +2929,20 @@
     "Spock",
     "Dr. McCoy",
     "Hikaru Sulu",
-    "Jean-Luc Picard"
+    "Jean-Luc Picard",
+    "Data",
+    "Worf",
+    "Uhura"
   ],
   "enterprise": [
     "Captain Kirk",
     "Spock",
     "Dr. McCoy",
     "Hikaru Sulu",
-    "Jean-Luc Picard"
+    "Jean-Luc Picard",
+    "Data",
+    "Worf",
+    "Uhura"
   ],
   "bene gesserit": [
     "Lady Jessica",
@@ -2867,5 +3034,226 @@
   ],
   "savage land": [
     "Shanna the She-Devil"
+  ],
+  "marvel family": [
+    "Shazam",
+    "Mary Marvel",
+    "Captain Marvel Jr.",
+    "Black Adam",
+    "Doctor Sivana"
+  ],
+  "green lantern corps": [
+    "Green Lantern",
+    "Kilowog",
+    "Tomar-Re",
+    "Abin Sur",
+    "Sinestro",
+    "Guy Gardner"
+  ],
+  "green lantern world": [
+    "Green Lantern",
+    "Kilowog",
+    "Tomar-Re",
+    "Abin Sur",
+    "Sinestro",
+    "Carol Ferris (Star Sapphire)",
+    "Hector Hammond",
+    "Parallax"
+  ],
+  "amazon": [
+    "Wonder Woman",
+    "Hippolyta",
+    "Antiope"
+  ],
+  "wonder woman world": [
+    "Wonder Woman",
+    "Steve Trevor",
+    "Hippolyta",
+    "Antiope",
+    "Etta Candy",
+    "Ares",
+    "Doctor Poison",
+    "Cheetah (Barbara Minerva)",
+    "Cheetah (Priscilla Rich)",
+    "Maxwell Lord"
+  ],
+  "atlantis": [
+    "Aquaman",
+    "Mera",
+    "Atlanna",
+    "Vulko",
+    "Ocean Master",
+    "Black Manta"
+  ],
+  "watchmen": [
+    "Rorschach",
+    "Doctor Manhattan",
+    "Ozymandias",
+    "The Comedian",
+    "Nite Owl",
+    "Silk Spectre"
+  ],
+  "dc magic": [
+    "Zatanna",
+    "John Constantine",
+    "Swamp Thing",
+    "Doctor Fate",
+    "Raven",
+    "The Spectre",
+    "Shazam"
+  ],
+  "huntrix": [
+    "Rumi",
+    "Mira",
+    "Zoey"
+  ],
+  "huntr/x": [
+    "Rumi",
+    "Mira",
+    "Zoey"
+  ],
+  "kpop": [
+    "Rumi",
+    "Mira",
+    "Zoey",
+    "Jinu",
+    "Derpy"
+  ],
+  "bluey family": [
+    "Bluey",
+    "Bingo",
+    "Bandit",
+    "Chilli"
+  ],
+  "puppet": [
+    "Pinocchio"
+  ],
+  "teen titans go": [
+    "Robin",
+    "Starfire",
+    "Raven",
+    "Cyborg",
+    "Beast Boy"
+  ],
+  "peacemaker cast": [
+    "Peacemaker",
+    "Vigilante"
+  ],
+  "superman world": [
+    "Superman",
+    "Supergirl",
+    "Lex Luthor",
+    "Bizarro",
+    "Krypto",
+    "Lois Lane",
+    "General Zod",
+    "Jimmy Olsen",
+    "Perry White",
+    "Brainiac",
+    "Doomsday",
+    "Darkseid",
+    "Jor-El",
+    "Jonathan Kent",
+    "Martha Kent",
+    "Lana Lang",
+    "Steppenwolf",
+    "Faora",
+    "Lobo",
+    "Steel",
+    "Eve Teschmacher",
+    "Mister Terrific",
+    "Guy Gardner",
+    "The Engineer"
+  ],
+  "daily planet": [
+    "Lois Lane",
+    "Jimmy Olsen",
+    "Perry White",
+    "Superman"
+  ],
+  "journalist": [
+    "Lois Lane",
+    "Jimmy Olsen",
+    "Perry White"
+  ],
+  "new gods": [
+    "Darkseid",
+    "Steppenwolf"
+  ],
+  "apokolips": [
+    "Darkseid",
+    "Steppenwolf"
+  ],
+  "middle-earth": [
+    "Frodo Baggins",
+    "Samwise Gamgee",
+    "Gollum",
+    "Gandalf",
+    "Aragorn",
+    "Legolas",
+    "Gimli",
+    "Saruman",
+    "Sauron"
+  ],
+  "star trek world": [
+    "Captain Kirk",
+    "Spock",
+    "Dr. McCoy",
+    "Hikaru Sulu",
+    "Jean-Luc Picard",
+    "Data",
+    "Worf",
+    "Uhura",
+    "Khan Noonien Singh",
+    "Star Trek: The Original Series"
+  ],
+  "klingon": [
+    "Worf"
+  ],
+  "ghostbuster": [
+    "Peter Venkman",
+    "Ray Stantz",
+    "Egon Spengler",
+    "Winston Zeddemore"
+  ],
+  "ghostbusters": [
+    "Peter Venkman",
+    "Ray Stantz",
+    "Egon Spengler",
+    "Winston Zeddemore",
+    "Slimer",
+    "Stay Puft Marshmallow Man"
+  ],
+  "scientist": [
+    "Egon Spengler",
+    "Ray Stantz",
+    "Peter Venkman"
+  ],
+  "sesame street": [
+    "Big Bird",
+    "Cookie Monster",
+    "Elmo",
+    "The Count"
+  ],
+  "oz": [
+    "Dorothy Gale",
+    "The Tin Man",
+    "The Scarecrow",
+    "The Cowardly Lion",
+    "The Wicked Witch of the West",
+    "Elphaba",
+    "Glinda"
+  ],
+  "lion": [
+    "The Cowardly Lion"
+  ],
+  "shark": [
+    "King Shark"
+  ],
+  "gunslinger": [
+    "Jonah Hex"
+  ],
+  "cowboys": [
+    "Jonah Hex"
   ]
 }

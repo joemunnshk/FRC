@@ -32,9 +32,9 @@ const SLIDES = [
     set: 'W.D. & H.O. Wills, Cinema Stars, #24. Britain.',
   },
   {
-    id: 'superman-1940-gum-inc',
-    story: 'Two years after Action Comics #1, from the Philadelphia gum company that had printed Mickey.',
-    set: 'Gum, Inc. Superman, #1.',
+    id: 'superman-1940-leader-novelty-1',
+    story: 'Two years after Action Comics #1, printed on the back of a one-cent box of candy.',
+    set: 'Leader Novelty Superman, #1.',
   },
   {
     id: 'mcu-1966-donruss-ironman',

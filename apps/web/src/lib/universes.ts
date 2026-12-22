@@ -28,6 +28,7 @@ const FRANCHISE_UNIVERSE: Record<string, string> = {
   'The Flash': 'DC',
   'Green Lantern': 'DC',
   'Metal Men': 'DC',
+  'Watchmen': 'DC',
 
   // Walt Disney Animation and Pixar, the Princess line and the Lorcana cards.
   'Disney Princess': 'Disney',

@@ -233,7 +233,7 @@ function RootLayout() {
             <nav className="foot-col" aria-label="Famous firsts">
               <h2>Famous firsts</h2>
               <Link to="/cards/$cardId/" params={{ cardId: 'mickey-mouse-1935-gum-inc' }}>Mickey Mouse</Link>
-              <Link to="/cards/$cardId/" params={{ cardId: 'superman-1940-gum-inc' }}>Superman</Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'superman-1940-leader-novelty-1' }}>Superman</Link>
               <Link to="/cards/$cardId/" params={{ cardId: 'star-wars-1977-topps' }}>Luke Skywalker</Link>
               <Link to="/cards/$cardId/" params={{ cardId: 'mario-1981-amada-donkey-kong-menko' }}>Mario</Link>
               <Link to="/cards/$cardId/" params={{ cardId: 'yugioh-bandai-1998' }}>Blue-Eyes White Dragon</Link>
