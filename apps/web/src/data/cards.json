@@ -212,15 +212,13 @@
     "character": "SpongeBob SquarePants",
     "year": 2003,
     "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-000 ‘Super Size’ (Aquatic Amigos, Lost Episode rare), First Edition",
-    "rawPriceUsd": "$190 – $375",
-    "rawMedian": "$280",
-    "rawSales": 2,
-    "priceBasis": "raw",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
     "image": "spongebob-2003-upper-deck-aa000-psa10.jpg",
     "extraImages": [
       {
         "file": "spongebob-2003-upper-deck-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
+        "caption": "The back of AA-001 in PSA holder 129763653, which this entry showed before."
       },
       {
         "file": "spongebob-2003-upper-deck-psa.jpg",
@@ -238,21 +236,7 @@
       "media",
       "rookies"
     ],
-    "note": "AA-000 is the set’s secret ‘Lost Episode’ foil, numbered ahead of the regular SpongeBob card AA-001, so it is his first card by number. The Deep Sea Duel starter deck, released with the set, also has a SpongeBob card numbered DSD-000, and which of the two reached shops first is not known. The copy shown is graded PSA 10.",
-    "psaPop": {
-      "cardNo": "1",
-      "total": 125,
-      "byGrade": {
-        "5": 2,
-        "6": 10,
-        "7": 12,
-        "8": 21,
-        "9": 35,
-        "10": 45
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
-    }
+    "note": "AA-000 is the Lost Episode foil of Aquatic Amigos, numbered ahead of the regular SpongeBob card AA-001. Deep Sea Duel, the starter deck sold with the same 2003 game, has its own SpongeBob card numbered DSD-000. Each series begins at 000. Which of the two reached shops first is not known. The copy shown is graded PSA 10."
   },
   {
     "id": "sandy-cheeks-2003-upperdeck",
