@@ -167,29 +167,29 @@
   ]
  },
  "spongebob-2003-upper-deck": {
-  "description": "SpongeBob puffed up like a balloon, sitting on a giant cushion, under ‘The Lost Episode’ banner. AA-000 ‘Super Size’ is the secret foil of Upper Deck’s first SpongeBob booster set, Aquatic Amigos, numbered ahead of everything else in it.",
+  "description": "SpongeBob puffed up like a balloon, sitting on a giant cushion, under ‘The Lost Episode’ banner. AA-000 ‘Super Size’ is the secret foil of Upper Deck’s Aquatic Amigos booster set, numbered ahead of everything else in that set.",
   "funFacts": [
    "Arrived four years after the show's debut, once its popularity was undeniable",
    "One of the first major 2000s cartoons to get a full collectible card GAME, not just a sticker set",
    "Rode the early-2000s CCG boom that followed in the wake of Pokémon and Yu-Gi-Oh!"
   ],
-  "estimatedValue": "SpongeBob is #AA-001, the set's first card. Measured on this card: the middle half of ungraded sales falls between $190 and $375, median $280, from 2 sold singles. That is too few to lean on, and quoted here only because it is what exists. The full range runs $101.97 to $450. Certified, it runs about $375 in PSA 9 up to about $1,550 in PSA 10.",
+  "estimatedValue": "Measured on AA-000 Super Size. No ungraded sale of this card was confirmed, so no raw band is quoted. PSA 9 copies sold at $203, $338, $800 and $861 in 2026, median $569 from 4 sales. PSA 10 copies sold at $1,999, $2,000 and $2,000 in 2026, median $2,000 from 3 sales.",
   "gradedPrices": [
    {
     "grade": "PSA 9",
-    "price": "$375",
-    "sales": 2
+    "price": "$569",
+    "sales": 4
    },
    {
     "grade": "PSA 10",
-    "price": "$1,550",
-    "sales": 2
+    "price": "$2,000",
+    "sales": 3
    }
   ],
   "exampleCert": {
    "grader": "PSA",
    "grade": "10",
-   "cert": "129763653"
+   "cert": "82873697"
   },
   "sources": [
    {
@@ -215,6 +215,22 @@
    {
     "label": "Card Game Collector: DSD-000",
     "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/single/spongebob-squarepants-dsd-000.html"
+   },
+   {
+    "label": "Card Game Collector: Deep Sea Duel starter list",
+    "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/set-list/deep-sea-duel-starter-deck.html"
+   },
+   {
+    "label": "ICv2: Upper Deck announces Nicktoons trading cards, 23 February 2003",
+    "url": "https://icv2.com/articles/games/view/2396/upper-deck-announces-nicktoons-trading-cards"
+   },
+   {
+    "label": "Courtyard: Super Size AA-000 sales",
+    "url": "https://courtyard.io/prices/other-tcg/2003-upper-deck-spongebob-squarepants-aquatic-amigos/super-size-000"
+   },
+   {
+    "label": "PSA cert 82873697, the copy shown",
+    "url": "https://www.psacard.com/cert/82873697/psa"
    },
    {
     "label": "eBay listing with the photo shown",
