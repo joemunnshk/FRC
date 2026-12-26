@@ -103682,5 +103682,136 @@
     ],
     "note": "Shown when stickers are hidden. Cards Inc.’s 2005 Curse of the Were-Rabbit 45-card set may provide an earlier non-sticker card once checked.",
     "noteKind": "open"
+  },
+  {
+    "id": "flash-gordon-1937-big-little-book-r23-1",
+    "franchise": "Flash Gordon",
+    "character": "Flash Gordon",
+    "year": 1937,
+    "setInfo": "Big Little Book Series (R23) #1 ‘A Blast of Bugles Announced Ming’s Arrival’ (USA, 1937, 224 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Cards #1 to #32 of the 224-card R23 set are the Flash Gordon subset. Earlier 1934 to 1936 gum or food cards have not been confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "bojack-horseman-2017-topps-horsin-around-1",
+    "franchise": "BoJack Horseman",
+    "character": "BoJack Horseman",
+    "year": 2017,
+    "setInfo": "Topps On Demand BoJack Horseman: Horsin’ Around #1 ‘Horsin’ Around’ (USA, 2017, 21 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Online-exclusive 21-card Topps On Demand set styled as a retro sitcom set for BoJack’s in-universe show Horsin’ Around, with a reported print run of about 256 sets.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tank-girl-1995-comic-images-5",
+    "franchise": "Tank Girl",
+    "character": "Tank Girl",
+    "year": 1995,
+    "setInfo": "Comic Images Tank Girl #5 ‘Who’s Tank Girl?’ (USA, March 1995, 90 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Lowest base card confirmed to name Tank Girl. Cards #1 to #4 and the pre-release ‘Rolling In March ’95’ promo card have not been checked for her picture.",
+    "noteKind": "open",
+    "released": "1995-03"
+  },
+  {
+    "id": "invincible-2025-keepsake-season-1-1",
+    "franchise": "Invincible",
+    "character": "Invincible",
+    "year": 2025,
+    "setInfo": "Super Products Inc. Keepsake Invincible Season 1 #1 ‘Invincible’ (USA, 2025)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Officially licensed Skybound trading card set covering Season 1 of the animated series. Earlier comic-era promos have not been confirmed.",
+    "noteKind": "open"
+  },
+  {
+    "id": "scott-pilgrim-2017-renegade-precious-little-card-game",
+    "franchise": "Scott Pilgrim",
+    "character": "Scott Pilgrim",
+    "year": 2017,
+    "setInfo": "Renegade Game Studios Scott Pilgrim’s Precious Little Card Game, Scott Pilgrim character card, unnumbered (USA, July 2017)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Board-game deck-builder published with Oni Press, first sold at San Diego Comic-Con in July 2017. His 2021 Limited Run Games #207 stands in when oddballs are hidden.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "scott-pilgrim-2021-limited-run-207",
+    "released": "2017-07"
+  },
+  {
+    "id": "scott-pilgrim-2021-limited-run-207",
+    "franchise": "Scott Pilgrim",
+    "character": "Scott Pilgrim",
+    "year": 2021,
+    "setInfo": "Limited Run Games Scott Pilgrim vs. The World: The Game #207 ‘Scott Pilgrim’ (USA, 2021)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shown when oddballs are hidden. Issued in silver foil and gold foil parallels with physical editions of the game.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sam-drake-2018-top-trumps-uncharted",
+    "franchise": "Uncharted",
+    "character": "Sam Drake",
+    "year": 2018,
+    "setInfo": "Winning Moves Top Trumps Uncharted, Sam Drake, unnumbered (UK, 2018, 30 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Confirmed by Winning Moves’ publisher listing for the 2018 Limited Edition pack (EAN 5036905001434). Sam Drake debuted in Uncharted 4 in May 2016, after the 2012 board game.",
+    "noteKind": "info",
+    "oddball": true
   }
 ]
