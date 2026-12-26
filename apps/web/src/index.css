@@ -10676,7 +10676,7 @@ html, body { overscroll-behavior-y: none; }
 
 @media (min-width: 641px) {
   .toolbar .controls {
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     gap: 6px;
   }
 
@@ -10704,7 +10704,7 @@ html, body { overscroll-behavior-y: none; }
     color: var(--ink);
   }
 
-  /* The list group: All, Hall of Fame, Franchise firsts. */
+  /* The list group: All, Hall of Fame, Franchise firsts, Pokémon. */
   .toolbar .list-seg {
     flex: none;
     display: inline-flex;
@@ -10737,7 +10737,8 @@ html, body { overscroll-behavior-y: none; }
 
   /* Hall of Fame and Franchise firsts are in the group now. */
   .toolbar .hof-btn,
-  .toolbar .ticks .tick-row[data-tick='firsts'] {
+  .toolbar .ticks .tick-row[data-tick='firsts'],
+  .toolbar .ticks .tick-row[data-tick='pokemon'] {
     display: none;
   }
 

@@ -39,6 +39,7 @@ export function SiteSearch({
     },
   })
   const onList = LIST_PATH.test(path)
+  const inPokedex = path === '/pokemon/' || path === '/pokemon'
   const [q, setQ] = useState(onList ? urlQ : '')
   const input = useRef<HTMLInputElement>(null)
   const form = useRef<HTMLFormElement>(null)
@@ -52,13 +53,14 @@ export function SiteSearch({
     if (!suggest || !lib || query.length < 2) return none
     const scored: { card: Card; tier: number }[] = []
     const byUniverse = new Map<string, number>()
-    for (const c of lib.cards) {
+    for (const c of inPokedex ? lib.pokemonList : lib.cards) {
       // Only the cards the lists show by default: stand-ins (the first
       // non-sticker, ordinary or starring card) appear when a switch is off.
       if (!c.categories.some((k) => k === 'rookies' || k === 'media' || k === 'tcg' || k === 'pokemon')) continue
       const tier = lib.searchTier(c, query)
       if (tier < 0) continue
       scored.push({ card: c, tier })
+      if (inPokedex) continue
       const u = lib.getUniverse(c.franchise)
       byUniverse.set(u, (byUniverse.get(u) ?? 0) + 1)
     }
@@ -79,7 +81,7 @@ export function SiteSearch({
     const names = new Set<string>()
     const unique = scored.filter((x) => !names.has(x.card.character) && !!names.add(x.card.character))
     return { list: unique.slice(0, groups.length ? 5 : 6).map((x) => x.card), total: unique.length, groups }
-  }, [suggest, lib, query])
+  }, [suggest, lib, query, inPokedex])
   const showList = open && (matches.list.length > 0 || matches.groups.length > 0)
   const rows = matches.groups.length + matches.list.length
 

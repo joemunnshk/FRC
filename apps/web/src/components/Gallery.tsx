@@ -1061,11 +1061,11 @@ export function HomePage() {
     [search, isPokemon, gen, region, dexType, universe],
   )
 
-  /* A search looks in every list, not only the one on screen (Joe, 20 Dec):
+  /* Outside the Pokédex a search looks in every list, not only the one on screen (Joe, 20 Dec):
      Pikachu typed on Rookies is on Pokémon. A franchise, Pokédex or Hall of
      Fame filter is a choice to look in one place, so it stays in charge. */
   const searching = fold(search.trim()) !== ''
-  const narrowed = hallOn || universe !== 'All' || !!gen || !!region || !!dexType
+  const narrowed = isPokemon || hallOn || universe !== 'All' || !!gen || !!region || !!dexType
   const findElsewhere = useCallback(
     (found: Card[], pictured: boolean) => {
       const query = fold(search.trim())
@@ -1250,7 +1250,14 @@ export function HomePage() {
 
   function moveToTab(next: Tab) {
     // A deliberate press, so it goes on the history stack and back undoes it.
-    goTo(next, view, { sort: DEFAULT_SORT[next] })
+    // The Pokédex opens in full, even from a search or Hall of Fame.
+    if (next === 'pokemon' || isPokemon) {
+      setSearch('')
+      setShowTicks(false)
+      navigate({ to: listPath(next, view), search: {}, resetScroll: false } as unknown as NavArgs)
+    } else {
+      goTo(next, view, { sort: DEFAULT_SORT[next] })
+    }
     /* The page stays where it is. It used to scroll to the very top, which on
        a phone meant back past the hero, away from the tabs just pressed.
        Only if the reader is already down inside a list does it come back, to
@@ -1303,13 +1310,12 @@ export function HomePage() {
      moving between lists changes only the list. */
   const showHero = view === 'gallery'
 
-  /* The list group: All, Hall of Fame, Franchise firsts. Hall of Fame and
-     Franchise firsts can both be on, as before; All is lit when neither is
-     and turns both off. */
-  const hasFirsts = tab === 'rookies' || tab === 'universe'
-  const allOn = !hallOn && tab !== 'universe'
+  /* The list group: All returns to Rookies. Hall of Fame narrows the current list. */
+  const hasFirsts = tab === 'rookies' || tab === 'universe' || isPokemon
+  const allOn = !isPokemon && !hallOn && tab !== 'universe'
   const showAll = () => {
-    if (tab === 'universe') goTo('rookies', view, { sort: DEFAULT_SORT.rookies, hall: undefined })
+    if (isPokemon) switchTab('rookies')
+    else if (tab === 'universe') goTo('rookies', view, { sort: DEFAULT_SORT.rookies, hall: undefined })
     else update({ hall: undefined })
   }
   const listButtons = (
@@ -1333,6 +1339,16 @@ export function HomePage() {
           onClick={() => switchTab(tab === 'universe' ? 'rookies' : 'universe')}
         >
           Franchise firsts
+        </button>
+      )}
+      {hasFirsts && (
+        <button
+          type="button"
+          className={isPokemon ? 'on' : undefined}
+          aria-pressed={isPokemon}
+          onClick={() => switchTab('pokemon')}
+        >
+          Pokémon
         </button>
       )}
     </>
@@ -1507,9 +1523,6 @@ export function HomePage() {
             </span>
           </label>
 
-          {/* No Collections menu: Franchise firsts is a switch below, and
-              TCGs and Pokémon are linked from the footer (Joe, 13 Dec). */}
-
           {/* The control filters by universe — Disney, Marvel — not by the
               franchise field, so the label says universe. */}
           {isPokemon ? (
@@ -1585,8 +1598,7 @@ export function HomePage() {
             </select>
           </label>
 
-          {/* Desktop: which list, as one group. Phones keep Hall of Fame and
-              Franchise firsts in the Options list below. */}
+          {/* Desktop: which list, as one group. Phones use the Options list below. */}
           <div className="list-seg" role="group" aria-label="List">
             {listButtons}
           </div>
@@ -1626,7 +1638,7 @@ export function HomePage() {
                 card. It was a list of its own in the Collections menu; the
                 list and its address are unchanged, the switch moves between
                 the two (Joe, 13 Dec). */}
-            {(tab === 'rookies' || tab === 'universe') && (
+            {hasFirsts && (
               <TickRow id="firsts" label="Franchise firsts" open={tickTip === 'firsts'} onToggle={setTickTip} body={TAB_BLURBS.universe}>
                 <label className="control tick">
                   <input
@@ -1636,6 +1648,19 @@ export function HomePage() {
                     onChange={(e) => switchTab(e.target.checked ? 'universe' : 'rookies')}
                   />
                   <span>Franchise firsts</span>
+                </label>
+              </TickRow>
+            )}
+            {hasFirsts && (
+              <TickRow id="pokemon" label="Pokémon" open={tickTip === 'pokemon'} onToggle={setTickTip} body={TAB_BLURBS.pokemon}>
+                <label className="control tick">
+                  <input
+                    type="checkbox"
+                    role="switch"
+                    checked={isPokemon}
+                    onChange={(e) => switchTab(e.target.checked ? 'pokemon' : 'rookies')}
+                  />
+                  <span>Pokémon</span>
                 </label>
               </TickRow>
             )}
