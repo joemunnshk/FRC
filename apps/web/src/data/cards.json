@@ -30182,10 +30182,12 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "",
-    "released": "2016-11-18"
+    "note": "Nissui’s Pokémon Fish Sausage Data Seal Wave 1 sticker #002 came out earlier, in October 2016. This remains Rowlet’s first non-sticker card and first TCG card.",
+    "released": "2016-11-18",
+    "noteKind": "info"
   },
   {
     "id": "dartrix-2016-sun-moon-starter-set",
@@ -30218,10 +30220,12 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "",
-    "released": "2016-11-18"
+    "note": "Nissui’s Pokémon Fish Sausage Data Seal Wave 1 sticker #004 came out earlier, in October 2016. This remains Litten’s first non-sticker card and first TCG card.",
+    "released": "2016-11-18",
+    "noteKind": "info"
   },
   {
     "id": "torracat-2016-incineroar-gx-starter-set",
@@ -30254,10 +30258,12 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "",
-    "released": "2016-11-18"
+    "note": "Nissui’s Pokémon Fish Sausage Data Seal Wave 1 sticker #003 came out earlier, in October 2016. This remains Popplio’s first non-sticker card and first TCG card.",
+    "released": "2016-11-18",
+    "noteKind": "info"
   },
   {
     "id": "brionne-2016-sun-moon-starter-set",
@@ -36398,10 +36404,12 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "",
-    "released": "2016-12-09"
+    "note": "Nissui’s Pokémon Fish Sausage Data Seal Wave 1 sticker #005 came out earlier, in October 2016. This remains Solgaleo’s first non-sticker card and first TCG card.",
+    "released": "2016-12-09",
+    "noteKind": "info"
   },
   {
     "id": "lunala-2016-collection-moon",
@@ -36416,10 +36424,12 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "",
-    "released": "2016-12-09"
+    "note": "Nissui’s Pokémon Fish Sausage Data Seal Wave 1 sticker #006 came out earlier, in October 2016. This remains Lunala’s first non-sticker card and first TCG card.",
+    "released": "2016-12-09",
+    "noteKind": "info"
   },
   {
     "id": "xurkitree-2017-gx-battle-boost",
@@ -38319,9 +38329,10 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "Still unresolved: Meiji’s silver Get Card of Wobbuffet, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may also be earlier. Bandai’s Pokémon Kids card of Wobbuffet came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000.",
+    "note": "Nissui’s Pokémon NEW Battle Seal #20 sticker may have appeared earlier in 2000. This remains Wobbuffet’s first non-sticker card. Still unresolved: Meiji’s silver Get Card of Wobbuffet, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may also be earlier. Bandai’s Pokémon Kids card of Wobbuffet came later: it first appeared in New Pokémon Kids Series II (Part 3), December 2000.",
     "released": "2000-07-07",
     "noteKind": "info"
   },
@@ -38550,11 +38561,12 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "cards-only"
     ],
-    "note": "Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Teddiursa, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. Bandai’s Pokémon Kids card of Teddiursa came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001.",
+    "note": "Nissui’s Pokémon NEW Battle Seal #21 sticker may have appeared earlier in 2000. This remains Teddiursa’s first non-sticker card. Only one source gives June 2000 as the month for this part. Also unresolved: Meiji’s silver Get Card of Teddiursa, from a chocolate snack, is dated May 2000 by one source and August 2000 by another, so it may be earlier. Bandai’s Pokémon Kids card of Teddiursa came later: it first appeared in New Pokémon Kids Series II (Part 5), June 2001.",
     "oddball": true,
-    "ordinaryInstead": "teddiursa-2000-crossing-the-ruins"
+    "ordinaryInstead": "teddiursa-2000-crossing-the-ruins",
+    "noteKind": "info"
   },
   {
     "id": "teddiursa-2000-crossing-the-ruins",
@@ -38587,9 +38599,10 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "Bandai’s Pokémon Kids card of Ursaring came later: it first appeared in New Pokémon Kids Series II (Part 2), August 2000.",
+    "note": "Nissui’s Pokémon NEW Battle Seal #23 sticker may have appeared earlier in 2000. This remains Ursaring’s first non-sticker card. Bandai’s Pokémon Kids card of Ursaring came later: it first appeared in New Pokémon Kids Series II (Part 2), August 2000.",
     "released": "2000-07-07",
     "noteKind": "info"
   },
@@ -107190,5 +107203,165 @@
     "released": "2010-12-02",
     "sticker": true,
     "cardInstead": "reuniclus-2010-white-collection"
+  },
+  {
+    "id": "wobbuffet-2000-nissui-new-battle-seal-20",
+    "franchise": "Pokémon",
+    "character": "Wobbuffet",
+    "year": 2000,
+    "setInfo": "Nissui Pokémon NEW Battle Seal #20 Wobbuffet (ソーナンス) (Japan, estimated spring 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Spring 2000 is an estimate. A surviving box has a best-before date of 8 August 2000. That date cannot establish when this sticker reached shops or whether it came before the 7 July Pokémon Card Game release.",
+    "sticker": true,
+    "cardInstead": "wobbuffet-2000-crossing-the-ruins",
+    "estimatedYear": true
+  },
+  {
+    "id": "teddiursa-2000-nissui-new-battle-seal-21",
+    "franchise": "Pokémon",
+    "character": "Teddiursa",
+    "year": 2000,
+    "setInfo": "Nissui Pokémon NEW Battle Seal #21 Teddiursa (ヒメグマ) (Japan, estimated spring 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Spring 2000 is an estimate. A surviving box has a best-before date of 8 August 2000. That date cannot establish when this sticker reached shops or whether it came before the June Carddass release.",
+    "sticker": true,
+    "cardInstead": "teddiursa-2000-carddass-anime-collection",
+    "estimatedYear": true
+  },
+  {
+    "id": "ursaring-2000-nissui-new-battle-seal-23",
+    "franchise": "Pokémon",
+    "character": "Ursaring",
+    "year": 2000,
+    "setInfo": "Nissui Pokémon NEW Battle Seal #23 Ursaring (リングマ) (Japan, estimated spring 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Spring 2000 is an estimate. A surviving box has a best-before date of 8 August 2000. That date cannot establish when this sticker reached shops or whether it came before the 7 July Pokémon Card Game release.",
+    "sticker": true,
+    "cardInstead": "ursaring-2000-crossing-the-ruins",
+    "estimatedYear": true
+  },
+  {
+    "id": "rowlet-2016-nissui-data-seal-002",
+    "franchise": "Pokémon",
+    "character": "Rowlet",
+    "year": 2016,
+    "setInfo": "Nissui Pokémon Fish Sausage Data Seal Wave 1 #002 Rowlet (モクロー) (Japan, October 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Packed one per four-sausage box in Nissui’s first Sun & Moon Data Seal wave (16 stickers, numbered 001 to 016). Released in Japan in October 2016, ahead of Pikachu’s New Friends (18 November 2016) and Collection Sun and Collection Moon (9 December 2016).",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "rowlet-2016-pikachu-s-new-friends"
+  },
+  {
+    "id": "popplio-2016-nissui-data-seal-003",
+    "franchise": "Pokémon",
+    "character": "Popplio",
+    "year": 2016,
+    "setInfo": "Nissui Pokémon Fish Sausage Data Seal Wave 1 #003 Popplio (アシマリ) (Japan, October 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Packed one per four-sausage box in Nissui’s first Sun & Moon Data Seal wave (16 stickers, numbered 001 to 016). Released in Japan in October 2016, ahead of Pikachu’s New Friends (18 November 2016) and Collection Sun and Collection Moon (9 December 2016).",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "popplio-2016-pikachu-s-new-friends"
+  },
+  {
+    "id": "litten-2016-nissui-data-seal-004",
+    "franchise": "Pokémon",
+    "character": "Litten",
+    "year": 2016,
+    "setInfo": "Nissui Pokémon Fish Sausage Data Seal Wave 1 #004 Litten (ニャビー) (Japan, October 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Packed one per four-sausage box in Nissui’s first Sun & Moon Data Seal wave (16 stickers, numbered 001 to 016). Released in Japan in October 2016, ahead of Pikachu’s New Friends (18 November 2016) and Collection Sun and Collection Moon (9 December 2016).",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "litten-2016-pikachu-s-new-friends"
+  },
+  {
+    "id": "solgaleo-2016-nissui-data-seal-005",
+    "franchise": "Pokémon",
+    "character": "Solgaleo",
+    "year": 2016,
+    "setInfo": "Nissui Pokémon Fish Sausage Data Seal Wave 1 #005 Solgaleo (ソルガレオ) (Japan, October 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Packed one per four-sausage box in Nissui’s first Sun & Moon Data Seal wave (16 stickers, numbered 001 to 016). Released in Japan in October 2016, ahead of Pikachu’s New Friends (18 November 2016) and Collection Sun and Collection Moon (9 December 2016).",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "solgaleo-2016-collection-sun"
+  },
+  {
+    "id": "lunala-2016-nissui-data-seal-006",
+    "franchise": "Pokémon",
+    "character": "Lunala",
+    "year": 2016,
+    "setInfo": "Nissui Pokémon Fish Sausage Data Seal Wave 1 #006 Lunala (ルナアーラ) (Japan, October 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Packed one per four-sausage box in Nissui’s first Sun & Moon Data Seal wave (16 stickers, numbered 001 to 016). Released in Japan in October 2016, ahead of Pikachu’s New Friends (18 November 2016) and Collection Sun and Collection Moon (9 December 2016).",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "lunala-2016-collection-moon"
   }
 ]

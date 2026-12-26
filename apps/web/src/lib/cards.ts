@@ -334,7 +334,10 @@ export function withPictures(list: Card[], hide: Hidden = {}): Card[] {
        was in the list only with "Hide oddballs" ticked (Joe, 12 Dec 2026). */
     const next = c.sticker ? c.cardInstead : c.oddball ? c.ordinaryInstead : c.cameo ? c.starringInstead : undefined
     const instead = next ? cards.find((x) => x.id === next) : undefined
-    if (instead && isHidden(instead, hide)) return [standInFor(instead, hide) ?? instead]
+    if (instead && isHidden(instead, hide)) {
+      const replacement = standInFor(instead, hide) ?? instead
+      return [c.dex ? { ...replacement, dex: c.dex } : replacement]
+    }
     return instead && hasPicture(instead) && !list.includes(instead)
       ? [c.dex ? { ...instead, dex: c.dex } : instead]
       : []
@@ -916,7 +919,7 @@ export const pokemonList: Card[] = DEX.map((d) => {
  * licensed cards that came first: Bandai Carddass (1996 onward), Bandai's
  * Anime Collection, and the like. setInfo names the maker first.
  */
-export const isPokemonTcg = (c: Pick<Card, 'setInfo'>) => !/^(Bandai|Amada|Meiji|Topsun|Top Seika|Nintendo|Topps)\b/.test(c.setInfo)
+export const isPokemonTcg = (c: Pick<Card, 'setInfo'>) => !/^(Bandai|Amada|Meiji|Topsun|Top Seika|Nintendo|Topps|Nissui)\b/.test(c.setInfo)
 
 /**
  * The Pokémon list with "Pokémon TCG only" ticked: each Pokémon's first game
