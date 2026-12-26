@@ -13,14 +13,15 @@ import { getUniverse } from './universes'
 /**
  * 'pokemon-tcg' holds a Pokémon's first Pokémon Card Game card when its first
  * card of any kind is something else (a Bandai Carddass, say). Those entries
- * appear only in the Pokémon list with "Pokémon TCG only" ticked.
+ * can also stand in when oddballs are hidden.
  *
  * 'cards-only' holds a character's first card that is not a sticker, when the
  * first of any kind is one. Those appear only with "Hide stickers" ticked.
  *
  * 'ordinary-only' does the same for menko and telephone cards.
+ * 'related-only' preserves linked historical entries outside the lists.
  */
-export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg' | 'cards-only' | 'ordinary-only' | 'starring-only'
+export type Category = 'media' | 'tcg' | 'rookies' | 'pokemon' | 'pokemon-tcg' | 'cards-only' | 'ordinary-only' | 'starring-only' | 'related-only'
 
 /** A reference backing up the claims in a card's entry. */
 export interface Source {

@@ -205,6 +205,7 @@ function firstPerUniverse(pool: Card[]): Card[] {
 
 /** Kept to stand in for another entry, so never a first in its own right. */
 const isStandIn = (c: Card) =>
+  c.categories.includes('related-only') ||
   c.categories.includes('pokemon-tcg') ||
   c.categories.includes('cards-only') ||
   c.categories.includes('ordinary-only') ||
@@ -706,6 +707,7 @@ export const CATEGORY_LABELS: Record<Category, string> = {
   'pokemon-tcg': 'Pokémon TCG',
   'cards-only': 'First non-sticker',
   'ordinary-only': 'First ordinary card',
+  'related-only': 'Related card',
   'starring-only': 'First card they are the subject of',
   media: 'Top Grossing Media Franchises',
   tcg: 'Trading Card Games',
@@ -721,6 +723,7 @@ export const CATEGORY_LABELS_SHORT: Record<Category, string> = {
   'pokemon-tcg': 'Pokémon TCG',
   'cards-only': 'First non-sticker',
   'ordinary-only': 'First ordinary card',
+  'related-only': 'Related card',
   'starring-only': 'First card they are the subject of',
   media: 'Media',
   tcg: 'Card Games',
@@ -913,7 +916,7 @@ export const pokemonList: Card[] = DEX.map((d) => {
  * licensed cards that came first: Bandai Carddass (1996 onward), Bandai's
  * Anime Collection, and the like. setInfo names the maker first.
  */
-export const isPokemonTcg = (c: Pick<Card, 'setInfo'>) => !/^(Bandai|Amada|Meiji|Topsun|Top Seika)\b/.test(c.setInfo)
+export const isPokemonTcg = (c: Pick<Card, 'setInfo'>) => !/^(Bandai|Amada|Meiji|Topsun|Top Seika|Nintendo|Topps)\b/.test(c.setInfo)
 
 /**
  * The Pokémon list with "Pokémon TCG only" ticked: each Pokémon's first game
@@ -943,6 +946,9 @@ function pokemonListWithout(hide: Hidden): Card[] {
   return list
 }
 
+// Keep former selections reachable without scanning the whole catalogue for each tile.
+const historicalCards = cards.filter((c) => c.categories.includes('related-only'))
+
 /**
  * The other entries for the same character, for the entry's own page: a
  * sticker points at the first card that is not one, an oddball at the first
@@ -968,10 +974,10 @@ export function cardPairs(card: Card): { label: string; card: Card }[] {
     add('First card they are the subject of', cards.find((c) => c.id === card.starringInstead))
   }
   if (card.categories.includes('starring-only')) {
-    add('Earlier, a cameo', cards.find((c) => c.starringInstead === card.id))
+    add('Earlier, a cameo', cards.find((c) => c.starringInstead === card.id && !c.categories.includes('related-only')))
   }
   if (card.categories.includes('ordinary-only')) {
-    const odd = cards.find((c) => c.ordinaryInstead === card.id)
+    const odd = cards.find((c) => c.ordinaryInstead === card.id && !c.categories.includes('related-only'))
     const kind = odd?.setInfo ?? ''
     add(
       /menko/i.test(kind)
@@ -983,6 +989,14 @@ export function cardPairs(card: Card): { label: string; card: Card }[] {
             : 'Earlier, an oddball',
       odd,
     )
+  }
+  const related = card.categories.includes('related-only')
+  if (related || card.categories.includes('rookies') || card.categories.includes('pokemon')) {
+    for (const other of related ? cards : historicalCards) {
+      if (other.id === card.id || other.franchise !== card.franchise || other.character !== card.character) continue
+      if (other.categories.includes('related-only')) add('Related card', other)
+      else if (related && !isStandIn(other)) add('First of any kind', other)
+    }
   }
   return out
 }

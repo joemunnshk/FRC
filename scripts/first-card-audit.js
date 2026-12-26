@@ -51,7 +51,7 @@ const rel = (c) => {
   return m && +m[2] === c.year ? `${m[2]}-${String(MONTHS.indexOf(m[1]) + 1).padStart(2, '0')}` : null
 }
 // stand-ins are never firsts (lib/cards.ts isStandIn)
-const standIn = (c) => ['pokemon-tcg', 'cards-only', 'ordinary-only', 'starring-only'].some((k) => c.categories.includes(k))
+const standIn = (c) => ['pokemon-tcg', 'cards-only', 'ordinary-only', 'starring-only', 'related-only'].some((k) => c.categories.includes(k))
 const best = new Map()
 const undecided = []
 const LEAD = {}
