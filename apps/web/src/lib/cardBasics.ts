@@ -145,6 +145,8 @@ export interface Card {
   franchise: string
   character: string
   year: number
+  /** Product launch known, individual design provisionally dated. */
+  estimatedYear?: boolean
   setInfo: string
   /**
    * The one-line price for the grid, always in US dollars: "$25 – $140",

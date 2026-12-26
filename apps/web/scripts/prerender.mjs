@@ -127,6 +127,9 @@ function describe(c) {
   }
   // A stand-in is not the character's first card, so its page must not say so:
   // ordinary-only cards stand in for an oddball, cards-only ones for a sticker.
+  if (c.estimatedYear) return clip(`${c.character}’s provisional first card is ${setName(c)}. The release wave is unconfirmed.`, 155)
+  if (c.categories?.includes('pokemon-tcg')) return clip(`${c.character}’s first Pokémon Card Game card is ${setName(c)}.`, 155)
+  if (c.categories?.includes('related-only') || (c.franchise === 'Pokémon' && c.categories?.includes('starring-only'))) return clip(`${c.character} appears on ${setName(c)}.`, 155)
   const kind = (c.categories || []).includes('ordinary-only')
     ? 'first standard trading card'
     : (c.categories || []).includes('cards-only') && !(c.categories || []).includes('rookies')
@@ -160,11 +163,12 @@ function head(c) {
      Stars Mickey Mouse" is how a collector types this card and none of those
      words were in the title. The old form is the fallback where the set
      pushes it past the length a result shows. */
-  const withSet = `${c.character} (${c.year}) — ${setName(c)} | FRC`
+  const yearLabel = c.estimatedYear ? `${c.year}?` : c.year
+  const withSet = `${c.character} (${yearLabel}) — ${setName(c)} | FRC`
   const title =
     NAMES_A_CARD(c) && withSet.length <= 62
       ? withSet
-      : `${c.character} (${c.year}) | Fictional Rookie Cards`
+      : `${c.character} (${yearLabel}) | Fictional Rookie Cards`
   const desc = describe(c)
   // Trailing slash: GitHub Pages serves cards/<id>/index.html and 301s the
   // slashless form to it. The canonical has to name the URL that answers 200,

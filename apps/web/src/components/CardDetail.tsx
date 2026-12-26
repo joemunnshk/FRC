@@ -174,7 +174,7 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
 
         <div className="detail-info">
           <div className="year-line">
-            <span className="year">{card.year}</span>
+            <span className="year">{card.year}{card.estimatedYear ? '?' : ''}</span>
           </div>
           <h1>{display.title}</h1>
           {card.hook && <p className="detail-hook">{card.hook}</p>}
@@ -198,7 +198,7 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
             )}
             <ShareButton
               path={`/cards/${card.id}/`}
-              text={`${display.title}: first card, ${card.year}.${card.hook ? ` ${card.hook}` : ''}`}
+              text={`${display.title}: ${card.estimatedYear ? 'provisional first card' : 'first card'}, ${card.year}.${card.hook ? ` ${card.hook}` : ''}`}
             />
           </div>
           {/* A set name is an identifier, not prose: "Gum Inc." and "No.006

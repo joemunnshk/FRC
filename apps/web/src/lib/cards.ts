@@ -990,6 +990,12 @@ export function cardPairs(card: Card): { label: string; card: Card }[] {
       odd,
     )
   }
+  // A gum card can precede the game card without being a sticker or oddball.
+  if (card.estimatedYear && card.categories.includes('pokemon')) {
+    add('First Pokémon Card Game card', cards.find((c) => c.character === card.character && c.categories.includes('pokemon-tcg')))
+  } else if (card.categories.includes('pokemon-tcg')) {
+    add('Provisional first card', cards.find((c) => c.estimatedYear && c.character === card.character && c.categories.includes('pokemon')))
+  }
   const related = card.categories.includes('related-only')
   if (related || card.categories.includes('rookies') || card.categories.includes('pokemon')) {
     for (const other of related ? cards : historicalCards) {

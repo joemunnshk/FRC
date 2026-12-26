@@ -308,7 +308,7 @@ export function SiteSearch({
               <span className="search-suggest-text">
                 <span className="search-suggest-name">{card.character}</span>
                 <span className="search-suggest-set">
-                  {card.year} · {card.setInfo}
+                  {card.year}{card.estimatedYear ? '?' : ''} · {card.setInfo}
                 </span>
                 <span className="search-suggest-meta">{card.franchise}</span>
               </span>

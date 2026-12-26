@@ -2022,7 +2022,7 @@ export function HomePage() {
                       belongs on the card's own page. */}
                   {tab !== 'universe' && (
                     <span className="tile-year tabular">
-                      {card.year}
+                      {card.year}{card.estimatedYear ? '?' : ''}
                     </span>
                   )}
                 </div>
