@@ -13,6 +13,10 @@
     {
       "title": "Within a set, the lowest-numbered card that shows the character in the artwork,",
       "body": "the character has to be pictured. If a set has no numbers (for example Magic’s 1993 Alpha) we’ve used judgment to pick an iconic card."
+    },
+    {
+      "title": "Where the same card exists in more than one rarity,",
+      "body": "the entry uses the base (common) rarity. If the photograph shows a parallel or another rarity of that card number, the card description notes this."
     }
   ],
   "filters": [
