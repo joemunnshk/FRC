@@ -303,3 +303,9 @@ Not added. What each one still needs:
 - **Hellboy, Johnny Bravo.** Searched once, nothing dated or numbered found.
 
 Also not in the index, not yet searched: Asterix, Obelix, Lucky Luke, Moomin, Miffy, Felix the Cat, Robin Hood, Bambi, Dumbo, George Jetson, Edward Elric, Light Yagami, Spike Spiegel, Vash, Saitama, Inuyasha, Conan Edogawa, Lupin, Gromit, Shaun the Sheep, Postman Pat, Hiccup, Toothless, Coraline, Edward Scissorhands, Elvira, Invincible, Scott Pilgrim, Tank Girl, Bender, Bojack, Daria, Finn.
+
+## Indexed 26 Dec 2026 (photos still wanted for all)
+
+- **Newly indexed characters:** Moon Knight (1984 FTCC #48), Hobgoblin (1986 Comic Images sticker #67; 1987 Comic Images Colossal Conflicts #32 stand-in), Captain Britain (1977 Jotastar Super Heroes oddball; 1990 Impel #40 stand-in), Dazzler (1981 Cromolandia sticker #87; 1989 Comic Images Best of John Byrne #17 stand-in), Judge Dredd (1995 Edge Entertainment The Epics #1; 1982 Games Workshop board game Judge cards still unverified), Hellboy (2004 Inkworks #2), Elvira (1996 Comic Images #1), Bender (1999 TV Guide Futurama promo oddball), Vash the Stampede (1998 Amada Trigun Trading Collection #12), Gromit (1995 Merlin sticker #93; 2026 Iconic Cards stand-in).
+- **Rookie year corrections:** Elizabeth Swann (#PDC199) and Davy Jones (#PDC136) moved from 2007 Panini At World's End stickers to June 2006 Upper Deck Pirates of the Caribbean: Dead Man's Chest Quickstrike TCG.
+- **Stand-ins added:** Ranma Saotome (1996 Epoch #106 starring stand-in for cameo #104), Will Turner (2006 Upper Deck #PDC230 non-sticker stand-in), and Totally Spies! Sam (#14a), Clover (#15d), and Alex (#16a) on 2003 Fox Kids TV Cards 1st Series lenticular trading cards.

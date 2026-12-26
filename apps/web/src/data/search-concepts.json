@@ -182,7 +182,8 @@
     "Toad",
     "Apocalypse",
     "Cassandra Nova",
-    "Banshee"
+    "Banshee",
+    "Dazzler"
   ],
   "x men": [
     "Wolverine",
@@ -204,7 +205,9 @@
     "Nightcrawler",
     "Psylocke",
     "Jubilee",
-    "Bishop"
+    "Bishop",
+    "Captain Britain",
+    "Dazzler"
   ],
   "justice league": [
     "Superman",
@@ -324,7 +327,10 @@
     "Peacemaker",
     "Katana",
     "Vigilante",
-    "Batgirl (Barbara Gordon)"
+    "Batgirl (Barbara Gordon)",
+    "Moon Knight",
+    "Captain Britain",
+    "Dazzler"
   ],
   "villain": [
     "Darth Vader",
@@ -496,7 +502,8 @@
     "Hades",
     "Hans",
     "Lotso",
-    "Syndrome"
+    "Syndrome",
+    "Hobgoblin"
   ],
   "princess": [
     "Princess Leia",
@@ -1021,7 +1028,8 @@
     "Cassie Lang",
     "Amadeus Cho",
     "Echo",
-    "Nighthawk"
+    "Nighthawk",
+    "Moon Knight"
   ],
   "guardians of the galaxy": [
     "Groot",
@@ -1057,7 +1065,8 @@
     "Electro",
     "The Vulture",
     "Kraven the Hunter",
-    "Mysterio"
+    "Mysterio",
+    "Hobgoblin"
   ],
   "defenders": [
     "Daredevil",
@@ -1067,7 +1076,8 @@
     "Namor the Sub-Mariner",
     "Ghost Rider",
     "Elektra",
-    "Nighthawk"
+    "Nighthawk",
+    "Moon Knight"
   ],
   "asgard": [
     "Thor",
@@ -1119,7 +1129,8 @@
     "Tombstone",
     "Toxin",
     "Ezekiel Sims",
-    "Knull"
+    "Knull",
+    "Hobgoblin"
   ],
   "bat family": [
     "Batman",
