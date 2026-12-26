@@ -27946,10 +27946,12 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "",
-    "released": "2010-12-17"
+    "note": "Nissui’s Pocket Monsters Best Wishes Sausage Wave 1 sticker was on sale in Japan by 2 December 2010, ahead of this card. This remains Darmanitan’s first non-sticker card and first TCG card.",
+    "released": "2010-12-17",
+    "noteKind": "info"
   },
   {
     "id": "dwebble-2011-red-collection",
@@ -28324,10 +28326,12 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "",
-    "released": "2010-12-17"
+    "note": "Nissui’s Pocket Monsters Best Wishes Sausage Wave 1 sticker was on sale in Japan by 2 December 2010, ahead of this card. This remains Reuniclus’s first non-sticker card and first TCG card.",
+    "released": "2010-12-17",
+    "noteKind": "info"
   },
   {
     "id": "ducklett-2010-black-collection",
@@ -37309,9 +37313,10 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "Two jumbo Reshiram cards came later: a prize at the Pokémon Card Beginner’s Battle Conference (January and February 2011), and a JR Hokkaido Pokémon Survey Team card (30 July to 21 August 2011).",
+    "note": "Nissui’s Pocket Monsters Best Wishes Sausage Wave 1 sticker was on sale in Japan by 2 December 2010, ahead of this card. This remains Reshiram’s first non-sticker card and first TCG card. Two jumbo Reshiram cards came later: a prize at the Pokémon Card Beginner’s Battle Conference (January and February 2011), and a JR Hokkaido Pokémon Survey Team card (30 July to 21 August 2011).",
     "noteKind": "info",
     "released": "2010-12-17"
   },
@@ -37328,9 +37333,10 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "pokemon"
+      "pokemon-tcg",
+      "cards-only"
     ],
-    "note": "A jumbo Zekrom card came later, a prize in JR Hokkaido’s Pokémon Survey Team campaign (30 July to 21 August 2011).",
+    "note": "Nissui’s Pocket Monsters Best Wishes Sausage Wave 1 sticker was on sale in Japan by 2 December 2010, ahead of this card. This remains Zekrom’s first non-sticker card and first TCG card. A jumbo Zekrom card came later, a prize in JR Hokkaido’s Pokémon Survey Team campaign (30 July to 21 August 2011).",
     "noteKind": "info",
     "released": "2010-12-17"
   },
@@ -107057,5 +107063,132 @@
       "pokemon"
     ],
     "note": "The date is provisional. The card numbers follow the Hoenn Pokédex. We place #001–050 in the November 2002 release and #051–101 in the spring 2003 release, but no dated checklist confirms which contained #012."
+  },
+  {
+    "id": "gregory-goyle-2000-mystery-at-hogwarts",
+    "franchise": "Harry Potter",
+    "character": "Gregory Goyle",
+    "year": 2000,
+    "setInfo": "Mattel Mystery at Hogwarts board game, ‘Goyle’ suspect card, unnumbered (USA, 2000)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gregory-goyle-2000-mystery-at-hogwarts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cards have no numbers. The month the game came out is not known. The back prints © 2000 Warner Bros. A later version of the game has different cards. The front photograph is cropped from illustrator Shawn McKelvey’s group photo of the 2000 printing.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "mystery-at-hogwarts-2000-back.jpg",
+        "caption": "The back, which is the same on every suspect card."
+      }
+    ],
+    "oddball": true,
+    "ordinaryInstead": "gregory-goyle-2002-wotc"
+  },
+  {
+    "id": "gregory-goyle-2002-wotc",
+    "franchise": "Harry Potter",
+    "character": "Gregory Goyle",
+    "year": 2002,
+    "setInfo": "Wizards of the Coast Harry Potter TCG ‘Adventures at Hogwarts’ #3/80 ‘Crabbe and Goyle’ (USA, June 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "Shared Character card with Vincent Crabbe. Illustrated by Kim Graham."
+  },
+  {
+    "id": "reshiram-2010-nissui-bw-1",
+    "franchise": "Pokémon",
+    "character": "Reshiram",
+    "year": 2010,
+    "setInfo": "Nissui Pocket Monsters Best Wishes Sausage Wave 1 sticker, Reshiram (レシラム), unnumbered (Japan, by 2 December 2010)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Packed one per four-sausage box in Nissui’s first Best Wishes wave (18 stickers). A Japanese collector recorded buying the box and listed all 18 stickers on 2 December 2010, fifteen days before Black Collection and White Collection released on 17 December 2010.",
+    "noteKind": "info",
+    "released": "2010-12-02",
+    "sticker": true,
+    "cardInstead": "reshiram-2010-black-collection"
+  },
+  {
+    "id": "zekrom-2010-nissui-bw-1",
+    "franchise": "Pokémon",
+    "character": "Zekrom",
+    "year": 2010,
+    "setInfo": "Nissui Pocket Monsters Best Wishes Sausage Wave 1 sticker, Zekrom (ゼクロム), unnumbered (Japan, by 2 December 2010)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Packed one per four-sausage box in Nissui’s first Best Wishes wave (18 stickers). A Japanese collector recorded buying the box and listed all 18 stickers on 2 December 2010, fifteen days before Black Collection and White Collection released on 17 December 2010.",
+    "noteKind": "info",
+    "released": "2010-12-02",
+    "sticker": true,
+    "cardInstead": "zekrom-2010-white-collection"
+  },
+  {
+    "id": "darmanitan-2010-nissui-bw-1",
+    "franchise": "Pokémon",
+    "character": "Darmanitan",
+    "year": 2010,
+    "setInfo": "Nissui Pocket Monsters Best Wishes Sausage Wave 1 sticker, Darmanitan (ヒヒダルマ), unnumbered (Japan, by 2 December 2010)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Packed one per four-sausage box in Nissui’s first Best Wishes wave (18 stickers). A Japanese collector recorded buying the box and listed all 18 stickers on 2 December 2010, fifteen days before Black Collection and White Collection released on 17 December 2010.",
+    "noteKind": "info",
+    "released": "2010-12-02",
+    "sticker": true,
+    "cardInstead": "darmanitan-2010-white-collection"
+  },
+  {
+    "id": "reuniclus-2010-nissui-bw-1",
+    "franchise": "Pokémon",
+    "character": "Reuniclus",
+    "year": 2010,
+    "setInfo": "Nissui Pocket Monsters Best Wishes Sausage Wave 1 sticker, Reuniclus (ランクルス), unnumbered (Japan, by 2 December 2010)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "pokemon"
+    ],
+    "note": "Packed one per four-sausage box in Nissui’s first Best Wishes wave (18 stickers). A Japanese collector recorded buying the box and listed all 18 stickers on 2 December 2010, fifteen days before Black Collection and White Collection released on 17 December 2010.",
+    "noteKind": "info",
+    "released": "2010-12-02",
+    "sticker": true,
+    "cardInstead": "reuniclus-2010-white-collection"
   }
 ]
