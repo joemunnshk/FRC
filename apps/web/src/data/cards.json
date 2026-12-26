@@ -107612,5 +107612,62 @@
     ],
     "note": "The set is dated 2008. ToyWiz lists the packs in 2009.",
     "noteKind": "info"
+  },
+  {
+    "id": "haazareth-emerald-2026-regal",
+    "franchise": "Avengers",
+    "character": "Haazareth Emerald",
+    "year": 2026,
+    "released": "2026-12-17",
+    "setInfo": "Wizards of the Coast Magic: The Gathering, Regal cinema promo P 0001 ‘Doctor Doom, King of Latveria’ (2026)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "haazareth-2026-regal.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "cameo": true,
+    "note": "The Haazareth Three first appeared in Fantastic Four #69 (2003). The comics identify the demons as a group. No individual link between one of those demons and Haazareth Emerald has been established."
+  },
+  {
+    "id": "haazareth-amethyst-2026-regal",
+    "franchise": "Avengers",
+    "character": "Haazareth Amethyst",
+    "year": 2026,
+    "released": "2026-12-17",
+    "setInfo": "Wizards of the Coast Magic: The Gathering, Regal cinema promo P 0001 ‘Doctor Doom, King of Latveria’ (2026)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "haazareth-2026-regal.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "cameo": true,
+    "note": "The Haazareth Three first appeared in Fantastic Four #69 (2003). The comics identify the demons as a group. No individual link between one of those demons and Haazareth Amethyst has been established."
+  },
+  {
+    "id": "haazareth-heliodor-2026-regal",
+    "franchise": "Avengers",
+    "character": "Haazareth Heliodor",
+    "year": 2026,
+    "released": "2026-12-17",
+    "setInfo": "Wizards of the Coast Magic: The Gathering, Regal cinema promo P 0001 ‘Doctor Doom, King of Latveria’ (2026)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "haazareth-2026-regal.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "cameo": true,
+    "note": "The Haazareth Three first appeared in Fantastic Four #69 (2003). The comics identify the demons as a group. No individual link between one of those demons and Haazareth Heliodor has been established."
   }
 ]

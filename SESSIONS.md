@@ -51,6 +51,13 @@ belongs to another chat, tell Joe which one.
 
 ## Card Research: open items
 
+- Joe’s ruling (26 Dec 2026) — The earliest licensed card picturing a
+  character counts even when they appear only in the background. For
+  Haazareth Emerald, Amethyst and Heliodor, use the 2026 Magic: The
+  Gathering Regal promo *Doctor Doom, King of Latveria* (P 0001) as the
+  rookie for all three. Mark each as a cameo. A later starring appearance
+  does not supersede it.
+
 - About 27 entries have no photo; 49 oddballs wait for a standard stand-in
   photo; 6 cameos wait (four Seinfeld, Bill Rizer, Jack); 5 oddballs whose
   ordinary card has no photo. See `AUDIT_ALL=1 node scripts/audit.js`.
