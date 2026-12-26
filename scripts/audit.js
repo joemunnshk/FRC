@@ -285,7 +285,7 @@ cards.forEach((c) => {
   }
   // The same for oddballs (menko, Carddass, playing cards and so on) and their own box.
   // Grand Box decks, Carddass Masters, Miracle Battle and IC Carddass packs carry the Carddass name but were sold in shops.
-  const named = /menko|telephone card|carddass|playing cards/i.test(c.setInfo) && !/^No card identified/.test(c.setInfo) && !/Grand Box|Carddass Masters|Miracle Battle Carddass|IC Carddass/i.test(c.setInfo)
+  const named = /^(?:Top[ -]Seika|Top ?Sun|Seika Note)\b|menko|telephone card|carddass|playing cards/i.test(c.setInfo) && !/^No card identified/.test(c.setInfo) && !/Grand Box|Carddass Masters|Miracle Battle Carddass|IC Carddass/i.test(c.setInfo)
   if (named && !c.oddball) add('F. looks like an oddball but is not marked', c.id)
   if (c.oddball) {
     const to = cards.find((x) => x.id === c.ordinaryInstead)

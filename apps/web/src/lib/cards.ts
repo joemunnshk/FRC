@@ -980,7 +980,8 @@ export function cardPairs(card: Card): { label: string; card: Card }[] {
     add('Earlier, a cameo', cards.find((c) => c.starringInstead === card.id && !c.categories.includes('related-only')))
   }
   if (card.categories.includes('ordinary-only')) {
-    const odd = cards.find((c) => c.ordinaryInstead === card.id && !c.categories.includes('related-only'))
+    const earlier = cards.filter((c) => c.ordinaryInstead === card.id && !c.categories.includes('related-only'))
+    const odd = earlier.find((c) => !isStandIn(c)) ?? earlier[0]
     const kind = odd?.setInfo ?? ''
     add(
       /menko/i.test(kind)
@@ -993,7 +994,7 @@ export function cardPairs(card: Card): { label: string; card: Card }[] {
       odd,
     )
   }
-  // A gum card can precede the game card without being a sticker or oddball.
+  // Keep provisional Pokémon entries linked to their first game cards.
   if (card.estimatedYear && card.categories.includes('pokemon')) {
     add('First Pokémon Card Game card', cards.find((c) => c.character === card.character && c.categories.includes('pokemon-tcg')))
   } else if (card.categories.includes('pokemon-tcg')) {
