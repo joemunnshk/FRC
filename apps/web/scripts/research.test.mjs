@@ -108,3 +108,20 @@ test('album cards keep one rookie per character and preserve later sales and fil
     if (first.cameo) assert.deepEqual(picks(name, { cameos: true }).map(c => c.id), [first.starringInstead])
   }
 })
+
+test('paired sticker names share one pick and keep their printed suffixes', async () => {
+  const { cardsInTab, matchesSearch, universeFirsts } = await load('cards')
+  const kids = cardsInTab('rookies').filter(c => c.franchise === 'Garbage Pail Kids')
+  assert.equal(kids.length, 89)
+  assert.equal(universeFirsts.find(c => c.franchise === 'Garbage Pail Kids').character, 'Nasty Nick')
+  for (const card of kids) {
+    const number = Object.fromEntries(cardFacts(card)).Number
+    assert.match(number, /^#\d+a$/)
+    assert.ok(card.extraImages.some(image => image.caption.startsWith(number.replace(/a$/, 'b'))))
+  }
+  for (const [alias, name] of [['Evil Eddie', 'Nasty Nick'], ['Blasted Billy', 'Adam Bomb'], ['Fran Fran', 'Double Heather'], ['Valerie Vomit', "Barfin' Barbara"]]) {
+    assert.ok(matchesSearch(kids.find(c => c.character === name), alias))
+  }
+  assert.equal(kids.filter(c => matchesSearch(c, 'Spacey Stacy')).length, 2)
+  assert.equal(Object.fromEntries(cardFacts(find('mickey-mouse-1935-gum-inc'))).Maker, 'Evaristo Juncosa')
+})

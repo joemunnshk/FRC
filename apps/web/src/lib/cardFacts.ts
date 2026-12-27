@@ -9,7 +9,8 @@ const catalogue: Record<string, Partial<Record<Fields, string | null>>> = {
   'tails-1993-topps': { Maker: 'Ralston Purina', Set: 'Cookie Crisp Sonic the Hedgehog Game Tips', Format: 'Lenticular card', Language: 'English' },
   'dragon-ball-1988-carddass': { Maker: 'Shueisha', Set: 'Weekly Shōnen Jump No. 5 prizes', Language: 'Japanese' },
   'mario-1981-amada-donkey-kong-menko': { Set: 'Donkey Kong', Format: 'Rectangular menko' },
-  'mickey-mouse-1935-gum-inc': { Set: 'Cinema Stars, 3rd Series', Format: 'Cigarette card' },
+  'mickey-mouse-1935-gum-inc': { Maker: 'Evaristo Juncosa', Set: 'Mickey en la Casa de los Duendes, Serie B', Format: 'Chocolate card', Language: 'Spanish' },
+  'mickey-mouse-1931-wills-24': { Set: 'Cinema Stars, 3rd Series', Format: 'Cigarette card' },
   'superman-1940-leader-novelty-1': { Set: 'Superman (R146)', Format: 'Candy box panel' },
   'pikachu-1996-club': { Language: 'Japanese' },
   'spiderman-1966-donruss': { Set: 'Marvel Super Heroes', Format: 'Trading card' },
@@ -23,7 +24,7 @@ const formats = /\b(telephone card|phone card|menko|playing cards?|board game|ca
 export function cardFacts(card: Card) {
   const line = card.setInfo
   if (/^No (trading card release|card identified)/.test(line)) return []
-  const numbers = [...line.matchAll(/(?:^|[ ,])(#(?:[A-Z]+ )?(?:[A-Z0-9]+[-/])*[A-Z0-9]+)(?=[ ,)’“‘".]|$)/g)]
+  const numbers = [...line.matchAll(/(?:^|[ ,])(#\d+[ab]|#(?:[A-Z]+ )?(?:[A-Z0-9]+[-/])*[A-Z0-9]+)(?=[ ,)’“‘".]|$)/g)]
   const printed = /\b(?:comic|magazine|issue|volume|vol\.|sheet|box)\s*#|\bunnumbered\b/i.test(line)
     ? undefined : numbers.length === 1 ? numbers[0][1] : undefined
   const pokemon = line.startsWith('Pokémon Card Game')

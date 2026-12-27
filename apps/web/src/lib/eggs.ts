@@ -94,12 +94,11 @@ export const EGGS: Egg[] = [
     what: 'A wild Charizard appears, and the page goes to him.',
   },
   {
-    // The collection starts here: Mickey, W.D. & H.O. Wills, 1931.
     keys: ['disney'],
     cls: 'egg-disney',
     ms: 2800,
     name: 'Disney',
-    what: 'The whole collection drops to the black and white it started in.',
+    what: 'The whole collection turns black and white.',
   },
   {
     // Refold to make 9 funny pictures.
@@ -176,12 +175,21 @@ export const EGGS: Egg[] = [
     what: 'Goes to the card that started trading card games.',
   },
   {
-    keys: ['1931', 'oldest'],
+    keys: ['1931'],
     cls: 'egg-sepia',
     ms: 2800,
-    card: 'mickey-mouse-1935-gum-inc',
-    say: 'The oldest card here. Mickey Mouse, on a cigarette card, as a doll in Walt Disney’s hands.',
+    card: 'mickey-mouse-1931-wills-24',
+    say: 'Walt Disney holds a Mickey Mouse doll on this British cigarette card.',
     name: '1931',
+    what: 'Goes to the Wills portrait of Walt Disney and Mickey Mouse.',
+  },
+  {
+    keys: ['oldest'],
+    cls: 'egg-sepia',
+    ms: 2800,
+    card: 'don-quixote-1819-cartes-a-rire-knave-diamonds',
+    say: 'Don Quixote and Sancho Panza share a playing card from 1819.',
+    name: 'Oldest',
     what: 'Goes to the oldest card in the collection, and ages the page to match.',
   },
   {

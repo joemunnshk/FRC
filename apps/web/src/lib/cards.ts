@@ -65,6 +65,8 @@ function printedNumber(setInfo: string): number | null {
     // when its card is 8/110 — a false reading that hid a real question
     // about which card belongs in that entry.
     text.match(/\b[A-Z]{2,4}\d{1,2}-0*(\d{1,3})\b/) ??
+    // Topps used a and b for two names on the same Garbage Pail Kids painting.
+    text.match(/#(\d{1,3})[ab]\b/) ??
     // #1R1 — Decipher numbers a card by set, rarity and position, so the
     // digits that matter come first and a letter follows them.
     text.match(/#\s*0*(\d{1,3})(?=[A-Za-z]\d)/) ??
