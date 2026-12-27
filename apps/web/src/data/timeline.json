@@ -656,16 +656,20 @@
  {
   "kind": "first",
   "id": "dragon-ball-1988-carddass",
-  "year": 1987,
-  "date": "1987",
+  "year": 1986,
+  "date": "1986",
   "name": "Son Goku",
   "text": "His first card could pay for a phone call.",
-  "set": "Shueisha Dragon Ball telephone card ‘1987 集英社特製’ (Japan, 1987; dealer code SJ111-0214)",
-  "credit": null,
-  "image": "cards/dragon-ball-1988-carddass-v2.jpg",
+  "set": "Shueisha Weekly Shōnen Jump No. 5 prize telephone card, Son Goku, unnumbered (Japan, 1986)",
+  "credit": {
+   "what": "Photograph from",
+   "name": "Yahoo! Flea Market Japan",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z733488324"
+  },
+  "image": "cards/goku-1986-jump-5.jpg",
   "w": 800,
   "h": 1120,
-  "turn": -1
+  "turn": 0
  },
  {
   "kind": "first",

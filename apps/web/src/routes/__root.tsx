@@ -248,6 +248,8 @@ function RootLayout() {
             </nav>
             <nav className="foot-col" aria-label="Help">
               <h2>Help</h2>
+              <Link to="/help/">Help Solve These</Link>
+              <Link to="/new/" search={{ view: 'changes' }}>Change log</Link>
               {SUBMISSIONS_OPEN && <Link to="/contribute/">Suggest Changes</Link>}
               {LEGAL_READY && <Link to="/terms/">Terms</Link>}
               {LEGAL_READY && <Link to="/privacy/">Privacy</Link>}
@@ -436,8 +438,9 @@ function MastMenu({ cardId }: { cardId?: string }) {
             Definition of a rookie card
           </Link>
           <Link to="/new/" onClick={close}>
-            New additions <span className="new-count-badge">{SITE_STATS.latestCount}</span>
+            What’s New <span className="new-count-badge">{SITE_STATS.latestCount}</span>
           </Link>
+          <Link to="/help/" onClick={close}>Help Solve These</Link>
           <Link to="/franchises/" onClick={close}>
             Franchises
           </Link>

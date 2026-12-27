@@ -1,11 +1,13 @@
 import { useState } from 'react'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { cards, hasPicture, headSrc, type Card } from '../lib/cards'
+import changes from '../data/changes.json'
 import added from '../data/added.json'
 import { NEW_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createFileRoute('/new')({
   component: NewPage,
+  validateSearch: (s): { view?: string } => s.view === 'changes' ? { view: 'changes' } : {},
 })
 
 /**
@@ -35,6 +37,47 @@ const LIST: Card[] = cards
 
 function NewPage() {
   usePageTitle(NEW_TITLE)
+  const log = Route.useSearch().view === 'changes'
+  return (
+    <div className="new-page">
+      <Link to="/" className="back-link">← Back to all cards</Link>
+      <h1>What’s New</h1>
+      <p className="new-lede">
+        Follow new entries and changes to the evidence behind each rookie.{' '}
+        <Link to="/help/">Help solve an open question →</Link>
+      </p>
+      <nav className="research-tabs" aria-label="Updates">
+        <Link to="/new/" search={{}} data-selected={!log} activeOptions={{ exact: true }}>Recently added</Link>
+        <Link to="/new/" search={{ view: 'changes' }} data-selected={log}>Change log</Link>
+      </nav>
+      {log ? <ChangeLog /> : <Additions />}
+    </div>
+  )
+}
+
+function ChangeLog() {
+  return (
+    <section aria-label="Change log">
+      {changes.map(change => {
+        const card = cards.find(c => c.id === change.id)
+        return (
+          <article className="research-row change-row" key={change.date + change.id}>
+            <div>
+              <small>{change.kind}</small>
+              <time dateTime={change.date}>{fmt(change.date)}</time>
+            </div>
+            <div>
+              {card && <h2><Link to="/cards/$cardId/" params={{ cardId: card.id }}>{card.character} ↗</Link></h2>}
+              <p>{change.text}</p>
+            </div>
+          </article>
+        )
+      })}
+    </section>
+  )
+}
+
+function Additions() {
   const [shown, setShown] = useState(STEP)
   const visible = LIST.slice(0, shown)
   const groups: { day: string; items: Card[] }[] = []
@@ -45,12 +88,7 @@ function NewPage() {
   }
 
   return (
-    <div className="new-page">
-      <Link to="/" className="back-link">
-        ← Back to all cards
-      </Link>
-      <h1>Recently added</h1>
-      <p className="new-lede">The characters most recently added to the collection, newest first.</p>
+    <>
       {groups.map((g, gi) => (
         <section key={g.day} className="new-day">
           <h2 className="new-date">
@@ -65,7 +103,7 @@ function NewPage() {
                 <div className="card-tile-info">
                   <div className="franchise">
                     <span className="franchise-name">{card.franchise}</span>
-                    <span className="tile-year tabular">{card.year}</span>
+                    <span className="tile-year tabular">{card.year}{card.estimatedYear ? '?' : ''}</span>
                   </div>
                   <h2 className="tile-name">
                     {headSrc(card) && (
@@ -87,6 +125,6 @@ function NewPage() {
           Show more
         </button>
       )}
-    </div>
+    </>
   )
 }

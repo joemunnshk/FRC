@@ -1,4 +1,6 @@
 import { Link, useNavigate } from '@tanstack/react-router'
+import { cardFacts } from '../lib/cardFacts'
+import { leadsFor } from '../lib/research'
 import { mercariQuery } from '../lib/mercari'
 import { useEffect, useMemo, useState } from 'react'
 import {
@@ -55,6 +57,8 @@ const firstSentence = (t: string) => {
 
 export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
   const display = getCardDisplay(card)
+  const facts = cardFacts(card)
+  const leads = leadsFor(card)
   const universe = getUniverse(card.franchise)
   const navigate = useNavigate()
   /* Previous and next follow the list this card was opened from (saved by
@@ -208,6 +212,16 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
             {card.setInfo}
           </div>
 
+          {facts.length > 1 && (
+            <dl className="card-facts" translate="no">
+              {facts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
+            </dl>
+          )}
+          {leads.length > 0 && (
+            <Link className="research-action" to="/help/" search={{ card: card.id }}>
+              Help solve {leads.length === 1 ? 'this question' : 'these questions'} →
+            </Link>
+          )}
           {card.noCardReason && <div className="no-card-note">{card.noCardReason}</div>}
 
           {card.mention && (

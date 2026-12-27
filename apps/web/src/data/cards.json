@@ -2535,11 +2535,11 @@
     "id": "dragon-ball-1988-carddass",
     "franchise": "Dragon Ball",
     "character": "Son Goku",
-    "year": 1987,
-    "setInfo": "Shueisha Dragon Ball telephone card ‘1987 集英社特製’ (Japan, 1987; dealer code SJ111-0214)",
+    "year": 1986,
+    "setInfo": "Shueisha Weekly Shōnen Jump No. 5 prize telephone card, Son Goku, unnumbered (Japan, 1986)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "dragon-ball-1988-carddass-v2.jpg",
+    "image": "goku-1986-jump-5.jpg",
     "noCardReason": "",
     "mediaRank": 34,
     "revenueBillions": 10.7,
@@ -2547,10 +2547,25 @@
       "media",
       "rookies"
     ],
-    "note": "The month of issue is not known, and it is not known whether an earlier 1986 Dragon Ball card exists. Amada’s undated Dragon Ball Mini Cards could be earlier: all 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and they are sometimes dated 1988.",
+    "note": "The 1986 date follows the prize draw. The magazine went on sale on 20 December 1985, entries closed on 13 January 1986 and the results were due on 28 January. The exact mailing date is unknown.",
     "oddball": true,
     "ordinaryInstead": "goku-1988-amada-1",
-    "noteKind": "open"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "Yahoo! Flea Market Japan",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z733488324"
+    },
+    "extraImages": [
+      {
+        "file": "goku-1986-jump-5-back.jpg",
+        "caption": "The reverse carries the NTT mark and the code 110-3127."
+      },
+      {
+        "file": "goku-1986-jump-5-competition.jpg",
+        "caption": "The prize announcement in Weekly Shōnen Jump issue 5. Goku is on the right, above the offer for 500 winners."
+      }
+    ]
   },
   {
     "id": "dbz-ccg-2000-saiyan-saga",
@@ -7567,17 +7582,21 @@
     "franchise": "Dragon Ball",
     "id": "krillin-1988-carddass",
     "character": "Krillin",
-    "year": 1988,
-    "setInfo": "Bandai Dragon Ball Carddass Part 1 (November 1988), #21 クリリン, attack 60 / defence 30",
-    "rawPriceUsd": "$30 – $90",
-    "rawMedian": "$52",
-    "rawMedianFromRange": true,
-    "priceBasis": "raw",
-    "image": "krillin-1988-carddass.jpg",
-    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back. On the original the black band is thick and its corner sits over the P of JAPAN. On the File Book version the band is thinner and the print paler. On the Expo version the corner sits over the A and the © is larger. PSA does not separate them.",
-    "noteKind": "info",
+    "year": 1987,
+    "setInfo": "Showa Note Dragon Ball Karuta, picture card ら (ra) (Japan, circa 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "krillin-1987-karuta.jpg",
+    "note": "The cards are undated. Japanese catalogues and a collector who compared both early decks place this edition around 1987, in time for New Year 1988.",
+    "noteKind": "open",
     "oddball": true,
-    "ordinaryInstead": "krillin-1988-amada-21"
+    "ordinaryInstead": "krillin-1988-amada-21",
+    "credit": {
+      "what": "Scan from",
+      "name": "Dragon Ball Center",
+      "url": "https://dragonball.center/catalogo/coleccion/884/dragon-ball-karuta-1987-1996-db-dbz-dbgt/1200/db-1987"
+    },
+    "estimatedYear": true
   },
   {
     "id": "bulma-1987-shueisha-telephone-card",
@@ -7594,7 +7613,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Bulma rides her motorbike behind Goku, with Puar, Yamcha and Oolong around them. The same card is Goku’s first. The month of issue is not known. Amada’s undated Dragon Ball Mini Cards could be earlier, but nothing on them gives a year.",
+    "note": "Bulma rides her motorbike behind Goku, with Puar, Yamcha and Oolong around them. The month of issue is not known. Amada’s undated Dragon Ball Mini Cards could be earlier, but nothing on them gives a year.",
     "oddball": true,
     "ordinaryInstead": "bulma-1988-amada-28",
     "cameo": true,
@@ -7633,17 +7652,21 @@
     "franchise": "Dragon Ball",
     "id": "roshi-1988-carddass",
     "character": "Master Roshi",
-    "year": 1988,
-    "setInfo": "Bandai Dragon Ball Carddass Part 1 (November 1988), #5 亀仙人, prism, attack 350 / defence 0",
-    "rawPriceUsd": "$290",
-    "rawMedian": "$290",
-    "rawSales": 2,
-    "priceBasis": "raw",
-    "image": "roshi-1988-carddass.jpg",
-    "note": "This card was printed three times, and all three say 1988: the original run, a 1989 File Book set, and a 1994 Ultimate Expo prize box limited to 25 boxes. Look at the lower right of the back: on the original the black band is thick and its corner sits over the P of JAPAN, on the File Book version the band is thinner and the print paler, and on the Expo version the corner sits over the A and the © is larger; PSA does not separate them. Amada’s undated Dragon Ball Mini Cards could be earlier: all 60 use scenes from the start of the television series, shown from February to May 1986, but nothing on them gives a year and they are sometimes dated 1988.",
+    "year": 1987,
+    "setInfo": "Showa Note Dragon Ball Karuta, picture card う (u) (Japan, circa 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "roshi-1987-karuta.jpg",
+    "note": "The cards are undated. Japanese catalogues and a collector who compared both early decks place this edition around 1987, in time for New Year 1988. A 1986 Jump contest offered a Roshi prize. We have yet to trace a surviving copy.",
     "oddball": true,
     "ordinaryInstead": "roshi-1988-amada-5",
-    "noteKind": "open"
+    "noteKind": "open",
+    "credit": {
+      "what": "Scan from",
+      "name": "Dragon Ball Center",
+      "url": "https://dragonball.center/catalogo/coleccion/884/dragon-ball-karuta-1987-1996-db-dbz-dbgt/1200/db-1987"
+    },
+    "estimatedYear": true
   },
   {
     "mediaRank": null,
@@ -9574,16 +9597,27 @@
     "id": "tails-1993-topps",
     "franchise": "Sonic the Hedgehog",
     "character": "Tails",
-    "year": 1993,
-    "setInfo": "Topps Sonic the Hedgehog sticker #1 ‘Sonic / Tails’",
-    "rawPriceUsd": "$25 – $100",
-    "rawMedian": "$60",
-    "rawSales": 5,
-    "priceBasis": "raw",
-    "image": "tails-1993-topps.jpg",
-    "note": "",
-    "sticker": true,
-    "cardInstead": "tails-1993-topps-prism"
+    "year": 1992,
+    "setInfo": "Cookie Crisp Sonic the Hedgehog Lenticular Game Tips, Tails, unnumbered (USA, circa 1992)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tails-1992-cookie-crisp.jpg",
+    "note": "Sega and Ralston Purina both printed 1992 copyrights on the back. TCDB also lists 1992. A dated cereal box or advertisement would help establish when the cards reached shops.",
+    "ordinaryInstead": "tails-1993-topps-prism",
+    "credit": {
+      "what": "Photographs from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/398075738514"
+    },
+    "noteKind": "open",
+    "estimatedYear": true,
+    "oddball": true,
+    "extraImages": [
+      {
+        "file": "tails-1992-cookie-crisp-back.jpg",
+        "caption": "The back names Tails and carries separate 1992 copyrights for Sega and Ralston Purina."
+      }
+    ]
   },
   {
     "id": "tails-1993-topps-prism",
@@ -9598,7 +9632,7 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "ordinary-only"
     ],
     "note": "Japanese telephone cards from late 1992 or 1993 showing Tails were not ruled out. Sonic the Hedgehog 2 came out in November 1992. One undated Sega card, branded SEGASONIC THE HEDGEHOG, shows Tails beside Sonic and may be from that time."
   },
@@ -45592,15 +45626,15 @@
     "id": "scooby-doo-1971-mattel-scooby-doo",
     "franchise": "Scooby-Doo",
     "character": "Scooby-Doo",
-    "year": 1971,
-    "setInfo": "Mattel Scooby-Doo Comic Game ‘Scooby Doo’, unnumbered (USA, © 1971)",
+    "year": 1970,
+    "setInfo": "Pauls Ice Cream Scooby-Doo and Friends! sticker, unnumbered (Australia, © 1970 Hanna-Barbera Productions)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "scooby-doo-1971-mattel-scooby-doo.jpg",
+    "image": "pauls-scooby-doo-and-friends.jpg",
     "credit": {
-      "what": "Scan from",
-      "name": "Cartoon Cardz",
-      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+      "what": "Photograph from",
+      "name": "eBay Australia",
+      "url": "https://www.ebay.com.au/itm/198812598706"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -45608,10 +45642,18 @@
     "categories": [
       "rookies"
     ],
-    "note": "A children’s game card, so it is an oddball. The date is the copyright on the card. It is three years older than the Wonder Bread cards of 1974. The title card of the same game shows the whole gang.",
-    "noteKind": "info",
+    "note": "The sticker carries a 1970 Hanna-Barbera copyright. Can you date the Australian Pauls promotion with a wrapper or newspaper advert? That would establish whether it reached shops before Mattel’s 1971 game.",
     "oddball": true,
-    "ordinaryInstead": "scooby-doo-1994-cardz-46"
+    "ordinaryInstead": "scooby-doo-1994-cardz-46",
+    "estimatedYear": true,
+    "sticker": true,
+    "cardInstead": "scooby-doo-1971-mattel-scooby-doo-game",
+    "extraImages": [
+      {
+        "file": "pauls-scooby-doo-set.jpg",
+        "caption": "Eight Pauls stickers. “And Friends!” is at the top left."
+      }
+    ]
   },
   {
     "id": "scooby-doo-1994-cardz-46",
@@ -46122,7 +46164,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Puar is the small blue and cream animal floating beside the red logo. The same card is the first for Goku and Bulma. The month of issue is not known. Undated Amada Dragon Ball Mini Cards and Nagasakiya cards could be earlier, but nothing seen on them gives a year.",
+    "note": "Puar is the small blue and cream animal floating beside the red logo. The month of issue is not known. Undated Amada Dragon Ball Mini Cards and Nagasakiya cards could be earlier, but nothing seen on them gives a year.",
     "noteKind": "open",
     "cameo": true,
     "starringInstead": "puar-1988-amada-29",
@@ -46163,7 +46205,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Oolong is the small pig in green behind Goku, with his cap flying off. The same card is the first for Goku and Bulma. The month of issue is not known. Undated Amada Dragon Ball Mini Cards and Nagasakiya cards could be earlier, but nothing seen on them gives a year.",
+    "note": "Oolong is the small pig in green behind Goku, with his cap flying off. The month of issue is not known. Undated Amada Dragon Ball Mini Cards and Nagasakiya cards could be earlier, but nothing seen on them gives a year.",
     "noteKind": "open",
     "cameo": true,
     "starringInstead": "oolong-1988-amada-33",
@@ -46204,7 +46246,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "Yamcha is the small figure behind Goku in purple and yellow, with long black hair. The same card is the first for Goku and Bulma. The month of issue is not known. Undated Amada Dragon Ball Mini Cards and Nagasakiya cards could be earlier, but nothing seen on them gives a year.",
+    "note": "Yamcha is the small figure behind Goku in purple and yellow, with long black hair. The month of issue is not known. Undated Amada Dragon Ball Mini Cards and Nagasakiya cards could be earlier, but nothing seen on them gives a year.",
     "noteKind": "open",
     "cameo": true,
     "starringInstead": "yamcha-1988-amada-11",
@@ -46937,15 +46979,15 @@
     "id": "chi-chi-1988-carddass-1-24",
     "franchise": "Dragon Ball",
     "character": "Chi-Chi",
-    "year": 1988,
-    "setInfo": "Bandai Dragon Ball Carddass Part 1 #24 (Japan, November 1988, 42 cards)",
+    "year": 1987,
+    "setInfo": "Showa Note Dragon Ball Karuta, picture card か (ka) (Japan, circa 1987)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "chi-chi-1988-carddass-1-24.jpg",
+    "image": "chi-chi-1987-karuta.jpg",
     "credit": {
       "what": "Scan from",
-      "name": "DBZ Collection",
-      "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=65"
+      "name": "Dragon Ball Center",
+      "url": "https://dragonball.center/catalogo/coleccion/884/dragon-ball-karuta-1987-1996-db-dbz-dbgt/1200/db-1987"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -46953,10 +46995,11 @@
     "categories": [
       "rookies"
     ],
-    "note": "Her lowest number in the first Carddass set. An undated Showa Note karuta set and early Amada cards from about 1987 also picture this cast and may be older. She is a child here.",
-    "noteKind": "info",
+    "note": "The cards are undated. Japanese catalogues and a collector who compared both early decks place this edition around 1987, in time for New Year 1988.",
+    "noteKind": "open",
     "oddball": true,
-    "ordinaryInstead": "chi-chi-1988-amada-pp-0-24"
+    "ordinaryInstead": "chi-chi-1988-amada-pp-0-24",
+    "estimatedYear": true
   },
   {
     "id": "chi-chi-1988-amada-pp-0-24",
@@ -47295,10 +47338,11 @@
     "categories": [
       "rookies"
     ],
-    "note": "Undated. The catalogue suggests 1986 to 1987. It is a family card game, so an oddball.",
+    "note": "The cards are undated. Japanese catalogues and a collector who compared both early decks place this edition around 1987, in time for New Year 1988.",
     "noteKind": "open",
     "oddball": true,
-    "ordinaryInstead": "android-8-2003-card-game-1-d-25"
+    "ordinaryInstead": "android-8-2003-card-game-1-d-25",
+    "estimatedYear": true
   },
   {
     "id": "android-8-2003-card-game-1-d-25",
@@ -47327,15 +47371,15 @@
     "id": "shenron-1988-carddass-1-6",
     "franchise": "Dragon Ball",
     "character": "Shenron",
-    "year": 1988,
-    "setInfo": "Bandai Dragon Ball Carddass Part 1 #6 (Japan, November 1988, 42 cards)",
+    "year": 1987,
+    "setInfo": "Showa Note Dragon Ball Karuta, picture card ふ (fu) (Japan, circa 1987)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "shenron-1988-carddass-1-6.jpg",
+    "image": "shenron-1987-karuta.jpg",
     "credit": {
       "what": "Scan from",
-      "name": "DBZ Collection",
-      "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=65"
+      "name": "Dragon Ball Center",
+      "url": "https://dragonball.center/catalogo/coleccion/884/dragon-ball-karuta-1987-1996-db-dbz-dbgt/1200/db-1987"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -47343,10 +47387,11 @@
     "categories": [
       "rookies"
     ],
-    "note": "Its lowest number in the first Carddass set. An undated Showa Note karuta set and early Amada cards from about 1987 also picture this cast and may be older.",
-    "noteKind": "info",
+    "note": "The cards are undated. Japanese catalogues and a collector who compared both early decks place this edition around 1987, in time for New Year 1988.",
+    "noteKind": "open",
     "oddball": true,
-    "ordinaryInstead": "shenron-1988-amada-pp-0-6"
+    "ordinaryInstead": "shenron-1988-amada-pp-0-6",
+    "estimatedYear": true
   },
   {
     "id": "shenron-1988-amada-pp-0-6",
@@ -47580,7 +47625,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "No set number is printed on the card. The year comes from the series: Lotte’s Mario points card in the same set is marked © 1986 Nintendo and offers The Legend of Zelda as a prize. Which of the Zelda cards came first is not known, so any of them stands for the set."
+    "note": "The Link cards are unnumbered, and we found no distinct official titles to put in alphabetical order. We chose the blue dungeon scene because it puts Link in the centre with his sword and shield. Which design came first remains unknown."
   },
   {
     "id": "marge-simpson-1990-topps",
@@ -53052,15 +53097,15 @@
     "id": "shaggy-1971-mattel-scooby-doo",
     "franchise": "Scooby-Doo",
     "character": "Shaggy Rogers",
-    "year": 1971,
-    "setInfo": "Mattel Scooby-Doo Comic Game ‘Shaggy’, unnumbered (USA, © 1971)",
+    "year": 1970,
+    "setInfo": "Pauls Ice Cream Scooby-Doo and Friends! sticker, unnumbered (Australia, © 1970 Hanna-Barbera Productions)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "shaggy-1971-mattel-scooby-doo.jpg",
+    "image": "pauls-scooby-doo-and-friends.jpg",
     "credit": {
-      "what": "Scan from",
-      "name": "Cartoon Cardz",
-      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+      "what": "Photograph from",
+      "name": "eBay Australia",
+      "url": "https://www.ebay.com.au/itm/198812598706"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -53068,10 +53113,18 @@
     "categories": [
       "rookies"
     ],
-    "note": "A children’s game card, so it is an oddball. The date is the copyright on the card. It is three years older than the Wonder Bread cards of 1974. The title card of the same game shows the whole gang.",
-    "noteKind": "info",
+    "note": "The sticker carries a 1970 Hanna-Barbera copyright. Can you date the Australian Pauls promotion with a wrapper or newspaper advert? That would establish whether it reached shops before Mattel’s 1971 game.",
     "oddball": true,
-    "ordinaryInstead": "shaggy-1994-cardz-46"
+    "ordinaryInstead": "shaggy-1994-cardz-46",
+    "estimatedYear": true,
+    "sticker": true,
+    "cardInstead": "shaggy-1971-mattel-scooby-doo-game",
+    "extraImages": [
+      {
+        "file": "pauls-scooby-doo-set.jpg",
+        "caption": "Eight Pauls stickers. “And Friends!” is at the top left."
+      }
+    ]
   },
   {
     "id": "shaggy-1994-cardz-46",
@@ -53094,15 +53147,15 @@
     "id": "daphne-1971-mattel-scooby-doo",
     "franchise": "Scooby-Doo",
     "character": "Daphne Blake",
-    "year": 1971,
-    "setInfo": "Mattel Scooby-Doo Comic Game ‘Daphne’, unnumbered (USA, © 1971)",
+    "year": 1970,
+    "setInfo": "Pauls Ice Cream Scooby-Doo and Friends! sticker, unnumbered (Australia, © 1970 Hanna-Barbera Productions)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "daphne-1971-mattel-scooby-doo.jpg",
+    "image": "pauls-scooby-doo-and-friends.jpg",
     "credit": {
-      "what": "Scan from",
-      "name": "Cartoon Cardz",
-      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+      "what": "Photograph from",
+      "name": "eBay Australia",
+      "url": "https://www.ebay.com.au/itm/198812598706"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -53110,10 +53163,18 @@
     "categories": [
       "rookies"
     ],
-    "note": "A children’s game card, so it is an oddball. The date is the copyright on the card. It is three years older than the Wonder Bread cards of 1974. The title card of the same game shows the whole gang.",
-    "noteKind": "info",
+    "note": "The sticker carries a 1970 Hanna-Barbera copyright. Can you date the Australian Pauls promotion with a wrapper or newspaper advert? That would establish whether it reached shops before Mattel’s 1971 game.",
     "oddball": true,
-    "ordinaryInstead": "daphne-1994-cardz-46"
+    "ordinaryInstead": "daphne-1994-cardz-46",
+    "estimatedYear": true,
+    "sticker": true,
+    "cardInstead": "daphne-1971-mattel-scooby-doo-game",
+    "extraImages": [
+      {
+        "file": "pauls-scooby-doo-set.jpg",
+        "caption": "Eight Pauls stickers. “And Friends!” is at the top left."
+      }
+    ]
   },
   {
     "id": "daphne-1994-cardz-46",
@@ -53137,15 +53198,15 @@
     "id": "velma-1971-mattel-scooby-doo-title",
     "franchise": "Scooby-Doo",
     "character": "Velma Dinkley",
-    "year": 1971,
-    "setInfo": "Mattel Scooby-Doo Comic Game title card, unnumbered (USA, © 1971)",
+    "year": 1970,
+    "setInfo": "Pauls Ice Cream Scooby-Doo and Friends! sticker, unnumbered (Australia, © 1970 Hanna-Barbera Productions)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "fred-jones-1971-mattel-scooby-doo-title.jpg",
+    "image": "pauls-scooby-doo-and-friends.jpg",
     "credit": {
-      "what": "Scan from",
-      "name": "Cartoon Cardz",
-      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+      "what": "Photograph from",
+      "name": "eBay Australia",
+      "url": "https://www.ebay.com.au/itm/198812598706"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -53153,10 +53214,18 @@
     "categories": [
       "rookies"
     ],
-    "note": "All five of the gang share the title card, with Velma on the left. It comes from a children’s game, so it is an oddball. The date is the copyright on the card. Shaggy, Scooby and Daphne have cards of their own in the game; none of Velma was found.",
-    "noteKind": "info",
+    "note": "The sticker carries a 1970 Hanna-Barbera copyright. Can you date the Australian Pauls promotion with a wrapper or newspaper advert? That would establish whether it reached shops before Mattel’s 1971 game.",
     "oddball": true,
-    "ordinaryInstead": "velma-1994-cardz-46"
+    "ordinaryInstead": "velma-1994-cardz-46",
+    "estimatedYear": true,
+    "sticker": true,
+    "cardInstead": "velma-1971-mattel-scooby-doo-title-game",
+    "extraImages": [
+      {
+        "file": "pauls-scooby-doo-set.jpg",
+        "caption": "Eight Pauls stickers. “And Friends!” is at the top left."
+      }
+    ]
   },
   {
     "id": "velma-1994-cardz-46",
@@ -53180,15 +53249,15 @@
     "id": "fred-jones-1971-mattel-scooby-doo-title",
     "franchise": "Scooby-Doo",
     "character": "Fred Jones",
-    "year": 1971,
-    "setInfo": "Mattel Scooby-Doo Comic Game title card, unnumbered (USA, © 1971)",
+    "year": 1970,
+    "setInfo": "Pauls Ice Cream Scooby-Doo and Friends! sticker, unnumbered (Australia, © 1970 Hanna-Barbera Productions)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "fred-jones-1971-mattel-scooby-doo-title.jpg",
+    "image": "pauls-scooby-doo-and-friends.jpg",
     "credit": {
-      "what": "Scan from",
-      "name": "Cartoon Cardz",
-      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+      "what": "Photograph from",
+      "name": "eBay Australia",
+      "url": "https://www.ebay.com.au/itm/198812598706"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -53196,10 +53265,18 @@
     "categories": [
       "rookies"
     ],
-    "note": "All five of the gang share the title card, with Fred on the right. It comes from a children’s game, so it is an oddball. The date is the copyright on the card.",
-    "noteKind": "info",
+    "note": "The sticker carries a 1970 Hanna-Barbera copyright. Can you date the Australian Pauls promotion with a wrapper or newspaper advert? That would establish whether it reached shops before Mattel’s 1971 game.",
     "oddball": true,
-    "ordinaryInstead": "fred-jones-1994-cardz-hanna-barbera-46"
+    "ordinaryInstead": "fred-jones-1994-cardz-hanna-barbera-46",
+    "estimatedYear": true,
+    "sticker": true,
+    "cardInstead": "fred-jones-1971-mattel-scooby-doo-title-game",
+    "extraImages": [
+      {
+        "file": "pauls-scooby-doo-set.jpg",
+        "caption": "Eight Pauls stickers. “And Friends!” is at the top left."
+      }
+    ]
   },
   {
     "id": "fred-jones-1994-cardz-hanna-barbera-46",
@@ -107669,5 +107746,130 @@
     ],
     "cameo": true,
     "note": "The Haazareth Three first appeared in Fantastic Four #69 (2003). The comics identify the demons as a group. No individual link between one of those demons and Haazareth Heliodor has been established."
+  },
+  {
+    "id": "scooby-doo-1971-mattel-scooby-doo-game",
+    "franchise": "Scooby-Doo",
+    "character": "Scooby-Doo",
+    "year": 1971,
+    "setInfo": "Mattel Scooby-Doo Comic Game ‘Scooby Doo’, unnumbered (USA, © 1971)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scooby-doo-1971-mattel-scooby-doo.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Cartoon Cardz",
+      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "A children’s game card, so it is an oddball. The date is the copyright on the card. It is three years older than the Wonder Bread cards of 1974. The title card of the same game shows the whole gang.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "scooby-doo-1994-cardz-46"
+  },
+  {
+    "id": "shaggy-1971-mattel-scooby-doo-game",
+    "franchise": "Scooby-Doo",
+    "character": "Shaggy Rogers",
+    "year": 1971,
+    "setInfo": "Mattel Scooby-Doo Comic Game ‘Shaggy’, unnumbered (USA, © 1971)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shaggy-1971-mattel-scooby-doo.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Cartoon Cardz",
+      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "A children’s game card, so it is an oddball. The date is the copyright on the card. It is three years older than the Wonder Bread cards of 1974. The title card of the same game shows the whole gang.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "shaggy-1994-cardz-46"
+  },
+  {
+    "id": "daphne-1971-mattel-scooby-doo-game",
+    "franchise": "Scooby-Doo",
+    "character": "Daphne Blake",
+    "year": 1971,
+    "setInfo": "Mattel Scooby-Doo Comic Game ‘Daphne’, unnumbered (USA, © 1971)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "daphne-1971-mattel-scooby-doo.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Cartoon Cardz",
+      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "A children’s game card, so it is an oddball. The date is the copyright on the card. It is three years older than the Wonder Bread cards of 1974. The title card of the same game shows the whole gang.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "daphne-1994-cardz-46"
+  },
+  {
+    "id": "velma-1971-mattel-scooby-doo-title-game",
+    "franchise": "Scooby-Doo",
+    "character": "Velma Dinkley",
+    "year": 1971,
+    "setInfo": "Mattel Scooby-Doo Comic Game title card, unnumbered (USA, © 1971)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fred-jones-1971-mattel-scooby-doo-title.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Cartoon Cardz",
+      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "All five of the gang share the title card, with Velma on the left. It comes from a children’s game, so it is an oddball. The date is the copyright on the card. Shaggy, Scooby and Daphne have cards of their own in the game; none of Velma was found.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "velma-1994-cardz-46"
+  },
+  {
+    "id": "fred-jones-1971-mattel-scooby-doo-title-game",
+    "franchise": "Scooby-Doo",
+    "character": "Fred Jones",
+    "year": 1971,
+    "setInfo": "Mattel Scooby-Doo Comic Game title card, unnumbered (USA, © 1971)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fred-jones-1971-mattel-scooby-doo-title.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Cartoon Cardz",
+      "url": "https://www.cartooncardz.com/other-71-matel-scooby-doo"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "All five of the gang share the title card, with Fred on the right. It comes from a children’s game, so it is an oddball. The date is the copyright on the card.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "fred-jones-1994-cardz-hanna-barbera-46"
   }
 ]

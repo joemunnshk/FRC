@@ -107,10 +107,8 @@ function ContributePage() {
       <h1>Send correction/suggestion</h1>
 
       <p className="method-lede">
-        Every entry here is sourced, and plenty of them are sourced thinly. Dozens carry a note
-        saying what is still unresolved: a set with no checklist, a card number nobody has
-        photographed, a price resting on two sales. Those get closed by people who own the object,
-        not by more reading.
+        Have a scan, a dated checklist or a correction? Send it here. To see where a collector’s
+        help would make a difference, browse <Link to="/help/">Help Solve These</Link>.
       </p>
 
       <p className="method-lede">

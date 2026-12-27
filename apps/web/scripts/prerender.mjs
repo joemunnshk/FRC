@@ -555,24 +555,24 @@ writeFileSync(
 )
 
 /* The recently added page: what changed since a visitor last came. */
-const newDesc = 'The characters most recently added to Fictional Rookie Cards, newest first, with the date each one went in.'
+const newDesc = 'Recent additions, corrections and research updates to Fictional Rookie Cards.'
 mkdirSync(join(dist, 'new'), { recursive: true })
 writeFileSync(
   join(dist, 'new', 'index.html'),
   await page(
     '/new',
     [
-      `<title>Recently added | Fictional Rookie Cards</title>`,
+      `<title>What’s New | Fictional Rookie Cards</title>`,
       `<meta name="description" content="${esc(newDesc)}" />`,
       `<link rel="canonical" href="${SITE}/new/" />`,
       `<meta property="og:type" content="website" />`,
       `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
-      `<meta property="og:title" content="Recently added | Fictional Rookie Cards" />`,
+      `<meta property="og:title" content="What’s New | Fictional Rookie Cards" />`,
       `<meta property="og:description" content="${esc(newDesc)}" />`,
       `<meta property="og:url" content="${SITE}/new/" />`,
       `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
-      `<meta name="twitter:title" content="Recently added | Fictional Rookie Cards" />`,
+      `<meta name="twitter:title" content="What’s New | Fictional Rookie Cards" />`,
       `<meta name="twitter:description" content="${esc(newDesc)}" />`,
       `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
     ].join('\n    '),
@@ -640,6 +640,16 @@ writeFileSync(
 )
 console.log(`franchise pages: ${franchisePages.length}`)
 
+mkdirSync(join(dist, 'help'), { recursive: true })
+writeFileSync(
+  join(dist, 'help', 'index.html'),
+  await page('/help/', franchiseHead(
+    'Help Solve These | Fictional Rookie Cards',
+    'Search open questions about fictional rookie cards and share a photograph, checklist or release date.',
+    '/help/',
+  )),
+)
+
 /* The history page: the oldest cards, before any rookie card. */
 mkdirSync(join(dist, 'history'), { recursive: true })
 writeFileSync(
@@ -660,6 +670,7 @@ const urls = [
   `  <url><loc>${SITE}/method/</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
   `  <url><loc>${SITE}/daily/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,
   `  <url><loc>${SITE}/new/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,
+  `  <url><loc>${SITE}/help/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,
   // The lists.
   `  <url><loc>${SITE}/franchise/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}/tcg/</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`,

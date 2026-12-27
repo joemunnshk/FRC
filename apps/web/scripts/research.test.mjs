@@ -1,0 +1,54 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import { fileURLToPath } from 'node:url'
+import { runnerImport } from 'vite'
+import cards from '../src/data/cards.json' with { type: 'json' }
+import changes from '../src/data/changes.json' with { type: 'json' }
+
+const load = async name => (await runnerImport(fileURLToPath(new URL('../src/lib/' + name + '.ts', import.meta.url)))).module
+const { leadsFor } = await load('research')
+const { cardFacts } = await load('cardFacts')
+const find = id => cards.find(c => c.id === id)
+
+test('only primary entries need photos and an informational note does not open a question', () => {
+  const card = { ...find('pikachu-1996-club'), noteKind: 'info', note: 'Confirmed' }
+  assert.deepEqual(leadsFor(card), [])
+  assert.deepEqual(leadsFor({ ...card, image: '' }).map(x => x.topic), ['photos'])
+  assert.deepEqual(leadsFor({ ...card, image: '', categories: ['cards-only'] }), [])
+  assert.deepEqual(leadsFor({ ...card, image: '', setInfo: 'No trading card release' }), [])
+  assert.equal(leadsFor({ ...card, estimatedYear: true })[0].topic, 'dates')
+})
+
+test('every change links to a current entry and appears newest first', () => {
+  for (const [i, change] of changes.entries()) {
+    assert.ok(find(change.id), change.id)
+    if (i) assert.ok(change.date <= changes[i - 1].date)
+  }
+})
+
+test('card facts preserve printed identifiers and avoid ambiguous numbers and sorting dates', () => {
+  const facts = setInfo => Object.fromEntries(cardFacts({ setInfo, year: 1996, released: '1996-05-21' }))
+  assert.equal(facts('Topps #AA-000').Number, '#AA-000')
+  assert.equal(facts('Secret Lair #SLD 2202 ‘Abby’').Number, '#SLD 2202')
+  assert.equal(facts('CoroCoro Comic #223').Number, undefined)
+  assert.equal(facts('Topps #4 or #5').Number, undefined)
+  assert.equal(facts('Bandai sticker (Japan, late May 1996)').Released, undefined)
+  assert.equal(Object.fromEntries(cardFacts(find('volbeat-2003-miracle-of-the-desert'))).Number, '004/053')
+  assert.equal(Object.fromEntries(cardFacts(find('corphish-2003-top-seika-gba-097'))).Year, '2003 (estimated)')
+})
+
+test('estimated cereal and karuta picks each keep one standard alternative', async () => {
+  const { cardsInTab } = await load('cards')
+  const primary = cardsInTab('rookies')
+  const ordinary = cardsInTab('rookies', { oddballs: true, stickers: true })
+  for (const character of ['Tails', 'Chi-Chi', 'Krillin', 'Master Roshi', 'Shenron', 'Android 8']) {
+    const matches = primary.filter(c => c.character === character)
+    assert.equal(matches.length, 1)
+    const [card] = matches
+    const facts = Object.fromEntries(cardFacts(card))
+    assert.equal(facts.Year, character === 'Tails' ? '1992 (estimated)' : '1987 (estimated)')
+    assert.equal(facts.Format, character === 'Tails' ? 'Lenticular card' : 'Karuta picture card')
+    assert.equal(facts.Number, 'Unnumbered')
+    assert.deepEqual(ordinary.filter(c => c.character === character).map(c => c.id), [card.ordinaryInstead])
+  }
+})
