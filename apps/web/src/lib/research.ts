@@ -19,6 +19,22 @@ const prompts = {
 }
 
 const requests: Record<string, Lead> = {
+  'trapinch-2003-miracle-of-the-desert': {
+    topic: 'earlier',
+    question: 'Does Trapinch appear on the two of diamonds in Nintendo’s 2003 Ruby deck or the eight of diamonds in Sapphire? Please send a photo showing the suit and the character together.',
+  },
+  'anorith-2003-miracle-of-the-desert': {
+    topic: 'earlier',
+    question: 'Can you show Anorith on the eight of spades in Nintendo’s 2003 Ruby deck or the nine of diamonds in Sapphire? Other copies show different Pokémon at both positions.',
+  },
+  'luvdisc-2004-undone-seal': {
+    topic: 'earlier',
+    question: 'Is there a seven of hearts showing Luvdisc in Nintendo’s 2003 Ruby playing cards? Several checklists put Bellossom there. A photo of the card and box would help.',
+  },
+  'volbeat-2003-miracle-of-the-desert': {
+    topic: 'earlier',
+    question: 'Can you show Volbeat on the jack of hearts from Nintendo’s 2003 Ruby playing cards? We are looking for a photo of the version with Volbeat in place of Camerupt.',
+  },
   'mario-1981-amada-donkey-kong-menko': {
     topic: 'dates',
     question: 'When was this rectangular menko printed? The copyright says 1981, but CGC now dates it to around 1985. A dated Amada catalogue or original packaging could settle it.',
@@ -39,8 +55,8 @@ export function leadsFor(card: Card): Lead[] {
   const leads: Lead[] = []
   const request = requests[card.id]
   if (request) leads.push(request)
-  else if (card.estimatedYear || (card.note && !card.noteKind)) {
-    const note = card.noteKind ? '' : card.note
+  else if (card.estimatedYear || (card.note && card.noteKind !== 'info')) {
+    const note = card.noteKind === 'info' ? '' : card.note
     const topic = card.estimatedYear || /\b(date[sd]?|dating|month|which came first|release order)\b/i.test(note)
       ? 'dates' : /\b(checklist|number(?:ed|s)?|numbering)\b/i.test(note)
       ? 'checklist' : /\b(earlier|older|before|predates?)\b/i.test(note)

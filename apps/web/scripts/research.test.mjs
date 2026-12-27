@@ -52,3 +52,16 @@ test('estimated cereal and karuta picks each keep one standard alternative', asy
     assert.deepEqual(ordinary.filter(c => c.character === character).map(c => c.id), [card.ordinaryInstead])
   }
 })
+
+test('explicit open questions keep their context and are searchable alongside photos', () => {
+  const card = { ...find('pikachu-1996-club'), estimatedYear: false, noteKind: 'open', note: 'Is there an earlier card?', image: '' }
+  const leads = leadsFor(card)
+  assert.deepEqual(leads.map(l => l.topic), ['earlier', 'photos'])
+  assert.equal(leads[0].context, card.note)
+  for (const c of cards) {
+    if (c.noteKind === 'open' && c.note && c.categories.includes('rookies') && !c.virtual
+        && !c.setInfo.startsWith('No trading card release')) {
+      assert.ok(leadsFor(c).some(l => l.topic !== 'photos'), c.id)
+    }
+  }
+})
