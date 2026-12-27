@@ -2186,14 +2186,7 @@
     "Walter Skinner"
   ],
   "twin peaks": [
-    "Dale Cooper",
-    "Laura Palmer",
-    "Audrey Horne",
-    "Donna Hayward",
-    "Harry S. Truman",
-    "Leland Palmer",
-    "The Log Lady",
-    "BOB"
+    "@Twin Peaks"
   ],
   "black lodge": [
     "BOB",
@@ -2202,7 +2195,8 @@
   ],
   "palmer family": [
     "Laura Palmer",
-    "Leland Palmer"
+    "Leland Palmer",
+    "Sarah Palmer"
   ],
   "oceanic 815": [
     "Jack Shephard",
@@ -4668,5 +4662,23 @@
   "house reed": [
     "Jojen Reed",
     "Meera Reed"
+  ],
+  "tommy hill": [
+    "Deputy Hawk"
+  ],
+  "maddy ferguson": [
+    "Madeleine Ferguson"
+  ],
+  "big ed": [
+    "Ed Hurley"
+  ],
+  "dick tremayne": [
+    "Richard Tremayne"
+  ],
+  "ben horne": [
+    "Benjamin Horne"
+  ],
+  "major briggs": [
+    "Garland Briggs"
   ]
 }
