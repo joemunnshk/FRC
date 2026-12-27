@@ -13,6 +13,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { faceSheets } from './face-sheets.mjs'
 import { createHash } from 'node:crypto'
 
 const here = dirname(fileURLToPath(import.meta.url))
@@ -767,16 +768,17 @@ console.log(
       cut++
     }
   }
-  // Faces that are copies of another card's (see split-details.mjs).
   const headIds = JSON.parse(readFileSync(join(dataSrc, 'heads.json'), 'utf8'))
-  const shares = JSON.parse(readFileSync(join(dataSrc, 'head-shares.json'), 'utf8'))
-  const served = new Set(headIds.filter((_, i) => !(i in shares)))
-  for (const f of readdirSync(join(dist, 'cards/heads'))) {
-    if (served.has(f.replace(/\.webp$/, ''))) continue
-    rmSync(join(dist, 'cards/heads', f))
+  const dir = join(dist, 'cards/heads')
+  const sources = faceSheets(dir, headIds, (name, svg) => writeFileSync(join(dir, name), svg))
+  if (JSON.stringify(sources) !== readFileSync(join(dataSrc, 'head-shares.json'), 'utf8').trim())
+    throw new Error('Portraits changed during build. Rebuild to refresh the manifest.')
+  for (const f of readdirSync(dir)) {
+    if (!f.endsWith('.webp')) continue
+    rmSync(join(dir, f))
     cut++
   }
   const total = readdirSync(dist, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).length
-  console.log(`site files: ${total} of 20000 allowed; ${cut} unused or repeated pictures left out`)
+  console.log(`site files: ${total} of 20000 allowed; ${cut} source images omitted or packed`)
   if (total > 20000) throw new Error('Too many files for Cloudflare Pages')
 }

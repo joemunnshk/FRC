@@ -9934,25 +9934,23 @@
     "franchise": "Transformers",
     "character": "Megatron",
     "year": 1985,
-    "setInfo": "Hasbro Transformers Action Cards #97",
-    "rawPriceUsd": "$95 – $425",
-    "rawMedian": "$220",
-    "rawSales": 19,
-    "priceBasis": "raw",
-    "image": "transformers-1985-megatron-psa.jpg",
-    "extraImages": [
-      {
-        "file": "transformers-1985-megatron-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
+    "setInfo": "Hasbro Transformers Action Cards #51 ‘Starscream Challenges Megatron’ (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "starscream-1985-hasbro-transformers-51.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "Megatron shares the scene on #51 with Starscream and Soundwave. His individual portrait is #97 in the same set.",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noteKind": "info"
   },
   {
     "id": "uncharted-2012-gamestop-italia",
@@ -10412,44 +10410,51 @@
     "id": "gijoe-1986-snakeeyes",
     "franchise": "G.I. Joe",
     "character": "Snake Eyes",
-    "year": 1986,
-    "setInfo": "Hasbro / Milton Bradley G.I. Joe Action Cards #8",
-    "rawPriceUsd": "$130 – $200",
-    "rawMedian": "$170",
-    "rawSales": 14,
-    "priceBasis": "raw",
-    "image": "gijoe-1986-snakeeyes-psa.jpg",
-    "extraImages": [
-      {
-        "file": "gijoe-1986-snakeeyes-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
+    "year": 1982,
+    "setInfo": "International Games G.I. Joe Card Game, ‘Commando’, unnumbered (USA, 1982)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "snake-eyes-1982-commando.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "The 1982 family game predates the Hasbro trading cards by four years. The deck contains repeated designs.",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/366890452807"
+    },
+    "oddball": true,
+    "ordinaryInstead": "gijoe-1986-snakeeyes-standard",
+    "noteKind": "info"
   },
   {
     "id": "scarlett-1986-hasbro-action-cards-1",
     "franchise": "G.I. Joe",
     "character": "Scarlett",
-    "year": 1986,
-    "setInfo": "Hasbro / Milton Bradley G.I. Joe Action Cards #1 ‘Counter Intelligence’",
+    "year": 1982,
+    "setInfo": "International Games G.I. Joe Card Game, ‘Counter Intelligence’, unnumbered (USA, 1982)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "scarlett-1986-hasbro-action-cards-1.jpg",
+    "image": "scarlett-1982-counter-intelligence.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Scarlett is card #1 of the set that also holds Snake Eyes at #8. She is titled by her job, Counter Intelligence. The file card printed on her 1982 figure’s packaging is older but has not been researched.",
-    "noteKind": "info"
+    "note": "The 1982 family game predates the Hasbro trading cards by four years. The deck contains repeated designs.",
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/198870457687"
+    },
+    "oddball": true,
+    "ordinaryInstead": "scarlett-1986-hasbro-action-cards-1-standard"
   },
   {
     "id": "duke-1986-hasbro-gi-joe-15",
@@ -10473,19 +10478,26 @@
     "id": "cobra-commander-1986-hasbro-gi-joe-73",
     "franchise": "G.I. Joe",
     "character": "Cobra Commander",
-    "year": 1986,
-    "setInfo": "Hasbro G.I. Joe Action Cards #73 ‘Fall From Power’ (USA, 1986, 192 cards)",
+    "year": 1982,
+    "setInfo": "International Games G.I. Joe Card Game, ‘Cobra Commander’, unnumbered (USA, 1982)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "cobra-commander-1982-game.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The lowest card found for Cobra Commander in the first G.I. Joe card set. The number comes from the checklist. The card has not been seen, and scans of #32 to #47 were not found, so a small earlier picture is possible.",
-    "noteKind": "info"
+    "note": "The 1982 family game predates the Hasbro trading cards by four years. The deck contains repeated designs.",
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/336949876900"
+    },
+    "oddball": true,
+    "ordinaryInstead": "cobra-commander-1986-hasbro-gi-joe-73-standard"
   },
   {
     "id": "storm-shadow-1986-hasbro-gi-joe-103",
@@ -18358,17 +18370,17 @@
     "franchise": "Digimon",
     "character": "Agumon",
     "year": 1998,
-    "setInfo": "Bandai Carddass Digital Monster Part 1 #4 (Japan, gachapon), 96 cards, 100 yen for a pack of four",
+    "setInfo": "Bandai Carddass Digital Monster #01 Part 1 (Japan, October 1998)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "agumon-1998-carddass-4.jpg",
+    "image": "digimon-carddass-1998-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Card 1 is a crowd scene with Agumon somewhere in it. Card 4 is the first one that is about him, so it is the entry here. Bandai’s not-for-sale No.00 card was given away before this set to advertise it. The year is worked out: Wikimon dates Part 1 to 1997, but the set includes pets released in August and October 1998, and the cards print BANDAI 1998.",
+    "note": "The numbered group card precedes the solo portrait on #4.",
     "noteKind": "info",
     "extraImages": [
       {
@@ -18379,14 +18391,19 @@
     "oddball": true,
     "ordinaryInstead": "agumon-1999-starter-1",
     "cameo": true,
-    "starringInstead": "agumon-1999-starter-1"
+    "starringInstead": "agumon-1998-carddass-4",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    }
   },
   {
     "id": "digimon-1998-carddass-no00",
     "franchise": "Digimon",
     "character": "Digital Monster",
     "year": 1998,
-    "setInfo": "Carddass「デジタルモンスター」発売記念プレミアム No.00 card, Bandai Vender Division, Japan; NOT FOR SALE, 100 given away by magazine competition",
+    "setInfo": "Bandai Carddass Digital Monster #00, D-1 Grand Prix promotional card (Japan, October 1998)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "digimon-no00.jpg",
@@ -18430,7 +18447,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The year was worked out for this site and does not come from the owner. The documentation supplied with these photographs dates the card 1997. The folder’s own copyright line reads ©BANDAI 1997・1998, and a copyright line cannot name a year that has not happened yet. So the folder was printed in 1998, and it advertises Part 1 as still to come. What is genuinely unresolved is which magazine ran the giveaway and in which issue, which would date the card to the month.",
+    "note": "V Jump reported a Tokyo giveaway on 4 October and a further 100 copies at the Yokohama event. The total print run is unknown.",
     "oddball": true,
     "ordinaryInstead": "digimon-1999-starter-st-1"
   },
@@ -48744,15 +48761,15 @@
     "id": "kuriboh-2000-konami-vol-7",
     "franchise": "Yu-Gi-Oh!",
     "character": "Kuriboh",
-    "year": 2000,
-    "setInfo": "Konami Yu-Gi-Oh! Official Card Game Vol.7 unnumbered ‘クリボー’ (‘Kuriboh’) (Japan, 27 January 2000, 52 cards)",
+    "year": 1998,
+    "setInfo": "Amada Yu-Gi-Oh! Seal Retsuden #66 ‘クリボー’ (Japan, 1998)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "kuriboh-2000-konami-vol-7.jpg",
+    "image": "kuriboh-1998-amada-66.jpg",
     "credit": {
       "what": "Scan from",
-      "name": "Yugipedia",
-      "url": "https://yugipedia.com/wiki/File:Kuriboh-V7-JP-NR.jpg"
+      "name": "Collection Asset Club",
+      "url": "https://collection-bank.ai/club/articles/1998-yugioh-amada-sticker-66-kuriboh/"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -48760,9 +48777,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "Its first card found. The Amada set of December 1998 may include it, as we have not seen the full list.",
+    "note": "Amada put Kuriboh on an individually backed sticker two years before Konami’s Vol.7 booster.",
     "noteKind": "info",
-    "released": "2000-01-27"
+    "sticker": true,
+    "cardInstead": "kuriboh-2000-konami-vol-7-standard"
   },
   {
     "id": "red-eyes-black-dragon-1998-bandai-10",
@@ -48884,15 +48902,15 @@
     "id": "maximillion-pegasus-2019-speed-duel-ss01-encs1",
     "franchise": "Yu-Gi-Oh!",
     "character": "Maximillion Pegasus",
-    "year": 2019,
-    "setInfo": "Konami Speed Duel Starter Decks: Destiny Masters #SS01-ENCS1 ‘It’s a Toon World!’ (North America, 25 January 2019)",
+    "year": 2000,
+    "setInfo": "Shueisha Yu-Gi-Oh! The Valuable Book 3, Pegasus character card, unnumbered (Japan, 21 December 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "maximillion-pegasus-2019-speed-duel-ss01-encs1.jpg",
+    "image": "pegasus-2000-valuable-book-3.jpg",
     "credit": {
-      "what": "Scan from",
-      "name": "Yugipedia",
-      "url": "https://yugipedia.com/wiki/File:MaximillionPegasus-SkillCard-EN-Back-2.png"
+      "what": "Detail from",
+      "name": "YGOPRODeck",
+      "url": "https://ygoprodeck.com/article/article.php?id=88858"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -48900,9 +48918,11 @@
     "categories": [
       "rookies"
     ],
-    "note": "He is on the back of this Skill Card.",
+    "note": "The book supplied four character cards for readers to cut out. The printed border defines the card, so it qualifies under the guide’s cut-out rule.",
     "noteKind": "info",
-    "released": "2019-01-25"
+    "released": "2000-12-21",
+    "oddball": true,
+    "ordinaryInstead": "maximillion-pegasus-2019-speed-duel-ss01-encs1-standard"
   },
   {
     "id": "mai-valentine-2019-speed-duel-ss02-encs1",
@@ -49614,23 +49634,26 @@
     "id": "peter-griffin-2005-inkworks-p1",
     "franchise": "Family Guy",
     "character": "Peter Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, blue Reverse (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "peter-griffin-2005-inkworks-p1-front.jpg",
+    "image": "family-guy-2004-uno-0.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Nothing earlier than this set is known for Family Guy, but a Fox promotional card from 1999 to 2002 has not been ruled out. The exact date P1 went out is not known, only that it came before the April 2005 set.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
     "ordinaryInstead": "peter-griffin-2005-inkworks-1",
-    "cameo": true,
-    "noteKind": "open",
-    "starringInstead": "peter-griffin-2005-inkworks-2"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/235969667053"
+    }
   },
   {
     "id": "deadpool-1991-comic-images-x-force-55",
@@ -50025,7 +50048,9 @@
       "ordinary-only"
     ],
     "note": "The title card is also known as ‘Meet the Griffins Title/Header’. The first card with Peter as the only subject is #2 ‘Peter Griffin’. The set is dated April 2005; the exact day is not known.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "peter-griffin-2005-inkworks-2"
   },
   {
     "id": "digimon-1999-starter-st-1",
@@ -50223,20 +50248,27 @@
     "franchise": "Digimon",
     "character": "Gabumon",
     "year": 1998,
-    "setInfo": "Bandai Carddass ‘Digital Monster’ #19 ‘ガブモン’ (‘Gabumon’) (Japan, 1998)",
+    "setInfo": "Bandai Carddass Digital Monster #16 Part 1 (Japan, October 1998)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "gabumon-1998-bandai-carddass-19.jpg",
+    "image": "digimon-carddass-1998-16.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The card came from a vending machine, so it is an oddball. A crowd card in the same series may show a small picture earlier in the numbering.",
+    "note": "The numbered group card precedes the solo portrait on #19.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "gabumon-1999-bandai-starter-5"
+    "ordinaryInstead": "gabumon-1999-bandai-starter-5",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "starringInstead": "gabumon-1998-carddass-19",
+    "cameo": true
   },
   {
     "id": "gabumon-1999-bandai-starter-5",
@@ -53405,29 +53437,34 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": ""
+    "note": "",
+    "cameo": true,
+    "starringInstead": "stewie-griffin-2005-inkworks-7"
   },
   {
     "id": "stewie-griffin-2005-inkworks-p1",
     "franchise": "Family Guy",
     "character": "Stewie Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, red 1 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "peter-griffin-2005-inkworks-p1-front.jpg",
+    "image": "family-guy-2004-uno-3.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s promo: nothing earlier is known for Family Guy, though a 1999 to 2002 Fox promotional card has not been ruled out. The promo is an oddball, so the stand-in is base #1, the title card, with Stewie at the bottom right.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
     "ordinaryInstead": "stewie-griffin-2005-inkworks-1",
-    "cameo": true,
-    "noteKind": "open",
-    "starringInstead": "stewie-griffin-2005-inkworks-7"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/236938392572"
+    }
   },
   {
     "id": "picard-1991-impel-star-trek-25th-6",
@@ -53684,7 +53721,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "His first card, and he has it to himself. Sticker #6 in a Canadian set of 1975 has his name in its caption, but the picture is from ‘Arena’, an episode he is not in.",
+    "note": "Chekov appears on Morris sticker #7 from 1975. The original sheet measures 3¼ by 4⅜ inches, too large for a standard card holder. Topps #7 is his earliest qualifying card here.",
     "noteKind": "info"
   },
   {
@@ -57290,21 +57327,32 @@
     "id": "mr-freeze-1987-dc-great-heroes-20",
     "franchise": "Batman",
     "character": "Mr. Freeze",
-    "year": 1987,
-    "setInfo": "DC Comics ‘Great Heroes’ comic-pack cards #20 ‘Mr. Freeze’ (USA, 1987, cards 1 to 48)",
+    "year": 1966,
+    "setInfo": "MacLeans Batman, Crime Card, Mr. Freeze #1 (1966, toothpaste premium)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "mr-freeze-1987-dc-great-heroes-20.jpg",
+    "image": "mr-freeze-1966-macleans-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest card of Mr. Freeze we found. It was printed on the cardboard behind a sealed pack of three comics, to be cut out. His first card from a normal pack came in 1993.",
+    "note": "The number 1 belongs to the Mr. Freeze sequence. The reverse identifies this copy as the toothpaste issue. The order of the two 1966 promotions is uncertain.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "mr-freeze-1993-topps-batman-animated-32"
+    "ordinaryInstead": "mr-freeze-1993-topps-batman-animated-32",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/389559467803"
+    },
+    "extraImages": [
+      {
+        "file": "mr-freeze-1966-macleans-1-back.jpg",
+        "caption": "The offer on the reverse identifies MacLeans toothpaste and carries the 1966 copyright."
+      }
+    ]
   },
   {
     "id": "mr-freeze-1993-topps-batman-animated-32",
@@ -59100,23 +59148,26 @@
     "id": "lois-griffin-2005-inkworks-family-p1",
     "franchise": "Family Guy",
     "character": "Lois Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, yellow 6 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "lois-griffin-2005-inkworks-family-p1.jpg",
+    "image": "family-guy-2004-uno-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s and Stewie’s: Lois is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
-    "cameo": true,
     "ordinaryInstead": "lois-griffin-2005-inkworks-family-1",
-    "starringInstead": "lois-griffin-2005-inkworks-family-3",
-    "noteKind": "info"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/237068089687"
+    }
   },
   {
     "id": "lois-griffin-2005-inkworks-family-1",
@@ -59160,23 +59211,26 @@
     "id": "meg-griffin-2005-inkworks-family-p1",
     "franchise": "Family Guy",
     "character": "Meg Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, green 4 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "meg-griffin-2005-inkworks-family-p1.jpg",
+    "image": "family-guy-2004-uno-5.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s and Stewie’s: Meg is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
-    "cameo": true,
     "ordinaryInstead": "meg-griffin-2005-inkworks-family-1",
-    "starringInstead": "meg-griffin-2005-inkworks-family-4",
-    "noteKind": "info"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/257742710569"
+    }
   },
   {
     "id": "meg-griffin-2005-inkworks-family-1",
@@ -59220,23 +59274,26 @@
     "id": "chris-griffin-2005-inkworks-family-p1",
     "franchise": "Family Guy",
     "character": "Chris Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, green 5 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "chris-griffin-2005-inkworks-family-p1.jpg",
+    "image": "family-guy-2004-uno-4.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s and Stewie’s: Chris is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
-    "cameo": true,
     "ordinaryInstead": "chris-griffin-2005-inkworks-family-1",
-    "starringInstead": "chris-griffin-2005-inkworks-family-5",
-    "noteKind": "info"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/336797831302"
+    }
   },
   {
     "id": "chris-griffin-2005-inkworks-family-1",
@@ -59280,23 +59337,26 @@
     "id": "brian-griffin-2005-inkworks-family-p1",
     "franchise": "Family Guy",
     "character": "Brian Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, red 2 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "brian-griffin-2005-inkworks-family-p1.jpg",
+    "image": "family-guy-2004-uno-2.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s and Stewie’s: Brian is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
-    "cameo": true,
     "ordinaryInstead": "brian-griffin-2005-inkworks-family-1",
-    "starringInstead": "brian-griffin-2005-inkworks-family-6",
-    "noteKind": "info"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/235969587842"
+    }
   },
   {
     "id": "brian-griffin-2005-inkworks-family-1",
@@ -59340,55 +59400,76 @@
     "id": "glen-quagmire-2005-inkworks-family-10",
     "franchise": "Family Guy",
     "character": "Glen Quagmire",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One #10 ‘Glen Quagmire’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, blue 7 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "glen-quagmire-2005-inkworks-family-10.jpg",
+    "image": "family-guy-2004-uno-8.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed.",
-    "noteKind": "open"
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
+    "noteKind": "info",
+    "ordinaryInstead": "glen-quagmire-2005-inkworks-family-10-standard",
+    "oddball": true,
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/257765538021"
+    }
   },
   {
     "id": "cleveland-brown-2005-inkworks-family-11",
     "franchise": "Family Guy",
     "character": "Cleveland Brown",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One #11 ‘Cleveland’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, blue 8 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "cleveland-brown-2005-inkworks-family-11.jpg",
+    "image": "family-guy-2004-uno-7.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed.",
-    "noteKind": "open"
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
+    "noteKind": "info",
+    "ordinaryInstead": "cleveland-brown-2005-inkworks-family-11-standard",
+    "oddball": true,
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/257748065636"
+    }
   },
   {
     "id": "joe-swanson-2005-inkworks-family-13",
     "franchise": "Family Guy",
     "character": "Joe Swanson",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One #13 ‘Joe Swanson’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, red 9 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "joe-swanson-2005-inkworks-family-13.jpg",
+    "image": "family-guy-2004-uno-6.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed. It is not known whether card #12, Loretta, also shows Joe; if it does, it comes first.",
-    "noteKind": "open"
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
+    "noteKind": "info",
+    "ordinaryInstead": "joe-swanson-2005-inkworks-family-13-standard",
+    "oddball": true,
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/237256478818"
+    }
   },
   {
     "id": "wendy-testaburger-1998-comic-images-7",
@@ -68759,10 +68840,16 @@
     "categories": [
       "rookies"
     ],
-    "note": "Cammy arrived in Super Street Fighter II in autumn 1993, and Bandai's Super set gave her the third prism after Ryu and Chun-Li. Capcom phone cards of her exist but carry no dates.",
+    "note": "The reverse dates Bandai’s card to 1994 at the top right. The years 1991 and 1993 at the bottom left belong to Capcom.",
     "oddball": true,
     "ordinaryInstead": "cammy-1994-upper-deck-44",
-    "noteKind": "info"
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "cammy-1994-bandai-3-back.jpg",
+        "caption": "The two date lines on the reverse of #3. Photograph from Mercari Japan."
+      }
+    ]
   },
   {
     "id": "cammy-1994-upper-deck-44",
@@ -79011,19 +79098,26 @@
     "id": "gamora-1994-fleer-marvel-universe-62",
     "franchise": "Marvel",
     "character": "Gamora",
-    "year": 1994,
-    "setInfo": "Fleer Marvel Universe #62 ‘Gamora’ (USA, 1994)",
+    "year": 1992,
+    "setInfo": "Comic Images The Silver Surfer #53 ‘Infinity Watch’ (USA, 1992)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "gamora-1994-fleer-marvel-universe-62.jpg",
+    "image": "gamora-1992-infinity-watch-53.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "From the Blood and Thunder cards of Fleer’s 1994 Marvel Universe. No earlier card of her has been found.",
-    "noteKind": "info"
+    "note": "The group portrait counts as a cameo. Hiding cameos brings up Gamora’s 1994 Fleer card.",
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/336950155945"
+    },
+    "cameo": true,
+    "starringInstead": "gamora-1994-fleer-marvel-universe-62-solo"
   },
   {
     "id": "mantis-1978-dimensao-super-herois-110",
@@ -103837,19 +103931,24 @@
     "id": "hellboy-2004-inkworks-2",
     "franchise": "Hellboy",
     "character": "Hellboy",
-    "year": 2004,
-    "setInfo": "Inkworks Hellboy #2 ‘Hellboy’ (USA, 2004, 72 cards)",
+    "year": 1993,
+    "setInfo": "Freedonia Funnyworks 10th Anniversary #9, Hellboy by Mike Mignola (USA, 1993)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "hellboy-1993-freedonia-9.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Card #1 is the title card ‘A Dark Vision Realized’. Earlier 1990s Dark Horse and magazine promos have not been confirmed.",
-    "noteKind": "open"
+    "note": "GoCollect places the set in May or June 1993. The checklist identifies Mignola as the artist on card #9.",
+    "noteKind": "info",
+    "credit": {
+      "what": "Image from",
+      "name": "GoCollect",
+      "url": "https://gocollect.com/blog/completionist-collectors-guide-first-appearance-of-hell-boy"
+    }
   },
   {
     "id": "elvira-1996-comic-images-1",
@@ -107871,5 +107970,1902 @@
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "fred-jones-1994-cardz-hanna-barbera-46"
+  },
+  {
+    "id": "joe-swanson-2005-inkworks-family-13-standard",
+    "franchise": "Family Guy",
+    "character": "Joe Swanson",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #13 ‘Joe Swanson’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "joe-swanson-2005-inkworks-family-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His individual card from the 2005 Inkworks base set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cleveland-brown-2005-inkworks-family-11-standard",
+    "franchise": "Family Guy",
+    "character": "Cleveland Brown",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #11 ‘Cleveland’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cleveland-brown-2005-inkworks-family-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His individual card from the 2005 Inkworks base set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "glen-quagmire-2005-inkworks-family-10-standard",
+    "franchise": "Family Guy",
+    "character": "Glen Quagmire",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #10 ‘Glen Quagmire’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "glen-quagmire-2005-inkworks-family-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His individual card from the 2005 Inkworks base set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "maximillion-pegasus-2019-speed-duel-ss01-encs1-standard",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Maximillion Pegasus",
+    "year": 2019,
+    "setInfo": "Konami Speed Duel Starter Decks: Destiny Masters #SS01-ENCS1 ‘It’s a Toon World!’ (North America, 25 January 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maximillion-pegasus-2019-speed-duel-ss01-encs1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Yugipedia",
+      "url": "https://yugipedia.com/wiki/File:MaximillionPegasus-SkillCard-EN-Back-2.png"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "He is on the back of this Skill Card.",
+    "noteKind": "info",
+    "released": "2019-01-25"
+  },
+  {
+    "id": "gamora-1994-fleer-marvel-universe-62-solo",
+    "franchise": "Marvel",
+    "character": "Gamora",
+    "year": 1994,
+    "setInfo": "Fleer Marvel Universe #62 ‘Gamora’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gamora-1994-fleer-marvel-universe-62.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Gamora has her own card in the 1994 Fleer set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bluestreak-1985-hasbro-3",
+    "franchise": "Transformers",
+    "character": "Bluestreak",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #3 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tracks-1985-hasbro-5",
+    "franchise": "Transformers",
+    "character": "Tracks",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #5 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-5.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "trailbreaker-1985-hasbro-6",
+    "franchise": "Transformers",
+    "character": "Trailbreaker",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #6 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-6.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "inferno-transformers-1985-hasbro-7",
+    "franchise": "Transformers",
+    "character": "Inferno (Transformers)",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #7 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "smokescreen-1985-hasbro-8",
+    "franchise": "Transformers",
+    "character": "Smokescreen",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #8 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "skids-1985-hasbro-9",
+    "franchise": "Transformers",
+    "character": "Skids",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #9 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-9.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sunstreaker-1985-hasbro-10",
+    "franchise": "Transformers",
+    "character": "Sunstreaker",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #10 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-10.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sideswipe-1985-hasbro-11",
+    "franchise": "Transformers",
+    "character": "Sideswipe",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #11 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-11.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mirage-transformers-1985-hasbro-12",
+    "franchise": "Transformers",
+    "character": "Mirage (Transformers)",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #12 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-12.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "red-alert-1985-hasbro-13",
+    "franchise": "Transformers",
+    "character": "Red Alert",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #13 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-13.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "wheeljack-1985-hasbro-14",
+    "franchise": "Transformers",
+    "character": "Wheeljack",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #14 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-14.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "grapple-1985-hasbro-17",
+    "franchise": "Transformers",
+    "character": "Grapple",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #17 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-17.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "perceptor-1985-hasbro-18",
+    "franchise": "Transformers",
+    "character": "Perceptor",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #18 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-18.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "blaster-1985-hasbro-19",
+    "franchise": "Transformers",
+    "character": "Blaster",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #19 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-19.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "topspin-1985-hasbro-20",
+    "franchise": "Transformers",
+    "character": "Topspin",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #20 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-20.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "twin-twist-1985-hasbro-21",
+    "franchise": "Transformers",
+    "character": "Twin Twist",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #21 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-21.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "huffer-1985-hasbro-22",
+    "franchise": "Transformers",
+    "character": "Huffer",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #22 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-22.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "brawn-1985-hasbro-23",
+    "franchise": "Transformers",
+    "character": "Brawn",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #23 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-23.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cliffjumper-1985-hasbro-24",
+    "franchise": "Transformers",
+    "character": "Cliffjumper",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #24 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-24.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "gears-1985-hasbro-25",
+    "franchise": "Transformers",
+    "character": "Gears",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #25 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-25.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cosmos-1985-hasbro-26",
+    "franchise": "Transformers",
+    "character": "Cosmos",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #26 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-26.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "windcharger-1985-hasbro-27",
+    "franchise": "Transformers",
+    "character": "Windcharger",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #27 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-27.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "powerglide-1985-hasbro-29",
+    "franchise": "Transformers",
+    "character": "Powerglide",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #29 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-29.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "seaspray-1985-hasbro-30",
+    "franchise": "Transformers",
+    "character": "Seaspray",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #30 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-30.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "warpath-1985-hasbro-31",
+    "franchise": "Transformers",
+    "character": "Warpath",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #31 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-31.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "beachcomber-1985-hasbro-32",
+    "franchise": "Transformers",
+    "character": "Beachcomber",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #32 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-32.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "slag-1985-hasbro-33",
+    "franchise": "Transformers",
+    "character": "Slag",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #33 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-33.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "swoop-1985-hasbro-35",
+    "franchise": "Transformers",
+    "character": "Swoop",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #35 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-35.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "snarl-1985-hasbro-36",
+    "franchise": "Transformers",
+    "character": "Snarl",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #36 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-36.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "sludge-1985-hasbro-37",
+    "franchise": "Transformers",
+    "character": "Sludge",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #37 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-37.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "hound-1985-hasbro-39",
+    "franchise": "Transformers",
+    "character": "Hound",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #39 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-39.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "hoist-1985-hasbro-40",
+    "franchise": "Transformers",
+    "character": "Hoist",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #40 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-40.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "omega-supreme-1985-hasbro-41",
+    "franchise": "Transformers",
+    "character": "Omega Supreme",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #41 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-41.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "laserbeak-1985-hasbro-49",
+    "franchise": "Transformers",
+    "character": "Laserbeak",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #49 ‘Soundwave Launches Laserbeak’ (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-49.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cartoon scene comes before the individual profile at #108.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "hasbro-transformers-1985-108.jpg",
+        "caption": "The individual profile later in the same set."
+      }
+    ]
+  },
+  {
+    "id": "ravage-1985-hasbro-72",
+    "franchise": "Transformers",
+    "character": "Ravage",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #72 ‘Ravage Released’ (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-72.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The cartoon scene comes before the individual profile at #107.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "hasbro-transformers-1985-107.jpg",
+        "caption": "The individual profile later in the same set."
+      }
+    ]
+  },
+  {
+    "id": "dirge-1985-hasbro-99",
+    "franchise": "Transformers",
+    "character": "Dirge",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #99 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-99.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "thrust-1985-hasbro-100",
+    "franchise": "Transformers",
+    "character": "Thrust",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #100 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-100.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "ramjet-1985-hasbro-103",
+    "franchise": "Transformers",
+    "character": "Ramjet",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #103 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-103.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "buzzsaw-1985-hasbro-105",
+    "franchise": "Transformers",
+    "character": "Buzzsaw",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #105 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-105.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "astrotrain-1985-hasbro-110",
+    "franchise": "Transformers",
+    "character": "Astrotrain",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #110 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-110.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "blitzwing-1985-hasbro-111",
+    "franchise": "Transformers",
+    "character": "Blitzwing",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #111 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-111.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "shrapnel-1985-hasbro-112",
+    "franchise": "Transformers",
+    "character": "Shrapnel",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #112 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-112.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kickback-1985-hasbro-113",
+    "franchise": "Transformers",
+    "character": "Kickback",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #113 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-113.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bombshell-1985-hasbro-114",
+    "franchise": "Transformers",
+    "character": "Bombshell",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #114 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-114.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "devastator-transformers-1985-hasbro-115",
+    "franchise": "Transformers",
+    "character": "Devastator (Transformers)",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #115 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-115.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mixmaster-1985-hasbro-116",
+    "franchise": "Transformers",
+    "character": "Mixmaster",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #116 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-116.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "scavenger-1985-hasbro-117",
+    "franchise": "Transformers",
+    "character": "Scavenger",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #117 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-117.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "long-haul-1985-hasbro-118",
+    "franchise": "Transformers",
+    "character": "Long Haul",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #118 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-118.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "bonecrusher-1985-hasbro-119",
+    "franchise": "Transformers",
+    "character": "Bonecrusher",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #119 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-119.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "hook-1985-hasbro-120",
+    "franchise": "Transformers",
+    "character": "Hook",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #120 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-120.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "scrapper-1985-hasbro-121",
+    "franchise": "Transformers",
+    "character": "Scrapper",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #121 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-121.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Hasbro and Yamakatsu both issued Transformers cards in 1985. The release order in the US and Japan is still uncertain.",
+    "noteKind": "info"
+  },
+  {
+    "id": "launch-1987-showa-note-karuta",
+    "franchise": "Dragon Ball",
+    "character": "Launch",
+    "year": 1987,
+    "setInfo": "Showa Note Dragon Ball Karuta, picture card く (ku) (Japan, circa 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "karuta-1987-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Dragon Ball Center",
+      "url": "https://dragonball.center/catalogo/coleccion/884/dragon-ball-karuta-1987-1996-db-dbz-dbgt/1200/db-1987"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first deck is undated. The 1987 estimate follows the Japanese catalogue and a collector’s account of the deck for New Year 1988.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "oddball": true
+  },
+  {
+    "id": "emperor-pilaf-1987-showa-note-karuta",
+    "franchise": "Dragon Ball",
+    "character": "Emperor Pilaf",
+    "year": 1987,
+    "setInfo": "Showa Note Dragon Ball Karuta, picture card は (ha) (Japan, circa 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "karuta-1987-26.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Dragon Ball Center",
+      "url": "https://dragonball.center/catalogo/coleccion/884/dragon-ball-karuta-1987-1996-db-dbz-dbgt/1200/db-1987"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first deck is undated. The 1987 estimate follows the Japanese catalogue and a collector’s account of the deck for New Year 1988.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "oddball": true
+  },
+  {
+    "id": "nam-1987-showa-note-karuta",
+    "franchise": "Dragon Ball",
+    "character": "Nam",
+    "year": 1987,
+    "setInfo": "Showa Note Dragon Ball Karuta, picture card む (mu) (Japan, circa 1987)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "karuta-1987-33.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Dragon Ball Center",
+      "url": "https://dragonball.center/catalogo/coleccion/884/dragon-ball-karuta-1987-1996-db-dbz-dbgt/1200/db-1987"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The first deck is undated. The 1987 estimate follows the Japanese catalogue and a collector’s account of the deck for New Year 1988.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "oddball": true
+  },
+  {
+    "id": "metalgreymon-1998-carddass-13",
+    "franchise": "Digimon",
+    "character": "MetalGreymon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #13 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-13.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The dinosaur on promo #00 is MetalTyrannomon. MetalGreymon’s own picture appears on #13.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "digimon-1999-bandai"
+  },
+  {
+    "id": "greymon-1998-carddass-1",
+    "franchise": "Digimon",
+    "character": "Greymon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #01 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The numbered group card precedes the solo portrait on #6.",
+    "noteKind": "info",
+    "oddball": true,
+    "starringInstead": "greymon-1998-carddass-6",
+    "cameo": true
+  },
+  {
+    "id": "greymon-1998-carddass-6",
+    "franchise": "Digimon",
+    "character": "Greymon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #06 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-6.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The individual portrait in the first vending-machine set.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "angemon-1998-carddass-16",
+    "franchise": "Digimon",
+    "character": "Angemon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #16 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-16.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The numbered group card precedes the solo portrait on #22.",
+    "noteKind": "info",
+    "oddball": true,
+    "starringInstead": "angemon-1998-carddass-22",
+    "cameo": true
+  },
+  {
+    "id": "angemon-1998-carddass-22",
+    "franchise": "Digimon",
+    "character": "Angemon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #22 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-22.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The individual portrait in the first vending-machine set.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "garurumon-1998-carddass-0",
+    "franchise": "Digimon",
+    "character": "Garurumon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #00 D-1 Grand Prix promo (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-0.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The tournament giveaway preceded the retail set. Card #24 shows the same character individually.",
+    "noteKind": "info",
+    "oddball": true,
+    "starringInstead": "garurumon-1998-carddass-24",
+    "cameo": true
+  },
+  {
+    "id": "garurumon-1998-carddass-24",
+    "franchise": "Digimon",
+    "character": "Garurumon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #24 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-24.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The individual portrait in the first vending-machine set.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "metaltyrannomon-1998-carddass-0",
+    "franchise": "Digimon",
+    "character": "MetalTyrannomon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #00 D-1 Grand Prix promo (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-0.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The tournament giveaway preceded the retail set. Card #73 shows the same character individually.",
+    "noteKind": "info",
+    "oddball": true,
+    "starringInstead": "metaltyrannomon-1998-carddass-73",
+    "cameo": true
+  },
+  {
+    "id": "metaltyrannomon-1998-carddass-73",
+    "franchise": "Digimon",
+    "character": "MetalTyrannomon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #73 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-73.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The individual portrait in the first vending-machine set.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "megadramon-1998-carddass-0",
+    "franchise": "Digimon",
+    "character": "Megadramon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #00 D-1 Grand Prix promo (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-0.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The tournament giveaway preceded the retail set. Card #58 shows the same character individually.",
+    "noteKind": "info",
+    "oddball": true,
+    "starringInstead": "megadramon-1998-carddass-58",
+    "cameo": true
+  },
+  {
+    "id": "megadramon-1998-carddass-58",
+    "franchise": "Digimon",
+    "character": "Megadramon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #58 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-58.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The individual portrait in the first vending-machine set.",
+    "noteKind": "info",
+    "oddball": true
+  },
+  {
+    "id": "agumon-1998-carddass-4",
+    "franchise": "Digimon",
+    "character": "Agumon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #04 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The individual portrait in the first vending-machine set.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "agumon-1999-starter-1"
+  },
+  {
+    "id": "gabumon-1998-carddass-19",
+    "franchise": "Digimon",
+    "character": "Gabumon",
+    "year": 1998,
+    "setInfo": "Bandai Carddass Digital Monster #19 Part 1 (Japan, October 1998)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "digimon-carddass-1998-19.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Digital World Archive",
+      "url": "https://digitalworldarchive.wordpress.com/2023/10/16/bandai-carddasss-digital-monster-archive/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The individual portrait in the first vending-machine set.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "gabumon-1999-bandai-starter-5"
+  },
+  {
+    "id": "gijoe-1986-snakeeyes-standard",
+    "franchise": "G.I. Joe",
+    "character": "Snake Eyes",
+    "year": 1986,
+    "setInfo": "Hasbro / Milton Bradley G.I. Joe Action Cards #8",
+    "rawPriceUsd": "$130 – $200",
+    "rawMedian": "$170",
+    "rawSales": 14,
+    "priceBasis": "raw",
+    "image": "gijoe-1986-snakeeyes-psa.jpg",
+    "extraImages": [
+      {
+        "file": "gijoe-1986-snakeeyes-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The 1986 Hasbro Action Cards issue is the earliest standard trading card we have found for this character.",
+    "noteKind": "info"
+  },
+  {
+    "id": "scarlett-1986-hasbro-action-cards-1-standard",
+    "franchise": "G.I. Joe",
+    "character": "Scarlett",
+    "year": 1986,
+    "setInfo": "Hasbro / Milton Bradley G.I. Joe Action Cards #1 ‘Counter Intelligence’",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "scarlett-1986-hasbro-action-cards-1.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The 1986 Hasbro Action Cards issue is the earliest standard trading card we have found for this character.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cobra-commander-1986-hasbro-gi-joe-73-standard",
+    "franchise": "G.I. Joe",
+    "character": "Cobra Commander",
+    "year": 1986,
+    "setInfo": "Hasbro G.I. Joe Action Cards #73 ‘Fall From Power’ (USA, 1986, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "The 1986 Hasbro Action Cards issue is the earliest standard trading card we have found for this character.",
+    "noteKind": "info"
+  },
+  {
+    "id": "skywarp-1985-hasbro-47",
+    "franchise": "Transformers",
+    "character": "Skywarp",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #47 ‘Aerial Attack’ (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-47.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The caption names Starscream. The two jets pictured are Skywarp and Thundercracker. The solo portrait follows at #101.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "hasbro-transformers-1985-101.jpg",
+        "caption": "Skywarp in robot form on #101."
+      }
+    ]
+  },
+  {
+    "id": "thundercracker-1985-hasbro-47",
+    "franchise": "Transformers",
+    "character": "Thundercracker",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #47 ‘Aerial Attack’ (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-47.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The caption names Starscream. The two jets pictured are Skywarp and Thundercracker. The solo portrait follows at #102.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "hasbro-transformers-1985-102.jpg",
+        "caption": "Thundercracker in robot form on #102."
+      }
+    ]
+  },
+  {
+    "id": "rumble-1985-hasbro-106",
+    "franchise": "Transformers",
+    "character": "Rumble",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #106 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-106.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card follows the colour scheme of the original toy. The cartoon used the opposite colours for Frenzy and Rumble.",
+    "noteKind": "info"
+  },
+  {
+    "id": "frenzy-1985-hasbro-109",
+    "franchise": "Transformers",
+    "character": "Frenzy",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #109 (USA, 1985, 192 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hasbro-transformers-1985-109.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "lmb3.net",
+      "url": "https://lmb3.net/2013/11/16/blog-513-transformers-artifact-of-the-week-1985-transformers-action-cards/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card follows the colour scheme of the original toy. The cartoon used the opposite colours for Frenzy and Rumble.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kuriboh-2000-konami-vol-7-standard",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Kuriboh",
+    "year": 2000,
+    "setInfo": "Konami Yu-Gi-Oh! Official Card Game Vol.7 unnumbered ‘クリボー’ (‘Kuriboh’) (Japan, 27 January 2000, 52 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kuriboh-2000-konami-vol-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Yugipedia",
+      "url": "https://yugipedia.com/wiki/File:Kuriboh-V7-JP-NR.jpg"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The first Konami Official Card Game printing of Kuriboh.",
+    "noteKind": "info",
+    "released": "2000-01-27"
+  },
+  {
+    "id": "transformers-1985-megatron-97",
+    "franchise": "Transformers",
+    "character": "Megatron",
+    "year": 1985,
+    "setInfo": "Hasbro Transformers Action Cards #97",
+    "rawPriceUsd": "$95 – $425",
+    "rawMedian": "$220",
+    "rawSales": 19,
+    "priceBasis": "raw",
+    "image": "transformers-1985-megatron-psa.jpg",
+    "extraImages": [
+      {
+        "file": "transformers-1985-megatron-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "note": "Megatron heads the Decepticon profiles at #97. He also appears in the earlier scene on #51.",
+    "noteKind": "info"
   }
 ]
