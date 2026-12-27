@@ -1,3 +1,4 @@
+import { imageSrc } from '../lib/cardImages'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
 import STOPS from '../data/timeline.json'
@@ -52,7 +53,6 @@ const busiest = decadeRows.reduce((a, b) => (b[1] > a[1] ? b : a))
  */
 function HistoryPage() {
   usePageTitle(HISTORY_TITLE)
-  const base = import.meta.env.BASE_URL
   const lineRef = useRef<HTMLElement>(null)
   const [year, setYear] = useState(stops[0].year)
   const [live, setLive] = useState(false)
@@ -114,7 +114,7 @@ function HistoryPage() {
       <header className="tl-top">
         <div className="tl-fan" aria-hidden="true">
           {fan.map((src, i) => (
-            <img key={src} src={`${base}${src}`} alt="" style={{ transform: `rotate(${[-24, -8, 8, 24][i]}deg)` }} />
+            <img key={src} src={imageSrc(src)} alt="" style={{ transform: `rotate(${[-24, -8, 8, 24][i]}deg)` }} />
           ))}
         </div>
         <h1>A thousand years of cards</h1>
@@ -144,7 +144,7 @@ function HistoryPage() {
               data-year={s.year}
               style={{ '--k': colour(i), '--r': `${i % 2 ? -5 : 5}deg` } as React.CSSProperties}
             >
-              <Picture stop={s} base={base} />
+              <Picture stop={s} />
               <div className="tl-text">
                 <p className="tl-date">{s.date}</p>
                 <h2>{s.id ? <Link to="/cards/$cardId/" params={{ cardId: s.id }}>{s.name}</Link> : s.name}</h2>
@@ -194,7 +194,7 @@ function HistoryPage() {
   )
 }
 
-function Picture({ stop: s, base }: { stop: Stop; base: string }) {
+function Picture({ stop: s }: { stop: Stop }) {
   if (!s.image) {
     return (
       <div className="tl-pic">
@@ -204,7 +204,7 @@ function Picture({ stop: s, base }: { stop: Stop; base: string }) {
   }
   const img = (
     <img
-      src={`${base}${s.image}`}
+      src={imageSrc(s.image)}
       width={s.w}
       height={s.h}
       loading="lazy"

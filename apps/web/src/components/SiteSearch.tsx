@@ -1,3 +1,4 @@
+import { thumbSrc } from '../lib/cardImages'
 import { useNavigate, useRouterState } from '@tanstack/react-router'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Card } from '../lib/cardBasics'
@@ -9,8 +10,6 @@ type CardsLib = typeof import('../lib/cards')
 let libPromise: Promise<CardsLib> | null = null
 const loadLib = () => (libPromise ??= import('../lib/cards'))
 
-const thumbSrc = (image: string) =>
-  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
 /** The lists the gallery serves, as paths. */
 const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/

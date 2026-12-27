@@ -15,6 +15,18 @@ export const Route = createFileRoute('/cards/$cardId')({
     return page
   },
   component: CardDetailPage,
+  errorComponent: function CardLoadError() {
+    usePageTitle('Card unavailable')
+    return (
+      <div className="not-found" role="alert">
+        <h1>We couldn’t load this card</h1>
+        <p className="not-found-note">Check your connection and try again.</p>
+        <button type="button" className="not-found-link" onClick={() => window.location.reload()}>
+          Try again
+        </button>
+      </div>
+    )
+  },
 })
 
 /**

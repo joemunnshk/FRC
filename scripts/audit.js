@@ -501,7 +501,7 @@ function builtSite() {
   const inBundle = (id) => {
     let h = 0
     for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0
-    const f = `${D}/card-data/${h % 512}.json`
+    const f = `${D}/card-data/${h % 256}.json`
     bundles[f] ??= fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}
     return !!bundles[f][id]
   }

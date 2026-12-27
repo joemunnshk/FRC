@@ -1,3 +1,4 @@
+import { photoSrc } from '../lib/cardImages'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { headSrc, type Card } from '../lib/cards'
@@ -47,7 +48,7 @@ function finish(puzzle: number): Stats {
 
 const days = (n: number) => `${n} ${n === 1 ? 'day' : 'days'}`
 const hooks = HOOKS as Record<string, string>
-const photo = (card: Card) => `${import.meta.env.BASE_URL}cards/${card.image}`
+const photo = (card: Card) => photoSrc(card.image)
 
 /** Every gap in the game is at least three years. */
 const gap = (p: { left: Card; right: Card }) => `${Math.abs(p.left.year - p.right.year)} years apart.`

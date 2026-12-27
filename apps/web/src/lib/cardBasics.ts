@@ -1,3 +1,4 @@
+import pokemonArt from '../data/pokemon-shares.json'
 import { getUniverse } from './universes'
 
 /*
@@ -610,7 +611,10 @@ export interface DexEntry {
 }
 /** The official artwork for a Pokémon, or null for anything else. */
 export function dexArt(card: Card): string | null {
-  return card.dex ? `${import.meta.env.BASE_URL}cards/pokemon/${card.dex.no}.webp` : null
+  if (!card.dex) return null
+  const no = card.dex.no
+  const file = import.meta.env.PROD ? (pokemonArt as Record<number, string>)[no] : `${no}.webp`
+  return `${import.meta.env.BASE_URL}cards/pokemon/${file}`
 }
 
 /** The lists, in the order their pills appear. */

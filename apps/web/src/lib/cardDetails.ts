@@ -1,3 +1,4 @@
+import { MissingEntry, requestCard } from './cardRequest'
 import { cardBundle } from './cardBundle'
 import type { Card, ExampleCert, GradedPrice, Source } from './cardBasics'
 import type { CardContext } from './cardContext'
@@ -84,11 +85,7 @@ export function loadDetail(id: string): Promise<CardDetail> {
     } else {
       // Built sites pack the files into bundles (see cardBundle.ts).
       const name = import.meta.env.PROD ? cardBundle(id) : id
-      const res = await fetch(`${import.meta.env.BASE_URL}card-data/${name}.json`)
-      if (!res.ok) throw new Error(`Card detail ${id}: HTTP ${res.status}`)
-      const body = await res.json()
-      const found = (import.meta.env.PROD ? body[id] : body) as (CardDetail & Partial<CardPageExtra>) | undefined
-      if (!found) throw new Error(`Card detail ${id}: not in its bundle`)
+      const found = await requestCard(`${import.meta.env.BASE_URL}card-data/${name}.json`, id, import.meta.env.PROD) as CardDetail & Partial<CardPageExtra>
       const { card: listCard, context, ...rest } = found
       detail = rest as CardDetail
       if (listCard && context) pages.set(id, { card: listCard, context })
@@ -117,12 +114,16 @@ export async function loadFullCard(card: Card): Promise<FullCard> {
  */
 export async function loadCardPage(id: string): Promise<{ card: FullCard; context: CardContext } | null> {
   if (!/^[a-z0-9-]+$/.test(id)) return null
-  if (!import.meta.env.SSR) {
+  if (!import.meta.env.SSR && import.meta.env.PROD) {
     try {
       const detail = await loadDetail(id)
       const page = pages.get(id)
       if (page) return { card: { ...page.card, ...detail }, context: page.context }
-    } catch {
+    } catch (error) {
+      if (!(error instanceof MissingEntry)) throw error
+      // A stale bundle can omit a real card. Check the index only on a miss.
+      const { cards } = await import('./cards')
+      if (cards.some(card => card.id === id)) throw error
       return null
     }
   }

@@ -27,4 +27,6 @@ Post-cereal-postcards.jpg
 apps/web/public/card-data/
 apps/web/src/data/detail-stats.json
 apps/web/src/data/head-shares.json
+apps/web/src/data/pokemon-shares.json
 mockups/
+apps/web/src/data/image-paths.json

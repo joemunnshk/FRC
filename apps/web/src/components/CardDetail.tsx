@@ -1,3 +1,4 @@
+import { thumbSrc, photoSrc } from '../lib/cardImages'
 import { Link, useNavigate } from '@tanstack/react-router'
 import { cardFacts } from '../lib/cardFacts'
 import { leadsFor } from '../lib/research'
@@ -572,7 +573,7 @@ function CardPhotos({ card }: { card: Card }) {
         /* Every card file is 800x1120. A supporting photograph keeps the
            shape it was shot at and is letterboxed into the same frame by
            object-fit, so the box never changes size between pictures. */
-        src={`${import.meta.env.BASE_URL}cards/${photo.file}`}
+        src={photoSrc(photo.file)}
         onError={retryImage}
         alt={show === 0 ? `${card.character}${card.categories.includes('related-only') ? '' : '’s first card'}: ${card.setInfo}` : `${card.character}: ${photo.caption}`}
         width={800}
@@ -663,8 +664,6 @@ function CardPhotos({ card }: { card: Card }) {
   )
 }
 
-const thumbSrc = (image: string) =>
-  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
 function RelatedRow({
   title,

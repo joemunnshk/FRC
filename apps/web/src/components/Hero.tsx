@@ -1,3 +1,4 @@
+import { thumbSrc, photoSrc } from '../lib/cardImages'
 import { Link } from '@tanstack/react-router'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { cards } from '../lib/cards'
@@ -126,7 +127,6 @@ export function Hero({ onRandom, heading, searching = false }: { onRandom?: () =
   }, [chosen, paused, slides.length, show])
 
   const card = slides[at].card
-  const base = import.meta.env.BASE_URL
 
   return (
     <section
@@ -219,8 +219,8 @@ export function Hero({ onRandom, heading, searching = false }: { onRandom?: () =
                 imgs.current[i] = el
               }}
               className={i === at ? 'is-on' : undefined}
-              src={wanted.has(i) ? `${base}cards/${s.card.image}` : undefined}
-              data-src={`${base}cards/${s.card.image}`}
+              src={wanted.has(i) ? photoSrc(s.card.image) : undefined}
+              data-src={photoSrc(s.card.image)}
               onError={retryImage}
               alt=""
               width={800}
@@ -276,7 +276,7 @@ export function Hero({ onRandom, heading, searching = false }: { onRandom?: () =
                 }}
               >
                 <img
-                  src={`${base}cards/thumbs/${s.card.image.replace(/\.jpg$/, '.webp')}`}
+                  src={thumbSrc(s.card.image)}
                   alt=""
                   width={48}
                   height={67}

@@ -12,7 +12,7 @@ const digest = bytes => createHash('sha256').update(bytes).digest('hex')
 export function catalog() {
   const data = join(root, 'src/data')
   const known = readdirSync(data).filter(f => f.endsWith('.json') &&
-    !['head-shares.json', 'pokemon-shares.json', 'detail-stats.json'].includes(f))
+    !['image-paths.json', 'head-shares.json', 'pokemon-shares.json', 'detail-stats.json'].includes(f))
     .map(f => readFileSync(join(data, f), 'utf8')).join('\n')
   const aliases = {}
   const unique = new Map()

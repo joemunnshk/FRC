@@ -1,3 +1,4 @@
+import { thumbSrc } from '../lib/cardImages'
 import {
   Link,
   useNavigate,
@@ -58,9 +59,6 @@ import { CardDetail } from './CardDetail'
 import { Hero } from './Hero'
 import { retryImage } from '../lib/retryImage'
 import type { FullCard } from '../lib/cardDetails'
-/** A tile's thumbnail. */
-const thumbSrc = (image: string) =>
-  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
 /**
  * The first rows of another list's pictures, fetched before they are needed.
@@ -522,7 +520,7 @@ export function HomePage() {
     const legacyView: View = 'gallery'
     navigate({
       to: listPath(legacyTab, legacyView),
-      search: () => withoutDefaults({ ...params, tab: undefined, view: undefined }),
+      search: () => withoutDefaults({ ...params, tab: undefined, view: undefined }, legacyTab),
       replace: true,
       resetScroll: false,
     } as unknown as NavArgs)
@@ -539,7 +537,7 @@ export function HomePage() {
   function update(next: GallerySearch, opts?: { replace?: boolean }) {
     navigate({
       to: '.',
-      search: (prev: GallerySearch) => withoutDefaults({ ...prev, ...next }),
+      search: (prev: GallerySearch) => withoutDefaults({ ...prev, ...next }, tab),
       replace: opts?.replace,
       resetScroll: false,
     } as unknown as NavArgs)
@@ -810,7 +808,10 @@ export function HomePage() {
         fullCache.current.set(full.id, full)
         if (live) setOpenCard(full)
       })
-      .catch(() => {})
+      .catch(() => {
+        // The standalone route offers a retry if the overlay cannot load.
+        if (live) navigate({ to: '/cards/$cardId/', params: { cardId: card.id }, replace: true })
+      })
     return () => {
       live = false
     }
@@ -1221,7 +1222,7 @@ export function HomePage() {
   function goTo(nextTab: Tab, nextView: View, keep?: GallerySearch) {
     navigate({
       to: listPath(nextTab, nextView),
-      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, odd: params.odd, cameo: params.cameo, nopics: params.nopics, hall: params.hall, ...keep }),
+      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, odd: params.odd, cameo: params.cameo, nopics: params.nopics, hall: params.hall, ...keep }, nextTab),
       resetScroll: false,
     } as unknown as NavArgs)
   }

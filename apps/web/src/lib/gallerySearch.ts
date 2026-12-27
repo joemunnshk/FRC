@@ -108,12 +108,12 @@ export function oneOf<T extends string>(value: unknown, allowed: readonly T[]): 
 /**
  * Drops anything sitting at its default, so the query string carries only
  * what a reader actually changed. The default sort depends on the tab, so the
- * tab has to be resolved first.
+ * shared route validator must preserve valid sorts until the path is known.
  */
-export function withoutDefaults(s: GallerySearch): GallerySearch {
-  const tab = s.tab ?? DEFAULT_TAB
+export function withoutDefaults(s: GallerySearch, pathTab?: Tab): GallerySearch {
+  const tab = s.tab ?? pathTab
   const out: GallerySearch = {}
-  if (tab !== DEFAULT_TAB) out.tab = tab
+  if (s.tab && s.tab !== DEFAULT_TAB) out.tab = s.tab
   if (s.q) out.q = s.q
   if (s.universe && s.universe !== 'All') out.universe = s.universe
   if (s.gen) out.gen = s.gen
@@ -125,7 +125,7 @@ export function withoutDefaults(s: GallerySearch): GallerySearch {
   if (s.cameo) out.cameo = true
   if (s.nopics) out.nopics = true
   if (s.hall) out.hall = true
-  if (s.sort && s.sort !== DEFAULT_SORT[tab]) out.sort = s.sort
+  if (s.sort && (!tab || s.sort !== DEFAULT_SORT[tab])) out.sort = s.sort
   if (s.view && s.view !== 'gallery') out.view = s.view
   if (s.card) out.card = s.card
   return out

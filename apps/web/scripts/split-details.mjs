@@ -58,3 +58,8 @@ console.log(`card-data: ${all.length} files; stats ${JSON.stringify(stats)}`)
 const ids = JSON.parse(readFileSync(join(root, 'src/data/heads.json'), 'utf8'))
 const sources = faceSheets(join(root, 'public/cards/heads'), ids)
 writeFileSync(join(root, 'src/data/head-shares.json'), JSON.stringify(sources) + '\n')
+
+const numbers = JSON.parse(readFileSync(join(root, 'src/data/pokedex.json'), 'utf8')).map(d => d.no)
+const artwork = faceSheets(join(root, 'public/cards/pokemon'), numbers, undefined, { width: 240 })
+const byNumber = Object.fromEntries(numbers.map((no, i) => [no, artwork[i]]))
+writeFileSync(join(root, 'src/data/pokemon-shares.json'), JSON.stringify(byNumber) + '\n')

@@ -13,6 +13,8 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { publishImages } from './publish-images.mjs'
+import { checkFileBudget } from './file-budget.mjs'
 import { faceSheets } from './face-sheets.mjs'
 import { createHash } from 'node:crypto'
 
@@ -20,6 +22,7 @@ const here = dirname(fileURLToPath(import.meta.url))
 const root = join(here, '..')
 const dist = join(root, 'dist')
 const SITE = 'https://fictionalrookiecards.com'
+const imagePaths = JSON.parse(readFileSync(join(root, 'src/data/image-paths.json'), 'utf8'))
 
 // The collection is stored in two files so the gallery does not have to
 // download a card page's worth of prose for all 328 of them. Here they go
@@ -193,7 +196,7 @@ function head(c) {
   const imgAlt = hasPhoto
     ? `${c.character}'s card: ${setName(c)}, ${c.year}`
     : 'Fictional Rookie Cards'
-  const img = share ?? (hasPhoto ? `${SITE}/cards/${encodeURIComponent(c.image)}` : `${SITE}/og.jpg?v=2`)
+  const img = share ?? (hasPhoto ? `${imagePaths.origin || SITE}/${imagePaths.aliases['cards/' + c.image] ?? 'cards/' + encodeURIComponent(c.image)}` : `${SITE}/og.jpg?v=2`)
   const dims = hasPhoto && !share
     ? [`<meta property="og:image:width" content="800" />`,
        `<meta property="og:image:height" content="1120" />`]
@@ -756,29 +759,24 @@ console.log(
    over the limit fails here, where it can be seen. */
 {
   const dataSrc = join(dist, '../src/data')
-  const known = readdirSync(dataSrc)
-    .filter((f) => f.endsWith('.json'))
-    .map((f) => readFileSync(join(dataSrc, f), 'utf8'))
-    .join('\n')
-  let cut = 0
-  for (const [dir, ext] of [['cards', '.jpg'], ['cards/thumbs', '.webp']]) {
-    for (const f of readdirSync(join(dist, dir))) {
-      if (!f.endsWith(ext) || known.includes(f.slice(0, -ext.length))) continue
-      rmSync(join(dist, dir, f))
+  let cut = await publishImages(dist, imagePaths)
+  function packArtwork(folder, ids, manifest, width) {
+    const dir = join(dist, 'cards', folder)
+    const sources = faceSheets(dir, ids, (name, svg) => writeFileSync(join(dir, name), svg), { width })
+    const expected = JSON.parse(readFileSync(join(dataSrc, manifest), 'utf8'))
+    if (sources.some((src, i) => src !== expected[Array.isArray(expected) ? i : ids[i]]))
+      throw new Error(`${folder} changed during build. Rebuild to refresh the manifest.`)
+    for (const f of readdirSync(dir)) {
+      if (!f.endsWith('.webp')) continue
+      rmSync(join(dir, f))
       cut++
     }
   }
   const headIds = JSON.parse(readFileSync(join(dataSrc, 'heads.json'), 'utf8'))
-  const dir = join(dist, 'cards/heads')
-  const sources = faceSheets(dir, headIds, (name, svg) => writeFileSync(join(dir, name), svg))
-  if (JSON.stringify(sources) !== readFileSync(join(dataSrc, 'head-shares.json'), 'utf8').trim())
-    throw new Error('Portraits changed during build. Rebuild to refresh the manifest.')
-  for (const f of readdirSync(dir)) {
-    if (!f.endsWith('.webp')) continue
-    rmSync(join(dir, f))
-    cut++
-  }
+  packArtwork('heads', headIds, 'head-shares.json', 160)
+  const numbers = JSON.parse(readFileSync(join(dataSrc, 'pokedex.json'), 'utf8')).map(d => d.no)
+  packArtwork('pokemon', numbers, 'pokemon-shares.json', 240)
   const total = readdirSync(dist, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).length
   console.log(`site files: ${total} of 20000 allowed; ${cut} source images omitted or packed`)
-  if (total > 20000) throw new Error('Too many files for Cloudflare Pages')
+  checkFileBudget(total)
 }

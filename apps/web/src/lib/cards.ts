@@ -603,6 +603,8 @@ export function searchTier(card: Card, query: string): number {
   return 4
 }
 
+const dexId = (no: number) => `pokedex-${String(no).padStart(4, '0')}`
+
 /**
  * How iconic a card is: would most people recognise the character? Built by
  * scripts/fame/score.mjs from how many Wikipedia languages cover the
@@ -618,6 +620,11 @@ export function searchTier(card: Card, query: string): number {
 export function iconicScore(card: Card): number {
   const s = fameData.cards[card.id as keyof typeof fameData.cards] as number | undefined
   if (s !== undefined) return s
+  // A newly indexed first card can predate its own score. Keep the species ranking.
+  if (card.dex) {
+    const species = fameData.cards[dexId(card.dex.no) as keyof typeof fameData.cards]
+    if (species !== undefined) return species
+  }
   const f = universeFame(getUniverse(card.franchise))
   return Math.min(3.2, 0.42 * f) + 0.25 * f
 }
@@ -881,7 +888,7 @@ const fold2 = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').
 
 /** A Pokémon with no card on the list: its Pokédex entry and nothing more. */
 const dexOnly = (d: DexEntry): Card => ({
-  id: `pokedex-${String(d.no).padStart(4, '0')}`,
+  id: dexId(d.no),
   franchise: 'Pokémon',
   character: d.name,
   year: GEN_YEAR[d.gen] ?? 1996,

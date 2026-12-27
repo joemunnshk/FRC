@@ -1,3 +1,4 @@
+import { thumbSrc } from '../lib/cardImages'
 import { useState } from 'react'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { cards, hasPicture, headSrc, type Card } from '../lib/cards'
@@ -25,8 +26,6 @@ export const Route = createFileRoute('/new')({
 const DATES = added as Record<string, string>
 const STEP = 120
 
-const thumbSrc = (image: string) =>
-  `${import.meta.env.BASE_URL}cards/thumbs/${image.replace(/\.jpg$/, '.webp')}`
 
 const fmt = (day: string) =>
   new Date(`${day}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })

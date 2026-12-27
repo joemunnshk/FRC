@@ -6,7 +6,7 @@ const digest = data => createHash('sha256').update(data).digest('hex')
 
 // Small groups limit overfetch when a page shows only one portrait. A named
 // SVG view clips the sheet to one square, preserving the original WebP bytes.
-export function faceSheets(dir, ids, emit) {
+export function faceSheets(dir, ids, emit, { width = 160, height = width, count = 6 } = {}) {
   const unique = new Map()
   const positions = ids.map(id => {
     const bytes = readFileSync(join(dir, id + '.webp'))
@@ -15,11 +15,11 @@ export function faceSheets(dir, ids, emit) {
     return unique.get(hash)
   })
   const faces = [...unique.values()]
-  for (let i = 0; i < faces.length; i += 6) {
-    const group = faces.slice(i, i + 6)
-    const svg = '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160" height="160" viewBox="0 0 160 160">' +
+  for (let i = 0; i < faces.length; i += count) {
+    const group = faces.slice(i, i + count)
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">` +
       group.map(({ bytes }, j) =>
-        `<view id="f${j}" viewBox="${160*j} 0 160 160"/><image x="${160*j}" width="160" height="160" xlink:href="data:image/webp;base64,${bytes.toString('base64')}"/>`
+        `<view id="f${j}" viewBox="${width*j} 0 ${width} ${height}"/><image x="${width*j}" width="${width}" height="${height}" xlink:href="data:image/webp;base64,${bytes.toString('base64')}"/>`
       ).join('') + '</svg>'
     const file = digest(svg).slice(0, 16) + '.svg'
     emit?.(file, svg)
