@@ -48884,15 +48884,15 @@
     "id": "maximillion-pegasus-2019-speed-duel-ss01-encs1",
     "franchise": "Yu-Gi-Oh!",
     "character": "Maximillion Pegasus",
-    "year": 2019,
-    "setInfo": "Konami Speed Duel Starter Decks: Destiny Masters #SS01-ENCS1 ‘It’s a Toon World!’ (North America, 25 January 2019)",
+    "year": 2000,
+    "setInfo": "Shueisha Yu-Gi-Oh! The Valuable Book 3, Pegasus character card, unnumbered (Japan, 21 December 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "maximillion-pegasus-2019-speed-duel-ss01-encs1.jpg",
+    "image": "pegasus-2000-valuable-book-3.jpg",
     "credit": {
-      "what": "Scan from",
-      "name": "Yugipedia",
-      "url": "https://yugipedia.com/wiki/File:MaximillionPegasus-SkillCard-EN-Back-2.png"
+      "what": "Detail from",
+      "name": "YGOPRODeck",
+      "url": "https://ygoprodeck.com/article/article.php?id=88858"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -48900,9 +48900,11 @@
     "categories": [
       "rookies"
     ],
-    "note": "He is on the back of this Skill Card.",
+    "note": "The book supplied four character cards for readers to cut out. The printed border defines the card, so it qualifies under the guide’s cut-out rule.",
     "noteKind": "info",
-    "released": "2019-01-25"
+    "released": "2000-12-21",
+    "oddball": true,
+    "ordinaryInstead": "maximillion-pegasus-2019-speed-duel-ss01-encs1-standard"
   },
   {
     "id": "mai-valentine-2019-speed-duel-ss02-encs1",
@@ -49614,23 +49616,26 @@
     "id": "peter-griffin-2005-inkworks-p1",
     "franchise": "Family Guy",
     "character": "Peter Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, blue Reverse (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "peter-griffin-2005-inkworks-p1-front.jpg",
+    "image": "family-guy-2004-uno-0.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Nothing earlier than this set is known for Family Guy, but a Fox promotional card from 1999 to 2002 has not been ruled out. The exact date P1 went out is not known, only that it came before the April 2005 set.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
     "ordinaryInstead": "peter-griffin-2005-inkworks-1",
-    "cameo": true,
-    "noteKind": "open",
-    "starringInstead": "peter-griffin-2005-inkworks-2"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/235969667053"
+    }
   },
   {
     "id": "deadpool-1991-comic-images-x-force-55",
@@ -50025,7 +50030,9 @@
       "ordinary-only"
     ],
     "note": "The title card is also known as ‘Meet the Griffins Title/Header’. The first card with Peter as the only subject is #2 ‘Peter Griffin’. The set is dated April 2005; the exact day is not known.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "peter-griffin-2005-inkworks-2"
   },
   {
     "id": "digimon-1999-starter-st-1",
@@ -53405,29 +53412,34 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": ""
+    "note": "",
+    "cameo": true,
+    "starringInstead": "stewie-griffin-2005-inkworks-7"
   },
   {
     "id": "stewie-griffin-2005-inkworks-p1",
     "franchise": "Family Guy",
     "character": "Stewie Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, red 1 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "peter-griffin-2005-inkworks-p1-front.jpg",
+    "image": "family-guy-2004-uno-3.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s promo: nothing earlier is known for Family Guy, though a 1999 to 2002 Fox promotional card has not been ruled out. The promo is an oddball, so the stand-in is base #1, the title card, with Stewie at the bottom right.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
     "ordinaryInstead": "stewie-griffin-2005-inkworks-1",
-    "cameo": true,
-    "noteKind": "open",
-    "starringInstead": "stewie-griffin-2005-inkworks-7"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/236938392572"
+    }
   },
   {
     "id": "picard-1991-impel-star-trek-25th-6",
@@ -57290,21 +57302,32 @@
     "id": "mr-freeze-1987-dc-great-heroes-20",
     "franchise": "Batman",
     "character": "Mr. Freeze",
-    "year": 1987,
-    "setInfo": "DC Comics ‘Great Heroes’ comic-pack cards #20 ‘Mr. Freeze’ (USA, 1987, cards 1 to 48)",
+    "year": 1966,
+    "setInfo": "MacLeans Batman, Crime Card, Mr. Freeze #1 (1966, toothpaste premium)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "mr-freeze-1987-dc-great-heroes-20.jpg",
+    "image": "mr-freeze-1966-macleans-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest card of Mr. Freeze we found. It was printed on the cardboard behind a sealed pack of three comics, to be cut out. His first card from a normal pack came in 1993.",
+    "note": "The number 1 belongs to the Mr. Freeze sequence. The reverse identifies this copy as the toothpaste issue. The order of the two 1966 promotions is uncertain.",
     "noteKind": "info",
     "oddball": true,
-    "ordinaryInstead": "mr-freeze-1993-topps-batman-animated-32"
+    "ordinaryInstead": "mr-freeze-1993-topps-batman-animated-32",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/389559467803"
+    },
+    "extraImages": [
+      {
+        "file": "mr-freeze-1966-macleans-1-back.jpg",
+        "caption": "The offer on the reverse identifies MacLeans toothpaste and carries the 1966 copyright."
+      }
+    ]
   },
   {
     "id": "mr-freeze-1993-topps-batman-animated-32",
@@ -59100,23 +59123,26 @@
     "id": "lois-griffin-2005-inkworks-family-p1",
     "franchise": "Family Guy",
     "character": "Lois Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, yellow 6 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "lois-griffin-2005-inkworks-family-p1.jpg",
+    "image": "family-guy-2004-uno-1.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s and Stewie’s: Lois is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
-    "cameo": true,
     "ordinaryInstead": "lois-griffin-2005-inkworks-family-1",
-    "starringInstead": "lois-griffin-2005-inkworks-family-3",
-    "noteKind": "info"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/237068089687"
+    }
   },
   {
     "id": "lois-griffin-2005-inkworks-family-1",
@@ -59160,23 +59186,26 @@
     "id": "meg-griffin-2005-inkworks-family-p1",
     "franchise": "Family Guy",
     "character": "Meg Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, green 4 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "meg-griffin-2005-inkworks-family-p1.jpg",
+    "image": "family-guy-2004-uno-5.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s and Stewie’s: Meg is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
-    "cameo": true,
     "ordinaryInstead": "meg-griffin-2005-inkworks-family-1",
-    "starringInstead": "meg-griffin-2005-inkworks-family-4",
-    "noteKind": "info"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/257742710569"
+    }
   },
   {
     "id": "meg-griffin-2005-inkworks-family-1",
@@ -59220,23 +59249,26 @@
     "id": "chris-griffin-2005-inkworks-family-p1",
     "franchise": "Family Guy",
     "character": "Chris Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, green 5 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "chris-griffin-2005-inkworks-family-p1.jpg",
+    "image": "family-guy-2004-uno-4.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s and Stewie’s: Chris is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
-    "cameo": true,
     "ordinaryInstead": "chris-griffin-2005-inkworks-family-1",
-    "starringInstead": "chris-griffin-2005-inkworks-family-5",
-    "noteKind": "info"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/336797831302"
+    }
   },
   {
     "id": "chris-griffin-2005-inkworks-family-1",
@@ -59280,23 +59312,26 @@
     "id": "brian-griffin-2005-inkworks-family-p1",
     "franchise": "Family Guy",
     "character": "Brian Griffin",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One promo #P1 ‘Griffin Family’ (USA, early 2005, general distribution, before the April 2005 set)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, red 2 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "brian-griffin-2005-inkworks-family-p1.jpg",
+    "image": "family-guy-2004-uno-2.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Same card as Peter’s and Stewie’s: Brian is one of the six Griffins on the promo, which Inkworks mailed out and gave to dealers ahead of the set. Nothing earlier than this set is known for Family Guy.",
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
     "oddball": true,
-    "cameo": true,
     "ordinaryInstead": "brian-griffin-2005-inkworks-family-1",
-    "starringInstead": "brian-griffin-2005-inkworks-family-6",
-    "noteKind": "info"
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/235969587842"
+    }
   },
   {
     "id": "brian-griffin-2005-inkworks-family-1",
@@ -59340,55 +59375,76 @@
     "id": "glen-quagmire-2005-inkworks-family-10",
     "franchise": "Family Guy",
     "character": "Glen Quagmire",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One #10 ‘Glen Quagmire’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, blue 7 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "glen-quagmire-2005-inkworks-family-10.jpg",
+    "image": "family-guy-2004-uno-8.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed.",
-    "noteKind": "open"
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
+    "noteKind": "info",
+    "ordinaryInstead": "glen-quagmire-2005-inkworks-family-10-standard",
+    "oddball": true,
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/257765538021"
+    }
   },
   {
     "id": "cleveland-brown-2005-inkworks-family-11",
     "franchise": "Family Guy",
     "character": "Cleveland Brown",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One #11 ‘Cleveland’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, blue 8 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "cleveland-brown-2005-inkworks-family-11.jpg",
+    "image": "family-guy-2004-uno-7.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed.",
-    "noteKind": "open"
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
+    "noteKind": "info",
+    "ordinaryInstead": "cleveland-brown-2005-inkworks-family-11-standard",
+    "oddball": true,
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/257748065636"
+    }
   },
   {
     "id": "joe-swanson-2005-inkworks-family-13",
     "franchise": "Family Guy",
     "character": "Joe Swanson",
-    "year": 2005,
-    "setInfo": "Inkworks Family Guy Season One #13 ‘Joe Swanson’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "year": 2004,
+    "setInfo": "Mattel UNO Family Guy Edition, red 9 (Sababa Toys, USA, 2004)",
     "rawPriceUsd": "",
     "priceBasis": "none",
-    "image": "joe-swanson-2005-inkworks-family-13.jpg",
+    "image": "family-guy-2004-uno-6.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "He is on no earlier card: the P1 and P2 promos and base cards #1 to #9 show only the Griffins, P3 is Stewie and the Free Comic Book Day promo is Peter. The Inkworks website promo ‘Excuse Me...Do I Know You’ is thought to show a Griffin, but this is not confirmed. It is not known whether card #12, Loretta, also shows Joe; if it does, it comes first.",
-    "noteKind": "open"
+    "note": "BoardGameGeek dates the edition to 2004. The colour identifies the pictured copy. The markings are for play and do not establish a release order.",
+    "noteKind": "info",
+    "ordinaryInstead": "joe-swanson-2005-inkworks-family-13-standard",
+    "oddball": true,
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/237256478818"
+    }
   },
   {
     "id": "wendy-testaburger-1998-comic-images-7",
@@ -79011,19 +79067,26 @@
     "id": "gamora-1994-fleer-marvel-universe-62",
     "franchise": "Marvel",
     "character": "Gamora",
-    "year": 1994,
-    "setInfo": "Fleer Marvel Universe #62 ‘Gamora’ (USA, 1994)",
+    "year": 1992,
+    "setInfo": "Comic Images The Silver Surfer #53 ‘Infinity Watch’ (USA, 1992)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "gamora-1994-fleer-marvel-universe-62.jpg",
+    "image": "gamora-1992-infinity-watch-53.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "From the Blood and Thunder cards of Fleer’s 1994 Marvel Universe. No earlier card of her has been found.",
-    "noteKind": "info"
+    "note": "The group portrait counts as a cameo. Hiding cameos brings up Gamora’s 1994 Fleer card.",
+    "noteKind": "info",
+    "credit": {
+      "what": "Photograph from",
+      "name": "eBay",
+      "url": "https://www.ebay.com/itm/336950155945"
+    },
+    "cameo": true,
+    "starringInstead": "gamora-1994-fleer-marvel-universe-62-solo"
   },
   {
     "id": "mantis-1978-dimensao-super-herois-110",
@@ -103837,19 +103900,24 @@
     "id": "hellboy-2004-inkworks-2",
     "franchise": "Hellboy",
     "character": "Hellboy",
-    "year": 2004,
-    "setInfo": "Inkworks Hellboy #2 ‘Hellboy’ (USA, 2004, 72 cards)",
+    "year": 1993,
+    "setInfo": "Freedonia Funnyworks 10th Anniversary #9, Hellboy by Mike Mignola (USA, 1993)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "hellboy-1993-freedonia-9.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "Card #1 is the title card ‘A Dark Vision Realized’. Earlier 1990s Dark Horse and magazine promos have not been confirmed.",
-    "noteKind": "open"
+    "note": "GoCollect places the set in May or June 1993. The checklist identifies Mignola as the artist on card #9.",
+    "noteKind": "info",
+    "credit": {
+      "what": "Image from",
+      "name": "GoCollect",
+      "url": "https://gocollect.com/blog/completionist-collectors-guide-first-appearance-of-hell-boy"
+    }
   },
   {
     "id": "elvira-1996-comic-images-1",
@@ -107871,5 +107939,101 @@
     "noteKind": "info",
     "oddball": true,
     "ordinaryInstead": "fred-jones-1994-cardz-hanna-barbera-46"
+  },
+  {
+    "id": "joe-swanson-2005-inkworks-family-13-standard",
+    "franchise": "Family Guy",
+    "character": "Joe Swanson",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #13 ‘Joe Swanson’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "joe-swanson-2005-inkworks-family-13.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His individual card from the 2005 Inkworks base set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "cleveland-brown-2005-inkworks-family-11-standard",
+    "franchise": "Family Guy",
+    "character": "Cleveland Brown",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #11 ‘Cleveland’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "cleveland-brown-2005-inkworks-family-11.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His individual card from the 2005 Inkworks base set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "glen-quagmire-2005-inkworks-family-10-standard",
+    "franchise": "Family Guy",
+    "character": "Glen Quagmire",
+    "year": 2005,
+    "setInfo": "Inkworks Family Guy Season One #10 ‘Glen Quagmire’ (USA, April 2005, 72-card base set, Meet the Neighbors)",
+    "rawPriceUsd": "",
+    "priceBasis": "none",
+    "image": "glen-quagmire-2005-inkworks-family-10.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "His individual card from the 2005 Inkworks base set.",
+    "noteKind": "info"
+  },
+  {
+    "id": "maximillion-pegasus-2019-speed-duel-ss01-encs1-standard",
+    "franchise": "Yu-Gi-Oh!",
+    "character": "Maximillion Pegasus",
+    "year": 2019,
+    "setInfo": "Konami Speed Duel Starter Decks: Destiny Masters #SS01-ENCS1 ‘It’s a Toon World!’ (North America, 25 January 2019)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maximillion-pegasus-2019-speed-duel-ss01-encs1.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Yugipedia",
+      "url": "https://yugipedia.com/wiki/File:MaximillionPegasus-SkillCard-EN-Back-2.png"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "He is on the back of this Skill Card.",
+    "noteKind": "info",
+    "released": "2019-01-25"
+  },
+  {
+    "id": "gamora-1994-fleer-marvel-universe-62-solo",
+    "franchise": "Marvel",
+    "character": "Gamora",
+    "year": 1994,
+    "setInfo": "Fleer Marvel Universe #62 ‘Gamora’ (USA, 1994)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gamora-1994-fleer-marvel-universe-62.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "Gamora has her own card in the 1994 Fleer set.",
+    "noteKind": "info"
   }
 ]
