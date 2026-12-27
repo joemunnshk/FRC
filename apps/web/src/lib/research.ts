@@ -44,7 +44,7 @@ const requests: Record<string, Lead> = {
     question: 'Can you find an advertisement for the Leader Novelty candy box dated before October 1940? That would help establish when the panel appeared.',
   },
   'mickey-mouse-1935-gum-inc': {
-    topic: 'earlier',
+    topic: 'dates',
     question: 'Can you document the licence and issue date of the Spanish Juncosa Mickey Mouse cards? A dated wrapper, advert or Disney licensing record would help.',
   },
 }

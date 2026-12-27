@@ -558,13 +558,11 @@
     "id": "mickey-mouse-1935-gum-inc",
     "franchise": "Disney",
     "character": "Mickey Mouse",
-    "year": 1931,
-    "setInfo": "W.D. & H.O. Wills ‘Cinema Stars’ 3rd Series #24, ‘Walt Disney & “Mickey Mouse”’ (Britain), PSA 7",
-    "rawPriceUsd": "$225 – $1,399",
-    "rawMedian": "$285",
-    "rawSales": 3,
-    "priceBasis": "raw",
-    "image": "mickey-wills-1931.jpg",
+    "year": 1930,
+    "setInfo": "Evaristo Juncosa, Mickey en la Casa de los Duendes, Serie B #1 (Spain, circa 1930)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mickey-juncosa-b-1.jpg",
     "noCardReason": "",
     "mediaRank": 2,
     "revenueBillions": 61.2,
@@ -572,18 +570,14 @@
       "media",
       "rookies"
     ],
-    "note": "He is a doll in a photograph, so this card counts as an oddball as well as a cameo. A doll made as the character counts here as a picture of him. Whether Wills's held a Disney licence is not known. The card is here because it is the earliest one that shows him, the grading companies label it as a Mickey Mouse card, and collectors call it his rookie. His first drawn card is the 1935 Gum, Inc. (R89) #1.",
-    "extraImages": [
-      {
-        "file": "mickey-wills-1931-back.jpg",
-        "caption": "The back: “Walt Disney and ‘Mickey Mouse’”, number 24 of the third series of 50, issued by the Imperial Tobacco Co. In the same PSA holder, cert 63640845."
-      }
-    ],
-    "noteKind": "info",
-    "cameo": true,
-    "starringInstead": "mickey-mouse-1935-gum-inc-r89-1",
-    "oddball": true,
-    "ordinaryInstead": "mickey-mouse-1935-gum-inc-r89-1"
+    "note": "CGC dates this series to around 1930. PSA lists 1929, the year the cartoon opened. A dated advertisement or Disney licensing record would help establish when Juncosa issued the cards and under what agreement.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "name": "Movie Card Website",
+      "url": "https://www.moviecard.com/misc_c-k/junc-cartoonP.html",
+      "what": "Scan from"
+    }
   },
   {
     "id": "winnie-the-pooh-1965-card-library",
@@ -2135,14 +2129,12 @@
   {
     "id": "peanuts-1991-prosport",
     "franchise": "Peanuts",
-    "character": "Charlie Brown & Snoopy",
-    "year": 1991,
-    "setInfo": "Tuff Stuff Peanuts Preview Set, 33 cards (1991): Snoopy #2, Charlie Brown #4",
-    "rawPriceUsd": "$10 – $40",
-    "rawMedian": "$20",
-    "rawMedianFromRange": true,
-    "priceBasis": "set",
-    "image": "peanuts.jpg",
+    "character": "Charlie Brown",
+    "year": 1971,
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus, Retrospettiva #1 (Italy, 1971)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "linus-1971-milano-libri-1.jpg",
     "noCardReason": "",
     "mediaRank": 27,
     "revenueBillions": 14.4,
@@ -2150,28 +2142,36 @@
       "media",
       "rookies"
     ],
-    "note": "Pictured is card #24, Joe Cool 'Cool at School', from the same set; Snoopy's own card is #2 and Charlie Brown's is #4.",
-    "noteKind": "info"
+    "note": "The Italian series opens with eight early character drawings. The Dolly Madison portraits were larger panels cut from snack boxes.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
   },
   {
     "id": "lucy-van-pelt-1971-milano-libri-linus-8",
     "franchise": "Peanuts",
     "character": "Lucy van Pelt",
     "year": 1971,
-    "setInfo": "Milano Libri Edizioni Le Figurine di Linus sticker #8 (Italy, 1971)",
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus Retrospettiva #8 (Italy, 1971)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "linus-1971-milano-libri-8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest dated product found that shows Lucy. The number comes from collectors’ lists.",
+    "note": "One of eight early drawings in the Retrospettiva section of the 1971 Italian album.",
     "noteKind": "info",
-    "sticker": true,
-    "cardInstead": "lucy-van-pelt-1991-tuff-stuff-peanuts-3"
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
   },
   {
     "id": "lucy-van-pelt-1991-tuff-stuff-peanuts-3",
@@ -2191,9 +2191,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "related-only"
     ],
-    "note": "The first card found that is not a sticker, sold as part of a preview set.",
+    "note": "An individual portrait in the 33-card Tuff Stuff preview set.",
     "noteKind": "info"
   },
   {
@@ -2201,20 +2201,23 @@
     "franchise": "Peanuts",
     "character": "Linus van Pelt",
     "year": 1971,
-    "setInfo": "Milano Libri Edizioni Le Figurine di Linus sticker #4 (Italy, 1971)",
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus Retrospettiva #4 (Italy, 1971)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "linus-1971-milano-libri-4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest dated product found that shows Linus. The number comes from collectors’ lists.",
+    "note": "One of eight early drawings in the Retrospettiva section of the 1971 Italian album.",
     "noteKind": "info",
-    "sticker": true,
-    "cardInstead": "linus-van-pelt-1991-tuff-stuff-peanuts-5"
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
   },
   {
     "id": "linus-van-pelt-1991-tuff-stuff-peanuts-5",
@@ -2234,9 +2237,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "related-only"
     ],
-    "note": "The first card found that is not a sticker, sold as part of a preview set.",
+    "note": "An individual portrait in the 33-card Tuff Stuff preview set.",
     "noteKind": "info"
   },
   {
@@ -2244,22 +2247,25 @@
     "franchise": "Peanuts",
     "character": "Woodstock",
     "year": 1971,
-    "setInfo": "Milano Libri Edizioni Le Figurine di Linus sticker #110 (Italy, 1971)",
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus #110 (Italy, 1971)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "linus-1971-milano-libri-110.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest dated product found that shows Woodstock. Lucy is in the picture too, so this is marked as a cameo. A lower number is possible. The number comes from collectors’ lists.",
+    "note": "Woodstock appears beside Lucy on #110. Is he visible on a lower number in the same album?",
     "noteKind": "open",
-    "sticker": true,
-    "cardInstead": "woodstock-1991-tuff-stuff-peanuts-9",
     "cameo": true,
-    "starringInstead": "woodstock-1991-tuff-stuff-peanuts-9"
+    "starringInstead": "woodstock-1991-tuff-stuff-peanuts-9",
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus?start=96",
+      "what": "Scan from"
+    }
   },
   {
     "id": "woodstock-1991-tuff-stuff-peanuts-9",
@@ -2279,10 +2285,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only",
       "starring-only"
     ],
-    "note": "The first card found that is not a sticker, sold as part of a preview set.",
+    "note": "An individual portrait in the 33-card Tuff Stuff preview set.",
     "noteKind": "info"
   },
   {
@@ -2290,20 +2295,23 @@
     "franchise": "Peanuts",
     "character": "Schroeder",
     "year": 1971,
-    "setInfo": "Milano Libri Edizioni Le Figurine di Linus sticker #6 (Italy, 1971)",
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus Retrospettiva #6 (Italy, 1971)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "linus-1971-milano-libri-6.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest dated product found that shows Schroeder. The number comes from collectors’ lists.",
+    "note": "One of eight early drawings in the Retrospettiva section of the 1971 Italian album.",
     "noteKind": "info",
-    "sticker": true,
-    "cardInstead": "schroeder-1991-tuff-stuff-peanuts-7"
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
   },
   {
     "id": "schroeder-1991-tuff-stuff-peanuts-7",
@@ -2323,9 +2331,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "related-only"
     ],
-    "note": "The first card found that is not a sticker, sold as part of a preview set.",
+    "note": "An individual portrait in the 33-card Tuff Stuff preview set.",
     "noteKind": "info"
   },
   {
@@ -2423,11 +2431,11 @@
     "id": "frozen-2014-topps",
     "franchise": "Frozen",
     "character": "Elsa",
-    "year": 2014,
-    "setInfo": "Topps Frozen (Activity Cards, Series 1) #5 'Elsa'",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #1 (Europe, 2013)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "frozen.jpg",
+    "image": "frozen-2013-panini-1.jpg",
     "noCardReason": "",
     "mediaRank": 29,
     "revenueBillions": 13.9,
@@ -2435,8 +2443,23 @@
       "media",
       "rookies"
     ],
-    "note": "Anna’s #1 has the same design as this card: a points number top left, a card number bottom right and the same ornate border. That places both in the Activity Cards series.",
-    "noteKind": "info"
+    "note": "The opening puzzle includes Elsa. The individual portrait is #12.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "frozen-2014-topps-standard",
+    "cameo": true,
+    "starringInstead": "elsa-2013-panini-12",
+    "extraImages": [
+      {
+        "file": "frozen-2013-panini-3.jpg",
+        "caption": "Sticker #3 continues the portrait below #1."
+      }
+    ]
   },
   {
     "id": "space-invaders-1978-amada",
@@ -4613,42 +4636,24 @@
     "id": "robin-1966-topps",
     "franchise": "Batman",
     "character": "Robin",
-    "year": 1966,
-    "setInfo": "Topps Batman 'Black Bat' #2 'Robin – Boy Wonder', 55 cards, art by Norman Saunders",
-    "rawPriceUsd": "$35 – $100",
-    "rawMedian": "$75",
-    "rawSales": 20,
-    "priceBasis": "raw",
-    "image": "robin-1966-topps-psa.jpg",
+    "year": 1949,
+    "setInfo": "Comic Stars, Inc. Comic Traders, Robin: Batman’s Partner, unnumbered (USA, 1949)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "robin-1949-comic-stars.jpg",
+    "note": "The 1949 checklist includes Robin under his own name. Batman is mentioned in the title but does not appear in the picture.",
+    "noteKind": "info",
+    "credit": {
+      "name": "PSA",
+      "url": "https://www.psacard.com/cert/79833460/psa",
+      "what": "Scan from"
+    },
     "extraImages": [
       {
-        "file": "robin-1966-topps-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      },
-      {
-        "file": "robin-menko.jpg",
-        "caption": "An unlicensed Japanese menko of Robin, date unknown. Photograph: batmanmenko.com."
+        "file": "robin-1949-comic-stars-back.jpg",
+        "caption": "The blank reverse of the same Type 2 copy."
       }
-    ],
-    "note": "A Japanese menko of Robin may be older than this card. batmanmenko.com dates it to 1950–1952 from the American general on its back. That is doubtful: the site reports a general on the back of another menko too, and its front shows a car that looks like the 1966 television Batmobile. The site also says the early menko were made without DC’s permission, so the licensed Topps card stays as the main entry.",
-    "psaPop": {
-      "cardNo": "2",
-      "total": 1007,
-      "byGrade": {
-        "1": 30,
-        "2": 90,
-        "3": 175,
-        "4": 223,
-        "5": 162,
-        "6": 174,
-        "7": 87,
-        "8": 49,
-        "9": 10,
-        "10": 3
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
-    }
+    ]
   },
   {
     "noCardReason": "",
@@ -7220,9 +7225,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "",
+    "note": "The checklist identifies Iron Man on Donruss #18 from 1966. Is the distant figure above him Hawkeye? A matching comic panel could identify the second figure.",
     "sticker": true,
-    "cardInstead": "hawkeye-1977-fx-schmid"
+    "cardInstead": "hawkeye-1977-fx-schmid",
+    "noteKind": "open"
   },
   {
     "id": "hawkeye-1977-fx-schmid",
@@ -8387,13 +8393,32 @@
     "id": "anna-2014-topps",
     "franchise": "Frozen",
     "character": "Anna",
-    "year": 2014,
-    "setInfo": "Topps Frozen (Activity Cards, Series 1) #1 'Anna'",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #2 (Europe, 2013)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "anna-2014-topps.jpg",
-    "note": "This is Anna, in the green coronation gown, with a 1 in the corner, though she is sometimes sold as Elsa. It shares its design with Elsa #5 and Olaf #14 (a points number top left, a card number bottom right and an ornate border), which places them in the same series.",
-    "noteKind": "info"
+    "image": "frozen-2013-panini-2.jpg",
+    "note": "The opening puzzle includes Anna. The individual portrait is #10.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "anna-2014-topps-standard",
+    "cameo": true,
+    "starringInstead": "anna-2013-panini-10",
+    "extraImages": [
+      {
+        "file": "frozen-2013-panini-4.jpg",
+        "caption": "Sticker #4 continues the portrait below #2."
+      },
+      {
+        "file": "frozen-2013-panini-11.jpg",
+        "caption": "Another portrait of Anna on sticker #11."
+      }
+    ]
   },
   {
     "mediaRank": null,
@@ -8405,12 +8430,28 @@
     "id": "olaf-2014-topps",
     "franchise": "Frozen",
     "character": "Olaf",
-    "year": 2014,
-    "setInfo": "Topps Frozen (Activity Cards, Series 1) #14 'Olaf'",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #1 (Europe, 2013) – reverse",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "olaf-2014-topps.jpg",
-    "note": ""
+    "image": "frozen-2013-panini-1-back.jpg",
+    "note": "The backing of #1 shows Olaf. The individual portrait is #104.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "olaf-2014-topps-standard",
+    "cameo": true,
+    "starringInstead": "olaf-2013-panini-104",
+    "extraImages": [
+      {
+        "file": "frozen-2013-panini-1.jpg",
+        "caption": "The front of sticker #1 shows part of Elsa."
+      }
+    ]
   },
   {
     "id": "kristoff-2014-topps-12",
@@ -8462,15 +8503,15 @@
     "id": "hans-2014-topps-41",
     "franchise": "Frozen",
     "character": "Hans",
-    "year": 2014,
-    "setInfo": "Topps Frozen (Activity Cards, Series 1) #41 (UK and Europe, 2014, 170 cards)",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #34 (Europe, 2013)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "hans-2014-topps-41.jpg",
+    "image": "frozen-2013-panini-34.jpg",
     "credit": {
-      "what": "Photo from",
-      "name": "COMC",
-      "url": "https://www.comc.com/"
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -8478,8 +8519,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "He walks with Anna, and they share the picture. Not every low number in this set was seen, so a smaller picture on a lower card is possible. His own foil card is #112. The photo carries a COMC watermark, so a clean one is wanted.",
-    "noteKind": "open"
+    "note": "The numbered back identifies this portrait as #34. The album was on sale by December 2013.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "hans-2014-topps-41-standard"
   },
   {
     "mediaRank": null,
@@ -9722,7 +9765,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "donald-duck-1936-elah-10.jpg",
-    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Donald Duck is also in Whitman’s Mickey Mouse Old Maid card game from the USA, which a museum dates 1935 and others 1937; if 1935 is right, it came first.",
+    "note": "The auction dates the balloon box to 1935, but its lower left corner reads ©1937, Whitman No. 3076. Can a dated example of the striped box establish an earlier issue with Donald?",
     "extraImages": [
       {
         "file": "donald-duck-shuffled.jpg",
@@ -12254,7 +12297,7 @@
     "franchise": "Garbage Pail Kids",
     "character": "Adam Bomb",
     "year": 1985,
-    "setInfo": "Topps Garbage Pail Kids Original Series 1 #8a",
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #8a (USA, June 1985, also printed as Blasted Billy)",
     "rawPriceUsd": "$70 – $130",
     "rawMedian": "$100",
     "rawSales": 30,
@@ -12264,6 +12307,10 @@
       {
         "file": "gpk-1985-adambomb-psa-back.jpg",
         "caption": "The back, in the same PSA holder."
+      },
+      {
+        "file": "gpk-topps-1985-8b.jpg",
+        "caption": "#8b carries the same painting under the name Blasted Billy. Scan from GEEPEEKAY."
       }
     ],
     "noCardReason": "",
@@ -12272,7 +12319,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "",
+    "sticker": true
   },
   {
     "id": "halloween-1992-myers",
@@ -14342,7 +14390,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "The Australian checklist labels Dynamic #38 as Harley, but the sequence covers Joker’s Wild. The script describes waitresses dressed like Harley, and the episode review records her absence. A scan of #38 could confirm which scene the sticker shows.",
+    "noteKind": "open"
   },
   {
     "id": "venom-1988-comicimages",
@@ -14398,14 +14447,14 @@
     "categories": [
       "rookies"
     ],
-    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Goofy is also in Whitman’s Mickey Mouse Old Maid card game from the USA, which a museum dates 1935 and others 1937; if 1935 is right, it came first.",
+    "note": "The story for Gum Inc. #31 identifies Mickey’s beach companions as Clarabelle Cow and Horace Horsecollar. The Elah album permit is dated December 1936.",
     "extraImages": [
       {
         "file": "goofy.jpg",
         "caption": "Goofy in the 1938 Castell Brothers card game ‘Shuffled Symphonies’, from Britain."
       }
     ],
-    "noteKind": "open"
+    "noteKind": "info"
   },
   {
     "id": "lex-luthor-1940-gum-inc",
@@ -48409,14 +48458,14 @@
     "categories": [
       "rookies"
     ],
-    "note": "Seen on real copies, including a PSA 5. Backs are plain blank card with no peel-off layer, so these are cards, not stickers. He also has #44, #119, #133 and #141 in the set. Every card from #1 to #36 is named for another Smurf. Still unresolved: the Belgian chocolate firm Kwatta’s 1964 Smurfs picture series, given away with chocolate bars (an oddball if he is on it).",
+    "note": "The Grand Comics Database traces a story featuring both Papa Smurf and Gargamel to Kwatta’s 1964 album Un Schtroumpf pas comme les autres. Which loose insert first shows Papa Smurf? A photo of both sides would identify the number and distinguish Kwatta from Sipal.",
     "extraImages": [
       {
         "file": "papa-smurf-1979-smurfarna-44.jpg",
         "caption": "#44 ‘Gammelsmurf’, which this entry showed before."
       }
     ],
-    "noteKind": "info"
+    "noteKind": "open"
   },
   {
     "id": "tenderheart-bear-2024-panini-smashlings-cb5",
@@ -49011,7 +49060,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The number comes from a collector’s list with some gaps, so a lower one is possible.",
+    "note": "The Grand Comics Database traces a story featuring both Papa Smurf and Gargamel to Kwatta’s 1964 album Un Schtroumpf pas comme les autres. Which loose insert first shows Gargamel? A photo of both sides would identify the number and distinguish Kwatta from Sipal.",
     "noteKind": "open"
   },
   {
@@ -52321,19 +52370,30 @@
     "id": "dracula-1961-nu-cards-24",
     "franchise": "Dracula",
     "character": "Dracula",
-    "year": 1961,
-    "setInfo": "Nu-Cards Horror Monster Series #24 ’Dracula’ (USA, 1961, Series 1 green borders, 146 cards in two series)",
+    "year": 1954,
+    "setInfo": "Saint Hermanos El Cine, Colección Aguila #134 ‘Drácula’ (Uruguay, 1954)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "dracula-1961-nu-cards-24.jpg",
+    "image": "dracula-1954-aguila-134.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "#21 ’Abbott and Costello Meet Frankenstein’ shows Glenn Strange’s Monster with Bud and Lou but no Dracula, so #24 is the lowest Dracula card in the set. The Italian ’Anonymous Film Stars’ strip cards (dated 1948 by PSA) include about ten cards from Abbott and Costello Meet Frankenstein showing the Monster, the Wolf Man, Lou and others, and it is not known whether one shows Lugosi’s Dracula. The 1947 Hollywood Starstamps #X7 ’Lugosi’ is a stamp-sized caricature of Lugosi’s face with no cape or fangs, so it does not clearly show Dracula.",
-    "noteKind": "open"
+    "note": "Does any card in the Italian film strips dated to 1948 show Lugosi in character as Dracula? A photograph of the actor alone would leave that question open.",
+    "noteKind": "open",
+    "credit": {
+      "name": "Movie Card Website",
+      "url": "https://www.moviecard.com/misc_c-k/el_cineP.html",
+      "what": "Scan from"
+    },
+    "extraImages": [
+      {
+        "file": "dracula-1954-aguila-134-back.jpg",
+        "caption": "The reverse gives the year, title and number."
+      }
+    ]
   },
   {
     "id": "king-kong-1948-anonymous-film-stars",
@@ -57675,7 +57735,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The earliest Batgirl item we found. She stands at the right of the title on the small Detective Comics cover. Other four-cover stickers in the set have the same title, and none are numbered. An auction list also names a one-cover ‘Batman Robin and Batgirl’ sticker, which we have not seen.",
+    "note": "Novaro’s 1969 album lists Batgirl at position 22. Collectors cut the pictures from sheets inside comics. The guide requires an item that fits a standard holder as issued.",
     "noteKind": "info",
     "sticker": true,
     "cardInstead": "batgirl-1977-monty-gum-comic-heroes-12",
@@ -82176,10 +82236,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "starring-only",
-      "ordinary-only"
+      "related-only"
     ],
-    "note": "Mickey rolls a hoop with Pluto beside him. His first drawn card.",
+    "note": "The first card in the American gum series pairs Mickey with Pluto.",
     "noteKind": "info"
   },
   {
@@ -91205,8 +91264,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "This is the first dated Betty Boop card we could find. She stands in the diamond on the back of the blue deck. The score card sold with the set is dated 1 November 1932. Playing cards are an oddball here, so a French chocolate card follows.",
-    "noteKind": "info",
+    "note": "Minding the Baby dates to 1931, but that alone cannot date the Bimbo Niñera chocolate cards. Does a dated Juncosa wrapper or advert place a card showing Betty before the bridge set’s 1 November 1932 score card?",
+    "noteKind": "open",
     "oddball": true,
     "ordinaryInstead": "betty-boop-1930s-chocolat-revillon-3"
   },
@@ -109864,5 +109923,2938 @@
     ],
     "note": "Megatron heads the Decepticon profiles at #97. He also appears in the earlier scene on #51.",
     "noteKind": "info"
+  },
+  {
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "id": "robin-1966-topps-2",
+    "franchise": "Batman",
+    "character": "Robin",
+    "year": 1966,
+    "setInfo": "Topps Batman 'Black Bat' #2 'Robin – Boy Wonder', 55 cards, art by Norman Saunders",
+    "rawPriceUsd": "$35 – $100",
+    "rawMedian": "$75",
+    "rawSales": 20,
+    "priceBasis": "raw",
+    "image": "robin-1966-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "robin-1966-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      },
+      {
+        "file": "robin-menko.jpg",
+        "caption": "An unlicensed Japanese menko of Robin, date unknown. Photograph: batmanmenko.com."
+      }
+    ],
+    "note": "The Black Bat series opens with Batman and Robin on consecutive cards. The sales and population figures here cover Topps #2.",
+    "psaPop": {
+      "cardNo": "2",
+      "total": 1007,
+      "byGrade": {
+        "1": 30,
+        "2": 90,
+        "3": 175,
+        "4": 223,
+        "5": 162,
+        "6": 174,
+        "7": 87,
+        "8": 49,
+        "9": 10,
+        "10": 3
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
+    }
+  },
+  {
+    "id": "dracula-1961-nu-cards-24-nu",
+    "franchise": "Dracula",
+    "character": "Dracula",
+    "year": 1961,
+    "setInfo": "Nu-Cards Horror Monster Series #24 ’Dracula’ (USA, 1961, Series 1 green borders, 146 cards in two series)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dracula-1961-nu-cards-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "note": "The green border identifies the first series of Nu-Cards Horror Monster cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "peanuts-1991-tuff-stuff-preview",
+    "franchise": "Peanuts",
+    "character": "Charlie Brown",
+    "year": 1991,
+    "setInfo": "Tuff Stuff Peanuts Preview Set, 33 cards (1991): Snoopy #2, Charlie Brown #4",
+    "rawPriceUsd": "$10 – $40",
+    "rawMedian": "$20",
+    "rawMedianFromRange": true,
+    "priceBasis": "set",
+    "image": "peanuts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "note": "The price covers the 33-card set. The example shown is Joe Cool #24. Charlie Brown is #4 and Snoopy is #2.",
+    "noteKind": "info"
+  },
+  {
+    "id": "snoopy-1971-milano-libri-5",
+    "franchise": "Peanuts",
+    "character": "Snoopy",
+    "year": 1971,
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus, Retrospettiva #5 (Italy, 1971)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "linus-1971-milano-libri-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Italian series opens with eight early character drawings. The Dolly Madison portraits were larger panels cut from snack boxes.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "noCardReason": "",
+    "id": "anna-2014-topps-standard",
+    "franchise": "Frozen",
+    "character": "Anna",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #1 'Anna'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "anna-2014-topps.jpg",
+    "note": "The Topps Activity Cards followed the Panini sticker album.",
+    "noteKind": "info"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "noCardReason": "",
+    "id": "anna-2013-panini-10",
+    "franchise": "Frozen",
+    "character": "Anna",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #10 (Europe, 2013)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frozen-2013-panini-10.jpg",
+    "note": "The individual portrait in the 2013 Panini album.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "anna-2014-topps-standard"
+  },
+  {
+    "id": "frozen-2014-topps-standard",
+    "franchise": "Frozen",
+    "character": "Elsa",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #5 'Elsa'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frozen.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The Topps Activity Cards followed the Panini sticker album.",
+    "noteKind": "info"
+  },
+  {
+    "id": "elsa-2013-panini-12",
+    "franchise": "Frozen",
+    "character": "Elsa",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #12 (Europe, 2013)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frozen-2013-panini-12.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The individual portrait in the 2013 Panini album.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "frozen-2014-topps-standard"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "noCardReason": "",
+    "id": "olaf-2014-topps-standard",
+    "franchise": "Frozen",
+    "character": "Olaf",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #14 'Olaf'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "olaf-2014-topps.jpg",
+    "note": "The Topps Activity Cards followed the Panini sticker album."
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "noCardReason": "",
+    "id": "olaf-2013-panini-104",
+    "franchise": "Frozen",
+    "character": "Olaf",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #104 (Europe, 2013)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frozen-2013-panini-104.jpg",
+    "note": "The individual portrait in the 2013 Panini album.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "olaf-2014-topps-standard"
+  },
+  {
+    "id": "hans-2014-topps-41-standard",
+    "franchise": "Frozen",
+    "character": "Hans",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #41 (UK and Europe, 2014, 170 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hans-2014-topps-41.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The Topps Activity Cards followed the Panini sticker album.",
+    "noteKind": "open"
+  },
+  {
+    "id": "mickey-mouse-1931-wills-24",
+    "franchise": "Disney",
+    "character": "Mickey Mouse",
+    "year": 1931,
+    "setInfo": "W.D. & H.O. Wills ‘Cinema Stars’ 3rd Series #24, ‘Walt Disney & “Mickey Mouse”’ (Britain), PSA 7",
+    "rawPriceUsd": "$225 – $1,399",
+    "rawMedian": "$285",
+    "rawSales": 3,
+    "priceBasis": "raw",
+    "image": "mickey-wills-1931.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "note": "Walt Disney holds a Mickey doll in this British cigarette card portrait.",
+    "extraImages": [
+      {
+        "file": "mickey-wills-1931-back.jpg",
+        "caption": "The back: “Walt Disney and ‘Mickey Mouse’”, number 24 of the third series of 50, issued by the Imperial Tobacco Co. In the same PSA holder, cert 63640845."
+      }
+    ],
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "mickey-mouse-1935-gum-inc-r89-1",
+    "oddball": true,
+    "ordinaryInstead": "mickey-mouse-1935-gum-inc-r89-1"
+  },
+  {
+    "id": "gpk-1985-1a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Nasty Nick",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-1a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #1a (USA, June 1985, also printed as Evil Eddie)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-1b.jpg",
+        "caption": "#1b carries the same painting under the name Evil Eddie. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-2a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Junkfood John",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-2a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #2a (USA, June 1985, also printed as Ray Decay)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-2b.jpg",
+        "caption": "#2b carries the same painting under the name Ray Decay. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-3a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Up Chuck",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-3a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #3a (USA, June 1985, also printed as Heavin' Steven)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-3b.jpg",
+        "caption": "#3b carries the same painting under the name Heavin' Steven. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-4a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Fryin' Brian",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-4a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #4a (USA, June 1985, also printed as Electric Bill)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-4b.jpg",
+        "caption": "#4b carries the same painting under the name Electric Bill. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-5a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Dead Ted",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-5a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #5a (USA, June 1985, also printed as Jay Decay)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-5b.jpg",
+        "caption": "#5b carries the same painting under the name Jay Decay. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-6a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Art Apart",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-6a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #6a (USA, June 1985, also printed as Busted Bob)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-6b.jpg",
+        "caption": "#6b carries the same painting under the name Busted Bob. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-7a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Stormy Heather",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-7a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #7a (USA, June 1985, also printed as April Showers)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-7b.jpg",
+        "caption": "#7b carries the same painting under the name April Showers. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-9a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Boozin' Bruce",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-9a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #9a (USA, June 1985, also printed as Drunk Ken)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-9b.jpg",
+        "caption": "#9b carries the same painting under the name Drunk Ken. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-10a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Tee-Vee Stevie",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-10a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #10a (USA, June 1985, also printed as Geeky Gary)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-10b.jpg",
+        "caption": "#10b carries the same painting under the name Geeky Gary. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-11a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Itchy Richie",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-11a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #11a (USA, June 1985, also printed as Bugged Bert)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-11b.jpg",
+        "caption": "#11b carries the same painting under the name Bugged Bert. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-12a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Furry Fran",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-12a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #12a (USA, June 1985, also printed as Hairy Mary)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-12b.jpg",
+        "caption": "#12b carries the same painting under the name Hairy Mary. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-13a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Ashcan Andy",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-13a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Spacey Stacy name on #13b appears again on #63a with a different painting.",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #13a (USA, June 1985, also printed as Spacey Stacy)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-13b.jpg",
+        "caption": "#13b carries the same painting under the name Spacey Stacy. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-14a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Potty Scotty",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-14a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #14a (USA, June 1985, also printed as Jason Basin)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-14b.jpg",
+        "caption": "#14b carries the same painting under the name Jason Basin. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-15a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Ailin' Al",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-15a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #15a (USA, June 1985, also printed as Mauled Paul)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-15b.jpg",
+        "caption": "#15b carries the same painting under the name Mauled Paul. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-16a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Weird Wendy",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-16a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #16a (USA, June 1985, also printed as Haggy Maggie)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-16b.jpg",
+        "caption": "#16b carries the same painting under the name Haggy Maggie. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-17a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Wacky Jackie",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-17a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #17a (USA, June 1985, also printed as Loony Lenny)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-17b.jpg",
+        "caption": "#17b carries the same painting under the name Loony Lenny. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-18a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Cranky Frankie",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-18a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #18a (USA, June 1985, also printed as Bad Brad)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-18b.jpg",
+        "caption": "#18b carries the same painting under the name Bad Brad. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-19a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Corroded Carl",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-19a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #19a (USA, June 1985, also printed as Crater Chris)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-19b.jpg",
+        "caption": "#19b carries the same painting under the name Crater Chris. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-20a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Swell Mel",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-20a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #20a (USA, June 1985, also printed as Dressy Jesse)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-20b.jpg",
+        "caption": "#20b carries the same painting under the name Dressy Jesse. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-21a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Virus Iris",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-21a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #21a (USA, June 1985, also printed as Sicky Vicky)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-21b.jpg",
+        "caption": "#21b carries the same painting under the name Sicky Vicky. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-22a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Junky Jeff",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-22a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #22a (USA, June 1985, also printed as Stinky Stan)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-22b.jpg",
+        "caption": "#22b carries the same painting under the name Stinky Stan. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-23a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Drippy Dan",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-23a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #23a (USA, June 1985, also printed as Leaky Lou)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-23b.jpg",
+        "caption": "#23b carries the same painting under the name Leaky Lou. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-24a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Nervous Rex",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-24a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #24a (USA, June 1985, also printed as Nerdy Norm)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-24b.jpg",
+        "caption": "#24b carries the same painting under the name Nerdy Norm. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-25a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Creepy Carol",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-25a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #25a (USA, June 1985, also printed as Scary Carrie)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-25b.jpg",
+        "caption": "#25b carries the same painting under the name Scary Carrie. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-26a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Slobby Robbie",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-26a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #26a (USA, June 1985, also printed as Fat Matt)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-26b.jpg",
+        "caption": "#26b carries the same painting under the name Fat Matt. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-27a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Brainy Janie",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-27a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #27a (USA, June 1985, also printed as Jenny Genius)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-27b.jpg",
+        "caption": "#27b carries the same painting under the name Jenny Genius. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-28a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Oozy Suzy",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-28a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #28a (USA, June 1985, also printed as Meltin' Melissa)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-28b.jpg",
+        "caption": "#28b carries the same painting under the name Meltin' Melissa. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-29a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Bony Joanie",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-29a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #29a (USA, June 1985, also printed as Thin Lynn)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-29b.jpg",
+        "caption": "#29b carries the same painting under the name Thin Lynn. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-30a",
+    "franchise": "Garbage Pail Kids",
+    "character": "New Wave Dave",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-30a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #30a (USA, June 1985, also printed as Graffiti Petey)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-30b.jpg",
+        "caption": "#30b carries the same painting under the name Graffiti Petey. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-31a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Run Down Rhoda",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-31a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #31a (USA, June 1985, also printed as Flat Pat)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-31b.jpg",
+        "caption": "#31b carries the same painting under the name Flat Pat. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-32a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Frigid Bridget",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-32a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #32a (USA, June 1985, also printed as Chilly Millie)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-32b.jpg",
+        "caption": "#32b carries the same painting under the name Chilly Millie. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-33a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Mad Mike",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-33a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #33a (USA, June 1985, also printed as Savage Stuart)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-33b.jpg",
+        "caption": "#33b carries the same painting under the name Savage Stuart. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-34a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Kim Kong",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-34a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #34a (USA, June 1985, also printed as Anna Banana)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-34b.jpg",
+        "caption": "#34b carries the same painting under the name Anna Banana. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-35a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Wrinkly Randy",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-35a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #35a (USA, June 1985, also printed as Rockin' Robert)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-35b.jpg",
+        "caption": "#35b carries the same painting under the name Rockin' Robert. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-36a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Wrappin' Ruth",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-36a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #36a (USA, June 1985, also printed as Tommy Tomb)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-36b.jpg",
+        "caption": "#36b carries the same painting under the name Tommy Tomb. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-37a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Guillotina",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-37a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #37a (USA, June 1985, also printed as Cindy Lopper)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-37b.jpg",
+        "caption": "#37b carries the same painting under the name Cindy Lopper. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-38a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Slimy Sam",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-38a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #38a (USA, June 1985, also printed as Lizard Liz)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-38b.jpg",
+        "caption": "#38b carries the same painting under the name Lizard Liz. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-39a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Buggy Betty",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-39a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #39a (USA, June 1985, also printed as Green Jean)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-39b.jpg",
+        "caption": "#39b carries the same painting under the name Green Jean. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-40a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Unstitched Mitch",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-40a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #40a (USA, June 1985, also printed as Damaged Don)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-40b.jpg",
+        "caption": "#40b carries the same painting under the name Damaged Don. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-41a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Mean Gene",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-41a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os1.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 1 #41a (USA, June 1985, also printed as Joltin' Joe)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-41b.jpg",
+        "caption": "#41b carries the same painting under the name Joltin' Joe. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-42a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Patty Putty",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-42a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #42a (USA, October 1985, also printed as Muggin' Megan)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-42b.jpg",
+        "caption": "#42b carries the same painting under the name Muggin' Megan. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-43a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Smelly Kelly",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-43a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #43a (USA, October 1985, also printed as Doug Plug)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-43b.jpg",
+        "caption": "#43b carries the same painting under the name Doug Plug. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-44a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Sy Clops",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-44a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #44a (USA, October 1985, also printed as One-Eyed Jack)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-44b.jpg",
+        "caption": "#44b carries the same painting under the name One-Eyed Jack. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-45a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Leaky Lindsay",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-45a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #45a (USA, October 1985, also printed as Messy Tessie)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-45b.jpg",
+        "caption": "#45b carries the same painting under the name Messy Tessie. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-46a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Rappin' Ron",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-46a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #46a (USA, October 1985, also printed as Ray Gun)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-46b.jpg",
+        "caption": "#46b carries the same painting under the name Ray Gun. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-47a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Disgustin' Justin",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-47a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #47a (USA, October 1985, also printed as Vile Kyle)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-47b.jpg",
+        "caption": "#47b carries the same painting under the name Vile Kyle. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-48a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Tongue Tied Tim",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-48a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #48a (USA, October 1985, also printed as Marty Mouthful)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-48b.jpg",
+        "caption": "#48b carries the same painting under the name Marty Mouthful. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-49a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Double Heather",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-49a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #49a (USA, October 1985, also printed as Schizo Fran and Fran Fran)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-49b.jpg",
+        "caption": "#49b carries the same painting under the name Schizo Fran. Scan from GEEPEEKAY."
+      },
+      {
+        "file": "gpk-topps-1985-49b2.jpg",
+        "caption": "Topps changed the name to Fran Fran for the third printing of #49b. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-50a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Mad Donna",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-50a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #50a (USA, October 1985, also printed as Nutty Nicole)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-50b.jpg",
+        "caption": "#50b carries the same painting under the name Nutty Nicole. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-51a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Russell Muscle",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-51a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #51a (USA, October 1985, also printed as Brett Sweat)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-51b.jpg",
+        "caption": "#51b carries the same painting under the name Brett Sweat. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-52a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Dirty Harry",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-52a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #52a (USA, October 1985, also printed as Rob Slob)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-52b.jpg",
+        "caption": "#52b carries the same painting under the name Rob Slob. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-53a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Jolted Joel",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-53a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #53a (USA, October 1985, also printed as Live Mike)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-53b.jpg",
+        "caption": "#53b carries the same painting under the name Live Mike. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-54a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Fryin' Ryan",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-54a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #54a (USA, October 1985, also printed as Charred Chad)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-54b.jpg",
+        "caption": "#54b carries the same painting under the name Charred Chad. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-55a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Hairy Gary",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-55a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #55a (USA, October 1985, also printed as Brutal Brad)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-55b.jpg",
+        "caption": "#55b carries the same painting under the name Brutal Brad. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-56a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Hairy Carrie",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-56a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #56a (USA, October 1985, also printed as Brutal Bridget)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-56b.jpg",
+        "caption": "#56b carries the same painting under the name Brutal Bridget. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-57a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Tommy Gun",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-57a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #57a (USA, October 1985, also printed as Dead Fred)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-57b.jpg",
+        "caption": "#57b carries the same painting under the name Dead Fred. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-58a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Cracked Jack",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-58a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #58a (USA, October 1985, also printed as Soft Boiled Sam)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-58b.jpg",
+        "caption": "#58b carries the same painting under the name Soft Boiled Sam. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-59a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Clogged Duane",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-59a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #59a (USA, October 1985, also printed as Bye Bye Bobby)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-59b.jpg",
+        "caption": "#59b carries the same painting under the name Bye Bye Bobby. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-60a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Prickly Rick",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-60a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #60a (USA, October 1985, also printed as Cactus Carol)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-60b.jpg",
+        "caption": "#60b carries the same painting under the name Cactus Carol. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-61a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Jolly Roger",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-61a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #61a (USA, October 1985, also printed as Pegleg Peter)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-61b.jpg",
+        "caption": "#61b carries the same painting under the name Pegleg Peter. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-62a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Greaser Greg",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-62a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #62a (USA, October 1985, also printed as Chris Hiss)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-62b.jpg",
+        "caption": "#62b carries the same painting under the name Chris Hiss. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-63a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Spacey Stacy",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-63a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #63a (USA, October 1985, also printed as Janet Planet)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-63b.jpg",
+        "caption": "#63b carries the same painting under the name Janet Planet. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-64a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Hot Scott",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-64a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #64a (USA, October 1985, also printed as Luke Warm)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-64b.jpg",
+        "caption": "#64b carries the same painting under the name Luke Warm. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-65a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Shrunken Ed",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-65a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #65a (USA, October 1985, also printed as Cheeky Charles)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-65b.jpg",
+        "caption": "#65b carries the same painting under the name Cheeky Charles. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-66a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Matt Ratt",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-66a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #66a (USA, October 1985, also printed as Rachel Rodent)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-66b.jpg",
+        "caption": "#66b carries the same painting under the name Rachel Rodent. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-67a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Phony Lisa",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-67a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #67a (USA, October 1985, also printed as Mona Loser)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-67b.jpg",
+        "caption": "#67b carries the same painting under the name Mona Loser. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-68a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Oliver Twisted",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-68a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #68a (USA, October 1985, also printed as Dizzy Dave)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-68b.jpg",
+        "caption": "#68b carries the same painting under the name Dizzy Dave. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-69a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Jenny Jelly",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-69a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #69a (USA, October 1985, also printed as Sara Slime)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-69b.jpg",
+        "caption": "#69b carries the same painting under the name Sara Slime. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-70a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Bad Breath Seth",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-70a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #70a (USA, October 1985, also printed as Foul Phil)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-70b.jpg",
+        "caption": "#70b carries the same painting under the name Foul Phil. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-71a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Odd Todd",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-71a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #71a (USA, October 1985, also printed as Bent Ben)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-71b.jpg",
+        "caption": "#71b carries the same painting under the name Bent Ben. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-72a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Mad Max",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-72a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #72a (USA, October 1985, also printed as Brainy Brian)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-72b.jpg",
+        "caption": "#72b carries the same painting under the name Brainy Brian. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-73a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Gorgeous George",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-73a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #73a (USA, October 1985, also printed as Dollar Bill)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-73b.jpg",
+        "caption": "#73b carries the same painting under the name Dollar Bill. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-74a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Mark Bark",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-74a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #74a (USA, October 1985, also printed as Kennel Kenny)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-74b.jpg",
+        "caption": "#74b carries the same painting under the name Kennel Kenny. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-75a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Off-the-Wall Paul",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-75a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #75a (USA, October 1985, also printed as Zach Plaque)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-75b.jpg",
+        "caption": "#75b carries the same painting under the name Zach Plaque. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-76a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Bonnie Bunny",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-76a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #76a (USA, October 1985, also printed as Pourin' Lauren)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-76b.jpg",
+        "caption": "#76b carries the same painting under the name Pourin' Lauren. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-77a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Ghastly Ashley",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-77a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #77a (USA, October 1985, also printed as Acne Amy)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-77b.jpg",
+        "caption": "#77b carries the same painting under the name Acne Amy. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-78a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Wrinkled Rita",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-78a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #78a (USA, October 1985, also printed as Ancient Annie)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-78b.jpg",
+        "caption": "#78b carries the same painting under the name Ancient Annie. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-79a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Sewer Sue",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-79a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #79a (USA, October 1985, also printed as Michelle Muck)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-79b.jpg",
+        "caption": "#79b carries the same painting under the name Michelle Muck. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-80a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Tattoo Lou",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-80a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #80a (USA, October 1985, also printed as Art Gallery)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-80b.jpg",
+        "caption": "#80b carries the same painting under the name Art Gallery. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-81a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Split Kit",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-81a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #81a (USA, October 1985, also printed as Mixed-Up Mitch)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-81b.jpg",
+        "caption": "#81b carries the same painting under the name Mixed-Up Mitch. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-82a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Slain Wayne",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-82a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #82a (USA, October 1985, also printed as Ventilated Vinnie)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-82b.jpg",
+        "caption": "#82b carries the same painting under the name Ventilated Vinnie. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1985-83a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Ugh Lee",
+    "year": 1985,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1985-83a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os2.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 2 #83a (USA, October 1985, also printed as Sumo Sid)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1985-83b.jpg",
+        "caption": "#83b carries the same painting under the name Sumo Sid. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1986-100a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Ali Gator",
+    "year": 1986,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1986-100a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os3.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 3 #100a (USA, January 1986, also printed as Marshy Marshall)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1986-100b.jpg",
+        "caption": "#100b carries the name Marshy Marshall. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1986-132a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Bony Tony",
+    "year": 1986,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1986-132a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os4.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 4 #132a (USA, May 1986, also printed as Unzipped Zack)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1986-132b.jpg",
+        "caption": "#132b carries the name Unzipped Zack. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1986-172a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Nat Nerd",
+    "year": 1986,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1986-172a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os5.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 5 #172a (USA, August 1986, also printed as Clark Can’t)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1986-172b.jpg",
+        "caption": "#172b carries the name Clark Can’t. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1986-175a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Windy Winston",
+    "year": 1986,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1986-175a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os5.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 5 #175a (USA, August 1986, also printed as Johnny One-Note)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1986-175b.jpg",
+        "caption": "#175b carries the name Johnny One-Note. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1987-251a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Barfin' Barbara",
+    "year": 1987,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1987-251a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os7.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 7 #251a (USA, February 1987, also printed as Valerie Vomit)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1987-251b.jpg",
+        "caption": "#251b carries the name Valerie Vomit. Scan from GEEPEEKAY."
+      }
+    ]
+  },
+  {
+    "id": "gpk-1987-355a",
+    "franchise": "Garbage Pail Kids",
+    "character": "Beasty Boyd",
+    "year": 1987,
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gpk-topps-1987-355a.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "GEEPEEKAY",
+      "url": "https://geepeekay.com/gallery_os9.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "",
+    "noteKind": "info",
+    "sticker": true,
+    "setInfo": "Topps Garbage Pail Kids Original Series 9 #355a (USA, June 1987, also printed as Semi Colin)",
+    "extraImages": [
+      {
+        "file": "gpk-topps-1987-355b.jpg",
+        "caption": "#355b carries the name Semi Colin. Scan from GEEPEEKAY."
+      }
+    ]
   }
 ]

@@ -28,8 +28,8 @@ import { SiteSearch } from './SiteSearch'
 const SLIDES = [
   {
     id: 'mickey-mouse-1935-gum-inc',
-    story: 'His first card is a photograph of Walt Disney, holding him up as a doll.',
-    set: 'W.D. & H.O. Wills, Cinema Stars, #24. Britain.',
+    story: 'Mickey battles a storm in the first of 15 Spanish chocolate cards based on The Haunted House.',
+    set: 'Evaristo Juncosa, Series B, #1. Spain, circa 1930.',
   },
   {
     id: 'superman-1940-leader-novelty-1',
