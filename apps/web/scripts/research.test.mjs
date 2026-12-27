@@ -65,3 +65,26 @@ test('explicit open questions keep their context and are searchable alongside ph
     }
   }
 })
+
+test('earlier rookies keep game milestones, solo portraits and sales on the right cards', async () => {
+  const { cardsInTab } = await load('cards')
+  const picks = (name, hide = {}) => cardsInTab('rookies', hide).filter(c => c.character === name)
+  assert.deepEqual(picks('Kuriboh').map(c => c.year), [1998])
+  assert.deepEqual(picks('Kuriboh', { stickers: true }).map(c => c.year), [2000])
+  assert.equal(picks('Megatron')[0].priceBasis, 'none')
+  assert.equal(find('transformers-1985-megatron-97').priceBasis, 'raw')
+  for (const [name, year, gameYear] of [['Cliffjumper', 1985, 2018], ['MetalGreymon', 1998, 1999]]) {
+    assert.deepEqual(picks(name).map(c => c.year), [year])
+    assert.ok(cardsInTab('tcg').some(c => c.character === name && c.year === gameYear))
+  }
+  for (const name of ['Snake Eyes', 'Scarlett', 'Cobra Commander']) {
+    assert.deepEqual(picks(name).map(c => c.year), [1982])
+    assert.equal(picks(name)[0].priceBasis, 'none')
+    assert.deepEqual(picks(name, { oddballs: true }).map(c => c.year), [1986])
+  }
+  for (const name of ['Garurumon', 'Greymon', 'Angemon', 'Agumon', 'Gabumon', 'MetalTyrannomon', 'Megadramon']) {
+    const [group] = picks(name)
+    assert.ok(group.cameo, name)
+    assert.deepEqual(picks(name, { cameos: true }).map(c => c.id), [group.starringInstead])
+  }
+})
