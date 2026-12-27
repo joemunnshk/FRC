@@ -25,6 +25,6 @@ export default mergeConfig(
   base,
   defineConfig({
     ssr: { target: 'node', noExternal: true },
-    build: { ssr: 'src/entry-server.tsx', outDir: 'dist-ssr', emptyOutDir: true },
+    build: { copyPublicDir: false, ssr: 'src/entry-server.tsx', outDir: 'dist-ssr', emptyOutDir: true },
   }),
 )

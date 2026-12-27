@@ -1,3 +1,4 @@
+import hashes from '../data/bundle-hashes.json'
 import { MissingEntry, requestCard } from './cardRequest'
 import { cardBundle } from './cardBundle'
 import type { Card, ExampleCert, GradedPrice, Source } from './cardBasics'
@@ -84,8 +85,9 @@ export function loadDetail(id: string): Promise<CardDetail> {
       detail = all[id]
     } else {
       // Built sites pack the files into bundles (see cardBundle.ts).
-      const name = import.meta.env.PROD ? cardBundle(id) : id
-      const found = await requestCard(`${import.meta.env.BASE_URL}card-data/${name}.json`, id, import.meta.env.PROD) as CardDetail & Partial<CardPageExtra>
+      const n = cardBundle(id)
+      const name = import.meta.env.PROD ? `${n}.json?v=${hashes[n]}` : `${id}.json`
+      const found = await requestCard(`${import.meta.env.BASE_URL}card-data/${name}`, id, import.meta.env.PROD) as CardDetail & Partial<CardPageExtra>
       const { card: listCard, context, ...rest } = found
       detail = rest as CardDetail
       if (listCard && context) pages.set(id, { card: listCard, context })

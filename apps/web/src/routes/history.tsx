@@ -35,16 +35,6 @@ const firsts = stops.length - firstAt
 const colour = (i: number) =>
   i < firstAt ? '#8c8a80' : RAMP[Math.min(RAMP.length - 1, Math.floor(((i - firstAt) / firsts) * RAMP.length))]
 
-/* Every card in the collection, by the decade it came out. */
-const decades = new Map<number, number>()
-for (const c of cards) {
-  if (typeof c.year !== 'number') continue
-  const d = Math.floor(c.year / 10) * 10
-  decades.set(d, (decades.get(d) ?? 0) + 1)
-}
-const decadeRows = [...decades].sort((a, b) => a[0] - b[0])
-const busiest = decadeRows.reduce((a, b) => (b[1] > a[1] ? b : a))
-
 /**
  * A thousand years of cards on one line (Joe, 22 Dec 2026): the oldest
  * cards that survive, none of them anyone's rookie card, then the first card
@@ -52,6 +42,16 @@ const busiest = decadeRows.reduce((a, b) => (b[1] > a[1] ? b : a))
  * written by scripts/timeline.py.
  */
 function HistoryPage() {
+  const [decadeRows] = useState(() => {
+    const decades = new Map<number, number>()
+    for (const c of cards) {
+      if (typeof c.year !== 'number') continue
+      const d = Math.floor(c.year / 10) * 10
+      decades.set(d, (decades.get(d) ?? 0) + 1)
+    }
+    return [...decades].sort((a, b) => a[0] - b[0])
+  })
+  const busiest = decadeRows.reduce((a, b) => (b[1] > a[1] ? b : a))
   usePageTitle(HISTORY_TITLE)
   const lineRef = useRef<HTMLElement>(null)
   const [year, setYear] = useState(stops[0].year)

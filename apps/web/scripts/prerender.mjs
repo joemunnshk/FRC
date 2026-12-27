@@ -10,7 +10,7 @@
 // Each file carries the app exactly as the built index.html does, plus a head
 // written for that card and a <noscript> copy of its facts so there is
 // something to read without JavaScript. The app takes over on load.
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs'
+import { copyFileSync, readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { publishImages } from './publish-images.mjs'
@@ -22,6 +22,7 @@ const here = dirname(fileURLToPath(import.meta.url))
 const root = join(here, '..')
 const dist = join(root, 'dist')
 const SITE = 'https://fictionalrookiecards.com'
+const hashes = JSON.parse(readFileSync(join(root, 'src/data/bundle-hashes.json'), 'utf8'))
 const imagePaths = JSON.parse(readFileSync(join(root, 'src/data/image-paths.json'), 'utf8'))
 
 // The collection is stored in two files so the gallery does not have to
@@ -58,7 +59,7 @@ globalThis.window ??= {
    is rendered through this and written into the shell, so a deployed page is
    the real page rather than an empty div waiting for 132KB of JavaScript.
    The browser hydrates what is already there. */
-const { render, cardPagePayload, cardBundle, franchisePages } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
+const { render, cardBundle, franchisePages } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
 
 /**
  * The rendered app, in the shell, with the page's own head.
@@ -196,7 +197,10 @@ function head(c) {
   const imgAlt = hasPhoto
     ? `${c.character}'s card: ${setName(c)}, ${c.year}`
     : 'Fictional Rookie Cards'
-  const img = share ?? (hasPhoto ? `${imagePaths.origin || SITE}/${imagePaths.aliases['cards/' + c.image] ?? 'cards/' + encodeURIComponent(c.image)}` : `${SITE}/og.jpg?v=2`)
+  const path = 'cards/' + c.image
+  const photo = imagePaths.local[path] ? SITE + '/' + imagePaths.local[path]
+    : (imagePaths.origin || SITE) + '/' + (imagePaths.aliases[path] ?? path)
+  const img = share ?? (hasPhoto ? photo : `${SITE}/og.jpg?v=2`)
   const dims = hasPhoto && !share
     ? [`<meta property="og:image:width" content="800" />`,
        `<meta property="og:image:height" content="1120" />`]
@@ -210,7 +214,7 @@ function head(c) {
        src/lib/cardDetails.ts). Asked for here, it downloads alongside the
        scripts instead of after them. crossorigin matches fetch()'s mode, or
        the browser fetches it twice. */
-    `<link rel="preload" href="${BASE}/card-data/${cardBundle(c.id)}.json" as="fetch" crossorigin="anonymous" />`,
+    `<link rel="preload" href="${BASE}/card-data/${cardBundle(c.id)}.json?v=${hashes[cardBundle(c.id)]}" as="fetch" crossorigin="anonymous" />`,
     `<meta property="og:type" content="article" />`,
     `<meta property="og:site_name" content="Fictional Rookie Cards" />`,
     `<meta property="og:title" content="${esc(title)}" />`,
@@ -584,27 +588,14 @@ writeFileSync(
 )
 
 
-/* Each card's data file gets the card itself and the cards it links to, so a
-   card page fetches this one file and never the whole collection. */
+// Replace any files copied from a running dev server with verified production bundles.
 {
   const dataDir = join(dist, 'card-data')
-  const bundles = new Map()
-  let n = 0
-  for (const c of cards) {
-    const file = join(dataDir, `${c.id}.json`)
-    if (!existsSync(file)) continue
-    const payload = cardPagePayload(c.id)
-    if (!payload) continue
-    const detail = JSON.parse(readFileSync(file, 'utf8'))
-    const b = cardBundle(c.id)
-    if (!bundles.has(b)) bundles.set(b, {})
-    bundles.get(b)[c.id] = { ...detail, card: payload.card, context: payload.context }
-    n++
-  }
   rmSync(dataDir, { recursive: true, force: true })
   mkdirSync(dataDir, { recursive: true })
-  for (const [b, all] of bundles) writeFileSync(join(dataDir, `${b}.json`), JSON.stringify(all))
-  console.log(`card-data: ${n} files now carry their card and context`)
+  hashes.forEach((hash, i) => {
+    if (hash) copyFileSync(join(root, 'node_modules/.tmp/card-data', i + '.json'), join(dataDir, i + '.json'))
+  })
 }
 
 /* A page per franchise, and the index of them. */
@@ -760,6 +751,13 @@ console.log(
 {
   const dataSrc = join(dist, '../src/data')
   let cut = await publishImages(dist, imagePaths)
+  const usedShares = new Set(cards.map(c => c.id + '.jpg'))
+  for (const file of readdirSync(join(dist, 'share'))) {
+    if (file.endsWith('.jpg') && !usedShares.has(file)) {
+      rmSync(join(dist, 'share', file))
+      cut++
+    }
+  }
   function packArtwork(folder, ids, manifest, width) {
     const dir = join(dist, 'cards', folder)
     const sources = faceSheets(dir, ids, (name, svg) => writeFileSync(join(dir, name), svg), { width })

@@ -59,20 +59,36 @@ export interface ListPlace {
 
 const TABS: Tab[] = ['rookies', 'universe', 'tcg', 'pokemon']
 
+// Each card page uses the same sorted runs. Build each once per collection.
+const byId = new Map(cards.map(card => [card.id, card]))
+const runs = new Map<string, { list: Card[]; index: Map<string, number> }>()
+function runFor(key: string, build: () => Card[]) {
+  let run = runs.get(key)
+  if (!run) {
+    const list = build()
+    const index = new Map<string, number>()
+    list.forEach((c, i) => { if (!index.has(c.id)) index.set(c.id, i) })
+    run = { list, index }
+    runs.set(key, run)
+  }
+  return run
+}
+
 function listPlaces(card: Card): Partial<Record<Tab, ListPlace>> {
   const out: Partial<Record<Tab, ListPlace>> = {}
   for (const tab of TABS) {
-    const all = cardsInTab(tab)
-    // The default view leaves out cards without pictures, unless this is one.
-    let run = card.image ? withPictures(all) : all
-    if (tab !== 'pokemon') run = [...run].sort((a, b) => compareChronologically(a, b))
-    const i = run.findIndex((c) => c.id === card.id)
-    if (i < 0) continue
+    const { list, index } = runFor(`list:${tab}:${!!card.image}`, () => {
+      const all = cardsInTab(tab)
+      const rows = card.image ? withPictures(all) : all
+      return tab === 'pokemon' ? rows : [...rows].sort((a, b) => compareChronologically(a, b))
+    })
+    const i = index.get(card.id)
+    if (i === undefined) continue
     out[tab] = {
-      prev: i > 0 ? ref(run[i - 1]) : undefined,
-      next: i < run.length - 1 ? ref(run[i + 1]) : undefined,
+      prev: i > 0 ? ref(list[i - 1]) : undefined,
+      next: i < list.length - 1 ? ref(list[i + 1]) : undefined,
       position: i + 1,
-      total: run.length,
+      total: list.length,
     }
   }
   return out
@@ -84,8 +100,9 @@ const RELATED = 6
 
 export function cardContext(card: Card): CardContext {
   const tab = card.categories.includes('rookies') ? 'rookies' : card.categories[0]
-  const run = cards.filter((c) => c.categories.includes(tab)).sort((a, b) => compareChronologically(a, b))
-  const i = run.findIndex((c) => c.id === card.id)
+  const { list: run, index } = runFor('category:' + tab, () =>
+    cards.filter(c => c.categories.includes(tab)).sort((a, b) => compareChronologically(a, b)))
+  const i = index.get(card.id) ?? -1
 
   const pairs = cardPairs(card).map((p) => ({ label: p.label, card: { id: p.card.id, setInfo: p.card.setInfo } }))
   const paired = new Set(pairs.map((p) => p.card.id))
@@ -104,10 +121,10 @@ export function cardContext(card: Card): CardContext {
   // iconic first (Joe, 20 Dec). A card with no photograph is the last resort.
   const universe = getUniverse(card.franchise)
   const skip = new Set([card.id, ...paired, ...sameCard.map((c) => c.id)])
-  const related = cards
-    .filter((c) => c.categories.includes('rookies') && !skip.has(c.id) && getUniverse(c.franchise) === universe)
+  const related = runFor('related:' + universe, () => cards
+    .filter((c) => c.categories.includes('rookies') && getUniverse(c.franchise) === universe)
     .sort((a, b) => Number(!a.image) - Number(!b.image) || iconicScore(b) - iconicScore(a) || compareChronologically(a, b))
-    .slice(0, RELATED)
+  ).list.filter(c => !skip.has(c.id)).slice(0, RELATED)
 
   const page = franchisePages.find((f) => f.name === universe)
   const dex = card.image ? undefined : pokemonList.find((p) => p.id === card.id && p.dex)?.dex
@@ -128,6 +145,6 @@ export function cardContext(card: Card): CardContext {
 
 /** One card's list fields and context, as its card-data file carries them. */
 export function cardPagePayload(id: string): { card: Card; context: CardContext } | null {
-  const card = cards.find((c) => c.id === id)
+  const card = byId.get(id)
   return card ? { card, context: cardContext(card) } : null
 }

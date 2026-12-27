@@ -12,18 +12,20 @@
  * the query string alone and stay instant.
  */
 const warmed = new Map<string, Promise<void>>()
-const PICTURES = 30
+const PICTURES = 6
 const CAP_MS = 350
 
-function picturesIn(html: string): string[] {
+export function picturesIn(html: string): string[] {
   const main = html.indexOf('<main')
-  const body = main >= 0 ? html.slice(main) : html
+  const grid = html.indexOf('class="card-grid')
+  const body = html.slice(grid >= 0 ? grid : Math.max(main, 0))
   // Pictures the page asks for ahead (the featured card), then the ones in it.
-  const ahead = [...html.matchAll(/<link rel="preload" as="image" href="([^"]+)"/g)].map((m) => m[1])
+  const ahead = grid >= 0 ? [] : [...html.matchAll(/<link rel="preload" as="image" href="([^"]+)"/g)].map((m) => m[1])
   return [...ahead, ...[...body.matchAll(/<img[^>]*?\ssrc="([^"]+)"/g)].map((m) => m[1])]
     .map((src) => src.replace(/&amp;/g, '&'))
     .filter((src, i, all) => all.indexOf(src) === i)
-    .filter((src) => src.startsWith('/') && !src.endsWith('.svg'))
+    .filter(src => grid < 0 || src.includes('/cards/thumbs/') || src.includes('/cards/pokemon/'))
+    .filter(src => /^\/(?!\/)|^https:\/\/(images\.fictionalrookiecards\.com|frc-card-images\.pages\.dev)\/cards\//.test(src) && !src.endsWith('.svg'))
     .slice(0, PICTURES)
 }
 
@@ -36,6 +38,8 @@ function load(src: string): Promise<void> {
 }
 
 export function warmPage(path: string): Promise<void> {
+  const connection = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection
+  if (connection?.saveData || connection?.effectiveType?.includes('2g')) return Promise.resolve()
   const key = path.endsWith('/') ? path : `${path}/`
   let job = warmed.get(key)
   if (job) return job
@@ -43,7 +47,7 @@ export function warmPage(path: string): Promise<void> {
     .then((r) => (r.ok ? r.text() : ''))
     .then((html) => Promise.all(picturesIn(html).map(load)))
     .then(() => undefined)
-    .catch(() => undefined)
+    .catch(() => { warmed.delete(key) })
   warmed.set(key, job)
   return job
 }

@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "generate-routes": "tsr generate",
-    "predev": "node scripts/prepare-images.mjs --dev && node scripts/split-details.mjs && npm run generate-routes",
+    "predev": "node scripts/prepare-images.mjs --dev && node scripts/split-details.mjs --dev && npm run generate-routes",
     "prebuild": "node scripts/prepare-images.mjs && node scripts/split-details.mjs && npm run generate-routes",
     "build:images": "node scripts/image-catalog.mjs",
     "build": "tsc -b && vite build && vite build --config vite.ssg.config.ts",

@@ -13,6 +13,11 @@ const read = path => readFileSync(join(root, path), 'utf8')
 const { module: { cardBundle } } = await runnerImport(join(root, 'src/lib/cardBundle.ts'))
 const names = readdirSync(join(root, 'dist/card-data')).filter(name => name.endsWith('.json'))
 assert.equal(names.length, 256)
+const hashes = JSON.parse(read('src/data/bundle-hashes.json'))
+for (const name of names) {
+  const digest = createHash('sha256').update(read('dist/card-data/' + name)).digest('hex').slice(0, 16)
+  assert.equal(hashes[parseInt(name, 10)], digest, name)
+}
 const bundles = new Map(names.map(name => [name, JSON.parse(read('dist/card-data/' + name))]))
 for (const { id } of cards) {
   const name = cardBundle(id) + '.json'
@@ -20,7 +25,7 @@ for (const { id } of cards) {
   assert.equal(entry?.card?.id, id, name + ' missing ' + id)
   assert.equal(typeof entry.description, 'string', id)
   assert.ok(entry.context, id)
-  assert.ok(read('dist/cards/' + id + '/index.html').includes('/card-data/' + name), id)
+  assert.ok(read('dist/cards/' + id + '/index.html').includes('/card-data/' + name + '?v=' + hashes[cardBundle(id)]), id)
 }
 
 console.log(`Verified ${cards.length} card pages in ${names.length} bundles.`)

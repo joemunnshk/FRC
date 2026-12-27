@@ -1,15 +1,7 @@
-// Splits card-details.json into one small file per card.
-//
-// The card page used to import the whole of card-details.json: every
-// description, fun fact and source list in the collection, about 150KB
-// compressed, to draw one card. On a phone that was most of the page's
-// download. Each page now fetches public/card-data/<id>.json, a few KB.
-//
-// The method page only needs three counts from the details, so they are
-// written to src/data/detail-stats.json rather than shipping the file to it.
-//
-// Both outputs are generated, not edited: card-details.json stays the one
-// place the prose lives. Runs before every dev and build (see package.json).
+// Development uses individual files. Production writes versioned bundles
+// before Vite runs so HTML preloads and the client request the same URL.
+import { createHash } from 'node:crypto'
+import { runnerImport } from 'vite'
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs'
 import { faceSheets } from './face-sheets.mjs'
 import { join, dirname } from 'node:path'
@@ -20,12 +12,8 @@ const details = JSON.parse(readFileSync(join(root, 'src/data/card-details.json')
 const hooks = JSON.parse(readFileSync(join(root, 'src/data/hooks.json'), 'utf8'))
 const out = join(root, 'public/card-data')
 
-rmSync(out, { recursive: true, force: true })
-mkdirSync(out, { recursive: true })
-for (const [id, d] of Object.entries(details)) {
-  if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Unsafe card id for a file name: ${id}`)
-  writeFileSync(join(out, `${id}.json`), JSON.stringify(hooks[id] ? { ...d, hook: hooks[id] } : d))
-}
+const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8'))
+const dev = process.argv.includes('--dev')
 
 const all = Object.values(details)
 const stats = {
@@ -34,13 +22,12 @@ const stats = {
   certNumbers: all.filter((d) => d.exampleCert?.cert).length,
 }
 writeFileSync(join(root, 'src/data/detail-stats.json'), JSON.stringify(stats, null, 2) + '\n')
-console.log(`card-data: ${all.length} files; stats ${JSON.stringify(stats)}`)
+console.log(`card-data: ${all.length} records; stats ${JSON.stringify(stats)}`)
 
 // The header and footer show the collection's size and the past week's
 // additions. Written here, small, so those two numbers do not make every
 // page import the whole of cards.json.
 {
-  const cards = JSON.parse(readFileSync(join(root, 'src/data/cards.json'), 'utf8'))
   const added = JSON.parse(readFileSync(join(root, 'src/data/added.json'), 'utf8'))
   const shown = cards
     // The same cards the New page lists: characters with a photograph.
@@ -63,3 +50,33 @@ const numbers = JSON.parse(readFileSync(join(root, 'src/data/pokedex.json'), 'ut
 const artwork = faceSheets(join(root, 'public/cards/pokemon'), numbers, undefined, { width: 240 })
 const byNumber = Object.fromEntries(numbers.map((no, i) => [no, artwork[i]]))
 writeFileSync(join(root, 'src/data/pokemon-shares.json'), JSON.stringify(byNumber) + '\n')
+
+const hashes = []
+if (dev) {
+  rmSync(out, { recursive: true, force: true })
+  mkdirSync(out, { recursive: true })
+} else {
+  // Keep production output separate from the live development server.
+  mkdirSync(join(root, 'node_modules/.tmp/card-data'), { recursive: true })
+}
+const buckets = new Map()
+const load = async name => (await runnerImport(join(root, 'src/lib', name + '.ts'))).module
+const { cardPagePayload } = dev ? {} : await load('cardContext')
+const { cardBundle } = await load('cardBundle')
+for (const { id } of cards) {
+  if (!/^[a-z0-9-]+$/.test(id) || !details[id]) throw new Error('Invalid or missing card: ' + id)
+  const entry = hooks[id] ? { ...details[id], hook: hooks[id] } : details[id]
+  if (dev) {
+    writeFileSync(join(out, id + '.json'), JSON.stringify(entry))
+    continue
+  }
+  const n = cardBundle(id)
+  if (!buckets.has(n)) buckets.set(n, {})
+  buckets.get(n)[id] = { ...entry, ...cardPagePayload(id) }
+}
+for (const [n, entries] of buckets) {
+  const json = JSON.stringify(entries)
+  hashes[n] = createHash('sha256').update(json).digest('hex').slice(0, 16)
+  writeFileSync(join(root, 'node_modules/.tmp/card-data', n + '.json'), json)
+}
+writeFileSync(join(root, 'src/data/bundle-hashes.json'), JSON.stringify(hashes) + '\n')

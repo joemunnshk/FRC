@@ -26,3 +26,40 @@ test('ambiguous rules and oversized redirect lists stop the build', () => {
   const many = Object.fromEntries(Array.from({ length: 2001 }, (_, i) => ['cards/' + i + '.jpg', 'cards/a.jpg']))
   assert.throws(() => imageRules(existing, { aliases: many }))
 })
+
+test('a late image build keeps just new and replaced pictures and their aliases local', async () => {
+  const { imagePlan } = await import('./image-plan.mjs')
+  const unique = new Map([['cards/a.jpg','new'], ['cards/c.jpg','same'], ['cards/d.jpg','added']])
+  const plan = imagePlan(unique, {'cards/b.jpg':'cards/a.jpg'}, [['cards/a.jpg','old'], ['cards/c.jpg','same']])
+  assert.deepEqual({...plan}, {
+    'cards/a.jpg':'recent/cards/a.jpg', 'cards/b.jpg':'recent/cards/a.jpg', 'cards/d.jpg':'recent/cards/d.jpg',
+  })
+  const rules = imageRules(existing, { aliases, origin: imageOrigin, local: plan })
+  assert.ok(rules.includes('/cards/b.jpg /recent/cards/a.jpg 200'))
+  assert.ok(rules.indexOf('/cards/b.jpg') < rules.indexOf('/cards/:file.jpg'))
+  assert.equal(imagePlan(unique, {}, [], 2), null)
+  assert.equal(Object.keys(imagePlan(unique, {}, [...unique])).length, 0)
+})
+
+test('delayed image deployment preserves bytes and legacy paths in the published directory', async t => {
+  const { mkdtempSync, writeFileSync, rmSync, mkdirSync, existsSync } = await import('node:fs')
+  const { tmpdir } = await import('node:os')
+  const { join } = await import('node:path')
+  const { publishImages } = await import('./publish-images.mjs')
+  const { imagePlan } = await import('./image-plan.mjs')
+  const dir = mkdtempSync(join(tmpdir(), 'frc-publish-'))
+  t.after(() => rmSync(dir, { recursive: true, force: true }))
+  mkdirSync(join(dir, 'cards/thumbs'), { recursive: true })
+  writeFileSync(join(dir, '_redirects'), existing)
+  for (const name of ['a', 'b', 'c']) writeFileSync(join(dir, 'cards', name + '.jpg'), name === 'c' ? 'same' : 'new')
+  const keep = new Map([['cards/a.jpg','new'], ['cards/c.jpg','same']])
+  const aliases = { 'cards/b.jpg': 'cards/a.jpg' }
+  const files = [['cards/c.jpg','same']]
+  const local = imagePlan(keep, aliases, files)
+  t.mock.method(globalThis, 'fetch', async url => url.endsWith('.txt')
+    ? new Response('previous') : Response.json({version:'previous', files}))
+  await publishImages(dir, { origin: imageOrigin, version:'next', local, aliases }, keep)
+  assert.equal(readFileSync(join(dir, 'recent/cards/a.jpg'), 'utf8'), 'new')
+  assert.ok(!existsSync(join(dir, 'cards/c.jpg')))
+  assert.match(readFileSync(join(dir, '_redirects'), 'utf8'), /\/cards\/b.jpg \/recent\/cards\/a.jpg 200/)
+})
