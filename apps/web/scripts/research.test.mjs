@@ -88,3 +88,23 @@ test('earlier rookies keep game milestones, solo portraits and sales on the righ
     assert.deepEqual(picks(name, { cameos: true }).map(c => c.id), [group.starringInstead])
   }
 })
+
+test('album cards keep one rookie per character and preserve later sales and filter choices', async () => {
+  const { cardsInTab } = await load('cards')
+  const franchise = { Robin: 'Batman', Dracula: 'Dracula', 'Mickey Mouse': 'Disney', 'Charlie Brown': 'Peanuts', Snoopy: 'Peanuts' }
+  const picks = (name, hide = {}) => cardsInTab('rookies', hide).filter(c =>
+    c.character === name && c.franchise === (franchise[name] ?? 'Frozen'))
+  for (const [name, year] of [['Charlie Brown', 1971], ['Snoopy', 1971], ['Robin', 1949], ['Dracula', 1954], ['Mickey Mouse', 1930]]) {
+    assert.deepEqual(picks(name).map(c => c.year), [year])
+    assert.equal(picks(name)[0].priceBasis, 'none')
+  }
+  assert.equal(picks('Mickey Mouse')[0].estimatedYear, true)
+  assert.equal(find('robin-1966-topps-2').priceBasis, 'raw')
+  assert.equal(find('peanuts-1991-tuff-stuff-preview').priceBasis, 'set')
+  for (const name of ['Anna', 'Elsa', 'Olaf', 'Hans']) {
+    const [first] = picks(name)
+    assert.equal(first.year, 2013)
+    assert.deepEqual(picks(name, { stickers: true }).map(c => c.year), [2014])
+    if (first.cameo) assert.deepEqual(picks(name, { cameos: true }).map(c => c.id), [first.starringInstead])
+  }
+})

@@ -558,13 +558,11 @@
     "id": "mickey-mouse-1935-gum-inc",
     "franchise": "Disney",
     "character": "Mickey Mouse",
-    "year": 1931,
-    "setInfo": "W.D. & H.O. Wills ‘Cinema Stars’ 3rd Series #24, ‘Walt Disney & “Mickey Mouse”’ (Britain), PSA 7",
-    "rawPriceUsd": "$225 – $1,399",
-    "rawMedian": "$285",
-    "rawSales": 3,
-    "priceBasis": "raw",
-    "image": "mickey-wills-1931.jpg",
+    "year": 1930,
+    "setInfo": "Evaristo Juncosa, Mickey en la Casa de los Duendes, Serie B #1 (Spain, circa 1930)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mickey-juncosa-b-1.jpg",
     "noCardReason": "",
     "mediaRank": 2,
     "revenueBillions": 61.2,
@@ -572,18 +570,14 @@
       "media",
       "rookies"
     ],
-    "note": "He is a doll in a photograph, so this card counts as an oddball as well as a cameo. A doll made as the character counts here as a picture of him. Whether Wills's held a Disney licence is not known. The card is here because it is the earliest one that shows him, the grading companies label it as a Mickey Mouse card, and collectors call it his rookie. His first drawn card is the 1935 Gum, Inc. (R89) #1.",
-    "extraImages": [
-      {
-        "file": "mickey-wills-1931-back.jpg",
-        "caption": "The back: “Walt Disney and ‘Mickey Mouse’”, number 24 of the third series of 50, issued by the Imperial Tobacco Co. In the same PSA holder, cert 63640845."
-      }
-    ],
-    "noteKind": "info",
-    "cameo": true,
-    "starringInstead": "mickey-mouse-1935-gum-inc-r89-1",
-    "oddball": true,
-    "ordinaryInstead": "mickey-mouse-1935-gum-inc-r89-1"
+    "note": "CGC dates this series to around 1930. PSA lists 1929, the year the cartoon opened. A dated advertisement or Disney licensing record would help establish when Juncosa issued the cards and under what agreement.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "name": "Movie Card Website",
+      "url": "https://www.moviecard.com/misc_c-k/junc-cartoonP.html",
+      "what": "Scan from"
+    }
   },
   {
     "id": "winnie-the-pooh-1965-card-library",
@@ -2135,14 +2129,12 @@
   {
     "id": "peanuts-1991-prosport",
     "franchise": "Peanuts",
-    "character": "Charlie Brown & Snoopy",
-    "year": 1991,
-    "setInfo": "Tuff Stuff Peanuts Preview Set, 33 cards (1991): Snoopy #2, Charlie Brown #4",
-    "rawPriceUsd": "$10 – $40",
-    "rawMedian": "$20",
-    "rawMedianFromRange": true,
-    "priceBasis": "set",
-    "image": "peanuts.jpg",
+    "character": "Charlie Brown",
+    "year": 1971,
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus, Retrospettiva #1 (Italy, 1971)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "linus-1971-milano-libri-1.jpg",
     "noCardReason": "",
     "mediaRank": 27,
     "revenueBillions": 14.4,
@@ -2150,28 +2142,36 @@
       "media",
       "rookies"
     ],
-    "note": "Pictured is card #24, Joe Cool 'Cool at School', from the same set; Snoopy's own card is #2 and Charlie Brown's is #4.",
-    "noteKind": "info"
+    "note": "The Italian series opens with eight early character drawings. The Dolly Madison portraits were larger panels cut from snack boxes.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
   },
   {
     "id": "lucy-van-pelt-1971-milano-libri-linus-8",
     "franchise": "Peanuts",
     "character": "Lucy van Pelt",
     "year": 1971,
-    "setInfo": "Milano Libri Edizioni Le Figurine di Linus sticker #8 (Italy, 1971)",
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus Retrospettiva #8 (Italy, 1971)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "linus-1971-milano-libri-8.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest dated product found that shows Lucy. The number comes from collectors’ lists.",
+    "note": "One of eight early drawings in the Retrospettiva section of the 1971 Italian album.",
     "noteKind": "info",
-    "sticker": true,
-    "cardInstead": "lucy-van-pelt-1991-tuff-stuff-peanuts-3"
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
   },
   {
     "id": "lucy-van-pelt-1991-tuff-stuff-peanuts-3",
@@ -2191,9 +2191,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "related-only"
     ],
-    "note": "The first card found that is not a sticker, sold as part of a preview set.",
+    "note": "An individual portrait in the 33-card Tuff Stuff preview set.",
     "noteKind": "info"
   },
   {
@@ -2201,20 +2201,23 @@
     "franchise": "Peanuts",
     "character": "Linus van Pelt",
     "year": 1971,
-    "setInfo": "Milano Libri Edizioni Le Figurine di Linus sticker #4 (Italy, 1971)",
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus Retrospettiva #4 (Italy, 1971)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "linus-1971-milano-libri-4.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest dated product found that shows Linus. The number comes from collectors’ lists.",
+    "note": "One of eight early drawings in the Retrospettiva section of the 1971 Italian album.",
     "noteKind": "info",
-    "sticker": true,
-    "cardInstead": "linus-van-pelt-1991-tuff-stuff-peanuts-5"
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
   },
   {
     "id": "linus-van-pelt-1991-tuff-stuff-peanuts-5",
@@ -2234,9 +2237,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "related-only"
     ],
-    "note": "The first card found that is not a sticker, sold as part of a preview set.",
+    "note": "An individual portrait in the 33-card Tuff Stuff preview set.",
     "noteKind": "info"
   },
   {
@@ -2244,22 +2247,25 @@
     "franchise": "Peanuts",
     "character": "Woodstock",
     "year": 1971,
-    "setInfo": "Milano Libri Edizioni Le Figurine di Linus sticker #110 (Italy, 1971)",
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus #110 (Italy, 1971)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "linus-1971-milano-libri-110.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest dated product found that shows Woodstock. Lucy is in the picture too, so this is marked as a cameo. A lower number is possible. The number comes from collectors’ lists.",
+    "note": "Woodstock appears beside Lucy on #110. Is he visible on a lower number in the same album?",
     "noteKind": "open",
-    "sticker": true,
-    "cardInstead": "woodstock-1991-tuff-stuff-peanuts-9",
     "cameo": true,
-    "starringInstead": "woodstock-1991-tuff-stuff-peanuts-9"
+    "starringInstead": "woodstock-1991-tuff-stuff-peanuts-9",
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus?start=96",
+      "what": "Scan from"
+    }
   },
   {
     "id": "woodstock-1991-tuff-stuff-peanuts-9",
@@ -2279,10 +2285,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only",
       "starring-only"
     ],
-    "note": "The first card found that is not a sticker, sold as part of a preview set.",
+    "note": "An individual portrait in the 33-card Tuff Stuff preview set.",
     "noteKind": "info"
   },
   {
@@ -2290,20 +2295,23 @@
     "franchise": "Peanuts",
     "character": "Schroeder",
     "year": 1971,
-    "setInfo": "Milano Libri Edizioni Le Figurine di Linus sticker #6 (Italy, 1971)",
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus Retrospettiva #6 (Italy, 1971)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "",
-    "noCardReason": "A card exists; this entry has no photograph yet.",
+    "image": "linus-1971-milano-libri-6.jpg",
+    "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "The earliest dated product found that shows Schroeder. The number comes from collectors’ lists.",
+    "note": "One of eight early drawings in the Retrospettiva section of the 1971 Italian album.",
     "noteKind": "info",
-    "sticker": true,
-    "cardInstead": "schroeder-1991-tuff-stuff-peanuts-7"
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
   },
   {
     "id": "schroeder-1991-tuff-stuff-peanuts-7",
@@ -2323,9 +2331,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "cards-only"
+      "related-only"
     ],
-    "note": "The first card found that is not a sticker, sold as part of a preview set.",
+    "note": "An individual portrait in the 33-card Tuff Stuff preview set.",
     "noteKind": "info"
   },
   {
@@ -2423,11 +2431,11 @@
     "id": "frozen-2014-topps",
     "franchise": "Frozen",
     "character": "Elsa",
-    "year": 2014,
-    "setInfo": "Topps Frozen (Activity Cards, Series 1) #5 'Elsa'",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #1 (Europe, 2013)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "frozen.jpg",
+    "image": "frozen-2013-panini-1.jpg",
     "noCardReason": "",
     "mediaRank": 29,
     "revenueBillions": 13.9,
@@ -2435,8 +2443,23 @@
       "media",
       "rookies"
     ],
-    "note": "Anna’s #1 has the same design as this card: a points number top left, a card number bottom right and the same ornate border. That places both in the Activity Cards series.",
-    "noteKind": "info"
+    "note": "The opening puzzle includes Elsa. The individual portrait is #12.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "frozen-2014-topps-standard",
+    "cameo": true,
+    "starringInstead": "elsa-2013-panini-12",
+    "extraImages": [
+      {
+        "file": "frozen-2013-panini-3.jpg",
+        "caption": "Sticker #3 continues the portrait below #1."
+      }
+    ]
   },
   {
     "id": "space-invaders-1978-amada",
@@ -4613,42 +4636,24 @@
     "id": "robin-1966-topps",
     "franchise": "Batman",
     "character": "Robin",
-    "year": 1966,
-    "setInfo": "Topps Batman 'Black Bat' #2 'Robin – Boy Wonder', 55 cards, art by Norman Saunders",
-    "rawPriceUsd": "$35 – $100",
-    "rawMedian": "$75",
-    "rawSales": 20,
-    "priceBasis": "raw",
-    "image": "robin-1966-topps-psa.jpg",
+    "year": 1949,
+    "setInfo": "Comic Stars, Inc. Comic Traders, Robin: Batman’s Partner, unnumbered (USA, 1949)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "robin-1949-comic-stars.jpg",
+    "note": "The 1949 checklist includes Robin under his own name. Batman is mentioned in the title but does not appear in the picture.",
+    "noteKind": "info",
+    "credit": {
+      "name": "PSA",
+      "url": "https://www.psacard.com/cert/79833460/psa",
+      "what": "Scan from"
+    },
     "extraImages": [
       {
-        "file": "robin-1966-topps-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      },
-      {
-        "file": "robin-menko.jpg",
-        "caption": "An unlicensed Japanese menko of Robin, date unknown. Photograph: batmanmenko.com."
+        "file": "robin-1949-comic-stars-back.jpg",
+        "caption": "The blank reverse of the same Type 2 copy."
       }
-    ],
-    "note": "A Japanese menko of Robin may be older than this card. batmanmenko.com dates it to 1950–1952 from the American general on its back. That is doubtful: the site reports a general on the back of another menko too, and its front shows a car that looks like the 1966 television Batmobile. The site also says the early menko were made without DC’s permission, so the licensed Topps card stays as the main entry.",
-    "psaPop": {
-      "cardNo": "2",
-      "total": 1007,
-      "byGrade": {
-        "1": 30,
-        "2": 90,
-        "3": 175,
-        "4": 223,
-        "5": 162,
-        "6": 174,
-        "7": 87,
-        "8": 49,
-        "9": 10,
-        "10": 3
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
-    }
+    ]
   },
   {
     "noCardReason": "",
@@ -7220,9 +7225,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "",
+    "note": "Is the distant figure above Iron Man on Donruss #18 from 1966 Hawkeye? The original comic panel would help identify him.",
     "sticker": true,
-    "cardInstead": "hawkeye-1977-fx-schmid"
+    "cardInstead": "hawkeye-1977-fx-schmid",
+    "noteKind": "open"
   },
   {
     "id": "hawkeye-1977-fx-schmid",
@@ -8387,13 +8393,32 @@
     "id": "anna-2014-topps",
     "franchise": "Frozen",
     "character": "Anna",
-    "year": 2014,
-    "setInfo": "Topps Frozen (Activity Cards, Series 1) #1 'Anna'",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #2 (Europe, 2013)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "anna-2014-topps.jpg",
-    "note": "This is Anna, in the green coronation gown, with a 1 in the corner, though she is sometimes sold as Elsa. It shares its design with Elsa #5 and Olaf #14 (a points number top left, a card number bottom right and an ornate border), which places them in the same series.",
-    "noteKind": "info"
+    "image": "frozen-2013-panini-2.jpg",
+    "note": "The opening puzzle includes Anna. The individual portrait is #10.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "anna-2014-topps-standard",
+    "cameo": true,
+    "starringInstead": "anna-2013-panini-10",
+    "extraImages": [
+      {
+        "file": "frozen-2013-panini-4.jpg",
+        "caption": "Sticker #4 continues the portrait below #2."
+      },
+      {
+        "file": "frozen-2013-panini-11.jpg",
+        "caption": "Another portrait of Anna on sticker #11."
+      }
+    ]
   },
   {
     "mediaRank": null,
@@ -8405,12 +8430,28 @@
     "id": "olaf-2014-topps",
     "franchise": "Frozen",
     "character": "Olaf",
-    "year": 2014,
-    "setInfo": "Topps Frozen (Activity Cards, Series 1) #14 'Olaf'",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #1 (Europe, 2013) – reverse",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "olaf-2014-topps.jpg",
-    "note": ""
+    "image": "frozen-2013-panini-1-back.jpg",
+    "note": "The backing of #1 shows Olaf. The individual portrait is #104.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "olaf-2014-topps-standard",
+    "cameo": true,
+    "starringInstead": "olaf-2013-panini-104",
+    "extraImages": [
+      {
+        "file": "frozen-2013-panini-1.jpg",
+        "caption": "The front of sticker #1 shows part of Elsa."
+      }
+    ]
   },
   {
     "id": "kristoff-2014-topps-12",
@@ -8462,15 +8503,15 @@
     "id": "hans-2014-topps-41",
     "franchise": "Frozen",
     "character": "Hans",
-    "year": 2014,
-    "setInfo": "Topps Frozen (Activity Cards, Series 1) #41 (UK and Europe, 2014, 170 cards)",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #34 (Europe, 2013)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "hans-2014-topps-41.jpg",
+    "image": "frozen-2013-panini-34.jpg",
     "credit": {
-      "what": "Photo from",
-      "name": "COMC",
-      "url": "https://www.comc.com/"
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
     },
     "noCardReason": "",
     "mediaRank": null,
@@ -8478,8 +8519,10 @@
     "categories": [
       "rookies"
     ],
-    "note": "He walks with Anna, and they share the picture. Not every low number in this set was seen, so a smaller picture on a lower card is possible. His own foil card is #112. The photo carries a COMC watermark, so a clean one is wanted.",
-    "noteKind": "open"
+    "note": "The numbered back identifies this portrait as #34. The album was on sale by December 2013.",
+    "noteKind": "info",
+    "sticker": true,
+    "cardInstead": "hans-2014-topps-41-standard"
   },
   {
     "mediaRank": null,
@@ -9722,7 +9765,7 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "donald-duck-1936-elah-10.jpg",
-    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Donald Duck is also in Whitman’s Mickey Mouse Old Maid card game from the USA, which a museum dates 1935 and others 1937; if 1935 is right, it came first.",
+    "note": "A Whitman Old Maid deck is sometimes dated 1935, but the photographed box of edition 3076 carries a 1937 copyright. Is there a dated earlier edition showing Donald? The Elah album permit is dated December 1936.",
     "extraImages": [
       {
         "file": "donald-duck-shuffled.jpg",
@@ -14342,7 +14385,8 @@
     "categories": [
       "rookies"
     ],
-    "note": ""
+    "note": "Two checklists identify Harley on Dynamic sticker #38. The sequence follows Joker’s Wild, whose script dresses casino staff like Harley. Can a clear scan establish who appears beside Batman?",
+    "noteKind": "open"
   },
   {
     "id": "venom-1988-comicimages",
@@ -14398,7 +14442,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The album’s permit is dated 10 December 1936, so the cards may not have reached shops until early 1937. Goofy is also in Whitman’s Mickey Mouse Old Maid card game from the USA, which a museum dates 1935 and others 1937; if 1935 is right, it came first.",
+    "note": "Who is beside Mickey on Gum Inc. #31 from 1935? A clear identification of Goofy would move this pick ahead of the Italian Elah issue. The Elah album permit is dated December 1936.",
     "extraImages": [
       {
         "file": "goofy.jpg",
@@ -48409,14 +48453,14 @@
     "categories": [
       "rookies"
     ],
-    "note": "Seen on real copies, including a PSA 5. Backs are plain blank card with no peel-off layer, so these are cards, not stickers. He also has #44, #119, #133 and #141 in the set. Every card from #1 to #36 is named for another Smurf. Still unresolved: the Belgian chocolate firm Kwatta’s 1964 Smurfs picture series, given away with chocolate bars (an oddball if he is on it).",
+    "note": "Kwatta distributed a Belgian album in 1964. Which numbered chocolate insert first shows Papa Smurf in his red cap? A scan of the loose card and its back would settle the number.",
     "extraImages": [
       {
         "file": "papa-smurf-1979-smurfarna-44.jpg",
         "caption": "#44 ‘Gammelsmurf’, which this entry showed before."
       }
     ],
-    "noteKind": "info"
+    "noteKind": "open"
   },
   {
     "id": "tenderheart-bear-2024-panini-smashlings-cb5",
@@ -49011,7 +49055,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The number comes from a collector’s list with some gaps, so a lower one is possible.",
+    "note": "The 1967 Kwatta album L’Apprenti Schtroumpf used 200 inserts. Which number first pictures Gargamel? We need a clear view of the individual insert.",
     "noteKind": "open"
   },
   {
@@ -52321,19 +52365,30 @@
     "id": "dracula-1961-nu-cards-24",
     "franchise": "Dracula",
     "character": "Dracula",
-    "year": 1961,
-    "setInfo": "Nu-Cards Horror Monster Series #24 ’Dracula’ (USA, 1961, Series 1 green borders, 146 cards in two series)",
+    "year": 1954,
+    "setInfo": "Saint Hermanos El Cine, Colección Aguila #134 ‘Drácula’ (Uruguay, 1954)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "dracula-1961-nu-cards-24.jpg",
+    "image": "dracula-1954-aguila-134.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
       "rookies"
     ],
-    "note": "#21 ’Abbott and Costello Meet Frankenstein’ shows Glenn Strange’s Monster with Bud and Lou but no Dracula, so #24 is the lowest Dracula card in the set. The Italian ’Anonymous Film Stars’ strip cards (dated 1948 by PSA) include about ten cards from Abbott and Costello Meet Frankenstein showing the Monster, the Wolf Man, Lou and others, and it is not known whether one shows Lugosi’s Dracula. The 1947 Hollywood Starstamps #X7 ’Lugosi’ is a stamp-sized caricature of Lugosi’s face with no cape or fangs, so it does not clearly show Dracula.",
-    "noteKind": "open"
+    "note": "Does any card in the Italian film strips dated to 1948 show Lugosi in character as Dracula? A photograph of the actor alone would leave that question open.",
+    "noteKind": "open",
+    "credit": {
+      "name": "Movie Card Website",
+      "url": "https://www.moviecard.com/misc_c-k/el_cineP.html",
+      "what": "Scan from"
+    },
+    "extraImages": [
+      {
+        "file": "dracula-1954-aguila-134-back.jpg",
+        "caption": "The reverse gives the year, title and number."
+      }
+    ]
   },
   {
     "id": "king-kong-1948-anonymous-film-stars",
@@ -57675,8 +57730,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "The earliest Batgirl item we found. She stands at the right of the title on the small Detective Comics cover. Other four-cover stickers in the set have the same title, and none are numbered. An auction list also names a one-cover ‘Batman Robin and Batgirl’ sticker, which we have not seen.",
-    "noteKind": "info",
+    "note": "The 1969 Novaro album places Batgirl at #22. A reproduction shows a circle. Was the original piece issued as a disc or on a rectangular backing that fits a card holder?",
+    "noteKind": "open",
     "sticker": true,
     "cardInstead": "batgirl-1977-monty-gum-comic-heroes-12",
     "cameo": true,
@@ -82176,10 +82231,9 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "starring-only",
-      "ordinary-only"
+      "related-only"
     ],
-    "note": "Mickey rolls a hoop with Pluto beside him. His first drawn card.",
+    "note": "The first card in the American gum series pairs Mickey with Pluto.",
     "noteKind": "info"
   },
   {
@@ -91205,8 +91259,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "This is the first dated Betty Boop card we could find. She stands in the diamond on the back of the blue deck. The score card sold with the set is dated 1 November 1932. Playing cards are an oddball here, so a French chocolate card follows.",
-    "noteKind": "info",
+    "note": "The bridge score card is dated 1 November 1932. Can a dated wrapper or catalogue place Juncosa’s Bimbo Niñera cards before that, and which number first pictures Betty?",
+    "noteKind": "open",
     "oddball": true,
     "ordinaryInstead": "betty-boop-1930s-chocolat-revillon-3"
   },
@@ -109864,5 +109918,294 @@
     ],
     "note": "Megatron heads the Decepticon profiles at #97. He also appears in the earlier scene on #51.",
     "noteKind": "info"
+  },
+  {
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "id": "robin-1966-topps-2",
+    "franchise": "Batman",
+    "character": "Robin",
+    "year": 1966,
+    "setInfo": "Topps Batman 'Black Bat' #2 'Robin – Boy Wonder', 55 cards, art by Norman Saunders",
+    "rawPriceUsd": "$35 – $100",
+    "rawMedian": "$75",
+    "rawSales": 20,
+    "priceBasis": "raw",
+    "image": "robin-1966-topps-psa.jpg",
+    "extraImages": [
+      {
+        "file": "robin-1966-topps-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      },
+      {
+        "file": "robin-menko.jpg",
+        "caption": "An unlicensed Japanese menko of Robin, date unknown. Photograph: batmanmenko.com."
+      }
+    ],
+    "note": "The Black Bat series opens with Batman and Robin on consecutive cards. The sales and population figures here cover Topps #2.",
+    "psaPop": {
+      "cardNo": "2",
+      "total": 1007,
+      "byGrade": {
+        "1": 30,
+        "2": 90,
+        "3": 175,
+        "4": 223,
+        "5": 162,
+        "6": 174,
+        "7": 87,
+        "8": 49,
+        "9": 10,
+        "10": 3
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/non-sport-cards/1966/topps-batman/33564"
+    }
+  },
+  {
+    "id": "dracula-1961-nu-cards-24-nu",
+    "franchise": "Dracula",
+    "character": "Dracula",
+    "year": 1961,
+    "setInfo": "Nu-Cards Horror Monster Series #24 ’Dracula’ (USA, 1961, Series 1 green borders, 146 cards in two series)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dracula-1961-nu-cards-24.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "note": "The green border identifies the first series of Nu-Cards Horror Monster cards.",
+    "noteKind": "info"
+  },
+  {
+    "id": "peanuts-1991-tuff-stuff-preview",
+    "franchise": "Peanuts",
+    "character": "Charlie Brown",
+    "year": 1991,
+    "setInfo": "Tuff Stuff Peanuts Preview Set, 33 cards (1991): Snoopy #2, Charlie Brown #4",
+    "rawPriceUsd": "$10 – $40",
+    "rawMedian": "$20",
+    "rawMedianFromRange": true,
+    "priceBasis": "set",
+    "image": "peanuts.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "note": "The price covers the 33-card set. The example shown is Joe Cool #24. Charlie Brown is #4 and Snoopy is #2.",
+    "noteKind": "info"
+  },
+  {
+    "id": "snoopy-1971-milano-libri-5",
+    "franchise": "Peanuts",
+    "character": "Snoopy",
+    "year": 1971,
+    "setInfo": "Milano Libri Edizioni Le Figurine di Linus, Retrospettiva #5 (Italy, 1971)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "linus-1971-milano-libri-5.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The Italian series opens with eight early character drawings. The Dolly Madison portraits were larger panels cut from snack boxes.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Figurine Cartonate",
+      "url": "https://www.figurinecartonate.com/index.php/le-raccolte-milano-libri/didattiche-milano-libri/le-figurine-di-linus/le-figurine-immagini-linus",
+      "what": "Scan from"
+    }
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "noCardReason": "",
+    "id": "anna-2014-topps-standard",
+    "franchise": "Frozen",
+    "character": "Anna",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #1 'Anna'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "anna-2014-topps.jpg",
+    "note": "The Topps Activity Cards followed the Panini sticker album.",
+    "noteKind": "info"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "noCardReason": "",
+    "id": "anna-2013-panini-10",
+    "franchise": "Frozen",
+    "character": "Anna",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #10 (Europe, 2013)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frozen-2013-panini-10.jpg",
+    "note": "The individual portrait in the 2013 Panini album.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "anna-2014-topps-standard"
+  },
+  {
+    "id": "frozen-2014-topps-standard",
+    "franchise": "Frozen",
+    "character": "Elsa",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #5 'Elsa'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frozen.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The Topps Activity Cards followed the Panini sticker album.",
+    "noteKind": "info"
+  },
+  {
+    "id": "elsa-2013-panini-12",
+    "franchise": "Frozen",
+    "character": "Elsa",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #12 (Europe, 2013)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frozen-2013-panini-12.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The individual portrait in the 2013 Panini album.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "frozen-2014-topps-standard"
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "noCardReason": "",
+    "id": "olaf-2014-topps-standard",
+    "franchise": "Frozen",
+    "character": "Olaf",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #14 'Olaf'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "olaf-2014-topps.jpg",
+    "note": "The Topps Activity Cards followed the Panini sticker album."
+  },
+  {
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "noCardReason": "",
+    "id": "olaf-2013-panini-104",
+    "franchise": "Frozen",
+    "character": "Olaf",
+    "year": 2013,
+    "setInfo": "Panini Disney Frozen sticker #104 (Europe, 2013)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "frozen-2013-panini-104.jpg",
+    "note": "The individual portrait in the 2013 Panini album.",
+    "noteKind": "info",
+    "credit": {
+      "name": "Colecție de surprize",
+      "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+      "what": "Scan from"
+    },
+    "sticker": true,
+    "cardInstead": "olaf-2014-topps-standard"
+  },
+  {
+    "id": "hans-2014-topps-41-standard",
+    "franchise": "Frozen",
+    "character": "Hans",
+    "year": 2014,
+    "setInfo": "Topps Frozen (Activity Cards, Series 1) #41 (UK and Europe, 2014, 170 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hans-2014-topps-41.jpg",
+    "credit": {
+      "what": "Photo from",
+      "name": "COMC",
+      "url": "https://www.comc.com/"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "cards-only"
+    ],
+    "note": "The Topps Activity Cards followed the Panini sticker album.",
+    "noteKind": "open"
+  },
+  {
+    "id": "mickey-mouse-1931-wills-24",
+    "franchise": "Disney",
+    "character": "Mickey Mouse",
+    "year": 1931,
+    "setInfo": "W.D. & H.O. Wills ‘Cinema Stars’ 3rd Series #24, ‘Walt Disney & “Mickey Mouse”’ (Britain), PSA 7",
+    "rawPriceUsd": "$225 – $1,399",
+    "rawMedian": "$285",
+    "rawSales": 3,
+    "priceBasis": "raw",
+    "image": "mickey-wills-1931.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "note": "Walt Disney holds a Mickey doll in this British cigarette card portrait.",
+    "extraImages": [
+      {
+        "file": "mickey-wills-1931-back.jpg",
+        "caption": "The back: “Walt Disney and ‘Mickey Mouse’”, number 24 of the third series of 50, issued by the Imperial Tobacco Co. In the same PSA holder, cert 63640845."
+      }
+    ],
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "mickey-mouse-1935-gum-inc-r89-1",
+    "oddball": true,
+    "ordinaryInstead": "mickey-mouse-1935-gum-inc-r89-1"
   }
 ]
