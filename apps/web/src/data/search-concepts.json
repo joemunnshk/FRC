@@ -1584,7 +1584,9 @@
     "Arya Stark",
     "Jon Snow",
     "Bran Stark",
-    "Catelyn Stark"
+    "Catelyn Stark",
+    "Benjen Stark",
+    "Rickon Stark"
   ],
   "house lannister": [
     "Tywin Lannister",
@@ -1932,10 +1934,24 @@
   ],
   "kingsguard": [
     "Sandor Clegane",
-    "Jaime Lannister"
+    "Barristan Selmy",
+    "Jaime Lannister",
+    "Boros Blount",
+    "Mandon Moore",
+    "Meryn Trant",
+    "Preston Greenfield",
+    "Balon Swann"
   ],
   "night's watch": [
-    "Jon Snow"
+    "Jon Snow",
+    "Jeor Mormont",
+    "Samwell Tarly",
+    "Benjen Stark",
+    "Maester Aemon",
+    "Alliser Thorne",
+    "Yoren",
+    "Eddison Tollett",
+    "Qhorin Halfhand"
   ],
   "earthrealm": [
     "Liu Kang",
@@ -4648,5 +4664,9 @@
     "Lady",
     "Nymeria",
     "Summer"
+  ],
+  "house reed": [
+    "Jojen Reed",
+    "Meera Reed"
   ]
 }
