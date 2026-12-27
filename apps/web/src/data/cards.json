@@ -113863,5 +113863,774 @@
     ],
     "note": "The back reads ‘1992 Series I’ alongside a 1991 copyright date.",
     "noteKind": "info"
+  },
+  {
+    "id": "wildebeest-1993-skybox-dc-cosmic-teams-12",
+    "franchise": "DC",
+    "character": "Wildebeest",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #12 ‘New Titans’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-12.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/8d79fe58-15d6-4052-bfa6-b0b1241c522d/dc-cosmic-teams-base-set-12"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Wildebeest appears on the right panel of the New Titans panorama. Card #64 in the same set features Wildebeest by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "wildebeest-1993-skybox-dc-cosmic-teams-64"
+  },
+  {
+    "id": "wildebeest-1993-skybox-dc-cosmic-teams-64",
+    "franchise": "DC",
+    "character": "Wildebeest",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #64 ‘Wildebeest’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-64.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/1aa4bdd2-6d17-4ec0-8d1b-065983a02a0e/dc-cosmic-teams-base-set-64"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #12 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "mirage-dc-1993-skybox-dc-cosmic-teams-13",
+    "franchise": "DC",
+    "character": "Mirage (DC)",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #13 ‘Team Titans’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-13.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/8db774fc-cd9b-4370-bdf3-c9fc8c59113b/dc-cosmic-teams-base-set-13"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Mirage appears on the left panel of the Team Titans panorama. Card #65 in the same set features Mirage by name.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "dc-1993-skybox-cosmic-teams-65.jpg",
+        "caption": "DC Cosmic Teams #65 ‘Mirage’. Mirage stands between two costumed men. The figure on the left breaks up into fragments along one edge."
+      }
+    ]
+  },
+  {
+    "id": "nightrider-1993-skybox-dc-cosmic-teams-13",
+    "franchise": "DC",
+    "character": "Nightrider",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #13 ‘Team Titans’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-13.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/8db774fc-cd9b-4370-bdf3-c9fc8c59113b/dc-cosmic-teams-base-set-13"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Nightrider appears on the left panel of the Team Titans panorama. Card #67 in the same set features Nightrider by name.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "dc-1993-skybox-cosmic-teams-67.jpg",
+        "caption": "DC Cosmic Teams #67 ‘Nightrider’. Bats surround Nightrider as he flies out of a twisting plume of smoke with both hands extended."
+      }
+    ]
+  },
+  {
+    "id": "redwing-1993-skybox-dc-cosmic-teams-14",
+    "franchise": "DC",
+    "character": "Redwing",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #14 ‘Team Titans’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-14.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/94a992d0-8ae6-4888-8eba-e72e2e1cbec1/dc-cosmic-teams-base-set-14"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Redwing appears on the centre panel of the Team Titans panorama. Card #68 in the same set features Redwing by name.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "dc-1993-skybox-cosmic-teams-68.jpg",
+        "caption": "DC Cosmic Teams #68 ‘Redwing’. Redwing banks sharply to one side. Her wings fill both upper corners and pink beams cross beneath her."
+      }
+    ]
+  },
+  {
+    "id": "terra-team-titans-1993-skybox-dc-cosmic-teams-14",
+    "franchise": "DC",
+    "character": "Terra (Team Titans)",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #14 ‘Team Titans’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-14.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/94a992d0-8ae6-4888-8eba-e72e2e1cbec1/dc-cosmic-teams-base-set-14"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Terra appears on the centre panel of the Team Titans panorama. Card #69 in the same set features Terra by name.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "dc-1993-skybox-cosmic-teams-69.jpg",
+        "caption": "DC Cosmic Teams #69 ‘Terra’. Terra rides a slab of rock through a cloud of smaller stones. Her red boots stand out against the yellow background."
+      }
+    ]
+  },
+  {
+    "id": "killowat-1993-skybox-dc-cosmic-teams-15",
+    "franchise": "DC",
+    "character": "Killowat",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #15 ‘Team Titans’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-15.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/b5296889-11b4-4ea8-8b6a-acefd6016739/dc-cosmic-teams-base-set-15"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Killowat appears on the right panel of the Team Titans panorama. Card #66 in the same set features Killowat by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "killowat-1993-skybox-dc-cosmic-teams-66"
+  },
+  {
+    "id": "killowat-1993-skybox-dc-cosmic-teams-66",
+    "franchise": "DC",
+    "character": "Killowat",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #66 ‘Killowat’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-66.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/d73d82b1-a00e-4ea5-9d0b-f0c298ce4eeb/dc-cosmic-teams-base-set-66"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #15 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "battalion-1993-skybox-dc-cosmic-teams-15",
+    "franchise": "DC",
+    "character": "Battalion",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #15 ‘Team Titans’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-15.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/b5296889-11b4-4ea8-8b6a-acefd6016739/dc-cosmic-teams-base-set-15"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Battalion appears on the right panel of the Team Titans panorama. Card #70 in the same set features Battalion by name.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "dc-1993-skybox-cosmic-teams-70.jpg",
+        "caption": "DC Cosmic Teams #70 ‘Battalion’. A belt of ammunition loops across Battalion’s waist as he fires directly towards the reader."
+      }
+    ]
+  },
+  {
+    "id": "garv-1993-skybox-dc-cosmic-teams-16",
+    "franchise": "DC",
+    "character": "Garv",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #16 ‘L.E.G.I.O.N.’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-16.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/bbdbd0d0-9ba5-4272-85e3-89980cd76138/dc-cosmic-teams-base-set-16"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Garv appears on the left panel of the L.E.G.I.O.N. panorama. Card #78 in the same set features Garv by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "garv-1993-skybox-dc-cosmic-teams-78"
+  },
+  {
+    "id": "garv-1993-skybox-dc-cosmic-teams-78",
+    "franchise": "DC",
+    "character": "Garv",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #78 ‘Garv’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-78.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/adcc2239-b36a-43a5-a9fc-d61677b706ce/dc-cosmic-teams-base-set-78"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #16 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "strata-1993-skybox-dc-cosmic-teams-16",
+    "franchise": "DC",
+    "character": "Strata",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #16 ‘L.E.G.I.O.N.’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-16.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/bbdbd0d0-9ba5-4272-85e3-89980cd76138/dc-cosmic-teams-base-set-16"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Strata appears on the left panel of the L.E.G.I.O.N. panorama. Card #75 in the same set features Strata by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "strata-1993-skybox-dc-cosmic-teams-75"
+  },
+  {
+    "id": "strata-1993-skybox-dc-cosmic-teams-75",
+    "franchise": "DC",
+    "character": "Strata",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #75 ‘Strata’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-75.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/b1b0c2ce-5912-4d50-a075-f4c5bec391b9/dc-cosmic-teams-base-set-75"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #16 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "stealth-1993-skybox-dc-cosmic-teams-16",
+    "franchise": "DC",
+    "character": "Stealth",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #16 ‘L.E.G.I.O.N.’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-16.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/bbdbd0d0-9ba5-4272-85e3-89980cd76138/dc-cosmic-teams-base-set-16"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Stealth appears on the left panel of the L.E.G.I.O.N. panorama. Card #76 in the same set features Stealth by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "stealth-1993-skybox-dc-cosmic-teams-76"
+  },
+  {
+    "id": "stealth-1993-skybox-dc-cosmic-teams-76",
+    "franchise": "DC",
+    "character": "Stealth",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #76 ‘Stealth’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-76.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/4d5f623c-8528-47e4-aa62-d7d56466111a/dc-cosmic-teams-base-set-76"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #16 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "vril-dox-1993-skybox-dc-cosmic-teams-17",
+    "franchise": "DC",
+    "character": "Vril Dox",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #17 ‘L.E.G.I.O.N.’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-17.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/05658a81-7ddd-4c3d-ad85-3e3fdd2db062/dc-cosmic-teams-base-set-17"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Vril Dox appears on the centre panel of the L.E.G.I.O.N. panorama. Card #72 in the same set features Vril Dox by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "vril-dox-1993-skybox-dc-cosmic-teams-72"
+  },
+  {
+    "id": "vril-dox-1993-skybox-dc-cosmic-teams-72",
+    "franchise": "DC",
+    "character": "Vril Dox",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #72 ‘Vril Dox’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-72.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/82fe525c-6cad-492b-b5ce-34f0f55f8112/dc-cosmic-teams-base-set-72"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #17 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "garryn-bek-1993-skybox-dc-cosmic-teams-17",
+    "franchise": "DC",
+    "character": "Garryn Bek",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #17 ‘L.E.G.I.O.N.’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-17.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/05658a81-7ddd-4c3d-ad85-3e3fdd2db062/dc-cosmic-teams-base-set-17"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Garryn Bek appears on the centre panel of the L.E.G.I.O.N. panorama. Card #74 in the same set features Garryn Bek by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "garryn-bek-1993-skybox-dc-cosmic-teams-74"
+  },
+  {
+    "id": "garryn-bek-1993-skybox-dc-cosmic-teams-74",
+    "franchise": "DC",
+    "character": "Garryn Bek",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #74 ‘Garryn Bek’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-74.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/1acd5137-1e64-4694-9347-3add13963f3b/dc-cosmic-teams-base-set-74"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #17 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "telepath-1993-skybox-dc-cosmic-teams-18",
+    "franchise": "DC",
+    "character": "Telepath",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #18 ‘L.E.G.I.O.N.’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-18.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/42aae104-0db0-4391-9cfb-cdac6498f0a0/dc-cosmic-teams-base-set-18"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Telepath appears on the right panel of the L.E.G.I.O.N. panorama. Card #79 in the same set features Telepath by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "telepath-1993-skybox-dc-cosmic-teams-79"
+  },
+  {
+    "id": "telepath-1993-skybox-dc-cosmic-teams-79",
+    "franchise": "DC",
+    "character": "Telepath",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #79 ‘Telepath’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-79.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/bed69124-2d75-4fce-9df7-609c766da4ef/dc-cosmic-teams-base-set-79"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #18 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "boodikka-1993-skybox-dc-cosmic-teams-22",
+    "franchise": "Green Lantern",
+    "character": "Boodikka",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #22 ‘Green Lantern Corps’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-22.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/0ea0552e-d476-47dd-89a8-fdb84eb703da/dc-cosmic-teams-base-set-22"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Boodikka appears on the left panel of the Green Lantern Corps panorama. Card #105 in the same set features Boodikka by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "boodikka-1993-skybox-dc-cosmic-teams-105"
+  },
+  {
+    "id": "boodikka-1993-skybox-dc-cosmic-teams-105",
+    "franchise": "Green Lantern",
+    "character": "Boodikka",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #105 ‘Boodikka’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-105.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/23061f8d-eae5-4594-882c-d65ff4a77fcd/dc-cosmic-teams-base-set-105"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #22 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "larvox-1993-skybox-dc-cosmic-teams-22",
+    "franchise": "Green Lantern",
+    "character": "Larvox",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #22 ‘Green Lantern Corps’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-22.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/0ea0552e-d476-47dd-89a8-fdb84eb703da/dc-cosmic-teams-base-set-22"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Larvox appears on the left panel of the Green Lantern Corps panorama. Card #109 in the same set features Larvox by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "larvox-1993-skybox-dc-cosmic-teams-109"
+  },
+  {
+    "id": "larvox-1993-skybox-dc-cosmic-teams-109",
+    "franchise": "Green Lantern",
+    "character": "Larvox",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #109 ‘Larvox’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-109.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/e93215c4-d946-4e2e-bf7d-923289c062f7/dc-cosmic-teams-base-set-109"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #22 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "tomar-tu-1993-skybox-dc-cosmic-teams-23",
+    "franchise": "Green Lantern",
+    "character": "Tomar-Tu",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #23 ‘Green Lantern Corps’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-23.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/22660f80-9404-406f-99f9-3d59810d7639/dc-cosmic-teams-base-set-23"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Tomar-Tu appears on the centre panel of the Green Lantern Corps panorama. Card #110 in the same set features Tomar-Tu by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "tomar-tu-1993-skybox-dc-cosmic-teams-110"
+  },
+  {
+    "id": "tomar-tu-1993-skybox-dc-cosmic-teams-110",
+    "franchise": "Green Lantern",
+    "character": "Tomar-Tu",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #110 ‘Tomar-Tu’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-110.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/d8c7e2e9-fd22-4227-8eef-c5f448a03782/dc-cosmic-teams-base-set-110"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #23 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "brik-1993-skybox-dc-cosmic-teams-24",
+    "franchise": "Green Lantern",
+    "character": "Brik",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #24 ‘Green Lantern Corps’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-24.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/6ec93f9c-b071-4f90-847a-81fd351f82c8/dc-cosmic-teams-base-set-24"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Brik appears on the right panel of the Green Lantern Corps panorama. Card #106 in the same set features Brik by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "brik-1993-skybox-dc-cosmic-teams-106"
+  },
+  {
+    "id": "brik-1993-skybox-dc-cosmic-teams-106",
+    "franchise": "Green Lantern",
+    "character": "Brik",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #106 ‘Brik’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-106.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/f1546b54-ca2b-486f-84fa-f339f1770185/dc-cosmic-teams-base-set-106"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #24 and this individual card both came out in March 1993.",
+    "noteKind": "info"
+  },
+  {
+    "id": "kreon-1993-skybox-dc-cosmic-teams-24",
+    "franchise": "Green Lantern",
+    "character": "Kreon",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #24 ‘Green Lantern Corps’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-24.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/6ec93f9c-b071-4f90-847a-81fd351f82c8/dc-cosmic-teams-base-set-24"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Kreon appears on the right panel of the Green Lantern Corps panorama. Card #108 in the same set features Kreon by name.",
+    "noteKind": "info",
+    "cameo": true,
+    "starringInstead": "kreon-1993-skybox-dc-cosmic-teams-108"
+  },
+  {
+    "id": "kreon-1993-skybox-dc-cosmic-teams-108",
+    "franchise": "Green Lantern",
+    "character": "Kreon",
+    "year": 1993,
+    "setInfo": "SkyBox DC Cosmic Teams #108 ‘Kreon’ (USA, 1993, 150 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dc-1993-skybox-cosmic-teams-108.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Collector Life",
+      "url": "https://card.collector.life/issue/171428ec-559d-4403-aa86-2087d9f75e0f/dc-cosmic-teams-base-set-108"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "starring-only"
+    ],
+    "note": "The team scene on #24 and this individual card both came out in March 1993.",
+    "noteKind": "info"
   }
 ]
