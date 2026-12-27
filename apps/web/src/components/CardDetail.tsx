@@ -202,7 +202,7 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
             )}
             <ShareButton
               path={`/cards/${card.id}/`}
-              text={`${display.title}: ${card.estimatedYear ? 'provisional first card' : 'first card'}, ${card.year}.${card.hook ? ` ${card.hook}` : ''}`}
+              text={`${display.title}: ${card.categories.includes('related-only') ? 'related card' : card.estimatedYear ? 'provisional first card' : 'first card'}, ${card.year}.${card.hook ? ` ${card.hook}` : ''}`}
             />
           </div>
           {/* A set name is an identifier, not prose: "Gum Inc." and "No.006
@@ -574,7 +574,7 @@ function CardPhotos({ card }: { card: Card }) {
            object-fit, so the box never changes size between pictures. */
         src={`${import.meta.env.BASE_URL}cards/${photo.file}`}
         onError={retryImage}
-        alt={show === 0 ? `${card.character}’s first card: ${card.setInfo}` : `${card.character}: ${photo.caption}`}
+        alt={show === 0 ? `${card.character}${card.categories.includes('related-only') ? '' : '’s first card'}: ${card.setInfo}` : `${card.character}: ${photo.caption}`}
         width={800}
         height={1120}
         /* The hint belongs to the first photograph only: it is the LCP
