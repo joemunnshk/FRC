@@ -841,6 +841,24 @@
  },
  {
   "kind": "first",
+  "id": "daenerys-targaryen-2003-fantasy-flight-56",
+  "year": 2003,
+  "date": "2003",
+  "name": "Daenerys Targaryen",
+  "text": "Daenerys appeared on two cards in the same set, eight years before the HBO series began.",
+  "set": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #56 ‘Stormborn’ (USA, 2003)",
+  "credit": {
+   "what": "Scan from",
+   "name": "CCG Gamez",
+   "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109440"
+  },
+  "image": "cards/daenerys-targaryen-2003-fantasy-flight-56.jpg",
+  "w": 800,
+  "h": 1120,
+  "turn": 0
+ },
+ {
+  "kind": "first",
   "id": "potc-2004-sparrow",
   "year": 2004,
   "date": "2004",
@@ -849,20 +867,6 @@
   "set": "Video Futur Cards No. 239, \"Pirates des Caraïbes – La Malédiction du Black Pearl\"",
   "credit": null,
   "image": "cards/jack-sparrow.jpg",
-  "w": 800,
-  "h": 1120,
-  "turn": 0
- },
- {
-  "kind": "first",
-  "id": "got-2012-daenerys",
-  "year": 2012,
-  "date": "2012",
-  "name": "Daenerys Targaryen",
-  "text": "The show had been on for a year before anyone made cards of it.",
-  "set": "Rittenhouse Game of Thrones Season One #66",
-  "credit": null,
-  "image": "cards/got-2012-daenerys-psa.jpg",
   "w": 800,
   "h": 1120,
   "turn": 0

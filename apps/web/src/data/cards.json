@@ -13169,9 +13169,10 @@
     "mediaRank": null,
     "revenueBillions": null,
     "categories": [
-      "rookies"
+      "related-only"
     ],
-    "note": ""
+    "note": "The HBO portrait from 2012. Daenerys appeared in the illustrated card game in 2003.",
+    "noteKind": "info"
   },
   {
     "id": "potc-2004-sparrow",
@@ -55479,8 +55480,8 @@
     "id": "khal-drogo-2002-fantasy-flight-67",
     "franchise": "Game of Thrones",
     "character": "Khal Drogo",
-    "year": 2002,
-    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #67 ‘Khal Drogo’ (USA, 2002)",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #67 ‘Khal Drogo’ (USA, 2003)",
     "rawPriceUsd": "",
     "priceBasis": "none",
     "image": "khal-drogo-2002-fantasy-flight-67.jpg",
@@ -55490,7 +55491,8 @@
     "categories": [
       "rookies"
     ],
-    "note": "House Targaryen first appeared in A Flight of Dragons, the fourth Westeros-block set, so Drogo is not in the base set. Card Guide dates the set to 2002; the exact month, and whether it slipped into early 2003, is not confirmed."
+    "note": "Potomac Distribution opened preorders for A Flight of Dragons in January 2003 and reported a restock in July.",
+    "noteKind": "info"
   },
   {
     "id": "joffrey-baratheon-2002-fantasy-flight-119",
@@ -55818,8 +55820,8 @@
     "id": "drogon-2002-fantasy-flight-64",
     "franchise": "Game of Thrones",
     "character": "Drogon",
-    "year": 2002,
-    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #64 ‘Drogon’ (USA, 2002)",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #64 ‘Drogon’ (USA, 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "drogon-2002-fantasy-flight-64.jpg",
@@ -55834,15 +55836,15 @@
     "categories": [
       "rookies"
     ],
-    "note": "He is one of the three dragons raised by Daenerys.",
+    "note": "Potomac Distribution opened preorders for A Flight of Dragons in January 2003 and reported a restock in July.",
     "noteKind": "info"
   },
   {
     "id": "jorah-mormont-2002-fantasy-flight-69",
     "franchise": "Game of Thrones",
     "character": "Jorah Mormont",
-    "year": 2002,
-    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #69 ‘Ser Jorah Mormont’ (USA, 2002)",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #69 ‘Ser Jorah Mormont’ (USA, 2003)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "jorah-mormont-2002-fantasy-flight-69.jpg",
@@ -55857,7 +55859,7 @@
     "categories": [
       "rookies"
     ],
-    "note": "The set followed Westeros Edition in the same year.",
+    "note": "Potomac Distribution opened preorders for A Flight of Dragons in January 2003 and reported a restock in July.",
     "noteKind": "info"
   },
   {
@@ -115771,6 +115773,961 @@
       "rookies"
     ],
     "note": "The back reads ‘1992 Series I’ alongside a 1991 copyright date.",
+    "noteKind": "info"
+  },
+  {
+    "id": "loras-tyrell-2002-fantasy-flight-8",
+    "franchise": "Game of Thrones",
+    "character": "Loras Tyrell",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #8 ‘Knight of Flowers’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "loras-tyrell-2002-fantasy-flight-8.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108916"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "grey-wind-2002-fantasy-flight-25",
+    "franchise": "Game of Thrones",
+    "character": "Grey Wind",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #25 ‘Grey Wind’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "grey-wind-2002-fantasy-flight-25.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108933"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "lady-2002-fantasy-flight-27",
+    "franchise": "Game of Thrones",
+    "character": "Lady",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #27 ‘Lady’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lady-2002-fantasy-flight-27.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108935"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "maester-luwin-2002-fantasy-flight-28",
+    "franchise": "Game of Thrones",
+    "character": "Maester Luwin",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #28 ‘Maester Luwin’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maester-luwin-2002-fantasy-flight-28.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108936"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "nymeria-2002-fantasy-flight-29",
+    "franchise": "Game of Thrones",
+    "character": "Nymeria",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #29 ‘Nymeria’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "nymeria-2002-fantasy-flight-29.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108937"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "septa-mordane-2002-fantasy-flight-32",
+    "franchise": "Game of Thrones",
+    "character": "Septa Mordane",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #32 ‘Septa Mordane’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "septa-mordane-2002-fantasy-flight-32.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108940"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "rodrik-cassel-2002-fantasy-flight-33",
+    "franchise": "Game of Thrones",
+    "character": "Rodrik Cassel",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #33 ‘Ser Rodrick Cassel’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rodrik-cassel-2002-fantasy-flight-33.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108941"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "The card spells Rodrik’s name ‘Rodrick’.",
+    "noteKind": "info"
+  },
+  {
+    "id": "summer-2002-fantasy-flight-34",
+    "franchise": "Game of Thrones",
+    "character": "Summer",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #34 ‘Summer’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "summer-2002-fantasy-flight-34.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108942"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "maester-cressen-2002-fantasy-flight-40",
+    "franchise": "Game of Thrones",
+    "character": "Maester Cressen",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #40 ‘Maester Cressen’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maester-cressen-2002-fantasy-flight-40.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108948"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "maester-pylos-2002-fantasy-flight-41",
+    "franchise": "Game of Thrones",
+    "character": "Maester Pylos",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #41 ‘Maester Pylos’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "maester-pylos-2002-fantasy-flight-41.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108949"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "renly-baratheon-2002-fantasy-flight-43",
+    "franchise": "Game of Thrones",
+    "character": "Renly Baratheon",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #43 ‘Renly Baratheon’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "renly-baratheon-2002-fantasy-flight-43.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108951"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "robert-baratheon-2002-fantasy-flight-44",
+    "franchise": "Game of Thrones",
+    "character": "Robert Baratheon",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #44 ‘Robert Baratheon’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "robert-baratheon-2002-fantasy-flight-44.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108952"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "davos-seaworth-2002-fantasy-flight-45",
+    "franchise": "Game of Thrones",
+    "character": "Davos Seaworth",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #45 ‘Ser Davos Seaworth’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "davos-seaworth-2002-fantasy-flight-45.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=108953"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "pycelle-2002-fantasy-flight-118",
+    "franchise": "Game of Thrones",
+    "character": "Pycelle",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #118 ‘Grand Maester Pycelle’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pycelle-2002-fantasy-flight-118.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109026"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ilyn-payne-2002-fantasy-flight-121",
+    "franchise": "Game of Thrones",
+    "character": "Ilyn Payne",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #121 ‘Ser Ilyn Payne’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ilyn-payne-2002-fantasy-flight-121.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109029"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "jeor-mormont-2002-fantasy-flight-176",
+    "franchise": "Game of Thrones",
+    "character": "Jeor Mormont",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #176 ‘Old Bear Mormont’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jeor-mormont-2002-fantasy-flight-176.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109084"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "shagga-2002-fantasy-flight-178",
+    "franchise": "Game of Thrones",
+    "character": "Shagga",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #178 ‘Shagga son of Dolf’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shagga-2002-fantasy-flight-178.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109086"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "timett-2002-fantasy-flight-187",
+    "franchise": "Game of Thrones",
+    "character": "Timett",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, Westeros Edition #187 ‘Timett son of Timett’ (USA, August 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "timett-2002-fantasy-flight-187.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109095"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "greatjon-umber-2002-fantasy-flight-3",
+    "franchise": "Game of Thrones",
+    "character": "Greatjon Umber",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #3 ‘Greatjon Umber’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "greatjon-umber-2002-fantasy-flight-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109242"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "rickard-karstark-2002-fantasy-flight-4",
+    "franchise": "Game of Thrones",
+    "character": "Rickard Karstark",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #4 ‘Rickard Karstark’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "rickard-karstark-2002-fantasy-flight-4.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109243"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "edmure-tully-2002-fantasy-flight-7",
+    "franchise": "Game of Thrones",
+    "character": "Edmure Tully",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #7 ‘Ser Edmure Tully’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "edmure-tully-2002-fantasy-flight-7.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109246"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "janos-slynt-2002-fantasy-flight-23",
+    "franchise": "Game of Thrones",
+    "character": "Janos Slynt",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #23 ‘Janos Slynt’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "janos-slynt-2002-fantasy-flight-23.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109262"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "kevan-lannister-2002-fantasy-flight-24",
+    "franchise": "Game of Thrones",
+    "character": "Kevan Lannister",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #24 ‘Ser Kevan Lannister’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kevan-lannister-2002-fantasy-flight-24.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109263"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "lancel-lannister-2002-fantasy-flight-25",
+    "franchise": "Game of Thrones",
+    "character": "Lancel Lannister",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #25 ‘Ser Lancel Lannister’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lancel-lannister-2002-fantasy-flight-25.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109264"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "edric-storm-2002-fantasy-flight-38",
+    "franchise": "Game of Thrones",
+    "character": "Edric Storm",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #38 ‘Edric Storm’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "edric-storm-2002-fantasy-flight-38.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109277"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "salladhor-saan-2002-fantasy-flight-39",
+    "franchise": "Game of Thrones",
+    "character": "Salladhor Saan",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #39 ‘Salladhor Saan’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "salladhor-saan-2002-fantasy-flight-39.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109278"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "selyse-baratheon-2002-fantasy-flight-40",
+    "franchise": "Game of Thrones",
+    "character": "Selyse Baratheon",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #40 ‘Selyse Baratheon’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "selyse-baratheon-2002-fantasy-flight-40.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109279"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "shireen-baratheon-2002-fantasy-flight-42",
+    "franchise": "Game of Thrones",
+    "character": "Shireen Baratheon",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #42 ‘Shireen Baratheon’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shireen-baratheon-2002-fantasy-flight-42.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109281"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "aeron-greyjoy-2002-fantasy-flight-56",
+    "franchise": "Game of Thrones",
+    "character": "Aeron Greyjoy",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #56 ‘Aeron Damphair’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aeron-greyjoy-2002-fantasy-flight-56.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109293"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "asha-greyjoy-2002-fantasy-flight-57",
+    "franchise": "Game of Thrones",
+    "character": "Asha Greyjoy",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #57 ‘Asha Greyjoy’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "asha-greyjoy-2002-fantasy-flight-57.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109294"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Asha Greyjoy in the novels, Yara Greyjoy in the HBO series.",
+    "noteKind": "info"
+  },
+  {
+    "id": "balon-greyjoy-2002-fantasy-flight-58",
+    "franchise": "Game of Thrones",
+    "character": "Balon Greyjoy",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #58 ‘Balon Greyjoy’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "balon-greyjoy-2002-fantasy-flight-58.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109295"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "dagmer-cleftjaw-2002-fantasy-flight-59",
+    "franchise": "Game of Thrones",
+    "character": "Dagmer Cleftjaw",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #59 ‘Dagmer Cleftjaw’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dagmer-cleftjaw-2002-fantasy-flight-59.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109296"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "euron-greyjoy-2002-fantasy-flight-60",
+    "franchise": "Game of Thrones",
+    "character": "Euron Greyjoy",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #60 ‘Euron Crow’s Eye’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "euron-greyjoy-2002-fantasy-flight-60.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109297"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "victarion-greyjoy-2002-fantasy-flight-64",
+    "franchise": "Game of Thrones",
+    "character": "Victarion Greyjoy",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #64 ‘Victarion Greyjoy’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "victarion-greyjoy-2002-fantasy-flight-64.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109301"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "barristan-selmy-2002-fantasy-flight-88",
+    "franchise": "Game of Thrones",
+    "character": "Barristan Selmy",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #88 ‘Ser Barristan Selmy’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "barristan-selmy-2002-fantasy-flight-88.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109325"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "thoros-of-myr-2002-fantasy-flight-93",
+    "franchise": "Game of Thrones",
+    "character": "Thoros of Myr",
+    "year": 2002,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Sea of Storms #93 ‘Thoros of Myr’ (USA, 2002)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "thoros-of-myr-2002-fantasy-flight-93.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109330"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": ""
+  },
+  {
+    "id": "jory-cassel-2003-fantasy-flight-3",
+    "franchise": "Game of Thrones",
+    "character": "Jory Cassel",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #3 ‘Jory Cassel’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "jory-cassel-2003-fantasy-flight-3.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109387"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Potomac Distribution opened preorders for A Flight of Dragons in January 2003 and reported a restock in July.",
+    "noteKind": "info"
+  },
+  {
+    "id": "roose-bolton-2003-fantasy-flight-5",
+    "franchise": "Game of Thrones",
+    "character": "Roose Bolton",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #5 ‘Roose Bolton’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "roose-bolton-2003-fantasy-flight-5.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109389"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Potomac Distribution opened preorders for A Flight of Dragons in January 2003 and reported a restock in July.",
+    "noteKind": "info"
+  },
+  {
+    "id": "daenerys-targaryen-2003-fantasy-flight-56",
+    "franchise": "Game of Thrones",
+    "character": "Daenerys Targaryen",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #56 ‘Stormborn’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "daenerys-targaryen-2003-fantasy-flight-56.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109440"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Stormborn #56 and Daenerys Targaryen #63 came out together. We list #56 first by card number. It shows Daenerys and names her in the rules.",
+    "noteKind": "info"
+  },
+  {
+    "id": "daenerys-targaryen-2003-fantasy-flight-63",
+    "franchise": "Game of Thrones",
+    "character": "Daenerys Targaryen",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #63 ‘Daenerys Targaryen’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "daenerys-targaryen-2003-fantasy-flight-63.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109447"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "related-only"
+    ],
+    "note": "Her named character card. Stormborn #56 in the same release also depicts Daenerys.",
+    "noteKind": "info"
+  },
+  {
+    "id": "viserion-2003-fantasy-flight-71",
+    "franchise": "Game of Thrones",
+    "character": "Viserion",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #71 ‘Viserion’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "viserion-2003-fantasy-flight-71.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109455"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Potomac Distribution opened preorders for A Flight of Dragons in January 2003 and reported a restock in July.",
+    "noteKind": "info"
+  },
+  {
+    "id": "viserys-targaryen-2003-fantasy-flight-72",
+    "franchise": "Game of Thrones",
+    "character": "Viserys Targaryen",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #72 ‘Viserys Targaryen’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "viserys-targaryen-2003-fantasy-flight-72.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109456"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Potomac Distribution opened preorders for A Flight of Dragons in January 2003 and reported a restock in July.",
+    "noteKind": "info"
+  },
+  {
+    "id": "beric-dondarrion-2003-fantasy-flight-94",
+    "franchise": "Game of Thrones",
+    "character": "Beric Dondarrion",
+    "year": 2003,
+    "setInfo": "Fantasy Flight Games A Game of Thrones CCG, A Flight of Dragons #94 ‘Beric Dondarrion’ (USA, 2003)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "beric-dondarrion-2003-fantasy-flight-94.jpg",
+    "credit": {
+      "what": "Scan from",
+      "name": "CCG Gamez",
+      "url": "http://ccggamez.com/index.php?opcja=karta&idkarty=109478"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Potomac Distribution opened preorders for A Flight of Dragons in January 2003 and reported a restock in July.",
     "noteKind": "info"
   }
 ]

@@ -1582,16 +1582,22 @@
     "Robb Stark",
     "Sansa Stark",
     "Arya Stark",
-    "Jon Snow"
+    "Jon Snow",
+    "Bran Stark",
+    "Catelyn Stark"
   ],
   "house lannister": [
     "Tywin Lannister",
     "Cersei Lannister",
     "Jaime Lannister",
-    "Tyrion Lannister"
+    "Tyrion Lannister",
+    "Kevan Lannister",
+    "Lancel Lannister",
+    "Joffrey Baratheon"
   ],
   "house targaryen": [
-    "Daenerys Targaryen"
+    "Daenerys Targaryen",
+    "Viserys Targaryen"
   ],
   "house atreides": [
     "Paul Atreides",
@@ -4605,5 +4611,42 @@
     "Haazareth Emerald",
     "Haazareth Amethyst",
     "Haazareth Heliodor"
+  ],
+  "ned stark": [
+    "Eddard Stark"
+  ],
+  "littlefinger": [
+    "Petyr Baelish"
+  ],
+  "yara greyjoy": [
+    "Asha Greyjoy"
+  ],
+  "khaleesi": [
+    "Daenerys Targaryen"
+  ],
+  "the onion knight": [
+    "Davos Seaworth"
+  ],
+  "house baratheon": [
+    "Robert Baratheon",
+    "Renly Baratheon",
+    "Stannis Baratheon",
+    "Shireen Baratheon",
+    "Selyse Baratheon",
+    "Joffrey Baratheon"
+  ],
+  "house greyjoy": [
+    "Theon Greyjoy",
+    "Asha Greyjoy",
+    "Balon Greyjoy",
+    "Euron Greyjoy",
+    "Aeron Greyjoy",
+    "Victarion Greyjoy"
+  ],
+  "direwolves": [
+    "Grey Wind",
+    "Lady",
+    "Nymeria",
+    "Summer"
   ]
 }

@@ -27,8 +27,8 @@ mario-1981-amada-donkey-kong-menko palpatine-1983-topps thanos-1984-ultra-figus-
 transformers-1985-action-cards bowser-1989-topps dragon-ball-1988-carddass venom-1988-comicimages
 barbie-1990-mattel homer-simpson-1990-topps deadpool-1991-impel-x-force-3 harleyquinn-1993-topps
 lion-king-1994-skybox toy-story-1995-skybox pikachu-1996-club charizard-1996-club
-harry-potter-2000-mystery-at-hogwarts naruto-2002-bandai spongebob-2003-upper-deck potc-2004-sparrow
-got-2012-daenerys walter-white-2013-cryptozoic-breaking-p1 frozen-2014-topps minecraft-2015-steve
+harry-potter-2000-mystery-at-hogwarts naruto-2002-bandai spongebob-2003-upper-deck daenerys-targaryen-2003-fantasy-flight-56 potc-2004-sparrow
+walter-white-2013-cryptozoic-breaking-p1 frozen-2014-topps minecraft-2015-steve
 grogu-2019-topps-now-11 tanjiro-kamado-2020-wafer-1-1 lorcana-2023-first-chapter rachel-green-2025-kakawow-phantom-pfr-b-02
 """.split()
 
