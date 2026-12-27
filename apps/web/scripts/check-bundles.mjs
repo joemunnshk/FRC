@@ -25,7 +25,10 @@ for (const { id } of cards) {
   assert.equal(entry?.card?.id, id, name + ' missing ' + id)
   assert.equal(typeof entry.description, 'string', id)
   assert.ok(entry.context, id)
-  assert.ok(read('dist/cards/' + id + '/index.html').includes('/card-data/' + name + '?v=' + hashes[cardBundle(id)]), id)
+  const html = read('dist/cards/' + id + '/index.html')
+  assert.ok(html.includes('data-path="/cards/' + id + '/"'), id)
+  assert.equal(html.includes('class="detail-hook"'), Boolean(entry.hook), id)
+  assert.ok(html.includes('/card-data/' + name + '?v=' + hashes[cardBundle(id)]), id)
 }
 
 console.log(`Verified ${cards.length} card pages in ${names.length} bundles.`)
@@ -54,3 +57,49 @@ function verifySheets(folder, ids, paths, size) {
 const artwork = JSON.parse(read('src/data/pokemon-shares.json'))
 verifySheets('pokemon', dex.map(d => d.no), dex.map(d => artwork[d.no]), 240)
 verifySheets('heads', JSON.parse(read('src/data/heads.json')), JSON.parse(read('src/data/head-shares.json')), 160)
+
+// Enforce transfer budgets on the actual production chunks, including
+// dependencies that Vite preloads before the first route renders.
+const { gzipSync } = await import('node:zlib')
+const assets = readdirSync(join(root, 'dist/assets')).filter(name => name.endsWith('.js'))
+const size = name => gzipSync(readFileSync(join(root, 'dist/assets', name))).length
+const shell = read('dist/index.html').split('</head>')[0]
+const entry = new Set([...shell.matchAll(/(?:src|href)="\/assets\/([^"]+\.js)"/g)].map(m => m[1]))
+function budget(label, files, max) {
+  assert.ok(files.length, 'Missing ' + label)
+  const bytes = files.reduce((sum, name) => sum + size(name), 0)
+  console.log(label, bytes, 'gzip bytes of', max)
+  assert.ok(bytes <= max, label + ' exceeded its transfer budget')
+}
+budget('Initial JS', [...entry], 160000)
+budget('Suggestions', assets.filter(n => /^(suggestions|search)-/.test(n)), 280000)
+budget('Gallery data', assets.filter(n => /^(cards|search)-/.test(n)), 525000)
+assert.ok(read('dist/first-images.json').length < 12000)
+
+const directory = JSON.parse(read('node_modules/.tmp/franchise-index.json'))
+const originals = new Map(cards.map(card => [card.id, card]))
+for (const { slug, count, name } of directory) {
+  const page = JSON.parse(read('dist/franchise/' + slug + '/tiles.json'))
+  assert.equal(page.name, name)
+  assert.equal(page.cards.length, count)
+  for (const tile of page.cards) {
+    for (const key of ['character', 'franchise', 'image', 'year', 'setInfo'])
+      assert.equal(tile[key], originals.get(tile.id)[key], tile.id)
+  }
+}
+console.log('Verified', directory.length, 'franchise datasets.')
+
+// A lighter index must keep suggestion order and matching behaviour intact.
+const { module: compact } = await runnerImport(join(root, 'src/lib/suggestions.ts'))
+const { module: gallery } = await runnerImport(join(root, 'src/lib/cards.ts'))
+assert.equal(compact.cards.length, cards.length)
+cards.forEach((card, i) => {
+  const result = compact.cards[i]
+  assert.equal(result.id, card.id)
+  assert.equal(compact.iconicScore(result), gallery.iconicScore(card), card.id)
+})
+for (const query of ['spidey', 'charzard', 'pokémon', 'marvel', 'Bandai', 'ピカチュウ', '007', 'jedi']) {
+  assert.deepEqual(compact.cards.map(c => compact.searchTier(c, query)),
+    gallery.cards.map(c => gallery.searchTier(c, query)), query)
+}
+console.log('Verified compact search scores and matching against the full catalogue.')

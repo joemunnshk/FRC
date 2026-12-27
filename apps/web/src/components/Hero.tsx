@@ -83,7 +83,7 @@ export function Hero({ onRandom, heading, searching = false }: { onRandom?: () =
      photographs (about 1.1MB) to show one. Now it fetches the one on show and
      the next in line, and each change asks for the one after (UI review,
      12 Dec 2026). */
-  const [wanted, setWanted] = useState<Set<number>>(() => new Set([0, 1]))
+  const [wanted, setWanted] = useState<Set<number>>(() => new Set([0]))
   const atRef = useRef(0)
   atRef.current = at
 
@@ -112,19 +112,33 @@ export function Hero({ onRandom, heading, searching = false }: { onRandom?: () =
       ])
     }
     if (token !== pending.current) return
-    setWanted((w) => (w.has(i) && w.has((i + 1) % imgs.current.length) ? w : new Set([...w, i, (i + 1) % imgs.current.length])))
+    setWanted((w) => (w.has(i) ? w : new Set([...w, i])))
     setAt(i)
   }, [])
 
+  const [visible, setVisible] = useState(false)
   useEffect(() => {
-    if (chosen || paused) return
+    const el = root.current
+    if (!el || (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return
+    if (!window.IntersectionObserver) return setVisible(true)
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting))
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
+  useEffect(() => {
+    if (!visible || chosen || paused) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    let cancelled = false
+    void imgs.current[at]?.decode().catch(() => {}).then(() => {
+      if (!cancelled && !document.hidden) setWanted(w => new Set([...w, (at + 1) % slides.length]))
+    })
     const timer = window.setInterval(() => {
       if (document.hidden) return
       void show((atRef.current + 1) % slides.length)
     }, DWELL_MS)
-    return () => window.clearInterval(timer)
-  }, [chosen, paused, slides.length, show])
+    return () => { cancelled = true; window.clearInterval(timer) }
+  }, [at, visible, chosen, paused, slides.length, show])
 
   const card = slides[at].card
 

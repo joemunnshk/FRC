@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { franchisePages } from '../lib/franchises'
+import list from '../../node_modules/.tmp/franchise-index.json'
 import { FRANCHISES_TITLE, usePageTitle } from '../lib/pageTitle'
 
 export const Route = createFileRoute('/franchises')({
@@ -9,7 +9,6 @@ export const Route = createFileRoute('/franchises')({
 /** Every franchise with a page, A to Z, with how many characters each holds. */
 function FranchisesIndex() {
   usePageTitle(FRANCHISES_TITLE)
-  const list = [...franchisePages].sort((a, b) => a.name.localeCompare(b.name))
   return (
     <div className="new-page franchise-index">
       <Link to="/" className="back-link">
@@ -23,7 +22,7 @@ function FranchisesIndex() {
         {list.map((f) => (
           <li key={f.slug}>
             <Link to="/franchise/$slug/" params={{ slug: f.slug }}>
-              {f.name} <span className="franchise-list-count">{f.cards.length}</span>
+              {f.name} <span className="franchise-list-count">{f.count}</span>
             </Link>
           </li>
         ))}

@@ -1,3 +1,4 @@
+import questions from '../../node_modules/.tmp/questions.json?raw'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { cards } from '../lib/cards'
 import { usePageTitle } from '../lib/pageTitle'
@@ -17,7 +18,8 @@ export const Route = createFileRoute('/help')({
 })
 
 const fold = (value: string) => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
-const entries = cards.flatMap(card => leadsFor(card).map(lead => ({
+const notes: Record<string, string> = JSON.parse(questions)
+const entries = cards.flatMap(card => leadsFor({ ...card, note: notes[card.id] ?? '' }).map(lead => ({
   card, ...lead,
   index: fold([card.character, card.franchise, card.year, card.setInfo, lead.question, lead.context].join(' ')),
 }))).sort((a, b) => a.card.character.localeCompare(b.card.character, 'en'))

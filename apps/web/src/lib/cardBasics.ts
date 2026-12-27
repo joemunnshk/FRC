@@ -222,6 +222,7 @@ export interface Card {
    * faith. Empty when nothing is outstanding.
    */
   note: string
+  openQuestion?: boolean
   /**
    * 'info' when the note explains a choice that has been settled (why this
    * number and not another, a card shared with someone else) rather than

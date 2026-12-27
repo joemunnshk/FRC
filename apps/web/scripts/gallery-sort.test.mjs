@@ -35,3 +35,15 @@ test('Pokémon ranking uses species scores when a new card lacks a score', async
     assert.equal(iconicScore(unscored), iconicScore({ ...unscored, id: 'pokedex-0025' }))
   }
 })
+
+test('indexed Pokédex lookup keeps the original first match for every species', async () => {
+  const { module: { cards, pokemonList, pokemonListTcg, fold, isPokemonTcg } } =
+    await runnerImport(fileURLToPath(new URL('../src/lib/cards.ts', import.meta.url)))
+  for (const [i, entry] of pokemonList.entries()) {
+    const name = fold(entry.dex.name)
+    const original = category => cards.find(c => c.categories.includes(category) && fold(c.character) === name)
+    assert.equal(entry.virtual ? undefined : entry.id, original('pokemon')?.id, name)
+    const expected = entry.virtual || isPokemonTcg(entry) ? entry : original('pokemon-tcg')
+    assert.equal(pokemonListTcg[i].id, expected?.id ?? 'pokedex-' + String(entry.dex.no).padStart(4, '0'), name)
+  }
+})

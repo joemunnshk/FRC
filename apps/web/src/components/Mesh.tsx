@@ -227,11 +227,12 @@ export function Mesh({
       wake()
     }
 
+    const frameInterval = window.matchMedia('(pointer: coarse)').matches ? 64 : 31
     function tick(now: number) {
       frame = 0
       if (wander.on) {
         /* 30 frames a second is plenty for a drifting light. */
-        if (last && now - last < 31) {
+        if (last && now - last < frameInterval) {
           /* Between the light's steps, still follow a scroll every frame. */
           if (scroll && window.scrollY !== paintedY) paint()
           frame = requestAnimationFrame(tick)

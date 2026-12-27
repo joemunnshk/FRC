@@ -1,15 +1,12 @@
 import { thumbSrc } from '../lib/cardImages'
 import { useNavigate, useRouterState } from '@tanstack/react-router'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import type { Card } from '../lib/cardBasics'
+import type { SearchCard as Card } from '../lib/search'
 
-type CardsLib = typeof import('../lib/cards')
+type CardsLib = typeof import('../lib/suggestions')
 
-/** The card list, fetched the first time a search box is used, so pages
-    that never search do not carry the whole collection. */
-let libPromise: Promise<CardsLib> | null = null
-const loadLib = () => (libPromise ??= import('../lib/cards'))
-
+// Gallery routes already have the catalogue, including Pokédex-only entries.
+const loadLib = (gallery: boolean) => gallery ? import('../lib/cards') : import('../lib/suggestions')
 
 /** The lists the gallery serves, as paths. */
 const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/
@@ -99,7 +96,7 @@ export function SiteSearch({
   function wake() {
     if (!suggest) return
     setOpen(true)
-    if (!lib) void loadLib().then(setLib)
+    if (!lib || (inPokedex && !lib.pokemonList.length)) void loadLib(onList).then(setLib).catch(() => {})
   }
 
   function pick(card: Card) {

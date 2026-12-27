@@ -1,3 +1,5 @@
+import { useEffect } from 'react'
+import { saveOffline } from '../lib/offline'
 import { createFileRoute, notFound } from '@tanstack/react-router'
 import { CardDetail } from '../components/CardDetail'
 import { cardTitle, usePageTitle } from '../lib/pageTitle'
@@ -40,6 +42,10 @@ export const Route = createFileRoute('/cards/$cardId')({
  */
 function CardDetailPage() {
   const { card, context } = Route.useLoaderData()
+  useEffect(() => {
+    if (!import.meta.env.PROD || !('caches' in window) || !('serviceWorker' in navigator)) return
+    void saveOffline(card).catch(() => {}) // Private browsing or storage full
+  }, [card])
   usePageTitle(cardTitle(card.character, card.year))
   return <CardDetail card={card} context={context} />
 }

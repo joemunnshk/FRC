@@ -1,3 +1,4 @@
+import { TileMedia } from './TileMedia'
 import { thumbSrc } from '../lib/cardImages'
 import {
   Link,
@@ -109,9 +110,11 @@ import { phoneJump } from '../lib/phoneJump'
  * on a phone it does nothing: everything it knows is already on the tile.
  */
 function DexTile({
+  expanded,
   card,
   onOpen,
 }: {
+  expanded: boolean
   card: Card
   onOpen: () => void
 }) {
@@ -124,7 +127,7 @@ function DexTile({
         if (window.matchMedia('(min-width: 1024px)').matches) onOpen()
       }}
     >
-      <div className="tile-thumb">
+      <TileMedia expanded={expanded}>
         <img
           className="dex-art"
           src={dexArt(card)!}
@@ -135,7 +138,7 @@ function DexTile({
           decoding="async"
         />
         <span className="dex-uncarded">First card not yet identified</span>
-      </div>
+      </TileMedia>
       <div className="card-tile-info">
         <div className="franchise">
           <span className="franchise-name">{dexNumber(d)}</span>
@@ -1839,6 +1842,7 @@ export function HomePage() {
           if (card.virtual) {
             return (
               <DexTile
+                expanded={shown > FIRST_TILES}
                 key={card.id}
                 card={card}
                 onOpen={() => showCard(card.id)}
@@ -1882,7 +1886,7 @@ export function HomePage() {
                 e.currentTarget.classList.add('is-opening')
               }}
             >
-              <div className="tile-thumb">
+              <TileMedia expanded={shown > FIRST_TILES}>
                 {/* The gallery draws these at about 300px wide, so it loads the
                     480px thumbnail rather than the 800px original — a third of
                     the bytes for a tile nobody can tell apart. The card's own
@@ -1934,7 +1938,7 @@ export function HomePage() {
                   </div>
                   )
                 )}
-              </div>
+              </TileMedia>
               <div className="card-tile-info">
                 {/* Franchise, year, and the money when that is what we sorted by
                     — one mono line, the way a listing reads.

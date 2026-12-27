@@ -59,7 +59,7 @@ globalThis.window ??= {
    is rendered through this and written into the shell, so a deployed page is
    the real page rather than an empty div waiting for 132KB of JavaScript.
    The browser hydrates what is already there. */
-const { render, cardBundle, franchisePages } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
+const { render, cardBundle, franchisePages, headSrc, picturesIn } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
 
 /**
  * The rendered app, in the shell, with the page's own head.
@@ -69,22 +69,53 @@ const { render, cardBundle, franchisePages } = await import(pathToFileURL(join(r
  * or nothing matches and the render comes back as an empty string with no
  * error of any kind.
  */
-async function page(url, head) {
+// Cache only React markup. Rebuild document metadata, script URLs and
+// bundle versions every time, even when a card's content is unchanged.
+const cacheDir = join(root, 'node_modules/.tmp/card-markup')
+mkdirSync(cacheDir, { recursive: true })
+const digest = data => createHash('sha256').update(data).digest('hex')
+const inputs = readdirSync(join(root, 'src'), { recursive: true }).filter(name =>
+  /\.tsx?$/.test(name) || (/\.json$/.test(name) && !/\/(cards|card-details|hooks|bundle-hashes)\.json$/.test(name)))
+const revision = digest([...inputs.sort(), '../../../package-lock.json', '../package.json', '../vite.ssg.config.ts', '../vite.config.ts', '../scripts/prerender.mjs']
+  .map(name => digest(readFileSync(join(root, 'src', name)))).join('') + process.version)
+const entries = Object.assign({}, ...hashes.map((_, i) =>
+  JSON.parse(readFileSync(join(root, 'node_modules/.tmp/card-data', i + '.json'), 'utf8'))))
+let reused = 0
+const firstImages = {}
+async function page(url, head, id) {
   /* The router serves every page at its trailing-slash address and
      redirects the bare one. A redirect renders as an empty string, so
      /cards/x (no slash) shipped 1,898 card pages with nothing in them for a
      day before anyone looked (12 Dec 2026). Always ask for the slash form. */
   const path = url.split('?')[0]
   const slashed = path.endsWith('/') ? url : url.replace(path, path + '/')
-  const html = await render(`${BASE}${slashed}`.replace(/\/{2,}/g, '/'))
+  const file = id && join(cacheDir, id + '.json')
+  const key = id && digest(revision + JSON.stringify(entries[id]))
+  let html
+  if (file && !process.env.FRC_NO_CACHE && existsSync(file)) {
+    try {
+      const cached = JSON.parse(readFileSync(file, 'utf8'))
+      if (cached.key === key && digest(cached.html) === cached.hash) {
+        html = cached.html
+        reused++
+      }
+    } catch { /* Rebuild interrupted writes. */ }
+  }
+  const hit = !!html
+  if (!html) html = await render(`${BASE}${slashed}`.replace(/\/{2,}/g, '/'))
   if (html.length < 2000) throw new Error(`prerender: ${url} rendered almost nothing (${html.length} chars)`)
+  if (!hit && file && !process.env.FRC_NO_CACHE && !html.includes('<!--$!-->')) {
+    const value = JSON.stringify({ key, html, hash: digest(html) })
+    writeFileSync(file, value)
+  }
+  if (/^\/(?:rookies\/|franchise\/|universe\/|tcg\/|pokemon\/)?$/.test(slashed)) firstImages[slashed] = picturesIn(html)
   // Every head here brings its own <title>. The shell's placeholder title,
   // which sits under the marker, came along as well, so every page had two
   // and a crawler could take the generic one.
   return shell
     .replace(/\s*<title>[^<]*<\/title>/, '')
     .replace('<!--head-->', head)
-    .replace('<div id="root"></div>', `<div id="root">${html}</div>`)
+    .replace('<div id="root"></div>', `<div id="root" data-path="${slashed}">${html}</div>`)
 }
 
 /* The shell is read from dist/index.html and then that same file is
@@ -281,7 +312,7 @@ function head(c) {
 
 let written = 0
 for (const c of cards) {
-  let html = await page(`/cards/${c.id}`, head(c))
+  let html = await page(`/cards/${c.id}`, head(c), c.id)
   /* A Pokémon entry whose first card is named but not yet photographed is a
      thin page to a search engine. It stays reachable and followable, but is
      kept out of the index and the sitemap until it has a photograph. */
@@ -293,6 +324,7 @@ for (const c of cards) {
   written++
 }
 
+console.log('Reused', reused, 'prerendered card pages')
 // The home page gets the same treatment, and a sitemap so the card pages are
 // discoverable rather than merely reachable.
 // Counted from the data at build time rather than typed in. It had been a
@@ -619,6 +651,9 @@ for (const f of franchisePages) {
   const desc = `The first trading card ever printed for ${f.cards.length} ${f.name} characters, oldest first, from ${first.character} in ${first.year}. Including ${names}.`
   const url = `/franchise/${f.slug}/`
   mkdirSync(join(dist, 'franchise', f.slug), { recursive: true })
+  const tiles = f.cards.map(c => ({ id: c.id, character: c.character, image: c.image, year: c.year,
+    franchise: c.franchise, setInfo: c.setInfo, head: headSrc(c) }))
+  writeFileSync(join(dist, 'franchise', f.slug, 'tiles.json'), JSON.stringify({ name: f.name, cards: tiles }))
   writeFileSync(join(dist, 'franchise', f.slug, 'index.html'), await page(url, franchiseHead(title, desc, url)))
 }
 mkdirSync(join(dist, 'franchises'), { recursive: true })
@@ -686,6 +721,7 @@ const urls = [
       : [],
   )
   .concat(cards.filter((c) => !isThinPokemon(c)).map((c) => `  <url><loc>${SITE}/cards/${c.id}/</loc></url>`))
+writeFileSync(join(dist, 'first-images.json'), JSON.stringify(firstImages))
 writeFileSync(join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)

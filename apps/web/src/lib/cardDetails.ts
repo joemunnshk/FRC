@@ -82,7 +82,8 @@ export function loadDetail(id: string): Promise<CardDetail> {
         string,
         CardDetail
       >
-      detail = all[id]
+      const hooks = (await import('../data/hooks.json')).default as Record<string, string>
+      detail = hooks[id] ? { ...all[id], hook: hooks[id] } : all[id]
     } else {
       // Built sites pack the files into bundles (see cardBundle.ts).
       const n = cardBundle(id)
@@ -102,7 +103,8 @@ export function loadDetail(id: string): Promise<CardDetail> {
 }
 
 export async function loadFullCard(card: Card): Promise<FullCard> {
-  return { ...card, ...(await loadDetail(card.id)) }
+  const detail = await loadDetail(card.id)
+  return { ...card, ...pages.get(card.id)?.card, ...detail }
 }
 
 /**

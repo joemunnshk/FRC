@@ -1,17 +1,28 @@
+import { TileMedia } from '../components/TileMedia'
 import { thumbSrc } from '../lib/cardImages'
 import { createFileRoute, Link, notFound } from '@tanstack/react-router'
 import { franchiseTitle, usePageTitle } from '../lib/pageTitle'
-import type { Card } from '../lib/cards'
-import { headSrc } from '../lib/cards'
+import type { Card } from '../lib/cardBasics'
+
+type Tile = Pick<Card, 'id' | 'character' | 'image' | 'franchise' | 'year' | 'setInfo'> & { head: string | null }
+type Page = { name: string; cards: Tile[] }
 
 export const Route = createFileRoute('/franchise/$slug')({
   // Imported inside the loader so the collection stays out of the script
   // every page loads (the route table is in that script).
   loader: async ({ params }) => {
+    if (!import.meta.env.SSR && import.meta.env.PROD) {
+      if (!/^[a-z0-9-]+$/.test(params.slug)) throw notFound()
+      const response = await fetch('/franchise/' + params.slug + '/tiles.json')
+      if (response.status === 404 || !response.headers.get('content-type')?.includes('json')) throw notFound()
+      if (!response.ok) throw new Error('Franchise unavailable')
+      return await response.json() as Page
+    }
+    const { headSrc } = await import('../lib/cards')
     const { franchiseBySlug } = await import('../lib/franchises')
     const page = franchiseBySlug(params.slug)
     if (!page) throw notFound()
-    return page
+    return { name: page.name, cards: page.cards.map(c => ({ ...c, head: headSrc(c) })) } as Page
   },
   component: FranchisePageView,
 })
@@ -26,7 +37,7 @@ function FranchisePageView() {
   const page = Route.useLoaderData()
   usePageTitle(franchiseTitle(page.name))
   const first = page.cards[0]
-  const pictured = page.cards.filter((c: Card) => c.image).length
+  const pictured = page.cards.filter((c: Tile) => c.image).length
   return (
     <div className="new-page franchise-page">
       <Link to="/franchises/" className="back-link">
@@ -38,23 +49,23 @@ function FranchisePageView() {
         {pictured < page.cards.length && ` ${page.cards.length - pictured} have no photograph yet.`}
       </p>
       <div className="card-grid">
-        {page.cards.map((card: Card) => (
+        {page.cards.map((card: Tile) => (
           <Link key={card.id} to="/cards/$cardId/" params={{ cardId: card.id }} className="card-tile">
-            <div className="tile-thumb">
+            <TileMedia expanded={page.cards.length > 60}>
               {card.image ? (
                 <img src={thumbSrc(card.image)} alt={card.character} width={480} height={672} loading="lazy" decoding="async" />
               ) : (
                 <span className="related-blank" aria-hidden="true">?</span>
               )}
-            </div>
+            </TileMedia>
             <div className="card-tile-info">
               <div className="franchise">
                 <span className="franchise-name">{card.franchise}</span>
                 <span className="tile-year tabular">{card.year}</span>
               </div>
               <h2 className="tile-name">
-                {headSrc(card) && (
-                  <img className="head" src={headSrc(card)!} alt="" aria-hidden="true" width={34} height={34} loading="lazy" decoding="async" />
+                {card.head && (
+                  <img className="head" src={card.head!} alt="" aria-hidden="true" width={34} height={34} loading="lazy" decoding="async" />
                 )}
                 <span title={card.character}>{card.character}</span>
               </h2>

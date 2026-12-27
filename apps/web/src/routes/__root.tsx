@@ -10,22 +10,10 @@ import { LEGAL_READY } from '../lib/legal'
 import { SOCIAL } from '../lib/social'
 import SITE_STATS from '../data/site-stats.json'
 import { NOT_FOUND_TITLE, usePageTitle } from '../lib/pageTitle'
-import { warmBeforeLeaving } from '../lib/warmPage'
+import { warmLink } from '../lib/warmPage'
 import { isPhone, phoneJump } from '../lib/phoneJump'
 
-/* The address shown last. A page change waits for the next page's first
-   pictures (lib/warmPage.ts), so no page arrives as empty boxes; a change
-   to the query string alone, a filter or a card panel, never waits. */
-let shownPath: string | null = null
-
 export const Route = createRootRoute({
-  beforeLoad: async ({ location, cause }) => {
-    if (typeof window === 'undefined' || cause === 'preload') return
-    const from = shownPath
-    shownPath = location.pathname
-    if (from === null || from === location.pathname) return
-    await warmBeforeLeaving(location.pathname)
-  },
   component: RootLayout,
   notFoundComponent: NotFound,
 })
@@ -122,6 +110,14 @@ function PhoneChromeInset() {
 }
 
 function RootLayout() {
+  useEffect(() => {
+    if (!import.meta.env.PROD) return
+    const events = ['pointerenter', 'focusin', 'pointerdown']
+    for (const type of events) document.addEventListener(type, warmLink, true)
+    return () => {
+      for (const type of events) document.removeEventListener(type, warmLink, true)
+    }
+  }, [])
   const path = useRouterState({ select: (state) => state.location.pathname })
   /* On a card page the bar's correction link carries the card, so the form
      opens already knowing which entry is being questioned. */

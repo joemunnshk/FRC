@@ -80,3 +80,18 @@ for (const [n, entries] of buckets) {
   writeFileSync(join(root, 'node_modules/.tmp/card-data', n + '.json'), json)
 }
 writeFileSync(join(root, 'src/data/bundle-hashes.json'), JSON.stringify(hashes) + '\n')
+
+// Reuse production scoring and keep private detail fields out of suggestions.
+const { iconicScore } = await load('cards')
+const rows = cards.map(c => [c.id, c.character, c.franchise, c.year, c.setInfo, c.image,
+  c.categories, !!c.estimatedYear, iconicScore(c)])
+mkdirSync(join(root, 'node_modules/.tmp'), { recursive: true })
+writeFileSync(join(root, 'node_modules/.tmp/suggestions.json'), JSON.stringify(rows))
+
+const questions = cards.filter(c => c.note && c.noteKind !== 'info').map(c => [c.id, c.note])
+writeFileSync(join(root, 'node_modules/.tmp/questions.json'), JSON.stringify(Object.fromEntries(questions)))
+
+const { franchisePages } = await load('franchises')
+const index = franchisePages.map(({ slug, name, cards }) => ({ slug, name, count: cards.length }))
+  .sort((a, b) => a.name.localeCompare(b.name, 'en'))
+writeFileSync(join(root, 'node_modules/.tmp/franchise-index.json'), JSON.stringify(index))

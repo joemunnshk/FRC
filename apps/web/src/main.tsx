@@ -1,5 +1,5 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import { createRouter, RouterProvider } from '@tanstack/react-router'
 import './index.css'
 import './eggs.css'
@@ -55,20 +55,13 @@ const app = (
    throw it away and rebuild the page from nothing, which is the flash of
    empty screen this was meant to remove. The branch exists because `vite
    dev` serves the bare shell, where there is nothing to hydrate. */
-if (root.hasChildNodes()) {
-  /* Render over the prerendered markup rather than adopting it.
-  
-     hydrateRoot belongs here and cannot be used yet: the router renders a
-     different tree on the server than in the browser, down to a module that
-     reports which side it is on, so React finds a mismatch, reports it and
-     rebuilds the page anyway. Doing that deliberately costs exactly the same
-     work and does not throw. vite.ssg.config.ts has the detail.
-     
-     What the prerendered HTML is for is unaffected: it is what a crawler
-     reads and what a reader without JavaScript gets, and it is on screen
-     before this runs. */
-  root.replaceChildren()
-  createRoot(root).render(app)
+if (root.hasChildNodes() && root.dataset.path === location.pathname && !location.search) {
+  router.ssr = { manifest: undefined }
+  await router.load()
+  hydrateRoot(root, app)
 } else {
   createRoot(root).render(app)
+}
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  void navigator.serviceWorker.register('/offline.js').catch(() => {})
 }

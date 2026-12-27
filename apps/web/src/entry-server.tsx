@@ -47,3 +47,6 @@ export async function render(url: string): Promise<string> {
   )
 }
 export { cardBundle } from './lib/cardBundle'
+
+export { headSrc } from './lib/cards'
+export { picturesIn } from './lib/warmPage'
