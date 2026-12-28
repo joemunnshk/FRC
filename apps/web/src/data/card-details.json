@@ -130476,5 +130476,64 @@
         "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants"
       }
     ]
+  },
+  "norbert-2001-wizards-tcg-4": {
+    "description": "Look between the slats of the crate Harry and Hermione are carrying. One eye peers out, and a curled tail hangs over the side. That’s Norbert, Hagrid’s baby Norwegian Ridgeback.",
+    "funFacts": [
+      "Daren Bader illustrated the escape.",
+      "Norbert’s own card is #30 in the same set."
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Card Game Collector, Base Set #4/116 ‘Dragon’s Escape’",
+        "url": "https://www.cardgamecollector.com/harry-potter-tcg/single/dragons-escape.html"
+      },
+      {
+        "label": "Jeff Allender, UK Chocolate Frog checklist",
+        "url": "https://www.nslists.com/hpchfruk.htm"
+      }
+    ]
+  },
+  "norbert-2001-wizards-tcg-30": {
+    "description": "Scott Lewis drew Norbert breaking out of a chained crate, smoke curling from the dragon’s nostrils. This is the first card in the set to give Norbert the title.",
+    "funFacts": [
+      "Norbert deals five damage each turn."
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Card Game Collector, Base Set #30/116 ‘Norbert’",
+        "url": "https://www.cardgamecollector.com/harry-potter-tcg/single/norbert.html"
+      }
+    ]
+  },
+  "firenze-2002-wizards-tcg-25": {
+    "description": "Harry clings to Firenze as the centaur gallops through the Forbidden Forest. The title calls him simply ‘the Centaur’. It’s the rescue scene that identifies him.",
+    "funFacts": [
+      "Ken Steacy illustrated the card.",
+      "While this Adventure is in play, opposing creatures deal no damage."
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Card Game Collector, Adventures at Hogwarts #25/80 ‘Riding the Centaur’",
+        "url": "https://www.cardgamecollector.com/harry-potter-tcg/single/riding-the-centaur.html"
+      },
+      {
+        "label": "The Harry Potter Lexicon, Firenze’s rescue of Harry",
+        "url": "https://www.hp-lexicon.org/character/firenze/"
+      },
+      {
+        "label": "Hoarders, 2001 Centaur Chocolate Frog card",
+        "url": "https://www.hoarders.co.uk/products/harry-potter-chocolate-frog-card-centaur-2001"
+      }
+    ]
   }
 }
