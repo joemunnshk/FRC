@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { createRouter, RouterProvider } from '@tanstack/react-router'
 import './index.css'
+import './archive.css'
 import './eggs.css'
 import { routeTree } from './routeTree.gen'
 

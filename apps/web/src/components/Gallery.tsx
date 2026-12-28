@@ -12,7 +12,7 @@ import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useSta
 import RULES from '../data/method-rules.json'
 import SIDEWAYS from '../data/sideways.json'
 import { headlinePrice } from '../lib/cardBasics'
-import { createPortal, flushSync } from 'react-dom'
+import { flushSync } from 'react-dom'
 import {
   cards,
   cardsInTab,
@@ -516,40 +516,6 @@ export function HomePage() {
   const [search, setSearch] = useState(urlQuery)
   const searchRef = useRef<HTMLInputElement>(null)
 
-  /**
-   * Phones only: the dropdowns and tickboxes stay put away until the Filters
-   * button opens them (Joe, 9 Dec 2026). Above 640px they always show, and
-   * this does nothing.
-   */
-  const [showFilters, setShowFilters] = useState(false)
-  /* The phone bottom bar's slot (routes/__root.tsx), for Filters and Random. */
-  const [bottomSlot, setBottomSlot] = useState<HTMLElement | null>(null)
-  useEffect(() => {
-    setBottomSlot(document.getElementById('bottombar-slot'))
-  }, [])
-
-  /* On a phone the tickboxes are a dropdown beside Sort: stacked on the page
-     they pushed the cards down by a row each. */
-  const [showTicks, setShowTicks] = useState(false)
-  const ticksRef = useRef<HTMLDivElement>(null)
-  useEffect(() => {
-    if (!showTicks) return
-    const away = (e: PointerEvent) => {
-      if (!ticksRef.current?.contains(e.target as Node)) setShowTicks(false)
-    }
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key !== 'Escape') return
-      setShowTicks(false)
-      ticksRef.current?.querySelector('button')?.focus()
-    }
-    document.addEventListener('pointerdown', away)
-    document.addEventListener('keydown', onKey)
-    return () => {
-      document.removeEventListener('pointerdown', away)
-      document.removeEventListener('keydown', onKey)
-    }
-  }, [showTicks])
-
 
   /* The explanation opened by the (i) beside a tickbox. It holds a link, so
      it opens on a press and stays until the next one. */
@@ -578,9 +544,8 @@ export function HomePage() {
     if (prevQuery.current === urlQuery) return
     prevQuery.current = urlQuery
     const grid = document.querySelector<HTMLElement>('.card-grid:not(.is-hidden)') ?? document.querySelector<HTMLElement>('.empty-state')
-    const bar = toolbarRef.current
-    if (!grid || !bar) return
-    const pinned = bar.getBoundingClientRect().bottom
+    if (!grid) return
+    const pinned = document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 0
     if (grid.getBoundingClientRect().top < pinned) {
       window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - pinned - 8 })
     }
@@ -602,47 +567,8 @@ export function HomePage() {
   // "/" jumps to the search box, the way it does in every database UI.
   // "/" focuses the search box in the top bar (routes/__root.tsx).
 
-  /* The checklist's column headers are sticky at the top of the viewport,
-     which on a desktop is behind the sticky toolbar: scroll two rows and
-     YEAR / CHARACTER / UNIVERSE / SET / VALUE disappear under it, in a
-     328-row table where the whole point is knowing which column is which.
-     The toolbar's height is not a constant — it reflows with the window and
-     grows a line when a filter narrows the list — so it is measured rather
-     than guessed, and published as a custom property the stylesheet reads.
-     On a phone the toolbar is not sticky and the media query sets it back
-     to zero. */
   const toolbarRef = useRef<HTMLDivElement>(null)
   const toolbarAnchor = useRef<HTMLDivElement>(null)
-  /* The list definition opened by a tap on a pill's "i" (touch screens). */
-  const [tipOpen, setTipOpen] = useState<Tab | null>(null)
-  useEffect(() => {
-    if (!tipOpen) return
-    // Any other tap, or a scroll, puts it away.
-    const close = (e: Event) => {
-      if (e.type === 'pointerdown' && (e.target as Element).closest?.('.tab-info-hit')) return
-      setTipOpen(null)
-    }
-    document.addEventListener('pointerdown', close)
-    window.addEventListener('scroll', close, { passive: true })
-    return () => {
-      document.removeEventListener('pointerdown', close)
-      window.removeEventListener('scroll', close)
-    }
-  }, [tipOpen])
-  useEffect(() => {
-    const el = toolbarRef.current
-    if (!el || typeof ResizeObserver === 'undefined') return
-    const publish = () =>
-      document.documentElement.style.setProperty(
-        '--toolbar-h',
-        `${Math.ceil(el.getBoundingClientRect().height)}px`,
-      )
-    publish()
-    const ro = new ResizeObserver(publish)
-    ro.observe(el)
-    return () => ro.disconnect()
-  }, [])
-
   /* Easter eggs. Typed with nothing focused, or typed into the search box
      and entered — see lib/eggs.ts for why Enter rather than the typing. */
   const egg = useEasterEggs({
@@ -786,24 +712,6 @@ export function HomePage() {
     update({ card: undefined })
   }, [])
 
-  /* Once the toolbar pins under the header, the Include switches and an
-     empty count slot fold away below 1280px wide: pinned, they took up to
-     41% of a 1024 x 768 window. They come back at the top of the list. */
-  /* The list titles scroll away with the page; only the filters stay
-     pinned (Joe, 13 Dec). The toolbar's sticky offset is lifted by the
-     titles' height, so they pass under the header and the filters pin. */
-  const tabsRowRef = useRef<HTMLDivElement | null>(null)
-  useLayoutEffect(() => {
-    const row = tabsRowRef.current
-    const bar = toolbarRef.current
-    if (!row || !bar) return
-    const set = () => bar.style.setProperty('--tabs-h', `${row.offsetHeight}px`)
-    set()
-    const ro = new ResizeObserver(set)
-    ro.observe(row)
-    return () => ro.disconnect()
-  }, [])
-
   /* A click anywhere in a dropdown's pill, its label included, opens the
      list, not only a click on the value (Joe, 13 Dec). */
   useEffect(() => {
@@ -814,12 +722,12 @@ export function HomePage() {
       if (t.closest('select')) return
       /* The switches too: a click in the box's own padding, outside the
          label, flips it, as a click on the word does. Not the (i). */
-      const row = t.closest('.ticks .tick-row')
+      const row = t.closest('.inclusions .tick-row')
       if (row && !t.closest('.tick-info, .tick-tip, label')) {
         row.querySelector<HTMLInputElement>('input[type="checkbox"]')?.click()
         return
       }
-      const pill = t.closest('.pill-select')
+      const pill = t.closest('.archive-select')
       const sel = pill?.querySelector('select')
       if (!sel) return
       e.preventDefault()
@@ -830,34 +738,25 @@ export function HomePage() {
         /* Older browsers: the focus above is the fallback. */
       }
     }
+    const extra = bar.querySelector<HTMLDetailsElement>('.extra-options')
+    const dismiss = (event: Event) => {
+      if (extra?.open && !extra.contains(event.target as Node)) extra.open = false
+    }
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape' && extra?.open) {
+        extra.open = false
+        extra.querySelector('summary')?.focus()
+      }
+    }
     bar.addEventListener('click', onClick)
-    return () => bar.removeEventListener('click', onClick)
-  }, [])
-
-  const sentinelRef = useRef<HTMLDivElement | null>(null)
-  const [stuck, setStuck] = useState(false)
-  useEffect(() => {
-    const el = sentinelRef.current
-    const bar = toolbarRef.current
-    if (!el || !bar) return
-    let frame = 0
-    const check = () => {
-      frame = 0
-      /* Pinned once the toolbar has reached its sticky offset, the
-         header's height, which is what its own `top` resolves to. */
-      const pinAt = parseFloat(getComputedStyle(bar).top) || 0
-      setStuck(el.getBoundingClientRect().top < pinAt - 1)
-    }
-    const onScroll = () => {
-      if (!frame) frame = requestAnimationFrame(check)
-    }
-    check()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll)
+    document.addEventListener('pointerdown', dismiss)
+    document.addEventListener('focusin', dismiss)
+    document.addEventListener('keydown', escape)
     return () => {
-      window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
-      if (frame) cancelAnimationFrame(frame)
+      bar.removeEventListener('click', onClick)
+      document.removeEventListener('pointerdown', dismiss)
+      document.removeEventListener('focusin', dismiss)
+      document.removeEventListener('keydown', escape)
     }
   }, [])
 
@@ -871,7 +770,7 @@ export function HomePage() {
     if (!overlayOpen) return
     const active = document.activeElement
     returnFocus.current = active instanceof HTMLElement && active !== document.body ? active : null
-    const behind = document.querySelectorAll<HTMLElement>('.skip-link, .topbar, .hero, .toolbar, .card-grid, .show-more, .site-foot, .back-top, .bottombar')
+    const behind = document.querySelectorAll<HTMLElement>('.skip-link, .topbar, .archive-intro, .archive-tools, .card-grid, .show-more, .site-foot, .back-top, .bottombar')
     behind.forEach((el) => el.setAttribute('inert', ''))
     sheetRef.current?.focus({ preventScroll: true })
     return () => {
@@ -980,11 +879,6 @@ export function HomePage() {
     requestedUniverse !== 'All' && universes.some(([name]) => name === requestedUniverse)
       ? requestedUniverse
       : 'All'
-
-  /** Whether anything inside the collapsed drawer is actually doing work. */
-  const ticksChanged = tcgOnly || cardsOnly || noOddballs || noCameos || !picturesOnly
-  const filtersChanged =
-    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || noCameos || !picturesOnly || sort !== DEFAULT_SORT[tab] || hallOn
 
   const matches = useCallback(
     (card: Card) => {
@@ -1197,7 +1091,6 @@ export function HomePage() {
     // The Pokédex opens in full, even from a search or Hall of Fame.
     if (next === 'pokemon' || isPokemon) {
       setSearch('')
-      setShowTicks(false)
       navigate({ to: listPath(next, view), search: {}, resetScroll: false } as unknown as NavArgs)
     } else {
       goTo(next, view, { sort: DEFAULT_SORT[next] })
@@ -1214,10 +1107,7 @@ export function HomePage() {
       // The pinned bar, plus the strip it keeps clear of an iPhone's Dynamic
       // Island (#root's top padding, which is 0 elsewhere).
       const root = document.getElementById('root')
-      const header =
-        (Number.parseFloat(
-          getComputedStyle(document.documentElement).getPropertyValue('--hc'),
-        ) || 0) + (root ? Number.parseFloat(getComputedStyle(root).paddingTop) || 0 : 0)
+      const header = (document.querySelector('.topbar')?.getBoundingClientRect().height ?? 0) + (root ? Number.parseFloat(getComputedStyle(root).paddingTop) || 0 : 0)
       const listTop = anchor.getBoundingClientRect().top + window.scrollY - header
       if (window.scrollY > listTop) window.scrollTo({ top: listTop, behavior: 'auto' })
     }
@@ -1265,7 +1155,20 @@ export function HomePage() {
   const listButtons = (
     <>
       <button type="button" className={allOn ? 'on' : undefined} aria-pressed={allOn} onClick={showAll}>
-        All
+        <svg
+          aria-hidden="true"
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinejoin="round"
+          strokeLinecap="round"
+        >
+          <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />
+        </svg>
+        All cards
       </button>
       <button
         type="button"
@@ -1273,6 +1176,19 @@ export function HomePage() {
         aria-pressed={hallOn}
         onClick={() => update({ hall: hallOn ? undefined : true })}
       >
+        <svg
+          aria-hidden="true"
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinejoin="round"
+          strokeLinecap="round"
+        >
+          <path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 7 5 7M18 5h4q0 7-5 7M12 15v5m-5 1h10" />
+        </svg>
         Hall of Fame
       </button>
       {hasFirsts && (
@@ -1282,6 +1198,19 @@ export function HomePage() {
           aria-pressed={tab === 'universe'}
           onClick={() => switchTab(tab === 'universe' ? 'rookies' : 'universe')}
         >
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.8"
+            strokeLinejoin="round"
+            strokeLinecap="round"
+          >
+            <path d="M4 21V4l5-1 7 2 5-1v11l-5 1-7-2-5 1" />
+          </svg>
           Franchise firsts
         </button>
       )}
@@ -1292,12 +1221,24 @@ export function HomePage() {
           aria-pressed={isPokemon}
           onClick={() => switchTab('pokemon')}
         >
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.8"
+            strokeLinejoin="round"
+            strokeLinecap="round"
+          >
+            <path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h6m8 0h6M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0" />
+          </svg>
           Pokémon
         </button>
       )}
     </>
   )
-
 
   if (unknownList) {
     return (
@@ -1305,8 +1246,7 @@ export function HomePage() {
         <p className="not-found-code">404</p>
         <h1>No list by that name</h1>
         <p className="not-found-note">
-          The collection comes in four lists: rookies, franchise firsts, trading card games and
-          Pokémon.
+          The collection comes in four lists: rookies, franchise firsts, trading card games and Pokémon.
         </p>
         <Link to="/" className="not-found-link">
           Browse all {cards.length} cards
@@ -1317,10 +1257,7 @@ export function HomePage() {
 
   return (
     <>
-      {/* The introduction belongs to the front page only: the rookies,
-          as a gallery. On the other lists and in the checklist a reader is
-          already working, and a hero above the controls is in the way. */}
-      {showHero && <Hero onRandom={openRandom} heading={tab === 'rookies' ? undefined : TAB_LABELS[tab]} searching={searching} />}
+      {showHero && <Hero tab={tab} />}
       {/* Off the front page, the list names itself in a big condensed title
           with its count under it, as octagon.cards heads its pages (Joe,
           13 Dec). */}
@@ -1334,91 +1271,106 @@ export function HomePage() {
           </p>
         </header>
       )}
-      {/* Where the toolbar sits in the page before it sticks. Switching list
-          scrolls back to here, and no further. */}
+      {/* Switching lists scrolls back to the collection controls. */}
       <div ref={toolbarAnchor} aria-hidden="true" />
-      <div className="toolbar-sentinel" ref={sentinelRef} aria-hidden="true" />
-      <div className={`toolbar${stuck ? ' is-stuck' : ''}`} ref={toolbarRef}>
-        {/* These were role="tablist" / role="tab" / aria-selected, but the
-            pattern was only half built: no tabpanel, no aria-controls, no
-            roving tabindex and no arrow-key handler, so a screen reader
-            announced "tab, 1 of 3" pointing at nothing and the keys a tablist
-            promises did nothing. They are three filter buttons, so they are
-            marked as three filter buttons, matching the view toggle below. */}
-        {/* Which list, and how to look at it, on one line. The view toggle
-            used to sit at the bottom of the controls, two rows below the
-            thing it changes. */}
-        <div className="tabs-row" ref={tabsRowRef}>
-        <div className="tabs-row-end">
-        {/* The filter count on wide windows: in the free run of the list
-            row, left of Random, taking no space in the flow. The controls
-            row has no room to spare on Pokemon, where three filters stand
-            in for Universe. Only one of the two copies is ever displayed,
-            so a reader hears it once. */}
-        <div className="result-count result-count-tabs" role="status">
-          {countText}
+      <div className="archive-tools" ref={toolbarRef}>
+        <div className="collections" role="group" aria-label="Collection">
+          {listButtons}
         </div>
-        {/* Sits beside the view toggle rather than inside it: the toggle is a
-            two-state control and this is an action, so it gets its own box. */}
-        <button type="button" className="random-btn" onClick={openRandom}>
-          <span aria-hidden="true" className="random-die">
-            {/* Five pips, so it reads as a die at 14px rather than as a
-                generic square. */}
-            <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor">
-              <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none"
-                    stroke="currentColor" strokeWidth="1.5" />
-              <circle cx="4.6" cy="4.6" r="1.25" />
-              <circle cx="11.4" cy="4.6" r="1.25" />
-              <circle cx="8" cy="8" r="1.25" />
-              <circle cx="4.6" cy="11.4" r="1.25" />
-              <circle cx="11.4" cy="11.4" r="1.25" />
-            </svg>
-          </span>
-          Random
-        </button>
-
-        {/* A segmented control. data-view drives the sliding thumb behind
-            the two labels, so the selection moves rather than blinks. */}
-        <div
-          className={`view-toggle${showFilters ? ' filters-open' : ''}`}
-          role="group"
-          aria-label="Filters"
-        >
-          {/* Phones only: one button that opens and closes the filters.
-              It shared a switch with a Gallery button until the checklist
-              view was removed (Joe, 12 Dec 2026). */}
-          <button
-            type="button"
-            className="filters-btn"
-            aria-expanded={showFilters}
-            aria-controls="list-controls"
-            onClick={() => setShowFilters((open) => !open)}
-          >
-            <svg className="filters-icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
-              <path d="M2 4.5h6M11 4.5h3M2 11.5h2M7 11.5h7" />
-              <circle cx="9.5" cy="4.5" r="1.5" />
-              <circle cx="5.5" cy="11.5" r="1.5" />
-            </svg>
-            Filters
-            {/* Says a filter is on while they are put away. */}
-            {!showFilters && filtersChanged && <span className="filters-dot" aria-hidden="true" />}
-            {!showFilters && filtersChanged && <span className="sr-only"> (filters applied)</span>}
-          </button>
+        <div className="inclusions" role="group" aria-label="Include card types">
+          <span>Include</span>
+          {hasStickers && (
+            <TickRow id="stickers" label="Stickers" open={tickTip === 'stickers'} onToggle={setTickTip}>
+              <label className="include-switch">
+                <input
+                  type="checkbox"
+                  role="switch"
+                  checked={!cardsOnly}
+                  onChange={(e) => update({ cards: e.target.checked ? undefined : true })}
+                />
+                <span>Stickers</span>
+              </label>
+            </TickRow>
+          )}
+          {hasOddballs && (
+            <TickRow id="oddballs" label="Oddballs" open={tickTip === 'oddballs'} onToggle={setTickTip}>
+              <label className="include-switch">
+                <input
+                  type="checkbox"
+                  role="switch"
+                  checked={!noOddballs}
+                  onChange={(e) => update({ odd: e.target.checked ? undefined : true })}
+                />
+                <span>Oddballs</span>
+              </label>
+            </TickRow>
+          )}
+          {hasCameos && (
+            <TickRow id="cameos" label="Cameos" open={tickTip === 'cameos'} onToggle={setTickTip}>
+              <label className="include-switch">
+                <input
+                  type="checkbox"
+                  role="switch"
+                  checked={!noCameos}
+                  onChange={(e) => update({ cameo: e.target.checked ? undefined : true })}
+                />
+                <span>Cameos</span>
+              </label>
+            </TickRow>
+          )}
+          <details className="extra-options">
+            <summary aria-label="More filters" title="More filters">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                aria-hidden="true"
+              >
+                <path d="M2 6h8m4 0h4M2 14h4m4 0h8" />
+                <circle cx="12" cy="6" r="2" />
+                <circle cx="8" cy="14" r="2" />
+              </svg>
+            </summary>
+            <div>
+              <TickRow id="pictures" label="No picture" open={tickTip === 'pictures'} onToggle={setTickTip}>
+                <label className="include-switch">
+                  <input
+                    type="checkbox"
+                    role="switch"
+                    checked={!picturesOnly}
+                    onChange={(e) => update({ nopics: e.target.checked ? true : undefined })}
+                  />
+                  <span>No picture</span>
+                </label>
+              </TickRow>
+              {/* Not an include: it swaps each Pokémon's card for its first
+                game card, so it sits apart at the end of the row. */}
+              {isPokemon && (
+                <TickRow id="tcg" label="Pokémon TCG only" open={tickTip === 'tcg'} onToggle={setTickTip}>
+                  <label className="include-switch tick-apart">
+                    <input
+                      type="checkbox"
+                      role="switch"
+                      checked={tcgOnly}
+                      onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
+                    />
+                    {/* "Pokémon" drops on narrower screens, so the Pokémon
+                      list's filters keep to one line (Joe, 13 Dec). */}
+                    <span>
+                      <span className="tcg-full">Pokémon </span>TCG only
+                    </span>
+                  </label>
+                </TickRow>
+              )}
+              <Link to="/method/">What counts? ↗</Link>
+            </div>
+          </details>
         </div>
-        </div>
-        </div>
-
-        {/* Phones hide the (i) on each tab, so the list on screen says what
-            it is in one line under them. */}
-        <p className="tab-caption">{TAB_BLURBS[tab]}</p>
-
-        <div id="list-controls" className={`controls${showFilters ? '' : ' is-collapsed'}`}>
-          {/* Universe and Sort carry visible mono labels; search carried only
-              a placeholder, which vanishes on the first keystroke and gave the
-              control no accessible name at all. Same label as its neighbours
-              now, and the placeholder drops to the example it should always
-              have been. */}
-          <label className="control search-control">
+        <div className="archive-fields">
+          <label className="archive-query">
             {/* Still the accessible name; no longer a visible word above the
                 field. The magnifier and the placeholder say what it is. */}
             <span className="sr-only">Search</span>
@@ -1438,7 +1390,7 @@ export function HomePage() {
                 autoComplete="off"
                 autoCorrect="off"
                 spellCheck={false}
-                placeholder={SEARCH_EXAMPLES[tab]}
+                placeholder={tab === 'rookies' ? 'Search characters, franchises, sets' : SEARCH_EXAMPLES[tab]}
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
               />
@@ -1459,23 +1411,17 @@ export function HomePage() {
                     <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
                   </svg>
                 </button>
-              ) : (
-                <kbd className="search-hint" aria-hidden="true">
-                  /
-                </kbd>
-              )}
+              ) : null}
             </span>
           </label>
 
-          {/* The control filters by universe — Disney, Marvel — not by the
-              franchise field, so the label says universe. */}
           {isPokemon ? (
             /* Three filters in place of Universe: the whole list is one
                universe, and these are the three ways players actually sort
                the Pokédex. Each is the width the Universe pill was not, but
                fixed, so moving between lists moves nothing else. */
             <>
-              <label className="control pill-select w-dex">
+              <label className="archive-select w-dex">
                 <span className="pill-label">Gen</span>
                 <select value={gen ?? ''} onChange={(e) => update({ gen: e.target.value || undefined })}>
                   <option value="">All</option>
@@ -1486,7 +1432,7 @@ export function HomePage() {
                   ))}
                 </select>
               </label>
-              <label className="control pill-select w-dex">
+              <label className="archive-select w-dex">
                 <span className="pill-label">Region</span>
                 <select value={region ?? ''} onChange={(e) => update({ region: e.target.value || undefined })}>
                   <option value="">All</option>
@@ -1497,7 +1443,7 @@ export function HomePage() {
                   ))}
                 </select>
               </label>
-              <label className="control pill-select w-dex">
+              <label className="archive-select w-dex">
                 <span className="pill-label">Type</span>
                 <select value={dexType ?? ''} onChange={(e) => update({ type: e.target.value || undefined })}>
                   <option value="">All</option>
@@ -1510,23 +1456,27 @@ export function HomePage() {
               </label>
             </>
           ) : (
-            <label className="control pill-select w-universe">
+            <label className="archive-select w-universe">
               <span className="pill-label">Franchise</span>
               <select value={universe} onChange={(e) => update({ universe: e.target.value })}>
-                <option value="All">All ({inTab.length})</option>
+                <option value="All">All franchises</option>
                 {universes.map(([name, count]) => (
                   <option key={name} value={name}>
                     {/* Every franchise has one first, so a count there says nothing. */}
-                    {franchiseLabel(name)}{tab === 'universe' ? '' : ` (${count})`}
+                    {franchiseLabel(name)}
+                    {tab === 'universe' ? '' : ` (${count})`}
                   </option>
                 ))}
               </select>
             </label>
           )}
 
-          <label className="control pill-select w-sort">
+          <label className="archive-select w-sort">
             <span className="pill-label">Sort</span>
-            <select value={shownSort(sort, universe)} onChange={(e) => update({ sort: e.target.value as SortKey })}>
+            <select
+              value={shownSort(sort, universe)}
+              onChange={(e) => update({ sort: e.target.value as SortKey })}
+            >
               {isPokemon && <option value="dex">Pokédex order</option>}
               <option value="iconic">Most iconic</option>
               <option value="iconic-low">Least iconic</option>
@@ -1541,165 +1491,32 @@ export function HomePage() {
               <option value="pop-low">Fewest PSA graded</option>
             </select>
           </label>
-
-          {/* Desktop: which list, as one group. Phones use the Options list below. */}
-          <div className="list-seg" role="group" aria-label="List">
-            {listButtons}
-          </div>
-
-          {/* The switches: their own row under the dropdowns on a desktop,
-              an "Include" list in a dropdown on a phone. Each one says what
-              is shown, so on means "in the list". The URL still records the
-              hide flags, so old links keep working. */}
-          <div className="ticks-wrap" ref={ticksRef}>
-          <button
-            type="button"
-            className="ticks-toggle"
-            aria-expanded={showTicks}
-            aria-controls="tick-options"
-            onClick={() => setShowTicks((open) => !open)}
-          >
-            Options
-            {ticksChanged && <span className="filters-dot" aria-hidden="true" />}
-            {ticksChanged && <span className="sr-only"> (changed)</span>}
-            <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
-              <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </button>
-          {/* Same box as the switches beside it. On, the grid is this list's
-              first 100 cards in Most iconic order. */}
-          <button
-            type="button"
-            className={`hof-btn${hallOn ? ' on' : ''}`}
-            aria-pressed={hallOn}
-            onClick={() => update({ hall: hallOn ? undefined : true })}
-          >
-            <span>Hall of Fame</span>
-          </button>
-          <div id="tick-options" className={`ticks${showTicks ? ' is-open' : ''}`} role="group" aria-labelledby="ticks-label">
-            <span id="ticks-label" className="ticks-label">Show</span>
-            {/* Franchise firsts narrows Rookies to each franchise's first
-                card. It was a list of its own in the Collections menu; the
-                list and its address are unchanged, the switch moves between
-                the two (Joe, 13 Dec). */}
-            {hasFirsts && (
-              <TickRow id="firsts" label="Franchise firsts" open={tickTip === 'firsts'} onToggle={setTickTip} body={TAB_BLURBS.universe}>
-                <label className="control tick">
-                  <input
-                    type="checkbox"
-                    role="switch"
-                    checked={tab === 'universe'}
-                    onChange={(e) => switchTab(e.target.checked ? 'universe' : 'rookies')}
-                  />
-                  <span>Franchise firsts</span>
-                </label>
-              </TickRow>
-            )}
-            {hasFirsts && (
-              <TickRow id="pokemon" label="Pokémon" open={tickTip === 'pokemon'} onToggle={setTickTip} body={TAB_BLURBS.pokemon}>
-                <label className="control tick">
-                  <input
-                    type="checkbox"
-                    role="switch"
-                    checked={isPokemon}
-                    onChange={(e) => switchTab(e.target.checked ? 'pokemon' : 'rookies')}
-                  />
-                  <span>Pokémon</span>
-                </label>
-              </TickRow>
-            )}
-            {/* Stickers are graded and count as firsts here, but some
-                collectors want cardboard only. */}
-            {hasStickers && (
-              <TickRow id="stickers" label="Stickers" open={tickTip === 'stickers'} onToggle={setTickTip}>
-                <label className="control tick">
-                  <input
-                    type="checkbox"
-                    role="switch"
-                    checked={!cardsOnly}
-                    onChange={(e) => update({ cards: e.target.checked ? undefined : true })}
-                  />
-                  <span>Stickers</span>
-                </label>
-              </TickRow>
-            )}
-            {hasOddballs && (
-              <TickRow id="oddballs" label="Oddballs" open={tickTip === 'oddballs'} onToggle={setTickTip}>
-                <label className="control tick">
-                  <input
-                    type="checkbox"
-                    role="switch"
-                    checked={!noOddballs}
-                    onChange={(e) => update({ odd: e.target.checked ? undefined : true })}
-                  />
-                  <span>Oddballs</span>
-                </label>
-              </TickRow>
-            )}
-            {hasCameos && (
-              <TickRow id="cameos" label="Cameos" open={tickTip === 'cameos'} onToggle={setTickTip}>
-                <label className="control tick">
-                  <input
-                    type="checkbox"
-                    role="switch"
-                    checked={!noCameos}
-                    onChange={(e) => update({ cameo: e.target.checked ? undefined : true })}
-                  />
-                  <span>Cameos</span>
-                </label>
-              </TickRow>
-            )}
-            <TickRow id="pictures" label="No picture" open={tickTip === 'pictures'} onToggle={setTickTip}>
-              <label className="control tick">
-                <input
-                  type="checkbox"
-                  role="switch"
-                  checked={!picturesOnly}
-                  onChange={(e) => update({ nopics: e.target.checked ? true : undefined })}
+          <button type="button" className="archive-random" onClick={openRandom}>
+            <span aria-hidden="true" className="random-die">
+              {/* Five pips, so it reads as a die at 14px rather than as a
+                generic square. */}
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor">
+                <rect
+                  x="0.75"
+                  y="0.75"
+                  width="14.5"
+                  height="14.5"
+                  rx="3.5"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
                 />
-                <span>No picture</span>
-              </label>
-            </TickRow>
-            {/* Not an include: it swaps each Pokémon's card for its first
-                game card, so it sits apart at the end of the row. */}
-            {isPokemon && (
-              <TickRow id="tcg" label="Pokémon TCG only" open={tickTip === 'tcg'} onToggle={setTickTip}>
-                <label className="control tick tick-apart">
-                  <input
-                    type="checkbox"
-                    role="switch"
-                    checked={tcgOnly}
-                    onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
-                  />
-                  {/* "Pokémon" drops on narrower screens, so the Pokémon
-                      list's filters keep to one line (Joe, 13 Dec). */}
-                  <span>
-                    <span className="tcg-full">Pokémon </span>TCG only
-                  </span>
-                </label>
-              </TickRow>
-            )}
-          </div>
-          </div>
-
-
-          {/* Three counts used to sit on screen at once: this one, the active
-              tab's own count two rows above, and the footer total — two of
-              them labelled "indexed" and showing different numbers. The tab
-              pill already says how big the list is, so this line now appears
-              only when a filter has actually narrowed it, and says so. It is
-              also width-reserved, because it used to be wider than the idle
-              text and shunted the whole grid down on the first keystroke. */}
-          {/* Always in the DOM now, empty until a filter narrows the list.
-              Appearing used to cost a row: on Pokemon at 1280px the controls
-              already fill one line, so the first keystroke wrapped the count
-              onto a second and dropped the grid 34px, and on a phone it took
-              130px from the Sort pill beside it. A slot that is always there
-              is a slot nothing has to make room for, and a status region
-              that exists before it changes is one a screen reader announces.
-              Wide windows show the copy in the list row instead (below). */}
-          <div className="result-count result-count-controls" role="status">
-            {countText}
+                <circle cx="4.6" cy="4.6" r="1.25" />
+                <circle cx="11.4" cy="4.6" r="1.25" />
+                <circle cx="8" cy="8" r="1.25" />
+                <circle cx="4.6" cy="11.4" r="1.25" />
+                <circle cx="11.4" cy="11.4" r="1.25" />
+              </svg>
+            </span>
+            Random
+          </button>
+          <div className="archive-count" role="status">
+            {countText ?? countBase.toLocaleString('en-GB') + ' cards'}
           </div>
         </div>
       </div>
@@ -1730,7 +1547,15 @@ export function HomePage() {
           {unfilteredMatches > 0 && (
             <button
               className="reset-filters"
-              onClick={() => update({ universe: undefined, gen: undefined, region: undefined, type: undefined, hall: undefined })}
+              onClick={() =>
+                update({
+                  universe: undefined,
+                  gen: undefined,
+                  region: undefined,
+                  type: undefined,
+                  hall: undefined,
+                })
+              }
             >
               {unfilteredMatches === 1 ? '1 match' : `${unfilteredMatches} matches`} in the whole collection →
             </button>
@@ -1746,7 +1571,6 @@ export function HomePage() {
         </div>
       )}
 
-
       {openCardId && (
         <div className="overlay-scrim" onClick={closeCard}>
           <div
@@ -1759,97 +1583,59 @@ export function HomePage() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="overlay-actions">
-            <button type="button" className="overlay-random topbar-random" onClick={openRandom}>
-              <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
-                <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                <circle cx="4.6" cy="4.6" r="1.25" /><circle cx="11.4" cy="4.6" r="1.25" /><circle cx="8" cy="8" r="1.25" /><circle cx="4.6" cy="11.4" r="1.25" /><circle cx="11.4" cy="11.4" r="1.25" />
-              </svg>
-              <span className="topbar-random-text">Random FRC</span>
-            </button>
-            <button
-              type="button"
-              className="overlay-close"
-              onClick={closeCard}
-              aria-label="Close entry"
-            >
-              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-                <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" fill="none" />
-              </svg>
-            </button>
+              <button type="button" className="overlay-random topbar-random" onClick={openRandom}>
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+                  <rect
+                    x="0.75"
+                    y="0.75"
+                    width="14.5"
+                    height="14.5"
+                    rx="3.5"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                  />
+                  <circle cx="4.6" cy="4.6" r="1.25" />
+                  <circle cx="11.4" cy="4.6" r="1.25" />
+                  <circle cx="8" cy="8" r="1.25" />
+                  <circle cx="4.6" cy="11.4" r="1.25" />
+                  <circle cx="11.4" cy="11.4" r="1.25" />
+                </svg>
+                <span className="topbar-random-text">Random FRC</span>
+              </button>
+              <button type="button" className="overlay-close" onClick={closeCard} aria-label="Close entry">
+                <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                  <path
+                    d="M3.5 3.5l9 9M12.5 3.5l-9 9"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    fill="none"
+                  />
+                </svg>
+              </button>
             </div>
             {/* The list card draws the sheet immediately — photograph, name,
                 set line, open question, price — and the prose fills in under
                 it when its chunk lands. An empty sheet that fills a beat
                 later is the flicker; this has nothing empty in it. */}
             {overlayCard && (
-              <CardDetail
-                card={overlayCard}
-                context={overlayContext!}
-                onOpenCard={(id) => showCard(id)}
-              />
+              <CardDetail card={overlayCard} context={overlayContext!} onOpenCard={(id) => showCard(id)} />
             )}
           </div>
         </div>
       )}
-
-      {bottomSlot &&
-        createPortal(
-          <>
-            <button
-              type="button"
-              className={`bottombar-btn${showFilters ? ' on' : ''}`}
-              aria-expanded={showFilters}
-              aria-controls="list-controls"
-              aria-label={filtersChanged ? 'Filters (filters applied)' : 'Filters'}
-              onClick={() => {
-                const open = !showFilters
-                setShowFilters(open)
-                if (open) {
-                  // The panel opens in the toolbar: bring it into view.
-                  requestAnimationFrame(() => {
-                    const bar = toolbarRef.current
-                    if (bar) window.scrollTo({ top: Math.max(0, bar.getBoundingClientRect().top + window.scrollY - 70) })
-                  })
-                }
-              }}
-            >
-              <svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
-                <path d="M2 4.5h6M11 4.5h3M2 11.5h2M7 11.5h7" />
-                <circle cx="9.5" cy="4.5" r="1.5" />
-                <circle cx="5.5" cy="11.5" r="1.5" />
-              </svg>
-              {filtersChanged && <span className="bottombar-dot" aria-hidden="true" />}
-            </button>
-            <button type="button" className="bottombar-btn bottombar-random" onClick={openRandom}>
-              <svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true">
-                <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                <circle cx="4.6" cy="4.6" r="1.25" /><circle cx="11.4" cy="4.6" r="1.25" /><circle cx="8" cy="8" r="1.25" /><circle cx="4.6" cy="11.4" r="1.25" /><circle cx="11.4" cy="11.4" r="1.25" />
-              </svg>
-              Random
-            </button>
-          </>,
-          bottomSlot,
-        )}
 
       <EggStage egg={egg} />
 
       {/* With no matches the grid would still draw its top and bottom rules,
           stacking two stray hairlines under the empty state. The jump stays,
           so the way down to the footer does not vanish with the cards. */}
-      <div
-        className={
-          filtered.length === 0 ? 'card-grid is-empty' : 'card-grid'
-        }
-      >
+      <div className={filtered.length === 0 ? 'card-grid is-empty' : 'card-grid'}>
         {filtered.slice(0, shown).map((card) => {
           if (card.virtual) {
             return (
-              <DexTile
-                expanded={shown > FIRST_TILES}
-                key={card.id}
-                card={card}
-                onOpen={() => showCard(card.id)}
-              />
+              <DexTile expanded={shown > FIRST_TILES} key={card.id} card={card} onOpen={() => showCard(card.id)} />
             )
           }
           /* Franchise Firsts headlines the franchise; a card a search brought in
@@ -1859,45 +1645,45 @@ export function HomePage() {
           const price = listPrice(card) ? headlinePrice(card) : null
           return (
             <div className="tile-cell" key={card.id}>
-            <Link
-              to="/cards/$cardId/"
-              params={{ cardId: card.id }}
-              /* Only read by the "first" easter egg, which stamps them. */
-              data-first={isUniverseFirst(card) ? '' : undefined}
-              /* The thumbnail you click grows into the card page's photograph
+              <Link
+                to="/cards/$cardId/"
+                params={{ cardId: card.id }}
+                /* Only read by the "first" easter egg, which stamps them. */
+                data-first={isUniverseFirst(card) ? '' : undefined}
+                /* The thumbnail you click grows into the card page's photograph
                  rather than the page simply being replaced. A view-transition
                  name has to be unique on the page, and there are 331 tiles, so
                  exactly one carries it: the one being opened. The class comes
                  off on the way back. */
-              viewTransition
-              className="card-tile"
-              onClick={(e) => {
-                /* Anything that means "open this somewhere else" is left
+                viewTransition
+                className="card-tile"
+                onClick={(e) => {
+                  /* Anything that means "open this somewhere else" is left
                    alone: a modifier click, a middle click, a click with the
                    keyboard's own meaning. Those are the browser's, not
                    ours. */
-                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
-                if (window.matchMedia('(min-width: 1024px)').matches) {
-                  /* Straight to the big view, which has its own URL. */
-                  e.preventDefault()
-                  showCard(card.id)
-                  return
-                }
-                rememberList()
-                document
-                  .querySelectorAll('.card-tile.is-opening')
-                  .forEach((el) => el.classList.remove('is-opening'))
-                e.currentTarget.classList.add('is-opening')
-              }}
-            >
-              <TileMedia expanded={shown > FIRST_TILES}>
-                {/* The gallery draws these at about 300px wide, so it loads the
+                  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+                  if (window.matchMedia('(min-width: 1024px)').matches) {
+                    /* Straight to the big view, which has its own URL. */
+                    e.preventDefault()
+                    showCard(card.id)
+                    return
+                  }
+                  rememberList()
+                  document
+                    .querySelectorAll('.card-tile.is-opening')
+                    .forEach((el) => el.classList.remove('is-opening'))
+                  e.currentTarget.classList.add('is-opening')
+                }}
+              >
+                <TileMedia expanded={shown > FIRST_TILES}>
+                  {/* The gallery draws these at about 300px wide, so it loads the
                     480px thumbnail rather than the 800px original — a third of
                     the bytes for a tile nobody can tell apart. The card's own
                     page still shows the full-size file. */}
-                {card.image ? (
-                  <img
-                    /* The thumbnails are WebP, the full-size cards are not.
+                  {card.image ? (
+                    <img
+                      /* The thumbnails are WebP, the full-size cards are not.
                         The gallery loads a few hundred of these and a card
                         page loads one, so the format that halves the bytes
                         goes where the bytes are. The full-size files stay
@@ -1905,25 +1691,32 @@ export function HomePage() {
                         and X will not render a WebP one. cards.json names
                         the JPEG; the extension is swapped here rather than
                         stored twice. */
-                    src={thumbSrc(card.image)}
-                    srcSet={small ? `/mobile/${small.name} 320w, ${thumbSrc(card.image)} 480w` : undefined}
-                    sizes={small ? '(max-width: 640px) 46vw, 480px' : undefined}
-                    style={small ? { background: `center / contain no-repeat url(data:image/webp;base64,${small.preview})` } : undefined}
-                    onLoad={e => { e.currentTarget.style.background = '' }}
-                    onError={retryImage}
-                    alt={card.character}
-                    /* Every thumbnail is generated at 480x672 by
+                      src={thumbSrc(card.image)}
+                      srcSet={small ? `/mobile/${small.name} 320w, ${thumbSrc(card.image)} 480w` : undefined}
+                      sizes={small ? '(max-width: 640px) 46vw, 480px' : undefined}
+                      style={
+                        small
+                          ? {
+                              background: `center / contain no-repeat content-box url(data:image/webp;base64,${small.preview})`,
+                            }
+                          : undefined
+                      }
+                      onLoad={(e) => {
+                        e.currentTarget.style.background = ''
+                      }}
+                      onError={retryImage}
+                      alt={card.character}
+                      /* Every thumbnail is generated at 480x672 by
                        scripts/images/reprocess.sh, so the ratio is known and
                        fixed. .tile-thumb already reserves the box with
                        aspect-ratio, but the attributes make the reservation
                        survive a stylesheet that has not loaded yet. */
-                    width={480}
-                    height={672}
-                    loading="lazy"
-                    decoding="async"
-                  />
-                ) : (
-                  card.dex ? (
+                      width={480}
+                      height={672}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  ) : card.dex ? (
                     /* A Pokémon whose first card is named but not yet
                        photographed: the official artwork, saying so, rather
                        than a question mark that suggests nothing is known. */
@@ -1940,15 +1733,14 @@ export function HomePage() {
                       <span className="dex-uncarded">Photograph still to come</span>
                     </>
                   ) : (
-                  <div className="no-card-art">
-                    <span className="no-card-mark">?</span>
-                    <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
-                  </div>
-                  )
-                )}
-              </TileMedia>
-              <div className="card-tile-info">
-                {/* Franchise, year, and the money when that is what we sorted by
+                    <div className="no-card-art">
+                      <span className="no-card-mark">?</span>
+                      <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
+                    </div>
+                  )}
+                </TileMedia>
+                <div className="card-tile-info">
+                  {/* Franchise, year, and the money when that is what we sorted by
                     — one mono line, the way a listing reads.
 
                     The open-question flag rides on the end of this line. It
@@ -1957,51 +1749,59 @@ export function HomePage() {
                     texture rather than a flag, and spent the brand accent
                     across most of the grid. The card's own page still carries
                     the full note, where there is room to say what is open. */}
-                {/* Two halves, not one run of text: the name truncates and
+                  {/* Two halves, not one run of text: the name truncates and
                     the year holds the right edge, so a long franchise can
                     never push the line onto a second row. */}
-                <div className="franchise">
-                  {/* A dot used to sit here on every tile whose entry had
+                  <div className="franchise">
+                    {/* A dot used to sit here on every tile whose entry had
                       an open question. That is 155 of 333 tiles, so it marked
                       nothing: it read as decoration, in the one colour the
                       page uses for things that matter. The open question is
                       still on the entry, where it can be read. */}
-                  <span className="franchise-name" title={display.badge}>{display.badge}</span>
-                  {/* Universe Firsts is a shelf of universes, and the
+                    <span className="franchise-name" title={display.badge}>
+                      {display.badge}
+                    </span>
+                    {/* Universe Firsts is a shelf of universes, and the
                       universe is the headline there; the year is detail that
                       belongs on the card's own page. */}
-                  {tab !== 'universe' && (
-                    <span className="tile-year tabular">
-                      {card.year}{card.estimatedYear ? '?' : ''}
-                    </span>
-                  )}
-                </div>
-                {/* The face beside the name, so a glance at the grid says
+                    {tab !== 'universe' && (
+                      <span className="tile-year tabular">
+                        {card.year}
+                        {card.estimatedYear ? '?' : ''}
+                      </span>
+                    )}
+                  </div>
+                  {/* The face beside the name, so a glance at the grid says
                     which character a card is of before the eye reaches the
                     set line. See headSrc for why 98 cards have none. */}
-                <h2 className="tile-name">
-                  <Head card={card} />
-                  <span className={tab === 'universe' && firstIds.has(card.id) ? 'franchise-heading' : undefined} title={display.title}>{display.title}</span>
-                </h2>
-                <div className="tile-set" translate="no">
-                  {card.setInfo}
-                </div>
-                {/* One kind of number in a list. See listPrice: a graded or
+                  <h2 className="tile-name">
+                    <Head card={card} />
+                    <span
+                      className={tab === 'universe' && firstIds.has(card.id) ? 'franchise-heading' : undefined}
+                      title={display.title}
+                    >
+                      {display.title}
+                    </span>
+                  </h2>
+                  <div className="tile-set" translate="no">
+                    {card.setInfo}
+                  </div>
+                  {/* One kind of number in a list. See listPrice: a graded or
                     sealed figure is left to the entry, where it can say which
                     grade it is. */}
-                <div className="tile-value">
-                  {price ? (
-                    <>
-                      {price.figure} <span className="tile-basis">{price.label}</span>
-                    </>
-                  ) : (
-                    <span className="price-none">No recorded sales</span>
-                  )}
+                  <div className="tile-value">
+                    {price ? (
+                      <>
+                        {price.figure} <span className="tile-basis">{price.label}</span>
+                      </>
+                    ) : (
+                      <span className="price-none">No recorded sales</span>
+                    )}
+                  </div>
                 </div>
-              </div>
-            </Link>
-            <TileTags card={card} firstIds={firstIds} />
-            {card.image && <TileTurn image={card.image} name={display.title} />}
+              </Link>
+              <TileTags card={card} firstIds={firstIds} />
+              {card.image && <TileTurn image={card.image} name={display.title} />}
             </div>
           )
         })}
@@ -2014,7 +1814,9 @@ export function HomePage() {
               flushSync(() => openTo(shown + MORE_TILES))
               /* From the keyboard, carry on at the first new card. */
               if (e.detail === 0)
-                document.querySelectorAll<HTMLElement>('.card-grid .card-tile')[shown]?.focus({ preventScroll: true })
+                document
+                  .querySelectorAll<HTMLElement>('.card-grid .card-tile')
+                  [shown]?.focus({ preventScroll: true })
             }}
           >
             Show more
@@ -2065,6 +1867,17 @@ function TileTurn({ image, name }: { image: string; name: string }) {
     goes once the footer is on screen. */
 function FootJump() {
   const [footInView, setFootInView] = useState(false)
+  const [introVisible, setIntroVisible] = useState(true)
+  useEffect(() => {
+    const intro = document.querySelector('.archive-intro')
+    if (!intro || typeof IntersectionObserver === 'undefined') {
+      setIntroVisible(false)
+      return
+    }
+    const observer = new IntersectionObserver(([entry]) => setIntroVisible(entry.isIntersecting))
+    observer.observe(intro)
+    return () => observer.disconnect()
+  }, [])
   const [x, setX] = useState<number | null>(null)
   const btnRef = useRef<HTMLButtonElement>(null)
   useEffect(() => {
@@ -2124,7 +1937,7 @@ function FootJump() {
     <button
       ref={btnRef}
       type="button"
-      className={`to-foot foot-jump${footInView ? ' is-away' : ''}`}
+      className={`to-foot foot-jump${introVisible || footInView ? ' is-away' : ''}`}
       style={x === null ? undefined : ({ '--jump-x': `${x}px` } as React.CSSProperties)}
       onClick={go}
       aria-label="Down to footer"
