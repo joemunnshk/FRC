@@ -1,7 +1,7 @@
 """Build the three local Potter Short storyboards with Pillow.
 
 Use the FRC socials font directory and the credited Non-Sports PhD scans
-(card-2, card-7, pack-front and pack-back JPGs) beside this script.
+(card-2, card-7, and pack-front JPGs) beside this script.
 Run render-short.mjs on each resulting character folder for the MP4.
 """
 from pathlib import Path
@@ -33,7 +33,6 @@ def put(im,x,y,w,h):
  frame.paste(pic,(x-pic.width//2,y-pic.height//2))
 back=scan('mystery-at-hogwarts-2000-back.jpg')
 pack=proto('pack-front')
-barcode=proto('pack-back')
 for slug,lines,beats,booster_line in [
 ('harry-potter',[
 "Harry Potter's|first licensed card|came in Mattel's|board game|in 2000.",
@@ -51,10 +50,9 @@ for slug,lines,beats,booster_line in [
 ('ron-weasley',[
 "Ron Weasley's|first licensed card|came in Mattel's|Mystery at Hogwarts.",
 "That was|in 2000.",
-"See the zeros|on this|1999 Topps wrapper?",
-"Ron appears|on prototype|number seven.",
-"Topps pitched it|but never got|the licence."],
-[(0,0,'Ron Weasley','main'),(0,.57,'Mystery at Hogwarts',back),(1,0,'Mattel  /  2000','main'),(2,0,'Topps  /  1999',barcode),(2,.47,'All zeros',barcode.crop((250,455,478,820)).rotate(-90,expand=True)),(3,0,'Prototype #7',front(7)),(4,0,'The licensing pitch',pack)],
+"Ron appeared|on Topps prototype|number seven|in 1999.",
+"Topps pitched it|to Warner Brothers|but never got|the licence."],
+[(0,0,'Ron Weasley','main'),(0,.57,'Mystery at Hogwarts',back),(1,0,'Mattel  /  2000','main'),(2,0,'Topps  /  1999',front(7)),(2,.55,'Prototype #7',proto('card-7')),(3,0,'The licensing pitch',pack),(3,.55,'Topps lost the pitch',[front(7),pack])],
 "Our booster pick|is number eleven,|Human Chess Game.|It's Ron's|lowest numbered appearance|in the 2001 set.|For Ron alone,|we'd pick|the number seventeen|holo.")]:
  if len(sys.argv)>1 and slug not in sys.argv[1:]: continue
  id=slug+'-2000-mystery-at-hogwarts'
@@ -68,7 +66,7 @@ for slug,lines,beats,booster_line in [
  number=standard['setInfo'].split('#')[1].split()[0]
  start=len(lines)
  lines.extend(booster_line.replace('.|','.\n').splitlines())
- lines.append('See more|rookies at|FictionalRookieCards.com')
+ lines.append('Learn about more|rookies at|FictionalRookieCards.com')
  artwork=tcg.crop((int(tcg.width*.43),0,tcg.width,tcg.height))
  pick=number.split('/')[0]
  solo={'harry-potter':8,'hermione-granger':9,'ron-weasley':17}[slug]
