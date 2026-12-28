@@ -219,6 +219,7 @@ function RootLayout() {
             </div>
             <nav className="foot-col" aria-label="Lists">
               <h2>Lists</h2>
+              <a href="/directory/">Card directory</a>
               <Link to="/$list/" params={{ list: 'rookies' }}>Rookies</Link>
               <Link to="/$list/" params={{ list: 'franchise' }}>Franchise Firsts</Link>
               <Link to="/$list/" params={{ list: 'tcg' }}>Trading Card Games</Link>

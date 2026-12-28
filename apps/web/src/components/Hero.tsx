@@ -1,3 +1,5 @@
+import variants from '../../node_modules/.tmp/featured.json?raw'
+import { SLIDES } from '../lib/slides'
 import { thumbSrc, photoSrc } from '../lib/cardImages'
 import { Link } from '@tanstack/react-router'
 import { useCallback, useEffect, useRef, useState } from 'react'
@@ -26,41 +28,11 @@ import { SiteSearch } from './SiteSearch'
  * pauses while a mouse or focus is inside it or the tab is hidden, and
  * never moves at all under prefers-reduced-motion.
  */
-const SLIDES = [
-  {
-    id: 'mickey-mouse-1935-gum-inc',
-    story: 'Mickey battles a storm in the first of 15 Spanish chocolate cards based on The Haunted House.',
-    set: 'Evaristo Juncosa, Series B, #1. Spain, circa 1930.',
-  },
-  {
-    id: 'superman-1940-leader-novelty-1',
-    story: 'Two years after Action Comics #1, printed on the back of a one-cent box of candy.',
-    set: 'Leader Novelty Superman, #1.',
-  },
-  {
-    id: 'mcu-1966-donruss-ironman',
-    story: 'Forty-two years older than the film that made him a star, from the 1966 set that also debuted Spider-Man and Captain America.',
-    set: 'Donruss Marvel Super Heroes, #12.',
-  },
-  {
-    id: 'star-wars-1977-topps',
-    story: 'Card one of the first Star Wars set ever made, out weeks after the film.',
-    set: 'Topps Star Wars Series 1, #1.',
-  },
-  {
-    id: 'mario-1981-amada-donkey-kong-menko',
-    story: 'He is not the subject of his own first card. He is Jumpman, mid-leap above the ape, on a menko made to be thrown at the floor.',
-    set: 'Amada Donkey Kong menko. Japan.',
-  },
-  {
-    id: 'yugioh-bandai-1998',
-    story: 'Bandai made the first Yu-Gi-Oh! cards, not Konami. This set came out in 1998, the year before the game everyone knows.',
-    set: 'Bandai Yu-Gi-Oh! 1st Generation, #9. Japan.',
-  },
-] as const
+
 
 /** How long each card stays before the next, when nobody has touched it. */
 /* 30% shorter than the 3.9s it was (Joe, 13 Dec). */
+const featured: Record<string,string> = import.meta.env.PROD ? JSON.parse(variants) : {}
 const DWELL_MS = 2730
 
 /** The longest a change waits for its picture to decode before going anyway. */
@@ -233,9 +205,12 @@ export function Hero({ onRandom, heading, searching = false }: { onRandom?: () =
                 imgs.current[i] = el
               }}
               className={i === at ? 'is-on' : undefined}
-              src={wanted.has(i) ? photoSrc(s.card.image) : undefined}
-              data-src={photoSrc(s.card.image)}
-              onError={retryImage}
+              src={wanted.has(i) ? (featured[s.card.image] ?? photoSrc(s.card.image)) : undefined}
+              data-src={(featured[s.card.image] ?? photoSrc(s.card.image))}
+              onError={e => {
+                if (e.currentTarget.src.includes('/mobile/')) e.currentTarget.src = photoSrc(s.card.image)
+                else retryImage(e)
+              }}
               alt=""
               width={800}
               height={1120}

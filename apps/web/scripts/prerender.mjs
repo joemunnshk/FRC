@@ -10,9 +10,10 @@
 // Each file carries the app exactly as the built index.html does, plus a head
 // written for that card and a <noscript> copy of its facts so there is
 // something to read without JavaScript. The app takes over on load.
-import { copyFileSync, readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs'
+import { cpSync, copyFileSync, readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { directory } from './directory.mjs'
 import { publishImages } from './publish-images.mjs'
 import { checkFileBudget } from './file-budget.mjs'
 import { faceSheets } from './face-sheets.mjs'
@@ -368,21 +369,9 @@ const homeHead = [
   `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
 ].join('\n    ')
 
-/* A list page draws its first 60 cards and a Show more button. The links to
-   the rest go in a noscript block, so a crawler still finds every card and a
-   reader without JavaScript can still reach them. */
-const withEveryLink = (html, category) => {
-  const rest = cards.filter(
-    (c) => (c.categories || []).includes(category) && !html.includes(`/cards/${c.id}/"`),
-  )
-  if (!rest.length) return html
-  const links = rest.map((c) => `<li><a href="/cards/${c.id}/">${esc(c.character)} (${c.year})</a></li>`).join('')
-  const at = html.lastIndexOf('</body>')
-  if (at < 0) throw new Error('prerender: no </body> to put the list links before')
-  return `${html.slice(0, at)}<noscript><h2>More first cards</h2><ul>${links}</ul></noscript>${html.slice(at)}`
-}
-
-const home = withEveryLink(await page('/', homeHead), 'rookies')
+const directoryPaths = directory(dist, SITE, cards, esc)
+cpSync(join(root, 'node_modules/.tmp/mobile'), join(dist,'mobile'), {recursive:true})
+const home = await page('/', homeHead)
 writeFileSync(join(dist, 'index.html'), home)
 /* The 404 page is the home page: GitHub Pages serves it with a real 404
    status for any path with no file behind it, so a mistyped URL lands on the
@@ -444,7 +433,7 @@ for (const list of LISTS) {
       `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
     ].join('\n    ')
     mkdirSync(join(dist, url.slice(1)), { recursive: true })
-    writeFileSync(join(dist, url.slice(1), 'index.html'), withEveryLink(await page(url, head), url.slice(1)))
+    writeFileSync(join(dist, url.slice(1), 'index.html'), await page(url, head))
   }
 }
 
@@ -644,6 +633,8 @@ const franchiseHead = (title, desc, url) =>
     `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
   ].join('\n    ')
+const packs = new Map()
+const locations = new Map(JSON.parse(readFileSync(join(root,'node_modules/.tmp/franchise-index.json'),'utf8')).map(f=>[f.slug,f.pack]))
 for (const f of franchisePages) {
   const first = f.cards[0]
   const names = f.cards.slice(0, 4).map((c) => c.character).join(', ')
@@ -653,10 +644,13 @@ for (const f of franchisePages) {
   mkdirSync(join(dist, 'franchise', f.slug), { recursive: true })
   const tiles = f.cards.map(c => ({ id: c.id, character: c.character, image: c.image, year: c.year,
     franchise: c.franchise, setInfo: c.setInfo, head: headSrc(c) }))
-  writeFileSync(join(dist, 'franchise', f.slug, 'tiles.json'), JSON.stringify({ name: f.name, cards: tiles }))
+  const pack = locations.get(f.slug)
+  if (!packs.has(pack)) packs.set(pack, Object.create(null))
+  packs.get(pack)[f.slug] = { name: f.name, cards: tiles }
   writeFileSync(join(dist, 'franchise', f.slug, 'index.html'), await page(url, franchiseHead(title, desc, url)))
 }
 mkdirSync(join(dist, 'franchises'), { recursive: true })
+for (const [name, data] of packs) writeFileSync(join(dist,'franchises',name+'.json'),JSON.stringify(data))
 writeFileSync(
   join(dist, 'franchises', 'index.html'),
   await page(
@@ -696,6 +690,7 @@ writeFileSync(
 
 const today = new Date().toISOString().slice(0, 10)
 const urls = [
+  ...directoryPaths.map(path => `  <url><loc>${SITE}${path}</loc></url>`),
   `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`,
   `  <url><loc>${SITE}/method/</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>`,
   `  <url><loc>${SITE}/daily/</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>`,

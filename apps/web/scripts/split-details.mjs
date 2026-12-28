@@ -92,6 +92,6 @@ const questions = cards.filter(c => c.note && c.noteKind !== 'info').map(c => [c
 writeFileSync(join(root, 'node_modules/.tmp/questions.json'), JSON.stringify(Object.fromEntries(questions)))
 
 const { franchisePages } = await load('franchises')
-const index = franchisePages.map(({ slug, name, cards }) => ({ slug, name, count: cards.length }))
+const index = franchisePages.map(({ slug, name, cards }) => ({ slug, name, count: cards.length, pack: cards.length > 24 ? slug : "group-" + cardBundle(slug) % 16 }))
   .sort((a, b) => a.name.localeCompare(b.name, 'en'))
 writeFileSync(join(root, 'node_modules/.tmp/franchise-index.json'), JSON.stringify(index))
