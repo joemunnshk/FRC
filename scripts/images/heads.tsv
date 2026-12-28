@@ -26,9 +26,6 @@ monster-strike-wafer-cards	none
 thomas-1992-banpresto	none
 power-rangers-1970s-gorenger	none
 middle-earth-1995-meccg	none
-magic-1993-alpha	none
-star-wars-ccg-1995-decipher	none
-flesh-and-blood-2019	none
 lotr-tcg-2001-decipher	none
 hulk-1966-donruss	none
 homer-simpson-1990-topps	none
@@ -567,3 +564,52 @@ andy-bernard-2009-clue	0.001	0.357	0.35	0.25
 pam-beesly-2009-clue	0.008	0.322	0.392	0.28
 stanley-hudson-2009-clue	0.003	0.35057	0.368	0.26286
 jake-peralta-2021-clue	0.278	0.38214	0.47	0.33571
+magic-1993-alpha	0.14	0.13	0.38	0.2714
+star-wars-ccg-1995-decipher	0.39	0.38	0.24	0.1714
+abobo-1988-technos-japan	0.06	0.55	0.38	0.2714
+abobo-1989-topps-nintendo-dd-screen-6	0.56	0.71	0.21	0.15	270
+abobo-1989-topps-nintendo-sticker-24	0.38	0.06	0.25	0.1786
+leeroy-jenkins-2006-heroes-of-azeroth-185	0.24	0.10	0.35	0.25
+glass-joe-1989-topps-nintendo-po-1	0.33	0.11	0.34	0.2429
+von-kaiser-1989-topps-nintendo-po-2	0.33	0.11	0.34	0.2429
+piston-honda-1989-topps-nintendo-po-3	0.33	0.13	0.34	0.2429
+great-tiger-1989-topps-nintendo-po-4	0.32	0.09	0.36	0.2571
+don-flamenco-1989-topps-nintendo-po-5	0.33	0.12	0.34	0.2429
+bald-bull-1989-topps-nintendo-po-6	0.33	0.13	0.34	0.2429
+king-hippo-1989-topps-nintendo-po-7	0.31	0.12	0.36	0.2571
+soda-popinski-1989-topps-nintendo-po-8	0.33	0.13	0.34	0.2429
+super-macho-man-1989-topps-nintendo-po-9	0.33	0.13	0.34	0.2429
+mr-sandman-1989-topps-nintendo-po-10	0.33	0.11	0.35	0.25
+kami-1988-carddass-1-25	0.22	0.06	0.36	0.2571
+kami-1988-amada-pp-0-25	0.22	0.06	0.36	0.2571
+yajirobe-1988-carddass-1-26	0.18	0.33	0.45	0.3214	270
+yajirobe-1988-amada-pp-0-26	0.18	0.33	0.45	0.3214	270
+mercenary-tao-1988-carddass-1-27	0.27	0.045	0.32	0.2286
+mercenary-tao-1988-amada-pp-0-27	0.27	0.045	0.32	0.2286
+fortuneteller-baba-1988-carddass-1-31	0.18	0.20	0.42	0.30
+fortuneteller-baba-1988-amada-pp-0-31	0.18	0.20	0.42	0.30
+korin-1988-carddass-1-41	0.16	0.23	0.46	0.3286
+korin-1988-amada-pp-0-41	0.16	0.23	0.46	0.3286
+mr-popo-1988-carddass-1-42	0.34	0.11	0.34	0.2429
+mr-popo-1988-amada-pp-0-42	0.34	0.11	0.34	0.2429
+garlic-jr-1989-carddass-3-123	0.28	0.44	0.21	0.15	270
+renamon-2001-booster-9-bo-408	0.43	0.18	0.34	0.2429
+yami-yugi-1998-bandai-2	0.20	0.24	0.58	0.4143
+tristan-taylor-1998-bandai-5	0.22	0.25	0.52	0.3714
+harpie-lady-1998-bandai-18	0.32	0.35	0.36	0.2571
+harpie-lady-1999-vol-4	0.33	0.33	0.34	0.2429
+summoned-skull-1998-bandai-21	0.26	0.24	0.48	0.3429
+summoned-skull-1999-vol-4	0.26	0.23	0.48	0.3429
+celtic-guardian-1998-bandai-27	0.27	0.24	0.44	0.3143
+celtic-guardian-1999-starter-box	0.28	0.23	0.44	0.3143
+time-wizard-1998-bandai-47	0.24	0.26	0.50	0.3571
+time-wizard-1999-premium-pack	0.24	0.27	0.50	0.3571
+black-luster-soldier-1999-premium-pack-2	0.33	0.22	0.36	0.2571
+jinzo-2000-curse-of-anubis-ca-00	0.32	0.23	0.36	0.2571
+buster-blader-2000-curse-of-anubis-ca-51	0.31	0.24	0.38	0.2714
+thousand-eyes-restrict-2000-tb-34	0.26	0.25	0.48	0.3429
+bill-1996-expansion-pack	0.31	0.25	0.34	0.2429
+professor-elm-2000-gold-silver	0.46	0.21	0.36	0.2571
+n-2011-red-collection-066	0.42	0.14	0.28	0.20
+lillie-2016-collection-moon-059	0.29	0.14	0.32	0.2286
+marnie-2019-v-starter-sets-019	0.38	0.15	0.26	0.1857

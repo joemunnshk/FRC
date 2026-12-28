@@ -275,9 +275,7 @@
     "file": "DC_Comics_logo.svg"
   },
   "magic-1993-alpha": {
-    "source": "wikipedia",
-    "article": "Black Lotus (Magic: The Gathering)",
-    "file": "Black_lotus.jpg"
+    "source": "card"
   },
   "one-piece-2022-romance-dawn": {
     "source": "wikipedia",
@@ -295,9 +293,7 @@
     "image": "https://static.wikia.nocookie.net/digimon/images/c/c4/MetalGreymon_%28Vaccine%29_b.jpg/revision/latest"
   },
   "star-wars-ccg-1995-decipher": {
-    "source": "wikipedia",
-    "article": "Darth Vader",
-    "file": "Darth_Vader_in_The_Empire_Strikes_Back.jpg"
+    "source": "card"
   },
   "gundam-2025-card-game": {
     "source": "wikipedia",
@@ -21650,6 +21646,147 @@
     "source": "card"
   },
   "jake-peralta-2021-clue": {
+    "source": "card"
+  },
+  "abobo-1988-technos-japan": {
+    "source": "card"
+  },
+  "abobo-1989-topps-nintendo-dd-screen-6": {
+    "source": "card"
+  },
+  "abobo-1989-topps-nintendo-sticker-24": {
+    "source": "card"
+  },
+  "leeroy-jenkins-2006-heroes-of-azeroth-185": {
+    "source": "card"
+  },
+  "glass-joe-1989-topps-nintendo-po-1": {
+    "source": "card"
+  },
+  "von-kaiser-1989-topps-nintendo-po-2": {
+    "source": "card"
+  },
+  "piston-honda-1989-topps-nintendo-po-3": {
+    "source": "card"
+  },
+  "great-tiger-1989-topps-nintendo-po-4": {
+    "source": "card"
+  },
+  "don-flamenco-1989-topps-nintendo-po-5": {
+    "source": "card"
+  },
+  "bald-bull-1989-topps-nintendo-po-6": {
+    "source": "card"
+  },
+  "king-hippo-1989-topps-nintendo-po-7": {
+    "source": "card"
+  },
+  "soda-popinski-1989-topps-nintendo-po-8": {
+    "source": "card"
+  },
+  "super-macho-man-1989-topps-nintendo-po-9": {
+    "source": "card"
+  },
+  "mr-sandman-1989-topps-nintendo-po-10": {
+    "source": "card"
+  },
+  "kami-1988-carddass-1-25": {
+    "source": "card"
+  },
+  "kami-1988-amada-pp-0-25": {
+    "source": "card"
+  },
+  "yajirobe-1988-carddass-1-26": {
+    "source": "card"
+  },
+  "yajirobe-1988-amada-pp-0-26": {
+    "source": "card"
+  },
+  "mercenary-tao-1988-carddass-1-27": {
+    "source": "card"
+  },
+  "mercenary-tao-1988-amada-pp-0-27": {
+    "source": "card"
+  },
+  "fortuneteller-baba-1988-carddass-1-31": {
+    "source": "card"
+  },
+  "fortuneteller-baba-1988-amada-pp-0-31": {
+    "source": "card"
+  },
+  "korin-1988-carddass-1-41": {
+    "source": "card"
+  },
+  "korin-1988-amada-pp-0-41": {
+    "source": "card"
+  },
+  "mr-popo-1988-carddass-1-42": {
+    "source": "card"
+  },
+  "mr-popo-1988-amada-pp-0-42": {
+    "source": "card"
+  },
+  "garlic-jr-1989-carddass-3-123": {
+    "source": "card"
+  },
+  "renamon-2001-booster-9-bo-408": {
+    "source": "card"
+  },
+  "yami-yugi-1998-bandai-2": {
+    "source": "card"
+  },
+  "tristan-taylor-1998-bandai-5": {
+    "source": "card"
+  },
+  "harpie-lady-1998-bandai-18": {
+    "source": "card"
+  },
+  "harpie-lady-1999-vol-4": {
+    "source": "card"
+  },
+  "summoned-skull-1998-bandai-21": {
+    "source": "card"
+  },
+  "summoned-skull-1999-vol-4": {
+    "source": "card"
+  },
+  "celtic-guardian-1998-bandai-27": {
+    "source": "card"
+  },
+  "celtic-guardian-1999-starter-box": {
+    "source": "card"
+  },
+  "time-wizard-1998-bandai-47": {
+    "source": "card"
+  },
+  "time-wizard-1999-premium-pack": {
+    "source": "card"
+  },
+  "black-luster-soldier-1999-premium-pack-2": {
+    "source": "card"
+  },
+  "jinzo-2000-curse-of-anubis-ca-00": {
+    "source": "card"
+  },
+  "buster-blader-2000-curse-of-anubis-ca-51": {
+    "source": "card"
+  },
+  "thousand-eyes-restrict-2000-tb-34": {
+    "source": "card"
+  },
+  "bill-1996-expansion-pack": {
+    "source": "card"
+  },
+  "professor-elm-2000-gold-silver": {
+    "source": "card"
+  },
+  "n-2011-red-collection-066": {
+    "source": "card"
+  },
+  "lillie-2016-collection-moon-059": {
+    "source": "card"
+  },
+  "marnie-2019-v-starter-sets-019": {
     "source": "card"
   }
 }

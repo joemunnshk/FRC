@@ -1889,41 +1889,23 @@
     ]
   },
   "magic-1993-alpha": {
-    "description": "Magic: The Gathering invented the trading card game. Richard Garfield's design launched in August 1993 as Limited Edition Alpha, a 295-card print run that sold out almost immediately. Wizards of the Coast had expected it to last months. Black Lotus is the most famous card in the game and arguably in the entire hobby: it produces three mana for free and was banned from serious play almost immediately.",
+    "description": "Magic: The Gathering invented the modern trading card game when Richard Garfield’s design launched at Gen Con on 5 August 1993 as Limited Edition Alpha. Because Alpha carries no printed collector numbers, Air Elemental stands first alphabetically across the 295-card run, painted by Wizards of the Coast art director Richard Thomas.",
     "funFacts": [
-      "Created the entire trading card game category. Every game in this tab descends from it",
-      "Alpha cards have visibly rounder corners than every later printing, a production quirk that makes them instantly identifiable",
-      "An Alpha Black Lotus graded PSA 10 sold for $540,000, and a signed copy later went for over $3 million"
+      "Limited Edition Alpha printed 2.6 million cards across 295 designs and sold out within weeks instead of the six months Wizards expected",
+      "Alpha cards have distinctly rounder 4 mm corners than Beta and every later Magic printing",
+      "Air Elemental is an uncommon blue 4/4 flying summon costing three generic and two blue mana"
     ],
-    "estimatedValue": "A lightly played Alpha Black Lotus sold on eBay for $33,187.50 in January 2026, and PriceCharting’s ungraded guide sat between about $28,000 and $33,000 through 2026. Cleaner raw copies sell higher, so a range fits better than the old single figure of about $47,000, which rested on one comp. Graded copies are another market: a PSA 10 made $2,208,200 at Goldin in September 2026.",
-    "gradedPrices": [
-      {
-        "grade": "PSA 10",
-        "price": "$2,208,200",
-        "sales": 1
-      }
-    ],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "3",
-      "cert": "135872846"
-    },
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
     "sources": [
+      {
+        "label": "Scryfall: Air Elemental (Limited Edition Alpha)",
+        "url": "https://scryfall.com/card/lea/46/air-elemental"
+      },
       {
         "label": "Wikipedia: Magic: The Gathering",
         "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering"
-      },
-      {
-        "label": "Wikipedia: Black Lotus",
-        "url": "https://en.wikipedia.org/wiki/Black_Lotus_(Magic:_The_Gathering)"
-      },
-      {
-        "label": "PriceCharting Alpha Black Lotus (ungraded guide; LP eBay sale $33,187.50, 26 Jan 2026)",
-        "url": "https://www.pricecharting.com/game/magic-alpha/black-lotus"
-      },
-      {
-        "label": "Star City Games: PSA 10 sells for $2.2M at Goldin, Sept 2026",
-        "url": "https://articles.starcitygames.com/magic-the-gathering/psa-10-alpha-black-lotus-sells-for-2-2m-at-2026-summer-goldin-100/"
       }
     ]
   },
@@ -2009,20 +1991,24 @@
     ]
   },
   "star-wars-ccg-1995-decipher": {
-    "description": "Star Wars appears twice on this site. Its first trading cards are the 1977 Topps set in the media tab; its first trading card GAME is Decipher's Star Wars Customizable Card Game, whose Premiere set launched in December 1995. It ran until 2001 and was one of the biggest CCGs of the 1990s. Fantasy Flight's Star Wars: Unlimited revived the idea in 2024 and is now a global top-10 seller.",
+    "description": "Star Wars had non-sport trading cards in 1977, eighteen years before its first trading card game: Decipher’s Star Wars Customizable Card Game, launched with the black-bordered Premiere set in December 1995. Premiere prints no collector numbers, putting the Light Side security droid 2X-3KPR (Tooex) first in alphanumeric checklist order.",
     "funFacts": [
-      "Star Wars is the rare franchise with two separate firsts: 1977 for cards, 1995 for a card game",
-      "Decipher ran the game for six years before losing the licence in 2001",
-      "Star Wars: Unlimited brought the franchise back to the TCG top ten in 2024"
+      "Among purely lettered titles in Premiere, the Light Side interrupt A Disturbance In The Force sorts first",
+      "Decipher published the Star Wars CCG from December 1995 until losing the Lucasfilm licence in 2001",
+      "2X-3KPR is a small domed perimeter-maintenance droid used to guard Rebel outposts during nighttime conditions"
     ],
-    "estimatedValue": "PSA's sales record holds 40 ungraded sales from Mar 2025 to Nov 2026: the median is $39, and the middle half sold between $32 and $45.",
+    "estimatedValue": "No sold prices are published here yet.",
     "gradedPrices": [],
-    "exampleCert": {
-      "grader": "PSA",
-      "grade": "9",
-      "cert": "73775346"
-    },
+    "exampleCert": null,
     "sources": [
+      {
+        "label": "Star Wars CCG Players Committee: card database",
+        "url": "https://www.starwarsccg.org/"
+      },
+      {
+        "label": "House of Checklists: Star Wars CCG Premiere (Decipher, 1995)",
+        "url": "https://www.nslists.com/swccg1.htm"
+      },
       {
         "label": "Wikipedia: Star Wars Customizable Card Game",
         "url": "https://en.wikipedia.org/wiki/Star_Wars_Customizable_Card_Game"
@@ -2030,31 +2016,6 @@
       {
         "label": "todocoleccion: Ewoks-Droids baraja, Heraclio Fournier 1986",
         "url": "https://www.todocoleccion.net/barajas-cartas/ewoks-droids-baraja-cartas-infantiles-fournier~x248678290"
-      }
-    ]
-  },
-  "flesh-and-blood-2019": {
-    "description": "Flesh and Blood launched in October 2019 from Legend Story Studios, a small New Zealand publisher, with Welcome to Rathe. It was built deliberately for in-store play rather than online, with no digital client at all, a contrarian bet in 2019. It worked: the game became a genuine competitor to Magic in the hobby channel and remains a top-10 seller.",
-    "funFacts": [
-      "Made by a small New Zealand studio competing directly with Wizards of the Coast and Bandai",
-      "Deliberately launched with no digital version, betting entirely on in-store play",
-      "Its rarest early cards, the Cold Foil legendaries, trade for five figures"
-    ],
-    "estimatedValue": "$1 to $30,000; first-edition Cold Foil legendaries are the trophy cards Measured on this card: the middle half of ungraded sales falls between $7 and $9, median $8, from 2 sold singles. That is too few to lean on, and quoted only because it is what exists. The full range runs $5.50 to $10.75.",
-    "gradedPrices": [],
-    "exampleCert": {
-      "grader": "BGS",
-      "grade": "9.5",
-      "cert": "0012818417"
-    },
-    "sources": [
-      {
-        "label": "Wikipedia: Flesh and Blood",
-        "url": "https://en.wikipedia.org/wiki/Flesh_and_Blood_(card_game)"
-      },
-      {
-        "label": "Legend Story Studios: official site",
-        "url": "https://fabtcg.com/"
       }
     ]
   },
@@ -66683,6 +66644,10 @@
     ],
     "sources": [
       {
+        "label": "Warcraft Wiki: Boris Brightbeard",
+        "url": "https://warcraft.wiki.gg/wiki/Boris_Brightbeard"
+      },
+      {
         "label": "Wowpedia: Boris Brightbeard",
         "url": "https://wowpedia.fandom.com/wiki/Boris_Brightbeard"
       },
@@ -66778,21 +66743,26 @@
     ]
   },
   "ira-2019-legend-story-studios-ira001": {
+    "description": "Ira, Crimson Haze was the face of Flesh and Blood before its first booster packs went on sale. Legend Story Studios, a New Zealand publisher betting deliberately on in-store play without a digital client, debuted the game on 31 August 2019 with her free 30-card Ninja Welcome Deck, sealed with #IRA001 on top.",
+    "funFacts": [
+      "Her card is marked © 2018 Legend Story Studios, the year the Welcome Deck was prepared",
+      "Welcome to Rathe Alpha followed six weeks later on 11 October 2019, led by #WTR000 Heart of Fyendal and #WTR001 Rhinar",
+      "Built strictly for tabletop hobby stores with no online version, Flesh and Blood grew into a global top-ten trading card game"
+    ],
     "estimatedValue": "No sold prices are published here yet.",
     "gradedPrices": [],
     "exampleCert": null,
-    "description": "Ira, Crimson Haze was the face of Flesh and Blood before the game went on sale. New players got her ninja deck free at the World Premiere events, sealed with her hero card on top, as in this photo.",
-    "funFacts": [
-      "Her card is marked © 2018, the year the deck was printed",
-      "Rhinar, WTR001, leads the first booster set, released on 11 October 2019"
-    ],
     "sources": [
       {
-        "label": "FABTCG: World Premiere 2019 coverage",
+        "label": "Legend Story Studios: World Premiere 2019 coverage",
         "url": "https://fabtcg.com/organised-play/2019/world-premiere-2019/event-coverage-world-premiere-2019/"
       },
       {
-        "label": "TCG Stacked: IRA001",
+        "label": "Legend Story Studios: Flesh and Blood official site",
+        "url": "https://fabtcg.com/"
+      },
+      {
+        "label": "TCG Stacked: IRA001 Ira, Crimson Haze",
         "url": "https://www.tcgstacked.com/fleshandblood/card/IRA001"
       }
     ]
@@ -129468,6 +129438,858 @@
       {
         "label": "Show Snob, August 2021",
         "url": "https://showsnob.com/2021/08/17/board-game-clue-brooklyn-nine-nine/"
+      }
+    ]
+  },
+  "glass-joe-1989-topps-nintendo-po-1": {
+    "description": "Glass Joe raises red boxing gloves inside the ring on Punch-Out Screen 1, the opening Punch-Out!! game card in Topps’s 1989 Nintendo Game Packs set. Eight silver scratch-off spots sit over his guard and trunks.",
+    "funFacts": [
+      "Glass Joe hails from Paris, France, with a famously dismal 1-99 record in NES Punch-Out!!",
+      "He also appears fighting Little Mac on sticker #32 in the same 1989 Topps packs"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "von-kaiser-1989-topps-nintendo-po-2": {
+    "description": "Von Kaiser stands squared up in red gloves and white trunks with red stripes on Punch-Out Screen 2 from the 1989 Topps Nintendo Game Packs scratch-off run, framed by eight silver scratch circles.",
+    "funFacts": [
+      "The handlebar-moustached German boxer from Berlin is the second Minor Circuit opponent in NES Punch-Out!!",
+      "Topps Nintendo Game Packs contained 60 scratch-off game cards across six NES titles plus 33 sticker tip cards"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "piston-honda-1989-topps-nintendo-po-3": {
+    "description": "Piston Honda holds his guard high in a rising-sun hachimaki headband on Punch-Out Screen 3 from the 1989 Topps Nintendo Game Packs scratch-off set, printed on pink-backed ring artwork.",
+    "funFacts": [
+      "He is the Minor Circuit champion from Tokyo in the 1987 NES release; later Wii editions renamed him Piston Hondo",
+      "Scratching the wrong silver circles uncovered an instant loss before clearing the bout"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "great-tiger-1989-topps-nintendo-po-4": {
+    "description": "Great Tiger glares from beneath his jewelled white turban on Punch-Out Screen 4 in the 1989 Topps Nintendo Game Packs set, wearing green trunks and red gloves behind eight silver scratch-off spots.",
+    "funFacts": [
+      "Hailing from Mumbai, Great Tiger teleports around the NES ring with his Mirage Dance special attack",
+      "He also appears beside Little Mac on sticker #20 in the same 1989 Topps packs"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "don-flamenco-1989-topps-nintendo-po-5": {
+    "description": "Don Flamenco poses in the ring against a teal backdrop on Punch-Out Screen 5 from Topps’s 1989 Nintendo Game Packs set, grinning above raised red boxing gloves and eight silver scratch circles.",
+    "funFacts": [
+      "The bullfighting Spanish boxer from Madrid enters to Carmen and taunts Little Mac into throwing the first punch",
+      "Don Flamenco first appeared in Nintendo’s 1984 arcade sequel Super Punch-Out!! before joining the 1987 NES roster"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "bald-bull-1989-topps-nintendo-po-6": {
+    "description": "Bald Bull scowls forward with hunched shoulders on Punch-Out Screen 6 from the 1989 Topps Nintendo Game Packs scratch-off set, drawn against a brick-red background with eight silver scratch circles.",
+    "funFacts": [
+      "From Istanbul, Turkey, Bald Bull has appeared in nearly every Punch-Out!! game since the 1984 arcade original",
+      "His Bull Charge knockdown can only be countered with a precisely timed body blow"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "king-hippo-1989-topps-nintendo-po-7": {
+    "description": "King Hippo looms over the ring in his gold crown and taped X-marked belly on Punch-Out Screen 7 from the 1989 Topps Nintendo Game Packs scratch-off cards, wearing yellow tropical trunks.",
+    "funFacts": [
+      "Created specifically for the 1987 NES Punch-Out!!, King Hippo went on to become a regular villain on NBC’s Captain N cartoon",
+      "He also appears fighting Little Mac on sticker #5 in the same 1989 Topps release"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "soda-popinski-1989-topps-nintendo-po-8": {
+    "description": "Soda Popinski grins above a sweeping moustache on Punch-Out Screen 8 from Topps’s 1989 Nintendo Game Packs set, drawn against a blue ring backdrop with red gloves and eight silver scratch-off circles.",
+    "funFacts": [
+      "Originally named Vodka Drunkenski in Nintendo’s 1984 Super Punch-Out!! arcade machine, he was renamed Soda Popinski for the 1987 NES release",
+      "Topps also gave him a solo yellow-bordered portrait on sticker #3 in the same 1989 packs"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "super-macho-man-1989-topps-nintendo-po-9": {
+    "description": "Super Macho Man flexes behind sunglasses and silver hair on Punch-Out Screen 9 from the 1989 Topps Nintendo Game Packs scratch-off set, standing in purple trunks against a teal backdrop.",
+    "funFacts": [
+      "Billed from Hollywood, California, Super Macho Man is the World Circuit champion in both 1984 arcade Super Punch-Out!! and 1987 NES Punch-Out!!",
+      "He also appears on solo sticker #6 in the same 1989 Topps packs"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "mr-sandman-1989-topps-nintendo-po-10": {
+    "description": "Mr. Sandman glowers over red gloves in white green-trimmed trunks on Punch-Out Screen 10, the final Punch-Out!! scratch-off card in Topps’s 1989 Nintendo Game Packs release.",
+    "funFacts": [
+      "From Philadelphia, Mr. Sandman debuted in the 1984 Punch-Out!! arcade cabinet and precedes only Mike Tyson or Mr. Dream on the NES",
+      "His Dreamland Express three-uppercut combination is one of the fastest attacks in the NES game"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      },
+      {
+        "label": "Punch-Out!! Wiki: Topps Nintendo Game Pack",
+        "url": "https://punchout.fandom.com/wiki/Nintendo_Game_Pack"
+      }
+    ]
+  },
+  "abobo-1988-technos-japan": {
+    "description": "Technos Japan’s 50-unit promotional telephone card for Double Dragon (双截龍) groups four painted figures around Billy Lee, with the green-mohawked bruiser Abobo charging forward at lower left above the kanji logo.",
+    "funFacts": [
+      "Abobo is the signature Stage 1 boss of Technos Japan’s 1987 Double Dragon arcade brawler",
+      "Technos produced a matching promotional telephone card for each instalment of the original Double Dragon trilogy"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Double Dragon Dojo: calling cards archive",
+        "url": "http://doubledragon.kontek.net/merchandise/callingcards.html"
+      },
+      {
+        "label": "Double Dragon Wiki: Abobo",
+        "url": "https://doubledragon.fandom.com/wiki/Abobo"
+      }
+    ]
+  },
+  "abobo-1989-topps-nintendo-dd-screen-6": {
+    "description": "Double Dragon ‘D.D. Screen 6’ from Topps’s 1989 Nintendo Game Packs shows bald, bare-chested Abobo in blue trousers and gold knee guards squaring off on the right against Billy Lee outside a dark cave mouth.",
+    "funFacts": [
+      "Marked ©1989 Tradewest Inc., licensed from American Technos, making Double Dragon the lone third-party franchise in the Topps Nintendo set",
+      "Packs included three game scratch-off cards and two yellow-bordered sticker tip cards"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Double Dragon Wiki: Nintendo Game Pack",
+        "url": "https://doubledragon.fandom.com/wiki/Nintendo_Game_Pack"
+      },
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      }
+    ]
+  },
+  "abobo-1989-topps-nintendo-sticker-24": {
+    "description": "A full-figure die-cut yellow Topps sticker of bald NES Abobo clenching both fists beside vertical bold ‘ABOBO’ lettering, backed with Top Secret Tips #24.",
+    "funFacts": [
+      "Follows the bald, mohawkless NES sprite design used in the home-console port of Double Dragon",
+      "Only two Double Dragon characters received solo stickers in the 33-sticker checklist: Billy Lee (#7) and Abobo (#24)"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Double Dragon Wiki: Nintendo Game Pack",
+        "url": "https://doubledragon.fandom.com/wiki/Nintendo_Game_Pack"
+      },
+      {
+        "label": "House of Checklists: Nintendo Game Packs (Topps, 1989)",
+        "url": "https://www.nslists.com/nintendo.htm"
+      }
+    ]
+  },
+  "leeroy-jenkins-2006-heroes-of-azeroth-185": {
+    "description": "Card #185/361 of Upper Deck’s inaugural World of Warcraft TCG set Heroes of Azeroth depicts Human Paladin Leeroy Jenkins charging headlong into battle with a glowing warhammer and a drumstick, exhausting every ally in his own party.",
+    "funFacts": [
+      "The card’s activated ability literally requires the player to shout ‘Leeeeerooooy Jenkins!’ at the table to grant Leeroy ferocity",
+      "Kieron Grant’s Heroes of Azeroth artwork was later reused for Leeroy Jenkins’s legendary minion card in Hearthstone"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Warcraft Wiki: Leeroy Jenkins (Heroes of Azeroth)",
+        "url": "https://warcraft.wiki.gg/wiki/Leeroy_Jenkins_(Heroes_of_Azeroth)"
+      },
+      {
+        "label": "Wikipedia: Leeroy Jenkins",
+        "url": "https://en.wikipedia.org/wiki/Leeroy_Jenkins"
+      }
+    ]
+  },
+  "kami-1988-carddass-1-25": {
+    "description": "Card #25 of Bandai’s first Dragon Ball Carddass series shows Earth’s guardian Kami inhabiting the borrowed human body of Shen at the 23rd Tenkaichi Budokai, hands in his pockets above a 200/200/400 stat box.",
+    "funFacts": [
+      "Kami entered the 23rd Tenkaichi Budokai in human disguise under the name Shen (Hero) to seal Piccolo Jr. with the Evil Containment Wave",
+      "Bandai’s inaugural 42-card Dragon Ball Carddass set launched in Japanese 20-yen vending machines in November 1988"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Bandai Carddass Hondan Part 1 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=65"
+      }
+    ]
+  },
+  "kami-1988-amada-pp-0-25": {
+    "description": "Kami in his human Shen disguise on Amada’s 1988 Dragon Ball PP Card Part 0 #25, reusing the exact numbering and tournament pose of Bandai’s Carddass Part 1.",
+    "funFacts": [
+      "Amada’s Part 0 PP Cards mirrored the 42-card checklist and artwork of Bandai’s first Dragon Ball Carddass series",
+      "PP Cards were sold at Japanese sweet and stationery shops in hanging pull-packs rather than vending machines"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Amada PP Card Part 0 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=242"
+      }
+    ]
+  },
+  "yajirobe-1988-carddass-1-26": {
+    "description": "Yajirobe draws his katana in an orange striped gi with the One-Star Dragon Ball strung round his neck on Bandai Dragon Ball Carddass Part 1 #26, captioned ‘Give me back my grub!’ along the right border.",
+    "funFacts": [
+      "Yajirobe debuted during the King Piccolo arc carrying Goku’s grandfather’s One-Star Dragon Ball on a cord",
+      "In the original anime cast Mayumi Tanaka voiced both Krillin and Yajirobe"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Bandai Carddass Hondan Part 1 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=65"
+      }
+    ]
+  },
+  "yajirobe-1988-amada-pp-0-26": {
+    "description": "Yajirobe drawing his sword on Amada’s 1988 Dragon Ball PP Card Part 0 #26, matching the number and artwork of Bandai’s Carddass Part 1 in a standard retail pull-pack card.",
+    "funFacts": [
+      "Amada’s Part 0 PP Cards mirrored the 42-card checklist and artwork of Bandai’s first Dragon Ball Carddass series",
+      "PP Cards were sold at Japanese sweet and stationery shops in hanging pull-packs rather than vending machines"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Amada PP Card Part 0 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=242"
+      }
+    ]
+  },
+  "mercenary-tao-1988-carddass-1-27": {
+    "description": "Mercenary Tao (Tao Pai Pai) turns over his shoulder showing the ‘殺’ (‘Kill’) roundel across the back of his pink changshan and long braided queue on Bandai Dragon Ball Carddass Part 1 #27.",
+    "funFacts": [
+      "Hired by Commander Red of the Red Ribbon Army, Tao Pai Pai is Master Shen’s younger brother and the first villain to defeat Goku outright in combat",
+      "He travels by hurling a stone pillar miles through the air and leaping onto it in flight"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Bandai Carddass Hondan Part 1 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=65"
+      }
+    ]
+  },
+  "mercenary-tao-1988-amada-pp-0-27": {
+    "description": "Mercenary Tao turning to show the ‘Kill’ emblem on his back on Amada’s 1988 Dragon Ball PP Card Part 0 #27, his first standard pack-sold card.",
+    "funFacts": [
+      "Amada’s Part 0 PP Cards mirrored the 42-card checklist and artwork of Bandai’s first Dragon Ball Carddass series",
+      "PP Cards were sold at Japanese sweet and stationery shops in hanging pull-packs rather than vending machines"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Amada PP Card Part 0 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=242"
+      }
+    ]
+  },
+  "fortuneteller-baba-1988-carddass-1-31": {
+    "description": "Fortuneteller Baba (Uranai Baba) perches cross-legged atop her floating crystal ball in a pointed witch’s hat on Bandai Dragon Ball Carddass Part 1 #31, warning along the border that her readings do not come free.",
+    "funFacts": [
+      "Fortuneteller Baba is Master Roshi’s older sister and ferries departed fighters between the Living World and Other World for twenty-four hours",
+      "Her palace tournament reunited young Goku with his late adoptive grandfather Gohan"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Bandai Carddass Hondan Part 1 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=65"
+      }
+    ]
+  },
+  "fortuneteller-baba-1988-amada-pp-0-31": {
+    "description": "Fortuneteller Baba balanced atop her crystal ball on Amada’s 1988 Dragon Ball PP Card Part 0 #31, matching Bandai’s Carddass Part 1 numbering.",
+    "funFacts": [
+      "Amada’s Part 0 PP Cards mirrored the 42-card checklist and artwork of Bandai’s first Dragon Ball Carddass series",
+      "PP Cards were sold at Japanese sweet and stationery shops in hanging pull-packs rather than vending machines"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Amada PP Card Part 0 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=242"
+      }
+    ]
+  },
+  "korin-1988-carddass-1-41": {
+    "description": "Immortal cat hermit Korin (Karin-sama) leans on his crooked wooden staff with an earthenware jug slung across his back on Bandai Dragon Ball Carddass Part 1 #41, one of the closing effect cards of the 42-card set.",
+    "funFacts": [
+      "Living atop Korin Tower beneath Kami’s Lookout, Korin grows the healing Senzu Beans used throughout Dragon Ball",
+      "Cards #37 to #42 of Carddass Part 1 serve as support cards with rule effects rather than attack and defence numbers"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Bandai Carddass Hondan Part 1 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=65"
+      }
+    ]
+  },
+  "korin-1988-amada-pp-0-41": {
+    "description": "Korin leaning on his wooden staff on Amada’s 1988 Dragon Ball PP Card Part 0 #41, his first standard retail card outside Carddass vending machines.",
+    "funFacts": [
+      "Amada’s Part 0 PP Cards mirrored the 42-card checklist and artwork of Bandai’s first Dragon Ball Carddass series",
+      "PP Cards were sold at Japanese sweet and stationery shops in hanging pull-packs rather than vending machines"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Amada PP Card Part 0 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=242"
+      }
+    ]
+  },
+  "mr-popo-1988-carddass-1-42": {
+    "description": "Mr. Popo stands with hands on his hips in his white turban, embroidered vest and billowing harem trousers on Bandai Dragon Ball Carddass Part 1 #42, the final numbered card of Bandai’s first Dragon Ball release.",
+    "funFacts": [
+      "As attendant of Kami’s Lookout for centuries, Mr. Popo trained Goku in quiet movement and Ki sensing before the 23rd Tenkaichi Budokai",
+      "Card #42 closes Bandai’s inaugural November 1988 Dragon Ball Carddass run"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Bandai Carddass Hondan Part 1 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=65"
+      }
+    ]
+  },
+  "mr-popo-1988-amada-pp-0-42": {
+    "description": "Mr. Popo on Amada’s 1988 Dragon Ball PP Card Part 0 #42, the final card of Amada’s 42-card launch series and his first standard retail card.",
+    "funFacts": [
+      "Amada’s Part 0 PP Cards mirrored the 42-card checklist and artwork of Bandai’s first Dragon Ball Carddass series",
+      "PP Cards were sold at Japanese sweet and stationery shops in hanging pull-packs rather than vending machines"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Amada PP Card Part 0 (1988)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=242"
+      }
+    ]
+  },
+  "garlic-jr-1989-carddass-3-123": {
+    "description": "Bandai Dragon Ball Z Carddass Part 3 #123, ‘ガーリックと三人衆’ (‘Garlic and the Trio’), lines up Garlic Jr. in his compact pale-blue form with his three Makyo-star warriors Ginger, Nicky and Sansho above a BP 400 battle box.",
+    "funFacts": [
+      "Garlic Jr. debuted on 15 July 1989 in the theatrical film Dragon Ball Z: Dead Zone before returning in his own television filler saga in 1991",
+      "Part 3 (cards #85 to #126, November 1989) was the first Bandai Carddass set branded under the Dragon Ball Z banner"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "DBZ Collection: Bandai Carddass Hondan Part 3 (November 1989)",
+        "url": "https://www.dbzcollection.fr/catalogue/serie.php?id=74"
+      }
+    ]
+  },
+  "renamon-2001-booster-9-bo-408": {
+    "description": "Card #Bo-408 from Bandai’s Digital Monster Card Game Booster 9 introduces the golden fox-like Rookie Digimon Renamon leaping forward in purple yin-yang gauntlets, printed in Japan in February 2001 ahead of the Digimon Tamers anime premiere.",
+    "funFacts": [
+      "Booster 9 debuted the three Digimon Tamers partner Digimon (Guilmon, Terriermon and Renamon) roughly six weeks before episode 1 aired",
+      "Her signature Diamond Storm attack (‘狐葉楔’, Koyousetsu) hurls sharpened glowing leaves at opponents"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Wikimon: Bo-408 (Booster 9, February 2001)",
+        "url": "https://wikimon.net/Bo-408"
+      },
+      {
+        "label": "Wikimon: Booster 9 checklist",
+        "url": "https://wikimon.net/Booster_9"
+      }
+    ]
+  },
+  "yami-yugi-1998-bandai-2": {
+    "description": "Card #2 of Bandai’s September 1998 1st Generation Carddass game depicts Yami Yugi (Dark Yugi, the spirit of Pharaoh Atem) smiling coldly over the glowing Millennium Puzzle, immediately following ordinary Yugi Muto on card #1.",
+    "funFacts": [
+      "Follows Toei Animation’s 1998 Yu-Gi-Oh! television series, where Megumi Ogata voiced both Yugi and his darker Millennium Puzzle persona",
+      "Its special rule invokes a ‘Shadow Game’ (‘闇のゲーム’) at the start of battle"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Bandai Yu-Gi-Oh! 1st Generation",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Bandai%27s_Official_Card_Game:_1st_Generation"
+      }
+    ]
+  },
+  "tristan-taylor-1998-bandai-5": {
+    "description": "Tristan Taylor (Hiroto Honda) clenches a fist in his Domino High uniform on card #5 of Bandai’s September 1998 1st Generation Yu-Gi-Oh! set, captioned ‘Yugi’s close friend. Better at brawling than at games?!’.",
+    "funFacts": [
+      "Cards #1 through #6 of Bandai’s 1998 1st Generation checklist are character cards representing the Toei anime’s main school cast",
+      "Konami did not give Tristan a playable English character card until Speed Duel: Trials of the Kingdom in 2020"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Hiroto Honda (Bandai #5)",
+        "url": "https://yugipedia.com/wiki/Hiroto_Honda_(Bandai)"
+      },
+      {
+        "label": "Yugipedia: Bandai Yu-Gi-Oh! 1st Generation",
+        "url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_Bandai%27s_Official_Card_Game:_1st_Generation"
+      }
+    ]
+  },
+  "harpie-lady-1998-bandai-18": {
+    "description": "Bandai’s September 1998 1st Generation #18 depicts winged warrior Harpie Lady diving out of a lightning-streaked sky with 1800 attack and 700 defence, two years before Mai Valentine’s anime duels.",
+    "funFacts": [
+      "Bandai’s 1st Generation split the trio across consecutive cards #18, #19 and #20 so players could combine them into Harpie Lady Sisters",
+      "Bandai cards were dispensed exclusively from 100-yen Carddass vending machines rather than retail booster packs"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Harpie Lady (Bandai)",
+        "url": "https://yugipedia.com/wiki/Harpie_Lady_1_(Bandai)"
+      }
+    ]
+  },
+  "harpie-lady-1999-vol-4": {
+    "description": "Konami’s first pack-pulled Harpie Lady arrived on 22 July 1999 in Japanese OCG Vol.4 as an unnumbered Level 4 Wind Winged Beast normal monster with 1300 attack and 1400 defence.",
+    "funFacts": [
+      "Mai Valentine made Harpie Lady her signature Duelist Kingdom monster in Kazuki Takahashi’s manga",
+      "Original 1999 Japanese OCG artwork was later altered for Western Upper Deck releases"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Harpie Lady (Konami OCG)",
+        "url": "https://yugipedia.com/wiki/Vol.4"
+      }
+    ]
+  },
+  "summoned-skull-1998-bandai-21": {
+    "description": "Yugi’s horned fiend ace Summoned Skull (‘デーモンの召喚’) crackles with lightning on Bandai 1st Generation #21 from September 1998, carrying 2500 attack and 1800 defence.",
+    "funFacts": [
+      "Along with Dark Magician, Summoned Skull was Yugi Muto’s primary heavy hitter throughout Duelist Kingdom",
+      "Its Japanese name literally translates to ‘Summoned Demon’, localised in English to Summoned Skull to preserve its ‘Archfiend’ lore"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Summoned Skull (Bandai)",
+        "url": "https://yugipedia.com/wiki/Summoned_Skull_(Bandai)"
+      }
+    ]
+  },
+  "summoned-skull-1999-vol-4": {
+    "description": "The Ultra Rare headliner of Konami’s July 1999 Japanese OCG Vol.4 booster pack, printing Summoned Skull as a Level 6 Dark Fiend with 2500 attack and 1200 defence.",
+    "funFacts": [
+      "Requiring only one tribute for 2500 attack under Battle City rules made Summoned Skull a staple of early competitive Yu-Gi-Oh! decks",
+      "Early Series 1 Konami OCG cards carry no set code beneath the artwork, only the eight-digit passcode 70781052 at bottom left"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Summoned Skull (Konami OCG)",
+        "url": "https://yugipedia.com/wiki/Vol.4"
+      }
+    ]
+  },
+  "celtic-guardian-1998-bandai-27": {
+    "description": "Yugi’s green-capped elven swordsman Celtic Guardian (‘エルフの剣士’) raises his broadsword on Bandai 1st Generation #27 from September 1998, printed with 1300 attack and 2200 defence.",
+    "funFacts": [
+      "Known in Japan as ‘Elf Swordsman’ (‘エルフの剣士’), he was one of Yugi Muto’s most frequently summoned Duelist Kingdom monsters",
+      "Bandai gave him 2200 defence in 1998, nearly double the 1200 defence Konami assigned him in 1999"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Celtic Guardian (Bandai)",
+        "url": "https://yugipedia.com/wiki/Celtic_Guardian_(Bandai)"
+      }
+    ]
+  },
+  "celtic-guardian-1999-starter-box": {
+    "description": "Konami’s first OCG Celtic Guardian (‘エルフの剣士’) was issued in March 1999 as an unnumbered Super Rare pre-order bonus accompanying the Japanese Starter Box, with 1400 attack and 1200 defence.",
+    "funFacts": [
+      "Players who reserved Konami’s Starter Box in March 1999 received this Super Rare Elf Swordsman bonus card before its regular common printing",
+      "Carries Series 1 layout with passcode 91152256 at bottom left and no set number"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Celtic Guardian (Konami OCG)",
+        "url": "https://yugipedia.com/wiki/Starter_Box"
+      }
+    ]
+  },
+  "time-wizard-1998-bandai-47": {
+    "description": "Joey Wheeler’s clock-bodied Time Wizard (‘時の魔術師’) debuts on Bandai 2nd Generation #47 in October 1998, framed as a coin-flip magic card rather than a monster.",
+    "funFacts": [
+      "Bandai’s 2nd Generation expanded the original 42-card set in October 1998, continuing the running numbers from #43 to #83",
+      "In the Duelist Kingdom story Yugi gifted Time Wizard to Joey Wheeler, who paired it with Baby Dragon to form Thousand Dragon"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Time Wizard (Bandai)",
+        "url": "https://yugipedia.com/wiki/Time_Wizard_(Bandai)"
+      }
+    ]
+  },
+  "time-wizard-1999-premium-pack": {
+    "description": "Konami’s first OCG Time Wizard (‘時の魔術師’) launched as an unnumbered Secret Rare and Ultra Rare in the inaugural Premium Pack on 21 August 1999, converting him into a Level 2 Light Spellcaster effect monster.",
+    "funFacts": [
+      "Premium Pack went on sale at Konami’s famous Tokyo Dome Duel Monsters II tournament on 26 August 1999 following initial Jump event sales",
+      "Calling its coin toss right destroys every monster on the opponent’s field; calling wrong destroys your own and halves that attack as life-point damage"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Time Wizard (Konami OCG)",
+        "url": "https://yugipedia.com/wiki/Premium_Pack_(Japanese)"
+      }
+    ]
+  },
+  "black-luster-soldier-1999-premium-pack-2": {
+    "description": "Black Luster Soldier (‘カオス・ソルジャー’, Chaos Soldier) first reached collectors as an unnumbered Ultra Rare Ritual Monster in Konami’s December 1999 Jump Festa release Premium Pack 2, matching Blue-Eyes White Dragon at 3000 attack and 2500 defence.",
+    "funFacts": [
+      "Yugi Muto summoned Black Luster Soldier against Mai Valentine in the Duelist Kingdom semifinals",
+      "The unique 1999 stainless-steel Tokyo Dome tournament trophy version is one of the most valuable trading cards ever made"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Premium Pack 2 (Japanese)",
+        "url": "https://yugipedia.com/wiki/Premium_Pack_2_(Japanese)"
+      },
+      {
+        "label": "Yugipedia: Black Luster Soldier",
+        "url": "https://yugipedia.com/wiki/Black_Luster_Soldier"
+      }
+    ]
+  },
+  "jinzo-2000-curse-of-anubis-ca-00": {
+    "description": "Jinzo (‘人造人間－サイコ・ショッカー’, Android - Psycho Shocker) opens Konami’s September 2000 Japanese OCG set Curse of Anubis at Secret Rare #CA-00, negating every Trap Card on the field with 2400 attack.",
+    "funFacts": [
+      "Joey Wheeler won Jinzo from psychic duelist Espa Roba during the Battle City tournament and kept him as a signature ace",
+      "Jinzo dominated early competitive Yu-Gi-Oh! formats by shutting down staple traps such as Mirror Force and Imperial Order"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Curse of Anubis",
+        "url": "https://yugipedia.com/wiki/Curse_of_Anubis"
+      },
+      {
+        "label": "Yugipedia: Jinzo",
+        "url": "https://yugipedia.com/wiki/Jinzo"
+      }
+    ]
+  },
+  "buster-blader-2000-curse-of-anubis-ca-51": {
+    "description": "Yugi Muto’s dragon-slaying swordsman Buster Blader (‘バスター・ブレイダー’) debuts at Ultra Rare #CA-51 in Konami’s September 2000 Japanese OCG expansion Curse of Anubis, gaining 500 attack for every Dragon on the opponent’s field or graveyard.",
+    "funFacts": [
+      "Introduced in Yugi’s Battle City arc as a direct counter to Seto Kaiba’s Blue-Eyes White Dragon",
+      "Later fused with Dark Magician to form Dark Paladin during the Battle City finals"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Curse of Anubis",
+        "url": "https://yugipedia.com/wiki/Curse_of_Anubis"
+      },
+      {
+        "label": "Yugipedia: Buster Blader",
+        "url": "https://yugipedia.com/wiki/Buster_Blader"
+      }
+    ]
+  },
+  "thousand-eyes-restrict-2000-tb-34": {
+    "description": "Maximillion Pegasus’s final Duelist Kingdom fusion boss Thousand-Eyes Restrict (‘サウザンド・アイズ・サクリファイス’) headlines Konami’s December 2000 Japanese OCG set Thousand Eyes Bible at Ultra Rare #TB-34, freezing the field while absorbing an enemy monster.",
+    "funFacts": [
+      "Formed by fusing Relinquished with Thousand-Eyes Idol in Pegasus’s climactic Shadow Game against Yugi",
+      "Paired with Metamorphosis and Scapegoat in the famous ‘Goat Control’ competitive era, it spent over a decade on Konami’s Forbidden list"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Yugipedia: Thousand Eyes Bible",
+        "url": "https://yugipedia.com/wiki/Thousand_Eyes_Bible"
+      },
+      {
+        "label": "Yugipedia: Thousand-Eyes Restrict",
+        "url": "https://yugipedia.com/wiki/Thousand-Eyes_Restrict"
+      }
+    ]
+  },
+  "bill-1996-expansion-pack": {
+    "description": "The unnumbered Bill (‘マサキ’, Masaki) trainer card from Media Factory’s inaugural 20 October 1996 Pokémon Card Game Expansion Pack, drawn by Ken Sugimori and letting a player draw two cards unconditionally.",
+    "funFacts": [
+      "Known in Japan as Masaki Sonezaki, Bill invented the Pokémon Storage System used across Kanto and Johto",
+      "Wizards of the Coast released the identical Ken Sugimori card in English Base Set (91/102) on 9 January 1999"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Bulbapedia: Bill (Base Set 91)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Bill_(Base_Set_91)"
+      },
+      {
+        "label": "PkmnCards: Bill, Base Set",
+        "url": "https://pkmncards.com/card/bill-base-set-bs-91/"
+      }
+    ]
+  },
+  "professor-elm-2000-gold-silver": {
+    "description": "Johto’s distracted Pokémon researcher Professor Elm (‘ウツギはかせ’, Dr. Utsugi) adjusts his glasses while studying a hatched Togepi shell on Ken Sugimori’s trainer card from the February 2000 Japanese expansion Gold, Silver, to a New World....",
+    "funFacts": [
+      "A former student of Professor Oak, Professor Elm hands new Johto trainers Chikorita, Cyndaquil or Totodile in New Bark Town",
+      "Shuffling a player’s hand back for seven fresh cards made Professor Elm one of the defining draw engines of the Neo era"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Bulbapedia: Professor Elm (Neo Genesis 96)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Professor_Elm_(Neo_Genesis_96)"
+      },
+      {
+        "label": "PkmnCards: Professor Elm, Neo Genesis",
+        "url": "https://pkmncards.com/card/professor-elm-neo-genesis-n1-96/"
+      }
+    ]
+  },
+  "n-2011-red-collection-066": {
+    "description": "Team Plasma’s green-haired king N (Natural Harmonia Gropius) debuts on Ken Sugimori’s supporter card #066/066 in the July 2011 Japanese Black & White expansion Red Collection, shuffling each player’s hand to match their remaining Prize cards.",
+    "funFacts": [
+      "Red Collection’s secret-rare #071/066 full-art N in the same packs was the very first full-art human Supporter card in Pokémon TCG history",
+      "As a comeback disruption supporter, N remained a competitive tournament staple across multiple eras of the game"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Bulbapedia: N (Noble Victories 92 / Red Collection 066)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/N_(Noble_Victories_92)"
+      },
+      {
+        "label": "Limitless TCG: Red Collection (BW2) checklist",
+        "url": "https://limitlesstcg.com/cards/jp/BW2/66"
+      }
+    ]
+  },
+  "lillie-2016-collection-moon-059": {
+    "description": "Lillie (‘リーリエ’) holds her wide-brimmed white sunhat beside the duffel bag hiding Cosmog (Nebby) on Ken Sugimori’s supporter card #059/060 from Japan’s inaugural Sun & Moon expansion Collection Moon, released on 9 December 2016.",
+    "funFacts": [
+      "Lillie sits at the centre of the Pokémon Sun and Moon story as Lusamine’s daughter and protector of Cosmog",
+      "Later Japanese full-art trophy and ‘Extra Battle Day’ printings of Lillie became some of the highest-priced modern Pokémon cards"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Bulbapedia: Lillie (Sun & Moon 122 / Collection Moon 059)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Lillie_(Sun_%26_Moon_122)"
+      },
+      {
+        "label": "Limitless TCG: Collection Moon (SM1M) #059",
+        "url": "https://limitlesstcg.com/cards/jp/SM1M/59"
+      }
+    ]
+  },
+  "marnie-2019-v-starter-sets-019": {
+    "description": "Spikemuth rival Marnie (‘マリィ’) stands in her black studded leather jacket and pink dress on Ken Sugimori’s supporter card from Japan’s 29 November 2019 Sword & Shield V Starter Sets, tucking both players’ hands under their decks before drawing fresh cards.",
+    "funFacts": [
+      "Japan’s five V Starter Sets (Grass, Fire, Water, Lightning and Fighting) debuted the Sword & Shield TCG block a week before the first main booster boxes",
+      "Cheered on by Team Yell alongside her partner Morpeko, Marnie later succeeded her brother Piers as Spikemuth’s Dark-type Gym Leader"
+    ],
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "sources": [
+      {
+        "label": "Bulbapedia: Marnie (Sword & Shield 169)",
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Marnie_(Sword_%26_Shield_169)"
+      },
+      {
+        "label": "Limitless TCG: Shield (S1H) Marnie",
+        "url": "https://limitlesstcg.com/cards/jp/S1H/59"
       }
     ]
   }

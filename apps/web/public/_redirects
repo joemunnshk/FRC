@@ -272,6 +272,8 @@
 /cards/pegasus-seiya-2000-amada-trading-collection-1/ /cards/pegasus-seiya-1988-fujiya-gum/ 301
 /cards/demon-slayer-cards /cards/tanjiro-kamado-2020-wafer-1-1/ 301
 /cards/demon-slayer-cards/ /cards/tanjiro-kamado-2020-wafer-1-1/ 301
+/cards/flesh-and-blood-2019 /cards/ira-2019-legend-story-studios-ira001/ 301
+/cards/flesh-and-blood-2019/ /cards/ira-2019-legend-story-studios-ira001/ 301
 # Dynamic rules (placeholders or *) must stay last. Cloudflare Pages counts
 # every rule below the first dynamic one against its 100 dynamic redirects
 # and silently drops the rest; 49 card redirects were lost that way.

@@ -144,7 +144,7 @@
     "Doctor Strange",
     "Dark Magician",
     "Dark Magician Girl",
-    "Black Lotus",
+    "Air Elemental",
     "Genie"
   ],
   "mutant": [
@@ -1560,7 +1560,8 @@
   ],
   "alliance": [
     "Jaina Proudmoore",
-    "Boris Brightbeard"
+    "Boris Brightbeard",
+    "Leeroy Jenkins"
   ],
   "the seven": [
     "Homelander",
@@ -2227,7 +2228,8 @@
     "Professor Oak"
   ],
   "professors": [
-    "Professor Oak"
+    "Professor Oak",
+    "Professor Elm"
   ],
   "exodia": [
     "Exodia the Forbidden One"
@@ -2370,7 +2372,8 @@
     "@Game & Watch",
     "@Ice Climber",
     "@F-Zero",
-    "@Pokémon"
+    "@Pokémon",
+    "@Punch-Out!!"
   ],
   "sega": [
     "@Sonic the Hedgehog"
@@ -3013,7 +3016,9 @@
     "Mai Valentine",
     "Jaden Yuki",
     "Yami Marik",
-    "Yami Bakura"
+    "Yami Bakura",
+    "Yami Yugi",
+    "Tristan Taylor"
   ],
   "penguin": [
     "Rockhopper",
@@ -4174,7 +4179,15 @@
   ],
   "duel monster": [
     "Kuriboh",
-    "Red-Eyes Black Dragon"
+    "Red-Eyes Black Dragon",
+    "Harpie Lady",
+    "Summoned Skull",
+    "Celtic Guardian",
+    "Time Wizard",
+    "Black Luster Soldier",
+    "Jinzo",
+    "Buster Blader",
+    "Thousand-Eyes Restrict"
   ],
   "soul reaper": [
     "Rukia Kuchiki",
@@ -4473,10 +4486,12 @@
     "@Alien"
   ],
   "boxer": [
-    "@Rocky"
+    "@Rocky",
+    "@Punch-Out!!"
   ],
   "boxing": [
-    "@Rocky"
+    "@Rocky",
+    "@Punch-Out!!"
   ],
   "tribute": [
     "@The Hunger Games"
@@ -4713,5 +4728,100 @@
   ],
   "b99": [
     "@Brooklyn Nine-Nine"
+  ],
+  "mister fantastic": [
+    "Mr. Fantastic"
+  ],
+  "kang the conqueror": [
+    "Kang"
+  ],
+  "skurge the executioner": [
+    "Skurge"
+  ],
+  "paulie walnuts": [
+    "Paulie Gualtieri"
+  ],
+  "little green men": [
+    "The Aliens"
+  ],
+  "glenn rhee": [
+    "Glenn"
+  ],
+  "barb holland": [
+    "Barb"
+  ],
+  "auric goldfinger": [
+    "Goldfinger"
+  ],
+  "mikey walsh": [
+    "Mikey"
+  ],
+  "chip potts": [
+    "Chip"
+  ],
+  "punch out": [
+    "@Punch-Out!!"
+  ],
+  "wvba": [
+    "@Punch-Out!!"
+  ],
+  "double dragon": [
+    "@Double Dragon"
+  ],
+  "beat em up": [
+    "@Double Dragon"
+  ],
+  "tao pai pai": [
+    "Mercenary Tao"
+  ],
+  "general tao": [
+    "Mercenary Tao"
+  ],
+  "uranai baba": [
+    "Fortuneteller Baba"
+  ],
+  "karin": [
+    "Korin"
+  ],
+  "korin tower": [
+    "Korin",
+    "Yajirobe"
+  ],
+  "shen": [
+    "Kami"
+  ],
+  "kami's lookout": [
+    "Kami",
+    "Mr. Popo"
+  ],
+  "hiroto honda": [
+    "Tristan Taylor"
+  ],
+  "pharaoh atem": [
+    "Yami Yugi"
+  ],
+  "atem": [
+    "Yami Yugi"
+  ],
+  "dark yugi": [
+    "Yami Yugi"
+  ],
+  "vodka drunkenski": [
+    "Soda Popinski"
+  ],
+  "piston hondo": [
+    "Piston Honda"
+  ],
+  "natural harmonia gropius": [
+    "N"
+  ],
+  "team plasma": [
+    "N"
+  ],
+  "masaki": [
+    "Bill"
+  ],
+  "tooex": [
+    "2X-3KPR (Tooex)"
   ]
 }
