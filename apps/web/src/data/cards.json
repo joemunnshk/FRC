@@ -1642,7 +1642,7 @@
     "setInfo": "Disney/Pixar Cars promotional card #1 'Lightning McQueen' (2006, 9 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "cars-2025-topps-chrome-audit.jpg",
+    "image": "cars-2025-topps-chrome-psa-179709542.jpg",
     "noCardReason": "",
     "mediaRank": 17,
     "revenueBillions": 21.5,
@@ -1651,7 +1651,13 @@
       "rookies"
     ],
     "note": "The nine cards came on a perforated sheet in Sports Illustrated for Kids, May 2006, so this is an oddball. Panini's Cars sticker album came out earlier, in April 2006, but those are stickers.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "cars-2025-topps-chrome-audit.jpg",
+        "caption": "The card outside the holder."
+      }
+    ]
   },
   {
     "id": "mater-2006-pixar-cars-promo-2",
@@ -1784,7 +1790,7 @@
     "setInfo": "Primrose Confectionery Bugs Bunny #3 'My, It Is Heavy' (UK, 1964, 50 cards, Series B.B.1.)",
     "rawPriceUsd": "$5,586",
     "priceBasis": "graded",
-    "image": "bugs-1964-primrose.jpg",
+    "image": "bugs-bunny-1964-primrose-psa-180256617.jpg",
     "noCardReason": "",
     "mediaRank": 19,
     "revenueBillions": 17.46,
@@ -1807,7 +1813,13 @@
       "checked": "2026-11-29",
       "source": "https://www.psacard.com/pop/non-sport-cards/1964/primrose-confectionery-bugs-bunny/44172"
     },
-    "noteKind": "info"
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "bugs-1964-primrose.jpg",
+        "caption": "The card outside the holder."
+      }
+    ]
   },
   {
     "id": "speedy-gonzales-1964-primrose",
@@ -5490,9 +5502,14 @@
     "setInfo": "Impel Terminator 2: Judgment Day #1 'The Cyborg Returns' (140 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "terminator-1991-impel-1.jpg",
+    "image": "terminator-1991-impel-psa-158624536.jpg",
     "note": "#1 shows the bare metal T-800 skeleton, with no human face. The first card with Arnold Schwarzenegger's face is #2, which has its own entry.",
-    "extraImages": [],
+    "extraImages": [
+      {
+        "file": "terminator-1991-impel-1.jpg",
+        "caption": "The card outside the holder."
+      }
+    ],
     "noteKind": "info"
   },
   {
@@ -13592,7 +13609,7 @@
     "setInfo": "Topps Comic Book Foldees #12 ‘Wonder Woman the Amazon / Wanda the Witch / Babe Ruth the Slugger’, numbered on the card itself, 12 of 44",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "wonder-woman-1966-foldees-12.jpg",
+    "image": "wonderwoman-1966-foldees-psa-148628213.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -13601,6 +13618,10 @@
     ],
     "note": "A European printing of #12 has the same number but German, French and Dutch instructions. Dealers date it to 1968. The American card shown reads ‘Refold to make 9 funny pictures’.",
     "extraImages": [
+      {
+        "file": "wonder-woman-1966-foldees-12.jpg",
+        "caption": "The card outside the holder."
+      },
       {
         "file": "wonder-woman-1966-foldees-12-open.jpg",
         "caption": "The whole card opened out, with ‘No. 12 in a series of 44’ on the left panel."
@@ -15269,13 +15290,19 @@
     "character": "Spider-Man (black suit)",
     "year": 1986,
     "setInfo": "Comic Images Marvel Universe Series 1 sticker #28, the black costume",
-    "image": "spiderman-black-suit.jpg",
+    "image": "spiderman-black-suit-1986-psa-183417413.jpg",
     "rawPriceUsd": "$50 – $100",
     "rawMedian": "$90",
     "rawSales": 15,
     "sticker": true,
     "cardInstead": "spiderman-black-suit-1987-comic-images",
-    "noteKind": "open"
+    "noteKind": "open",
+    "extraImages": [
+      {
+        "file": "spiderman-black-suit.jpg",
+        "caption": "The sticker outside the holder."
+      }
+    ]
   },
   {
     "id": "spiderman-black-suit-1987-comic-images",
@@ -45751,7 +45778,7 @@
     "setInfo": "Mattel Mystery at Hogwarts board game, ‘Harry Potter’ card, unnumbered (USA, 2000)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "harry-potter-2000-mystery-at-hogwarts.jpg",
+    "image": "harry-potter-2000-mystery-at-hogwarts-cgc-6278501004.jpg",
     "noCardReason": "",
     "mediaRank": 9,
     "revenueBillions": 34.7,
@@ -45762,6 +45789,10 @@
     "note": "The cards have no numbers. The month the game came out is not known. The back prints © 2000 Warner Bros. A later version of the game has different cards. Harry is also on the Potions card in the same game.",
     "noteKind": "info",
     "extraImages": [
+      {
+        "file": "harry-potter-2000-mystery-at-hogwarts.jpg",
+        "caption": "The card outside the holder."
+      },
       {
         "file": "mystery-at-hogwarts-2000-back.jpg",
         "caption": "The back, which is the same on every suspect card."
@@ -56543,12 +56574,7 @@
     "setInfo": "Topps Jurassic Park #1 (USA, June 1993, 88 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "tyrannosaurus-rex-1993-topps-jurassic-park-1.jpg",
-    "credit": {
-      "what": "Scan from",
-      "name": "Jurassic Park Wiki",
-      "url": "https://jurassicpark.fandom.com/"
-    },
+    "image": "tyrannosaurus-rex-1993-topps-jurassic-park-1-psa-165285616.jpg",
     "noCardReason": "",
     "mediaRank": null,
     "revenueBillions": null,
@@ -56556,7 +56582,13 @@
       "rookies"
     ],
     "note": "The set’s title card shows the T. rex, so it is her first. Kenner’s cards packed with toys are from the same year and are oddballs.",
-    "noteKind": "info"
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "tyrannosaurus-rex-1993-topps-jurassic-park-1.jpg",
+        "caption": "The card outside the holder. Scan from Jurassic Park Wiki."
+      }
+    ]
   },
   {
     "id": "velociraptor-blue-1993-topps-jurassic-park-5",

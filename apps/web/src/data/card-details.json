@@ -900,7 +900,11 @@
     ],
     "estimatedValue": "Not yet re-priced for this card.",
     "gradedPrices": [],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "7",
+      "cert": "179709542"
+    },
     "sources": [
       {
         "label": "Checklist Insider: 2025 Topps Chrome Disney",
@@ -925,6 +929,10 @@
       {
         "label": "Paninimania: Cars (2006)",
         "url": "https://www.paninimania.com/?pag=cid508_alb&idf=15&idm=5"
+      },
+      {
+        "label": "Photo of the PSA 7 copy on eBay",
+        "url": "https://www.benl.ebay.be/itm/860226126602"
       }
     ]
   },
@@ -975,7 +983,11 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "6",
+      "cert": "180256617"
+    },
     "sources": [
       {
         "label": "Wikipedia: Looney Tunes",
@@ -984,6 +996,10 @@
       {
         "label": "Cartoon Research: Warner cartoon postcards",
         "url": "https://cartoonresearch.com/index.php/warner-cartoon-postcards/"
+      },
+      {
+        "label": "Photo of the PSA 6 copy on eBay",
+        "url": "https://www.ebay.com/itm/327512408113"
       }
     ]
   },
@@ -3382,7 +3398,11 @@
     ],
     "estimatedValue": "No sold price for #1 has been checked yet.",
     "gradedPrices": [],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "7",
+      "cert": "158624536"
+    },
     "sources": [
       {
         "label": "Non-Sport Lists: Terminator 2 (Impel)",
@@ -3395,6 +3415,10 @@
       {
         "label": "eBay listing 237223104039 (photograph of #1)",
         "url": "https://www.ebay.com/itm/237223104039"
+      },
+      {
+        "label": "Photo of the PSA 7 copy on eBay",
+        "url": "https://www.ebay.com/itm/407435900606"
       }
     ]
   },
@@ -7627,7 +7651,11 @@
     ],
     "estimatedValue": "Not yet re-priced for this card.",
     "gradedPrices": [],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "6",
+      "cert": "148628213"
+    },
     "sources": [
       {
         "label": "Jeff Allender's House of Checklists: Comic Book Foldees, Topps 1966, full 44-card checklist with ACC reference R708-12",
@@ -7644,6 +7672,10 @@
       {
         "label": "eBay listing (photograph)",
         "url": "https://www.ebay.com/itm/880152550938"
+      },
+      {
+        "label": "Photo of the PSA 6 copy on eBay",
+        "url": "https://www.ebay.com/itm/117447311518"
       }
     ]
   },
@@ -8325,11 +8357,19 @@
         "sales": 1
       }
     ],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "6",
+      "cert": "183417413"
+    },
     "sources": [
       {
         "label": "Wikipedia: Symbiote (Marvel Comics)",
         "url": "https://en.wikipedia.org/wiki/Symbiote_(comics)"
+      },
+      {
+        "label": "Photo of the PSA 6 copy on eBay",
+        "url": "https://www.ebay.com/itm/920270398313"
       }
     ]
   },
@@ -46436,7 +46476,11 @@
     ],
     "estimatedValue": "No sold data has been gathered for this card yet.",
     "gradedPrices": [],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "CGC",
+      "grade": "9",
+      "cert": "6278501004"
+    },
     "sources": [
       {
         "label": "Shawn McKelvey, the illustrator, on drawing the game",
@@ -46453,6 +46497,10 @@
       {
         "label": "Satoshi Finds: the first Harry Potter card",
         "url": "https://www.satoshifinds.org/blog/first-harry-potter-card-2000-2001"
+      },
+      {
+        "label": "Photo of the CGC 9 copy on eBay",
+        "url": "https://www.ebay.com/itm/237256114311"
       }
     ],
     "credit": {
@@ -101906,7 +101954,11 @@
   "tyrannosaurus-rex-1993-topps-jurassic-park-1": {
     "estimatedValue": "No sold prices are published here yet.",
     "gradedPrices": [],
-    "exampleCert": null,
+    "exampleCert": {
+      "grader": "PSA",
+      "grade": "10",
+      "cert": "165285616"
+    },
     "description": "The T. rex roars beside the park fence on the title card of the first Jurassic Park trading card set.",
     "funFacts": [
       "The set came out in June 1993, the month the film opened in the USA.",
@@ -101916,6 +101968,10 @@
       {
         "label": "Jurassic Park Wiki",
         "url": "https://jurassicpark.fandom.com/"
+      },
+      {
+        "label": "Photo of the PSA 10 copy on eBay",
+        "url": "https://www.ebay.com/itm/287801094327"
       }
     ]
   },
@@ -111099,6 +111155,10 @@
       {
         "label": "Wikipedia: Robin Hood",
         "url": "https://en.wikipedia.org/wiki/Robin_Hood"
+      },
+      {
+        "label": "1924 Carreras Highwaymen #3, CGC 3 on COMC via eBay",
+        "url": "https://www.ebay.com/itm/237268749492"
       }
     ]
   },
