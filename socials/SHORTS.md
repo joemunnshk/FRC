@@ -23,3 +23,9 @@ These checks cannot determine whether a citation proves a claim or a voice sound
 For replacements, match the existing account, draft ID, text and media before
 editing. Keep the post unscheduled and verify its text, video and draft state
 afterward. Hold changed drafts for review.
+
+For Instagram and X, give readers a reason for the timing when the connection is
+easy to miss. Name the occasion and date in one short opening, then get to the
+card. For example, Winnie-the-Pooh Day falls on A. A. Milne’s birthday. Skip the
+calendar explanation when a major release already makes the connection clear.
+Keep the video evergreen. Recheck date references when moving a draft.

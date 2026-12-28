@@ -10,6 +10,7 @@ data = root / 'apps/web/src/data'
 cards = {c['id']: c for c in json.loads((data/'cards.json').read_text())}
 details = json.loads((data/'card-details.json').read_text())
 fonts = root / 'socials/fonts'
+occasions = json.loads((here/'occasions.json').read_text())
 cta = 'Learn about more rookies at FictionalRookieCards.com'
 
 
@@ -80,6 +81,11 @@ def build(row):
     copy = dict(x=dict(text=tweet+'\n\n'+url),instagram=dict(caption=lead+'\n\n'+fact+' '+payoff+'\n\nFull record and sources at FictionalRookieCards.com'),
                 youtubeShorts=dict(title=title,voice='en-GB-OliverNeural',voiceRate='+4%',karaoke=True,script=script,
                 description=script+'\n'+url+'\n\nSources\n'+'\n'.join(s['url'] for s in sources)))
+    if key in occasions:
+        caption = occasions[key]
+        assert len(caption)+25 <= 280
+        copy['x']['text'] = caption+'\n\n'+url
+        copy['instagram']['caption'] = caption + '\n\nFull record and sources at FictionalRookieCards.com'
     copy['youtubeShorts']['shots']=shots
     brief = dict(card=dict(card,imagePath=str(root/'apps/web/public/cards'/card['image']),extraImages=[],cardUrl=url),sources=sources,event=event)
     for file,obj in [('brief',brief),('copy',copy)]:
