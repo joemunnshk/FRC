@@ -1,3 +1,4 @@
+import { franchiseLabel } from './franchiseLabel'
 import CONCEPTS from '../data/search-concepts.json'
 import { getUniverse } from './universes'
 import type { Card } from './cardBasics'
@@ -15,6 +16,7 @@ export function fold(text: string): string {
   return text
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
+    .normalize('NFC')
     .toLowerCase()
 }
 
@@ -38,7 +40,7 @@ export function fold(text: string): string {
 const normalise = (text: string) =>
   fold(text)
     .replace(/&/g, ' and ')
-    .replace(/[^a-z0-9\u3040-\u30ff\u4e00-\u9fff]+/g, ' ')
+    .replace(/[^a-z0-9\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3]+/g, ' ')
     .trim()
 
 export const normaliseQuery = normalise
@@ -59,7 +61,7 @@ export function createSearch(cards: SearchCard[]) {
     const key = card.dex ? 'dex:' + card.id : card.id
     const cached = HAYSTACKS.get(key)
     if (cached) return cached
-    const parts = [card.character, card.franchise, getUniverse(card.franchise), card.setInfo]
+    const parts = [card.character, franchiseLabel(card.franchise), franchiseLabel(getUniverse(card.franchise)), card.setInfo]
     if (card.dex) {
       // A Pokémon is also found by its number, its region and its types.
       parts.push(String(card.dex.no), String(card.dex.no).padStart(3, '0'), card.dex.region, ...card.dex.types)
@@ -157,7 +159,7 @@ export function createSearch(cards: SearchCard[]) {
     // Each name with its place in the list, which is written most relevant first.
     let hit: Map<string, number> | null = null
     // A complete Chinese name can be one or two characters, e.g. 魈 or 敖丙.
-    if (q.length < 3 && /^[\u4e00-\u9fff]+$/.test(q)) {
+    if (q.length < 3 && /^[\u4e00-\u9fff\uac00-\ud7a3]+$/.test(q)) {
       const names = CONCEPT_MAP.get(q)
       if (names) hit = new Map([...names].map((name, index) => [name, index]))
     } else if (q.length >= 3) {

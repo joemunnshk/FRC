@@ -1,3 +1,4 @@
+import { franchiseLabel } from '../lib/franchiseLabel'
 import { thumbSrc } from '../lib/cardImages'
 import { useState } from 'react'
 import { createFileRoute, Link } from '@tanstack/react-router'
@@ -101,7 +102,7 @@ function Additions() {
                 </div>
                 <div className="card-tile-info">
                   <div className="franchise">
-                    <span className="franchise-name">{card.franchise}</span>
+                    <span className="franchise-name">{franchiseLabel(card.franchise)}</span>
                     <span className="tile-year tabular">{card.year}{card.estimatedYear ? '?' : ''}</span>
                   </div>
                   <h2 className="tile-name">

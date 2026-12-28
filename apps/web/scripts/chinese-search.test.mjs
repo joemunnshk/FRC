@@ -18,3 +18,17 @@ test('short Chinese aliases match whole names and franchises', () => {
   assert.deepEqual(names('原神'), ['Xiao', 'Ganyu'])
   assert.deepEqual(names('敖'), [])
 })
+
+test('native titles are searchable without changing the franchise key', async () => {
+  const { module: { franchiseLabel } } = await runnerImport(fileURLToPath(new URL('../src/lib/franchiseLabel.ts', import.meta.url)))
+  const cases = [['Squid Game', '오징어 게임'], ['Dragon Ball', 'ドラゴンボール'], ['Water Margin', '水滸傳']]
+  const rows = cases.map(([franchise], i) => ({
+    id: String(i), franchise, character: 'Test', setInfo: '', year: 2025, image: '', categories: ['rookies'],
+  }))
+  const { matchesSearch } = createSearch(rows)
+  for (const [name, native] of cases) {
+    assert.equal(franchiseLabel(name), name + ' (' + native + ')')
+    assert.deepEqual(rows.filter(c => matchesSearch(c, native)).map(c => c.franchise), [name])
+  }
+  assert.equal(franchiseLabel('Star Wars'), 'Star Wars')
+})

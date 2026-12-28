@@ -1,3 +1,4 @@
+import { franchiseLabel } from './franchiseLabel'
 import { createSearch, normaliseQuery, type SearchCard as Card } from './search'
 import { getUniverse } from './universes'
 
@@ -45,7 +46,7 @@ export function engine(cards: Row[], pokemon: Row[]) {
     const q = normaliseQuery(query)
     const groups = [...byUniverse.entries()]
       .filter(([u]) => {
-        const n = normaliseQuery(u)
+        const n = normaliseQuery(franchiseLabel(u))
         return n.startsWith(q) || n.split(' ').some((w) => w.startsWith(q))
       })
       .sort((a, b) => b[1] - a[1])

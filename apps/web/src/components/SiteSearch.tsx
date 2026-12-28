@@ -1,3 +1,4 @@
+import { franchiseLabel } from '../lib/franchiseLabel'
 import { thumbSrc } from '../lib/cardImages'
 import { useNavigate, useRouterState } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
@@ -261,7 +262,7 @@ export function SiteSearch({
               onPointerEnter={() => setActive(i)}
               onClick={() => pickGroup(g.name)}
             >
-              <span className="search-suggest-name">{g.name}</span>
+              <span className="search-suggest-name">{franchiseLabel(g.name)}</span>
               <span className="search-suggest-set">{g.count} {g.count === 1 ? 'card' : 'cards'}</span>
             </button>
           ))}
@@ -289,7 +290,7 @@ export function SiteSearch({
                 <span className="search-suggest-set">
                   {card.year}{card.estimatedYear ? '?' : ''} · {card.setInfo}
                 </span>
-                <span className="search-suggest-meta">{card.franchise}</span>
+                <span className="search-suggest-meta">{franchiseLabel(card.franchise)}</span>
               </span>
             </button>
             )

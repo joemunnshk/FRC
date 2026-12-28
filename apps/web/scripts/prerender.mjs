@@ -639,10 +639,10 @@ for (const f of franchisePages) {
   const first = f.cards[0]
   const names = f.cards.slice(0, 4).map((c) => c.character).join(', ')
   const title = `${f.name} first cards: every character’s rookie card | Fictional Rookie Cards`
-  const desc = `The first trading card ever printed for ${f.cards.length} ${f.name} characters, oldest first, from ${first.character} in ${first.year}. Including ${names}.`
+  const desc = `The first trading card ever printed for ${f.cards.length} ${f.name} characters, oldest first, from ${first.character} in ${first.estimatedYear ? 'circa ' : ''}${first.year}. Including ${names}.`
   const url = `/franchise/${f.slug}/`
   mkdirSync(join(dist, 'franchise', f.slug), { recursive: true })
-  const tiles = f.cards.map(c => ({ id: c.id, character: c.character, image: c.image, year: c.year,
+  const tiles = f.cards.map(c => ({ id: c.id, character: c.character, image: c.image, year: c.year, estimatedYear: c.estimatedYear,
     franchise: c.franchise, setInfo: c.setInfo, head: headSrc(c) }))
   const pack = locations.get(f.slug)
   if (!packs.has(pack)) packs.set(pack, Object.create(null))

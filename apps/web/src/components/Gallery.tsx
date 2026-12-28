@@ -1,3 +1,4 @@
+import { franchiseLabel } from '../lib/franchiseLabel'
 import mobileData from '../../node_modules/.tmp/mobile.json?raw'
 import { TileMedia } from './TileMedia'
 import { thumbSrc } from '../lib/cardImages'
@@ -1516,7 +1517,7 @@ export function HomePage() {
                 {universes.map(([name, count]) => (
                   <option key={name} value={name}>
                     {/* Every franchise has one first, so a count there says nothing. */}
-                    {tab === 'universe' ? name : `${name} (${count})`}
+                    {franchiseLabel(name)}{tab === 'universe' ? '' : ` (${count})`}
                   </option>
                 ))}
               </select>
@@ -1965,7 +1966,7 @@ export function HomePage() {
                       nothing: it read as decoration, in the one colour the
                       page uses for things that matter. The open question is
                       still on the entry, where it can be read. */}
-                  <span className="franchise-name">{display.badge}</span>
+                  <span className="franchise-name" title={display.badge}>{display.badge}</span>
                   {/* Universe Firsts is a shelf of universes, and the
                       universe is the headline there; the year is detail that
                       belongs on the card's own page. */}
@@ -1980,7 +1981,7 @@ export function HomePage() {
                     set line. See headSrc for why 98 cards have none. */}
                 <h2 className="tile-name">
                   <Head card={card} />
-                  <span title={display.title}>{display.title}</span>
+                  <span className={tab === 'universe' && firstIds.has(card.id) ? 'franchise-heading' : undefined} title={display.title}>{display.title}</span>
                 </h2>
                 <div className="tile-set" translate="no">
                   {card.setInfo}
@@ -2192,7 +2193,7 @@ function TileTags({ card, firstIds }: { card: Card; firstIds: Set<string> }) {
      the other kind, so hovering the card lifts the matching switch in the
      toolbar a little (Joe, 13 Dec). */
   if (firstIds.has(card.id)) {
-    const name = firstsUniverse(card.franchise)
+    const name = franchiseLabel(firstsUniverse(card.franchise))
     const article = /^(The|A) /.test(name)
     tags.push({
       kind: 'first',
