@@ -55,7 +55,9 @@ export function createSearch(cards: SearchCard[]) {
 
   /** Built once per card, the first time it is searched. */
   function haystack(card: SearchCard): Haystack {
-    const cached = HAYSTACKS.get(card.id)
+    // A printed card and its Pokédex view share an id but have different tokens.
+    const key = card.dex ? 'dex:' + card.id : card.id
+    const cached = HAYSTACKS.get(key)
     if (cached) return cached
     const parts = [card.character, card.franchise, getUniverse(card.franchise), card.setInfo]
     if (card.dex) {
@@ -73,7 +75,7 @@ export function createSearch(cards: SearchCard[]) {
       words: [...new Set(plain.split(' '))],
       nameWords: [...new Set(named.split(' '))],
     }
-    HAYSTACKS.set(card.id, built)
+    HAYSTACKS.set(key, built)
     return built
   }
 
@@ -251,5 +253,5 @@ export function createSearch(cards: SearchCard[]) {
     return 4
   }
 
-  return { matchesSearch, searchTier }
+  return { matchesSearch, searchTier, conceptFor }
 }

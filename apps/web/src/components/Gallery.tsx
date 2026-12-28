@@ -1,3 +1,4 @@
+import mobileData from '../../node_modules/.tmp/mobile.json?raw'
 import { TileMedia } from './TileMedia'
 import { thumbSrc } from '../lib/cardImages'
 import {
@@ -74,6 +75,7 @@ for (const c of cards) {
  * at once (Joe, 20 Dec 2026). Both numbers fill whole rows at 2, 3, 4, 5 and
  * 6 across.
  */
+const mobile: Record<string, { name:string; preview:string }> = JSON.parse(mobileData)
 const FIRST_TILES = 60
 const MORE_TILES = 120
 const SHOWN_KEY = 'frc-shown'
@@ -1852,6 +1854,7 @@ export function HomePage() {
           /* Franchise Firsts headlines the franchise; a card a search brought in
              from another list is headed by its character. */
           const display = getCardDisplay(card, tab === 'universe' && !firstIds.has(card.id) ? 'rookies' : tab)
+          const small = import.meta.env.PROD && mobile[card.image]
           const price = listPrice(card) ? headlinePrice(card) : null
           return (
             <div className="tile-cell" key={card.id}>
@@ -1901,7 +1904,11 @@ export function HomePage() {
                         and X will not render a WebP one. cards.json names
                         the JPEG; the extension is swapped here rather than
                         stored twice. */
-                      src={thumbSrc(card.image)}
+                    src={thumbSrc(card.image)}
+                    srcSet={small ? `/mobile/${small.name} 320w, ${thumbSrc(card.image)} 480w` : undefined}
+                    sizes={small ? '(max-width: 640px) 46vw, 480px' : undefined}
+                    style={small ? { background: `center / contain no-repeat url(data:image/webp;base64,${small.preview})` } : undefined}
+                    onLoad={e => { e.currentTarget.style.background = '' }}
                     onError={retryImage}
                     alt={card.character}
                     /* Every thumbnail is generated at 480x672 by

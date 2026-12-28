@@ -78,8 +78,8 @@ assert.ok(read('dist/first-images.json').length < 12000)
 
 const directory = JSON.parse(read('node_modules/.tmp/franchise-index.json'))
 const originals = new Map(cards.map(card => [card.id, card]))
-for (const { slug, count, name } of directory) {
-  const page = JSON.parse(read('dist/franchise/' + slug + '/tiles.json'))
+for (const { slug, count, name, pack } of directory) {
+  const page = JSON.parse(read('dist/franchises/' + pack + '.json'))[slug]
   assert.equal(page.name, name)
   assert.equal(page.cards.length, count)
   for (const tile of page.cards) {
@@ -103,3 +103,34 @@ for (const query of ['spidey', 'charzard', 'pokémon', 'marvel', 'Bandai', 'ピ�
     gallery.cards.map(c => gallery.searchTier(c, query)), query)
 }
 console.log('Verified compact search scores and matching against the full catalogue.')
+
+const sitemap = read('dist/sitemap.xml')
+const paths = [...sitemap.matchAll(/<loc>https:\/\/fictionalrookiecards.com(\/directory\/[^<]*)<\/loc>/g)].map(m=>m[1])
+assert.ok(paths.length && shell.length)
+const directoryIds = []
+for (const path of paths) {
+  const html = read('dist'+path+'index.html')
+  assert.ok(html.includes('rel="canonical" href="https://fictionalrookiecards.com'+path+'"'))
+  for (const page of paths) assert.ok(page===path || html.includes('href="'+page+'"'))
+  directoryIds.push(...[...html.matchAll(/href="\/cards\/([^/]+)\/"/g)].map(m=>m[1]))
+}
+assert.deepEqual(directoryIds.sort(),cards.map(c=>c.id).sort())
+const home = read('dist/index.html')
+assert.ok(home.includes('href="/directory/"'))
+assert.ok(!home.includes('fonts.googleapis.com'))
+assert.ok(gzipSync(home).length < 35000, 'Homepage exceeds 35 KB compressed')
+for (const { src } of JSON.parse(read('dist/manifest.webmanifest')).icons) {
+  assert.ok(readFileSync(join(root,'dist',src)).length)
+}
+const mobile = JSON.parse(read('node_modules/.tmp/mobile.json'))
+for (const {name} of Object.values(mobile)) {
+  const bytes = readFileSync(join(root,'dist/mobile',name))
+  assert.equal(createHash('sha256').update(bytes).digest('hex').slice(0,16)+'.webp',name)
+}
+console.log('Directory verified', directoryIds.length, 'links on',paths.length,'pages. Homepage gzip bytes',gzipSync(home).length)
+
+budget('Search worker', assets.filter(name=>name.startsWith('suggestion.worker-')), 35000)
+for (const file of Object.values(JSON.parse(read('node_modules/.tmp/featured.json')))) {
+  const bytes = readFileSync(join(root,'dist',file))
+  assert.equal('/mobile/'+createHash('sha256').update(bytes).digest('hex').slice(0,16)+'.webp',file)
+}

@@ -14,6 +14,10 @@ const DELAYS = [1000, 3000, 8000]
 
 export function retryImage(e: SyntheticEvent<HTMLImageElement>) {
   const img = e.currentTarget
+  if (img.srcset && img.currentSrc.includes('/mobile/')) {
+    img.removeAttribute('srcset')
+    return
+  }
   const base = img.src.split('?')[0]
   // The card page's gallery swaps one element between photographs, so the
   // count belongs to the file, not to the element.

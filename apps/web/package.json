@@ -6,8 +6,8 @@
   "scripts": {
     "dev": "vite",
     "generate-routes": "tsr generate",
-    "predev": "node scripts/prepare-images.mjs --dev && node scripts/split-details.mjs --dev && npm run generate-routes",
-    "prebuild": "node scripts/prepare-images.mjs && node scripts/split-details.mjs && npm run generate-routes",
+    "predev": "node scripts/prepare-images.mjs --dev && node scripts/split-details.mjs --dev && node scripts/mobile.mjs && npm run generate-routes",
+    "prebuild": "node scripts/prepare-images.mjs && node scripts/split-details.mjs && node scripts/mobile.mjs && npm run generate-routes",
     "build:images": "node scripts/image-catalog.mjs",
     "build": "tsc -b && vite build && vite build --config vite.ssg.config.ts",
     "postbuild": "node scripts/prerender.mjs && node scripts/check-bundles.mjs",
@@ -20,6 +20,12 @@
     "react-dom": "^19.2.8"
   },
   "devDependencies": {
+    "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource-variable/geist-mono": "^6.0.1",
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "@fontsource/space-mono": "^6.0.1",
     "@tanstack/router-cli": "^1.167.21",
     "@tanstack/router-plugin": "^1.168.23",
     "@types/node": "^24.13.3",
@@ -27,6 +33,7 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.4",
     "oxlint": "^1.75.0",
+    "sharp": "^0.34.5",
     "typescript": "~6.0.2",
     "vite": "^8.2.0"
   }
