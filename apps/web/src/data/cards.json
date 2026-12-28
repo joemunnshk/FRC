@@ -233,7 +233,7 @@
   {
     "id": "sandy-cheeks-2003-upperdeck",
     "franchise": "SpongeBob SquarePants",
-    "year": 2003,
+    "year": 2001,
     "categories": [
       "rookies"
     ],
@@ -241,24 +241,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "character": "Sandy Cheeks",
-    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-002, Aquatic Amigos, First Edition",
-    "rawPriceUsd": "$20",
-    "rawMedian": "$20",
-    "priceBasis": "raw",
-    "image": "sandy-2003-upperdeck.jpg",
-    "note": "",
-    "psaPop": {
-      "cardNo": "2",
-      "total": 34,
-      "byGrade": {
-        "7": 2,
-        "8": 4,
-        "9": 14,
-        "10": 14
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
-    }
+    "setInfo": "Nabisco Kool Stuf Collector Series #2 of 5, SpongeBob SquarePants",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sandy-2001-kool-stuf-2.jpg",
+    "note": "The five Kool Stuf cards came with toaster pastries. Nickelodeon Magazine also issued a perforated card of Sandy Cheeks in 2001. We show the numbered card because the release order is unknown. Scan from Promo Card Encyclopedia."
   },
   {
     "id": "gary-2003-upperdeck",
