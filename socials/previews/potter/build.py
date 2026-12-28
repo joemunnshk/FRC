@@ -39,7 +39,7 @@ for slug,lines,beats,booster_line in [
 "Topps printed|prototypes in 1999.",
 "Their pitch|to Warner Brothers|failed."],
 [(0,0,'Mystery at Hogwarts','main'),(0,.63,'Mattel  /  2000',back),(1,0,'Topps  /  1999',front(2)),(2,0,'The licensing pitch',pack),(2,.58,'Topps lost the pitch',[front(2),pack])],
-"Many collectors call|Harry's 2001|number eight holo|his rookie.|But look at|number four,|Dragon's Escape.|That's Harry|with Hermione.|Both came out|together, so|we pick the|lower number."),
+"For booster packs,|we pick|number four,|Dragon's Escape.|It's Harry's|lowest numbered appearance|in the 2001 set.|If you prefer|Harry on his own,|we'd go for|the number eight|holo."),
 ('hermione-granger',[
 "Hermione Granger's|first licensed card|came in Mattel's|Mystery at Hogwarts.",
 "That was|in 2000.",
@@ -73,13 +73,12 @@ for slug,lines,beats,booster_line in [
   slab=scan('harry-potter-2001-wotc-psa.jpg')
   w,h=slab.size
   holo=slab.crop((int(w*.20),int(h*.29),int(w*.8),int(h*.9))).rotate(-90,expand=True)
-  beats.extend([(start,0,'Harry Potter  /  #8',slab),
-                (start,.54,'Harry Potter  /  #8',holo),
-                (start+1,0,title+'  /  #4',tcg),
-                (start+2,0,'Harry and Hermione',artwork),
-                (start+3,0,'Same set, same day',[tcg,holo]),
-                (start+3,.61,'Our pick  /  #4',tcg),
-                (start+4,0,'2000   /   2001',['main',tcg])])
+  beats.extend([(start,0,'Our booster pick  /  #4',tcg),
+                (start,.55,title,artwork),
+                (start+1,0,'Lowest number  /  #4',tcg),
+                (start+2,0,'Solo alternative  /  #8',holo),
+                (start+2,.57,'Solo alternative  /  #8',slab),
+                (start+3,0,'2001 booster packs',[tcg,holo])])
  else:
   beats.extend([(start,0,'Booster pack  /  2001',tcg),
                 (start,.52,title,artwork),
@@ -100,11 +99,11 @@ for slug,lines,beats,booster_line in [
    elif len(pics)==1:put(p,540,900,940,990)
    else:put(p,300+480*k,890,445,770)
   if start<=n<=start+1:
-   card_no='8/116' if slug=='harry-potter' and n==start else number
-   label(1370,'WIZARDS OF THE COAST   /   #'+card_no,36)
+   label(1370,'WIZARDS OF THE COAST   /   #'+number,36)
   if slug=='harry-potter' and n==start+3 and len(pics)==2:
-   label(1190,'#4                 #8',40)
-   label(1320,'BOOSTER PACKS   /   AUGUST 2001',34)
+   for x,caption in [(300,'#4  OUR PICK'),(780,'#8  SOLO OPTION')]:
+    font=ImageFont.truetype(root/'socials/fonts/SpaceMono-Bold.ttf',34)
+    draw.text((x,1140),caption,font=font,anchor='mm',fill='#ffbd56')
   if source:label(1680,source,34)
   file=str(i)+'.png'
   frame.save(dest/file)
