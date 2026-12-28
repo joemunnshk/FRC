@@ -156,7 +156,11 @@ export function createSearch(cards: SearchCard[]) {
     const forms = new Set([q, q.replace(/es$/, ''), q.replace(/s$/, ''), q.replace(/ies$/, 'y'), `${q}s`])
     // Each name with its place in the list, which is written most relevant first.
     let hit: Map<string, number> | null = null
-    if (q.length >= 3) {
+    // A complete Chinese name can be one or two characters, e.g. 魈 or 敖丙.
+    if (q.length < 3 && /^[\u4e00-\u9fff]+$/.test(q)) {
+      const names = CONCEPT_MAP.get(q)
+      if (names) hit = new Map([...names].map((name, index) => [name, index]))
+    } else if (q.length >= 3) {
       for (const [key, names] of CONCEPT_MAP) {
         const words = key.split(' ')
         const match = [...forms].some(
