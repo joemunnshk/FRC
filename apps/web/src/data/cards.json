@@ -275,7 +275,7 @@
   {
     "id": "patrick-star-2003-upperdeck",
     "franchise": "SpongeBob SquarePants",
-    "year": 2003,
+    "year": 2001,
     "categories": [
       "rookies"
     ],
@@ -283,31 +283,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "character": "Patrick Star",
-    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-004, Aquatic Amigos, First Edition",
+    "setInfo": "Nabisco Kool Stuf Collector Series #4 of 5, SpongeBob SquarePants",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "patrick-star-2003-upperdeck-psa.jpg",
-    "extraImages": [
-      {
-        "file": "patrick-star-2003-upperdeck-psa-back.jpg",
-        "caption": "The back, in the same PSA holder."
-      }
-    ],
-    "note": "Raw sales of AA-004 are too scattered to price. One sold at $0.99, which is out of line with every other card in the opening six.",
-    "psaPop": {
-      "cardNo": "4",
-      "total": 63,
-      "byGrade": {
-        "5": 1,
-        "6": 3,
-        "7": 2,
-        "8": 16,
-        "9": 19,
-        "10": 22
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
-    },
+    "image": "patrick-2001-kool-stuf-4.jpg",
+    "note": "The five Kool Stuf cards came with toaster pastries. Nickelodeon Magazine also issued a perforated card of Patrick Star in 2001. We show the numbered card because the release order is unknown. Scan from Promo Card Encyclopedia.",
     "noteKind": "info"
   },
   {
