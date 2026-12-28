@@ -12455,3 +12455,52 @@ html, body { overscroll-behavior-y: none; }
 .franchise-index section li {
   margin-block: 0.75rem;
 }
+
+.research-comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 1.6rem;
+  border-top: 1px solid var(--border);
+  padding-block: 1.5rem;
+  color: var(--ink-soft);
+  font-size: .9rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.research-pick {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  border-right: 1px solid var(--border);
+  padding-right: 1.5rem;
+}
+.research-pick img {
+  width: 28%;
+  max-width: 120px;
+  max-height: 168px;
+  object-fit: contain;
+}
+.research-comparison small {
+  color: var(--accent);
+  font: .75rem/1.6 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.research-comparison .research-pick h2 {
+  margin: .2rem 0;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+.research-pick h2 a { color: var(--ink); text-decoration: none; }
+.research-pick h2 a:hover { color: var(--accent); }
+article.research-comparison p {
+  margin: .45rem 0 0;
+  color: var(--ink);
+  font-size: .97rem;
+  line-height: 1.5;
+}
+.method-page .research-comparison { border-bottom: 1px solid var(--border); margin-block: 1rem; }
+@media (max-width: 740px) {
+  .research-comparison { grid-template-columns: 1fr; gap: 1rem; padding-block: 1.2rem; }
+  .research-pick { border-right: 0; padding-right: 0; }
+}

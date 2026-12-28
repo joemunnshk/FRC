@@ -14,26 +14,30 @@ export type Lead = { topic: Topic; question: string; context?: string }
 const prompts = {
   dates: 'Can you confirm the release date with a dated checklist, advert or catalogue?',
   checklist: 'Can you verify the numbering with a full checklist or a scan of the card?',
-  earlier: 'Do you have a dated source that shows which card came first?',
+  earlier: 'Can you show an earlier appearance with a dated source or a card scan?',
   research: 'Can you help confirm this identification with a scan or a published source?',
 }
 
 const requests: Record<string, Lead> = {
   'trapinch-2003-miracle-of-the-desert': {
     topic: 'earlier',
-    question: 'Does Trapinch appear on the two of diamonds in Nintendo’s 2003 Ruby deck or the eight of diamonds in Sapphire? Please send a photo showing the suit and the character together.',
+    context: 'Nintendo 2003 playing cards · Ruby 2♦ or Sapphire 8♦',
+    question: 'Does either card show Trapinch? Please send a photo showing the suit and character together.',
   },
   'anorith-2003-miracle-of-the-desert': {
     topic: 'earlier',
-    question: 'Can you show Anorith on the eight of spades in Nintendo’s 2003 Ruby deck or the nine of diamonds in Sapphire? Other copies show different Pokémon at both positions.',
+    context: 'Nintendo 2003 playing cards · Ruby 8♠ or Sapphire 9♦. Other copies show different Pokémon at both positions.',
+    question: 'Can you send a photo showing Anorith and the suit on either card?',
   },
   'luvdisc-2004-undone-seal': {
     topic: 'earlier',
-    question: 'Is there a seven of hearts showing Luvdisc in Nintendo’s 2003 Ruby playing cards? Several checklists put Bellossom there. A photo of the card and box would help.',
+    context: 'Nintendo 2003 Ruby playing cards · 7♥. Several checklists put Bellossom here.',
+    question: 'Is there a version showing Luvdisc? Please send a photo of the card and box.',
   },
   'volbeat-2003-miracle-of-the-desert': {
     topic: 'earlier',
-    question: 'Can you show Volbeat on the jack of hearts from Nintendo’s 2003 Ruby playing cards? We are looking for a photo of the version with Volbeat in place of Camerupt.',
+    context: 'Nintendo 2003 Ruby playing cards · J♥. The known version shows Camerupt.',
+    question: 'Can you send a photo of a version showing Volbeat?',
   },
   'mario-1981-amada-donkey-kong-menko': {
     topic: 'dates',
@@ -61,7 +65,13 @@ export function leadsFor(card: Card): Lead[] {
       ? 'dates' : /\b(checklist|number(?:ed|s)?|numbering)\b/i.test(note)
       ? 'checklist' : /\b(earlier|older|before|predates?)\b/i.test(note)
       ? 'earlier' : 'research'
-    leads.push({ topic, question: prompts[topic], context: note })
+    if (topic === 'earlier' && card.franchise === 'Dexter' && note.includes('Promo 1 (2008)')) {
+      leads.push({
+        topic,
+        context: 'Breygent’s 2008 Dexter Promo 1 shows seven cast members. We haven’t identified everyone in the photo.',
+        question: `Is ${card.character} on Promo 1? Please send a clear scan of the group photo.`,
+      })
+    } else leads.push({ topic, question: prompts[topic], context: note })
   }
   if (!card.image && !card.setInfo.startsWith('No card identified')) {
     leads.push({ topic: 'photos', question: 'Do you own this issue? Send a clear photo of the full front and back, including the edges and any printed number.' })

@@ -1,8 +1,9 @@
-import questions from '../../node_modules/.tmp/questions.json?raw'
+import { researchLeads } from '../lib/researchLeads'
+import { ResearchComparison } from '../components/ResearchComparison'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { cards } from '../lib/cards'
 import { usePageTitle } from '../lib/pageTitle'
-import { leadsFor, topics } from '../lib/research'
+import { topics } from '../lib/research'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
 
 type Filters = { card?: string; q?: string; topic?: string; limit?: number }
@@ -18,8 +19,7 @@ export const Route = createFileRoute('/help')({
 })
 
 const fold = (value: string) => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
-const notes: Record<string, string> = JSON.parse(questions)
-const entries = cards.flatMap(card => leadsFor({ ...card, note: notes[card.id] ?? '' }).map(lead => ({
+const entries = cards.flatMap(card => researchLeads(card).map(lead => ({
   card, ...lead,
   index: fold([card.character, card.franchise, card.year, card.setInfo, lead.question, lead.context].join(' ')),
 }))).sort((a, b) => a.card.character.localeCompare(b.card.character, 'en'))
@@ -54,7 +54,9 @@ function HelpPage() {
         {(selected || topic || q) && <Link to="/help/" search={{}} resetScroll={false}>Clear filters</Link>}
       </div>
       {!results.length && <p>Try a shorter name or choose another category.</p>}
-      {results.slice(0, limit).map(({ card, topic: category, question, context }) => (
+      {results.slice(0, limit).map(({ card, topic: category, question, context }) => category === 'earlier' ? (
+        <ResearchComparison key={card.id + category} card={card} lead={{ topic: category, question, context }} />
+      ) : (
         <article className="research-row" key={card.id + category}>
           <div>
             <small>{topics[category]}</small>

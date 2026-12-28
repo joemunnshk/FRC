@@ -1,3 +1,5 @@
+import { researchLeads } from '../lib/researchLeads'
+import { ResearchComparison } from '../components/ResearchComparison'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { useEffect, useMemo, useState } from 'react'
 import { cards } from '../lib/cards'
@@ -45,6 +47,10 @@ function ContributePage() {
   const { card: cardId, kind: kindParam } = Route.useSearch()
 
   const prefilled = useMemo(() => cards.find((c) => c.id === cardId), [cardId])
+
+  const comparison = prefilled && kindParam === 'correction'
+    ? researchLeads(prefilled).find(lead => lead.topic === 'earlier')
+    : undefined
 
   const [kind, setKind] = useState<SubmitKind>(() => {
     const match = SUBMIT_KINDS.find((k) => k.id === kindParam)
@@ -106,16 +112,25 @@ function ContributePage() {
 
       <h1>Send correction/suggestion</h1>
 
-      <p className="method-lede">
-        Have a scan, a dated checklist or a correction? Send it here. To see where a collector’s
-        help would make a difference, browse <Link to="/help/">Help Solve These</Link>.
-      </p>
+      {prefilled && comparison && kind === 'correction' ? (
+        <>
+          <ResearchComparison card={prefilled} lead={comparison} answering />
+          <p className="method-lede">Include a source link or a photo with your answer.</p>
+        </>
+      ) : (
+        <>
+          <p className="method-lede">
+            Have a scan, a dated checklist or a correction? Send it here. To see where a collector’s
+            help would make a difference, browse <Link to="/help/">Help Solve These</Link>.
+          </p>
 
-      <p className="method-lede">
-        One rule, the same one the database is held to: a correction without evidence is not a
-        correction. A link to a listing, a scan, a page of a magazine, or a photograph of the card
-        in your hand. Any of those will do. A claim on its own will not.
-      </p>
+          <p className="method-lede">
+            One rule, the same one the database is held to: a correction without evidence is not a
+            correction. A link to a listing, a scan, a page of a magazine, or a photograph of the card
+            in your hand. Any of those will do. A claim on its own will not.
+          </p>
+        </>
+      )}
 
       {SUBMIT_MODE === 'tally' ? (
         <TallyForm
