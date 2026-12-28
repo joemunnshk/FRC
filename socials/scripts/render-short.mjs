@@ -1,18 +1,12 @@
 #!/usr/bin/env node
 /**
- * Renders a fast-paced 20-25s vertical YouTube Short (1080x1920, 30fps) with:
- *   - Brisk neural voiceover (+14% rate, silence-trimmed)
- *   - 9 to 11 rapid visual cuts (~1.8-2.3s per shot) using all real card scans
- *     (front, back, competing/earlier extraImages, macro artwork crops,
- *     split-screen comparisons, price flash, CTA plate)
- *   - Kinetic 2-3 word synced ASS captions from edge-tts timestamps
- *   - Subtle dark ambient bed + soft shutter-click SFX on every visual cut
- *
+ * Renders a vertical collector Short with karaoke captions. Keep the supplied
+ * script and storyboard together. Review failures must not silently replace copy.
  * Usage:
  *   node socials/scripts/render-short.mjs socials/queue/YYYY-MM-DD_<cardId>
  */
 
-import { shortIntro } from './short-intro.mjs'
+import { reviewShort, reviewTiming } from './short-review.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
 import os from 'node:os'
@@ -42,32 +36,6 @@ function imageToDataUri(filePath) {
   const ext = path.extname(filePath).toLowerCase()
   const mime = ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : 'image/jpeg'
   return `data:${mime};base64,${fs.readFileSync(filePath).toString('base64')}`
-}
-
-function buildTightScript(copy, brief) {
-  // Strip bracketed stage directions like [0-4s HOOK] and collapse to clean narration
-  const raw = String(copy.youtubeShorts?.script || '')
-    .split('\n')
-    .map((l) => l.replace(/^\[[^\]]+\]\s*/, '').trim())
-    .filter(Boolean)
-    .join(' ')
-
-  if (raw && raw.split(/\s+/).length <= 75) return raw
-
-  // Build a punchy 55-65 word script automatically if the draft is too long
-  const { card } = brief
-  const parts = [shortIntro(card), brief.hook].filter(Boolean)
-  if (card.mention?.text) {
-    const firstSentence = card.mention.text.split(/(?<=\.)\s+/)[0]
-    if (firstSentence) parts.push(firstSentence)
-  } else if (brief.funFacts?.[0]) {
-    parts.push(brief.funFacts[0])
-  }
-  if (card.rawPriceUsd && card.rawPriceUsd !== '—') {
-    parts.push(`Raw copies sell from ${card.rawPriceUsd.replace('–', 'to')}.`)
-  }
-  parts.push('Learn about more rookies at FictionalRookieCards.com')
-  return parts.join(' ')
 }
 
 function parseSrtTime(ts) {
@@ -520,7 +488,7 @@ function buildShots(brief, mainUri, extraUris) {
 
   // Shot 8: Big Market Price / Open Question flash
   const isOpen = card.noteKind === 'open'
-  shots.push({
+  if (isOpen || (card.rawSales && priceText !== 'UNPRICED')) shots.push({
     motion: 'zoomIn',
     html: `<!doctype html><html><head><meta charset="utf-8"><style>
       ${baseCss()}
@@ -631,7 +599,9 @@ function main() {
   const workDir = fs.mkdtempSync(path.join(os.tmpdir(), 'frc-short-'))
   try {
     // 1. Synthesize brisk continuous narration + SRT timestamps
-    const scriptText = buildTightScript(copy, brief)
+    const scriptText = copy.youtubeShorts.script
+    const issues = reviewShort(brief, copy, liveCard)
+    if (issues.length) throw new Error(issues.join('\n'))
     const rawVoice = path.join(workDir, 'voice-raw.mp3')
     const srtPath = path.join(workDir, 'voice.srt')
     const assPath = path.join(workDir, 'captions.ass')
@@ -667,6 +637,7 @@ function main() {
     const shotDurs = starts
       ? starts.map((start, i) => (starts[i + 1] ?? totalDur) - start)
       : computeShotDurations(sentences, shots.length, totalDur)
+    if (karaoke) reviewTiming(cues, totalDur, shotDurs)
     const segPaths = []
     const cutTimesMs = []
     let elapsedMs = 0
@@ -678,6 +649,9 @@ function main() {
       const thisFrames = Math.ceil(thisDur * 30)
       if (custom) fs.copyFileSync(path.join(bundleDir, shots[i].file), pngPath)
       else renderHtmlToPng(shots[i].html, pngPath)
+      const png = fs.readFileSync(pngPath)
+      if (png.readUInt32BE(16) !== 1080 || png.readUInt32BE(20) !== 1920)
+        throw new Error('Expected a 1080 × 1920 frame for shot ' + i)
 
       execFileSync(
         'ffmpeg',

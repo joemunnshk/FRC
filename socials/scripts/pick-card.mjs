@@ -11,6 +11,7 @@
  */
 
 import { eligible, priorities, screenHook } from './editorial.mjs'
+import { cta } from './short-review.mjs'
 import { shortIntro } from './short-intro.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -227,19 +228,18 @@ function main() {
     `Full record and sources: ${cardUrl}`,
   ].filter((l) => l !== null && l !== undefined && l !== '').join('\n').replace(/\n{3,}/g, '\n\n')
 
-  const shortParts = [shortIntro(chosen), cleanHook]
-  if (chosen.mention?.text) {
-    const firstSent = straight(chosen.mention.text).split(/(?<=\.)\s+/)[0]
-    if (firstSent) shortParts.push(firstSent)
-  } else if (detail.funFacts?.[0]) {
-    shortParts.push(straight(detail.funFacts[0]).replace(/\.?$/, '.'))
+  // Lead with the card, then give priority to competing issues and collector evidence.
+  const shortParts = [shortIntro(chosen)]
+  const evidence = straight(chosen.mention?.text || chosen.note).split(/(?<=[.!?])\s+/)[0]
+  const market = popLine || (chosen.rawSales && chosen.rawPriceUsd && chosen.rawPriceUsd !== '—'
+    ? `Raw copies sold from ${chosen.rawPriceUsd.replace('–', 'to')}.` : '')
+  for (const fact of [cleanHook, evidence, market, straight(detail.funFacts?.[0])]) {
+    if (!fact || shortParts.length >= 4) continue
+    const line = /[.!?]$/.test(fact) ? fact : fact + '.'
+    if (shortParts.includes(line)) continue
+    if ([...shortParts, line, cta].join(' ').split(/\s+/).length <= 60) shortParts.push(line)
   }
-  if (chosen.rawPriceUsd && chosen.rawPriceUsd !== '—') {
-    shortParts.push(`Raw copies sell from ${chosen.rawPriceUsd.replace('–', 'to')}.`)
-  } else if (popLine) {
-    shortParts.push(popLine)
-  }
-  shortParts.push('Learn about more rookies at FictionalRookieCards.com')
+  shortParts.push(cta)
   const shortsScript = shortParts.join(' ')
 
   const redditTitle = chosen.noteKind === 'open'

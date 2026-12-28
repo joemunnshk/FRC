@@ -7,10 +7,10 @@
   },
   "youtubeShorts": {
     "title": "Cable's first card hides his name on the back",
-    "description": "Cable's first card has a team name on the front. It's the New Mutants, from 1990. Look for the white hair right in the middle. That same year, Cable made his comics debut in New Mutants number eighty seven. A year later, Impel put him on his own on number fifteen.\n\nLearn about more rookies at FictionalRookieCards.com\nhttps://fictionalrookiecards.com/cards/cable-1990-impel-marvel-universe-142/\n\nSources\nhttps://nslists.com/mrvuni90.htm\nhttps://firstevermarvel.com/directory",
+    "description": "Cable's first card has a team name on the front. It's the New Mutants, from 1990. That same year, Cable made his comics debut in New Mutants number eighty seven. His first solo card followed in 1991.\n\nLearn about more rookies at FictionalRookieCards.com\nhttps://fictionalrookiecards.com/cards/cable-1990-impel-marvel-universe-142/\n\nSources\nhttps://nslists.com/mrvuni90.htm\nhttps://firstevermarvel.com/directory",
     "voice": "en-GB-OliverNeural",
     "voiceRate": "+4%",
-    "script": "Cable's first card has a team name on the front. It's the New Mutants, from 1990. Look for the white hair right in the middle. That same year, Cable made his comics debut in New Mutants number eighty seven. A year later, Impel put him on his own on number fifteen. Learn about more rookies at FictionalRookieCards.com",
+    "script": "Cable's first card has a team name on the front. It's the New Mutants, from 1990. That same year, Cable made his comics debut in New Mutants number eighty seven. His first solo card followed in 1991. Learn about more rookies at FictionalRookieCards.com",
     "captionPhrases": [
       "Cable's first card",
       "has a team name",
@@ -18,18 +18,13 @@
       "It's the",
       "New Mutants,",
       "from 1990.",
-      "Look for",
-      "the white hair",
-      "right in the middle.",
       "That same year,",
       "Cable made",
       "his comics debut",
       "in New Mutants",
       "number eighty seven.",
-      "A year later,",
-      "Impel put him",
-      "on his own",
-      "on number fifteen.",
+      "His first solo card",
+      "followed in 1991.",
       "Learn about more",
       "rookies at",
       "Fictional Rookie Cards dot com"
@@ -61,19 +56,13 @@
       },
       {
         "file": "4.png",
-        "sentence": 4,
-        "fraction": 0.0,
+        "sentence": 3,
+        "fraction": 0.5,
         "motion": "still"
       },
       {
         "file": "5.png",
         "sentence": 4,
-        "fraction": 0.5,
-        "motion": "still"
-      },
-      {
-        "file": "6.png",
-        "sentence": 5,
         "fraction": 0.0,
         "motion": "still"
       }

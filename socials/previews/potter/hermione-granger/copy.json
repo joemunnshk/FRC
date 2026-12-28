@@ -5,34 +5,29 @@
       "Hermione Granger's",
       "first licensed card",
       "came in Mattel's",
-      "Mystery at Hogwarts.",
-      "That was",
-      "in 2000.",
-      "Spot Norbert",
-      "in the crate",
-      "on this",
-      "1999 Topps prototype.",
-      "Topps pitched it",
-      "to Warner Brothers",
-      "but never got",
+      "2000 board game.",
+      "Topps printed",
+      "a prototype",
+      "in 1999.",
+      "It was a pitch",
+      "to Warner Brothers.",
+      "Topps never got",
       "the licence.",
-      "For booster packs,",
-      "we pick",
-      "Dragon's Escape,",
-      "number four.",
-      "It's Hermione's",
-      "lowest numbered appearance",
+      "Our booster pick",
+      "is Dragon's Escape.",
+      "It\u2019s her lowest",
+      "numbered card",
       "in the 2001 set.",
       "For Hermione alone,",
-      "we'd pick",
+      "we like",
       "the number nine",
       "holo.",
       "Learn about more",
       "rookies at",
       "Fictional Rookie Cards dot com"
     ],
-    "title": "Hermione Granger's first licensed card came in Mattel's Mystery at Hogwarts.",
-    "script": "Hermione Granger's first licensed card came in Mattel's Mystery at Hogwarts. That was in 2000. Spot Norbert in the crate on this 1999 Topps prototype. Topps pitched it to Warner Brothers but never got the licence. For booster packs, we pick Dragon's Escape, number four. It's Hermione's lowest numbered appearance in the 2001 set. For Hermione alone, we'd pick the number nine holo. Learn about more rookies at FictionalRookieCards.com",
+    "title": "Hermione Granger's first licensed card came in Mattel's 2000 board game.",
+    "script": "Hermione Granger's first licensed card came in Mattel's 2000 board game. Topps printed a prototype in 1999. It was a pitch to Warner Brothers. Topps never got the licence. Our booster pick is Dragon's Escape. It\u2019s her lowest numbered card in the 2001 set. For Hermione alone, we like the number nine holo. Learn about more rookies at FictionalRookieCards.com",
     "voice": "en-GB-OliverNeural",
     "voiceRate": "+4%",
     "shots": [
@@ -62,53 +57,41 @@
       },
       {
         "file": "4.png",
-        "sentence": 2,
-        "fraction": 0.5,
+        "sentence": 3,
+        "fraction": 0,
         "motion": "still"
       },
       {
         "file": "5.png",
-        "sentence": 3,
+        "sentence": 4,
         "fraction": 0,
         "motion": "still"
       },
       {
         "file": "6.png",
-        "sentence": 3,
-        "fraction": 0.54,
-        "motion": "still"
-      },
-      {
-        "file": "7.png",
-        "sentence": 4,
-        "fraction": 0,
-        "motion": "still"
-      },
-      {
-        "file": "8.png",
         "sentence": 4,
         "fraction": 0.55,
         "motion": "still"
       },
       {
-        "file": "9.png",
+        "file": "7.png",
         "sentence": 5,
         "fraction": 0,
         "motion": "still"
       },
       {
-        "file": "10.png",
+        "file": "8.png",
         "sentence": 6,
         "fraction": 0,
         "motion": "still"
       },
       {
-        "file": "11.png",
+        "file": "9.png",
         "sentence": 7,
         "fraction": 0,
         "motion": "still"
       }
     ],
-    "description": "Hermione Granger's first licensed card came in Mattel's Mystery at Hogwarts. That was in 2000. Spot Norbert in the crate on this 1999 Topps prototype. Topps pitched it to Warner Brothers but never got the licence. For booster packs, we pick Dragon's Escape, number four. It's Hermione's lowest numbered appearance in the 2001 set. For Hermione alone, we'd pick the number nine holo. Learn about more rookies at FictionalRookieCards.com\nhttps://fictionalrookiecards.com/cards/hermione-granger-2000-mystery-at-hogwarts/\nBooster pack: https://fictionalrookiecards.com/cards/hermione-granger-2001-wotc/\nTopps research and scans via Non-Sports PhD: https://nonsportsphd.com/articles/topps-adventures-of-harry-potter-prototype-cards-1999\nHolo photo via eBay: https://i.ebayimg.com/images/g/42kAAOSwi-1kzbdB/s-l1200.jpg"
+    "description": "Hermione Granger's first licensed card came in Mattel's 2000 board game. Topps printed a prototype in 1999. It was a pitch to Warner Brothers. Topps never got the licence. Our booster pick is Dragon's Escape. It\u2019s her lowest numbered card in the 2001 set. For Hermione alone, we like the number nine holo. Learn about more rookies at FictionalRookieCards.com\nhttps://fictionalrookiecards.com/cards/hermione-granger-2000-mystery-at-hogwarts/\nBooster pack: https://fictionalrookiecards.com/cards/hermione-granger-2001-wotc/\nTopps research and scans via Non-Sports PhD: https://nonsportsphd.com/articles/topps-adventures-of-harry-potter-prototype-cards-1999\nHolo photo via eBay: https://i.ebayimg.com/images/g/42kAAOSwi-1kzbdB/s-l1200.jpg"
   }
 }

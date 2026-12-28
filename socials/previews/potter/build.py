@@ -41,18 +41,18 @@ for slug,lines,beats,booster_line in [
 [(0,0,'Mystery at Hogwarts','main'),(0,.63,'Mattel  /  2000',back),(1,0,'Topps  /  1999',front(2)),(2,0,'The licensing pitch',pack),(2,.58,'Topps lost the pitch',[front(2),pack])],
 "For booster packs,|we pick|number four,|Dragon's Escape.|It's Harry's|lowest numbered appearance|in the 2001 set.|If you prefer|Harry on his own,|we'd go for|the number eight|holo."),
 ('hermione-granger',[
-"Hermione Granger's|first licensed card|came in Mattel's|Mystery at Hogwarts.",
-"That was|in 2000.",
-"Spot Norbert|in the crate|on this|1999 Topps prototype.",
-"Topps pitched it|to Warner Brothers|but never got|the licence."],
-[(0,0,'Hermione Granger','main'),(0,.58,'Mystery at Hogwarts',back),(1,0,'Mattel  /  2000','main'),(2,0,'Topps  /  1999',front(7)),(2,.5,'Prototype #7',front(7).crop((178,350,492,615))),(3,0,'The licensing pitch',pack),(3,.54,'1999   /   2000',[front(7),'main'])],
-"For booster packs,|we pick|Dragon's Escape,|number four.|It's Hermione's|lowest numbered appearance|in the 2001 set.|For Hermione alone,|we'd pick|the number nine|holo."),
+"Hermione Granger's|first licensed card|came in Mattel's|2000 board game.",
+"Topps printed|a prototype|in 1999.",
+"It was a pitch|to Warner Brothers.",
+"Topps never got|the licence."],
+[(0,0,'Hermione Granger','main'),(0,.58,'Mystery at Hogwarts',back),(1,0,'Topps  /  1999',front(7)),(2,0,'The licensing pitch',pack),(3,0,'1999   /   2000',[front(7),'main'])],
+"Our booster pick|is Dragon's Escape.|It’s her lowest|numbered card|in the 2001 set.|For Hermione alone,|we like|the number nine|holo."),
 ('ron-weasley',[
 "Ron Weasley's|first licensed card|came in Mattel's|Mystery at Hogwarts.",
 "That was|in 2000.",
 "Ron appeared|on Topps prototype|number seven|in 1999.",
 "Topps pitched it|to Warner Brothers|but never got|the licence."],
-[(0,0,'Ron Weasley','main'),(0,.57,'Mystery at Hogwarts',back),(1,0,'Mattel  /  2000','main'),(2,0,'Topps  /  1999',front(7)),(2,.55,'Prototype #7',proto('card-7')),(3,0,'The licensing pitch',pack),(3,.55,'Topps lost the pitch',[front(7),pack])],
+[(0,0,'Ron Weasley','main'),(0,.57,'Mystery at Hogwarts',back),(1,0,'Topps  /  1999',front(7)),(2,0,'The licensing pitch',pack),(2,.55,'Prototype #7',proto('card-7')),(3,0,'The licensing pitch',pack),(3,.55,'Topps lost the pitch',[front(7),pack])],
 "Our booster pick|is number eleven,|Human Chess Game.|It's Ron's|lowest numbered appearance|in the 2001 set.|For Ron alone,|we'd pick|the number seventeen|holo.")]:
  if len(sys.argv)>1 and slug not in sys.argv[1:]: continue
  id=slug+'-2000-mystery-at-hogwarts'
