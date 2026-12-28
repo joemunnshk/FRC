@@ -16,9 +16,13 @@ const loadLib = (gallery: boolean) => gallery ? import('../lib/cards') : import(
 /** The lists the gallery serves, as paths. */
 export const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/
 
-/** The search box: in the top bar on a wide screen, under the logo on the
-    front page, and in the pinned bar on a phone (Joe, 13 Dec; phone top
-    field removed 15 Dec). */
+/** Both forms stay mounted so the menu and keyboard shortcut can target the visible one. */
+export function focusSiteSearch() {
+  const phone = document.getElementById('site-search-m')
+  const field = phone?.offsetWidth ? phone : document.getElementById('site-search-input')
+  field?.focus()
+}
+
 export function SiteSearch({
   id = 'site-search-input',
   placeholder = 'Search characters, sets',
@@ -158,7 +162,7 @@ export function SiteSearch({
       if (el instanceof HTMLInputElement || el instanceof HTMLSelectElement || el instanceof HTMLTextAreaElement) return
       if (el instanceof HTMLElement && el.isContentEditable) return
       e.preventDefault()
-      input.current?.focus()
+      focusSiteSearch()
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)

@@ -2,7 +2,7 @@ import { createRootRoute, Link, Outlet, useNavigate, useRouterState } from '@tan
 import { useEffect, useRef, useState } from 'react'
 import { Mesh } from '../components/Mesh'
 import { LogoMark } from '../components/Logo'
-import { LIST_PATH, SiteSearch } from '../components/SiteSearch'
+import { focusSiteSearch, LIST_PATH, SiteSearch } from '../components/SiteSearch'
 import { ViewCounter } from '../components/ViewCounter'
 import { EBAY_DISCLOSURE } from '../lib/cardBasics'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
@@ -190,16 +190,12 @@ function RootLayout() {
       <main id="main" tabIndex={-1}>
         <Outlet />
       </main>
-      {!archive && (
-        <>
-          <PhoneChromeInset />
-          <div className="bottombar">
-            <div className="bottombar-pill">
-              <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
-            </div>
-          </div>
-        </>
-      )}
+      <PhoneChromeInset />
+      <div className="bottombar">
+        <div className="bottombar-pill">
+          <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
+        </div>
+      </div>
       <footer className="site-foot">
         {/* Laid out after octagon.cards (Joe, 13 Dec): the panel colour the
             lists sit on, the brand ramp along the top edge, the name and a
@@ -410,12 +406,9 @@ function MastMenu({ cardId }: { cardId?: string }) {
     }
   }, [open])
   const close = () => setOpen(false)
-  /* Once the page is scrolled the toolbar is far above, and the compact bar
-     has no room for a search box. This takes you to the list's own search,
-     going to the home page first on a page that has none. */
   const search = () => {
     close()
-    document.querySelector<HTMLInputElement>(!document.querySelector('.archive-tools') && window.matchMedia('(max-width: 640px)').matches ? '#site-search-m' : '#site-search-input')?.focus()
+    focusSiteSearch()
   }
   return (
     <div className="mast-menu-wrap" ref={box}>
