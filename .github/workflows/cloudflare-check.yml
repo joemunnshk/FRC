@@ -21,7 +21,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check live pages and images after edge propagation
         env:
-          IMAGES_ONLY: ${{ github.event.check_run.name == 'Cloudflare Pages: frc-card-images' && '1' || '' }}
+          IMAGES_ONLY: >-
+            ${{ github.event.check_run.name == 'Cloudflare Pages: frc-card-images' && '1' || '' }}
         run: |
           for attempt in 1 2 3; do
             node apps/web/scripts/live-check.mjs && exit 0
