@@ -466,11 +466,11 @@
     "id": "larry-the-lobster-2004-upper-deck-nicktoons-nt-57",
     "franchise": "SpongeBob SquarePants",
     "character": "Larry the Lobster",
-    "year": 2004,
-    "setInfo": "Upper Deck Nicktoons #NT-57 ‘Larry Lobster’ (USA, 2004)",
+    "year": 2003,
+    "setInfo": "Upper Deck SpongeBob SquarePants Trading Card Game, Deep Sea Duel #DSD-003 Play Pen, First Edition",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "larry-the-lobster-2004-upper-deck-nicktoons-nt-57.jpg",
+    "image": "larry-2003-deep-sea-duel-dsd-003.jpg",
     "credit": {
       "what": "Photo from",
       "name": "COMC",
@@ -482,8 +482,14 @@
     "categories": [
       "rookies"
     ],
-    "note": "The first card of him found. The 2003 SpongeBob card game has no card with his name. The photo carries a COMC watermark, so a clean one is wanted.",
-    "noteKind": "info"
+    "note": "The starter checklist calls DSD-003 Larry Lobster. The card face names the location, Play Pen. Larry lifts two anchors in the centre of the picture. Card Game Collector supplied the scan shown here.",
+    "noteKind": "info",
+    "extraImages": [
+      {
+        "file": "larry-the-lobster-2004-upper-deck-nicktoons-nt-57.jpg",
+        "caption": "The later 2004 Nicktoons #NT-57, photographed by COMC."
+      }
+    ]
   },
   {
     "id": "mermaid-man-2004-upper-deck-nicktoons-nt-58",
