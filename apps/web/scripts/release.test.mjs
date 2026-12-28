@@ -44,3 +44,27 @@ for (const [reason, fail] of [
     assert.equal(fetch.mock.callCount(), 2)
   })
 }
+
+test('concurrent requests share a bundle and respect the next revision', async t => {
+  const two = { ...entry, card: {id:'two'} }
+  const fetch = t.mock.method(globalThis,'fetch',async () => Response.json({one:entry,two}))
+  const load = id => requestCard('/test.json?v=first',id,true)
+  assert.deepEqual(await Promise.all([load('one'),load('two')]),[entry,two])
+  await load('two')
+  assert.equal(fetch.mock.calls.length,1)
+  await requestCard('/test.json?v=next','one',true)
+  assert.equal(fetch.mock.calls.length,2)
+})
+
+test('background suggestions preserve aliases, typos and Pokédex numbers after a global query', async () => {
+  const load = async file => (await runnerImport(fileURLToPath(new URL('../src/lib/' + file + '.ts', import.meta.url)))).module
+  const { cards, pokemonList, iconicScore } = await load('cards')
+  const { engine } = await load('suggestionEngine')
+  const row = c => ({...c, score:iconicScore(c)})
+  const search = engine(cards.map(row),pokemonList.map(row))
+  const names = (q,dex=false) => search(q,dex).list.map(c=>c.character)
+  assert.ok(names('007').includes('James Bond'))
+  assert.ok(names('charzard').includes('Charizard'))
+  assert.ok(names('025',true).includes('Pikachu'))
+  assert.ok(names('pikachu',true).includes('Pikachu'))
+})

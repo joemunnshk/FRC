@@ -13,10 +13,15 @@ export const Route = createFileRoute('/franchise/$slug')({
   loader: async ({ params }) => {
     if (!import.meta.env.SSR && import.meta.env.PROD) {
       if (!/^[a-z0-9-]+$/.test(params.slug)) throw notFound()
-      const response = await fetch('/franchise/' + params.slug + '/tiles.json')
+      const { default: index } = await import('../../node_modules/.tmp/franchise-index.json')
+      const item = index.find(f => f.slug === params.slug)
+      if (!item) throw notFound()
+      const response = await fetch('/franchises/' + item.pack + '.json')
       if (response.status === 404 || !response.headers.get('content-type')?.includes('json')) throw notFound()
       if (!response.ok) throw new Error('Franchise unavailable')
-      return await response.json() as Page
+      const pages = await response.json() as Record<string, Page>
+      if (!Object.hasOwn(pages, params.slug)) throw notFound()
+      return pages[params.slug]
     }
     const { headSrc } = await import('../lib/cards')
     const { franchiseBySlug } = await import('../lib/franchises')

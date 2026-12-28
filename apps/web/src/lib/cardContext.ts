@@ -1,5 +1,6 @@
 import {
   cards,
+  cardsById,
   cardPairs,
   cardsInTab,
   compareChronologically,
@@ -60,7 +61,14 @@ export interface ListPlace {
 const TABS: Tab[] = ['rookies', 'universe', 'tcg', 'pokemon']
 
 // Each card page uses the same sorted runs. Build each once per collection.
-const byId = new Map(cards.map(card => [card.id, card]))
+const byPrinting = new Map<string,Card[]>()
+for (const card of cards) {
+  if (!card.categories.includes('rookies')) continue
+  const key = card.year + ':' + card.setInfo
+  const group = byPrinting.get(key) ?? []
+  group.push(card)
+  byPrinting.set(key,group)
+}
 const runs = new Map<string, { list: Card[]; index: Map<string, number> }>()
 function runFor(key: string, build: () => Card[]) {
   let run = runs.get(key)
@@ -108,7 +116,7 @@ export function cardContext(card: Card): CardContext {
   const paired = new Set(pairs.map((p) => p.card.id))
 
   // The characters on the same printed card: same set line, same year.
-  const sameCard = cards.filter(
+  const sameCard = (byPrinting.get(card.year + ':' + card.setInfo) ?? []).filter(
     (c) =>
       c.id !== card.id &&
       c.categories.includes('rookies') &&
@@ -145,6 +153,6 @@ export function cardContext(card: Card): CardContext {
 
 /** One card's list fields and context, as its card-data file carries them. */
 export function cardPagePayload(id: string): { card: Card; context: CardContext } | null {
-  const card = byId.get(id)
+  const card = cardsById.get(id)
   return card ? { card, context: cardContext(card) } : null
 }

@@ -1,8 +1,12 @@
 import { thumbSrc } from '../lib/cardImages'
 import { useNavigate, useRouterState } from '@tanstack/react-router'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { SearchCard as Card } from '../lib/search'
 
+import { suggestions } from '../lib/suggestionClient'
+import type { Results } from '../lib/suggestionEngine'
+
+const empty: Results = { list: [], total: 0, groups: [] }
 type CardsLib = typeof import('../lib/suggestions')
 
 // Gallery routes already have the catalogue, including Pokédex-only entries.
@@ -44,40 +48,19 @@ export function SiteSearch({
   const [active, setActive] = useState(-1)
 
   const query = q.trim().toLowerCase()
-  const matches = useMemo(() => {
-    const none = { list: [] as Card[], total: 0, groups: [] as { name: string; count: number }[] }
-    if (!suggest || !lib || query.length < 2) return none
-    const scored: { card: Card; tier: number }[] = []
-    const byUniverse = new Map<string, number>()
-    for (const c of inPokedex ? lib.pokemonList : lib.cards) {
-      // Only the cards the lists show by default: stand-ins (the first
-      // non-sticker, ordinary or starring card) appear when a switch is off.
-      if (!c.categories.some((k) => k === 'rookies' || k === 'media' || k === 'tcg' || k === 'pokemon')) continue
-      const tier = lib.searchTier(c, query)
-      if (tier < 0) continue
-      scored.push({ card: c, tier })
-      if (inPokedex) continue
-      const u = lib.getUniverse(c.franchise)
-      byUniverse.set(u, (byUniverse.get(u) ?? 0) + 1)
-    }
-    scored.sort((a, b) => a.tier - b.tier || lib.iconicScore(b.card) - lib.iconicScore(a.card) || a.card.year - b.card.year)
-    /* A franchise whose name holds what was typed gets its own row on top,
-       which opens that franchise's list: "marvel" wants Marvel, not the
-       oldest card that mentions it. */
-    const q = lib.normaliseQuery(query)
-    const groups = [...byUniverse.entries()]
-      .filter(([u]) => {
-        const n = lib.normaliseQuery(u)
-        return n.startsWith(q) || n.split(' ').some((w) => w.startsWith(q))
-      })
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 3)
-      .map(([name, count]) => ({ name, count }))
-    // One row per character: a few have a card in two lists.
-    const names = new Set<string>()
-    const unique = scored.filter((x) => !names.has(x.card.character) && !!names.add(x.card.character))
-    return { list: unique.slice(0, groups.length ? 5 : 6).map((x) => x.card), total: unique.length, groups }
-  }, [suggest, lib, query, inPokedex])
+  const [result, setResult] = useState<{ key:string; data: Results } | null>(null)
+  const key = path + ':' + query
+  const matches = result?.key === key ? result.data : empty
+  useEffect(() => {
+    if (!open || !suggest || !lib || query.length < 2 || (inPokedex && !lib.pokemonList.length)) return
+    let current = true
+    const timer = setTimeout(() => {
+      void suggestions(lib, query, inPokedex).then(data => {
+        if (current) setResult({ key, data })
+      }).catch(() => { if (current) setResult(null) })
+    }, 60)
+    return () => { current = false; clearTimeout(timer) }
+  }, [key, query, inPokedex, suggest, lib, open])
   const showList = open && (matches.list.length > 0 || matches.groups.length > 0)
   const rows = matches.groups.length + matches.list.length
 

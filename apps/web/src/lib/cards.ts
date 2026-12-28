@@ -11,6 +11,17 @@ import { TAB_IDS, compareChronologically, getSetKey } from './cardBasics'
 import { dexArt, setFranchiseFirstIds } from './cardBasics'
 
 export const cards = raw as Card[]
+export const cardsById = new Map(cards.map(c => [c.id,c]))
+const replaces = new Map<string,Card[]>()
+for (const c of cards) {
+  for (const key of ['cardInstead','ordinaryInstead','starringInstead'] as const) {
+    if (!c[key] || (key !== 'cardInstead' && c.categories.includes('related-only'))) continue
+    const id = key + ':' + c[key]
+    const group = replaces.get(id) ?? []
+    group.push(c)
+    replaces.set(id,group)
+  }
+}
 
 /**
  * The one figure a price sorts on.
@@ -246,7 +257,7 @@ function standInFor(card: Card, hide: Hidden): Card | undefined {
           : at.cameo && hide.cameos
             ? at.starringInstead
             : undefined
-    at = cards.find((x) => x.id === next)
+    at = next ? cardsById.get(next) : undefined
   }
   return at && !isHidden(at, hide) ? at : undefined
 }
@@ -335,7 +346,7 @@ export function withPictures(list: Card[], hide: Hidden = {}): Card[] {
        It used to just drop out, so Dorothy (1925 arcade card, no photo yet)
        was in the list only with "Hide oddballs" ticked (Joe, 12 Dec 2026). */
     const next = c.sticker ? c.cardInstead : c.oddball ? c.ordinaryInstead : c.cameo ? c.starringInstead : undefined
-    const instead = next ? cards.find((x) => x.id === next) : undefined
+    const instead = next ? cardsById.get(next) : undefined
     if (instead && isHidden(instead, hide)) {
       const replacement = standInFor(instead, hide) ?? instead
       return [c.dex ? { ...replacement, dex: c.dex } : replacement]
@@ -729,22 +740,22 @@ export function cardPairs(card: Card): { label: string; card: Card }[] {
     if (other && !out.some((o) => o.card.id === other.id)) out.push({ label, card: other })
   }
   if (card.sticker) {
-    add('First card that is not a sticker', cards.find((c) => c.id === card.cardInstead))
+    add('First card that is not a sticker', cardsById.get(card.cardInstead ?? ''))
   }
   if (card.categories.includes('cards-only')) {
-    add('First of any kind, a sticker', cards.find((c) => c.cardInstead === card.id))
+    add('First of any kind, a sticker', replaces.get('cardInstead:' + card.id)?.[0])
   }
   if (card.oddball) {
-    add('First ordinary trading card', cards.find((c) => c.id === card.ordinaryInstead))
+    add('First ordinary trading card', cardsById.get(card.ordinaryInstead ?? ''))
   }
   if (card.cameo) {
-    add('First card they are the subject of', cards.find((c) => c.id === card.starringInstead))
+    add('First card they are the subject of', cardsById.get(card.starringInstead ?? ''))
   }
   if (card.categories.includes('starring-only')) {
-    add('Earlier, a cameo', cards.find((c) => c.starringInstead === card.id && !c.categories.includes('related-only')))
+    add('Earlier, a cameo', replaces.get('starringInstead:' + card.id)?.[0])
   }
   if (card.categories.includes('ordinary-only')) {
-    const earlier = cards.filter((c) => c.ordinaryInstead === card.id && !c.categories.includes('related-only'))
+    const earlier = replaces.get('ordinaryInstead:' + card.id) ?? []
     const odd = earlier.find((c) => !isStandIn(c)) ?? earlier[0]
     const kind = odd?.setInfo ?? ''
     add(
