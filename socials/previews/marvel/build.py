@@ -139,13 +139,14 @@ build('cable-1990-impel-marvel-universe-142',"Cable's first card hides his name 
     ("A year later,|Impel put him|on his own|on number fifteen.",[('Series II',1,'IMPEL   /   1991   /   #15'),('Team and solo',[0,1],'1990   /   1991')])],rotate=-90,other='cable-1991-impel-marvel-universe-15')
 
 build('thor-1966-donruss',"Thor's first card was a joke about soap",
-      "Chris Hemsworth plays Thor in Avengers: Doomsday. On Thor's first card, he's looking for the soap.\n\nDonruss rewrote comic panels for its 1966 Marvel set. Thor got the last 11 cards, starting with #56.", [
+      "Chris Hemsworth plays Thor in Avengers: Doomsday. On Thor's first card, he's looking for the soap.\n\nDonruss rewrote comic panels for its 1966 Marvel set. The last 11 cards belong to Thor, starting with #56.", [
     ("Thor's first card|is about soap.",[('Thor',0,'DONRUSS   /   1966   /   #56')]),
     ("In Avengers Doomsday,|Chris Hemsworth|plays the god|of thunder.",[('Avengers: Doomsday',(2,.55,0,1,1),'CHRIS HEMSWORTH   /   THOR')]),
     ("Back in 1966,|Donruss gave him|a different problem.",[('Marvel Super Heroes',0,'CARD #56')]),
     ("Read the|speech bubble.",[('Where’s the soap?',2,'1966   /   DONRUSS')]),
     ("Donruss took|comic panels|and swapped|the dialogue|for jokes.",[('The punchline',(2,0,0,1,.53),'MARVEL SUPER HEROES')]),
-    ("Thor got|the last eleven|cards in the set,|starting with|number fifty six.",[('The reverse',1,'66 CARDS'),('The Thor run',(0,.15,.80,.85,.92),'#56 THROUGH #66')])])
+    ("The last eleven|cards in the set|belong to Thor.",[('The reverse',1,'66 CARDS')]),
+    ("His run starts|at number|fifty six.",[('The Thor run',(0,.15,.80,.85,.92),'#56 THROUGH #66')])])
 
 build('severus-snape-2000-mystery-at-hogwarts',"Snape's first card was a Potions question",
       "Before the HBO series, before the first film, Snape was already watching Harry brew a potion.\n\nHis 2000 Mystery at Hogwarts card let you see another player's character cards. Our booster pick is Professor Snape #16 from 2001.", [
