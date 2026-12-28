@@ -270,8 +270,7 @@
 }
 @media(max-width:760px) {
   #root:has(.archive-tools) .topbar { padding-inline: 16px; }
-  #root:has(.archive-tools) .topbar-inner { height: auto; flex-wrap: wrap; padding: 7px 0; gap: 7px; }
-  #root:has(.archive-tools) .topbar-inner .topbar-search { order: 4; flex: 1 0 100%; max-width: none; }
+  #root:has(.archive-tools) .topbar-inner { height: auto; justify-content: space-between; padding: 7px 0; gap: 7px; }
   #root:has(.archive-tools) .topbar-links { margin-left: auto; }
   #root:has(.archive-tools) .topbar-links .topbar-random { display: none; }
   #root:has(.archive-tools) .topbar-links .suggest-change { font-size: 12px; height: 36px; padding: 0 8px; gap: 5px; }
@@ -348,6 +347,10 @@
 @media(max-width:940px) {
   #root:has(.archive-tools) .mast-menu-wrap { display: block; }
 }
-@media(max-width:760px) {
-  #root:has(.archive-tools) .foot-jump { bottom: calc(12px + env(safe-area-inset-bottom)); }
+/* The shared phone bar owns search and reserves space for the footer shortcut. */
+@media(max-width:640px) {
+  #root:has(.archive-tools) .topbar-inner .topbar-search,
+  #root:has(.archive-tools) .topbar-links,
+  .archive-tools .archive-random,
+  .archive-tools:not(.filters-open) :is(.inclusions, .archive-fields) { display: none; }
 }
