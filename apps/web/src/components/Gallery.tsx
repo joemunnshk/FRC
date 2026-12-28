@@ -12,7 +12,7 @@ import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useSta
 import RULES from '../data/method-rules.json'
 import SIDEWAYS from '../data/sideways.json'
 import { headlinePrice } from '../lib/cardBasics'
-import { flushSync } from 'react-dom'
+import { createPortal, flushSync } from 'react-dom'
 import {
   cards,
   cardsInTab,
@@ -567,6 +567,12 @@ export function HomePage() {
   // "/" jumps to the search box, the way it does in every database UI.
   // "/" focuses the search box in the top bar (routes/__root.tsx).
 
+  const [showFilters, setShowFilters] = useState(false)
+  const [bottomSlot, setBottomSlot] = useState<HTMLElement | null>(null)
+  useEffect(() => {
+    setBottomSlot(document.getElementById('bottombar-slot'))
+  }, [])
+
   const toolbarRef = useRef<HTMLDivElement>(null)
   const toolbarAnchor = useRef<HTMLDivElement>(null)
   /* Easter eggs. Typed with nothing focused, or typed into the search box
@@ -879,6 +885,9 @@ export function HomePage() {
     requestedUniverse !== 'All' && universes.some(([name]) => name === requestedUniverse)
       ? requestedUniverse
       : 'All'
+
+  const filtersChanged =
+    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || noCameos || !picturesOnly || sort !== DEFAULT_SORT[tab] || hallOn
 
   const matches = useCallback(
     (card: Card) => {
@@ -1271,13 +1280,52 @@ export function HomePage() {
           </p>
         </header>
       )}
+      {bottomSlot &&
+        createPortal(
+          <>
+            <button
+              type="button"
+              className={`bottombar-btn${showFilters ? ' on' : ''}`}
+              aria-expanded={showFilters}
+              aria-controls="archive-inclusions archive-fields"
+              aria-label={filtersChanged ? 'Filters (filters applied)' : 'Filters'}
+              onClick={() => {
+                const open = !showFilters
+                setShowFilters(open)
+                if (open) {
+                  // Measure after the filters expand, allowing for the pinned header.
+                  requestAnimationFrame(() => {
+                    const bar = toolbarRef.current
+                    const header = document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 0
+                    if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - header - 8 })
+                  })
+                }
+              }}
+            >
+              <svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
+                <path d="M2 4.5h6M11 4.5h3M2 11.5h2M7 11.5h7" />
+                <circle cx="9.5" cy="4.5" r="1.5" />
+                <circle cx="5.5" cy="11.5" r="1.5" />
+              </svg>
+              {filtersChanged && <span className="bottombar-dot" aria-hidden="true" />}
+            </button>
+            <button type="button" className="bottombar-btn bottombar-random" aria-label="Random card" onClick={openRandom}>
+              <svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                <circle cx="4.6" cy="4.6" r="1.25" /><circle cx="11.4" cy="4.6" r="1.25" /><circle cx="8" cy="8" r="1.25" /><circle cx="4.6" cy="11.4" r="1.25" /><circle cx="11.4" cy="11.4" r="1.25" />
+              </svg>
+            </button>
+          </>,
+          bottomSlot,
+        )}
+
       {/* Switching lists scrolls back to the collection controls. */}
       <div ref={toolbarAnchor} aria-hidden="true" />
-      <div className="archive-tools" ref={toolbarRef}>
+      <div className={`archive-tools${showFilters ? ' filters-open' : ''}`} ref={toolbarRef}>
         <div className="collections" role="group" aria-label="Collection">
           {listButtons}
         </div>
-        <div className="inclusions" role="group" aria-label="Include card types">
+        <div id="archive-inclusions" className="inclusions" role="group" aria-label="Include card types">
           <span>Include</span>
           {hasStickers && (
             <TickRow id="stickers" label="Stickers" open={tickTip === 'stickers'} onToggle={setTickTip}>
@@ -1369,7 +1417,7 @@ export function HomePage() {
             </div>
           </details>
         </div>
-        <div className="archive-fields">
+        <div id="archive-fields" className="archive-fields">
           <label className="archive-query">
             {/* Still the accessible name; no longer a visible word above the
                 field. The magnifier and the placeholder say what it is. */}

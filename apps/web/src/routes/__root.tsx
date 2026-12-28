@@ -194,6 +194,7 @@ function RootLayout() {
       <div className="bottombar">
         <div className="bottombar-pill">
           <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
+          <div id="bottombar-slot" className="bottombar-slot" />
         </div>
       </div>
       <footer className="site-foot">
