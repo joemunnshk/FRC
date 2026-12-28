@@ -40,72 +40,35 @@ function NotFound() {
   )
 }
 
-/**
- * Phones: keep the search above chrome that covers the page, such as the
- * keyboard.
- *
- * The bar is position:fixed everywhere, so the browser pins it while it
- * scrolls. On iPhone Safari it used to leave the fixed layer and be moved
- * by a script on every scroll event, so the glass could run on under the
- * URL bar. Those events arrive behind Safari's own scrolling, so the bar
- * shook (Joe, 16 Dec). Now the glass stops at the edge of the visual
- * viewport, just above the URL.
- *
- * --chrome-bottom is how much of the layout viewport the keyboard or other
- * chrome covers. The row sits on top of that. A pinch keeps the last value,
- * because a zoom changes the same numbers for a different reason.
- */
-function PhoneChromeInset() {
+/** Browser toolbars move while scrolling. Only lift the search for a keyboard. */
+function PhoneKeyboardInset() {
   useEffect(() => {
-    const rootEl = document.documentElement
+    const viewport = window.visualViewport
+    if (!viewport) return
     const phone = window.matchMedia('(max-width: 640px)')
-    let frame = 0
-    let last = -1
-
-    const iosSafari = () => {
-      const ua = navigator.userAgent
-      return /iPhone/.test(ua) && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua)
-    }
-
-    const apply = () => {
-      frame = 0
-      const vv = window.visualViewport
-      if (!phone.matches || !vv) {
-        rootEl.style.removeProperty('--chrome-bottom')
-        last = -1
-        return
+    const style = document.documentElement.style
+    const update = () => {
+      const editing = document.activeElement?.matches('input, textarea, [contenteditable="true"]')
+      const covered = window.innerHeight - viewport.height - viewport.offsetTop
+      if (phone.matches && editing && viewport.scale <= 1.01 && covered > 120) {
+        style.setProperty('--keyboard-inset', `${Math.round(covered)}px`)
+      } else {
+        style.removeProperty('--keyboard-inset')
       }
-      if (vv.scale > 1.01) return
-      const covered = window.innerHeight - vv.height - vv.offsetTop
-      /* On iPhone Safari the URL bar changes these numbers as it grows and
-         shrinks, and the fixed bar already sits above it. Only the
-         keyboard counts there. */
-      const keyboard = covered > 120
-      const bottom = covered > 1.5 && (keyboard || !iosSafari()) ? Math.round(covered) : 0
-      if (bottom === last) return
-      last = bottom
-      rootEl.style.setProperty('--chrome-bottom', `${bottom}px`)
     }
-
-    const schedule = () => {
-      if (!frame) frame = window.requestAnimationFrame(apply)
-    }
-
-    apply()
-    phone.addEventListener('change', schedule)
-    window.visualViewport?.addEventListener('resize', schedule)
-    window.visualViewport?.addEventListener('scroll', schedule)
-    window.addEventListener('resize', schedule)
+    update()
+    document.addEventListener('focusin', update)
+    document.addEventListener('focusout', update)
+    viewport.addEventListener('resize', update)
+    window.addEventListener('resize', update)
     return () => {
-      if (frame) window.cancelAnimationFrame(frame)
-      phone.removeEventListener('change', schedule)
-      window.visualViewport?.removeEventListener('resize', schedule)
-      window.visualViewport?.removeEventListener('scroll', schedule)
-      window.removeEventListener('resize', schedule)
-      rootEl.style.removeProperty('--chrome-bottom')
+      document.removeEventListener('focusin', update)
+      document.removeEventListener('focusout', update)
+      viewport.removeEventListener('resize', update)
+      window.removeEventListener('resize', update)
+      style.removeProperty('--keyboard-inset')
     }
   }, [])
-
   return null
 }
 
@@ -190,7 +153,7 @@ function RootLayout() {
       <main id="main" tabIndex={-1}>
         <Outlet />
       </main>
-      <PhoneChromeInset />
+      <PhoneKeyboardInset />
       <div className="bottombar">
         <div className="bottombar-pill">
           <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
@@ -291,6 +254,7 @@ function RootLayout() {
           </div>
         </div>
       </footer>
+      <div className="phone-glass" aria-hidden="true" />
     </>
   )
 }
