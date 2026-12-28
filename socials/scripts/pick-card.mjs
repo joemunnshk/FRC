@@ -5,11 +5,12 @@
  *
  * Usage:
  *   node socials/scripts/pick-card.mjs
- *   node socials/scripts/pick-card.mjs --pillar daily-catalogue|market-disagreement|unresolved|newsjack
+ *   node socials/scripts/pick-card.mjs --pillar daily-catalogue|market-disagreement|newsjack
  *   node socials/scripts/pick-card.mjs --card <cardId>
  *   node socials/scripts/pick-card.mjs --date YYYY-MM-DD
  */
 
+import { eligible, priorities, screenHook } from './editorial.mjs'
 import { shortIntro } from './short-intro.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -84,10 +85,11 @@ function main() {
   const args = parseArgs(process.argv)
   const dateStr = typeof args.date === 'string' ? args.date : localDateString()
   const weekday = String(new Date(`${dateStr}T12:00:00`).getDay())
-  const pillar = typeof args.pillar === 'string'
+  const requested = typeof args.pillar === 'string'
     ? args.pillar
     : (config.weeklyPillarRotation[weekday] || 'daily-catalogue')
 
+  const defaultPillar = requested === 'unresolved' ? 'daily-catalogue' : requested
   const cardsById = new Map(cards.map((c) => [c.id, c]))
   const usedIds = new Set(published.entries.map((e) => e.cardId))
 
@@ -100,51 +102,23 @@ function main() {
     }
   }
 
-  let chosen = null
-
+  // Video drafts can also be made outside the daily queue.
+  const drafted = JSON.parse(fs.readFileSync(path.join(SOCIALS_DIR, 'drafted-cards.json'), 'utf8'))
+  for (const id of drafted) usedIds.add(id)
+  const available = c => eligible(c, dateStr) && !usedIds.has(c.id) && cardHasImage(c) &&
+    details[c.id]?.sources?.length >= 2
+  let chosen
   if (typeof args.card === 'string') {
     chosen = cardsById.get(args.card)
-    if (!chosen) {
-      console.error(`Card ID not found: ${args.card}`)
+    if (!eligible(chosen, dateStr) || !cardHasImage(chosen) || !(details[chosen.id]?.sources?.length >= 2)) {
+      console.error('Card needs editorial review or is outside its seasonal window: ' + args.card)
       process.exit(1)
     }
-  } else if (pillar === 'market-disagreement') {
-    for (const id of MARKET_DISAGREEMENT_IDS) {
-      const c = cardsById.get(id)
-      if (c && !usedIds.has(c.id) && cardHasImage(c)) {
-        chosen = c
-        break
-      }
-    }
-  } else if (pillar === 'unresolved') {
-    // Prefer high-recognition unresolved cards (in daily-pool or with a hook first)
-    const poolOpen = dailyPool
-      .map((id) => cardsById.get(id))
-      .filter((c) => c && c.noteKind === 'open' && c.note && !usedIds.has(c.id) && cardHasImage(c))
-    if (poolOpen.length > 0) {
-      chosen = poolOpen[0]
-    } else {
-      chosen = cards.find(
-        (c) => c.noteKind === 'open' && c.note && !usedIds.has(c.id) && cardHasImage(c)
-      )
-    }
-  }
-
-  // Fallback / default daily-catalogue or newsjack fallback: next unposted card from daily-pool.json
-  if (!chosen) {
-    for (const id of dailyPool) {
-      const c = cardsById.get(id)
-      if (c && !usedIds.has(c.id) && cardHasImage(c)) {
-        chosen = c
-        break
-      }
-    }
-  }
-
-  // Final fallback: any unposted card with an image and a hook
-  if (!chosen) {
-    chosen = cards.find((c) => !usedIds.has(c.id) && cardHasImage(c) && hooks[c.id]) ||
-      cards.find((c) => !usedIds.has(c.id) && cardHasImage(c))
+  } else {
+    const pool = [...priorities(dateStr),
+      ...(defaultPillar === 'market-disagreement' ? MARKET_DISAGREEMENT_IDS : []), ...dailyPool]
+    chosen = pool.map(id => cardsById.get(id)).find(available) ||
+      cards.find(c => available(c) && hooks[c.id]) || cards.find(available)
   }
 
   if (!chosen) {
@@ -152,8 +126,13 @@ function main() {
     process.exit(1)
   }
 
+  const pillar = screenHook(chosen.id, dateStr) ? 'newsjack' : defaultPillar
+  if (args['preview-selection']) {
+    console.log(JSON.stringify({ cardId: chosen.id, pillar }))
+    return
+  }
   const detail = details[chosen.id] || {}
-  const hook = hooks[chosen.id] || detail.funFacts?.[0] || detail.description || ''
+  const hook = screenHook(chosen.id, dateStr) || hooks[chosen.id] || detail.funFacts?.[0] || detail.description || ''
   const imagePath = path.join(ROOT, 'apps/web/public/cards', chosen.image)
   const cardUrl = `${config.siteUrl}/cards/${chosen.id}/`
   const disagreementExcerpt = findDisagreementExcerpt(chosen.character)
