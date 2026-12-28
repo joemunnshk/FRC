@@ -332,7 +332,7 @@
   {
     "id": "squidward-2003-upperdeck",
     "franchise": "SpongeBob SquarePants",
-    "year": 2003,
+    "year": 2001,
     "categories": [
       "rookies"
     ],
@@ -340,27 +340,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "character": "Squidward Tentacles",
-    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-005, Aquatic Amigos, First Edition",
-    "rawPriceUsd": "$18 – $30",
-    "rawMedian": "$24",
-    "rawSales": 2,
-    "priceBasis": "raw",
-    "image": "squidward-2003-upperdeck.jpg",
-    "note": "",
-    "psaPop": {
-      "cardNo": "5",
-      "total": 42,
-      "byGrade": {
-        "3": 1,
-        "6": 3,
-        "7": 1,
-        "8": 10,
-        "9": 16,
-        "10": 11
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
-    }
+    "setInfo": "Nabisco Kool Stuf Collector Series #1 of 5, SpongeBob SquarePants",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "squidward-2001-kool-stuf-1.jpg",
+    "note": "The five Kool Stuf cards came with toaster pastries. Nickelodeon Magazine also issued a perforated card of Squidward Tentacles in 2001. We show the numbered card because the release order is unknown. Scan from Promo Card Encyclopedia."
   },
   {
     "id": "plankton-2003-upperdeck",
