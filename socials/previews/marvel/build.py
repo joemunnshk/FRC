@@ -94,13 +94,15 @@ def build(key, title, intro, scenes, *, rotate=0, other=None):
 
 
 build('god-emperor-doom-2020-panini-marvel-80-years-c34',
-      "God Emperor Doom's first card came in a Brazilian sticker pack",
-      "Before Avengers: Doomsday, God Emperor Doom turned up in Brazilian sticker packs. Panini put four stickers and one card in each pack.\n\nTurn God Emperor Doom over. C34 is one of the 50 cards in a collection with 192 stickers.", [
-    ("Six years before|Avengers Doomsday,|God Emperor Doom's|first card|came in a|Brazilian sticker pack.",[('God Emperor Doom',0,'PANINI BRASIL   /   2020'),('Battleworld',(0,.06,.17,.94,.79),'SECRET WARS   /   2015')]),
-    ("Panini released|Marvel 80 Years|in Brazil|in June 2020.",[('Marvel 80 Years',1,'BRAZIL   /   JUNE 2020'),('Made in Brazil',(1,0,.68,1,1),'PANINI BRASIL')]),
-    ("Each pack held|four stickers|and one card.",[('Inside one pack',0,'4 STICKERS   +   1 CARD')]),
-    ("Turn Doom over|and look at|the top right.",[('The reverse',1,'MARVEL 80 YEARS')]),
-    ("That little|C thirty four|puts him among|the fifty cards|in a set|with 192 stickers.",[('Card C34',(1,.26,0,1,.38),'C34   /   50'),('Front and back',[0,1],'50 CARDS   /   192 STICKERS')])])
+      "Why the Brazilian God Emperor Doom card is his rookie",
+      "God Emperor Doom’s Brazilian card came out three months before the Italian one. Panini released the set in Brazil in June 2020 and in Italy in September. That makes the Brazilian card his rookie.\n\nDoom came as a trading card alongside four stickers.", [
+    ("God Emperor Doom’s|Brazilian card|came out|three months before|the Italian one.",[('God Emperor Doom',0,'PANINI BRASIL   /   2020'),('Brazil came first',(0,.06,.17,.94,.79),'JUNE   /   SEPTEMBER')]),
+    ("Panini released|Marvel 80 Years|in Brazil|in June 2020.",[('Brazil',1,'JUNE 2020   /   MARVEL 80 YEARS')]),
+    ("The Italian edition|followed in September.",[('Release dates',0,'BRAZIL   JUN 2020   /   ITALY   SEP 2020')]),
+    ("That’s why we count|the Brazilian copy|as his rookie.",[('The Brazilian rookie',[0,1],'PANINI   /   JUNE 2020')]),
+    ("Each pack held|four stickers|and one card.",[('Inside the pack',(0,.12,.08,.88,.73),'4 STICKERS   +   1 CARD')]),
+    ("Doom was|the trading card.",[('God Emperor Doom',0,'MARVEL 80 YEARS')]),
+    ("The back reads|Made in Brazil|along the bottom.",[('The reverse',1,'PANINI BRASIL'),('Made in Brazil',(1,.07,.78,.93,.94),'BRAZIL   /   JUNE 2020')])])
 
 build('mcu-1966-donruss-ironman',"Where is Iron Man on his first card?",
       "Before Robert Downey Jr. played Doom, he played Iron Man. Finding Iron Man on his 1966 card takes a second. Look between the blue figure's legs.\n\nDonruss gave him 11 cards in 1966, numbered 12 through 22. The tiny red and gold figure on #12 gets our pick.", [
