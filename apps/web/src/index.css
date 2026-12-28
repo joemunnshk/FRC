@@ -12438,3 +12438,20 @@ html, body { overscroll-behavior-y: none; }
   .research-row { grid-template-columns: 1fr; gap: .6rem; padding: 1.2rem 0; }
   .research-tabs a { padding-inline: .65rem; font-size: .82rem; }
 }
+
+/* Leave room for a native title alongside the English franchise name. */
+.card-grid .card-tile .tile-name > .franchise-heading,
+.card-grid .card-tile .franchise-name {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.franchise-index section {
+  margin-top: 2.5rem;
+  max-width: 68ch;
+  line-height: 1.6;
+}
+
+.franchise-index section li {
+  margin-block: 0.75rem;
+}

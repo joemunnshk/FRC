@@ -1,3 +1,4 @@
+import { franchiseLabel } from './franchiseLabel'
 import type { Tab } from './cards'
 import { getUniverse } from './universes'
 
@@ -23,9 +24,9 @@ export function getCardDisplay(card: CardLike, tab?: Tab): { title: string; badg
   // Universe Firsts answers "what is the first Marvel card", so Marvel is the
   // headline and the character is the caption. Everywhere else the character
   // is what a reader came for.
-  if (tab === 'universe') return { title: universe, badge: card.character.trim() }
+  if (tab === 'universe') return { title: franchiseLabel(universe), badge: card.character.trim() }
   return {
     title: card.character.trim(),
-    badge: tab === 'rookies' ? universe : card.franchise.trim(),
+    badge: franchiseLabel(tab === 'rookies' ? universe : card.franchise.trim()),
   }
 }

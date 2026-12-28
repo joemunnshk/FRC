@@ -1,3 +1,4 @@
+import { franchiseLabel } from '../lib/franchiseLabel'
 import { thumbSrc, photoSrc } from '../lib/cardImages'
 import { Link, useNavigate } from '@tanstack/react-router'
 import { cardFacts } from '../lib/cardFacts'
@@ -189,8 +190,8 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
             <div className="franchise-row">
               {universe && (
                 <div className="franchise">
-                  {universe}
-                  {card.franchise.trim() !== universe && ` · ${card.franchise.trim()}`}
+                  {franchiseLabel(universe)}
+                  {card.franchise.trim() !== universe && ` · ${franchiseLabel(card.franchise.trim())}`}
                 </div>
               )}
             </div>
@@ -467,7 +468,7 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
       )}
       {context.related.length > 0 && (
         <RelatedRow
-          title={`More first cards from ${context.franchise?.name ?? universe}`}
+          title={`More first cards from ${franchiseLabel(context.franchise?.name ?? universe)}`}
           cards={context.related}
           onOpenCard={onOpenCard}
           more={context.franchise}

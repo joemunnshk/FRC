@@ -121710,5 +121710,1243 @@
     ],
     "note": "UCG packed four loose collectible cards with its guide. We count these book inserts as oddballs. The names here identify the artwork.",
     "noteKind": "info"
+  },
+  {
+    "id": "song-jiang-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Song Jiang",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 宋江, line drawing 萬萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "song-jiang-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Song Jiang on a Kunshan card worth 萬萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "guan-sheng-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Guan Sheng",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 關勝 / 关胜, line drawing 千萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "guan-sheng-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Guan Sheng on a Kunshan card worth 三萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "wu-song-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Wu Song",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 武松, line drawing 百萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wu-song-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Wu Song on a Kunshan card worth 千萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "hua-rong-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Hua Rong",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 花榮 / 花荣, line drawing 九十萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hua-rong-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Hua Rong on a Kunshan card worth 二萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "lu-zhishen-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Lu Zhishen",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 魯智深 / 鲁智深, line drawing 八十萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lu-zhishen-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Lu Zhishen on a Kunshan card worth 五十萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "zhang-heng-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Zhang Heng",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 張橫 / 张横, line drawing 七十萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A photograph of this card is still needed.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The drawing is listed in the museum study. The printed series has a different cast.",
+    "noteKind": "open",
+    "estimatedYear": true
+  },
+  {
+    "id": "lei-heng-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Lei Heng",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 雷橫 / 雷横, line drawing 六十萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lei-heng-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Lei Heng on a Kunshan card worth 九萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "xie-zhen-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Xie Zhen",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 解珍, line drawing 五十萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "xie-zhen-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "yan-qing-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Yan Qing",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 燕青, line drawing 四十萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yan-qing-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Yan Qing on a Kunshan card worth 一萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "ruan-xiaowu-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Ruan Xiaowu",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 阮小五, line drawing 三十萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A photograph of this card is still needed.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The drawing is listed in the museum study. The printed series has a different cast. Pan Zhiheng also records Ruan Xiaowu on a Kunshan card worth 百萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true
+  },
+  {
+    "id": "hu-sanniang-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Hu Sanniang",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 扈三娘, line drawing 二十萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "hu-sanniang-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Hu Sanniang on a Kunshan card worth 二十萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "lu-junyi-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Lu Junyi",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 盧俊義 / 卢俊义, line drawing 九萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lu-junyi-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "lin-chong-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Lin Chong",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 林沖 / 林冲, line drawing 八萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lin-chong-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "zhu-tong-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Zhu Tong",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 朱仝, line drawing 七萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zhu-tong-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Zhu Tong on a Kunshan card worth 八十萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "zhang-qing-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Zhang Qing",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 張清 / 张清, line drawing 六萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zhang-qing-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "yang-zhi-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Yang Zhi",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 楊志 / 杨志, line drawing 五萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "yang-zhi-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Yang Zhi on a Kunshan card worth 三十萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "dai-zong-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Dai Zong",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 戴宗, line drawing 四萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dai-zong-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "mu-hong-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Mu Hong",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 穆弘, line drawing 三萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mu-hong-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "ruan-xiaoqi-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Ruan Xiaoqi",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 阮小七, line drawing 二萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ruan-xiaoqi-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Ruan Xiaoqi on a Kunshan card worth 九十萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "sun-li-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Sun Li",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 孫立 / 孙立, line drawing 一萬貫 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A photograph of this card is still needed.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The drawing is listed in the museum study. The printed series has a different cast. Pan Zhiheng also records Sun Li on a Kunshan card worth 七十萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true
+  },
+  {
+    "id": "wu-yong-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Wu Yong",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 吳用 / 吴用, line drawing 九百子 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "wu-yong-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "huyan-zhuo-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Huyan Zhuo",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 呼延灼, line drawing 八百子 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "huyan-zhuo-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Huyan Zhuo on a Kunshan card worth 六十萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "dong-ping-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Dong Ping",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 董平, line drawing 七百子 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "dong-ping-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "li-kui-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Li Kui",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 李逵, line drawing 六百子 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "li-kui-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Li Kui on a Kunshan card worth 四十萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "xu-ning-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Xu Ning",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 徐寧 / 徐宁, line drawing 五百子 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "xu-ning-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "li-jun-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Li Jun",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 李俊, line drawing 四百子 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "li-jun-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Li Jun on a Kunshan card worth 五萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "zhang-shun-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Zhang Shun",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 張順 / 张顺, line drawing 三百子 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zhang-shun-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "xie-bao-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Xie Bao",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 解寶 / 解宝, line drawing 二百子 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A photograph of this card is still needed.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The drawing is listed in the museum study. The printed series has a different cast.",
+    "noteKind": "open",
+    "estimatedYear": true
+  },
+  {
+    "id": "fan-rui-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Fan Rui",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 樊瑞, line drawing 一百子 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "fan-rui-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "gongsun-sheng-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Gongsun Sheng",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 公孫勝 / 公孙胜, line drawing 空一文 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gongsun-sheng-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "qin-ming-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Qin Ming",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 秦明, line drawing 半枝花 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "qin-ming-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Qin Ming on a Kunshan card worth 七萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "chai-jin-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Chai Jin",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 柴進 / 柴进, line drawing 乙文錢 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "chai-jin-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Chai Jin on a Kunshan card worth 四萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "suo-chao-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Suo Chao",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 索超, line drawing 二文錢 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "suo-chao-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Suo Chao on a Kunshan card worth 八萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "shi-jin-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Shi Jin",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 史進 / 史进, line drawing 三文錢 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shi-jin-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ. Pan Zhiheng also records Shi Jin on a Kunshan card worth 六萬貫. The earliest issue remains open.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "yang-xiong-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Yang Xiong",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 楊雄 / 杨雄, line drawing 四文錢 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A photograph of this card is still needed.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The drawing is listed in the museum study. The printed series has a different cast.",
+    "noteKind": "open",
+    "estimatedYear": true
+  },
+  {
+    "id": "li-ying-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Li Ying",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 李應 / 李应, line drawing 五文錢 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "li-ying-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "liu-tang-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Liu Tang",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 劉唐 / 刘唐, line drawing 六文錢 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "liu-tang-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "shi-xiu-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Shi Xiu",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 石秀, line drawing 七文錢 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shi-xiu-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "ruan-xiaoer-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Ruan Xiaoer",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 阮小二, line drawing 八文錢 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A photograph of this card is still needed.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The drawing is listed in the museum study. The printed series has a different cast.",
+    "noteKind": "open",
+    "estimatedYear": true
+  },
+  {
+    "id": "zhu-wu-1620-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Zhu Wu",
+    "year": 1620,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 朱武, line drawing 九文錢 (China, circa 1620)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zhu-wu-1620-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date estimates the drawing, not a confirmed print run. The image shows the later woodblock version, whose denomination can differ.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "sun-erniang-1643-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Sun Erniang",
+    "year": 1643,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 孫二娘 / 孙二娘, woodblock portrait (China, circa 1643)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sun-erniang-1643-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date follows one scholarly attribution of the woodblock series. Other estimates range from 1625 to 1633. The surviving copy may be later.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "shi-qian-1643-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Shi Qian",
+    "year": 1643,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 時遷 / 时迁, woodblock portrait (China, circa 1643)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shi-qian-1643-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date follows one scholarly attribution of the woodblock series. Other estimates range from 1625 to 1633. The surviving copy may be later.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "shi-en-1643-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Shi En",
+    "year": 1643,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 施恩, woodblock portrait (China, circa 1643)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "shi-en-1643-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date follows one scholarly attribution of the woodblock series. Other estimates range from 1625 to 1633. The surviving copy may be later.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "an-daoquan-1643-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "An Daoquan",
+    "year": 1643,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 安道全, woodblock portrait (China, circa 1643)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "an-daoquan-1643-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date follows one scholarly attribution of the woodblock series. Other estimates range from 1625 to 1633. The surviving copy may be later.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "xiao-rang-1643-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Xiao Rang",
+    "year": 1643,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 蕭讓 / 萧让, woodblock portrait (China, circa 1643)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "xiao-rang-1643-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date follows one scholarly attribution of the woodblock series. Other estimates range from 1625 to 1633. The surviving copy may be later.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "gu-dasao-1643-shuihu-yezi",
+    "franchise": "Water Margin",
+    "character": "Gu Dasao",
+    "year": 1643,
+    "setInfo": "Chen Hongshou, Shuihu Yezi (水滸葉子), 顧大嫂 / 顾大嫂, woodblock portrait (China, circa 1643)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gu-dasao-1643-shuihu-yezi.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "The date follows one scholarly attribution of the woodblock series. Other estimates range from 1625 to 1633. The surviving copy may be later.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Shuge, Sichuan Provincial Library collection",
+      "url": "https://www.shuge.org/view/shui_hu_ye_zi/"
+    }
+  },
+  {
+    "id": "ne-zha-1924-hwa-ching-journey",
+    "franchise": "Journey to the West",
+    "character": "Ne Zha",
+    "year": 1924,
+    "setInfo": "Hwa Ching Tobacco, Journey to the West character cards, 哪吒 (Shanghai, China, estimated 1924)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ne-zha-1924-hwa-ching-journey.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "1924 is the launch year of Golden Rat cigarettes, used here as a provisional date. The insert itself is undated. This entry covers the novel’s character.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Ningbo Evening News",
+      "url": "https://epaper.cnnb.com.cn/nbwb/pc/content/202503/26/content_205659.html"
+    }
+  },
+  {
+    "id": "zhu-bajie-1924-hwa-ching-journey",
+    "franchise": "Journey to the West",
+    "character": "Zhu Bajie",
+    "year": 1924,
+    "setInfo": "Hwa Ching Tobacco, Journey to the West character cards, 豬八戒 / 猪八戒 (Shanghai, China, estimated 1924)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "zhu-bajie-1924-hwa-ching-journey.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "1924 is the launch year of Golden Rat cigarettes, used here as a provisional date. The insert itself is undated. This entry covers the novel’s character.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Ningbo Evening News",
+      "url": "https://epaper.cnnb.com.cn/nbwb/pc/content/202503/26/content_205659.html"
+    }
+  },
+  {
+    "id": "tang-sanzang-1924-hwa-ching-journey",
+    "franchise": "Journey to the West",
+    "character": "Tang Sanzang",
+    "year": 1924,
+    "setInfo": "Hwa Ching Tobacco, Journey to the West character cards, 唐僧 / 唐三藏 (Shanghai, China, estimated 1924)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tang-sanzang-1924-hwa-ching-journey.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "1924 is the launch year of Golden Rat cigarettes, used here as a provisional date. The insert itself is undated. This entry covers the novel’s character.",
+    "noteKind": "open",
+    "estimatedYear": true,
+    "credit": {
+      "what": "Image from",
+      "name": "Ningbo Evening News",
+      "url": "https://epaper.cnnb.com.cn/nbwb/pc/content/202503/26/content_205659.html"
+    }
+  },
+  {
+    "id": "old-master-q-1997-hong-kong-telecom",
+    "franchise": "Old Master Q",
+    "character": "Old Master Q",
+    "year": 1997,
+    "setInfo": "Hong Kong Telecom, Hong Kong Comic Series (香港漫畫精選), 老夫子 (Hong Kong, 1997)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "",
+    "noCardReason": "A photograph of this card is still needed.",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "A second phone card issue, 密密傾, is also recorded in 1997. We have yet to establish which appeared first or whether an earlier paper card survives.",
+    "noteKind": "open"
+  },
+  {
+    "id": "kaizer-2025-kayou-ry01-hj-001",
+    "franchise": "Honor of Kings",
+    "character": "Kaizer",
+    "year": 2025,
+    "setInfo": "Kayou Honor of Kings ‘Destiny Chapter’ (命运篇) #RY01-HJ-001 ‘Kaizer’ (铠, China, July 2025)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "kaizer-2025-kayou-ry01-hj-001.jpg",
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "oddball": true,
+    "note": "Kayou also issued a masked portrait numbered RY01-PR-001. We have yet to establish whether that promo preceded the pack.",
+    "noteKind": "open",
+    "credit": {
+      "what": "Image from",
+      "name": "CardAtlas",
+      "url": "https://cardatlas.com.br/collections/honor-of-kings/card/RY01-HJ-001"
+    }
   }
 ]

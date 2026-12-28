@@ -1,10 +1,11 @@
+import { franchiseLabel } from '../lib/franchiseLabel'
 import { TileMedia } from '../components/TileMedia'
 import { thumbSrc } from '../lib/cardImages'
 import { createFileRoute, Link, notFound } from '@tanstack/react-router'
 import { franchiseTitle, usePageTitle } from '../lib/pageTitle'
 import type { Card } from '../lib/cardBasics'
 
-type Tile = Pick<Card, 'id' | 'character' | 'image' | 'franchise' | 'year' | 'setInfo'> & { head: string | null }
+type Tile = Pick<Card, 'id' | 'character' | 'image' | 'franchise' | 'year' | 'estimatedYear' | 'setInfo'> & { head: string | null }
 type Page = { name: string; cards: Tile[] }
 
 export const Route = createFileRoute('/franchise/$slug')({
@@ -48,9 +49,9 @@ function FranchisePageView() {
       <Link to="/franchises/" className="back-link">
         ← All franchises
       </Link>
-      <h1>{page.name}: every character’s first card</h1>
+      <h1>{franchiseLabel(page.name)}: every character’s first card</h1>
       <p className="new-lede">
-        {page.cards.length} characters, oldest card first. The earliest is {first.character}’s, from {first.year}.
+        {page.cards.length} characters, oldest card first. The earliest is {first.character}’s, from {first.estimatedYear ? 'circa ' : ''}{first.year}.
         {pictured < page.cards.length && ` ${page.cards.length - pictured} have no photograph yet.`}
       </p>
       <div className="card-grid">
@@ -65,8 +66,8 @@ function FranchisePageView() {
             </TileMedia>
             <div className="card-tile-info">
               <div className="franchise">
-                <span className="franchise-name">{card.franchise}</span>
-                <span className="tile-year tabular">{card.year}</span>
+                <span className="franchise-name">{franchiseLabel(card.franchise)}</span>
+                <span className="tile-year tabular">{card.year}{card.estimatedYear ? '?' : ''}</span>
               </div>
               <h2 className="tile-name">
                 {card.head && (
