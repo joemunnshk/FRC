@@ -96852,7 +96852,7 @@
     "franchise": "Genshin Impact",
     "character": "Paimon",
     "year": 2021,
-    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #03 ‘Paimon’ (Japan, 3 July 2021, 32 cards)",
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #03 ‘Paimon’ (Japan, 26 June 2021, 32 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "paimon-2021-bandai-metal-card-03.jpg",
@@ -96862,16 +96862,16 @@
     "categories": [
       "rookies"
     ],
-    "note": "Her first card. The number follows Bandai’s line-up order.",
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
     "noteKind": "info",
-    "released": "2021-07-03"
+    "released": "2021-06-26"
   },
   {
     "id": "zhongli-2021-bandai-metal-card-29",
     "franchise": "Genshin Impact",
     "character": "Zhongli",
     "year": 2021,
-    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #29 ‘Zhongli’ (Japan, 3 July 2021, 32 cards)",
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #29 ‘Zhongli’ (Japan, 26 June 2021, 32 cards)",
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "zhongli-2021-bandai-metal-card-29.jpg",
@@ -96881,9 +96881,9 @@
     "categories": [
       "rookies"
     ],
-    "note": "His first card. The number follows Bandai’s line-up order.",
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
     "noteKind": "info",
-    "released": "2021-07-03"
+    "released": "2021-06-26"
   },
   {
     "id": "hu-tao-2022-bandai-genshin-wafer-2-r09",
@@ -121144,5 +121144,245 @@
       "link": "See both sides at Non-Sports PhD",
       "url": "https://nonsportsphd.com/articles/topps-adventures-of-harry-potter-prototype-cards-1999#card-4"
     }
+  },
+  {
+    "id": "aether-2021-bandai-metal-card-01",
+    "franchise": "Genshin Impact",
+    "character": "Aether",
+    "year": 2021,
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #01 ‘Aether’ (Japan, 26 June 2021, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "aether-2021-bandai-metal-card-01.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Bandai Carddass",
+      "url": "https://sec.carddass.com/club/products/detail/genshin_01"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
+    "noteKind": "info",
+    "released": "2021-06-26"
+  },
+  {
+    "id": "lumine-2021-bandai-metal-card-02",
+    "franchise": "Genshin Impact",
+    "character": "Lumine",
+    "year": 2021,
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #02 ‘Lumine’ (Japan, 26 June 2021, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "lumine-2021-bandai-metal-card-02.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Bandai Carddass",
+      "url": "https://sec.carddass.com/club/products/detail/genshin_01"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
+    "noteKind": "info",
+    "released": "2021-06-26"
+  },
+  {
+    "id": "diluc-2021-bandai-metal-card-09",
+    "franchise": "Genshin Impact",
+    "character": "Diluc",
+    "year": 2021,
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #09 ‘Diluc’ (Japan, 26 June 2021, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "diluc-2021-bandai-metal-card-09.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Bandai Carddass",
+      "url": "https://sec.carddass.com/club/products/detail/genshin_01"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
+    "noteKind": "info",
+    "released": "2021-06-26"
+  },
+  {
+    "id": "venti-2021-bandai-metal-card-11",
+    "franchise": "Genshin Impact",
+    "character": "Venti",
+    "year": 2021,
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #11 ‘Venti’ (Japan, 26 June 2021, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "venti-2021-bandai-metal-card-11.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Bandai Carddass",
+      "url": "https://sec.carddass.com/club/products/detail/genshin_01"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
+    "noteKind": "info",
+    "released": "2021-06-26"
+  },
+  {
+    "id": "klee-2021-bandai-metal-card-12",
+    "franchise": "Genshin Impact",
+    "character": "Klee",
+    "year": 2021,
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #12 ‘Klee’ (Japan, 26 June 2021, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "klee-2021-bandai-metal-card-12.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Bandai Carddass",
+      "url": "https://sec.carddass.com/club/products/detail/genshin_01"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
+    "noteKind": "info",
+    "released": "2021-06-26"
+  },
+  {
+    "id": "xiao-2021-bandai-metal-card-20",
+    "franchise": "Genshin Impact",
+    "character": "Xiao",
+    "year": 2021,
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #20 ‘Xiao’ (Japan, 26 June 2021, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "xiao-2021-bandai-metal-card-20.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Bandai Carddass",
+      "url": "https://sec.carddass.com/club/products/detail/genshin_01"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
+    "noteKind": "info",
+    "released": "2021-06-26"
+  },
+  {
+    "id": "tartaglia-2021-bandai-metal-card-28",
+    "franchise": "Genshin Impact",
+    "character": "Tartaglia",
+    "year": 2021,
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #28 ‘Tartaglia’ (Japan, 26 June 2021, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "tartaglia-2021-bandai-metal-card-28.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Bandai Carddass",
+      "url": "https://sec.carddass.com/club/products/detail/genshin_01"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
+    "noteKind": "info",
+    "released": "2021-06-26"
+  },
+  {
+    "id": "ganyu-2021-bandai-metal-card-31",
+    "franchise": "Genshin Impact",
+    "character": "Ganyu",
+    "year": 2021,
+    "setInfo": "Bandai Genshin Impact ‘Metal Card Collection’ #31 ‘Ganyu’ (Japan, 26 June 2021, 32 cards)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "ganyu-2021-bandai-metal-card-31.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Bandai Carddass",
+      "url": "https://sec.carddass.com/club/products/detail/genshin_01"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Select Japanese shops began selling the set on 26 June 2021. The general release followed on 3 July. The number follows Bandai’s published line-up.",
+    "noteKind": "info",
+    "released": "2021-06-26"
+  },
+  {
+    "id": "pashmina-2016-nintendo-amiibo-331",
+    "franchise": "Animal Crossing",
+    "character": "Pashmina",
+    "year": 2016,
+    "setInfo": "Nintendo Animal Crossing amiibo cards Series 4 #331 ‘バーバラ’ (Japan, 24 March 2016)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "pashmina-2016-nintendo-amiibo-331.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Nintendo",
+      "url": "https://www.nintendo.co.jp/series/mori/item/vol4/index.html"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "Earlier New Leaf merchandise remains under review.",
+    "noteKind": "info",
+    "released": "2016-03-24"
+  },
+  {
+    "id": "sherb-2020-bandai-snap-18",
+    "franchise": "Animal Crossing",
+    "character": "Sherb",
+    "year": 2020,
+    "setInfo": "Bandai Animal Crossing New Horizons Card Gummy, Snap Card #18 ‘レム’ (Japan, 9 November 2020)",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "sherb-2020-bandai-snap-18.jpg",
+    "credit": {
+      "what": "Image from",
+      "name": "Toy Santa",
+      "url": "https://shop.toysanta.jp/?pid=155352399"
+    },
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "categories": [
+      "rookies"
+    ],
+    "note": "This Japanese gummy card came out before the amiibo release.",
+    "noteKind": "info",
+    "released": "2020-11-09"
   }
 ]
