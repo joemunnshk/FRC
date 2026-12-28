@@ -397,7 +397,7 @@
   {
     "id": "mr-krabs-2003-upperdeck",
     "franchise": "SpongeBob SquarePants",
-    "year": 2003,
+    "year": 2001,
     "categories": [
       "rookies"
     ],
@@ -405,20 +405,11 @@
     "mediaRank": null,
     "revenueBillions": null,
     "character": "Mr. Krabs",
-    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-063, Aquatic Amigos, First Edition, 'Boosted Influence'",
+    "setInfo": "Nabisco Kool Stuf Collector Series #5 of 5, SpongeBob SquarePants",
     "rawPriceUsd": "—",
     "priceBasis": "none",
-    "image": "mr-krabs-2003-upperdeck.jpg",
-    "note": "TCDB tags Mr. Krabs on exactly two Aquatic Amigos cards, AA-063 ‘Boosted Influence’ and AA-098 ‘Say What?!’, so AA-063 is his first. It is an effect card rather than a character card.",
-    "psaPop": {
-      "cardNo": "63",
-      "total": 1,
-      "byGrade": {
-        "10": 1
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
-    },
+    "image": "krabs-2001-kool-stuf-5.jpg",
+    "note": "The five Kool Stuf cards came with toaster pastries. Nickelodeon Magazine also issued a perforated card of Mr. Krabs in 2001. We show the numbered card because the release order is unknown. Scan from Promo Card Encyclopedia.",
     "noteKind": "info"
   },
   {
