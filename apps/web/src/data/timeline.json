@@ -224,13 +224,17 @@
  {
   "kind": "first",
   "id": "mickey-mouse-1935-gum-inc",
-  "year": 1931,
-  "date": "1931",
+  "year": 1930,
+  "date": "1930",
   "name": "Mickey Mouse",
   "text": "His first card is a photo of Walt Disney holding him as a doll.",
-  "set": "W.D. & H.O. Wills ‘Cinema Stars’ 3rd Series #24, ‘Walt Disney & “Mickey Mouse”’ (Britain), PSA 7",
-  "credit": null,
-  "image": "cards/mickey-wills-1931.jpg",
+  "set": "Evaristo Juncosa, Mickey en la Casa de los Duendes, Serie B #1 (Spain, circa 1930)",
+  "credit": {
+   "name": "Movie Card Website",
+   "url": "https://www.moviecard.com/misc_c-k/junc-cartoonP.html",
+   "what": "Scan from"
+  },
+  "image": "cards/mickey-juncosa-b-1.jpg",
   "w": 800,
   "h": 1120,
   "turn": 0
@@ -828,13 +832,13 @@
  {
   "kind": "first",
   "id": "spongebob-2003-upper-deck",
-  "year": 2003,
-  "date": "2003",
+  "year": 2001,
+  "date": "2001",
   "name": "SpongeBob SquarePants",
-  "text": "His first card is a secret foil numbered 000.",
-  "set": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-000 ‘Super Size’ (Aquatic Amigos, Lost Episode rare), First Edition",
+  "text": "His first card came with toaster pastries in 2001.",
+  "set": "Nabisco Kool Stuf Collector Series #3 of 5, SpongeBob SquarePants",
   "credit": null,
-  "image": "cards/spongebob-2003-upper-deck-aa000-psa10.jpg",
+  "image": "cards/spongebob-2001-kool-stuf-3.jpg",
   "w": 800,
   "h": 1120,
   "turn": 0
@@ -888,13 +892,17 @@
  {
   "kind": "first",
   "id": "frozen-2014-topps",
-  "year": 2014,
-  "date": "2014",
+  "year": 2013,
+  "date": "2013",
   "name": "Elsa",
   "text": "Her first card was never sold in North American shops.",
-  "set": "Topps Frozen (Activity Cards, Series 1) #5 'Elsa'",
-  "credit": null,
-  "image": "cards/frozen.jpg",
+  "set": "Panini Disney Frozen sticker #1 (Europe, 2013)",
+  "credit": {
+   "name": "Colecție de surprize",
+   "url": "https://colectiedesurprize.wordpress.com/other-stickers/panini/frozen/",
+   "what": "Scan from"
+  },
+  "image": "cards/frozen-2013-panini-1.jpg",
   "w": 800,
   "h": 1120,
   "turn": 0
