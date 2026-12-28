@@ -170,7 +170,7 @@
     "description": "SpongeBob runs with a jellyfishing net over his shoulder. The back asks where he lives and what he calls his pet snail.",
     "funFacts": [
       "The card bears the Nickelodeon logo and a 2001 Viacom copyright.",
-      "Upper Deck’s 2003 game includes SpongeBob SquarePants in the Deep Sea Duel starter deck as DSD-000 and in Aquatic Amigos as AA-000. The checklist alone cannot tell us which product reached shops first."
+      "Every Deep Sea Duel starter included DSD-000. Aquatic Amigos boosters could contain AA-000. Both are 2003 co-debut candidates because the retail release order is unknown."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -206,7 +206,7 @@
     "description": "Sandy rides a pink jellyfish in her white suit and air helmet.",
     "funFacts": [
       "The card bears the Nickelodeon logo and a 2001 Viacom copyright.",
-      "Upper Deck’s 2003 game includes Sandy Cheeks in the Deep Sea Duel starter deck as DSD-008 and in Aquatic Amigos as AA-002. The checklist alone cannot tell us which product reached shops first."
+      "Every Deep Sea Duel starter included DSD-008. Aquatic Amigos boosters could contain AA-002. Both are 2003 co-debut candidates because the retail release order is unknown."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -234,7 +234,7 @@
     "description": "Gary crawls between SpongeBob and Sandy in the top row. His card has a snail fact and a joke about snail mail on the back.",
     "funFacts": [
       "The six cards share a sheet with a subscription form.",
-      "Upper Deck’s 2003 game includes Gary the Snail in the Deep Sea Duel starter deck as DSD-011 and in Aquatic Amigos as AA-003. The checklist alone cannot tell us which product reached shops first."
+      "Every Deep Sea Duel starter included DSD-011. Aquatic Amigos boosters could contain AA-003. Both are 2003 co-debut candidates because the retail release order is unknown."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -258,7 +258,7 @@
     "description": "Patrick throws his arms up among the jellyfish. He wears green shorts with purple flowers.",
     "funFacts": [
       "The card bears the Nickelodeon logo and a 2001 Viacom copyright.",
-      "Upper Deck’s 2003 game includes Patrick Star in the Deep Sea Duel starter deck as DSD-014 and in Aquatic Amigos as AA-004. The checklist alone cannot tell us which product reached shops first."
+      "Every Deep Sea Duel starter included DSD-014. Aquatic Amigos boosters could contain AA-004. Both are 2003 co-debut candidates because the retail release order is unknown."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -286,7 +286,7 @@
     "description": "Squidward runs through a cloud of bubbles with three pink jellyfish behind him.",
     "funFacts": [
       "The card bears the Nickelodeon logo and a 2001 Viacom copyright.",
-      "Upper Deck’s 2003 game includes Squidward Tentacles in the Deep Sea Duel starter deck as DSD-017 and in Aquatic Amigos as AA-005. The checklist alone cannot tell us which product reached shops first."
+      "Every Deep Sea Duel starter included DSD-017. Aquatic Amigos boosters could contain AA-005. Both are 2003 co-debut candidates because the retail release order is unknown."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -130315,7 +130315,7 @@
   "spongebob-2003-aquatic-amigos-aa-000": {
     "description": "SpongeBob puffed up like a balloon, sitting on a giant cushion, under ‘The Lost Episode’ banner. AA-000 ‘Super Size’ is the secret foil of Upper Deck’s Aquatic Amigos booster set, numbered ahead of everything else in that set.",
     "funFacts": [
-      "Arrived four years after the show's debut, once its popularity was undeniable",
+      "The starter checklist lists DSD-000 separately from Aquatic Amigos AA-000. Each series starts at 000.",
       "One of the first major 2000s cartoons to get a full collectible card GAME, not just a sticker set",
       "Rode the early-2000s CCG boom that followed in the wake of Pokémon and Yu-Gi-Oh!"
     ],
@@ -130387,8 +130387,8 @@
   "sandy-cheeks-2003-aquatic-amigos-aa-002": {
     "description": "Sandy in her diving helmet and suit, swinging a lasso, on the set's blue-green wave background. The number AA-002 is printed in the top-left corner.",
     "funFacts": [
-      "The set opens with a six-card run of the main cast: AA-001 SpongeBob, AA-002 Sandy, AA-003 Gary, AA-004 Patrick, AA-005 Squidward, AA-006 Plankton. Sellers trade it as a block and PSA labels it a rookie sub-set. Each number is printed in the top-left corner of its own card.",
-      "Sandy has the second card in the set, ahead of Patrick and Squidward.",
+      "Aquatic Amigos numbers the six main characters AA-001 to AA-006. The Lost Episode foil Super Size is AA-000.",
+      "Sandy follows SpongeBob in the numbered character run, ahead of Patrick and Squidward.",
       "She is the only land mammal in the main cast, and the writers gave her the air helmet so she could appear in every underwater scene without explanation."
     ],
     "estimatedValue": "One sold single of AA-002, at $20.00. One sale is not a market, but it matches what Gary, Squidward and Plankton do, so $20 is a fair reading of the whole opening run.",
@@ -130398,14 +130398,26 @@
       {
         "label": "Wikipedia: SpongeBob SquarePants",
         "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants"
+      },
+      {
+        "label": "Upper Deck Entertainment press release, 7 April 2003 (Pojo, archived)",
+        "url": "https://web.archive.org/web/20030824054213/http://www.pojo.com:80/news/SpongeBobNews.htm"
+      },
+      {
+        "label": "Card Game Collector: Deep Sea Duel starter list",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/set-list/deep-sea-duel-starter-deck.html"
+      },
+      {
+        "label": "ICv2: Upper Deck announces Nicktoons trading cards, 23 February 2003",
+        "url": "https://icv2.com/articles/games/view/2396/upper-deck-announces-nicktoons-trading-cards"
       }
     ]
   },
   "patrick-star-2003-aquatic-amigos-aa-004": {
     "description": "Patrick grinning with his arms out in his green shorts, on the wave background. Photographed in a PSA MINT 9 holder whose label reads '2003 SPONGEBOB SQRPNTS. #004 PATRICK AQUATIC AMIGOS'.",
     "funFacts": [
-      "The set opens with a six-card run of the main cast: AA-001 SpongeBob, AA-002 Sandy, AA-003 Gary, AA-004 Patrick, AA-005 Squidward, AA-006 Plankton. Sellers trade it as a block and PSA labels it a rookie sub-set. Each number is printed in the top-left corner of its own card.",
-      "He also has his own six-card block later, AA-031 to AA-036, and a foil at AA-036, but AA-004 is his first.",
+      "Aquatic Amigos numbers the six main characters AA-001 to AA-006. The Lost Episode foil Super Size is AA-000.",
+      "Patrick’s lowest number in Aquatic Amigos is AA-004. His six-card run from AA-031 to AA-036 ends with a foil.",
       "Patrick was almost cut from the pilot; Stephen Hillenburg kept him because the show needed someone for SpongeBob to be smarter than."
     ],
     "estimatedValue": "Sales are erratic: one raw copy sold at $0.99 and two PSA 9s at $52.15 and $52.20. No usable raw band. The $0.99 is a clear outlier against the $20 the rest of the opening run does.",
@@ -130419,13 +130431,25 @@
       {
         "label": "Wikipedia: SpongeBob SquarePants",
         "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants"
+      },
+      {
+        "label": "Upper Deck Entertainment press release, 7 April 2003 (Pojo, archived)",
+        "url": "https://web.archive.org/web/20030824054213/http://www.pojo.com:80/news/SpongeBobNews.htm"
+      },
+      {
+        "label": "Card Game Collector: Deep Sea Duel starter list",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/set-list/deep-sea-duel-starter-deck.html"
+      },
+      {
+        "label": "ICv2: Upper Deck announces Nicktoons trading cards, 23 February 2003",
+        "url": "https://icv2.com/articles/games/view/2396/upper-deck-announces-nicktoons-trading-cards"
       }
     ]
   },
   "squidward-2003-aquatic-amigos-aa-005": {
     "description": "Squidward standing in a small red-and-white boat behind a cash register, in a white hat with an anchor on it, on the wave background. AA-005 is printed in the top-left corner.",
     "funFacts": [
-      "The set opens with a six-card run of the main cast: AA-001 SpongeBob, AA-002 Sandy, AA-003 Gary, AA-004 Patrick, AA-005 Squidward, AA-006 Plankton. Sellers trade it as a block and PSA labels it a rookie sub-set. Each number is printed in the top-left corner of its own card.",
+      "Aquatic Amigos numbers the six main characters AA-001 to AA-006. The Lost Episode foil Super Size is AA-000.",
       "Squidward has the largest run in the set after SpongeBob: AA-037 to AA-042, plus a gold holofoil at AA-081 that has sold around $500.",
       "He is an octopus with six limbs rather than a squid with eight, which Hillenburg said was purely so he would be easier to animate."
     ],
@@ -130436,6 +130460,18 @@
       {
         "label": "Wikipedia: SpongeBob SquarePants",
         "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants"
+      },
+      {
+        "label": "Upper Deck Entertainment press release, 7 April 2003 (Pojo, archived)",
+        "url": "https://web.archive.org/web/20030824054213/http://www.pojo.com:80/news/SpongeBobNews.htm"
+      },
+      {
+        "label": "Card Game Collector: Deep Sea Duel starter list",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/set-list/deep-sea-duel-starter-deck.html"
+      },
+      {
+        "label": "ICv2: Upper Deck announces Nicktoons trading cards, 23 February 2003",
+        "url": "https://icv2.com/articles/games/view/2396/upper-deck-announces-nicktoons-trading-cards"
       }
     ]
   },
@@ -130463,8 +130499,8 @@
   "gary-2003-aquatic-amigos-aa-003": {
     "description": "Gary alone, eyestalks up, shell curled behind him, on the wave background. AA-003 is printed in the top-left corner.",
     "funFacts": [
-      "The set opens with a six-card run of the main cast: AA-001 SpongeBob, AA-002 Sandy, AA-003 Gary, AA-004 Patrick, AA-005 Squidward, AA-006 Plankton. Sellers trade it as a block and PSA labels it a rookie sub-set. Each number is printed in the top-left corner of its own card.",
-      "He also appears at AA-025, AA-027, AA-029 and AA-030 later in the set; AA-003 is the earliest.",
+      "Aquatic Amigos numbers the six main characters AA-001 to AA-006. The Lost Episode foil Super Size is AA-000.",
+      "Gary’s lowest number in Aquatic Amigos is AA-003. He also appears on AA-025, AA-027, AA-029 and AA-030.",
       "Gary's meow is a real cat, recorded and pitched down. The show's sound editor has said they never found anything that worked better."
     ],
     "estimatedValue": "One sold single of AA-003, at $20.00. A PSA 9 of the same card brought $14.50, which is less than the raw sale. That says how thin this market is rather than anything about grade.",
@@ -130474,6 +130510,18 @@
       {
         "label": "Wikipedia: SpongeBob SquarePants",
         "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants"
+      },
+      {
+        "label": "Upper Deck Entertainment press release, 7 April 2003 (Pojo, archived)",
+        "url": "https://web.archive.org/web/20030824054213/http://www.pojo.com:80/news/SpongeBobNews.htm"
+      },
+      {
+        "label": "Card Game Collector: Deep Sea Duel starter list",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/set-list/deep-sea-duel-starter-deck.html"
+      },
+      {
+        "label": "ICv2: Upper Deck announces Nicktoons trading cards, 23 February 2003",
+        "url": "https://icv2.com/articles/games/view/2396/upper-deck-announces-nicktoons-trading-cards"
       }
     ]
   },
