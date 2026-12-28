@@ -6,6 +6,7 @@ Run render-short.mjs on each resulting character folder for the MP4.
 """
 from pathlib import Path
 import json
+import sys
 from PIL import Image,ImageOps,ImageDraw,ImageFont
 out=Path(__file__).resolve().parent
 root=out.parents[2]
@@ -34,13 +35,11 @@ pack=proto('pack-front')
 barcode=proto('pack-back')
 for slug,lines,beats,booster_line in [
 ('harry-potter',[
-"Harry Potter's|first licensed card|came in a|board game.",
-"Mattel released|Mystery at Hogwarts|in 2000.",
-"Topps printed Harry|a year earlier.",
-"Those eight prototypes|were a pitch|to Warner Brothers.",
-"Topps never got|the licence."],
-[(0,0,'Mystery at Hogwarts','main'),(1,0,'Mattel  /  2000',back),(2,0,'Topps  /  1999',front(2)),(3,0,'Eight prototypes',pack),(3,.53,'The licensing pitch',[pack,barcode]),(4,0,'1999   /   2000',[front(2),'main'])],
-"Harry shares|his first|booster pack card|with Hermione.|Dragon's Escape,|number four,|from 2001."),
+"Harry Potter's|first licensed card|came in Mattel's|board game|in 2000.",
+"Topps printed|prototypes in 1999.",
+"Their pitch|to Warner Brothers|failed."],
+[(0,0,'Mystery at Hogwarts','main'),(0,.63,'Mattel  /  2000',back),(1,0,'Topps  /  1999',front(2)),(2,0,'The licensing pitch',pack),(2,.58,'Topps lost the pitch',[front(2),pack])],
+"Many collectors call|Harry's 2001|number eight holo|his rookie.|But look at|number four,|Dragon's Escape.|That's Harry|with Hermione.|Both came out|together, so|we pick the|lower number."),
 ('hermione-granger',[
 "Hermione Granger's|first licensed card|came in Mattel's|Mystery at Hogwarts.",
 "That was|in 2000.",
@@ -56,6 +55,7 @@ for slug,lines,beats,booster_line in [
 "Topps pitched it|but never got|the licence."],
 [(0,0,'Ron Weasley','main'),(0,.57,'Mystery at Hogwarts',back),(1,0,'Mattel  /  2000','main'),(2,0,'Topps  /  1999',barcode),(2,.47,'All zeros',barcode.crop((250,455,478,820)).rotate(-90,expand=True)),(3,0,'Prototype #7',front(7)),(4,0,'The licensing pitch',pack)],
 "His first|booster pack card|shows Ron|playing chess.|Human Chess Game,|number eleven,|from 2001.")]:
+ if len(sys.argv)>1 and slug not in sys.argv[1:]: continue
  id=slug+'-2000-mystery-at-hogwarts'
  c=cards[id]; main=scan(c['image']);dest=out/slug;dest.mkdir(exist_ok=True)
  c['imagePath']=str(root/'apps/web/public/cards'/c['image'])
@@ -66,13 +66,25 @@ for slug,lines,beats,booster_line in [
  title=standard['setInfo'].split('‘',1)[1].rsplit('’',1)[0]
  number=standard['setInfo'].split('#')[1].split()[0]
  start=len(lines)
- intro, reveal = booster_line.split('.|')
- lines.extend([intro+'.',reveal])
+ lines.extend(booster_line.replace('.|','.\n').splitlines())
  lines.append('See more|rookies at|FictionalRookieCards.com')
- beats.extend([(start,0,'Booster pack  /  2001',tcg),
-               (start,.52,title,tcg.crop((int(tcg.width*.43),0,tcg.width,tcg.height))),
-               (start+1,0,title,tcg),
-               (start+2,0,'2000   /   2001',['main',tcg])])
+ artwork=tcg.crop((int(tcg.width*.43),0,tcg.width,tcg.height))
+ if slug=='harry-potter':
+  slab=scan('harry-potter-2001-wotc-psa.jpg')
+  w,h=slab.size
+  holo=slab.crop((int(w*.20),int(h*.29),int(w*.8),int(h*.9))).rotate(-90,expand=True)
+  beats.extend([(start,0,'Harry Potter  /  #8',slab),
+                (start,.54,'Harry Potter  /  #8',holo),
+                (start+1,0,title+'  /  #4',tcg),
+                (start+2,0,'Harry and Hermione',artwork),
+                (start+3,0,'Same set, same day',[tcg,holo]),
+                (start+3,.61,'Our pick  /  #4',tcg),
+                (start+4,0,'2000   /   2001',['main',tcg])])
+ else:
+  beats.extend([(start,0,'Booster pack  /  2001',tcg),
+                (start,.52,title,artwork),
+                (start+1,0,title,tcg),
+                (start+2,0,'2000   /   2001',['main',tcg])])
  shots=[]
  for i,(n,frac,title,pics) in enumerate(beats):
   frame=Image.new('RGB',(1080,1920),'#101012')
@@ -80,7 +92,7 @@ for slug,lines,beats,booster_line in [
   label(180,'FICTIONAL ROOKIE CARDS   /   '+c['character'].upper(),34)
   label(310,title,96,'InstrumentSerif-Regular','#fff8eb')
   if not isinstance(pics,list):pics=[pics]
-  source='Topps scans via Non-Sports PhD' if (2<=n<start) else ''
+  source='Topps scans via Non-Sports PhD' if ((1 if slug=='harry-potter' else 2)<=n<start) else ''
   for k,p in enumerate(pics):
    if p=='main':p=main
    elif p=='detail':p=ImageOps.fit(main,(890,900),centering=(.5,.48))
@@ -88,13 +100,19 @@ for slug,lines,beats,booster_line in [
    elif len(pics)==1:put(p,540,900,940,990)
    else:put(p,300+480*k,890,445,770)
   if start<=n<=start+1:
-   label(1370,'WIZARDS OF THE COAST   /   #'+number,36)
+   card_no='8/116' if slug=='harry-potter' and n==start else number
+   label(1370,'WIZARDS OF THE COAST   /   #'+card_no,36)
+  if slug=='harry-potter' and n==start+3 and len(pics)==2:
+   label(1190,'#4                 #8',40)
+   label(1320,'BOOSTER PACKS   /   AUGUST 2001',34)
   if source:label(1680,source,34)
   file=str(i)+'.png'
   frame.save(dest/file)
   shots.append(dict(file=file,sentence=n,fraction=frac,motion='still'))
  sources=details[id]['sources']+[dict(label='Non-Sports PhD, Topps licensing pitch and scans',url=src)]
  sources+=details[standard['id']]['sources']
+ if slug=='harry-potter':
+  sources.append(dict(label='Non-Sports PhD, collector preference for #8',url='https://nonsportsphd.com/articles/first-harry-potter-cards-2000-2001'))
  (dest/'brief.json').write_text(json.dumps(dict(card=c,standardCard=standard,sources=sources),indent=2))
  phrases=[phrase for line in lines for phrase in line.split('|')]
  phrases[-1]='Fictional Rookie Cards dot com'
