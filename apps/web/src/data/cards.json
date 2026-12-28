@@ -244,7 +244,7 @@
   {
     "id": "gary-2003-upperdeck",
     "franchise": "SpongeBob SquarePants",
-    "year": 2003,
+    "year": 2001,
     "categories": [
       "rookies"
     ],
@@ -252,25 +252,17 @@
     "mediaRank": null,
     "revenueBillions": null,
     "character": "Gary the Snail",
-    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-003, Aquatic Amigos, First Edition",
-    "rawPriceUsd": "$20",
-    "rawMedian": "$20",
-    "priceBasis": "raw",
-    "image": "gary-2003-upperdeck.jpg",
-    "note": "",
-    "psaPop": {
-      "cardNo": "3",
-      "total": 38,
-      "byGrade": {
-        "5": 3,
-        "7": 2,
-        "8": 10,
-        "9": 7,
-        "10": 16
-      },
-      "checked": "2026-11-29",
-      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
-    }
+    "setInfo": "Nickelodeon Magazine, SpongeBob SquarePants perforated cards, Gary, unnumbered",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "gary-2001-nickelodeon-magazine.jpg",
+    "note": "Gary is the top middle card on this perforated sheet. Each of the six cards has its own back. The subscription form below them carries a 2001 Viacom copyright. Gary is absent from the five Kool Stuf cards. Scan from Promo Card Encyclopedia.",
+    "extraImages": [
+      {
+        "file": "gary-2001-nickelodeon-magazine-back.jpg",
+        "caption": "The back of the sheet. Gary’s panel is in the middle of the top row."
+      }
+    ]
   },
   {
     "id": "patrick-star-2003-upperdeck",
