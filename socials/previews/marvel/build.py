@@ -112,14 +112,13 @@ build('mcu-1966-donruss-ironman',"Where is Iron Man on his first card?",
     ("The bottom line|tells you exactly|where his run starts|and ends.",[('Read the small print',1,'IRON MAN   /   1966')]),
     ("Twelve through|twenty two.",[('The Iron Man run',(1,.01,.87,.99,.99),'#12 THROUGH #22')])])
 
-build('gambit-1990-impel-marvel-universe-139',"Can you spot Gambit on his first card?",
-      "Channing Tatum gets a cast credit in Avengers: Doomsday. Gambit gets no name on the front of his first card.\n\nThat's Gambit on Impel #139 from 1990. A year later, Impel gave him the whole frame on #17.", [
-    ("Gambit's first card|says X-Men|across the front.",[('Gambit',0,'IMPEL   /   1990   /   #139')]),
-    ("If you spotted|Channing Tatum|in Avengers Doomsday,|try finding Gambit|in this crowd.",[('Avengers: Doomsday',0,'CHANNING TATUM   /   GAMBIT'),('Team Pictures',(0,.06,.18,.94,.86),'X-MEN   /   #139')]),
-    ("Start with|Wolverine's mask.",[('Find Wolverine',(0,.29,.4,.59,.75),'CENTRE OF THE CARD')]),
-    ("Now look|straight up.",[('Look above him',(0,.31,.15,.65,.75),'1990   /   #139')]),
-    ("That's Gambit,|right at the back.",[('Gambit',(0,.345,.16,.61,.45),'FIRST APPEARANCE   /   1990')]),
-    ("A year later,|Impel gave him|the whole frame|on number seventeen.",[('Series II',1,'IMPEL   /   1991   /   #17'),('Team and solo',[0,1],'1990   /   1991')])],rotate=90,other='gambit-1991-impel-marvel-universe-ii-17')
+build('gambit-1990-impel-marvel-universe-139',"Gambit’s first X-Men card came a year before his solo debut",
+      "Channing Tatum plays Gambit in Avengers: Doomsday. On his first trading card, Gambit shares the frame with Jubilee and Strong Guy.\n\nWe count the 1990 X-Men team picture (#139) as his rookie. His first solo card came a year later on Impel #17.", [
+    ("Gambit appeared|on an X-Men card|a year before|he had one|of his own.",[('Gambit',0,'IMPEL   /   1990   /   #139'),('First appearance',(0,.345,.16,.61,.45),'X-MEN   /   1990')]),
+    ("Channing Tatum|plays Gambit|in Avengers Doomsday.",[('Avengers: Doomsday',(0,.18,.12,.78,.64),'CHANNING TATUM   /   GAMBIT')]),
+    ("Back in 1990,|Gambit shared|the X-Men team picture|with Jubilee|and Strong Guy.",[('Team Pictures',0,'MARVEL UNIVERSE   /   SERIES I'),('X-Men',(0,.06,.18,.94,.86),'IMPEL   /   #139')]),
+    ("We count that card,|number 139,|as his rookie.",[('Gambit’s rookie',0,'1990   /   #139')]),
+    ("His first solo card|came a year later,|on number seventeen|in Impel’s|second series.",[('First solo card',1,'IMPEL   /   1991   /   #17'),('Team and solo',[0,1],'1990   /   1991')])],rotate=90,other='gambit-1991-impel-marvel-universe-ii-17')
 
 build('venom-1988-comicimages',"Venom's first sticker and the card that reused his grin",
       "Venom went from #50 to #3 with the same grin.\n\nComic Images put him on the last sticker in its 1988 Spider-Man set. The 1989 Todd McFarlane card uses the same artwork. Compare the eyes and the teeth.", [
