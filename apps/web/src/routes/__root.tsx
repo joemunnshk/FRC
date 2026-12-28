@@ -2,7 +2,7 @@ import { createRootRoute, Link, Outlet, useNavigate, useRouterState } from '@tan
 import { useEffect, useRef, useState } from 'react'
 import { Mesh } from '../components/Mesh'
 import { LogoMark } from '../components/Logo'
-import { SiteSearch } from '../components/SiteSearch'
+import { LIST_PATH, SiteSearch } from '../components/SiteSearch'
 import { ViewCounter } from '../components/ViewCounter'
 import { EBAY_DISCLOSURE } from '../lib/cardBasics'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
@@ -125,23 +125,7 @@ function RootLayout() {
     select: (state) => state.location.pathname.match(/\/cards\/([^/]+)/)?.[1],
   })
 
-  /* The header, and the one continuous movement it makes.
-
-     It used to be two lockups swapped at a scroll threshold: a 143px header
-     with the curved logo, then at 4px of scroll an 89px header with the
-     wordmark. One frame to the next, the logo changed, the height changed
-     and everything under it moved. That was the jump.
-
-     Now the header's box never changes height. It is sticky with a negative
-     top, so as the page scrolls it slides up under its own edge until only
-     its bottom strip is showing, and that strip is the compact bar. One logo,
-     laid out large and centred, is moved and scaled into the bar's left end
-     at exactly the rate the page scrolls: half way down the slide, it is half
-     way there. Nothing reflows, so nothing can jump, and it runs backwards
-     just as smoothly. It is driven by transform alone.
-
-     Without JavaScript the logo simply sits large and centred and scrolls
-     away with the header, which is a perfectly good page too. */
+  const archive = LIST_PATH.test(path)
 
   return (
     <>
@@ -157,9 +141,9 @@ function RootLayout() {
           always there, and the links. On a list page the box searches that
           list as you type; anywhere else Enter takes the search to Rookies.
           (Joe, 12 Dec 2026, layout 4C.) */}
-      <Mesh />
+      {!archive && <Mesh />}
       <header className="topbar">
-        <Mesh className="mesh mesh-header" scroll={false} />
+        {!archive && <Mesh className="mesh mesh-header" scroll={false} />}
         <div className="topbar-inner">
           <Link to="/" className="topbar-logo" aria-label="Fictional Rookie Cards, home">
             <LogoMark className="topbar-mark" />
@@ -170,17 +154,33 @@ function RootLayout() {
             <Link to="/daily/" className="topbar-link" activeProps={{ 'aria-current': 'page' }}>
               Daily Game
             </Link>
+            {archive && <TopRandom />}
             {SUBMISSIONS_OPEN && (
               <Link
                 to="/contribute/"
                 search={cardId ? { card: cardId, kind: 'correction' } : {}}
-                className="topbar-link"
+                className="topbar-link suggest-change"
                 activeProps={{ 'aria-current': 'page' }}
               >
+                {archive && (
+                  <svg
+                    aria-hidden="true"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinejoin="round"
+                    strokeLinecap="round"
+                  >
+                    <path d="M14 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9M18 2l4 4-10 10-5 1 1-5z" />
+                  </svg>
+                )}
                 Suggest Changes
               </Link>
             )}
-            <TopRandom />
+            {!archive && <TopRandom />}
           </nav>
           <MastMenu cardId={cardId} />
         </div>
@@ -190,17 +190,16 @@ function RootLayout() {
       <main id="main" tabIndex={-1}>
         <Outlet />
       </main>
-      {/* Phones: the only search, with Filters and Random, pinned under the
-          thumb (Joe, 12 Dec 2026, option A; the field under the header
-          removed 15 Dec). A list page puts its two buttons into the slot.
-          Matches open above this field. */}
-      <PhoneChromeInset />
-      <div className="bottombar">
-        <div className="bottombar-pill">
-          <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
-          <div id="bottombar-slot" className="bottombar-slot" />
-        </div>
-      </div>
+      {!archive && (
+        <>
+          <PhoneChromeInset />
+          <div className="bottombar">
+            <div className="bottombar-pill">
+              <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
+            </div>
+          </div>
+        </>
+      )}
       <footer className="site-foot">
         {/* Laid out after octagon.cards (Joe, 13 Dec): the panel colour the
             lists sit on, the brand ramp along the top edge, the name and a
@@ -220,20 +219,38 @@ function RootLayout() {
             <nav className="foot-col" aria-label="Lists">
               <h2>Lists</h2>
               <a href="/directory/">Card directory</a>
-              <Link to="/$list/" params={{ list: 'rookies' }}>Rookies</Link>
-              <Link to="/$list/" params={{ list: 'franchise' }}>Franchise Firsts</Link>
-              <Link to="/$list/" params={{ list: 'tcg' }}>Trading Card Games</Link>
-              <Link to="/$list/" params={{ list: 'pokemon' }}>Pokémon</Link>
+              <Link to="/$list/" params={{ list: 'rookies' }}>
+                Rookies
+              </Link>
+              <Link to="/$list/" params={{ list: 'franchise' }}>
+                Franchise Firsts
+              </Link>
+              <Link to="/$list/" params={{ list: 'tcg' }}>
+                Trading Card Games
+              </Link>
+              <Link to="/$list/" params={{ list: 'pokemon' }}>
+                Pokémon
+              </Link>
               <Link to="/new/">What&rsquo;s New</Link>
               <Link to="/daily/">Daily Game</Link>
             </nav>
             <nav className="foot-col" aria-label="Famous firsts">
               <h2>Famous firsts</h2>
-              <Link to="/cards/$cardId/" params={{ cardId: 'mickey-mouse-1935-gum-inc' }}>Mickey Mouse</Link>
-              <Link to="/cards/$cardId/" params={{ cardId: 'superman-1940-leader-novelty-1' }}>Superman</Link>
-              <Link to="/cards/$cardId/" params={{ cardId: 'star-wars-1977-topps' }}>Luke Skywalker</Link>
-              <Link to="/cards/$cardId/" params={{ cardId: 'mario-1981-amada-donkey-kong-menko' }}>Mario</Link>
-              <Link to="/cards/$cardId/" params={{ cardId: 'yugioh-bandai-1998' }}>Blue-Eyes White Dragon</Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'mickey-mouse-1935-gum-inc' }}>
+                Mickey Mouse
+              </Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'superman-1940-leader-novelty-1' }}>
+                Superman
+              </Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'star-wars-1977-topps' }}>
+                Luke Skywalker
+              </Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'mario-1981-amada-donkey-kong-menko' }}>
+                Mario
+              </Link>
+              <Link to="/cards/$cardId/" params={{ cardId: 'yugioh-bandai-1998' }}>
+                Blue-Eyes White Dragon
+              </Link>
             </nav>
             <nav className="foot-col" aria-label="Learn">
               <h2>Learn</h2>
@@ -246,7 +263,9 @@ function RootLayout() {
             <nav className="foot-col" aria-label="Help">
               <h2>Help</h2>
               <Link to="/help/">Help Solve These</Link>
-              <Link to="/new/" search={{ view: 'changes' }}>Change log</Link>
+              <Link to="/new/" search={{ view: 'changes' }}>
+                Change log
+              </Link>
               {SUBMISSIONS_OPEN && <Link to="/contribute/">Suggest Changes</Link>}
               {LEGAL_READY && <Link to="/terms/">Terms</Link>}
               {LEGAL_READY && <Link to="/privacy/">Privacy</Link>}
@@ -254,7 +273,9 @@ function RootLayout() {
             <nav className="foot-col" aria-label="Follow">
               <h2>Follow</h2>
               {SOCIAL.map(([name, url]) => (
-                <a key={name} href={url} rel="me noopener" target="_blank">{name}</a>
+                <a key={name} href={url} rel="me noopener" target="_blank">
+                  {name}
+                </a>
               ))}
             </nav>
           </div>
@@ -267,7 +288,9 @@ function RootLayout() {
                   Also printed under every eBay button. */}
               <p className="foot-fine">{EBAY_DISCLOSURE}</p>
             </div>
-            <p className="foot-owner">The site owner works in trading cards and owns multiple Fictional Rookie Cards.</p>
+            <p className="foot-owner">
+              The site owner works in trading cards and owns multiple Fictional Rookie Cards.
+            </p>
           </div>
         </div>
       </footer>
@@ -363,7 +386,7 @@ function TopRandom() {
         <circle cx="4.6" cy="11.4" r="1.25" />
         <circle cx="11.4" cy="11.4" r="1.25" />
       </svg>
-      <span className="topbar-random-text">Random FRC</span>
+      <span className="topbar-random-text">Random</span>
     </button>
   )
 }
@@ -392,7 +415,7 @@ function MastMenu({ cardId }: { cardId?: string }) {
      going to the home page first on a page that has none. */
   const search = () => {
     close()
-    document.querySelector<HTMLInputElement>(window.matchMedia('(max-width: 640px)').matches ? '#site-search-m' : '#site-search-input')?.focus()
+    document.querySelector<HTMLInputElement>(!document.querySelector('.archive-tools') && window.matchMedia('(max-width: 640px)').matches ? '#site-search-m' : '#site-search-input')?.focus()
   }
   return (
     <div className="mast-menu-wrap" ref={box}>

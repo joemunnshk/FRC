@@ -14,7 +14,7 @@ type CardsLib = typeof import('../lib/suggestions')
 const loadLib = (gallery: boolean) => gallery ? import('../lib/cards') : import('../lib/suggestions')
 
 /** The lists the gallery serves, as paths. */
-const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/
+export const LIST_PATH = /^\/(?:(?:rookies|franchise|universe|tcg|pokemon)\/?)?$/
 
 /** The search box: in the top bar on a wide screen, under the logo on the
     front page, and in the pinned bar on a phone (Joe, 13 Dec; phone top
@@ -105,8 +105,8 @@ export function SiteSearch({
     const to = onList && !path.startsWith('/pokemon') ? path : '/'
     navigate({ to, search: { universe } } as never).then(() =>
       setTimeout(() => {
-        const bar = document.querySelector<HTMLElement>('.toolbar')
-        const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76
+        const bar = document.querySelector<HTMLElement>('.archive-tools')
+        const top = document.querySelector('.topbar')?.getBoundingClientRect().height ?? 76
         if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - top })
       }, 60),
     )
@@ -172,8 +172,8 @@ export function SiteSearch({
       /* Bring the list up under the bar, with or without words typed: an
          empty Enter is a reader asking to see the cards (Joe, 13 Dec). Only
          ever down, never back up past where they already are. */
-      const bar = document.querySelector<HTMLElement>('.toolbar')
-      const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76
+      const bar = document.querySelector<HTMLElement>('.archive-tools')
+      const top = document.querySelector('.topbar')?.getBoundingClientRect().height ?? 76
       if (bar) {
         const target = bar.getBoundingClientRect().top + window.scrollY - top
         if (target > window.scrollY + 4) window.scrollTo({ top: target })
@@ -185,8 +185,8 @@ export function SiteSearch({
     void navigate({ to: '/', search: { q: query } } as never).then(() =>
       setTimeout(() => {
         setTimeout(() => {
-          const bar = document.querySelector<HTMLElement>('.toolbar')
-          const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76
+          const bar = document.querySelector<HTMLElement>('.archive-tools')
+          const top = document.querySelector('.topbar')?.getBoundingClientRect().height ?? 76
           if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - top })
         }, 80)
       }, 60),
