@@ -95,9 +95,10 @@ def build(key, title, intro, scenes, *, rotate=0, other=None):
 
 build('god-emperor-doom-2020-panini-marvel-80-years-c34',
       "Why the Brazilian God Emperor Doom card is his rookie",
-      "Panini released Marvel 80 Years in Brazil in June 2020. Italy followed in September. That three-month gap makes the Brazilian edition God Emperor Doom’s rookie.\n\nHe came as the trading card in a pack with four stickers.", [
-    ("God Emperor Doom’s|Brazilian card|came out|three months before|the Italian one.",[('God Emperor Doom',0,'PANINI BRASIL   /   2020'),('Brazil came first',(0,.06,.17,.94,.79),'MARVEL 80 YEARS')]),
-    ("That June 2020|release is|our rookie pick.",[('Release dates',[0,1],'BRAZIL   JUN 2020   /   ITALY   SEP 2020')]),
+      "Panini released Marvel 80 Years in Brazil in June 2020. The Italian edition of the same set followed in September. That three-month gap makes the Brazilian edition God Emperor Doom’s rookie.\n\nHe came as the trading card in a pack with four stickers.", [
+    ("God Emperor Doom|appeared in Panini’s|Marvel 80 Years set|in Brazil|in June 2020.",[('God Emperor Doom',0,'PANINI BRASIL   /   2020'),('Brazil came first',(0,.06,.17,.94,.79),'MARVEL 80 YEARS')]),
+    ("The Italian edition|of the same set|followed in September.",[('Release dates',[0,1],'BRAZIL   JUN 2020   /   ITALY   SEP 2020')]),
+    ("That three-month lead|makes the Brazilian card|our rookie pick.",[('The Brazilian rookie',0,'PANINI BRASIL   /   JUNE 2020')]),
     ("Doom was|the trading card|packed alongside|four stickers.",[('Inside the pack',0,'4 STICKERS   +   1 CARD')]),
     ("The back reads|Made in Brazil|along the bottom.",[('The reverse',1,'PANINI BRASIL'),('Made in Brazil',(1,.07,.78,.93,.94),'BRAZIL   /   JUNE 2020')])])
 
