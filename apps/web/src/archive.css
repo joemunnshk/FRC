@@ -75,30 +75,108 @@
   margin: 20px auto;
 }
 #main .archive-intro h1, .spotlight strong {
-  font: 400 clamp(42px,5.5vw,76px)/1.06 'Instrument Serif',serif;
+  font: 400 clamp(42px,4.65vw,68px)/1.06 'Instrument Serif',serif;
   text-transform: none; letter-spacing: -.015em;
   margin: 0;
 }
 .archive-intro p { margin: 10px 0 16px; color: #b5b8c1; font-size: 17px; }
 .archive-intro a { color: var(--archive-blue); text-decoration: none; }
-.archive-intro .spotlight {
+/* Stack slides in the same grid cell so the longest story sets the height. */
+.archive-intro > div:first-child { flex: 1; }
+.archive-intro > div:first-child p { max-width: 442px; line-height: 1.55; }
+.featured {
+  --art: 159px;
+  --gap: 24px;
+  --pad: 16px;
   position: relative;
-  display: flex;
+  display: grid;
+  width: 51%;
+  padding: 13px var(--pad);
+  background: radial-gradient(ellipse at 8% 65%,#344f73,transparent 57%),linear-gradient(115deg,#212b39,#171a20);
+  border: 1px solid #384558;
+  border-radius: 16px;
+}
+.archive-intro .spotlight {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-columns: var(--art) 1fr;
   align-items: center;
-  gap: 24px;
-  padding: 6px 20px;
-  width: min(42%,448px);
-  background: radial-gradient(ellipse at 15% 60%,#344c6c,transparent 60%),linear-gradient(120deg,#222935,#171a20);
-  border: 1px solid #343d49;
-  border-radius: 13px;
+  gap: var(--gap);
   color: #c2c6cf;
 }
-.spotlight:hover { border-color: var(--archive-blue); }
-.spotlight img { height: 196px; width: auto; object-fit: contain; box-shadow: 0 6px 16px #0009; }
+.spotlight[inert] { opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .spotlight { transition: opacity .42s; }
+}
+.spotlight img { width: 100%; height: auto; object-fit: contain; box-shadow: 0 6px 12px #0009; }
+.spotlight > div { align-self: start; padding: 6px 0 46px; }
 .spotlight small { font: 12px var(--mono); letter-spacing: .1em; color: var(--archive-blue); text-transform: uppercase; }
-.spotlight strong { display: block; margin: 5px 0; color: white; font-size: 45px; }
-.spotlight span { display: block; }
-.spotlight svg { position: absolute; top: 15px; right: 15px; color: var(--archive-blue); }
+.spotlight strong { display: block; margin: 6px 0 3px; color: white; font-size: 43px; }
+.spotlight:hover strong { color: var(--archive-blue); }
+.spotlight b { color: #e3e8ef; font-weight: 500; }
+.spotlight p { margin: 8px 0 0; font-size: 15px; line-height: 1.42; }
+.spotlight svg { position: absolute; top: 20px; right: 18px; color: var(--archive-blue); }
+.feature-controls, .feature-dots, .feature-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.feature-controls {
+  position: absolute;
+  left: calc(var(--pad) + var(--art) + var(--gap));
+  bottom: 12px;
+  right: var(--pad);
+  gap: 6px;
+}
+.feature-dots { margin-right: auto; }
+.feature-controls button {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: #ffffff06;
+  border: 1px solid #444d5b;
+  border-radius: 50%;
+  color: #e1edff;
+  cursor: pointer;
+}
+.feature-controls svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; }
+.feature-dots button { width: 24px; border: none; background: none; }
+.feature-dots button::before { content: ''; background: #8494aa; width: 7px; height: 7px; border-radius: 8px; }
+.feature-dots button[aria-pressed=true]::before { width: 20px; background: #c2ddff; }
+.feature-controls button:hover { background: #ffffff18; }
+.featured :focus-visible { outline: 2px solid var(--archive-blue); outline-offset: 1px; }
+@media(min-width:941px) {
+  .archive-tools .collections { flex: 1; margin-right: clamp(8px,2vw,36px); }
+  .archive-tools .collections button { flex: auto; }
+}
+@media(max-width:1100px) {
+  .featured { --art: 125px; --pad: 12px; --gap: 14px; }
+  .spotlight strong { font-size: 34px; }
+  .spotlight p { font-size: 14px; }
+  .spotlight svg { display: none; }
+  .feature-controls { gap: 3px; }
+  .feature-dots button { width: 20px; }
+}
+@media(max-width:940px) {
+  .featured { --art: 104px; --pad: 10px; --gap: 12px; padding-block: 10px; width: 53%; }
+  .spotlight > div { padding: 0 0 43px; }
+  .spotlight small { font-size: 10px; }
+  .spotlight strong { font-size: 28px; margin: 3px 0 0; }
+  .spotlight b, .spotlight p { font-size: 12px; }
+  .spotlight p { margin-top: 4px; }
+  .feature-controls { bottom: 6px; }
+  .feature-controls > button { width: 33px; height: 33px; }
+  .feature-dots button { width: 18px; }
+}
+@media(max-width:760px) {
+  .featured { width: 100%; margin-top: 14px; }
+}
+@media(max-width:375px) {
+  .feature-controls { left: var(--pad); }
+  .featured { padding-bottom: 46px; }
+  .spotlight > div { padding-bottom: 0; }
+  .feature-dots button { width: 24px; }
+}
 .archive-tools, .collections, .inclusions, .archive-fields, .archive-tools .tick-row, .include-switch {
   display: flex;
   align-items: center;
@@ -183,16 +261,9 @@
   .archive-count { font-size: 12px; }
   .archive-select { max-width: 165px; }
   .archive-query { min-width: 210px; }
-  .spotlight img { height: 160px; }
-  .archive-intro .spotlight { padding: 8px 12px; gap: 14px; }
-  .spotlight span { display: none; }
 }
 @media(max-width:940px) {
   #root:has(.archive-tools) .topbar-links .topbar-link:not(.suggest-change) { display: none; }
-  .archive-intro .spotlight { width: 43%; }
-  .spotlight svg { display: none; }
-  .spotlight strong { font-size: 34px; }
-  .spotlight img { height: 128px; }
   .archive-tools .collections { width: 100%; }
   .collections button { flex: auto; }
   .inclusions { width: 100%; justify-content: space-between; }
@@ -208,10 +279,7 @@
   #root:has(.archive-tools) .topbar-mark { width: 28px; }
   .archive-intro { display: block; margin: 16px auto 0; }
   #main .archive-intro h1 { font-size: clamp(32px,10vw,44px); }
-  .archive-intro > div :is(p,a) { display: none; }
-  .archive-intro .spotlight { width: 100%; margin-top: 14px; gap: 18px; padding: 5px 12px; font-size: 14px; }
-  .spotlight svg { display: block; }
-  .spotlight small { font-size: 10px; }
+  .archive-intro > div:first-child :is(p,a) { display: none; }
   .archive-tools { margin: 14px auto 0; gap: 10px; }
   .collections { padding: 3px; gap: 0; }
   .collections button { font-size: clamp(11px,3.3vw,14px); padding: 0 3px; height: 40px; letter-spacing: -.02em; }
