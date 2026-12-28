@@ -222,7 +222,33 @@
       "media",
       "rookies"
     ],
-    "note": "The five Kool Stuf cards came with toaster pastries. Nickelodeon Magazine also issued a perforated card of SpongeBob SquarePants in 2001. We show the numbered card because the release order is unknown. Scan from Promo Card Encyclopedia."
+    "note": "A card given away with Kool Stuf toaster pastries. The first standard card found is from Upper Deck’s 2003 game. Nickelodeon Magazine also issued a perforated card of SpongeBob SquarePants in 2001. The numbered pastry card is shown because the release order of the two 2001 issues is unknown.",
+    "oddball": true,
+    "ordinaryInstead": "spongebob-2003-aquatic-amigos-aa-000",
+    "noteKind": "info"
+  },
+  {
+    "id": "spongebob-2003-aquatic-amigos-aa-000",
+    "franchise": "SpongeBob SquarePants",
+    "character": "SpongeBob SquarePants",
+    "year": 2003,
+    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-000 ‘Super Size’ (Aquatic Amigos, Lost Episode rare), First Edition",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "spongebob-2003-upper-deck-aa000-psa10.jpg",
+    "extraImages": [
+      {
+        "file": "spongebob-2003-upper-deck-aa000.jpg",
+        "caption": "A dealer’s scan of an ungraded copy."
+      }
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": 16.6,
+    "categories": [
+      "ordinary-only"
+    ],
+    "note": "AA-000 is the Lost Episode foil of Aquatic Amigos, numbered ahead of the regular SpongeBob card AA-001. Deep Sea Duel, the starter deck sold with the same 2003 game, has its own SpongeBob card numbered DSD-000. Each series begins at 000. Which of the two reached shops first is not known. The copy shown is graded PSA 10."
   },
   {
     "id": "sandy-cheeks-2003-upperdeck",
@@ -239,7 +265,41 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "sandy-2001-kool-stuf-2.jpg",
-    "note": "The five Kool Stuf cards came with toaster pastries. Nickelodeon Magazine also issued a perforated card of Sandy Cheeks in 2001. We show the numbered card because the release order is unknown. Scan from Promo Card Encyclopedia."
+    "note": "A card given away with Kool Stuf toaster pastries. The first standard card found is from Upper Deck’s 2003 game. Nickelodeon Magazine also issued a perforated card of Sandy Cheeks in 2001. The numbered pastry card is shown because the release order of the two 2001 issues is unknown.",
+    "oddball": true,
+    "ordinaryInstead": "sandy-cheeks-2003-aquatic-amigos-aa-002",
+    "noteKind": "info"
+  },
+  {
+    "id": "sandy-cheeks-2003-aquatic-amigos-aa-002",
+    "franchise": "SpongeBob SquarePants",
+    "year": 2003,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Sandy Cheeks",
+    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-002, Aquatic Amigos, First Edition",
+    "rawPriceUsd": "$20",
+    "rawMedian": "$20",
+    "priceBasis": "raw",
+    "image": "sandy-2003-upperdeck.jpg",
+    "note": "The first standard card found. Deep Sea Duel, the starter deck sold with the same 2003 game, has its own card numbered DSD-008. Which of the two products reached shops first is not known.",
+    "psaPop": {
+      "cardNo": "2",
+      "total": 34,
+      "byGrade": {
+        "7": 2,
+        "8": 4,
+        "9": 14,
+        "10": 14
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
+    },
+    "noteKind": "info"
   },
   {
     "id": "gary-2003-upperdeck",
@@ -256,13 +316,48 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "gary-2001-nickelodeon-magazine.jpg",
-    "note": "Gary is the top middle card on this perforated sheet. Each of the six cards has its own back. The subscription form below them carries a 2001 Viacom copyright. Gary is absent from the five Kool Stuf cards. Scan from Promo Card Encyclopedia.",
+    "note": "A perforated card given away with Nickelodeon Magazine. Gary is the top middle card on this sheet. Each of the six cards has its own back. The subscription form carries a 2001 Viacom copyright. Gary is absent from the five Kool Stuf pastry cards. The first standard card found is from Upper Deck’s 2003 game.",
     "extraImages": [
       {
         "file": "gary-2001-nickelodeon-magazine-back.jpg",
         "caption": "The back of the sheet. Gary’s panel is in the middle of the top row."
       }
-    ]
+    ],
+    "oddball": true,
+    "ordinaryInstead": "gary-2003-aquatic-amigos-aa-003",
+    "noteKind": "info"
+  },
+  {
+    "id": "gary-2003-aquatic-amigos-aa-003",
+    "franchise": "SpongeBob SquarePants",
+    "year": 2003,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Gary the Snail",
+    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-003, Aquatic Amigos, First Edition",
+    "rawPriceUsd": "$20",
+    "rawMedian": "$20",
+    "priceBasis": "raw",
+    "image": "gary-2003-upperdeck.jpg",
+    "note": "The first standard card found. Deep Sea Duel, the starter deck sold with the same 2003 game, has its own card numbered DSD-011. Which of the two products reached shops first is not known.",
+    "psaPop": {
+      "cardNo": "3",
+      "total": 38,
+      "byGrade": {
+        "5": 3,
+        "7": 2,
+        "8": 10,
+        "9": 7,
+        "10": 16
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
+    },
+    "noteKind": "info"
   },
   {
     "id": "patrick-star-2003-upperdeck",
@@ -279,7 +374,47 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "patrick-2001-kool-stuf-4.jpg",
-    "note": "The five Kool Stuf cards came with toaster pastries. Nickelodeon Magazine also issued a perforated card of Patrick Star in 2001. We show the numbered card because the release order is unknown. Scan from Promo Card Encyclopedia.",
+    "note": "A card given away with Kool Stuf toaster pastries. The first standard card found is from Upper Deck’s 2003 game. Nickelodeon Magazine also issued a perforated card of Patrick Star in 2001. The numbered pastry card is shown because the release order of the two 2001 issues is unknown.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "patrick-star-2003-aquatic-amigos-aa-004"
+  },
+  {
+    "id": "patrick-star-2003-aquatic-amigos-aa-004",
+    "franchise": "SpongeBob SquarePants",
+    "year": 2003,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Patrick Star",
+    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-004, Aquatic Amigos, First Edition",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "patrick-star-2003-upperdeck-psa.jpg",
+    "extraImages": [
+      {
+        "file": "patrick-star-2003-upperdeck-psa-back.jpg",
+        "caption": "The back, in the same PSA holder."
+      }
+    ],
+    "note": "The first standard card found. Deep Sea Duel, the starter deck sold with the same 2003 game, has its own card numbered DSD-014. Which of the two products reached shops first is not known.",
+    "psaPop": {
+      "cardNo": "4",
+      "total": 63,
+      "byGrade": {
+        "5": 1,
+        "6": 3,
+        "7": 2,
+        "8": 16,
+        "9": 19,
+        "10": 22
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
+    },
     "noteKind": "info"
   },
   {
@@ -297,7 +432,49 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "squidward-2001-kool-stuf-1.jpg",
-    "note": "The five Kool Stuf cards came with toaster pastries. Nickelodeon Magazine also issued a perforated card of Squidward Tentacles in 2001. We show the numbered card because the release order is unknown. Scan from Promo Card Encyclopedia."
+    "note": "A card given away with Kool Stuf toaster pastries. The first standard card found is from Upper Deck’s 2003 game. Nickelodeon Magazine also issued a perforated card of Squidward Tentacles in 2001. The numbered pastry card is shown because the release order of the two 2001 issues is unknown.",
+    "oddball": true,
+    "ordinaryInstead": "squidward-2003-aquatic-amigos-aa-005",
+    "noteKind": "info"
+  },
+  {
+    "id": "squidward-2003-aquatic-amigos-aa-005",
+    "franchise": "SpongeBob SquarePants",
+    "year": 2003,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Squidward Tentacles",
+    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-005, Aquatic Amigos, First Edition",
+    "rawPriceUsd": "$18 – $30",
+    "rawMedian": "$24",
+    "rawSales": 2,
+    "priceBasis": "raw",
+    "image": "squidward-2003-upperdeck.jpg",
+    "note": "The first standard card found. Deep Sea Duel, the starter deck sold with the same 2003 game, has its own card numbered DSD-017. Which of the two products reached shops first is not known.",
+    "psaPop": {
+      "cardNo": "5",
+      "total": 42,
+      "byGrade": {
+        "3": 1,
+        "6": 3,
+        "7": 1,
+        "8": 10,
+        "9": 16,
+        "10": 11
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
+    },
+    "noteKind": "info",
+    "credit": {
+      "what": "Scan from",
+      "name": "Card Game Collector",
+      "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/single/larry-lobster-dsd-003.html"
+    }
   },
   {
     "id": "plankton-2003-upperdeck",
@@ -346,7 +523,36 @@
     "rawPriceUsd": "—",
     "priceBasis": "none",
     "image": "krabs-2001-kool-stuf-5.jpg",
-    "note": "The five Kool Stuf cards came with toaster pastries. Nickelodeon Magazine also issued a perforated card of Mr. Krabs in 2001. We show the numbered card because the release order is unknown. Scan from Promo Card Encyclopedia.",
+    "note": "A card given away with Kool Stuf toaster pastries. The first standard card found is Upper Deck’s 2003 Aquatic Amigos effect card AA-063. Nickelodeon Magazine also issued a perforated card of Mr. Krabs in 2001. The numbered pastry card is shown because the release order of the two 2001 issues is unknown.",
+    "noteKind": "info",
+    "oddball": true,
+    "ordinaryInstead": "mr-krabs-2003-aquatic-amigos-aa-063"
+  },
+  {
+    "id": "mr-krabs-2003-aquatic-amigos-aa-063",
+    "franchise": "SpongeBob SquarePants",
+    "year": 2003,
+    "categories": [
+      "ordinary-only"
+    ],
+    "noCardReason": "",
+    "mediaRank": null,
+    "revenueBillions": null,
+    "character": "Mr. Krabs",
+    "setInfo": "Upper Deck Entertainment SpongeBob SquarePants Trading Card Game #AA-063, Aquatic Amigos, First Edition, 'Boosted Influence'",
+    "rawPriceUsd": "—",
+    "priceBasis": "none",
+    "image": "mr-krabs-2003-upperdeck.jpg",
+    "note": "The first standard card found. TCDB tags Mr. Krabs on Aquatic Amigos AA-063 and AA-098, so AA-063 is his first card from the 2003 game. It is an effect card rather than a character card.",
+    "psaPop": {
+      "cardNo": "63",
+      "total": 1,
+      "byGrade": {
+        "10": 1
+      },
+      "checked": "2026-11-29",
+      "source": "https://www.psacard.com/pop/tcg-cards/2003/upper-deck-spongebob-squarepants-aquatic-amigos/204389"
+    },
     "noteKind": "info"
   },
   {
@@ -400,9 +606,9 @@
     "priceBasis": "none",
     "image": "larry-2003-deep-sea-duel-dsd-003.jpg",
     "credit": {
-      "what": "Photo from",
-      "name": "COMC",
-      "url": "https://www.comc.com/"
+      "what": "Scan from",
+      "name": "Card Game Collector",
+      "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/single/larry-lobster-dsd-003.html"
     },
     "noCardReason": "",
     "mediaRank": null,
