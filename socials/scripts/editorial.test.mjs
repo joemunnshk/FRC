@@ -30,3 +30,12 @@ test('summer and winter priorities expire', () => {
     assert.equal(screenHook(id, '2027-02-01'), undefined)
   }
 })
+
+test('hold Dune characters with unresolved game and pack release order', () => {
+  for (const id of ['paul-atreides-1984-fleer-dune-s2', 'chani-1984-fleer-dune-s21', 'feyd-rautha-1984-fleer-dune-s4']) {
+    assert.ok(find(id))
+    assert.equal(eligible(find(id), winter), false)
+  }
+  assert.ok(eligible(find('lady-jessica-1984-fleer-dune-s2'), winter))
+  assert.ok(eligible(find('reverend-mother-mohiam-1984-fleer-dune-3'), winter))
+})

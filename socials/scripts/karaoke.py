@@ -14,8 +14,10 @@ DOMAIN = ["Fictional", "Rookie", "Cards", ".", "com"]
 
 
 def narrate(text, voice, rate, path):
-    # Keep catalogue spelling in the script and captions, but speak two long O sounds.
-    spoken = re.sub(r"\bholo\b", "ho low", text, flags=re.I)
+    # Speech aliases must never change the spelling in the caption track.
+    aliases = {"holo": "ho low", "obi-wan": "Obi Wahn", "kenobi": "Kenohbi"}
+    pattern = re.compile(r"\b(?:holo|Obi-Wan|Kenobi)\b(?![’']s\b)", re.I)
+    spoken = pattern.sub(lambda m: aliases[m.group().lower()], text)
     speech = edge_tts.Communicate(spoken, voice=voice, rate=rate, boundary="WordBoundary")
     words = []
     with path.open("wb") as audio:
@@ -29,7 +31,8 @@ def narrate(text, voice, rate, path):
         raise ValueError("No word timestamps received")
     if spoken != text:
         # Merge only the boundaries corresponding to a substituted word.
-        for match in re.finditer(r"\bholo\b", text, re.I):
+        for match in pattern.finditer(text):
+            expected = normalized(aliases[match.group().lower()])
             offset = len(normalized(text[:match.start()]))
             i = 0
             while i < len(words) and offset > 0:
@@ -37,11 +40,11 @@ def narrate(text, voice, rate, path):
                 i += 1
             end = i
             syllables = ""
-            while end < len(words) and len(syllables) < 5:
+            while end < len(words) and len(syllables) < len(expected):
                 syllables += normalized(words[end]["text"])
                 end += 1
-            if offset or syllables != "holow":
-                raise ValueError("Unexpected holo speech boundaries")
+            if offset or syllables != expected:
+                raise ValueError(f"Unexpected speech boundaries for {match.group()}")
             words[i:end] = [dict(text=match.group(), start=words[i]["start"], end=words[end-1]["end"])]
     return words
 

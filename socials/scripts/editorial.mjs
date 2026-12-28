@@ -21,6 +21,8 @@ export function eligible(card, date) {
   // The Cropan and Topps sets both date to 1975. Hold the affected sets for review.
   if (Number(card.year) === 1975 && /cropan|topps.*comic book heroes/i.test(card.id+' '+card.setInfo)) return false
   if (card.id === 'superman-1940-leader-novelty-1') return false // disputed order versus Gum Inc.
+  // Some catalogue entries document a competing issue without an open flag.
+  if (/whether .{0,100}(?:came before|came first|predates?).{0,50}(?:not known|unknown|unclear)|may be earlier than|may predate|might have come first/i.test(card.note || '')) return false
   return !/could have come first|may have come first|order (?:is |remains )?(?:unclear|unknown|uncertain)|release order|possibly earlier|date disputed|no confirmed|not confirmed|tentative|unresolved|unclear which|might predate|unable to verify/i.test(card.note || '')
 }
 
