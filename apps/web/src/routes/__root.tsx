@@ -41,11 +41,22 @@ function NotFound() {
 }
 
 /** Browser toolbars move while scrolling. Only lift the search for a keyboard. */
-function PhoneKeyboardInset() {
+function PhoneInsets() {
   useEffect(() => {
     const viewport = window.visualViewport
     if (!viewport) return
     const phone = window.matchMedia('(max-width: 640px)')
+    const glass = document.querySelector<HTMLElement>('.phone-glass')
+    const bar = document.querySelector<HTMLElement>('.bottombar')
+    // Only the strip behind Safari's URL pill follows the page. Never move
+    // the search field or buttons in response to a scroll event.
+    const extendGlass = () => {
+      if (!glass || !bar || !phone.matches) return
+      const edge = window.scrollY + bar.getBoundingClientRect().bottom
+      glass.style.setProperty('--glass-start', `${Math.floor(edge)}px`)
+    }
+    const safari = CSS.supports('-webkit-touch-callout', 'none')
+    if (safari) window.addEventListener('scroll', extendGlass, { passive: true })
     const style = document.documentElement.style
     const update = () => {
       const editing = document.activeElement?.matches('input, textarea, [contenteditable="true"]')
@@ -55,6 +66,7 @@ function PhoneKeyboardInset() {
       } else {
         style.removeProperty('--keyboard-inset')
       }
+      if (safari) extendGlass()
     }
     update()
     document.addEventListener('focusin', update)
@@ -62,6 +74,7 @@ function PhoneKeyboardInset() {
     viewport.addEventListener('resize', update)
     window.addEventListener('resize', update)
     return () => {
+      window.removeEventListener('scroll', extendGlass)
       document.removeEventListener('focusin', update)
       document.removeEventListener('focusout', update)
       viewport.removeEventListener('resize', update)
@@ -153,7 +166,7 @@ function RootLayout() {
       <main id="main" tabIndex={-1}>
         <Outlet />
       </main>
-      <PhoneKeyboardInset />
+      <PhoneInsets />
       <div className="bottombar">
         <div className="bottombar-pill">
           <SiteSearch id="site-search-m" placeholder="Search cards" shortcut={false} />
