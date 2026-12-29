@@ -350,6 +350,8 @@
 /* Phone navigation floats above both collections and individual entries. */
 .phone-daily { display: none; }
 @media (max-width: 640px) {
+  /* The floating header supplies the other 7px of the 14px title gap. */
+  .archive-intro { margin-top: 7px; }
   #root .topbar.topbar {
     height: auto;
     padding: calc(var(--sat, 0px) + 9px) 16px 7px;
