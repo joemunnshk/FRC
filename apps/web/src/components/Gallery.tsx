@@ -247,16 +247,24 @@ const cardTypeIcons = {
   cameos: 'M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z M21 6a5.5 5.5 0 1 0 0 9 M14.5 10h.1 M18 10h.1 M15 13q1.5 1 3 0 M10 21q1-5 7-5',
 }
 
-function CardTypePill({ kind, checked, onChange }: {
+const typeHelp = {
+  stickers: 'Peel-off stickers count as first cards here. For some characters, a sticker came before any trading card.',
+  oddballs: 'Unusual formats such as menko, phone cards and playing cards. Turn this off to prefer a standard card when one exists.',
+  cameos: 'The character appears on the card, often in the background or in a group, while someone else is the main subject.',
+}
+
+function CardTypePill({ kind, checked, onChange, tip, setTip }: {
+  tip: string | null
+  setTip: (id: string | null) => void
   kind: keyof typeof cardTypeIcons
   checked: boolean
   onChange: (included: boolean) => void
 }) {
   const rule = RULES.filters.find(f => f.id === kind)!
   return (
-    <div className="tick-row" data-tick={kind}>
-      <label className="include-switch type-pill" title={rule.body}>
-        <input type="checkbox" role="switch" checked={checked} aria-description={rule.body}
+    <TickRow id={kind} label={rule.term} open={tip === kind} onToggle={setTip} body={typeHelp[kind]}>
+      <label className="include-switch type-pill">
+        <input type="checkbox" role="switch" checked={checked} aria-describedby={`tick-tip-${kind}`}
           onChange={event => onChange(event.target.checked)} />
         <span>
           <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none"
@@ -266,7 +274,7 @@ function CardTypePill({ kind, checked, onChange }: {
           {rule.term}
         </span>
       </label>
-    </div>
+    </TickRow>
   )
 }
 
@@ -309,24 +317,40 @@ function TickRow({
       const left = Math.max(8, Math.min(b.left + b.width / 2 - width / 2, window.innerWidth - width - 8))
       setPos({ top: b.bottom + 8, left })
     }
+    const dismiss = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setHover(false)
+    }
+    document.addEventListener('keydown', dismiss)
     place()
     window.addEventListener('scroll', place, { passive: true })
     window.addEventListener('resize', place)
     return () => {
+      document.removeEventListener('keydown', dismiss)
       window.removeEventListener('scroll', place)
       window.removeEventListener('resize', place)
     }
   }, [shown])
   const enter = () => {
     window.clearTimeout(leaveTimer.current)
-    if (window.matchMedia('(hover: hover)').matches) setHover(true)
+    if (window.matchMedia('(hover: hover)').matches) {
+      if (!open) onToggle(null)
+      setHover(true)
+    }
   }
   const leave = () => {
     window.clearTimeout(leaveTimer.current)
     leaveTimer.current = window.setTimeout(() => setHover(false), 120)
   }
   return (
-    <div className={rowClass ?? `tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`} data-tick={id}>
+    <div className={rowClass ?? `tick-row${id === 'tcg' ? ' tick-row-apart' : ''}`} data-tick={id}
+      onPointerEnter={enter} onPointerLeave={leave}
+      onFocus={e => {
+        if (!e.target.matches(':focus-visible')) return
+        window.clearTimeout(leaveTimer.current)
+        if (!open) onToggle(null)
+        setHover(true)
+      }}
+      onBlur={leave}>
       {children}
       <button
         ref={btnRef}
@@ -335,10 +359,7 @@ function TickRow({
         aria-label={`About “${label}”`}
         aria-expanded={shown}
         aria-controls={`tick-tip-${id}`}
-        onPointerEnter={enter}
-        onPointerLeave={leave}
-        onFocus={enter}
-        onBlur={leave}
+        aria-describedby={`tick-tip-${id}`}
         onClick={() => {
           setHover(false)
           onToggle(open ? null : id)
@@ -356,8 +377,6 @@ function TickRow({
         className="tick-tip"
         hidden={!shown || !pos}
         style={pos ? { position: 'fixed', top: pos.top, left: pos.left, right: 'auto' } : undefined}
-        onPointerEnter={enter}
-        onPointerLeave={leave}
       >
         {body ?? help.body}
         {!body && help.link && (
@@ -1270,13 +1289,13 @@ export function HomePage() {
         <div id="archive-inclusions" className="inclusions" role="group" aria-label="Include card types">
           {!tcgOnly && (hasStickers || hasOddballs || hasCameos) && <span>Include</span>}
           {!tcgOnly && hasStickers && (
-            <CardTypePill kind="stickers" checked={!cardsOnly} onChange={on => update({ cards: on ? undefined : true })} />
+            <CardTypePill tip={tickTip} setTip={setTickTip} kind="stickers" checked={!cardsOnly} onChange={on => update({ cards: on ? undefined : true })} />
           )}
           {!tcgOnly && hasOddballs && (
-            <CardTypePill kind="oddballs" checked={!noOddballs} onChange={on => update({ odd: on ? undefined : true })} />
+            <CardTypePill tip={tickTip} setTip={setTickTip} kind="oddballs" checked={!noOddballs} onChange={on => update({ odd: on ? undefined : true })} />
           )}
           {!tcgOnly && hasCameos && (
-            <CardTypePill kind="cameos" checked={!noCameos} onChange={on => update({ cameo: on ? undefined : true })} />
+            <CardTypePill tip={tickTip} setTip={setTickTip} kind="cameos" checked={!noCameos} onChange={on => update({ cameo: on ? undefined : true })} />
           )}
           {isPokemon && (
             <TickRow id="tcg" label="Pokémon TCG only" open={tickTip === 'tcg'} onToggle={setTickTip}>
