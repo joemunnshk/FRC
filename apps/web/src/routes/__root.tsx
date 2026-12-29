@@ -1,8 +1,7 @@
 import { createRootRoute, Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
-import { Mesh } from '../components/Mesh'
 import { LogoMark } from '../components/Logo'
-import { focusSiteSearch, LIST_PATH, SiteSearch } from '../components/SiteSearch'
+import { focusSiteSearch, SiteSearch } from '../components/SiteSearch'
 import { ViewCounter } from '../components/ViewCounter'
 import { EBAY_DISCLOSURE } from '../lib/cardBasics'
 import { SUBMISSIONS_OPEN } from '../lib/submit'
@@ -102,8 +101,6 @@ function RootLayout() {
     select: (state) => state.location.pathname.match(/\/cards\/([^/]+)/)?.[1],
   })
 
-  const archive = LIST_PATH.test(path)
-
   return (
     <>
       {/* Every interactive control on this site sits above the content: the
@@ -118,9 +115,7 @@ function RootLayout() {
           always there, and the links. On a list page the box searches that
           list as you type; anywhere else Enter takes the search to Rookies.
           (Joe, 12 Dec 2026, layout 4C.) */}
-      {!archive && <Mesh />}
       <header className="topbar">
-        {!archive && <Mesh className="mesh mesh-header" scroll={false} />}
         <div className="topbar-inner">
           <Link to="/" className="topbar-logo" aria-label="Fictional Rookie Cards, home">
             <LogoMark className="topbar-mark" />
@@ -131,7 +126,7 @@ function RootLayout() {
             <Link to="/daily/" className="topbar-link" activeProps={{ 'aria-current': 'page' }}>
               Daily Game
             </Link>
-            {archive && <TopRandom />}
+            <TopRandom />
             {SUBMISSIONS_OPEN && (
               <Link
                 to="/contribute/"
@@ -139,25 +134,22 @@ function RootLayout() {
                 className="topbar-link suggest-change"
                 activeProps={{ 'aria-current': 'page' }}
               >
-                {archive && (
-                  <svg
-                    aria-hidden="true"
-                    width="18"
-                    height="18"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinejoin="round"
-                    strokeLinecap="round"
-                  >
-                    <path d="M14 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9M18 2l4 4-10 10-5 1 1-5z" />
-                  </svg>
-                )}
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinejoin="round"
+                  strokeLinecap="round"
+                >
+                  <path d="M14 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9M18 2l4 4-10 10-5 1 1-5z" />
+                </svg>
                 Suggest Changes
               </Link>
             )}
-            {!archive && <TopRandom />}
           </nav>
           {SUBMISSIONS_OPEN && (
             <Link
