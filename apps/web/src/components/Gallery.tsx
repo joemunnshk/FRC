@@ -429,6 +429,318 @@ const SEARCH_EXAMPLES: Record<Tab, string> = {
 }
 
 
+// Both the gallery and the uncommitted mobile preview count the same cards.
+function useSelection(tab: Tab, params: GallerySearch, search: string) {
+  const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
+  /* Super Mario was folded into Nintendo (13 Dec); old links still land. */
+  const requestedUniverse =
+    typeof params.universe === 'string' ? (params.universe === 'Super Mario' ? 'Nintendo' : params.universe) : 'All'
+  const gen = oneOf(params.gen, GENERATIONS)
+  const region = oneOf(params.region, REGIONS)
+  const dexType = oneOf(params.type, TYPES)
+  const isPokemon = tab === 'pokemon'
+  /* "Pokémon TCG only": game cards only. A Pokémon whose first card was a
+     Bandai Carddass shows its first game card instead (Joe, 6 Dec 2026). */
+  const tcgOnly = isPokemon && params.tcg === true
+  /* "Hide stickers" (Joe, 9 Dec 2026). Pokémon TCG only already has none. */
+  const cardsOnly = params.cards === true
+  /* "Hide menko and phone cards" (Joe, 9 Dec 2026). */
+  const noOddballs = params.odd === true
+  /* "Hide cameos" (Joe, 12 Dec 2026). */
+  const noCameos = params.cameo === true
+  const hide = useMemo(
+    () => ({ stickers: cardsOnly, oddballs: noOddballs, cameos: noCameos }),
+    [cardsOnly, noOddballs, noCameos],
+  )
+  const inTab = useMemo(
+    () => (tcgOnly ? pokemonListTcg : cardsInTab(tab, hide)),
+    [tab, tcgOnly, hide],
+  )
+  /** How many cards sit in each universe, so the dropdown can show its size. */
+  const universes = useMemo(() => {
+    const counts = new Map<string, number>()
+    for (const card of inTab) {
+      const name = getUniverse(card.franchise)
+      counts.set(name, (counts.get(name) ?? 0) + 1)
+    }
+    /* Biggest universes first, so Marvel and DC lead rather than hiding in
+       the A-Z. On Franchise Firsts every franchise has exactly one card, so
+       there the size is how many characters the franchise has on Rookies
+       (Joe, 13 Dec). */
+    const size = (name: string) => (tab === 'universe' ? (ROOKIES_PER_UNIVERSE.get(name) ?? 0) : counts.get(name)!)
+    return [...counts.entries()].sort(
+      ([aName], [bName]) => size(bName) - size(aName) || aName.localeCompare(bName),
+    )
+  }, [inTab, tab])
+
+  /**
+   * A universe that is not on this tab's own list — a stale link, a value
+   * typed by hand, a franchise that only appears under Icons — falls back to
+   * All instead of rendering an empty gallery.
+   */
+  const universe =
+    requestedUniverse !== 'All' && universes.some(([name]) => name === requestedUniverse)
+      ? requestedUniverse
+      : 'All'
+
+  const filterCount = [
+    universe !== 'All', gen, region, dexType, tcgOnly, cardsOnly, noOddballs,
+    noCameos,
+  ].filter(Boolean).length
+
+  const matches = useCallback(
+    (card: Card) => {
+      // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
+      const query = fold(search.trim())
+      const matchesQuery = query === '' || matchesSearch(card, query)
+      /* The Pokémon list is all one universe, so its filters are the
+         Pokédex's own: generation, region and type. A type matches either
+         of a Pokémon's two. */
+      if (isPokemon) {
+        const d = card.dex
+        if (!d) return false
+        return (
+          matchesQuery &&
+          (!gen || d.gen === gen) &&
+          (!region || d.region === region) &&
+          (!dexType || d.types.includes(dexType))
+        )
+      }
+      return matchesQuery && (universe === 'All' || getUniverse(card.franchise) === universe)
+    },
+    [search, universe, isPokemon, gen, region, dexType],
+  )
+
+  /* Outside the Pokédex a search looks in every list, not only the one on screen (Joe, 20 Dec):
+     A franchise or Pokédex filter restricts the search to that selection. */
+  const searching = fold(search.trim()) !== ''
+  const narrowed = isPokemon || universe !== 'All' || !!gen || !!region || !!dexType
+  const findElsewhere = useCallback(
+    (found: Card[]) => {
+      const query = fold(search.trim())
+      if (query === '') return []
+      const ids = new Set(found.map((c) => c.id))
+      const names = new Set(found.map((c) => fold(c.character)))
+      const out: Card[] = []
+      for (const t of ['rookies', 'pokemon', 'tcg'] as const) {
+        if (t === tab) continue
+        const all = cardsInTab(t, hide)
+        for (const c of all) {
+          const name = fold(c.character)
+          if (ids.has(c.id) || names.has(name) || !matchesSearch(c, query)) continue
+          ids.add(c.id)
+          names.add(name)
+          out.push(c)
+        }
+      }
+      return out
+    },
+    [search, tab, hide],
+  )
+
+  const results = useMemo(() => {
+    const here = inTab.filter(matches)
+    return searching && !narrowed ? [...here, ...findElsewhere(here)] : here
+  }, [inTab, matches, searching, narrowed, findElsewhere])
+  return { sort, requestedUniverse, isPokemon, tcgOnly, cardsOnly, noOddballs, noCameos, hide,
+    inTab, universe, filterCount, searching, narrowed, findElsewhere, results, gen, region, dexType, universes }
+}
+
+function FilterSelects({ selection, tab, update }: {
+  selection: ReturnType<typeof useSelection>
+  tab: Tab
+  update: (next: GallerySearch) => void
+}) {
+  const { isPokemon, gen, region, dexType, universes, universe, sort, searching } = selection
+  return (
+    <>
+      {isPokemon ? (
+        /* Three filters in place of Universe: the whole list is one
+           universe, and these are the three ways players actually sort
+           the Pokédex. Each is the width the Universe pill was not, but
+           fixed, so moving between lists moves nothing else. */
+        <>
+          <label className="archive-select w-dex">
+            <span className="pill-label">Gen</span>
+            <select value={gen ?? ''} onChange={(e) => update({ gen: e.target.value || undefined })}>
+              <option value="">All</option>
+              {GENERATIONS.map((g) => (
+                <option key={g} value={g}>
+                  {g}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="archive-select w-dex">
+            <span className="pill-label">Region</span>
+            <select value={region ?? ''} onChange={(e) => update({ region: e.target.value || undefined })}>
+              <option value="">All</option>
+              {REGIONS.map((r) => (
+                <option key={r} value={r}>
+                  {r}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="archive-select w-dex">
+            <span className="pill-label">Type</span>
+            <select value={dexType ?? ''} onChange={(e) => update({ type: e.target.value || undefined })}>
+              <option value="">All</option>
+              {TYPES.map((t) => (
+                <option key={t} value={t}>
+                  {t}
+                </option>
+              ))}
+            </select>
+          </label>
+        </>
+      ) : (
+        <label className="archive-select w-universe">
+          <span className="pill-label">Franchise</span>
+          <select value={universe} onChange={(e) => update({ universe: e.target.value })}>
+            <option value="All">All franchises</option>
+            {universes.map(([name, count]) => (
+              <option key={name} value={name}>
+                {/* Every franchise has one first, so a count there says nothing. */}
+                {franchiseLabel(name)}
+                {tab === 'universe' ? '' : ` (${count})`}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
+
+      <label className="archive-select w-sort">
+        <span className="pill-label">Sort by</span>
+        <select
+          value={shownSort(sort, universe)}
+          onChange={(e) => update({ sort: e.target.value as SortKey })}
+        >
+          {isPokemon && <option value="dex">{searching ? 'Best match' : 'Pokédex order'}</option>}
+          <option value="iconic">{searching && DEFAULT_SORT[tab] === 'iconic' ? 'Best match' : 'Most iconic'}</option>
+          <option value="iconic-low">Least iconic</option>
+          <option value="oldest">{searching && DEFAULT_SORT[tab] === 'oldest' ? 'Best match' : 'Oldest first'}</option>
+          <option value="newest">Newest first</option>
+          <option value="name">Name (A–Z)</option>
+          {/* Short enough to survive a 375px select, which "Price (high
+              to low)" was not, and paired they read unambiguously. */}
+          <option value="price-high">Highest price</option>
+          <option value="price-low">Lowest price</option>
+          <option value="pop-high">Most PSA graded</option>
+          <option value="pop-low">Fewest PSA graded</option>
+        </select>
+      </label>
+    </>
+  )
+}
+
+const filterDefaults = {
+  universe: undefined, gen: undefined, region: undefined, type: undefined,
+  tcg: undefined, cards: undefined, odd: undefined, cameo: undefined, sort: undefined,
+}
+
+function FilterSheet({ tab, params, search, types, close, apply }: {
+  tab: Tab
+  params: GallerySearch
+  search: string
+  types: Record<keyof typeof typeHelp, boolean>
+  close: () => void
+  apply: (changes: GallerySearch) => void
+}) {
+  const [draft, setDraft] = useState<GallerySearch>({})
+  const update = (changes: GallerySearch) => setDraft(prev => ({ ...prev, ...changes }))
+  const pending = { ...params, ...draft }
+  const selection = useSelection(tab, pending, search)
+  const { isPokemon, tcgOnly, results } = selection
+  const count = results.length
+  const sheet = useRef<HTMLDialogElement>(null)
+  const start = useRef(0)
+  const [help, setHelp] = useState(false)
+  const options = [
+    ['stickers', 'cards', 'Stickers'],
+    ['oddballs', 'odd', 'Oddballs'],
+    ['cameos', 'cameo', 'Cameos'],
+  ] as const
+  const available = options.filter(([kind]) => types[kind] && !tcgOnly)
+
+  useLayoutEffect(() => {
+    const node = sheet.current!
+    node.showModal()
+    const mobile = matchMedia('(max-width: 640px)')
+    mobile.addEventListener('change', close)
+    window.addEventListener('popstate', close)
+    return () => {
+      mobile.removeEventListener('change', close)
+      window.removeEventListener('popstate', close)
+      node.close()
+    }
+  }, [close])
+
+  return (
+    <dialog className="filter-sheet" id="phone-filters" ref={sheet} aria-labelledby="filters-title"
+      onCancel={close} onClick={e => { if (e.target === e.currentTarget) close() }}>
+      <div className="sheet-body">
+        <div className="sheet-heading"
+          onPointerDown={e => {
+            if ((e.target as Element).closest('button')) return
+            start.current = e.clientY
+            e.currentTarget.setPointerCapture(e.pointerId)
+          }}
+          onPointerMove={e => {
+            if (e.currentTarget.hasPointerCapture(e.pointerId))
+              sheet.current!.style.translate = `0 ${Math.max(0, e.clientY - start.current)}px`
+          }}
+          onPointerCancel={() => { sheet.current!.style.translate = '' }}
+          onPointerUp={e => {
+            if (!e.currentTarget.hasPointerCapture(e.pointerId)) return
+            sheet.current!.style.translate = ''
+            if (e.clientY - start.current > 50) close()
+          }}>
+          <h2 id="filters-title">Filter &amp; sort</h2>
+          <button type="button" aria-label="Close filters" onClick={close}>×</button>
+        </div>
+        <div className="sheet-fields">
+          <FilterSelects selection={selection} tab={tab} update={update} />
+        </div>
+        {(available.length > 0 || isPokemon) && (
+          <>
+            <div className="sheet-label">Include
+              {available.length > 0 && <button type="button" aria-label="Explain card types"
+                aria-expanded={help} onClick={() => setHelp(!help)}>ⓘ</button>}
+            </div>
+            <div className="sheet-chips">
+              {available.map(([, key, label]) => (
+                <button key={key} type="button" aria-pressed={!pending[key]}
+                  onClick={() => update({ [key]: pending[key] ? undefined : true })}>
+                  {label}
+                </button>
+              ))}
+              {isPokemon && <button type="button" aria-pressed={tcgOnly}
+                onClick={() => update({ tcg: tcgOnly ? undefined : true })}>TCG only</button>}
+            </div>
+            {help && available.map(([kind,, label]) => <p key={kind}><strong>{label}</strong> {typeHelp[kind]}</p>)}
+          </>
+        )}
+        <div className="sheet-actions">
+          <button type="button" onClick={() => setDraft(filterDefaults)}>Reset</button>
+          <button type="button" aria-live="polite" onClick={() => apply(draft)}>
+            Show {count.toLocaleString('en-GB')} {count === 1 ? 'card' : 'cards'}
+          </button>
+        </div>
+      </div>
+    </dialog>
+  )
+}
+
+function scrollToResults() {
+  const grid = document.querySelector<HTMLElement>('.card-grid:not(.is-hidden)') ?? document.querySelector<HTMLElement>('.empty-state')
+  if (!grid) return
+  const pinned = document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 0
+  if (grid.getBoundingClientRect().top < pinned) {
+    window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - pinned - 8 })
+  }
+}
+
 export function HomePage() {
   /* Not Route.useSearch(): this component is the page for four routes now
      (/, /$list, /$list/checklist and the legacy query-string form), and a
@@ -463,28 +775,16 @@ export function HomePage() {
   const tab = fromPath?.tab ?? DEFAULT_TAB
   const view: View = 'gallery'
   usePageTitle(unknownList ? NOT_FOUND_TITLE : listTitle(tab, view))
-  const sort = oneOf(params.sort, SORT_KEYS) ?? DEFAULT_SORT[tab]
   const urlQuery = typeof params.q === 'string' ? params.q.slice(0, 100) : ''
-  /* Super Mario was folded into Nintendo (13 Dec); old links still land. */
-  const requestedUniverse =
-    typeof params.universe === 'string' ? (params.universe === 'Super Mario' ? 'Nintendo' : params.universe) : 'All'
-  const gen = oneOf(params.gen, GENERATIONS)
-  const region = oneOf(params.region, REGIONS)
-  const dexType = oneOf(params.type, TYPES)
-  const isPokemon = tab === 'pokemon'
-  /* "Pokémon TCG only": game cards only. A Pokémon whose first card was a
-     Bandai Carddass shows its first game card instead (Joe, 6 Dec 2026). */
-  const tcgOnly = isPokemon && params.tcg === true
-  /* "Hide stickers" (Joe, 9 Dec 2026). Pokémon TCG only already has none. */
-  const cardsOnly = params.cards === true
-  /* "Hide menko and phone cards" (Joe, 9 Dec 2026). */
-  const noOddballs = params.odd === true
-  /* "Hide cameos" (Joe, 12 Dec 2026). */
-  const noCameos = params.cameo === true
-  const hide = useMemo(
-    () => ({ stickers: cardsOnly, oddballs: noOddballs, cameos: noCameos }),
-    [cardsOnly, noOddballs, noCameos],
-  )
+  /**
+   * The search box types against local state and writes to the URL a beat
+   * later. A controlled input reading straight off the router drops
+   * characters when the typing outruns the navigation.
+   */
+  const [search, setSearch] = useState(urlQuery)
+  const selection = useSelection(tab, params, search)
+  const { sort, requestedUniverse, isPokemon, tcgOnly, cardsOnly, noOddballs, noCameos, hide,
+    inTab, universe, filterCount, searching, narrowed, findElsewhere, results } = selection
   const openCardId = typeof params.card === 'string' ? params.card : undefined
   const firstIds = useMemo(() => franchiseFirstIds(hide), [hide])
 
@@ -549,12 +849,6 @@ export function HomePage() {
     } as unknown as NavArgs)
   }
 
-  /**
-   * The search box types against local state and writes to the URL a beat
-   * later. A controlled input reading straight off the router drops
-   * characters when the typing outruns the navigation.
-   */
-  const [search, setSearch] = useState(urlQuery)
   const searchRef = useRef<HTMLInputElement>(null)
 
 
@@ -584,12 +878,7 @@ export function HomePage() {
   useEffect(() => {
     if (prevQuery.current === urlQuery) return
     prevQuery.current = urlQuery
-    const grid = document.querySelector<HTMLElement>('.card-grid:not(.is-hidden)') ?? document.querySelector<HTMLElement>('.empty-state')
-    if (!grid) return
-    const pinned = document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 0
-    if (grid.getBoundingClientRect().top < pinned) {
-      window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - pinned - 8 })
-    }
+    scrollToResults()
   }, [urlQuery])
 
   // The URL changed from somewhere other than the box itself: back, forward,
@@ -609,6 +898,7 @@ export function HomePage() {
   // "/" focuses the search box in the top bar (routes/__root.tsx).
 
   const [showFilters, setShowFilters] = useState(false)
+  const closeFilters = useCallback(() => setShowFilters(false), [])
   const [bottomSlot, setBottomSlot] = useState<HTMLElement | null>(null)
   useEffect(() => {
     setBottomSlot(document.getElementById('bottombar-slot'))
@@ -847,10 +1137,6 @@ export function HomePage() {
     }
   }, [openCardId, closeCard])
 
-  const inTab = useMemo(
-    () => (tcgOnly ? pokemonListTcg : cardsInTab(tab, hide)),
-    [tab, tcgOnly, hide],
-  )
   /* A list with no stickers in it has no use for the box that hides them. */
   const hasStickers = useMemo(() => cardsInTab(tab).some((c) => c.sticker), [tab])
   const hasOddballs = useMemo(() => cardsInTab(tab).some((c) => c.oddball), [tab])
@@ -874,91 +1160,8 @@ export function HomePage() {
     [hide],
   )
 
-  /** How many cards sit in each universe, so the dropdown can show its size. */
-  const universes = useMemo(() => {
-    const counts = new Map<string, number>()
-    for (const card of inTab) {
-      const name = getUniverse(card.franchise)
-      counts.set(name, (counts.get(name) ?? 0) + 1)
-    }
-    /* Biggest universes first, so Marvel and DC lead rather than hiding in
-       the A-Z. On Franchise Firsts every franchise has exactly one card, so
-       there the size is how many characters the franchise has on Rookies
-       (Joe, 13 Dec). */
-    const size = (name: string) => (tab === 'universe' ? (ROOKIES_PER_UNIVERSE.get(name) ?? 0) : counts.get(name)!)
-    return [...counts.entries()].sort(
-      ([aName], [bName]) => size(bName) - size(aName) || aName.localeCompare(bName),
-    )
-  }, [inTab, tab])
-
-  /**
-   * A universe that is not on this tab's own list — a stale link, a value
-   * typed by hand, a franchise that only appears under Icons — falls back to
-   * All instead of rendering an empty gallery.
-   */
-  const universe =
-    requestedUniverse !== 'All' && universes.some(([name]) => name === requestedUniverse)
-      ? requestedUniverse
-      : 'All'
-
-  const filterCount = [
-    universe !== 'All', gen, region, dexType, tcgOnly, cardsOnly, noOddballs,
-    noCameos,
-  ].filter(Boolean).length
-
-  const matches = useCallback(
-    (card: Card) => {
-      // Folded, so "pokemon" finds Pokémon and "pepe" finds Pepé Le Pew.
-      const query = fold(search.trim())
-      const matchesQuery = query === '' || matchesSearch(card, query)
-      /* The Pokémon list is all one universe, so its filters are the
-         Pokédex's own: generation, region and type. A type matches either
-         of a Pokémon's two. */
-      if (isPokemon) {
-        const d = card.dex
-        if (!d) return false
-        return (
-          matchesQuery &&
-          (!gen || d.gen === gen) &&
-          (!region || d.region === region) &&
-          (!dexType || d.types.includes(dexType))
-        )
-      }
-      return matchesQuery && (universe === 'All' || getUniverse(card.franchise) === universe)
-    },
-    [search, universe, isPokemon, gen, region, dexType],
-  )
-
-  /* Outside the Pokédex a search looks in every list, not only the one on screen (Joe, 20 Dec):
-     A franchise or Pokédex filter restricts the search to that selection. */
-  const searching = fold(search.trim()) !== ''
-  const narrowed = isPokemon || universe !== 'All' || !!gen || !!region || !!dexType
-  const findElsewhere = useCallback(
-    (found: Card[]) => {
-      const query = fold(search.trim())
-      if (query === '') return []
-      const ids = new Set(found.map((c) => c.id))
-      const names = new Set(found.map((c) => fold(c.character)))
-      const out: Card[] = []
-      for (const t of ['rookies', 'pokemon', 'tcg'] as const) {
-        if (t === tab) continue
-        const all = cardsInTab(t, hide)
-        for (const c of all) {
-          const name = fold(c.character)
-          if (ids.has(c.id) || names.has(name) || !matchesSearch(c, query)) continue
-          ids.add(c.id)
-          names.add(name)
-          out.push(c)
-        }
-      }
-      return out
-    },
-    [search, tab, hide],
-  )
-
   const filtered = useMemo(() => {
-    const here = inTab.filter(matches)
-    const result = searching && !narrowed ? [...here, ...findElsewhere(here)] : here
+    const result = results.slice()
 
     /* Best match first, then the most famous, unless a sort was picked. */
     if (searching && sort === DEFAULT_SORT[tab]) {
@@ -1014,7 +1217,7 @@ export function HomePage() {
       if (by === 'oldest') return compareChronologically(a, b)
       return compareChronologically(a, b, sort === 'newest')
     })
-  }, [inTab, matches, sort, universe, tab, searching, narrowed, findElsewhere, search])
+  }, [results, sort, universe, tab, searching, search])
 
   /* The open entry's Previous and Next walk the list on screen (this tab,
      these filters, this order), so the pager count matches the tab count
@@ -1113,18 +1316,7 @@ export function HomePage() {
 
   function resetFilters() {
     setSearch('')
-    update({
-      q: undefined,
-      universe: undefined,
-      gen: undefined,
-      region: undefined,
-      type: undefined,
-      tcg: undefined,
-      cards: undefined,
-      odd: undefined,
-      cameo: undefined,
-      sort: DEFAULT_SORT[tab],
-    })
+    update({ ...filterDefaults, q: undefined })
   }
 
   // The Random box beside the top bar asks the list to roll.
@@ -1241,6 +1433,20 @@ export function HomePage() {
           </p>
         </header>
       )}
+      {showFilters && createPortal(
+        <FilterSheet tab={tab} params={params} search={search} close={closeFilters}
+          types={{ stickers: hasStickers, oddballs: hasOddballs, cameos: hasCameos }}
+          apply={changes => {
+            closeFilters()
+            const current = withoutDefaults(params, tab)
+            const next = withoutDefaults({ ...params, ...changes }, tab)
+            if (JSON.stringify(next) !== JSON.stringify(current)) {
+              update(changes)
+              requestAnimationFrame(scrollToResults)
+            }
+          }} />,
+        document.body,
+      )}
       {bottomSlot &&
         createPortal(
           <>
@@ -1248,20 +1454,10 @@ export function HomePage() {
               type="button"
               className={`bottombar-btn${showFilters ? ' on' : ''}`}
               aria-expanded={showFilters}
-              aria-controls="archive-inclusions archive-fields"
+              aria-haspopup="dialog"
+              aria-controls={showFilters ? 'phone-filters' : undefined}
               aria-label={filterCount ? `Filters (${filterCount} applied)` : 'Filters'}
-              onClick={() => {
-                const open = !showFilters
-                setShowFilters(open)
-                if (open) {
-                  // Measure after the filters expand, allowing for the pinned header.
-                  requestAnimationFrame(() => {
-                    const bar = toolbarRef.current
-                    const header = document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 0
-                    if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - header - 8 })
-                  })
-                }
-              }}
+              onClick={() => setShowFilters(true)}
             >
               <svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
                 <path d="M2 4.5h6M11 4.5h3M2 11.5h2M7 11.5h7" />
@@ -1282,7 +1478,7 @@ export function HomePage() {
 
       {/* Switching lists scrolls back to the collection controls. */}
       <div ref={toolbarAnchor} aria-hidden="true" />
-      <div className={`archive-tools${showFilters ? ' filters-open' : ''}`} ref={toolbarRef}>
+      <div className="archive-tools" ref={toolbarRef}>
         <div className="collections" role="group" aria-label="Collection">
           {listButtons}
         </div>
@@ -1361,82 +1557,7 @@ export function HomePage() {
             </span>
           </label>
 
-          {isPokemon ? (
-            /* Three filters in place of Universe: the whole list is one
-               universe, and these are the three ways players actually sort
-               the Pokédex. Each is the width the Universe pill was not, but
-               fixed, so moving between lists moves nothing else. */
-            <>
-              <label className="archive-select w-dex">
-                <span className="pill-label">Gen</span>
-                <select value={gen ?? ''} onChange={(e) => update({ gen: e.target.value || undefined })}>
-                  <option value="">All</option>
-                  {GENERATIONS.map((g) => (
-                    <option key={g} value={g}>
-                      {g}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label className="archive-select w-dex">
-                <span className="pill-label">Region</span>
-                <select value={region ?? ''} onChange={(e) => update({ region: e.target.value || undefined })}>
-                  <option value="">All</option>
-                  {REGIONS.map((r) => (
-                    <option key={r} value={r}>
-                      {r}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label className="archive-select w-dex">
-                <span className="pill-label">Type</span>
-                <select value={dexType ?? ''} onChange={(e) => update({ type: e.target.value || undefined })}>
-                  <option value="">All</option>
-                  {TYPES.map((t) => (
-                    <option key={t} value={t}>
-                      {t}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            </>
-          ) : (
-            <label className="archive-select w-universe">
-              <span className="pill-label">Franchise</span>
-              <select value={universe} onChange={(e) => update({ universe: e.target.value })}>
-                <option value="All">All franchises</option>
-                {universes.map(([name, count]) => (
-                  <option key={name} value={name}>
-                    {/* Every franchise has one first, so a count there says nothing. */}
-                    {franchiseLabel(name)}
-                    {tab === 'universe' ? '' : ` (${count})`}
-                  </option>
-                ))}
-              </select>
-            </label>
-          )}
-
-          <label className="archive-select w-sort">
-            <span className="pill-label">Sort</span>
-            <select
-              value={shownSort(sort, universe)}
-              onChange={(e) => update({ sort: e.target.value as SortKey })}
-            >
-              {isPokemon && <option value="dex">{searching ? 'Best match' : 'Pokédex order'}</option>}
-              <option value="iconic">{searching && DEFAULT_SORT[tab] === 'iconic' ? 'Best match' : 'Most iconic'}</option>
-              <option value="iconic-low">Least iconic</option>
-              <option value="oldest">{searching && DEFAULT_SORT[tab] === 'oldest' ? 'Best match' : 'Oldest first'}</option>
-              <option value="newest">Newest first</option>
-              <option value="name">Name (A–Z)</option>
-              {/* Short enough to survive a 375px select, which "Price (high
-                  to low)" was not, and paired they read unambiguously. */}
-              <option value="price-high">Highest price</option>
-              <option value="price-low">Lowest price</option>
-              <option value="pop-high">Most PSA graded</option>
-              <option value="pop-low">Fewest PSA graded</option>
-            </select>
-          </label>
+          <FilterSelects selection={selection} tab={tab} update={update} />
           <button type="button" className="archive-random" onClick={openRandom}>
             <span aria-hidden="true" className="random-die">
               {/* Five pips, so it reads as a die at 14px rather than as a
