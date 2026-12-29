@@ -290,7 +290,15 @@
   .archive-select:not(.w-dex) .pill-label { position: absolute; clip-path: inset(50%); }
   .archive-tools .archive-random { display: flex; font-size: 13px; padding: 0 8px; gap: 5px; }
   .archive-count { display: none; }
-  .inclusions { order: 3; font-size: 13px; gap: 0; }
+  .inclusions {
+    order: 3;
+    font-size: 13px;
+    justify-content: flex-start;
+    column-gap: clamp(6px, 20vw - 58px, 24px);
+    row-gap: 0;
+    margin-block: -5px;
+  }
+  .inclusions .extra-options { margin-left: auto; }
   .include-switch { gap: 5px; }
   .include-switch input { width: 26px; }
   .include-switch input:checked { background-position: -4px 0; }
