@@ -1658,24 +1658,7 @@ export function HomePage() {
                   )}
                 </TileMedia>
                 <div className="card-tile-info">
-                  {/* Franchise, year, and the money when that is what we sorted by
-                    — one mono line, the way a listing reads.
-
-                    The open-question flag rides on the end of this line. It
-                    used to be a bordered UNRESOLVED chip under the set, but it
-                    appears on 116 of 289 tiles: at 40% density it read as
-                    texture rather than a flag, and spent the brand accent
-                    across most of the grid. The card's own page still carries
-                    the full note, where there is room to say what is open. */}
-                  {/* Two halves, not one run of text: the name truncates and
-                    the year holds the right edge, so a long franchise can
-                    never push the line onto a second row. */}
                   <div className="franchise">
-                    {/* A dot used to sit here on every tile whose entry had
-                      an open question. That is 155 of 333 tiles, so it marked
-                      nothing: it read as decoration, in the one colour the
-                      page uses for things that matter. The open question is
-                      still on the entry, where it can be read. */}
                     <span className="franchise-name" title={display.badge}>
                       {display.badge}
                     </span>
@@ -1701,7 +1684,7 @@ export function HomePage() {
                       {display.title}
                     </span>
                   </h2>
-                  <div className="tile-set" translate="no">
+                  <div className="tile-set" translate="no" title={card.setInfo}>
                     {card.setInfo}
                   </div>
                   {/* One kind of number in a list. See listPrice: a graded or
@@ -1877,6 +1860,13 @@ function scrollToFooter() {
   if (foot) phoneJump(foot.getBoundingClientRect().top + window.scrollY)
 }
 
+const tagIcons = {
+  first: 'M12 2.5l2.9 6 6.6 1-4.8 4.6 1.2 6.6-5.9-3.1-5.9 3.1 1.2-6.6-4.8-4.6 6.6-1Z',
+  sticker: cardTypeIcons.stickers,
+  oddball: cardTypeIcons.oddballs,
+  cameo: cardTypeIcons.cameos,
+}
+
 /** Franchise revenue was taken out as a sort (Joe, 13 Dec); old links
     that ask for it get oldest first. Most and least iconic work on every
     list, across franchises too (Joe, 13 Dec). */
@@ -1917,18 +1907,19 @@ function TileTags({ card, firstIds }: { card: Card; firstIds: Set<string> }) {
     }
   }, [open])
 
-  const tags: { kind: string; label: string; tip: string; lifts: boolean }[] = []
+  const tags: { kind: keyof typeof tagIcons; label: string; tip: string; lifts: boolean }[] = []
   /* Every franchise first carries its label on every list, and the set follows
      the hide boxes: hiding an oddball first passes the label to the
      franchise's next card (Joe, 13 Dec). `lifts`: the entry has a stand-in of
      the other kind, so hovering the card lifts the matching switch in the
      toolbar a little (Joe, 13 Dec). */
   if (firstIds.has(card.id)) {
-    const name = franchiseLabel(firstsUniverse(card.franchise))
+    const franchise = firstsUniverse(card.franchise)
+    const name = franchiseLabel(franchise)
     const article = /^(The|A) /.test(name)
     tags.push({
       kind: 'first',
-      label: firstLabel(name),
+      label: firstLabel(franchise),
       tip: `The earliest ${article ? `card from ${name}` : `${name} card`} ${isUniverseFirst(card) ? 'found so far.' : 'left with your switches off.'}`,
       lifts: true,
     })
@@ -1956,6 +1947,7 @@ function TileTags({ card, firstIds }: { card: Card; firstIds: Set<string> }) {
           key={t.kind}
           type="button"
           className={`tile-tag tag-${t.kind}${t.lifts ? ' tag-lifts' : ''}`}
+          aria-label={t.label}
           aria-expanded={open === t.kind}
           aria-controls={open === t.kind ? tipId : undefined}
           onPointerEnter={(e) => e.pointerType === 'mouse' && setOpen(t.kind)}
@@ -1965,6 +1957,11 @@ function TileTags({ card, firstIds }: { card: Card; firstIds: Set<string> }) {
             setOpen(!mouse && open === t.kind ? null : t.kind)
           }}
         >
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13"
+            fill={t.kind === 'first' ? 'currentColor' : 'none'} stroke="currentColor"
+            strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+            <path d={tagIcons[t.kind]} />
+          </svg>
           <span>
             {t.label.endsWith(' card') ? (
               <>
