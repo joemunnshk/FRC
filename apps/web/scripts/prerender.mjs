@@ -23,6 +23,8 @@ const here = dirname(fileURLToPath(import.meta.url))
 const root = join(here, '..')
 const dist = join(root, 'dist')
 const SITE = 'https://fictionalrookiecards.com'
+const defaultImage = `${SITE}/og.jpg?v=3`
+const defaultImageAlt = 'PSA-graded Spider-Man (1966), Batman (1966), Luke Skywalker (1977) and Jurassic Park T. rex (1993) cards'
 const hashes = JSON.parse(readFileSync(join(root, 'src/data/bundle-hashes.json'), 'utf8'))
 const imagePaths = JSON.parse(readFileSync(join(root, 'src/data/image-paths.json'), 'utf8'))
 
@@ -228,11 +230,11 @@ function head(c) {
   const share = shareImage(c.id)
   const imgAlt = hasPhoto
     ? `${c.character}'s card: ${setName(c)}, ${c.year}`
-    : 'Fictional Rookie Cards'
+    : defaultImageAlt
   const path = 'cards/' + c.image
   const photo = imagePaths.local[path] ? SITE + '/' + imagePaths.local[path]
     : (imagePaths.origin || SITE) + '/' + (imagePaths.aliases[path] ?? path)
-  const img = share ?? (hasPhoto ? photo : `${SITE}/og.jpg?v=2`)
+  const img = share ?? (hasPhoto ? photo : defaultImage)
   const dims = hasPhoto && !share
     ? [`<meta property="og:image:width" content="800" />`,
        `<meta property="og:image:height" content="1120" />`]
@@ -359,14 +361,15 @@ const homeHead = [
   `<meta property="og:title" content="Fictional Rookie Cards" />`,
   `<meta property="og:description" content="${esc(homeDesc)}" />`,
   `<meta property="og:url" content="${SITE}/" />`,
-  `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+  `<meta property="og:image" content="${defaultImage}" />`,
   `<meta property="og:image:width" content="1200" />`,
   `<meta property="og:image:height" content="630" />`,
-  `<meta property="og:image:alt" content="Fictional Rookie Cards: Mickey Mouse 1931, Superman 1940, Luke Skywalker 1977 and Blue-Eyes White Dragon 1998" />`,
+  `<meta property="og:image:alt" content="${defaultImageAlt}" />`,
   `<meta name="twitter:card" content="summary_large_image" />`,
   `<meta name="twitter:title" content="Fictional Rookie Cards" />`,
   `<meta name="twitter:description" content="${esc(homeDesc)}" />`,
-  `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
+  `<meta name="twitter:image" content="${defaultImage}" />`,
+  `<meta name="twitter:image:alt" content="${defaultImageAlt}" />`,
 ].join('\n    ')
 
 const directoryPaths = directory(dist, SITE, cards, esc)
@@ -426,11 +429,11 @@ for (const list of LISTS) {
       `<meta property="og:title" content="${esc(title)}" />`,
       `<meta property="og:description" content="${esc(desc)}" />`,
       `<meta property="og:url" content="${SITE}${url}/" />`,
-      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta property="og:image" content="${defaultImage}" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
       `<meta name="twitter:title" content="${esc(title)}" />`,
       `<meta name="twitter:description" content="${esc(desc)}" />`,
-      `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta name="twitter:image" content="${defaultImage}" />`,
     ].join('\n    ')
     mkdirSync(join(dist, url.slice(1)), { recursive: true })
     writeFileSync(join(dist, url.slice(1), 'index.html'), await page(url, head))
@@ -451,14 +454,15 @@ const methodHead = [
   `<meta property="og:title" content="Definition of a rookie card" />`,
   `<meta property="og:description" content="${esc(methodDesc)}" />`,
   `<meta property="og:url" content="${SITE}/method/" />`,
-  `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+  `<meta property="og:image" content="${defaultImage}" />`,
   `<meta property="og:image:width" content="1200" />`,
   `<meta property="og:image:height" content="630" />`,
-  `<meta property="og:image:alt" content="Fictional Rookie Cards: Mickey Mouse 1931, Superman 1940, Luke Skywalker 1977 and Blue-Eyes White Dragon 1998" />`,
+  `<meta property="og:image:alt" content="${defaultImageAlt}" />`,
   `<meta name="twitter:card" content="summary_large_image" />`,
   `<meta name="twitter:title" content="Definition of a rookie card" />`,
   `<meta name="twitter:description" content="${esc(methodDesc)}" />`,
-  `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
+  `<meta name="twitter:image" content="${defaultImage}" />`,
+  `<meta name="twitter:image:alt" content="${defaultImageAlt}" />`,
 ].join('\n    ')
 mkdirSync(join(dist, 'method'), { recursive: true })
 /* The method page is the one page that justifies the rest, and until now it
@@ -490,7 +494,7 @@ if (submissionsOpen) {
     '<meta property="og:title" content="Send correction/suggestion | Fictional Rookie Cards" />',
     `<meta property="og:description" content="${esc(contributeDesc)}" />`,
     `<meta property="og:url" content="${SITE}/contribute/" />`,
-    `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+    `<meta property="og:image" content="${defaultImage}" />`,
     '<meta name="twitter:card" content="summary_large_image" />',
     '<meta name="twitter:title" content="Send correction/suggestion | Fictional Rookie Cards" />',
     `<meta name="twitter:description" content="${esc(contributeDesc)}" />`,
@@ -521,7 +525,7 @@ if (legalReady) {
       `<meta property="og:title" content="${title} | Fictional Rookie Cards" />`,
       `<meta property="og:description" content="${esc(desc)}" />`,
       `<meta property="og:url" content="${SITE}/${slug}/" />`,
-      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta property="og:image" content="${defaultImage}" />`,
       '<meta name="twitter:card" content="summary_large_image" />',
     ].join('\n    ')
     mkdirSync(join(dist, slug), { recursive: true })
@@ -547,11 +551,11 @@ writeFileSync(
       `<meta property="og:title" content="What is hidden in here | Fictional Rookie Cards" />`,
       `<meta property="og:description" content="${esc(eggsDesc)}" />`,
       `<meta property="og:url" content="${SITE}/eggs/" />`,
-      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta property="og:image" content="${defaultImage}" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
       `<meta name="twitter:title" content="What is hidden in here | Fictional Rookie Cards" />`,
       `<meta name="twitter:description" content="${esc(eggsDesc)}" />`,
-      `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta name="twitter:image" content="${defaultImage}" />`,
     ].join('\n    '),
   ),
 )
@@ -574,11 +578,11 @@ writeFileSync(
       `<meta property="og:title" content="Which came first?" />`,
       `<meta property="og:description" content="${esc(dailyDesc)}" />`,
       `<meta property="og:url" content="${SITE}/daily/" />`,
-      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta property="og:image" content="${defaultImage}" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
       `<meta name="twitter:title" content="Which came first?" />`,
       `<meta name="twitter:description" content="${esc(dailyDesc)}" />`,
-      `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta name="twitter:image" content="${defaultImage}" />`,
     ].join('\n    '),
   ),
 )
@@ -599,11 +603,11 @@ writeFileSync(
       `<meta property="og:title" content="What’s New | Fictional Rookie Cards" />`,
       `<meta property="og:description" content="${esc(newDesc)}" />`,
       `<meta property="og:url" content="${SITE}/new/" />`,
-      `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta property="og:image" content="${defaultImage}" />`,
       `<meta name="twitter:card" content="summary_large_image" />`,
       `<meta name="twitter:title" content="What’s New | Fictional Rookie Cards" />`,
       `<meta name="twitter:description" content="${esc(newDesc)}" />`,
-      `<meta name="twitter:image" content="${SITE}/og.jpg?v=2" />`,
+      `<meta name="twitter:image" content="${defaultImage}" />`,
     ].join('\n    '),
   ),
 )
@@ -630,7 +634,7 @@ const franchiseHead = (title, desc, url) =>
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(desc)}" />`,
     `<meta property="og:url" content="${SITE}${url}" />`,
-    `<meta property="og:image" content="${SITE}/og.jpg?v=2" />`,
+    `<meta property="og:image" content="${defaultImage}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
   ].join('\n    ')
 const packs = new Map()
