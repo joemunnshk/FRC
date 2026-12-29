@@ -159,6 +159,14 @@ function RootLayout() {
             )}
             {!archive && <TopRandom />}
           </nav>
+          <Link to="/daily/" className="phone-daily" aria-label="Daily Game" title="Daily Game"
+            activeProps={{ 'aria-current': 'page' }}>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="4" />
+              <path d="M7.5 3v4m9-4v4M3 10h18m-12 5.5 2 2 4-4" />
+            </svg>
+          </Link>
           <MastMenu cardId={cardId} />
         </div>
       </header>
