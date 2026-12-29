@@ -7803,8 +7803,8 @@ body {
     position: fixed;
     left: 0;
     right: 0;
-    bottom: var(--bottom-search-gap);
-    padding: 8px 10px 0;
+    bottom: 0;
+    padding: 8px 10px var(--bottom-search-gap);
     pointer-events: none;
     z-index: 35;
   }
@@ -7923,49 +7923,53 @@ body {
   }
 }
 
-/* The controls stay fixed. The glass lives at the end of the document so
-   Safari can paint it behind its floating toolbar, outside the fixed layer. */
+/* Safari clips fixed and sticky layers at the upper edge of its floating
+   toolbar. Keep the entire control row above that edge. Only the extra
+   glass beneath the row belongs to the scrolling document. */
+.phone-glass { display: none; }
+
 @media (max-width: 640px) {
   :root {
     --phone-gap: max(4px, env(safe-area-inset-bottom, 0px));
     --bottom-search-gap: var(--keyboard-inset, var(--phone-gap));
   }
 
-  /* Safari leaves a small lip above the address pill. Installed apps need
-     the normal home-indicator inset instead. */
-  @supports (-webkit-touch-callout: none) {
-    @media (display-mode: browser) {
-      :root { --phone-gap: -6px; }
-    }
-  }
-
   #root {
-    padding-bottom: 0;
-    /* Contain the glass extension without creating a scroll container. */
-    overflow-y: clip;
+    padding-bottom: calc(54px + var(--bottom-search-gap));
   }
 
-  .phone-glass {
-    /* Extend the glass below the floating browser controls. The negative
-       margin reserves just the search row and its gap at the footer. */
-    --extension: 180px;
-    position: sticky;
-    bottom: calc(-1 * var(--extension));
-    margin-bottom: calc(-1 * var(--extension));
-    height: calc(46px + 8px + var(--bottom-search-gap) + var(--extension));
-    z-index: 34;
-    flex: none;
-    pointer-events: none;
-    border-top: 1px solid rgba(255, 255, 255, 0.16);
+  .bottombar, .phone-glass {
     background: rgba(48, 49, 53, 0.64);
     -webkit-backdrop-filter: saturate(1.3) blur(16px);
     backdrop-filter: saturate(1.3) blur(16px);
-    box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.2);
+  }
+
+  .bottombar {
+    box-shadow: inset 0 1px rgba(255, 255, 255, 0.16), 0 -8px 24px rgba(0, 0, 0, 0.2);
+  }
+
+  @supports (-webkit-touch-callout: none) {
+    @media (display-mode: browser) {
+      :root { --phone-gap: 3px; }
+      #root {
+        position: relative;
+        overflow-y: clip;
+      }
+      .phone-glass {
+        display: block;
+        position: absolute;
+        inset: 0 0 auto;
+        height: 180px;
+        transform: translateY(var(--glass-start, 100dvh));
+        z-index: 34;
+        pointer-events: none;
+      }
+    }
   }
 }
 
 @media (max-width: 640px) and (prefers-reduced-transparency: reduce) {
-  .phone-glass {
+  .bottombar, .phone-glass {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
     background: var(--bg-page);
