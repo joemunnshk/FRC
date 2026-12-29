@@ -5,14 +5,14 @@ import './index.css'
 import './archive.css'
 import './eggs.css'
 import { routeTree } from './routeTree.gen'
+import { isInAppBrowser } from './lib/inAppBrowser'
 
-// In-app iPhone browsers such as Telegram can float navigation over the
-// bottom of the web view. Telegram's BrowserWebContent.swift injects its
-// proxy at document start but sends a Safari-style user agent.
-const ua = navigator.userAgent
-const embeddedPhone = /iPhone|iPod/.test(ua) && /AppleWebKit/.test(ua) &&
-  ('TelegramWebviewProxy' in window || !/Safari\//.test(ua) || /Telegram/i.test(ua))
-if (embeddedPhone && window.matchMedia('(display-mode: browser)').matches) {
+// Floating app toolbars can overlap the web view. Keep the system safe
+// area when it is larger, and let the keyboard inset take precedence.
+if (
+  window.matchMedia('(display-mode: browser)').matches &&
+  isInAppBrowser(navigator.userAgent, 'TelegramWebviewProxy' in window)
+) {
   document.documentElement.style.setProperty('--phone-gap', 'max(18px, env(safe-area-inset-bottom, 0px))')
 }
 
