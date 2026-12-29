@@ -2,7 +2,7 @@
 //
 // Run from the repository root with the four graded gallery scans:
 // swiftc -O -o /tmp/ogcard scripts/images/ogcard.swift
-// /tmp/ogcard apps/web/public/og.jpg apps/web/public/cards/{spiderman-1966-donruss-psa,batman-1966-topps-psa,star-wars-1977-topps-psa,tyrannosaurus-rex-1993-topps-jurassic-park-1-psa-165285616}.jpg
+// /tmp/ogcard apps/web/public/og.jpg apps/web/public/cards/{spiderman-1966-donruss-psa,batman-1966-topps-psa,star-wars-1977-topps-psa,james-bond-1965-philadelphia-psa}.jpg
 // Update the version and image description in prerender.mjs when the art changes.
 import Foundation
 import CoreGraphics

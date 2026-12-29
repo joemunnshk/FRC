@@ -24,7 +24,7 @@ const root = join(here, '..')
 const dist = join(root, 'dist')
 const SITE = 'https://fictionalrookiecards.com'
 const defaultImage = `${SITE}/og.jpg?v=3`
-const defaultImageAlt = 'PSA-graded Spider-Man (1966), Batman (1966), Luke Skywalker (1977) and Jurassic Park T. rex (1993) cards'
+const defaultImageAlt = 'PSA-graded Spider-Man (1966), Batman (1966), Luke Skywalker (1977) and James Bond (1964) cards'
 const hashes = JSON.parse(readFileSync(join(root, 'src/data/bundle-hashes.json'), 'utf8'))
 const imagePaths = JSON.parse(readFileSync(join(root, 'src/data/image-paths.json'), 'utf8'))
 
