@@ -159,14 +159,20 @@ function RootLayout() {
             )}
             {!archive && <TopRandom />}
           </nav>
-          <Link to="/daily/" className="phone-daily" aria-label="Daily Game" title="Daily Game"
-            activeProps={{ 'aria-current': 'page' }}>
-            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <rect x="3" y="5" width="18" height="16" rx="4" />
-              <path d="M7.5 3v4m9-4v4M3 10h18m-12 5.5 2 2 4-4" />
-            </svg>
-          </Link>
+          {SUBMISSIONS_OPEN && (
+            <Link
+              to="/contribute/"
+              search={cardId ? { card: cardId, kind: 'correction' } : {}}
+              className="phone-suggest"
+              activeProps={{ 'aria-current': 'page' }}
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M4 20l4.4-1 12-12a2.8 2.8 0 0 0-4-4l-12 12L4 20ZM14 5.5l4 4" />
+              </svg>
+              <span>Suggest changes</span>
+            </Link>
+          )}
           <MastMenu cardId={cardId} />
         </div>
       </header>
