@@ -7955,7 +7955,7 @@ body {
 
   @supports (-webkit-touch-callout: none) {
     @media (display-mode: browser) {
-      :root { --phone-gap: 3px; }
+      :root { --phone-gap: 0px; }
       #root { position: relative; }
       .phone-glass-track {
         display: block;
@@ -7967,7 +7967,13 @@ body {
         pointer-events: none;
       }
       .phone-glass {
-        height: 180px;
+        /* During an upward swipe Safari lifts the fixed row before dvh
+           catches up. Overlap by one control height so the two surfaces
+           still meet throughout that transition, including on first paint. */
+        --glass-overlap: 46px;
+        position: relative;
+        top: calc(-1 * var(--glass-overlap));
+        height: calc(180px + var(--glass-overlap));
         transform: translateY(var(--glass-start, 100dvh));
       }
       /* The track spans the document. Its height minus one viewport is
