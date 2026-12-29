@@ -1,18 +1,9 @@
 // The social preview card, 1200x630.
 //
-// It used to be a card photograph straight out of public/cards — 800x1120,
-// portrait. Every platform crops an og:image to about 1.91:1, so what people
-// actually saw when the site was shared was a horizontal slice through the
-// middle of one card. This draws the real thing at the real proportion: the
-// brand ramp, the wordmark, and a row of the oldest cards in the collection.
-//
-//   swiftc -O -o ogcard ogcard.swift
-//   ./ogcard <out.jpg> <card.jpg...>
-//
-// Since 17 Dec (Joe) the four cards come from the home page highlights:
-// Mickey Mouse, Superman, Luke Skywalker and Blue-Eyes White Dragon, from
-// apps/web/public/cards. When og.jpg changes, bump ?v= on every og.jpg
-// link in apps/web/scripts/prerender.mjs so link previews fetch it again.
+// Run from the repository root with the four graded gallery scans:
+// swiftc -O -o /tmp/ogcard scripts/images/ogcard.swift
+// /tmp/ogcard apps/web/public/og.jpg apps/web/public/cards/{spiderman-1966-donruss-psa,batman-1966-topps-psa,star-wars-1977-topps-psa,james-bond-1965-philadelphia-psa}.jpg
+// Update the version and image description in prerender.mjs when the art changes.
 import Foundation
 import CoreGraphics
 import ImageIO
@@ -37,11 +28,10 @@ guard let cs = CGColorSpace(name: CGColorSpace.sRGB),
 ctx.setFillColor(CGColor(red: 0.063, green: 0.063, blue: 0.063, alpha: 1))
 ctx.fill(CGRect(x: 0, y: 0, width: W, height: H))
 
-// The brand ramp, same stops as --brand-ramp in index.css.
+// The archive header gradient.
 let ramp: [(CGFloat, CGFloat, CGFloat, CGFloat)] = [
-    (0.00, 0.051, 0.341, 0.984), (0.12, 0.043, 0.510, 0.976), (0.24, 0.286, 0.733, 0.957),
-    (0.38, 0.953, 0.961, 0.910), (0.48, 0.992, 0.961, 0.839), (0.62, 0.953, 0.765, 0.035),
-    (0.72, 0.969, 0.718, 0.051), (0.86, 0.925, 0.471, 0.031), (1.00, 0.831, 0.035, 0.043),
+    (0, 0.32, 0.54, 1), (0.32, 0.57, 0.94, 1),
+    (0.67, 0.81, 0.71, 1), (1, 1, 0.59, 0.49),
 ]
 var locs = ramp.map { $0.0 }
 let comps = ramp.flatMap { [$0.1, $0.2, $0.3, CGFloat(1)] }
@@ -52,36 +42,29 @@ if let g = CGGradient(colorSpace: cs, colorComponents: comps, locations: &locs, 
     ctx.restoreGState()
 }
 
-func draw(_ text: String, font: String, size: CGFloat, x: CGFloat, y: CGFloat,
-          r: CGFloat, g: CGFloat, b: CGFloat, tracking: CGFloat = 0) {
-    let f = CTFontCreateWithName(font as CFString, size, nil)
-    // CoreText keys rather than NSAttributedString.Key: this builds against
-    // CoreGraphics and CoreText alone, with no AppKit.
-    let attrs: [CFString: Any] = [
-        kCTFontAttributeName: f,
-        kCTForegroundColorAttributeName: CGColor(red: r, green: g, blue: b, alpha: 1),
-        kCTKernAttributeName: tracking,
-    ]
-    let attributed = CFAttributedStringCreate(nil, text as CFString, attrs as CFDictionary)!
-    let line = CTLineCreateWithAttributedString(attributed)
-    ctx.textPosition = CGPoint(x: x, y: y)
-    CTLineDraw(line, ctx)
-}
-
-draw("Fictional Rookie Cards", font: "Georgia", size: 62, x: 64, y: CGFloat(H) - 110,
-     r: 1, g: 1, b: 1)
-draw("THE FIRST CARD FOR EVERY CHARACTER", font: "Menlo", size: 21,
-     x: 66, y: CGFloat(H) - 152, r: 0.969, g: 0.718, b: 0.051, tracking: 3)
+let title = NSAttributedString(string: "Fictional Rookie Cards", attributes: [
+    NSAttributedString.Key(kCTFontAttributeName as String): CTFontCreateWithName("Georgia" as CFString, 76, nil),
+    NSAttributedString.Key(kCTForegroundColorAttributeName as String): CGColor(gray: 1, alpha: 1),
+])
+let line = CTLineCreateWithAttributedString(title)
+let bounds = CTLineGetImageBounds(line, ctx)
+ctx.textPosition = CGPoint(x: CGFloat(W) / 2 - bounds.midX, y: 550 - bounds.midY)
+CTLineDraw(line, ctx)
+ctx.interpolationQuality = .high
 
 // A row of cards along the bottom, letterboxed into equal cells.
-let cardH: CGFloat = 330, pad: CGFloat = 64, bottom: CGFloat = 40
-let cellW = (CGFloat(W) - pad * 2 - CGFloat(max(inputs.count - 1, 0)) * 18) / CGFloat(inputs.count)
+let cardH: CGFloat = 448, pad: CGFloat = 36, bottom: CGFloat = 34
+let cellW = (CGFloat(W) - pad * 2 - CGFloat(max(inputs.count - 1, 0)) * 8) / CGFloat(inputs.count)
 for (i, p) in inputs.enumerated() {
     guard let src = CGImageSourceCreateWithURL(URL(fileURLWithPath: p) as CFURL, nil),
-          let cg = CGImageSourceCreateImageAtIndex(src, 0, nil) else { continue }
+          let scan = CGImageSourceCreateImageAtIndex(src, 0, nil) else { fatalError("Cannot load card: \(p)") }
+    // The four gallery scans have dark side gutters outside the slabs.
+    let frame = CGRect(x: 0, y: 0, width: scan.width, height: scan.height)
+    guard let cg = scan.cropping(to: frame.insetBy(dx: frame.width * 0.06, dy: 0))
+        else { fatalError("Cannot trim card: \(p)") }
     let scale = min(cellW / CGFloat(cg.width), cardH / CGFloat(cg.height))
     let w = CGFloat(cg.width) * scale, h = CGFloat(cg.height) * scale
-    let x = pad + CGFloat(i) * (cellW + 18) + (cellW - w) / 2
+    let x = pad + CGFloat(i) * (cellW + 8) + (cellW - w) / 2
     ctx.draw(cg, in: CGRect(x: x, y: bottom, width: w, height: h))
 }
 
