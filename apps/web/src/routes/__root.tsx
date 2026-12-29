@@ -242,7 +242,7 @@ function RootLayout() {
             </nav>
             <nav className="foot-col" aria-label="Learn">
               <h2>Learn</h2>
-              <Link to="/method/">Definition of a rookie card</Link>
+              <Link to="/method/">What counts as a rookie card?</Link>
               <Link to="/franchises/">Franchises</Link>
               <Link to="/history/">History of cards</Link>
               {/* The only link to it anywhere. */}
@@ -443,7 +443,7 @@ function MastMenu({ cardId }: { cardId?: string }) {
             </Link>
           )}
           <Link to="/method/" onClick={close}>
-            Definition of a rookie card
+            What counts as a rookie card?
           </Link>
           <Link to="/new/" onClick={close}>
             What’s New <span className="new-count-badge">{SITE_STATS.latestCount}</span>

@@ -9669,19 +9669,11 @@ html, body { overscroll-behavior-y: none; }
   .toolbar .ticks .tick-row:not(:has(input:checked)) .tick-info { color: #6b707a; }
 }
 
-/* On hover, the sticker, oddball and cameo tags of an entry with a stand-in
-   lift a touch with the card, and so does a "no picture" placeholder
-   (Joe, 13 Dec). Less than the card's own 3px. */
-/* Hovering a card that the Stickers, Oddballs, Cameos or No picture switch
-   would swap lifts that switch a little, so the reader sees what it does
-   (Joe, 13 Dec). Only cards with a stand-in count: the switch would change
-   nothing for the others. */
 .toolbar .ticks .tick-row { transition: transform var(--ease); }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   body:has(.tile-cell:hover .tag-sticker.tag-lifts) .toolbar .ticks .tick-row[data-tick='stickers'],
   body:has(.tile-cell:hover .tag-oddball.tag-lifts) .toolbar .ticks .tick-row[data-tick='oddballs'],
-  body:has(.tile-cell:hover .tag-cameo.tag-lifts) .toolbar .ticks .tick-row[data-tick='cameos'],
-  body:has(.card-tile:hover .no-card-art) .toolbar .ticks .tick-row[data-tick='pictures'] {
+  body:has(.tile-cell:hover .tag-cameo.tag-lifts) .toolbar .ticks .tick-row[data-tick='cameos'] {
     transform: translateY(-2px);
   }
 }
@@ -10016,8 +10008,6 @@ html, body { overscroll-behavior-y: none; }
   .toolbar .tabs .tab { column-gap: 0.2rem; }
 }
 
-/* Pokémon on a phone: no Cameos switch, so Pokémon TCG only moves up
-   beside No picture and the four make a 2x2 (Joe, 13 Dec). */
 @media (max-width: 640px) {
   .toolbar .ticks .tick-row-apart { grid-column: auto; }
 }
@@ -10410,89 +10400,6 @@ html, body { overscroll-behavior-y: none; }
   text-decoration-color: color-mix(in srgb, var(--ink) 45%, transparent);
 }
 
-/* ---------------------------------------------------------------------------
-   Hall of Fame (Joe, 15 Dec 2026).
-
-   A filter button in the same row as the switches: same height, same
-   corners, same white ring when it is on. It sits just before those
-   switches, on their side of the divider. On a phone it is the first
-   control in the filter panel, full width, and it hides with the rest
-   of that panel.
-   --------------------------------------------------------------------------- */
-.toolbar .hof-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  flex: none;
-  box-sizing: border-box;
-  height: 30px;
-  margin: 0;
-  padding: 0 0.65rem 0 0.55rem;
-  border: 1px solid #262a31;
-  border-radius: 4px;
-  background: #16191e;
-  color: #e8e9ec;
-  font: 500 0.75rem/1 var(--tb-sans, var(--sans));
-  white-space: nowrap;
-  cursor: pointer;
-}
-
-.toolbar .hof-btn span {
-  color: inherit;
-}
-
-/* The tick's space stays, so turning the filter on does not shove the row. */
-.toolbar .hof-btn::before {
-  content: '';
-  flex: none;
-  width: 9px;
-  height: 5px;
-  margin-top: -3px;
-  border: solid transparent;
-  border-width: 0 0 1.8px 1.8px;
-  transform: rotate(-45deg);
-}
-
-.toolbar .hof-btn:hover {
-  border-color: #3a3f48;
-}
-
-.toolbar .hof-btn:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-
-.toolbar .hof-btn.on {
-  position: relative;
-  border-color: transparent;
-  background: #16191e;
-  color: var(--accent);
-}
-
-.toolbar .hof-btn.on span {
-  color: #e8e9ec;
-}
-
-.toolbar .hof-btn.on::before {
-  border-color: currentColor;
-}
-
-.toolbar .hof-btn.on::after {
-  content: '';
-  position: absolute;
-  inset: -1px;
-  border-radius: inherit;
-  padding: 1px;
-  background: var(--quiet-ring, #fff);
-  pointer-events: none;
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-}
-
-/* The button joins the switch row. The divider moves to the front of
-   that row, so Hall of Fame sits with the switches rather than with
-   Franchise and Sort. */
 @media (min-width: 641px) {
   .toolbar .ticks-wrap {
     display: flex !important;
@@ -10526,26 +10433,6 @@ html, body { overscroll-behavior-y: none; }
   .toolbar .ticks-wrap {
     margin-left: 0.2rem;
     padding-left: 0.45rem;
-  }
-}
-
-@media (max-width: 640px) {
-  .toolbar .hof-btn {
-    display: flex;
-    width: 100%;
-    height: 40px;
-    margin: 0 0 0.5rem;
-    padding: 0 0.7rem;
-    font-size: 0.8125rem;
-  }
-}
-
-/* Hall of Fame takes the spare the (i) marks were using. Below 1090px
-   the row clips if those marks stay, so they drop until there is room
-   again. */
-@media (min-width: 1024px) and (max-width: 1089px) {
-  .toolbar .ticks .tick-row .tick-info {
-    display: none;
   }
 }
 
@@ -10724,7 +10611,6 @@ html, body { overscroll-behavior-y: none; }
     color: var(--ink);
   }
 
-  /* The list group: All, Hall of Fame, Franchise firsts, Pokémon. */
   .toolbar .list-seg {
     flex: none;
     display: inline-flex;
@@ -10755,8 +10641,6 @@ html, body { overscroll-behavior-y: none; }
     color: var(--bg-page);
   }
 
-  /* Hall of Fame and Franchise firsts are in the group now. */
-  .toolbar .hof-btn,
   .toolbar .ticks .tick-row[data-tick='firsts'],
   .toolbar .ticks .tick-row[data-tick='pokemon'] {
     display: none;

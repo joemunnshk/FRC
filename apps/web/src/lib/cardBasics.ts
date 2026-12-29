@@ -634,3 +634,44 @@ export function headlinePrice(card: Card): { figure: string; label: string } | n
     card.priceBasis === 'set' ? 'full set' : card.priceBasis === 'asking' ? 'asking price' : PRICE_BASIS_LABEL[card.priceBasis] || 'ungraded'
   return { figure: fixed ? card.rawPriceUsd : (card.rawMedian ?? card.rawPriceUsd), label }
 }
+
+/**
+ * What the entry knows about whether a card exists.
+ *
+ * Three states, because the collection has three and used to show two:
+ *   'named'        — the entry names a set. Most entries.
+ *   'unidentified' — a card almost certainly exists, and nobody has pinned
+ *                    one down. Totoro: Ghibli licensed telephone cards from
+ *                    1988 and not one survivor can be dated.
+ *   'none'         — no card was ever made. Calvin and Hobbes, where
+ *                    Watterson refused every licence.
+ *
+ * The middle one is why this exists. It used to be folded into 'none', so
+ * the gallery told readers flatly that no card was ever released for a
+ * character whose own entry explains that one probably exists.
+ */
+export type CardStatus = 'named' | 'unidentified' | 'none'
+
+export function cardStatus(card: Pick<Card, 'setInfo'>): CardStatus {
+  if (card.setInfo.startsWith('No trading card release')) return 'none'
+  if (card.setInfo.startsWith('No card identified')) return 'unidentified'
+  return 'named'
+}
+
+/**
+ * Whether a card was ever printed of this character.
+ *
+ * noCardReason carries two different facts, which is why this exists.
+ * Sometimes it means no card was ever made — Calvin and Hobbes, where
+ * Watterson refused every licence. Sometimes it means a card exists and we
+ * simply have no photograph of it yet — Knuckles, whose 1994 Panini sticker
+ * is named in his own setInfo. Only the first kind should ever be described
+ * to a reader as "no card ever released".
+ *
+ * setInfo is the marker, because it is the field that names the card: an
+ * entry with nothing to name says so there, and an entry that names a set
+ * has a card whether or not we have photographed it.
+ */
+export function cardExists(card: Pick<Card, 'setInfo'>): boolean {
+  return cardStatus(card) === 'named'
+}

@@ -6,7 +6,8 @@ import {
   compareChronologically,
   iconicScore,
   pokemonList,
-  withPictures,
+  compareMostIconic,
+  cardExists,
   type Card,
   type DexEntry,
   type Tab,
@@ -40,6 +41,7 @@ export interface CardContext {
   pairs: { label: string; card: { id: string; setInfo: string } }[]
   /** Other characters printed on this very card, as in Mario, Donkey Kong and Pauline. */
   sameCard: CardRef[]
+  sameSet: CardRef[]
   /** A few more first cards from the same franchise. */
   related: CardRef[]
   /** The franchise page those come from, when it has one. */
@@ -60,9 +62,24 @@ export interface ListPlace {
 
 const TABS: Tab[] = ['rookies', 'universe', 'tcg', 'pokemon']
 
-// Each card page uses the same sorted runs. Build each once per collection.
+// Require a named numbered issue. The sort key alone can collapse distinct
+// expansions (for example, Pokémon sets with quoted titles) into one.
+function issueKey(card: Card) {
+  const name = card.setInfo.match(/^(.+?)\s+#(?:[A-Z]+[- ]?)?\d/i)?.[1]
+  if (!name || /\b(?:issue|magazine|comic|volume)$/i.test(name)) return
+  return card.year + ':' + name.trim().toLowerCase()
+}
+
+const byIssue = new Map<string, Card[]>()
 const byPrinting = new Map<string,Card[]>()
 for (const card of cards) {
+  if (!card.categories.includes('rookies') && !card.categories.includes('pokemon')) continue
+  const issue = issueKey(card)
+  if (issue) {
+    const members = byIssue.get(issue) ?? []
+    members.push(card)
+    byIssue.set(issue, members)
+  }
   if (!card.categories.includes('rookies')) continue
   const key = card.year + ':' + card.setInfo
   const group = byPrinting.get(key) ?? []
@@ -85,9 +102,9 @@ function runFor(key: string, build: () => Card[]) {
 function listPlaces(card: Card): Partial<Record<Tab, ListPlace>> {
   const out: Partial<Record<Tab, ListPlace>> = {}
   for (const tab of TABS) {
-    const { list, index } = runFor(`list:${tab}:${!!card.image}`, () => {
-      const all = cardsInTab(tab)
-      const rows = card.image ? withPictures(all) : all
+    const { list, index } = runFor(`list:${tab}`, () => {
+      const rows = cardsInTab(tab)
+      if (tab === 'rookies') return rows.toSorted((a, b) => compareMostIconic(a, b, tab))
       return tab === 'pokemon' ? rows : [...rows].sort((a, b) => compareChronologically(a, b))
     })
     const i = index.get(card.id)
@@ -125,14 +142,22 @@ export function cardContext(card: Card): CardContext {
       c.character !== card.character,
   )
 
-  // More first cards from the franchise: the ones with a photograph, most
-  // iconic first (Joe, 20 Dec). A card with no photograph is the last resort.
+  // Keep each suggestion in one row. Prefer the exact franchise within its universe.
   const universe = getUniverse(card.franchise)
   const skip = new Set([card.id, ...paired, ...sameCard.map((c) => c.id)])
+  const issue = issueKey(card)
+  const sameSet = (issue ? byIssue.get(issue) ?? [] : [])
+    .filter(c => !skip.has(c.id) && c.character !== card.character)
+    .sort(compareChronologically)
+    .slice(0, RELATED)
+  for (const member of sameSet) skip.add(member.id)
+
   const related = runFor('related:' + universe, () => cards
-    .filter((c) => c.categories.includes('rookies') && getUniverse(c.franchise) === universe)
+    .filter(c => c.categories.includes('rookies') && cardExists(c) && getUniverse(c.franchise) === universe)
     .sort((a, b) => Number(!a.image) - Number(!b.image) || iconicScore(b) - iconicScore(a) || compareChronologically(a, b))
-  ).list.filter(c => !skip.has(c.id)).slice(0, RELATED)
+  ).list.filter(c => !skip.has(c.id) && c.character !== card.character)
+    .sort((a, b) => Number(b.franchise === card.franchise) - Number(a.franchise === card.franchise))
+    .slice(0, RELATED)
 
   const page = franchisePages.find((f) => f.name === universe)
   const dex = card.image ? undefined : pokemonList.find((p) => p.id === card.id && p.dex)?.dex
@@ -144,6 +169,7 @@ export function cardContext(card: Card): CardContext {
     total: run.length,
     pairs,
     sameCard: sameCard.map(ref),
+    sameSet: sameSet.map(ref),
     related: related.map(ref),
     franchise: page ? { name: page.name, slug: franchiseSlug(page.name), count: page.cards.length } : undefined,
     dex,

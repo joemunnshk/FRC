@@ -7,7 +7,7 @@ import { createSearch } from './search'
 import { UNIVERSE_LEAD, firstsUniverse, getUniverse } from './universes'
 export * from './cardBasics'
 import type { Card, Category, DexEntry, Tab, View } from './cardBasics'
-import { TAB_IDS, compareChronologically, getSetKey } from './cardBasics'
+import { TAB_IDS, cardExists, compareChronologically, getSetKey } from './cardBasics'
 import { dexArt, setFranchiseFirstIds } from './cardBasics'
 
 export const cards = raw as Card[]
@@ -108,47 +108,6 @@ function printedNumber(setInfo: string): number | null {
  * #44 of it. Characters with no card ever released are not eligible: a
  * universe is represented by a card or not at all.
  */
-/**
- * What the entry knows about whether a card exists.
- *
- * Three states, because the collection has three and used to show two:
- *   'named'        — the entry names a set. Most entries.
- *   'unidentified' — a card almost certainly exists, and nobody has pinned
- *                    one down. Totoro: Ghibli licensed telephone cards from
- *                    1988 and not one survivor can be dated.
- *   'none'         — no card was ever made. Calvin and Hobbes, where
- *                    Watterson refused every licence.
- *
- * The middle one is why this exists. It used to be folded into 'none', so
- * the gallery told readers flatly that no card was ever released for a
- * character whose own entry explains that one probably exists.
- */
-export type CardStatus = 'named' | 'unidentified' | 'none'
-
-export function cardStatus(card: Pick<Card, 'setInfo'>): CardStatus {
-  if (card.setInfo.startsWith('No trading card release')) return 'none'
-  if (card.setInfo.startsWith('No card identified')) return 'unidentified'
-  return 'named'
-}
-
-/**
- * Whether a card was ever printed of this character.
- *
- * noCardReason carries two different facts, which is why this exists.
- * Sometimes it means no card was ever made — Calvin and Hobbes, where
- * Watterson refused every licence. Sometimes it means a card exists and we
- * simply have no photograph of it yet — Knuckles, whose 1994 Panini sticker
- * is named in his own setInfo. Only the first kind should ever be described
- * to a reader as "no card ever released".
- *
- * setInfo is the marker, because it is the field that names the card: an
- * entry with nothing to name says so there, and an entry that names a set
- * has a card whether or not we have photographed it.
- */
-export function cardExists(card: Pick<Card, 'setInfo'>): boolean {
-  return cardStatus(card) === 'named'
-}
-
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
   'September', 'October', 'November', 'December']
 const MONTH_IN_SET = new RegExp(`\\b(${MONTHS.join('|')})\\b,?\\s+(\\d{4})\\b`)
@@ -317,46 +276,6 @@ function swapHidden(list: Card[], hide: Hidden): Card[] {
 /** Whether a list has a photograph to show for this entry. */
 export const hasPicture = (card: Card): boolean => !card.virtual && !!card.image
 
-/**
- * Whether a stand-in takes the place of an entry that would itself be shown
- * with "No picture" off. If neither has a photograph, the character is out
- * of the list either way, so ticking a hide box never adds a card: Jibanyan
- * appeared only with "Hide oddballs" ticked, 753 against 754 (Joe, 13 Dec).
- */
-function standsInForPictured(c: Card, depth = 0): boolean {
-  if (depth > 4) return false
-  return cards.some(
-    (o) =>
-      (o.cardInstead === c.id || o.ordinaryInstead === c.id || o.starringInstead === c.id) &&
-      (hasPicture(o) || standsInForPictured(o, depth + 1)),
-  )
-}
-
-/**
- * "Hide cards without pictures": a sticker or oddball with no photograph gives
- * way to the same character's next card of the other kind if that one has
- * been photographed,
- * so the character stays in the list. A card swapped in by one of the other
- * boxes stays too, photographed or not, for the same reason.
- */
-export function withPictures(list: Card[], hide: Hidden = {}): Card[] {
-  return list.flatMap((c) => {
-    if (hasPicture(c) || (isStandIn(c) && !c.dex && standsInForPictured(c))) return [c]
-    /* An oddball with no photograph gives way the same way a sticker does.
-       It used to just drop out, so Dorothy (1925 arcade card, no photo yet)
-       was in the list only with "Hide oddballs" ticked (Joe, 12 Dec 2026). */
-    const next = c.sticker ? c.cardInstead : c.oddball ? c.ordinaryInstead : c.cameo ? c.starringInstead : undefined
-    const instead = next ? cardsById.get(next) : undefined
-    if (instead && isHidden(instead, hide)) {
-      const replacement = standInFor(instead, hide) ?? instead
-      return [c.dex ? { ...replacement, dex: c.dex } : replacement]
-    }
-    return instead && hasPicture(instead) && !list.includes(instead)
-      ? [c.dex ? { ...instead, dex: c.dex } : instead]
-      : []
-  })
-}
-
 /** Whether this card is the first of its universe, for the card's own page. */
 export function isUniverseFirst(card: Card): boolean {
   return UNIVERSE_FIRST_IDS.has(card.id)
@@ -414,8 +333,6 @@ export function universeFame(universe: string): number {
  *
  * Franchise Firsts ranks the franchise, Trading Card Games ranks the game,
  * and the other lists rank the character. A tie goes to the earlier card.
- * The Hall of Fame is the first 100 cards in this order, so the two cannot
- * drift apart.
  */
 export function compareMostIconic(a: Card, b: Card, tab: Tab): number {
   return (

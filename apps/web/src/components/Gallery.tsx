@@ -17,7 +17,6 @@ import {
   cards,
   cardsInTab,
   franchiseFirstIds,
-  withPictures,
   pokemonListTcg,
   cardStatus,
   TAB_LABELS,
@@ -46,7 +45,6 @@ import {
   type CardStatus,
 } from '../lib/cards'
 import { useEasterEggs, type Egg } from '../lib/eggs'
-import { hallOfFameCards } from '../lib/hallOfFame'
 import { cardContext, ref as cardRef } from '../lib/cardContext'
 import {
   DEFAULT_SORT,
@@ -84,7 +82,7 @@ const SHOWN_KEY = 'frc-shown'
 let shownByList: Record<string, number> = {}
 
 const NO_CARD_LABEL: Record<CardStatus, string> = {
-  named: 'Photograph still to come',
+  named: 'Image wanted',
   unidentified: 'No card identified yet',
   none: 'No card ever released',
 }
@@ -435,15 +433,10 @@ export function HomePage() {
   const noOddballs = params.odd === true
   /* "Hide cameos" (Joe, 12 Dec 2026). */
   const noCameos = params.cameo === true
-  /* Hall of Fame: this list's first 100 cards in Most iconic order. */
-  const hallOn = params.hall === true
   const hide = useMemo(
     () => ({ stickers: cardsOnly, oddballs: noOddballs, cameos: noCameos }),
     [cardsOnly, noOddballs, noCameos],
   )
-  /* Entries with no photograph are hidden until a reader asks for them
-     (Joe, 9 Dec 2026). Their pages and search-engine listings are unchanged. */
-  const picturesOnly = params.nopics !== true
   const openCardId = typeof params.card === 'string' ? params.card : undefined
   const firstIds = useMemo(() => franchiseFirstIds(hide), [hide])
 
@@ -645,8 +638,7 @@ export function HomePage() {
 
   const openRandom = useCallback(() => {
     const wide = window.matchMedia('(min-width: 1024px)').matches
-    const all = cardsInTab(tab, hide)
-    const list = picturesOnly ? withPictures(all, hide) : all
+    const list = tcgOnly ? pokemonListTcg : cardsInTab(tab, hide)
     /* Pokémon are left out unless the reader is looking at them: with a
        thousand of them, a roll would land on one most of the time (Joe,
        13 Dec). */
@@ -665,7 +657,7 @@ export function HomePage() {
       return
     }
     showCard(card.id)
-  }, [openCardId, navigate, tab, requestedUniverse, hide, picturesOnly, showCard])
+  }, [openCardId, navigate, tab, requestedUniverse, hide, tcgOnly, showCard])
 
   /* The overlay: a whole card entry, over the grid, without leaving it.
 
@@ -744,29 +736,8 @@ export function HomePage() {
         /* Older browsers: the focus above is the fallback. */
       }
     }
-    const extra = bar.querySelector<HTMLDetailsElement>('.extra-options')
-    const dismiss = (event: Event) => {
-      // WebKit can focus the main container while pressing a switch inside the menu.
-      // Outside pointer presses still dismiss it, including presses on main itself.
-      if (event.type === 'focusin' && event.target === document.getElementById('main')) return
-      if (extra?.open && !extra.contains(event.target as Node)) extra.open = false
-    }
-    const escape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape' && extra?.open) {
-        extra.open = false
-        extra.querySelector('summary')?.focus()
-      }
-    }
     bar.addEventListener('click', onClick)
-    document.addEventListener('pointerdown', dismiss)
-    document.addEventListener('focusin', dismiss)
-    document.addEventListener('keydown', escape)
-    return () => {
-      bar.removeEventListener('click', onClick)
-      document.removeEventListener('pointerdown', dismiss)
-      document.removeEventListener('focusin', dismiss)
-      document.removeEventListener('keydown', escape)
-    }
+    return () => bar.removeEventListener('click', onClick)
   }, [])
 
   /* Keyboard focus belongs to the open entry: Tab must not walk the grid
@@ -828,17 +799,10 @@ export function HomePage() {
     }
   }, [openCardId, closeCard])
 
-  const everyInTab = useMemo(
+  const inTab = useMemo(
     () => (tcgOnly ? pokemonListTcg : cardsInTab(tab, hide)),
     [tab, tcgOnly, hide],
   )
-  const inTab = useMemo(
-    () => (picturesOnly ? withPictures(everyInTab, hide) : everyInTab),
-    [everyInTab, hide, picturesOnly],
-  )
-  /* Before hide switches and before cards without pictures are dropped,
-     so a card in the hundred is not swapped out or left out of it. */
-  const hallCards = useMemo(() => hallOfFameCards(tab), [tab])
   /* A list with no stickers in it has no use for the box that hides them. */
   const hasStickers = useMemo(() => cardsInTab(tab).some((c) => c.sticker), [tab])
   const hasOddballs = useMemo(() => cardsInTab(tab).some((c) => c.oddball), [tab])
@@ -856,10 +820,10 @@ export function HomePage() {
       Object.fromEntries(
         TABS.map((t) => {
           const list = cardsInTab(t, hide)
-          return [t, (picturesOnly ? withPictures(list, hide) : list).length]
+          return [t, list.length]
         }),
       ) as Record<Tab, number>,
-    [hide, picturesOnly],
+    [hide],
   )
 
   /** How many cards sit in each universe, so the dropdown can show its size. */
@@ -891,7 +855,7 @@ export function HomePage() {
 
   const filterCount = [
     universe !== 'All', gen, region, dexType, tcgOnly, cardsOnly, noOddballs,
-    noCameos, !picturesOnly, sort !== DEFAULT_SORT[tab], hallOn,
+    noCameos,
   ].filter(Boolean).length
 
   const matches = useCallback(
@@ -917,31 +881,12 @@ export function HomePage() {
     [search, universe, isPokemon, gen, region, dexType],
   )
 
-  /* Search and the franchise or Pokédex dropdowns can still narrow the
-     Hall of Fame. Hide switches and the picture filter cannot: the hundred
-     was taken before either of them runs. */
-  const matchesHall = useCallback(
-    (card: Card) => {
-      const query = fold(search.trim())
-      if (query !== '' && !matchesSearch(card, query)) return false
-      if (isPokemon && (gen || region || dexType)) {
-        const d = card.dex
-        if (!d) return false
-        return (!gen || d.gen === gen) && (!region || d.region === region) && (!dexType || d.types.includes(dexType))
-      }
-      if (!isPokemon && universe !== 'All' && getUniverse(card.franchise) !== universe) return false
-      return true
-    },
-    [search, isPokemon, gen, region, dexType, universe],
-  )
-
   /* Outside the Pokédex a search looks in every list, not only the one on screen (Joe, 20 Dec):
-     Pikachu typed on Rookies is on Pokémon. A franchise, Pokédex or Hall of
-     Fame filter is a choice to look in one place, so it stays in charge. */
+     A franchise or Pokédex filter restricts the search to that selection. */
   const searching = fold(search.trim()) !== ''
-  const narrowed = isPokemon || hallOn || universe !== 'All' || !!gen || !!region || !!dexType
+  const narrowed = isPokemon || universe !== 'All' || !!gen || !!region || !!dexType
   const findElsewhere = useCallback(
-    (found: Card[], pictured: boolean) => {
+    (found: Card[]) => {
       const query = fold(search.trim())
       if (query === '') return []
       const ids = new Set(found.map((c) => c.id))
@@ -950,7 +895,7 @@ export function HomePage() {
       for (const t of ['rookies', 'pokemon', 'tcg'] as const) {
         if (t === tab) continue
         const all = cardsInTab(t, hide)
-        for (const c of pictured ? withPictures(all, hide) : all) {
+        for (const c of all) {
           const name = fold(c.character)
           if (ids.has(c.id) || names.has(name) || !matchesSearch(c, query)) continue
           ids.add(c.id)
@@ -964,11 +909,8 @@ export function HomePage() {
   )
 
   const filtered = useMemo(() => {
-    /* Most iconic order, the same comparison as that sort. Not reshuffled. */
-    if (hallOn) return hallCards.filter(matchesHall)
-
     const here = inTab.filter(matches)
-    const result = searching && !narrowed ? [...here, ...findElsewhere(here, picturesOnly)] : here
+    const result = searching && !narrowed ? [...here, ...findElsewhere(here)] : here
 
     /* Best match first, then the most famous, unless a sort was picked. */
     if (searching && sort === DEFAULT_SORT[tab]) {
@@ -1024,7 +966,7 @@ export function HomePage() {
       if (by === 'oldest') return compareChronologically(a, b)
       return compareChronologically(a, b, sort === 'newest')
     })
-  }, [hallOn, hallCards, matchesHall, inTab, matches, sort, universe, tab, searching, narrowed, findElsewhere, picturesOnly, search])
+  }, [inTab, matches, sort, universe, tab, searching, narrowed, findElsewhere, search])
 
   /* The open entry's Previous and Next walk the list on screen (this tab,
      these filters, this order), so the pager count matches the tab count
@@ -1054,24 +996,17 @@ export function HomePage() {
     }
   }, [overlayCard, filtered])
 
-  /* A search that only finds entries with no photograph says so, rather than
-     claiming the character is not here. */
-  const hiddenMatches = useMemo(() => {
-    if (hallOn || filtered.length > 0 || !picturesOnly) return 0
-    const here = everyInTab.filter(matches)
-    return here.length + (narrowed ? 0 : findElsewhere(here, false).length)
-  }, [hallOn, filtered.length, picturesOnly, everyInTab, matches, narrowed, findElsewhere])
   /* Nothing under the current filter, but the search finds something without
      it: offer that rather than a dead end. */
   const unfilteredMatches = useMemo(() => {
     if (!searching || !narrowed || filtered.length > 0) return 0
     const here = inTab.filter((c) => matchesSearch(c, fold(search.trim())))
-    return here.length + findElsewhere(here, picturesOnly).length
-  }, [searching, narrowed, filtered.length, inTab, search, findElsewhere, picturesOnly])
+    return here.length + findElsewhere(here).length
+  }, [searching, narrowed, filtered.length, inTab, search, findElsewhere])
 
   /* Said only when a filter has actually narrowed the list; the tab pill
      already gives the full count. Empty otherwise, in a slot that stays. */
-  const countBase = hallOn ? hallCards.length : inTab.length
+  const countBase = inTab.length
   const countText =
     searching && !narrowed ? (
       `${filtered.length} ${filtered.length === 1 ? 'match' : 'matches'}`
@@ -1095,14 +1030,15 @@ export function HomePage() {
   function goTo(nextTab: Tab, nextView: View, keep?: GallerySearch) {
     navigate({
       to: listPath(nextTab, nextView),
-      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, odd: params.odd, cameo: params.cameo, nopics: params.nopics, hall: params.hall, ...keep }, nextTab),
+      search: () => withoutDefaults({ q: params.q, card: params.card, cards: params.cards, odd: params.odd, cameo: params.cameo, ...keep }, nextTab),
       resetScroll: false,
     } as unknown as NavArgs)
   }
 
   function switchTab(next: Tab) {
+    if (tab === next) return
     // A deliberate press, so it goes on the history stack and back undoes it.
-    // The Pokédex opens in full, even from a search or Hall of Fame.
+    // The Pokédex opens in full, even from a search.
     if (next === 'pokemon' || isPokemon) {
       setSearch('')
       navigate({ to: listPath(next, view), search: {}, resetScroll: false } as unknown as NavArgs)
@@ -1139,8 +1075,6 @@ export function HomePage() {
       cards: undefined,
       odd: undefined,
       cameo: undefined,
-      nopics: undefined,
-      hall: undefined,
       sort: DEFAULT_SORT[tab],
     })
   }
@@ -1159,17 +1093,11 @@ export function HomePage() {
      moving between lists changes only the list. */
   const showHero = view === 'gallery'
 
-  /* The list group: All returns to Rookies. Hall of Fame narrows the current list. */
   const hasFirsts = tab === 'rookies' || tab === 'universe' || isPokemon
-  const allOn = !isPokemon && !hallOn && tab !== 'universe'
-  const showAll = () => {
-    if (isPokemon) switchTab('rookies')
-    else if (tab === 'universe') goTo('rookies', view, { sort: DEFAULT_SORT.rookies, hall: undefined })
-    else update({ hall: undefined })
-  }
+  const allOn = tab === 'rookies'
   const listButtons = (
     <>
-      <button type="button" className={allOn ? 'on' : undefined} aria-pressed={allOn} onClick={showAll}>
+      <button type="button" className={allOn ? 'on' : undefined} aria-pressed={allOn} onClick={() => switchTab('rookies')}>
         <svg
           aria-hidden="true"
           width="18"
@@ -1185,33 +1113,12 @@ export function HomePage() {
         </svg>
         All cards
       </button>
-      <button
-        type="button"
-        className={hallOn ? 'on' : undefined}
-        aria-pressed={hallOn}
-        onClick={() => update({ hall: hallOn ? undefined : true })}
-      >
-        <svg
-          aria-hidden="true"
-          width="18"
-          height="18"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          strokeLinejoin="round"
-          strokeLinecap="round"
-        >
-          <path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 7 5 7M18 5h4q0 7-5 7M12 15v5m-5 1h10" />
-        </svg>
-        Hall of Fame
-      </button>
       {hasFirsts && (
         <button
           type="button"
           className={tab === 'universe' ? 'on' : undefined}
           aria-pressed={tab === 'universe'}
-          onClick={() => switchTab(tab === 'universe' ? 'rookies' : 'universe')}
+          onClick={() => switchTab('universe')}
         >
           <svg
             aria-hidden="true"
@@ -1332,8 +1239,8 @@ export function HomePage() {
           {listButtons}
         </div>
         <div id="archive-inclusions" className="inclusions" role="group" aria-label="Include card types">
-          <span>Include</span>
-          {hasStickers && (
+          {!tcgOnly && (hasStickers || hasOddballs || hasCameos) && <span>Include</span>}
+          {!tcgOnly && hasStickers && (
             <TickRow id="stickers" label="Stickers" open={tickTip === 'stickers'} onToggle={setTickTip}>
               <label className="include-switch">
                 <input
@@ -1346,7 +1253,7 @@ export function HomePage() {
               </label>
             </TickRow>
           )}
-          {hasOddballs && (
+          {!tcgOnly && hasOddballs && (
             <TickRow id="oddballs" label="Oddballs" open={tickTip === 'oddballs'} onToggle={setTickTip}>
               <label className="include-switch">
                 <input
@@ -1359,7 +1266,7 @@ export function HomePage() {
               </label>
             </TickRow>
           )}
-          {hasCameos && (
+          {!tcgOnly && hasCameos && (
             <TickRow id="cameos" label="Cameos" open={tickTip === 'cameos'} onToggle={setTickTip}>
               <label className="include-switch">
                 <input
@@ -1372,61 +1279,23 @@ export function HomePage() {
               </label>
             </TickRow>
           )}
-          <details className="extra-options">
-            <summary aria-label="More filters" title="More filters">
-              <svg className="more-dots" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                <circle cx="4" cy="10" r="1.6" />
-                <circle cx="10" cy="10" r="1.6" />
-                <circle cx="16" cy="10" r="1.6" />
-              </svg>
-              <svg
-                width="20"
-                height="20"
-                viewBox="0 0 20 20"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                aria-hidden="true"
-              >
-                <path d="M2 6h8m4 0h4M2 14h4m4 0h8" />
-                <circle cx="12" cy="6" r="2" />
-                <circle cx="8" cy="14" r="2" />
-              </svg>
-            </summary>
-            <div>
-              <TickRow id="pictures" label="No picture" open={tickTip === 'pictures'} onToggle={setTickTip}>
-                <label className="include-switch">
-                  <input
-                    type="checkbox"
-                    role="switch"
-                    checked={!picturesOnly}
-                    onChange={(e) => update({ nopics: e.target.checked ? true : undefined })}
-                  />
-                  <span>No picture</span>
-                </label>
-              </TickRow>
-              {/* Not an include: it swaps each Pokémon's card for its first
-                game card, so it sits apart at the end of the row. */}
-              {isPokemon && (
-                <TickRow id="tcg" label="Pokémon TCG only" open={tickTip === 'tcg'} onToggle={setTickTip}>
-                  <label className="include-switch tick-apart">
-                    <input
-                      type="checkbox"
-                      role="switch"
-                      checked={tcgOnly}
-                      onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
-                    />
-                    {/* "Pokémon" drops on narrower screens, so the Pokémon
-                      list's filters keep to one line (Joe, 13 Dec). */}
-                    <span>
-                      <span className="tcg-full">Pokémon </span>TCG only
-                    </span>
-                  </label>
-                </TickRow>
-              )}
-              <Link to="/method/">What counts? ↗</Link>
-            </div>
-          </details>
+          {isPokemon && (
+            <TickRow id="tcg" label="Pokémon TCG only" open={tickTip === 'tcg'} onToggle={setTickTip}>
+              <label className="include-switch tick-apart">
+                <input
+                  type="checkbox"
+                  role="switch"
+                  checked={tcgOnly}
+                  onChange={(e) => update({ tcg: e.target.checked ? true : undefined })}
+                />
+                {/* "Pokémon" drops on narrower screens, so the Pokémon
+                  list's filters keep to one line (Joe, 13 Dec). */}
+                <span>
+                  <span className="tcg-full">Pokémon </span>TCG only
+                </span>
+              </label>
+            </TickRow>
+          )}
         </div>
         <div id="archive-fields" className="archive-fields">
           <label className="archive-query">
@@ -1536,10 +1405,10 @@ export function HomePage() {
               value={shownSort(sort, universe)}
               onChange={(e) => update({ sort: e.target.value as SortKey })}
             >
-              {isPokemon && <option value="dex">Pokédex order</option>}
-              <option value="iconic">Most iconic</option>
+              {isPokemon && <option value="dex">{searching ? 'Best match' : 'Pokédex order'}</option>}
+              <option value="iconic">{searching && DEFAULT_SORT[tab] === 'iconic' ? 'Best match' : 'Most iconic'}</option>
               <option value="iconic-low">Least iconic</option>
-              <option value="oldest">Oldest first</option>
+              <option value="oldest">{searching && DEFAULT_SORT[tab] === 'oldest' ? 'Best match' : 'Oldest first'}</option>
               <option value="newest">Newest first</option>
               <option value="name">Name (A–Z)</option>
               {/* Short enough to survive a 375px select, which "Price (high
@@ -1598,11 +1467,7 @@ export function HomePage() {
           the moment it was needed. It sits outside both views now. */}
       {filtered.length === 0 && (
         <div className="empty-state">
-          <p>
-            {hiddenMatches > 0
-              ? `${hiddenMatches === 1 ? '1 match has' : `${hiddenMatches} matches have`} no picture yet.`
-              : 'No cards match your search.'}
-          </p>
+          <p>No cards match your search.</p>
           {unfilteredMatches > 0 && (
             <button
               className="reset-filters"
@@ -1612,16 +1477,10 @@ export function HomePage() {
                   gen: undefined,
                   region: undefined,
                   type: undefined,
-                  hall: undefined,
                 })
               }
             >
               {unfilteredMatches === 1 ? '1 match' : `${unfilteredMatches} matches`} in the whole collection →
-            </button>
-          )}
-          {hiddenMatches > 0 && (
-            <button className="reset-filters" onClick={() => update({ nopics: true })}>
-              Show cards without pictures
             </button>
           )}
           <button className="reset-filters" onClick={resetFilters}>
@@ -1789,11 +1648,12 @@ export function HomePage() {
                         loading="lazy"
                         decoding="async"
                       />
-                      <span className="dex-uncarded">Photograph still to come</span>
+                      <span className="dex-uncarded">Image wanted</span>
                     </>
                   ) : (
                     <div className="no-card-art">
-                      <span className="no-card-mark">?</span>
+                      <strong>{card.character}</strong>
+                      {cardStatus(card) === 'named' && <span className="missing-set">{card.year} · {card.setInfo}</span>}
                       <span className="no-card-label">{NO_CARD_LABEL[cardStatus(card)]}</span>
                     </div>
                   )}

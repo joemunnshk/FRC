@@ -68,9 +68,9 @@ function MethodPage() {
 
       <h2 id="filters">What the filters do</h2>
       <p>
-        The tickboxes are above each list. On a phone, tap Filters, then Options. A list only shows
-        the ones it needs. Tap the (i) beside a box for the same explanation. The sticker, oddball and cameo boxes swap a card, they do not remove the character. If no
-        replacement has been found, the original card stays.
+        On a phone, tap the filter icon beside search. Each list shows the options that apply to it.
+        Turning off stickers, oddballs or cameos shows the next qualifying card for each character.
+        If we haven’t found a replacement, the original stays.
       </p>
       <Definitions items={RULES.filters} />
 
@@ -112,6 +112,10 @@ function MethodPage() {
       </p>
 
       <h2>The photographs</h2>
+      <p>
+        A missing photograph doesn’t change which card comes first. If you own a card marked
+        “Image wanted”, open its entry and choose “Send a photo” to share a scan or a link.
+      </p>
       <p>
         Each card is shown as it was printed. {certs} entries name the grade of the exact copy
         photographed, and {certNumbers} of those give its certification number, so the slab can be
