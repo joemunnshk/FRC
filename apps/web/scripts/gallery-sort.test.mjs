@@ -47,3 +47,19 @@ test('indexed Pokédex lookup keeps the original first match for every species',
     assert.equal(pokemonListTcg[i].id, expected?.id ?? 'pokedex-' + String(entry.dex.no).padStart(4, '0'), name)
   }
 })
+
+test('Franchise Firsts keeps the All cards order and Shakespeare remains searchable in both', async () => {
+  const { module: { cardsInTab, compareMostIconic, matchesSearch } } =
+    await runnerImport(fileURLToPath(new URL('../src/lib/cards.ts', import.meta.url)))
+  const rank = tab => cardsInTab(tab).toSorted((a, b) => compareMostIconic(a, b, tab))
+  const all = rank('rookies')
+  const firsts = rank('universe')
+  const ids = list => list.map(c => c.id)
+  const allIds = new Set(ids(all))
+  const firstIds = new Set(ids(firsts))
+  assert.deepEqual(ids(firsts).filter(id => allIds.has(id)), ids(all).filter(id => firstIds.has(id)))
+  for (const list of [all, firsts]) {
+    assert.equal(list[0].character, 'Mickey Mouse')
+    assert.ok(list.some(c => c.character === 'Hamlet' && matchesSearch(c, 'william shakespeare')))
+  }
+})

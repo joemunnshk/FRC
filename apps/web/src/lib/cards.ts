@@ -323,7 +323,7 @@ export function franchiseFame(franchise: string): number {
   return (fameData.franchises[franchise as keyof typeof fameData.franchises] as number | undefined) ?? 0
 }
 
-/** How famous a franchise or universe is, for the Franchise Firsts list. */
+/** Franchise contribution for cards without an individual score. */
 export function universeFame(universe: string): number {
   return (fameData.universes[universe as keyof typeof fameData.universes] as number | undefined) ?? 0
 }
@@ -331,12 +331,11 @@ export function universeFame(universe: string): number {
 /**
  * The "Most iconic" order.
  *
- * Franchise Firsts ranks the franchise, Trading Card Games ranks the game,
- * and the other lists rank the character. A tie goes to the earlier card.
+ * Franchise Firsts and All cards share the character score, including its
+ * franchise contribution. Only Trading Card Games ranks the game first.
  */
 export function compareMostIconic(a: Card, b: Card, tab: Tab): number {
   return (
-    (tab === 'universe' ? universeFame(getUniverse(b.franchise)) - universeFame(getUniverse(a.franchise)) : 0) ||
     (tab === 'tcg' ? franchiseFame(b.franchise) - franchiseFame(a.franchise) : 0) ||
     iconicScore(b) - iconicScore(a) ||
     compareChronologically(a, b)
