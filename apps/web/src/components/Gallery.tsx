@@ -655,7 +655,7 @@ function FilterSheet({ tab, params, search, types, close, apply }: {
   const count = results.length
   const sheet = useRef<HTMLDialogElement>(null)
   const start = useRef(0)
-  const [help, setHelp] = useState(false)
+  const [help, setHelp] = useState<keyof typeof typeHelp | null>(null)
   const options = [
     ['stickers', 'cards', 'Stickers'],
     ['oddballs', 'odd', 'Oddballs'],
@@ -704,21 +704,23 @@ function FilterSheet({ tab, params, search, types, close, apply }: {
         </div>
         {(available.length > 0 || isPokemon) && (
           <>
-            <div className="sheet-label">Include
-              {available.length > 0 && <button type="button" aria-label="Explain card types"
-                aria-expanded={help} onClick={() => setHelp(!help)}>ⓘ</button>}
-            </div>
+            <div className="sheet-label">Include</div>
             <div className="sheet-chips">
-              {available.map(([, key, label]) => (
-                <button key={key} type="button" aria-pressed={!pending[key]}
-                  onClick={() => update({ [key]: pending[key] ? undefined : true })}>
-                  {label}
-                </button>
+              {available.map(([kind, key, label]) => (
+                <div className="sheet-type" key={key}>
+                  <button type="button" aria-pressed={!pending[key]}
+                    onClick={() => { setHelp(null); update({ [key]: pending[key] ? undefined : true }) }}>
+                    {label}
+                  </button>
+                  <button type="button" aria-label={`About ${label}`} aria-expanded={help === kind}
+                    aria-controls={help === kind ? 'sheet-type-help' : undefined}
+                    onClick={() => setHelp(help === kind ? null : kind)}>ⓘ</button>
+                </div>
               ))}
               {isPokemon && <button type="button" aria-pressed={tcgOnly}
-                onClick={() => update({ tcg: tcgOnly ? undefined : true })}>TCG only</button>}
+                onClick={() => { setHelp(null); update({ tcg: tcgOnly ? undefined : true }) }}>TCG only</button>}
             </div>
-            {help && available.map(([kind,, label]) => <p key={kind}><strong>{label}</strong> {typeHelp[kind]}</p>)}
+            {help && <p id="sheet-type-help" role="status">{typeHelp[help]}</p>}
           </>
         )}
         <div className="sheet-actions">

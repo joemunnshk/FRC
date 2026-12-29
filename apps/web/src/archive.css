@@ -1106,11 +1106,10 @@ html:has(.filter-sheet[open]) { overflow: hidden; }
 }
 .sheet-fields .pill-label { display: block; margin-bottom: 7px; }
 .sheet-fields select { height: 45px; padding: 0 8px; font-size: 14px; background: #ffffff09; border: 1px solid #ffffff29; border-radius: 12px; }
-.sheet-label { margin: 10px 0 3px; gap: 0; }
-.sheet-label button { width: 34px; height: 34px; font-size: 17px; border: none; background: none; }
+.sheet-label { margin: 16px 0 7px; }
 .sheet-chips { flex-wrap: wrap; }
-.sheet-chips button { flex: 1 0 82px; height: 42px; color: #b9bdc7; font-size: clamp(12px, 3.4vw, 14px); font-weight: 530; }
-.sheet-chips button[aria-pressed=true] { color: var(--archive-blue); background: #334458; border-color: #6081a6; }
+.sheet-chips > :is(button, .sheet-type) { flex: 1 0 82px; height: 42px; color: #b9bdc7; font-size: clamp(12px, 3.4vw, 14px); font-weight: 530; }
+.sheet-chips > button[aria-pressed=true], .sheet-type:has([aria-pressed=true]) { color: var(--archive-blue); background: #334458; border-color: #6081a6; }
 .sheet-chips button[aria-pressed=true]::before { content: '✓'; margin-right: 5px; }
 .sheet-actions { margin-top: 18px; padding-top: 14px; border-top: 1px solid #ffffff24; gap: 11px; }
 .sheet-actions button { height: 46px; font-weight: 580; width: 25%; }
@@ -1118,4 +1117,22 @@ html:has(.filter-sheet[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: no-preference) {
   .filter-sheet[open] { animation: sheet-enter .22s ease-out; }
   @keyframes sheet-enter { from { transform: translateY(100%); opacity: 0; } }
+}
+
+.sheet-type {
+  display: flex;
+  align-items: stretch;
+  border-radius: 99px;
+  border: 1px solid #ffffff26;
+  background: #ffffff08;
+}
+.sheet-type button { color: inherit; border: none; background: none; }
+.sheet-type button:first-child { flex: 1; padding-left: 6px; }
+.sheet-type button:last-child { width: 30px; padding-right: 4px; font-size: 16px; }
+.sheet-type button[aria-expanded=true] { background: #ffffff20; }
+#sheet-type-help { margin: 10px 0 0; color: #d6e9ff; }
+@media (max-width: 370px) {
+  .sheet-chips { gap: 4px; }
+  .sheet-type button:last-child { width: 26px; }
+  .sheet-type button[aria-pressed=true]::before { content: none; }
 }
