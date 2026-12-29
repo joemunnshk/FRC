@@ -409,17 +409,13 @@
   }
   .bottombar, .phone-glass { background: rgba(22, 24, 30, .78); }
   .bottombar { padding-inline: 12px; }
-  .bottombar-pill { gap: max(8px, 44px - var(--phone-control, 46px)); }
+  .bottombar-pill { gap: 8px; }
   .bottombar .topbar-search {
     background: #ffffff0e;
     box-shadow: inset 0 0 0 1px #ffffff21, inset 0 2px 5px #0002;
   }
   .bottombar .topbar-search:focus-within { box-shadow: inset 0 0 0 2px #bedaff; }
-  .bottombar .bottombar-btn {
-    min-width: var(--phone-control, 46px);
-    width: var(--phone-control, 46px);
-    height: var(--phone-control, 46px);
-  }
+  .bottombar .bottombar-btn { width: 46px; height: 46px; }
   .bottombar-btn svg { width: 20px; height: 20px; }
 }
 @media (max-width: 360px) {

@@ -7955,32 +7955,7 @@ body {
 
   @supports (-webkit-touch-callout: none) {
     @media (display-mode: browser) {
-      :root {
-        --phone-gap: 3px;
-        /* Safari exposes the space its expanded toolbar takes from the page.
-           Cap the reduction so the field stays legible with a 16px font. */
-        --toolbar-space: clamp(0px, 100lvh - 100dvh, 40px);
-        --phone-control: calc(46px - var(--toolbar-space) * .3);
-      }
-      .bottombar {
-        padding-top: calc(8px - var(--toolbar-space) * .1);
-      }
-      .bottombar .topbar-search { height: var(--phone-control); }
-      /* Keep the touch area above the bottom edge as the circles shrink. */
-      .bottombar-btn::before {
-        content: '';
-        position: absolute;
-        bottom: -1px;
-        left: 50%;
-        transform: translateX(-50%);
-        width: 44px;
-        height: 44px;
-      }
-      .bottombar .topbar-search input {
-        align-self: flex-end;
-        height: max(44px, var(--phone-control));
-        padding-top: max(0px, 44px - var(--phone-control));
-      }
+      :root { --phone-gap: 3px; }
       #root { position: relative; }
       .phone-glass-track {
         display: block;
@@ -7995,7 +7970,7 @@ body {
         /* During an upward swipe Safari lifts the fixed row before dvh
            catches up. Overlap by one control height so the two surfaces
            still meet throughout that transition, including on first paint. */
-        --glass-overlap: var(--phone-control);
+        --glass-overlap: 46px;
         position: relative;
         top: calc(-1 * var(--glass-overlap));
         height: calc(180px + var(--glass-overlap));
