@@ -7926,7 +7926,12 @@ body {
 /* Safari clips fixed and sticky layers at the upper edge of its floating
    toolbar. Keep the entire control row above that edge. Only the extra
    glass beneath the row belongs to the scrolling document. */
-.phone-glass { display: none; }
+.phone-glass-track { display: none; }
+
+@keyframes pin-phone-glass {
+  from { transform: translateY(100dvh); }
+  to { transform: translateY(100cqh); }
+}
 
 @media (max-width: 640px) {
   :root {
@@ -7951,18 +7956,28 @@ body {
   @supports (-webkit-touch-callout: none) {
     @media (display-mode: browser) {
       :root { --phone-gap: 3px; }
-      #root {
-        position: relative;
-        overflow-y: clip;
-      }
-      .phone-glass {
+      #root { position: relative; }
+      .phone-glass-track {
         display: block;
         position: absolute;
-        inset: 0 0 auto;
-        height: 180px;
-        transform: translateY(var(--glass-start, 100dvh));
+        inset: 0;
+        container-type: size;
+        overflow: clip;
         z-index: 34;
         pointer-events: none;
+      }
+      .phone-glass {
+        height: 180px;
+        transform: translateY(var(--glass-start, 100dvh));
+      }
+      /* The track spans the document. Its height minus one viewport is
+         exactly the scroll distance, in either direction. Let Safari move
+         the strip in the same frame as the cards, even during momentum. */
+      @supports (animation-timeline: scroll(root block)) {
+        .phone-glass {
+          animation: pin-phone-glass linear both;
+          animation-timeline: scroll(root block);
+        }
       }
     }
   }

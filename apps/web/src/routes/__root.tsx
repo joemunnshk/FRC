@@ -55,8 +55,9 @@ function PhoneInsets() {
       const edge = window.scrollY + bar.getBoundingClientRect().bottom
       glass.style.setProperty('--glass-start', `${Math.floor(edge)}px`)
     }
-    const safari = CSS.supports('-webkit-touch-callout', 'none')
-    if (safari) window.addEventListener('scroll', extendGlass, { passive: true })
+    const needsFallback = CSS.supports('-webkit-touch-callout', 'none') &&
+      !CSS.supports('animation-timeline: scroll(root block)')
+    if (needsFallback) window.addEventListener('scroll', extendGlass, { passive: true })
     const style = document.documentElement.style
     const update = () => {
       const editing = document.activeElement?.matches('input, textarea, [contenteditable="true"]')
@@ -66,7 +67,7 @@ function PhoneInsets() {
       } else {
         style.removeProperty('--keyboard-inset')
       }
-      if (safari) extendGlass()
+      if (needsFallback) extendGlass()
     }
     update()
     document.addEventListener('focusin', update)
@@ -267,7 +268,9 @@ function RootLayout() {
           </div>
         </div>
       </footer>
-      <div className="phone-glass" aria-hidden="true" />
+      <div className="phone-glass-track" aria-hidden="true">
+        <div className="phone-glass" />
+      </div>
     </>
   )
 }
