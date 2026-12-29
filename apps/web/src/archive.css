@@ -1004,3 +1004,24 @@ main h1:not(.hero-title, .sr-only, .detail-info h1),
   .card-grid .card-tile .franchise,
   .card-grid .card-tile .tile-year { font-size: 11px; }
 }
+
+.archive-tools .inclusions .type-pill + .tick-info {
+  display: inline-flex;
+  flex: none;
+  height: 36px;
+}
+.archive-tools .type-pill + .tick-info:is(:hover, [aria-expanded="true"]) {
+  color: var(--archive-blue);
+}
+.archive-tools .tick-tip:not([hidden]) {
+  margin: 0;
+  border: 1px solid #454c59;
+  font: 400 14px/1.45 var(--archive-font);
+  box-shadow: 0 6px 20px #0005;
+}
+@media (max-width: 760px) {
+  .archive-tools .inclusions { flex-wrap: wrap; }
+  .archive-tools .inclusions > .tick-row:has(.type-pill) { flex: 1 1 107px; }
+}
+.archive-tools .inclusions > .tick-row:has(.type-pill) { flex-wrap: nowrap; }
+.archive-tools .inclusions .type-pill { min-width: 0; }
