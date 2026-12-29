@@ -241,6 +241,35 @@ function EggStage({ egg }: { egg: Egg | null }) {
   )
 }
 
+const cardTypeIcons = {
+  stickers: 'M5 3h14a2 2 0 0 1 2 2v8l-8 8H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z M13 21v-6a2 2 0 0 1 2-2h6',
+  oddballs: 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0Z M14.6 9.6a2.6 2.2 0 1 1-5.2 0 2.6 2.2 0 1 1 5.2 0 M15 14.4a3 2.45 0 1 1-6 0 3 2.45 0 1 1 6 0',
+  cameos: 'M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z M21 6a5.5 5.5 0 1 0 0 9 M14.5 10h.1 M18 10h.1 M15 13q1.5 1 3 0 M10 21q1-5 7-5',
+}
+
+function CardTypePill({ kind, checked, onChange }: {
+  kind: keyof typeof cardTypeIcons
+  checked: boolean
+  onChange: (included: boolean) => void
+}) {
+  const rule = RULES.filters.find(f => f.id === kind)!
+  return (
+    <div className="tick-row" data-tick={kind}>
+      <label className="include-switch type-pill" title={rule.body}>
+        <input type="checkbox" role="switch" checked={checked} aria-description={rule.body}
+          onChange={event => onChange(event.target.checked)} />
+        <span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none"
+            stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+            <path d={cardTypeIcons[kind]} />
+          </svg>
+          {rule.term}
+        </span>
+      </label>
+    </div>
+  )
+}
+
 /** A tickbox with an (i) that explains it, in the definition page's words. */
 function TickRow({
   id,
@@ -1241,43 +1270,13 @@ export function HomePage() {
         <div id="archive-inclusions" className="inclusions" role="group" aria-label="Include card types">
           {!tcgOnly && (hasStickers || hasOddballs || hasCameos) && <span>Include</span>}
           {!tcgOnly && hasStickers && (
-            <TickRow id="stickers" label="Stickers" open={tickTip === 'stickers'} onToggle={setTickTip}>
-              <label className="include-switch">
-                <input
-                  type="checkbox"
-                  role="switch"
-                  checked={!cardsOnly}
-                  onChange={(e) => update({ cards: e.target.checked ? undefined : true })}
-                />
-                <span>Stickers</span>
-              </label>
-            </TickRow>
+            <CardTypePill kind="stickers" checked={!cardsOnly} onChange={on => update({ cards: on ? undefined : true })} />
           )}
           {!tcgOnly && hasOddballs && (
-            <TickRow id="oddballs" label="Oddballs" open={tickTip === 'oddballs'} onToggle={setTickTip}>
-              <label className="include-switch">
-                <input
-                  type="checkbox"
-                  role="switch"
-                  checked={!noOddballs}
-                  onChange={(e) => update({ odd: e.target.checked ? undefined : true })}
-                />
-                <span>Oddballs</span>
-              </label>
-            </TickRow>
+            <CardTypePill kind="oddballs" checked={!noOddballs} onChange={on => update({ odd: on ? undefined : true })} />
           )}
           {!tcgOnly && hasCameos && (
-            <TickRow id="cameos" label="Cameos" open={tickTip === 'cameos'} onToggle={setTickTip}>
-              <label className="include-switch">
-                <input
-                  type="checkbox"
-                  role="switch"
-                  checked={!noCameos}
-                  onChange={(e) => update({ cameo: e.target.checked ? undefined : true })}
-                />
-                <span>Cameos</span>
-              </label>
-            </TickRow>
+            <CardTypePill kind="cameos" checked={!noCameos} onChange={on => update({ cameo: on ? undefined : true })} />
           )}
           {isPokemon && (
             <TickRow id="tcg" label="Pokémon TCG only" open={tickTip === 'tcg'} onToggle={setTickTip}>

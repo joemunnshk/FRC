@@ -895,3 +895,27 @@ main h1:not(.hero-title, .sr-only, .detail-info h1),
   letter-spacing: 0;
   color: #b5b8c1;
 }
+
+/* Illustrated card types on desktop. Narrow layouts keep the checked chips. */
+@media (min-width: 761px) {
+  .archive-tools .type-pill { position: relative; font: 500 15px var(--archive-font); }
+  .type-pill input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+  .type-pill span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 42px;
+    padding: 0 clamp(9px, 1.2vw, 16px);
+    border: 1px solid #383d47;
+    border-radius: 24px;
+    background: #191b20;
+    color: #a6acb7;
+  }
+  .type-pill input:checked + span { background: #1b2738; border-color: #435e80; color: #cce3ff; }
+  .type-pill input:checked + span svg { color: #a8cfff; }
+  .type-pill:hover span { filter: brightness(1.2); }
+  .type-pill input:focus-visible + span { outline: 2px solid var(--archive-blue); outline-offset: 2px; }
+}
+@media (max-width: 760px) {
+  .type-pill svg { display: none; }
+}
