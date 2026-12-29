@@ -7956,7 +7956,7 @@ body {
   @supports (-webkit-touch-callout: none) {
     @media (display-mode: browser) {
       :root {
-        --phone-gap: 0px;
+        --phone-gap: 3px;
         /* Safari exposes the space its expanded toolbar takes from the page.
            Cap the reduction so the field stays legible with a 16px font. */
         --toolbar-space: clamp(0px, 100lvh - 100dvh, 40px);
