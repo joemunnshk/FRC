@@ -6,6 +6,16 @@ import './archive.css'
 import './eggs.css'
 import { routeTree } from './routeTree.gen'
 
+// In-app iPhone browsers such as Telegram can float navigation over the
+// bottom of the web view. Telegram's BrowserWebContent.swift injects its
+// proxy at document start but sends a Safari-style user agent.
+const ua = navigator.userAgent
+const embeddedPhone = /iPhone|iPod/.test(ua) && /AppleWebKit/.test(ua) &&
+  ('TelegramWebviewProxy' in window || !/Safari\//.test(ua) || /Telegram/i.test(ua))
+if (embeddedPhone && window.matchMedia('(display-mode: browser)').matches) {
+  document.documentElement.style.setProperty('--phone-gap', 'max(18px, env(safe-area-inset-bottom, 0px))')
+}
+
 const router = createRouter({
   /* Every page is served at a trailing-slash address (that is where the
      prerendered files live and what the canonicals say), so links are built
