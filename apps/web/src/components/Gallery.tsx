@@ -746,6 +746,9 @@ export function HomePage() {
     }
     const extra = bar.querySelector<HTMLDetailsElement>('.extra-options')
     const dismiss = (event: Event) => {
+      // WebKit can focus the main container while pressing a switch inside the menu.
+      // Outside pointer presses still dismiss it, including presses on main itself.
+      if (event.type === 'focusin' && event.target === document.getElementById('main')) return
       if (extra?.open && !extra.contains(event.target as Node)) extra.open = false
     }
     const escape = (event: KeyboardEvent) => {
@@ -886,8 +889,10 @@ export function HomePage() {
       ? requestedUniverse
       : 'All'
 
-  const filtersChanged =
-    universe !== 'All' || !!gen || !!region || !!dexType || tcgOnly || cardsOnly || noOddballs || noCameos || !picturesOnly || sort !== DEFAULT_SORT[tab] || hallOn
+  const filterCount = [
+    universe !== 'All', gen, region, dexType, tcgOnly, cardsOnly, noOddballs,
+    noCameos, !picturesOnly, sort !== DEFAULT_SORT[tab], hallOn,
+  ].filter(Boolean).length
 
   const matches = useCallback(
     (card: Card) => {
@@ -1133,6 +1138,7 @@ export function HomePage() {
       tcg: undefined,
       cards: undefined,
       odd: undefined,
+      cameo: undefined,
       nopics: undefined,
       hall: undefined,
       sort: DEFAULT_SORT[tab],
@@ -1288,7 +1294,7 @@ export function HomePage() {
               className={`bottombar-btn${showFilters ? ' on' : ''}`}
               aria-expanded={showFilters}
               aria-controls="archive-inclusions archive-fields"
-              aria-label={filtersChanged ? 'Filters (filters applied)' : 'Filters'}
+              aria-label={filterCount ? `Filters (${filterCount} applied)` : 'Filters'}
               onClick={() => {
                 const open = !showFilters
                 setShowFilters(open)
@@ -1307,7 +1313,7 @@ export function HomePage() {
                 <circle cx="9.5" cy="4.5" r="1.5" />
                 <circle cx="5.5" cy="11.5" r="1.5" />
               </svg>
-              {filtersChanged && <span className="bottombar-dot" aria-hidden="true" />}
+              {filterCount > 0 && <span className="bottombar-count" aria-hidden="true">{filterCount}</span>}
             </button>
             <button type="button" className="bottombar-btn bottombar-random" aria-label="Random card" onClick={openRandom}>
               <svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true">
@@ -1368,6 +1374,11 @@ export function HomePage() {
           )}
           <details className="extra-options">
             <summary aria-label="More filters" title="More filters">
+              <svg className="more-dots" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <circle cx="4" cy="10" r="1.6" />
+                <circle cx="10" cy="10" r="1.6" />
+                <circle cx="16" cy="10" r="1.6" />
+              </svg>
               <svg
                 width="20"
                 height="20"

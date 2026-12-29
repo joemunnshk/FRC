@@ -284,7 +284,7 @@
   .collections button { font-size: clamp(11px,3.3vw,14px); padding: 0 3px; height: 40px; letter-spacing: -.02em; }
   .archive-fields { gap: 7px; }
   .archive-query { display: none; }
-  .archive-select { flex: 1 1 0; max-width: none; padding: 0 5px; height: 42px; font-size: 13px; }
+  .archive-select { flex: 1 1 0; max-width: none; padding: 0 5px; height: 36px; font-size: 13px; }
   .archive-select.w-dex { flex-basis: 29%; }
   .archive-fields:has(.w-dex) .w-sort { flex-basis: 50%; }
   .archive-select:not(.w-dex) .pill-label { position: absolute; clip-path: inset(50%); }
@@ -292,13 +292,46 @@
   .archive-count { display: none; }
   .inclusions {
     order: 3;
-    font-size: 13px;
-    justify-content: flex-start;
-    column-gap: clamp(6px, 20vw - 58px, 24px);
-    row-gap: 0;
-    margin-block: -5px;
+    font-size: clamp(12px, 3.25vw, 14px);
+    gap: 6px;
+    margin-block: -8px -6px;
   }
-  .inclusions .extra-options { margin-left: auto; }
+  .archive-tools .inclusions > .tick-row { flex: 1; }
+  .inclusions > .tick-row .include-switch { width: 100%; position: relative; }
+  .inclusions > .tick-row .include-switch input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+  }
+  .inclusions > .tick-row .include-switch span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 36px;
+    border: 1px solid #40424a;
+    border-radius: 20px;
+    background: #1c1d22;
+    color: #b1b6c1;
+  }
+  .inclusions > .tick-row input:checked + span {
+    background: #26354b;
+    border-color: #476385;
+    color: #c8dfff;
+  }
+  .inclusions > .tick-row input:checked + span::before {
+    content: '';
+    width: 9px;
+    height: 5px;
+    margin: -3px 5px 0 0;
+    border: solid currentColor;
+    border-width: 0 0 1.5px 1.5px;
+    transform: rotate(-45deg);
+  }
+  .inclusions > .tick-row input:focus-visible + span { outline: 2px solid white; }
+  .extra-options summary svg:not(.more-dots) { display: none; }
   .include-switch { gap: 5px; }
   .include-switch input { width: 26px; }
   .include-switch input:checked { background-position: -4px 0; }
@@ -321,6 +354,9 @@
   list-style: none;
   border: 1px solid var(--archive-line);
   cursor: pointer;
+}
+@media(min-width:761px) {
+  .extra-options .more-dots { display: none; }
 }
 .extra-options summary::-webkit-details-marker { display: none; }
 .extra-options[open] summary, .extra-options:has(input:checked) summary { background: #303c50; color: var(--archive-blue); }
