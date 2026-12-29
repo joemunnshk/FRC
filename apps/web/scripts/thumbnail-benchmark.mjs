@@ -8,11 +8,11 @@ import { gzipSync } from 'node:zlib'
 import { runnerImport } from 'vite'
 import { faceSheets } from './face-sheets.mjs'
 
-const { module: { cardsInTab, compareMostIconic, withPictures } } =
+const { module: { cardsInTab, compareMostIconic } } =
   await runnerImport(fileURLToPath(new URL('../src/lib/cards.ts', import.meta.url)))
 const dir = fileURLToPath(new URL('../public/cards/thumbs', import.meta.url))
-const rookies = withPictures(cardsInTab('rookies')).sort((a,b) => compareMostIconic(a,b,'rookies'))
-const dex = withPictures(cardsInTab('pokemon'))
+const rookies = cardsInTab('rookies').toSorted((a,b) => compareMostIconic(a,b,'rookies'))
+const dex = cardsInTab('pokemon')
 const iconic = dex.toSorted((a,b) => compareMostIconic(a,b,'pokemon'))
 const ids = list => list.filter(c => c.image).map(c => c.image.replace(/\.jpg$/, ''))
 const order = [...new Set([...ids(rookies), ...ids(dex)])]

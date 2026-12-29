@@ -186,7 +186,10 @@ export function Hero({ tab }: { tab: Tab }) {
       <div>
         <h1>{tab === 'rookies' ? 'The rookie card archive' : TAB_LABELS[tab]}</h1>
         <p>Explore the first official trading cards of fictional characters.</p>
-        <Link to="/method/">What counts? ↗</Link>
+        <nav className="archive-links" aria-label="About the archive">
+          <Link to="/method/">What counts as a rookie card?</Link>
+          <Link to="/new/">What’s new</Link>
+        </nav>
       </div>
       <Spotlight key={tab} pokemon={tab === 'pokemon'} />
     </section>

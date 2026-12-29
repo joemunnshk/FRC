@@ -7,6 +7,7 @@ import { mercariQuery } from '../lib/mercari'
 import { useEffect, useMemo, useState } from 'react'
 import {
   cardImages,
+  cardStatus,
   CERT_LOOKUP,
   type Card,
   buyQuery,
@@ -84,14 +85,13 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
      same as the list's Random. The collection is fetched on the tap, so
      the page itself still loads one small file. */
   async function openRandom() {
-    const { cardsInTab, withPictures } = await import('../lib/cards')
+    const { cardsInTab, pokemonListTcg } = await import('../lib/cards')
     const saved = savedList()
     const q = saved ? new URL(saved.href, location.origin).searchParams : null
     const on = (k: string) => q?.get(k) === 'true'
     const hide = { stickers: on('cards'), oddballs: on('odd'), cameos: on('cameo') }
     const tab = fromTab ?? 'rookies'
-    const all = cardsInTab(tab, hide)
-    const list = on('nopics') ? all : withPictures(all, hide)
+    const list = tab === 'pokemon' && on('tcg') ? pokemonListTcg : cardsInTab(tab, hide)
     const pool = list.filter(
       (c) =>
         !c.virtual &&
@@ -174,7 +174,12 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
           </div>
         ) : (
           <div className="no-card-art">
-            <span className="no-card-mark">?</span>
+            <strong>{card.character}</strong>
+            {cardStatus(card) === 'named' ? (
+              <span className="missing-set">{card.year} · {card.setInfo}</span>
+            ) : (
+              <span>{cardStatus(card) === 'none' ? 'No card ever released' : 'No card identified yet'}</span>
+            )}
           </div>
         )}
 
@@ -214,6 +219,12 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
             {card.setInfo}
           </div>
 
+          <div className="entry-links">
+            {!card.image && cardStatus(card) === 'named' && SUBMISSIONS_OPEN && (
+              <Link to="/contribute/" search={{ card: card.id, kind: 'photo' }}>Image wanted · Send a photo</Link>
+            )}
+            <Link to="/method/">What counts as a rookie card?</Link>
+          </div>
           {facts.length > 1 && (
             <dl className="card-facts" translate="no">
               {facts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
@@ -465,6 +476,9 @@ export function CardDetail({ card, onOpenCard, context }: CardDetailProps) {
           cards={context.sameCard}
           onOpenCard={onOpenCard}
         />
+      )}
+      {context.sameSet?.length > 0 && (
+        <RelatedRow title="More from this set" cards={context.sameSet} onOpenCard={onOpenCard} />
       )}
       {context.related.length > 0 && (
         <RelatedRow

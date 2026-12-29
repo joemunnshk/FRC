@@ -9,7 +9,7 @@ const { module: lib } = await runnerImport(join(root, 'src/lib/cards.ts'))
 const images = new Set()
 // Limit additional files to the first screens, even as the collection grows.
 for (const tab of ['rookies','pokemon','universe','tcg']) {
-  const list = [...lib.withPictures(lib.cardsInTab(tab))]
+  const list = [...lib.cardsInTab(tab)]
   if (tab === 'rookies') list.sort((a,b) => lib.compareMostIconic(a,b,tab))
   else if (tab !== 'pokemon') list.sort((a,b) => lib.compareChronologically(a,b))
   for (const c of list.slice(0,36)) if (c.image) images.add(c.image)
