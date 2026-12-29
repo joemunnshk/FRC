@@ -392,7 +392,7 @@
   #root:has(.archive-tools) .mast-menu-wrap { display: block; }
 }
 /* Phone navigation floats above both collections and individual entries. */
-.phone-daily { display: none; }
+.phone-suggest { display: none; }
 @media (max-width: 640px) {
   /* The floating header supplies the other 7px of the 14px title gap. */
   .archive-intro { margin-top: 7px; }
@@ -408,8 +408,8 @@
     width: 100%;
     flex: 1;
     height: 58px;
-    padding: 6px 7px 6px 16px;
-    gap: 6px;
+    padding: 6px 7px 6px 14px;
+    gap: 9px;
     border: 1px solid #ffffff24;
     border-radius: 999px;
     background: rgba(26, 28, 34, .78);
@@ -430,10 +430,23 @@
     mask-composite: exclude;
     pointer-events: none;
   }
-  #root .topbar .topbar-logo { margin-right: auto; gap: 7px; }
-  #root .topbar .topbar-wordmark { font-size: clamp(16px, 5vw, 22px); }
-  #root .topbar .topbar-mark { display: block; width: 36px; color: white; }
-  #root .topbar .mast-burger, .topbar .phone-daily, .bottombar .bottombar-btn {
+  #root .topbar .topbar-logo { margin-right: auto; gap: 6px; }
+  #root .topbar .topbar-wordmark { font-size: clamp(16px, 4.5vw, 20px); }
+  #root .topbar .topbar-mark { display: block; width: clamp(26px, 7vw, 32px); color: white; }
+  .topbar .phone-suggest {
+    display: flex;
+    align-items: center;
+    flex: none;
+    gap: 5px;
+    min-height: 44px;
+    color: #c3deff;
+    font: 550 12px/1.15 var(--sans);
+    letter-spacing: -.015em;
+    text-decoration: none;
+  }
+  .phone-suggest svg { flex: none; }
+  .phone-suggest:is(:hover, :focus-visible) { text-decoration: underline; }
+  #root .topbar .mast-burger, .bottombar .bottombar-btn {
     display: grid;
     place-items: center;
     flex: none;
@@ -445,7 +458,7 @@
     color: #f4f6fb;
     background: #ffffff14;
   }
-  #root .topbar .mast-burger.on, .phone-daily[aria-current="page"],
+  #root .topbar .mast-burger.on,
   .bottombar .bottombar-btn.on {
     color: #cbe1ff;
     background: #89baff38;
@@ -462,8 +475,16 @@
   .bottombar .bottombar-btn { width: 46px; height: 46px; }
   .bottombar-btn svg { width: 20px; height: 20px; }
 }
-@media (max-width: 360px) {
-  #root .topbar .topbar-mark { width: 28px; }
+@media (max-width: 400px) {
+  #root .topbar .topbar-inner { padding-left: 10px; gap: 7px; }
+  #root .topbar .topbar-logo { gap: 4px; }
+}
+@media (max-width: 379px) {
+  .phone-suggest span { max-width: 56px; }
+}
+@media (max-width: 340px) {
+  #root .topbar.topbar { padding-inline: 8px; }
+  #root .topbar .topbar-mark { width: 23px; }
 }
 @media (max-width: 640px) and (prefers-reduced-transparency: reduce) {
   #root .topbar .topbar-inner, .bottombar, .phone-glass {
