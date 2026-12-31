@@ -170,7 +170,7 @@
     "description": "SpongeBob runs with a jellyfishing net over his shoulder. The back asks where he lives and what he calls his pet snail.",
     "funFacts": [
       "The card bears the Nickelodeon logo and a 2001 Viacom copyright.",
-      "Every Deep Sea Duel starter included DSD-000. Aquatic Amigos boosters could contain AA-000. Both are 2003 co-debut candidates because the retail release order is unknown."
+      "Every Deep Sea Duel starter included DSD-000. Aquatic Amigos boosters could contain AA-000. Both print 000, so the lower-number rule does not choose between them. Both stay 2003 candidates because the retail release order is unknown."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -206,7 +206,7 @@
     "description": "Sandy rides a pink jellyfish in her white suit and air helmet.",
     "funFacts": [
       "The card bears the Nickelodeon logo and a 2001 Viacom copyright.",
-      "Every Deep Sea Duel starter included DSD-008. Aquatic Amigos boosters could contain AA-002. Both are 2003 co-debut candidates because the retail release order is unknown."
+      "Every Deep Sea Duel starter included DSD-008. Aquatic Amigos boosters could contain AA-002. The retail order is unknown, so AA-002 is used because 002 is lower than 008. A proved earlier release would override that."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -234,7 +234,7 @@
     "description": "Gary crawls between SpongeBob and Sandy in the top row. His card has a snail fact and a joke about snail mail on the back.",
     "funFacts": [
       "The six cards share a sheet with a subscription form.",
-      "Every Deep Sea Duel starter included DSD-011. Aquatic Amigos boosters could contain AA-003. Both are 2003 co-debut candidates because the retail release order is unknown."
+      "Every Deep Sea Duel starter included DSD-011. Aquatic Amigos boosters could contain AA-003. The retail order is unknown, so AA-003 is used because 003 is lower than 011. A proved earlier release would override that."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -258,7 +258,7 @@
     "description": "Patrick throws his arms up among the jellyfish. He wears green shorts with purple flowers.",
     "funFacts": [
       "The card bears the Nickelodeon logo and a 2001 Viacom copyright.",
-      "Every Deep Sea Duel starter included DSD-014. Aquatic Amigos boosters could contain AA-004. Both are 2003 co-debut candidates because the retail release order is unknown."
+      "Every Deep Sea Duel starter included DSD-014. Aquatic Amigos boosters could contain AA-004. The retail order is unknown, so AA-004 is used because 004 is lower than 014. A proved earlier release would override that."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -286,7 +286,7 @@
     "description": "Squidward runs through a cloud of bubbles with three pink jellyfish behind him.",
     "funFacts": [
       "The card bears the Nickelodeon logo and a 2001 Viacom copyright.",
-      "Every Deep Sea Duel starter included DSD-017. Aquatic Amigos boosters could contain AA-005. Both are 2003 co-debut candidates because the retail release order is unknown."
+      "Every Deep Sea Duel starter included DSD-017. Aquatic Amigos boosters could contain AA-005. The retail order is unknown, so AA-005 is used because 005 is lower than 017. A proved earlier release would override that."
     ],
     "estimatedValue": "We have no verified sales for this 2001 card.",
     "gradedPrices": [],
@@ -99523,6 +99523,54 @@
       }
     ]
   },
+  "troutenheimer-2003-deep-sea-duel-dsd-001": {
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "description": "Troutenheimer stands with his hands on his hips between a carved stone head and the pineapple house. He wears brown trousers and a belt. The wooden sign reads Bikini Bottom.",
+    "funFacts": [
+      "The Deep Sea Duel starter puts him at DSD-001, the first numbered card after the foil SpongeBob.",
+      "Encyclopedia SpongeBobia records that the trading card game gave this fish the name Troutenheimer."
+    ],
+    "sources": [
+      {
+        "label": "Card Game Collector, Troutenheimer DSD-001",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/single/troutenheimer-dsd-001.html"
+      },
+      {
+        "label": "Card Game Collector, Deep Sea Duel starter list",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/set-list/deep-sea-duel-starter-deck.html"
+      },
+      {
+        "label": "Encyclopedia SpongeBobia, Incidental 1D",
+        "url": "https://spongebob.fandom.com/wiki/Incidental_1D"
+      }
+    ]
+  },
+  "r-tick-char-2003-deep-sea-duel-dsd-002": {
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "description": "R. Tick Char stands on the sand in a magenta suit, one hand raised and her mouth open. Purple coral and white flowers fill the ground behind her. The wooden sign reads Coral Alley.",
+    "funFacts": [
+      "The starter checklist names DSD-002 R. Tick Char.",
+      "Encyclopedia SpongeBobia records that the trading card game is where this fish was given that name."
+    ],
+    "sources": [
+      {
+        "label": "Card Game Collector, R. Tick Char DSD-002",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/single/r-tick-char-dsd-002.html"
+      },
+      {
+        "label": "Card Game Collector, Deep Sea Duel starter list",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/set-list/deep-sea-duel-starter-deck.html"
+      },
+      {
+        "label": "Encyclopedia SpongeBobia, Incidental 49A",
+        "url": "https://spongebob.fandom.com/wiki/Incidental_49A"
+      }
+    ]
+  },
   "larry-the-lobster-2004-upper-deck-nicktoons-nt-57": {
     "estimatedValue": "No sold prices are published here yet.",
     "gradedPrices": [],
@@ -99548,6 +99596,30 @@
       {
         "label": "COMC: 2004 Upper Deck Nicktoons",
         "url": "https://www.comc.com/Cards/Non-Sports,=2004+upper+deck+nicktoons,sc,ot,i100"
+      }
+    ]
+  },
+  "bubble-bass-2003-deep-sea-duel-dsd-004": {
+    "estimatedValue": "No sold prices are published here yet.",
+    "gradedPrices": [],
+    "exampleCert": null,
+    "description": "Bubble Bass stands on the beach in an orange shirt and shorts, with glasses and a small anchor drawn on his belly. Two beach umbrellas sit behind him. The wooden sign reads Goo Lagoon.",
+    "funFacts": [
+      "The starter checklist spells his name Bubblebass.",
+      "Upper Deck printed him again in 2004 on Nicktoons card NT-53."
+    ],
+    "sources": [
+      {
+        "label": "Card Game Collector, Bubblebass DSD-004",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/single/bubblebass-dsd-004.html"
+      },
+      {
+        "label": "Card Game Collector, Deep Sea Duel starter list",
+        "url": "https://www.cardgamecollector.com/spongebob-squarepants-tcg/set-list/deep-sea-duel-starter-deck.html"
+      },
+      {
+        "label": "House of Checklists, 2004 Upper Deck Nicktoons",
+        "url": "https://www.nslists.com/nickto04.htm"
       }
     ]
   },
@@ -130383,7 +130455,7 @@
   "spongebob-2003-aquatic-amigos-aa-000": {
     "description": "SpongeBob puffed up like a balloon, sitting on a giant cushion, under ‘The Lost Episode’ banner. AA-000 ‘Super Size’ is the secret foil of Upper Deck’s Aquatic Amigos booster set, numbered ahead of everything else in that set.",
     "funFacts": [
-      "The starter checklist lists DSD-000 separately from Aquatic Amigos AA-000. Each series starts at 000.",
+      "The starter checklist lists DSD-000 separately from Aquatic Amigos AA-000. Each series starts at 000, so the lower-number rule does not choose between them.",
       "One of the first major 2000s cartoons to get a full collectible card GAME, not just a sticker set",
       "Rode the early-2000s CCG boom that followed in the wake of Pokémon and Yu-Gi-Oh!"
     ],
@@ -130456,6 +130528,7 @@
     "description": "Sandy in her diving helmet and suit, swinging a lasso, on the set's blue-green wave background. The number AA-002 is printed in the top-left corner.",
     "funFacts": [
       "Aquatic Amigos numbers the six main characters AA-001 to AA-006. The Lost Episode foil Super Size is AA-000.",
+      "Sandy’s starter card is DSD-008. AA-002 is shown because 002 is the lower number, unless DSD-008 is later proved earlier.",
       "Sandy follows SpongeBob in the numbered character run, ahead of Patrick and Squidward.",
       "She is the only land mammal in the main cast, and the writers gave her the air helmet so she could appear in every underwater scene without explanation."
     ],
@@ -130485,6 +130558,7 @@
     "description": "Patrick grinning with his arms out in his green shorts, on the wave background. Photographed in a PSA MINT 9 holder whose label reads '2003 SPONGEBOB SQRPNTS. #004 PATRICK AQUATIC AMIGOS'.",
     "funFacts": [
       "Aquatic Amigos numbers the six main characters AA-001 to AA-006. The Lost Episode foil Super Size is AA-000.",
+      "Patrick’s starter card is DSD-014. AA-004 is shown because 004 is the lower number, unless DSD-014 is later proved earlier.",
       "Patrick’s lowest number in Aquatic Amigos is AA-004. His six-card run from AA-031 to AA-036 ends with a foil.",
       "Patrick was almost cut from the pilot; Stephen Hillenburg kept him because the show needed someone for SpongeBob to be smarter than."
     ],
@@ -130518,6 +130592,7 @@
     "description": "Squidward standing in a small red-and-white boat behind a cash register, in a white hat with an anchor on it, on the wave background. AA-005 is printed in the top-left corner.",
     "funFacts": [
       "Aquatic Amigos numbers the six main characters AA-001 to AA-006. The Lost Episode foil Super Size is AA-000.",
+      "Squidward’s starter card is DSD-017. AA-005 is shown because 005 is the lower number, unless DSD-017 is later proved earlier.",
       "Squidward has the largest run in the set after SpongeBob: AA-037 to AA-042, plus a gold holofoil at AA-081 that has sold around $500.",
       "He is an octopus with six limbs rather than a squid with eight, which Hillenburg said was purely so he would be easier to animate."
     ],
@@ -130568,6 +130643,7 @@
     "description": "Gary alone, eyestalks up, shell curled behind him, on the wave background. AA-003 is printed in the top-left corner.",
     "funFacts": [
       "Aquatic Amigos numbers the six main characters AA-001 to AA-006. The Lost Episode foil Super Size is AA-000.",
+      "Gary’s starter card is DSD-011. AA-003 is shown because 003 is the lower number, unless DSD-011 is later proved earlier.",
       "Gary’s lowest number in Aquatic Amigos is AA-003. He also appears on AA-025, AA-027, AA-029 and AA-030.",
       "Gary's meow is a real cat, recorded and pitched down. The show's sound editor has said they never found anything that worked better."
     ],

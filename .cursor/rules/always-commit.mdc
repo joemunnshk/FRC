@@ -1,0 +1,10 @@
+---
+description: Commit finished work without asking
+alwaysApply: true
+---
+
+# Always commit
+
+Commit finished work on the current branch without asking. Do not leave completed changes uncommitted.
+
+Do not push unless asked.
