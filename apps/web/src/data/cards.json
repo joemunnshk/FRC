@@ -222,7 +222,7 @@
       "media",
       "rookies"
     ],
-    "note": "A card given away with Kool Stuf toaster pastries. DSD-000 and AA-000 both print 000, so the lower-number rule does not choose between them. Both stay 2003 candidates until one product is proved earlier. Nickelodeon Magazine also issued a perforated card of SpongeBob SquarePants in 2001. The numbered pastry card is shown because the release order of the two 2001 issues is unknown.",
+    "note": "A card given away with Kool Stuf toaster pastries. DSD-000 and AA-000 are co-rookies for now. Both print 000, so the lower-number rule does not choose between them. If one product is later proved earlier, that card takes the place. Nickelodeon Magazine also issued a perforated card of SpongeBob SquarePants in 2001. The numbered pastry card is shown because the release order of the two 2001 issues is unknown.",
     "oddball": true,
     "ordinaryInstead": "spongebob-2003-aquatic-amigos-aa-000",
     "noteKind": "info"
@@ -240,6 +240,10 @@
       {
         "file": "spongebob-2003-upper-deck-aa000.jpg",
         "caption": "A dealer’s scan of an ungraded copy."
+      },
+      {
+        "file": "spongebob-2003-deep-sea-duel-dsd-000.jpg",
+        "caption": "The Deep Sea Duel starter foil DSD-000, photographed by Card Game Collector. DSD-000 and AA-000 are co-rookies for now."
       }
     ],
     "noCardReason": "",
@@ -248,7 +252,7 @@
     "categories": [
       "ordinary-only"
     ],
-    "note": "DSD-000 and AA-000 are co-debut candidates for SpongeBob SquarePants’s first standard trading card. Both print 000, so the lower-number rule used for Sandy, Gary, Patrick and Squidward does not choose between them. Every Deep Sea Duel starter included DSD-000, the playable starter foil. The bonus Aquatic Amigos booster contained a random selection, so AA-000 was never guaranteed. Both products date to April 2003. We have no evidence that either reached shops first. If one product is later proved earlier, that card takes the place. The photo and prices here are for AA-000 Super Size. The copy shown is graded PSA 10."
+    "note": "DSD-000 and AA-000 are co-rookies for now. They are the two 2003 candidates for SpongeBob SquarePants’s first standard trading card. Both print 000, so the lower-number rule used for Sandy, Gary, Patrick and Squidward does not choose between them. Every Deep Sea Duel starter included DSD-000, the playable starter foil. The bonus Aquatic Amigos booster contained a random selection, so AA-000 was never guaranteed. Both products date to April 2003. We have no evidence that either reached shops first. If one product is later proved earlier, that card takes the place. The main photo and prices here are for AA-000 Super Size. The copy shown is graded PSA 10. The second photograph is the DSD-000 foil."
   },
   {
     "id": "sandy-cheeks-2003-upperdeck",
